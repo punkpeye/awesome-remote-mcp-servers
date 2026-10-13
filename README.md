@@ -1874,6 +1874,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lupamundo](https://lupamundo.com) `https://lupamundo.com/mcp`
   [![Lupamundo MCP connector](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo/badges/score.svg)](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo)
   🔓 - Spanish buying guides for Mexico and Latin America: dated prices in pesos, sources and picks with partner links.
+- [LVL Skill Market](https://lvlltd.com) `https://lvlltd.com/mcp`
+  [![LVL Skill Market MCP connector](https://glama.ai/mcp/connectors/com.lvlltd/skill-market/badges/score.svg)](https://glama.ai/mcp/connectors/com.lvlltd/skill-market)
+  🔓 - Search a catalog of agent skill packs and start ACP checkout; a person pays on Stripe's hosted page.
 - [Make Parts Now](https://makepartsnow.com/developers) `https://makepartsnow.com/mcp`
   [![Make Parts Now MCP connector](https://glama.ai/mcp/connectors/com.makepartsnow/manufacturing/badges/score.svg)](https://glama.ai/mcp/connectors/com.makepartsnow/manufacturing)
   🔓 - Quote and order custom 3D printed and CNC machined parts from CAD files: SLS, FDM, aluminum and brass, US shipping.
