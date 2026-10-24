@@ -3699,6 +3699,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [disclosedby](https://disclosedby.com) `https://disclosedby.com/api/mcp`
   [![disclosedby MCP connector](https://glama.ai/mcp/connectors/com.disclosedby/record/badges/score.svg)](https://glama.ai/mcp/connectors/com.disclosedby/record)
   🔓 - Dated quotes of GDPR art. 28 subprocessor lists: who lists whom, what changed, and what a list said on a date.
+- [doola](https://doola.com) `https://mcp.doola.com`
+  [![doola MCP connector](https://glama.ai/mcp/connectors/com.doola.mcp/doola/badges/score.svg)](https://glama.ai/mcp/connectors/com.doola.mcp/doola)
+  🔐 - Form a US LLC or C-Corp in any state and check the status of your existing doola companies.
 - [DpaLedger](https://dpaledger.eu) `https://dpaledger.eu/mcp`
   [![DpaLedger MCP connector](https://glama.ai/mcp/connectors/eu.dpaledger/dpaledger-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/eu.dpaledger/dpaledger-mcp)
   🔓 - GDPR Art. 28 SaaS sub-processor catalog across 288 vendors (6,566 entries) with live US DoC DPF registry checks.
