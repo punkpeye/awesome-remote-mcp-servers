@@ -3699,6 +3699,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Magist](https://magist.io/mcp) `https://magist.io/api/mcp`
   [![Magist MCP connector](https://glama.ai/mcp/connectors/io.github.magist-io/magist/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.magist-io/magist)
   🔓 - Cited regulatory research, implementation controls and product scoping; legal information, not legal advice.
+- [New York LLC Publication](https://www.llcpublishers.com) `https://mcp.llcpublishers.com/v2`
+  [![New York LLC Publication MCP connector](https://glama.ai/mcp/connectors/com.llcpublishers/ny-llc-publication/badges/score.svg)](https://glama.ai/mcp/connectors/com.llcpublishers/ny-llc-publication)
+  🔓 - New York LLC publication rules, county clerk details, notice text and LLC Publishers' price for all 62 counties.
 - [ONYST RVG](https://onyst.legal/mcp/en) `https://api.onyst.legal/mcp`
   [![ONYST RVG MCP connector](https://glama.ai/mcp/connectors/legal.onyst/rvg/badges/score.svg)](https://glama.ai/mcp/connectors/legal.onyst/rvg)
   🔐 - German lawyers' fees under the RVG, values in dispute and invoices, every amount from the ONYST fee engine.
