@@ -1955,6 +1955,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Marketplace for goods, collectibles, real estate and services: list from a photo, search, message, offer, close deals.
 - [Stienhardt Diamond MCP](https://stienhardt.com/agents.md?utm_source=awesome_remote_mcp&utm_medium=directory&utm_campaign=diamond_mcp) `https://diamond-mcp.stienhardt.workers.dev/mcp`
   🔓 - Diamond education, grading-report guidance, face-up size estimates, and read-only jewelry catalog search.
+- [Stofscout](https://stofscout.nl/developers/mcp) `https://stofscout.nl/mcp`
+  [![Stofscout MCP connector](https://glama.ai/mcp/connectors/io.github.techbybuild/stofscout-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.techbybuild/stofscout-mcp)
+  🔓 - Compare Dutch robot vacuum prices, verified specs, genuine deals, compatible spare parts, and market trends.
 - [Store Canary](https://storecanary.app/mcp) `https://mcp.storecanary.app/mcp`
   [![Store Canary MCP connector](https://glama.ai/mcp/connectors/io.github.erikras/store-canary/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.erikras/store-canary)
   🔓 - Free read-only WooCommerce store checks: SSL, exposed files, SEO basics, speed, products and store policies.
