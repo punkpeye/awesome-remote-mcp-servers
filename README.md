@@ -3617,7 +3617,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Checks a brand name across 50+ national and regional trademark registers, with each office's opposition deadline.
 - [Bandplain](https://bandplain.ppftec.com/mcp/docs/) `https://bandplain.ppftec.com/mcp`
   [![Bandplain MCP connector](https://glama.ai/mcp/connectors/com.ppftec/bandplain/badges/score.svg)](https://glama.ai/mcp/connectors/com.ppftec/bandplain)
-  🔐 - Pay transparency rules for job ads, pay-request deadlines and gender pay-gap figures, quoted from official texts.
+  🔓 - Pay transparency rules for job ads, pay-request deadlines and gender pay-gap figures, quoted from official texts.
 - [BRANCO](https://droit.juan-branco.fr/installer) `https://droit.juan-branco.fr/api/mcp/oauth`
   [![BRANCO MCP connector](https://glama.ai/mcp/connectors/fr.juan-branco/branco/badges/score.svg)](https://glama.ai/mcp/connectors/fr.juan-branco/branco)
   🔐 - Search French legislation and case law, read legal sources, and verify citations with a BRANCO Research account.
