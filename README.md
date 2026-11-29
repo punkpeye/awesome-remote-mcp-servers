@@ -2281,6 +2281,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Contivo 交易员 · 投资数据取数](https://contivo.supersubject.ai/#trader) `https://contivo-trader.supersubject.ai/mcp`
+  [![Contivo 交易员 · 投资数据取数 MCP connector](https://glama.ai/mcp/connectors/ai.supersubject/contivo-trader/badges/score.svg)](https://glama.ai/mcp/connectors/ai.supersubject/contivo-trader)
+  🔓 - 自建投资数据库的只读取数服务：A股/港股/美股/期货日线行情、PE(TTM)/PB/PS/股息率估值、因子值与 IC、指数成分权重，以及受限只读 SQL（只放行 SELECT/WITH）。按时点快照返回并标注快照日期；持仓与期货结算单在引擎层不可达。托管端点 `https://contivo-trader.supersubject.ai/mcp`，无鉴权。
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -3630,6 +3633,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Common Paper](https://commonpaper.com) `https://api.commonpaper.com/mcp`
   [![Common Paper MCP connector](https://glama.ai/mcp/connectors/com.commonpaper/contracts/badges/score.svg)](https://glama.ai/mcp/connectors/com.commonpaper/contracts)
   🔐 - Create agreements from standard templates, send them for signature, and track status and history.
+- [Contivo 精算师 · 保险监管制度知识库](https://contivo-actuary.supersubject.ai/) `https://contivo-actuary.supersubject.ai/mcp`
+  [![Contivo 精算师 · 保险监管制度知识库 MCP connector](https://glama.ai/mcp/connectors/ai.supersubject/contivo-actuary/badges/score.svg)](https://glama.ai/mcp/connectors/ai.supersubject/contivo-actuary)
+  🔓 - 《精算制度汇编 5.0》225 份中国现行保险监管文件的检索与原文服务，覆盖精算规定、产品开发与负面清单、偿付能力、投资管理等 13 个板块。按关键词返回相关文件、要点、关键数字、发文字号与效力状态，可取整份文件正文。托管端点 `https://contivo-actuary.supersubject.ai/mcp`，无鉴权。引用条款号或比例前需回官方原文复核。
 - [Cookie Compliance](https://cookie-compliance.co/mcp/) `https://mcp.cookie-compliance.co/mcp`
   [![Cookie Compliance MCP connector](https://glama.ai/mcp/connectors/co.cookie-compliance/cookie-consent/badges/score.svg)](https://glama.ai/mcp/connectors/co.cookie-compliance/cookie-consent)
   🔓 - Preview, install and configure a cookie consent banner that holds trackers in the page until the visitor chooses.
@@ -4431,6 +4437,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ClipUGC](https://clipugc.com) `https://clipugc.com/mcp`
   [![ClipUGC MCP connector](https://glama.ai/mcp/connectors/io.github.clipugc/clipugc/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.clipugc/clipugc)
   🔐 - Make UGC videos for mobile apps with AI influencers who keep the same face.
+- [Contivo 占卜师 · 蓍草易经与塔罗](https://contivo-oracle.supersubject.ai/) `https://contivo-oracle.supersubject.ai/mcp`
+  [![Contivo 占卜师 · 蓍草易经与塔罗 MCP connector](https://glama.ai/mcp/connectors/ai.supersubject/contivo-oracle/badges/score.svg)](https://glama.ai/mcp/connectors/ai.supersubject/contivo-oracle)
+  🔓 - 蓍草起卦与塔罗解读：给卦辞、大象、彖传与朱熹《周易本义》等经典原文，再给基于原文的反思——先给依据，再给解读，不做预测。也支持易经与塔罗双视角。托管端点 `https://contivo-oracle.supersubject.ai/mcp`，无鉴权。
 - [CrateWire](https://cratewire.com) `https://cratewire.com/mcp`
   [![CrateWire MCP connector](https://glama.ai/mcp/connectors/com.cratewire/cratewire/badges/score.svg)](https://glama.ai/mcp/connectors/com.cratewire/cratewire)
   🔐 - Find the tracks DJs play in Instagram, TikTok and set links; follow DJs, scan link lists and read your Radar.
