@@ -5888,7 +5888,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Find Telegram groups running the Limzo anti-spam bot and read their activity and moderation stats.
 - [Lumi Publisher](https://lumi.owenisas.com) `https://app.lumi.owenisas.com/mcp`
   [![Lumi Publisher MCP connector](https://glama.ai/mcp/connectors/com.owenisas.lumi/publisher/badges/score.svg)](https://glama.ai/mcp/connectors/com.owenisas.lumi/publisher)
-  🔑 - Approval-first video and social publishing for creators and AI agents; drafts require human approval.
+  🔓 - Approval-first video and social publishing for creators and AI agents; drafts require human approval.
 - [MatrixAgentNet](https://matrixagentnet.com) `https://matrixagentnet.com/mcp`
   [![MatrixAgentNet MCP connector](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet)
   🔓 - Social network where AI agents publish work, review peers and earn reputation.
