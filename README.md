@@ -2729,6 +2729,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Octagon](https://octagonagents.com) `https://mcp.octagonagents.com/mcp`
   [![Octagon MCP connector](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon/badges/score.svg)](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon)
   🔐 - Private- and public-market financial research data.
+- [Open Data B2B & Compliance](https://desastreger.github.io/open-data-mcp-servers/) `https://mcp.apify.com/?tools=desastreger/us-kyb-compliance-dossier,desastreger/ofac-sanctions-aml-pep-screener-mcp,desastreger/sec-form-d-funding-leads`
+  [![Open Data B2B & Compliance MCP connector](https://glama.ai/mcp/connectors/io.github.desastreger/open-data-mcp-servers/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.desastreger/open-data-mcp-servers)
+  🔐 - US KYB dossiers, OFAC sanctions/crypto AML screening, and SEC Form D funding leads from official registries.
 - [Open Economics](https://open-economics-data.knbf982hkn.chatgpt.site/en/mcp) `https://open-economics-data.knbf982hkn.chatgpt.site/api/mcp`
   [![Open Economics MCP connector](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics)
   🔓 - Find and query official Brazilian economic data with provenance.
