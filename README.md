@@ -1642,6 +1642,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Specpack](https://prompt-generator-website.com/mcp-server) `https://prompt-generator-website.com/mcp`
   [![Specpack MCP connector](https://glama.ai/mcp/connectors/io.github.THE-KIPDEV/specpack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.THE-KIPDEV/specpack)
   🔓 - Turn a project description into a full build spec plus AGENTS.md and CLAUDE.md files.
+- [SpecPrism](https://spec-prism.app) `https://spec-prism.app/mcp`
+  [![SpecPrism MCP connector](https://glama.ai/mcp/connectors/io.github.orphik/specprism/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.orphik/specprism)
+  🔓 - Pre-code Socratic spec triage, EARS acceptance criteria across 9 LLM dialects, and post-code UAT test verification.
 - [Speedbot.dev](https://speedbot.dev) `https://speedbot.dev/mcp/core`
   [![Speedbot.dev MCP connector](https://glama.ai/mcp/connectors/io.github.ulasarslan6262-ui/speedbot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ulasarslan6262-ui/speedbot)
   🔓 - Preview free Hire plans for independent AI agent code review, research, and data checks.
