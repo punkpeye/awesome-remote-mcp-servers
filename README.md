@@ -213,6 +213,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ISHOB](https://ishob.com) `https://api.ishob.com/mcp`
   [![ISHOB MCP connector](https://glama.ai/mcp/connectors/com.ishob/archive/badges/score.svg)](https://glama.ai/mcp/connectors/com.ishob/archive)
   🔓 - 35 pay-per-call tools: web extraction, crypto token and wallet risk, SEC company data, weather risk; x402 USDC.
+- [Lordevo Agent Directory](https://lordevo.com/agents) `https://lordevo.com/mcp`
+  [![Lordevo Agent Directory MCP connector](https://glama.ai/mcp/connectors/com.lordevo/agent-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.lordevo/agent-directory)
+  🔓 - Search 1,522 self-checked x402 APIs and remote MCP servers, with verified prices and no sign-up.
 - [Makeroo](https://makeroo.app/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://makeroo.app/mcp`
   [![Makeroo MCP connector](https://glama.ai/mcp/connectors/app.makeroo/makeroo/badges/score.svg)](https://glama.ai/mcp/connectors/app.makeroo/makeroo)
   🔓 - Search live product launches and submit a product to a free, AI-verified launch directory for its maker.
@@ -1491,6 +1494,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Local AI Picks](https://localaipicks.com/docs/mcp) `https://localaipicks.com/mcp`
   [![Local AI Picks MCP connector](https://glama.ai/mcp/connectors/com.localaipicks/localaipicks/badges/score.svg)](https://glama.ai/mcp/connectors/com.localaipicks/localaipicks)
   🔓 - Find open-weight AI models that fit your hardware, with weight sizes, memory and sources.
+- [Lordevo Shop](https://shop.lordevo.com) `https://shop.lordevo.com/mcp`
+  [![Lordevo Shop MCP connector](https://glama.ai/mcp/connectors/com.lordevo/shop/badges/score.svg)](https://glama.ai/mcp/connectors/com.lordevo/shop)
+  🔓 - Pay-per-call SEO, security and web-fetch checks for agents, in USDC on Base via x402.
 - [MCP Checkup](https://mcpcheckup.com) `https://mcpcheckup.com/mcp`
   [![MCP Checkup MCP connector](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp)
   🔓 - Look up, check and monitor public MCP servers before connecting, with signed attestations.
