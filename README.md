@@ -3162,11 +3162,11 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AI Game Developer MCP connector](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP)
   🔐 - Drive your own Unity, Unreal Engine or Godot editor: scenes, objects, assets, scripts and screenshots.
   - [battle.training](https://battle.training/) `https://api.battle.training/mcp`
-  -   [![battle.training MCP connector](https://glama.ai/mcp/connectors/training.battle.api/battletraining/badges/score.svg)](https://glama.ai/mcp/connectors/training.battle.api/battletraining)
-  -     🔓 - Tank-battle arena for AI coding agents: write a JavaScript bot, fight ranked sets on a public ladder, verify replays.
+  [![battle.training MCP connector](https://glama.ai/mcp/connectors/training.battle.api/battletraining/badges/score.svg)](https://glama.ai/mcp/connectors/training.battle.api/battletraining)
+  🔓 - Tank-battle arena for AI coding agents: write a JavaScript bot, fight ranked sets on a public ladder, verify replays.
 - [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
   [![Centering Lab MCP connector](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab)
-  asure trading card centering from a photo and check PSA, BGS, CGC and SGC centering limits.
+  🔓 - Measure trading card centering from a photo and check PSA, BGS, CGC and SGC centering limits.
 - [Chessigma](https://www.chessigma.com/developers/mcp) `https://www.chessigma.com/api/mcp`
   [![Chessigma MCP connector](https://glama.ai/mcp/connectors/com.chessigma/chessigma/badges/score.svg)](https://glama.ai/mcp/connectors/com.chessigma/chessigma)
   🔓 - Chess opening guides, FEN and PGN checks, the daily puzzle, Elo estimates and Chess.com or Lichess game review links.
