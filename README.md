@@ -2441,7 +2441,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![DeepLedger MCP connector](https://glama.ai/mcp/connectors/ai.deepledger/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deepledger/mcp)
   🔐 - AI accountant for QuickBooks: record transactions, run reports, manage AR/AP and close the month.
 - [DeFi Yields, TVL & Protocol Revenue MCP](https://apify.com/nobler-blackcap/defi-yield-tvl-mcp) `https://mcp.apify.com/?tools=nobler-blackcap/defi-yield-tvl-mcp`
-  [![DeFi Yields, TVL & Protocol Revenue MCP connector](https://glama.ai/mcp/connectors/actor.apify.nobler-blackcap--defi-yield-tvl-mcp/de-fi-yields-tvl-and-protocol-revenue-mcp-de-fi-llama/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.nobler-blackcap--defi-yield-tvl-mcp/de-fi-yields-tvl-and-protocol-revenue-mcp-de-fi-llama)
+  [![DeFi Yields, TVL & Protocol Revenue MCP connector](https://glama.ai/mcp/connectors/io.github.elevenjo00-wq/defi-yield-tvl-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.elevenjo00-wq/defi-yield-tvl-mcp)
   🔐 - Risk-scored DeFiLlama yield pools, safe stablecoin APYs, protocol revenue, and 7-day TVL inflows.
 - [Dexra](https://dexra.dev) `https://api.dexra.dev/mcp`
   [![Dexra MCP connector](https://glama.ai/mcp/connectors/dev.dexra/dexra/badges/score.svg)](https://glama.ai/mcp/connectors/dev.dexra/dexra)
@@ -2763,7 +2763,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![pdata MCP connector](https://glama.ai/mcp/connectors/world.pdata/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/world.pdata/mcp)
   🔓 - Prices, 24h volume, movers and results for prediction markets on Polymarket, Kalshi and six more venues.
 - [Perp Funding Rate Arbitrage & Carry MCP](https://apify.com/nobler-blackcap/opportunity-radar) `https://mcp.apify.com/?tools=nobler-blackcap/opportunity-radar`
-  [![Perp Funding Rate Arbitrage & Carry MCP connector](https://glama.ai/mcp/connectors/actor.apify.nobler-blackcap--opportunity-radar/perp-funding-rate-arbitrage-and-carry-mcp-8-exchanges/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.nobler-blackcap--opportunity-radar/perp-funding-rate-arbitrage-and-carry-mcp-8-exchanges)
+  [![Perp Funding Rate Arbitrage & Carry MCP connector](https://glama.ai/mcp/connectors/io.github.elevenjo00-wq/perp-funding-arb-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.elevenjo00-wq/perp-funding-arb-mcp)
   🔐 - Live cross-exchange perpetual funding rate arbitrage, cash-and-carry, and net APR across 8 exchanges.
 - [Plaid](https://plaid.com) `https://api.dashboard.plaid.com/mcp/sse`
   🔑 - Query Plaid dashboard data for connected financial accounts.
@@ -2774,7 +2774,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Polish Company Financials (Compabase) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials)
   🔓 - Financial statements of Polish companies (KRS): revenue, profit, assets, industry rankings and sector benchmarks.
 - [Polymarket Odds, Movers & Yield-to-Resolution MCP](https://apify.com/nobler-blackcap/polymarket-intel-mcp) `https://mcp.apify.com/?tools=nobler-blackcap/polymarket-intel-mcp`
-  [![Polymarket Odds, Movers & Yield-to-Resolution MCP connector](https://glama.ai/mcp/connectors/actor.apify.nobler-blackcap--polymarket-intel-mcp/polymarket-odds-movers-and-yield-to-resolution-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.nobler-blackcap--polymarket-intel-mcp/polymarket-odds-movers-and-yield-to-resolution-mcp)
+  [![Polymarket Odds, Movers & Yield-to-Resolution MCP connector](https://glama.ai/mcp/connectors/io.github.elevenjo00-wq/polymarket-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.elevenjo00-wq/polymarket-intel-mcp)
   🔐 - Live Polymarket prediction market screener for volume, 24h probability swings, and yield-to-resolution APR.
 - [PredixLab](https://predixlab.com) `https://api.predixlab.com/mcp/`
   [![PredixLab MCP connector](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab)
@@ -2838,7 +2838,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Scrapling x402 Data Store MCP connector](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store)
   🔓 - Crypto prices, DeFi TVL and yields, Polymarket odds, token risk and web scraping; pay per call in USDC via x402.
 - [SEC EDGAR Filings, XBRL Financials & Insider Form 4 MCP](https://apify.com/nobler-blackcap/sec-edgar-filings-mcp) `https://mcp.apify.com/?tools=nobler-blackcap/sec-edgar-filings-mcp`
-  [![SEC EDGAR Filings, XBRL Financials & Insider Form 4 MCP connector](https://glama.ai/mcp/connectors/actor.apify.nobler-blackcap--sec-edgar-filings-mcp/sec-edgar-filings-xbrl-financials-and-insider-form-4-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.nobler-blackcap--sec-edgar-filings-mcp/sec-edgar-filings-xbrl-financials-and-insider-form-4-mcp)
+  [![SEC EDGAR Filings, XBRL Financials & Insider Form 4 MCP connector](https://glama.ai/mcp/connectors/io.github.elevenjo00-wq/sec-edgar-filings-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.elevenjo00-wq/sec-edgar-filings-mcp)
   🔐 - Official SEC EDGAR 10-K/10-Q/8-K filings, normalized XBRL financials, Form 4/144, and EFTS search.
 - [Sector Pulse](https://sector-pulse.app) `https://sector-pulse.app/api/mcp`
   [![Sector Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse)
@@ -3728,7 +3728,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![UK Legislation Changes MCP connector](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes)
   🔓 - Point-in-time amendment history for 506 UK legislation provisions across employment, equality, consumer and company law.
 - [US Federal Contracts & Regulations MCP](https://apify.com/nobler-blackcap/us-gov-contracts-regulations-mcp) `https://mcp.apify.com/?tools=nobler-blackcap/us-gov-contracts-regulations-mcp`
-  [![US Federal Contracts & Regulations MCP connector](https://glama.ai/mcp/connectors/actor.apify.nobler-blackcap--us-gov-contracts-regulations-mcp/us-federal-contracts-and-regulations-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.nobler-blackcap--us-gov-contracts-regulations-mcp/us-federal-contracts-and-regulations-mcp)
+  [![US Federal Contracts & Regulations MCP connector](https://glama.ai/mcp/connectors/io.github.elevenjo00-wq/us-gov-contracts-regulations-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.elevenjo00-wq/us-gov-contracts-regulations-mcp)
   🔐 - Search live USASpending.gov federal contract awards, Federal Register rules, and Executive Orders.
 - [Vespper](https://www.vespper.com/) `https://mcp.vespper.com/mcp`
   [![Vespper MCP connector](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp)
