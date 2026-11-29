@@ -4555,6 +4555,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RiverScript MCP v2](https://riverscript.com/docs/platform-details/mcp) `https://riverscript.com/api/mcp/v2`
   [![RiverScript MCP v2 MCP connector](https://glama.ai/mcp/connectors/com.riverscript/mcp-v2/badges/score.svg)](https://glama.ai/mcp/connectors/com.riverscript/mcp-v2)
   🔐 - Bring your RiverScript transcripts of meetings, calls and interviews to any AI agent: search, read and summarize.
+- [runime](https://runime.com/docs/connect-with-mcp) `https://runime.com/api/mcp`
+  [![runime MCP connector](https://glama.ai/mcp/connectors/com.runime/runime/badges/score.svg)](https://glama.ai/mcp/connectors/com.runime/runime)
+  🔐 - Make whole animated films from a script or an idea: screenplay, cast, sets, shots, voices, music and the MP4.
 - [SceneF](https://scenef.com/agents) `https://scenef.com/mcp`
   [![SceneF MCP connector](https://glama.ai/mcp/connectors/com.scenef/showtimes/badges/score.svg)](https://glama.ai/mcp/connectors/com.scenef/showtimes)
   🔓 - Movie showtimes across 33 California and Hawaii boards, re-verified against each theater's own calendar.
