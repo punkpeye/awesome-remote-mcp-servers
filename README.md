@@ -2283,7 +2283,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
 - [Normbeleg](https://normbeleg.ppftec.com/mcp-docs) `https://normbeleg.ppftec.com/mcp`
   [![Normbeleg MCP connector](https://glama.ai/mcp/connectors/com.ppftec/normbeleg/badges/score.svg)](https://glama.ai/mcp/connectors/com.ppftec/normbeleg)
-  🔐 - Validate and convert EU e-invoices (XRechnung, ZUGFeRD/Factur-X, RO e-Factura) and look up national e-invoicing rules.
+  🔓 - Validate and convert EU e-invoices (XRechnung, ZUGFeRD/Factur-X, RO e-Factura) and look up national e-invoicing rules.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
