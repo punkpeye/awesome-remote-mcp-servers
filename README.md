@@ -3113,6 +3113,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Loafy](https://loafy.ai/claude) `https://loafy.ai/mcp`
   [![Loafy MCP connector](https://glama.ai/mcp/connectors/ai.loafy/loafy/badges/score.svg)](https://glama.ai/mcp/connectors/ai.loafy/loafy)
   🔓 - Sourdough dough calculators, a bake planner, the open book The Sourdough Framework and a personal bake journal.
+- [MindyCart](https://mindycart.com/ai-assistants) `https://mcp.mindycart.com/mcp`
+  [![MindyCart MCP connector](https://glama.ai/mcp/connectors/com.mindycart.mcp/mindy-cart/badges/score.svg)](https://glama.ai/mcp/connectors/com.mindycart.mcp/mindy-cart)
+  🔐 - AI meal planner for Walmart: plans your week of dinners, then fills your Walmart grocery cart in about 3 to 5 minutes.
 - [Mon Batch Cooking](https://monbatchcooking.fr/assistant-ia) `https://api.monbatchcooking.fr/mcp`
   [![Mon Batch Cooking MCP connector](https://glama.ai/mcp/connectors/fr.monbatchcooking.api/mon-batch-cooking/badges/score.svg)](https://glama.ai/mcp/connectors/fr.monbatchcooking.api/mon-batch-cooking)
   🔓 - Search and read French batch cooking recipes, find dishes from pantry items and plan a cooking session.
