@@ -2389,6 +2389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Compound Interesting](https://compoundinterest.ing/mcp) `https://api.compoundinterest.ing/mcp`
   [![Compound Interesting MCP connector](https://glama.ai/mcp/connectors/ing.compoundinterest/market-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/ing.compoundinterest/market-intelligence)
   🔓 - Insider trades, Congress disclosures and 13F holdings for 4,600+ US stocks; data needs a free key.
+- [CondorEdge](https://condoredge.com) `https://condoredge.com/api/mcp`
+  [![CondorEdge MCP connector](https://glama.ai/mcp/connectors/com.condoredge/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.condoredge/mcp)
+  🔓 🔑 - Live macro, central bank OIS, options GEX/Vanna/Charm and Kalshi/Polymarket +EV edges; OAuth at /api/mcp/oauth.
 - [Conduit EDGAR](https://router.pipavia.com) `https://conduit-filings-fundamentals.nrupalakolkar.workers.dev/mcp`
   [![Conduit EDGAR MCP connector](https://glama.ai/mcp/connectors/org.aimlds/edgar/badges/score.svg)](https://glama.ai/mcp/connectors/org.aimlds/edgar)
   🔐 - SEC EDGAR filings and fundamentals for agents under governed, receipted access; analysis only, never financial advisory.
