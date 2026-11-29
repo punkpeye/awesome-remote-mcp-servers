@@ -3233,8 +3233,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tavern](https://gettavern.app/developers) `https://gettavern.app/mcp`
   [![Tavern MCP connector](https://glama.ai/mcp/connectors/io.github.jakehandy/tavern/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jakehandy/tavern)
   🔐 - Tabletop RPG campaigns: session journals, a wiki, maps, character sheets and a combat tracker for your TTRPG group.
-- [The Board Game DB](https://docs.thebgdb.org/guides/mcp/) `https://mcp.thebgdb.org/mcp`
-  [![The Board Game DB MCP connector](https://glama.ai/mcp/connectors/org.thebgdb/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/org.thebgdb/mcp)
+- [The Board Game Database](https://docs.theboardgamedb.com/guides/mcp/) `https://mcp.theboardgamedb.com/mcp`
+  [![The Board Game Database MCP connector](https://glama.ai/mcp/connectors/org.thebgdb/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/org.thebgdb/mcp)
   🔓 - Look up tens of thousands of board games: players, play time, designers, publishers, awards and rules in 7 languages.
 - [The Pit](https://pit.benys.dev) `https://pit.benys.dev/mcp`
   [![The Pit MCP connector](https://glama.ai/mcp/connectors/dev.benys/the-pit/badges/score.svg)](https://glama.ai/mcp/connectors/dev.benys/the-pit)
