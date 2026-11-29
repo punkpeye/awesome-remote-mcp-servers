@@ -1310,6 +1310,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![CodeRifts MCP connector](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance)
   🔓 - Only a granted change can proceed: preflight a contract change, verify a receipt, or read a past decision.
   🔓 - Search the Cloudflare developer documentation.
+- [Cnamio](https://cnamio.com/agents) `https://api.cnamio.com/mcp`
+  [![Cnamio MCP connector](https://glama.ai/mcp/connectors/com.cnamio/domains/badges/score.svg)](https://glama.ai/mcp/connectors/com.cnamio/domains)
+  🔓 - Detect a domain's DNS provider, create or list its records, confirm propagation; account tools need OAuth sign-in.
 - [Coderbuds](https://coderbuds.com/docs/mcp?ref=awesome-remote-mcp) `https://coderbuds.com/mcp/insights`
   [![Coderbuds MCP connector](https://glama.ai/mcp/connectors/com.coderbuds/insights/badges/score.svg)](https://glama.ai/mcp/connectors/com.coderbuds/insights)
   🔐 - Read your team's delivery metrics and standards, and check a change against them before a PR.
