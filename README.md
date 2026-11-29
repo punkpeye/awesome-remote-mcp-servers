@@ -4351,7 +4351,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
-- [Ace Data Cloud Grok](https://platform.acedata.cloud/documents/grok) `https://grok.mcp.acedata.cloud/mcp`
+- [Ace Data Cloud Grok](https://docs.acedata.cloud/en/mcp/grok) `https://grok.mcp.acedata.cloud/mcp`
   [![Ace Data Cloud Grok MCP connector](https://glama.ai/mcp/connectors/io.github.AceDataCloud/mcp-grok/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AceDataCloud/mcp-grok)
   🔐 - Chat with Grok, create media and track generation tasks.
 
