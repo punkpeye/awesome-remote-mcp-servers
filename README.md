@@ -6578,6 +6578,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Offpeak](https://offpeak.fyi) `https://offpeak.fyi/mcp`
   [![Offpeak MCP connector](https://glama.ai/mcp/connectors/io.github.vicentesurraco/offpeak/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.vicentesurraco/offpeak)
   🔓 - Search US jobs by driving commute, pay and seniority; optional OAuth sign-in saves jobs and searches.
+- [On Document](https://onmunseo.kr) `https://onmunseo.kr/mcp`
+  [![On Document MCP connector](https://glama.ai/mcp/connectors/io.github.on-munseo/on-document/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.on-munseo/on-document)
+  🔓 - Read, create and check Korean HWP/HWPX, PDF and Office files: government-style reports, PII masking, law citation checks.
 - [Pally](https://pally.com/mcp) `https://agent.pally.com/mcp`
   [![Pally MCP connector](https://glama.ai/mcp/connectors/com.pally/pally/badges/score.svg)](https://glama.ai/mcp/connectors/com.pally/pally)
   🔐 - AI personal assistant you text: manage inbox, calendar, tasks and follow-ups over iMessage, WhatsApp and Telegram.
