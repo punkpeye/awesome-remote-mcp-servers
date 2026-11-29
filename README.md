@@ -1808,6 +1808,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Coupossum](https://coupossum.com) `https://coupossum.com/mcp`
   [![Coupossum MCP connector](https://glama.ai/mcp/connectors/com.coupossum/coupossum/badges/score.svg)](https://glama.ai/mcp/connectors/com.coupossum/coupossum)
   🔓 - Find current coupon codes, deals and products on sale from thousands of online stores, with end dates and countries.
+- [Cybership](https://support.cybership.io/docs/shipos/api/mcp) `https://api.cybership.io/mcp`
+  [![Cybership MCP connector](https://glama.ai/mcp/connectors/io.cybership/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.cybership/mcp)
+  🔐 - Manage orders, inventory, products, shipments and shipping labels in a Cybership warehouse account.
 - [datawebot](https://www.datawebot.com) `https://mcp.datawebot.com/mcp`
   [![datawebot MCP connector](https://glama.ai/mcp/connectors/com.datawebot/datawebot/badges/score.svg)](https://glama.ai/mcp/connectors/com.datawebot/datawebot)
   🔐 - Product search across online shops worldwide, with every seller's price and a direct link to the product page.
