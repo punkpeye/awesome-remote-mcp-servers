@@ -1828,7 +1828,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - SEO score, limits check and AI generation of product cards for Wildberries, Ozon and Yandex Market.
 - [EuBinder](https://eubinder.ppftec.com/connect) `https://eubinder.ppftec.com/mcp`
   [![EuBinder MCP connector](https://glama.ai/mcp/connectors/com.ppftec/eubinder/badges/score.svg)](https://glama.ai/mcp/connectors/com.ppftec/eubinder)
-  🔐 - EU rules for online shops: product-safety, packaging and accessibility obligations, packaging registers and drafts.
+  🔓 - EU rules for online shops: product-safety, packaging and accessibility obligations, packaging registers and drafts.
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
