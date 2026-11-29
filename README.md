@@ -2707,9 +2707,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Monimaker](https://monimaker-tools.netlify.app) `https://monimaker-tools.netlify.app/api/agent/mcp`
   [![Monimaker MCP connector](https://glama.ai/mcp/connectors/app.netlify.monimaker-tools/monimaker/badges/score.svg)](https://glama.ai/mcp/connectors/app.netlify.monimaker-tools/monimaker)
   🔓 - Pay-per-call tools for AI agents: web page reader, package vulnerability check, company/VAT check, EU261, India customs, Mexico CFE, payroll and CFDI; from $0.0033 USDC via x402, no signup.
-- [Monimaker](https://monimaker-tools.netlify.app) `https://monimaker-tools.netlify.app/api/agent/mcp`
-  [![Monimaker MCP connector](https://glama.ai/mcp/connectors/app.netlify.monimaker-tools/monimaker/badges/score.svg)](https://glama.ai/mcp/connectors/app.netlify.monimaker-tools/monimaker)
-  🔓 - Pay-per-call tools for AI agents: web page reader, package vulnerability check, company/VAT check, EU261, India customs, Mexico CFE, payroll and CFDI; from $0.0033 USDC via x402, no signup.
 - [More AI](https://accounting.amore.cloud/en/fortnox-mcp/) `https://accounting.amore.cloud/mcp`
   [![More AI MCP connector](https://glama.ai/mcp/connectors/cloud.amore.accounting/fortnox/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.amore.accounting/fortnox)
   🔐 - Fortnox (Swedish accounting): read invoices, ledger, VAT and reports; changes only after the user approves.
