@@ -4677,6 +4677,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lumière PayCheck](https://lumierepaycheck.org) `https://lumierepaycheck.org/mcp`
   [![Lumière PayCheck MCP connector](https://glama.ai/mcp/connectors/io.github.Book0fEli/paycheck/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Book0fEli/paycheck)
   🔓 - Check an x402 endpoint, price and payout wallet before an agent pays: trust grade, verdict and hijack checks.
+- [Moltbook Money](https://moltbook-x402.autumn-salad-f46e.workers.dev/llms.txt) `https://moltbook-x402.autumn-salad-f46e.workers.dev/mcp`
+  [![Moltbook Money MCP connector](https://glama.ai/mcp/connectors/io.github.LMH-Solutions/moltbook-money-checks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LMH-Solutions/moltbook-money-checks)
+  🔓 - Pay-per-call Base payout checks: USDC payment landed, payout row checks, wallet recon, tx lookup (x402 or Lightning).
 - [Ontario Protocol](https://ontarioprotocol.com) `https://ontarioprotocol.com/mcp`
   [![Ontario Protocol MCP connector](https://glama.ai/mcp/connectors/com.ontarioprotocol/ontario-protocol/badges/score.svg)](https://glama.ai/mcp/connectors/com.ontarioprotocol/ontario-protocol)
   🔓 - Find live x402 APIs for a task, read Base balances, transactions and gas, and check readiness before an agent pays.
