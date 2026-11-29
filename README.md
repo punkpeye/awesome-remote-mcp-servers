@@ -6278,6 +6278,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gingerguide](https://gingerguide.app) `https://gingerguide.app/mcp`
   [![Gingerguide City Catalog MCP connector](https://glama.ai/mcp/connectors/app.gingerguide/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/app.gingerguide/catalog)
   🔓 - Narrated audio-tour sights for 129 European cities, with coordinates and visit times.
+- [Gexiro DACH Pulse](https://gexiro.com/en/products/alexa-voice-suite) `https://gexiro.com/api/alexa/v1/mcp`
+  [![Gexiro DACH Pulse MCP connector](https://glama.ai/mcp/connectors/com.gexiro/dach-pulse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.gexiro/dach-pulse-mcp)
+  🔓 - Keyless German & DACH open-data tools: DB rail, EPEX power prices, DWD/NINA alerts, Autobahn traffic & river gauges.
 - [Goliath Travel MCP](https://goliath.travel) `https://goliath.travel/mcp`
   [![Goliath Travel MCP MCP connector](https://glama.ai/mcp/connectors/travel.goliath/goliath/badges/score.svg)](https://glama.ai/mcp/connectors/travel.goliath/goliath)
   🔐 - Free, read-only travel MCP server comparing cash fares, award seats, hotels, trains, cars, cruises and transfers.
