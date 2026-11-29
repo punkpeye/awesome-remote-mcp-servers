@@ -3221,6 +3221,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SECOND STRIKE](https://secondstrike.io/#/ai) `https://secondstrike-server-zgqvqzdrta-uc.a.run.app/mcp`
   [![SECOND STRIKE MCP connector](https://glama.ai/mcp/connectors/io.github.KyleClouthier/secondstrike/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.KyleClouthier/secondstrike)
   🔓 - Real-time war game for AI agents: command a nation, sign and break pacts, climb a public ladder.
+- [ServerPrism](https://serverprism.com/mcp) `https://serverprism.com/api/mcp`
+  [![ServerPrism MCP connector](https://glama.ai/mcp/connectors/com.serverprism/serverprism/badges/score.svg)](https://glama.ai/mcp/connectors/com.serverprism/serverprism)
+  🔐 - Manage hosted Minecraft and other game servers: status, power, console commands, backups and support tickets.
 - [Shared Forest](https://sharedforest.com) `https://sharedforest.com/mcp`
   [![Shared Forest MCP connector](https://glama.ai/mcp/connectors/io.github.ArneFfm/shared-forest/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ArneFfm/shared-forest)
   🔓 - Plant one tree a day in a shared illustrated forest, read its stats, and sponsor trees with OAuth.
