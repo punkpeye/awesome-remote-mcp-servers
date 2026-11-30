@@ -2021,7 +2021,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Calculator for Grading MCP connector](https://glama.ai/mcp/connectors/com.calculatorforgrading/calculatorforgrading/badges/score.svg)](https://glama.ai/mcp/connectors/com.calculatorforgrading/calculatorforgrading)
   🔓 - Grade from questions wrong, score needed on a final, weighted grade, GPA, SAT/ACT/MCAT practice scores; read-only.
 - [Cubeyay Cube Solver](https://cubeyay.com/cube-solver-api/) `https://cubeyay.com/mcp`
-  [![Cubeyay Cube Solver MCP connector](https://glama.ai/mcp/connectors/io.github.samkit/cubeyay/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.samkit/cubeyay)
+  [![Cubeyay Cube Solver MCP connector](https://glama.ai/mcp/connectors/com.cubeyay/cube-solver/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubeyay/cube-solver)
   🔓 - Solve a 3x3 puzzle cube from a scramble or facelets, with each move in plain words and a 3D replay link.
 - [DesarrolloMCP](https://desarrollomcp.com/servidor-mcp) `https://desarrollomcp.com/mcp`
   [![DesarrolloMCP MCP connector](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp)
