@@ -2481,6 +2481,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fair Value Calculator](https://www.fairvalue-calculator.com/mcp) `https://www.fairvalue-calculator.com/mcp`
   [![Fair Value Calculator MCP connector](https://glama.ai/mcp/connectors/com.fairvalue-calculator/fair-value/badges/score.svg)](https://glama.ai/mcp/connectors/com.fairvalue-calculator/fair-value)
   🔐 - Fair value estimates, quality scores and screening for 35,000+ stocks worldwide, plus watchlist and price alerts.
+- [Family Office Registry](https://familyofficeregistry.com) `https://familyofficeregistry.com/api/mcp`
+  [![Family Office Registry MCP connector](https://glama.ai/mcp/connectors/com.familyofficeregistry/registry/badges/score.svg)](https://glama.ai/mcp/connectors/com.familyofficeregistry/registry)
+  🔓 - Sourced, dated records of family offices in Switzerland, Liechtenstein, Austria, Germany, Dubai and the US.
 - [Fast GST Refund](https://fastgstrefund.com/for-agents/) `https://fastgstrefund.com/mcp`
   [![Fast GST Refund MCP connector](https://glama.ai/mcp/connectors/com.fastgstrefund/fast-gst-refund/badges/score.svg)](https://glama.ai/mcp/connectors/com.fastgstrefund/fast-gst-refund)
   🔓 - Indian GST refund guidance, validation and Statement 3/Annexure B JSON; free checks, optional OAuth for downloads.
