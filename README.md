@@ -2265,7 +2265,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![apifirme MCP connector](https://glama.ai/mcp/connectors/dev.apifirme.api/apifirme/badges/score.svg)](https://glama.ai/mcp/connectors/dev.apifirme.api/apifirme)
   🔐 - Romanian company data from official registers: status, VAT, financial statements, new registrations, BNR rates.
 - [ArcanumFleet](https://arcanumfleet.com/x402) `https://arcanumfleet.com/mcp`
-  🔓 - 16-tool x402 v2 MCP server for Solana & Base wallet profiling, SPL rug-checks, whale signals, Jupiter quotes, multi-chain token prices, domain enrichment, web extraction, and code audits; $0.001–$0.01 USDC via x402.
+  [![ArcanumFleet MCP connector](https://glama.ai/mcp/connectors/com.arcanumfleet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.arcanumfleet/mcp)
+  🔓 - 20-tool x402 v2 MCP server for Solana, Base and XRPL intelligence; pay-per-call USDC on Base, Solana, Avalanche, Polygon and Arbitrum, or RLUSD/XRP on XRPL ($0.001–$0.01).
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
