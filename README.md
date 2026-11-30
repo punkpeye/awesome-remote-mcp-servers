@@ -5606,6 +5606,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AuthiChain](https://authichain.com/x402) `https://authichain.com/mcp`
   [![AuthiChain MCP connector](https://glama.ai/mcp/connectors/com.authichain/authichain/badges/score.svg)](https://glama.ai/mcp/connectors/com.authichain/authichain)
   🔓 - Free tools for signed-record verify and EU DPP readiness; paid seal verify is $0.05 USDC on Base via x402.
+- [Calmido](https://www.calmido.com/nl-en/developers) `https://www.calmido.com/api/mcp`
+  [![Calmido MCP connector](https://glama.ai/mcp/connectors/com.calmido/phone-number-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.calmido/phone-number-lookup)
+  🔓 - Look up a Dutch, Belgian or Luxembourgish number: community spam reports, a verdict and the registered business.
 - [CertScore.ai MCP Light](https://certscore.ai/mcp/light) `https://mcp.certscore.ai/mcp/light`
   [![CertScore.ai MCP Light MCP connector](https://glama.ai/mcp/connectors/ai.certscore/mcp-light/badges/score.svg)](https://glama.ai/mcp/connectors/ai.certscore/mcp-light)
   🔓 - Four tools scan public websites for cookie, tracker, consent, policy, and HTTPS/TLS risk signals.
