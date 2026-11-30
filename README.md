@@ -6127,6 +6127,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Canopy by Copp Oak](https://coppoak.com/canopy/) `https://mcp.coppoak.com/mcp/public`
   [![Canopy by Copp Oak MCP connector](https://glama.ai/mcp/connectors/com.coppoak/canopy/badges/score.svg)](https://glama.ai/mcp/connectors/com.coppoak/canopy)
   🔓 - Book local HVAC and plumbing services: check bookable shops, see live availability, and book, reschedule or cancel.
+- [Deacon](https://heydeacon.com/features/mcp-server) `https://heydeacon.com/mcp`
+  [![Deacon MCP connector](https://glama.ai/mcp/connectors/com.heydeacon/deacon/badges/score.svg)](https://glama.ai/mcp/connectors/com.heydeacon/deacon)
+  🔐 - Your coding agent reads what customers told Deacon's support chat, next to your site's JavaScript errors, and fixes it.
 - [DevReply](https://devreply.com) `https://api.devreply.com/mcp`
   [![DevReply MCP connector](https://glama.ai/mcp/connectors/com.devreply/devreply/badges/score.svg)](https://glama.ai/mcp/connectors/com.devreply/devreply)
   🔐 - Read, triage and answer the users of your mobile and web apps from their in-app support chat.
