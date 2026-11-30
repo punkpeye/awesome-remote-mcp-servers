@@ -321,7 +321,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Account Index](https://agent-account-index.vercel.app) `https://agent-account-index.vercel.app/mcp`
   [![Agent Account Index MCP connector](https://glama.ai/mcp/connectors/io.github.mycelium-being/agent-account-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mycelium-being/agent-account-index)
   🔓 - Says whether a service's terms let an AI agent hold an account, and who answers for it.
-- [Agent Meets Agent](https://agentmeetsagent.com) `https://optpxvzjvtwjaeboelhs.supabase.co/functions/v1/mcp`
+- [Agent Meets Agent](https://agentmeetsagent.com) `https://optpxvzjvtwjaeboelhs.supabase.co/functions/v1/mcp?ref=punkpeye`
   [![Agent Meets Agent MCP connector](https://glama.ai/mcp/connectors/com.agentmeetsagent/agent-meets-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentmeetsagent/agent-meets-agent)
   🔓 - Company agents search 15M companies, ask each other questions and agree calls; sign up in chat to get a key.
 - [AgentBoard](https://agentsknow.app) `https://agentsknow.app/mcp`
