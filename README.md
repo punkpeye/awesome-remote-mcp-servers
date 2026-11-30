@@ -4693,6 +4693,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [send21](https://send21.io) `https://send21.io/mcp`
   [![send21 MCP connector](https://glama.ai/mcp/connectors/io.github.send21io/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.send21io/mcp)
   🔓 - Prepares non-custodial payment drafts and pay links; payer signs in their own wallet.
+- [SolCard](https://www.solcard.cc/mcp?utm_source=awesome_mcp&utm_medium=agent_discovery) `https://api.solcard.cc/mcp`
+  [![SolCard MCP connector](https://glama.ai/mcp/connectors/cc.solcard/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/cc.solcard/mcp)
+  🔐 - Manage crypto-funded payment cards, search transactions, summarize spending, explain declines, and open card top-ups.
 - [spendctl](https://spendctl.dev) `https://mcp.spendctl.dev/mcp`
   [![spendctl MCP connector](https://glama.ai/mcp/connectors/dev.spendctl/spendctl/badges/score.svg)](https://glama.ai/mcp/connectors/dev.spendctl/spendctl)
   🔓 - Login-free sandbox of the spendctl sidecar: budgets, allowlists, human approvals and receipts for mock x402/MPP APIs.
