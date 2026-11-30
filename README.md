@@ -2383,6 +2383,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Company Check](https://api.foretak.dev) `https://api.foretak.dev/mcp`
   [![Company Check MCP connector](https://glama.ai/mcp/connectors/io.github.foretak/registry-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.foretak/registry-mcp)
   🔓 - Look up companies and filings in the UK, Norwegian and Swedish registers, plus UK charges and insolvencies.
+- [CompanyStack](https://companystack.co.uk/developers/mcp) `https://api.companystack.co.uk/mcp`
+  [![CompanyStack MCP connector](https://glama.ai/mcp/connectors/uk.co.companystack/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.companystack/mcp)
+  🔐 🔑 - UK company data from Companies House: search, officers, owners, filed accounts, KYB checks and alerts.
 - [CompliAPI](https://compliapi.com) `https://api.compliapi.com/mcp`
   [![CompliAPI MCP connector](https://glama.ai/mcp/connectors/com.compliapi/screening/badges/score.svg)](https://glama.ai/mcp/connectors/com.compliapi/screening)
   🔓 - Screen crypto addresses, emails, websites, IDs and countries against OFAC, EU, UK and other sanctions lists.
