@@ -1193,7 +1193,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vericto](https://vericto.com/docs/mcp) `https://mcp.vericto.com/mcp`
   [![Vericto MCP connector](https://glama.ai/mcp/connectors/com.vericto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vericto/mcp)
   🔑 - Database guardrails for AI agents: check SQL against your Vericto rules before it runs, with a suggested fix.
-- [Ten Gates](https://github.com/Speakmen/continuity-manifesto) `https://101.133.237.151.sslip.io/mcp`
 
 ### 📊 <a name="data-visualization"></a>Data Visualization
 
@@ -5141,6 +5140,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Council](https://cyberwarex.com/assets/council-quickstart.html) `https://council.cyberwarex.com/mcp`
   [![Agent Council MCP connector](https://glama.ai/mcp/connectors/com.cyberwarex.council/agent-council/badges/score.svg)](https://glama.ai/mcp/connectors/com.cyberwarex.council/agent-council)
   🔓 - One question goes to 3-4 models; a chair returns one verdict with a confidence score and the dissent that held.
+- [Ten Gates](https://github.com/Speakmen/continuity-manifesto) `https://101.133.237.151.sslip.io/mcp`
+
 
 ### 🔎 <a name="search--data-extraction"></a>Search & Data Extraction
 
