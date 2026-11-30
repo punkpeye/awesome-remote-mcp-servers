@@ -2362,9 +2362,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Candor Finance](https://candor.money) `https://api.candor.money/mcp`
   [![Candor Finance MCP connector](https://glama.ai/mcp/connectors/money.candor/candor-finance/badges/score.svg)](https://glama.ai/mcp/connectors/money.candor/candor-finance)
   🔐 - Personal-finance workspace: connected accounts, spending, budgets, goals and investments.
-- [CarryDesk](https://carrydesk.45.15.176.8.nip.io) `https://carrydesk.45.15.176.8.nip.io/mcp`
-  [![CarryDesk MCP connector](https://glama.ai/mcp/connectors/io.github.tordagaz-ops/carrydesk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tordagaz-ops/carrydesk)
-  🔑 - Perp funding rates (Binance/Bybit/OKX, real intervals), cross-exchange spreads, basis, slippage and token risk.
 - [Cashboard Signals](https://cashboard.live/docs/signals-api) `https://cashboard.live/mcp`
   [![Cashboard Signals MCP connector](https://glama.ai/mcp/connectors/live.cashboard/signals/badges/score.svg)](https://glama.ai/mcp/connectors/live.cashboard/signals)
   🔓 - Hyperliquid perps scans, OI movers, funding extremes, Solana swaps; pay per call in USDC via x402, free daily samples.
@@ -2517,6 +2514,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fruit Stand](https://fruitstand.dev) `https://api.fruitstand.dev/mcp`
   [![Fruit Stand MCP connector](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns)
   🔓 - Historical return data for funds and tickers.
+- [FundingScope](https://fundingscope.45.15.176.8.nip.io) `https://fundingscope.45.15.176.8.nip.io/mcp`
+  [![FundingScope MCP connector](https://glama.ai/mcp/connectors/io.github.tordagaz-ops/fundingscope/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tordagaz-ops/fundingscope)
+  🔑 - Perp funding rates (Binance/Bybit/OKX, real intervals), cross-exchange spreads, basis, slippage and token risk.
 - [FXMacroData](https://fxmacrodata.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-remote-mcp-servers&utm_content=readme) `https://mcp.fxmacrodata.com`
   [![FXMacroData MCP connector](https://glama.ai/mcp/connectors/io.github.fxmacrodata/fxmacrodata/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fxmacrodata/fxmacrodata)
   🔓 - Official macro releases and calendars: public USD data, with an optional API key for broader coverage.
