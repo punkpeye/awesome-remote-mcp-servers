@@ -782,6 +782,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pethost](https://pethost.dev) `https://mcp.pethost.dev/mcp`
   [![Pethost MCP connector](https://glama.ai/mcp/connectors/dev.pethost/pethost/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pethost/pethost)
   🔐 - Deploy Docker Compose projects, read their logs and HTTP traffic, and run commands in their containers.
+- [Ployz](https://ployz.dev/docs/account/connect-an-agent) `https://ployz.dev/mcp`
+  [![Ployz MCP connector](https://glama.ai/mcp/connectors/dev.ployz/ployz/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ployz/ployz)
+  🔐 - Create projects, deploy apps and databases, add domains and open pull-request previews on servers you rent.
 - [Popdot AI](https://popdot.ai) `https://popdot.ai/api/mcp`
   [![Popdot AI MCP connector](https://glama.ai/mcp/connectors/ai.popdot/popdot-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.popdot/popdot-mcp)
   🔓 - Give an agent a public URL: free 24-hour trial subdomains, then rentals paid in USDC via x402.
