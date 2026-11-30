@@ -781,7 +781,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Deploy apps, databases and local AI models to your own machines, read logs, set variables and share apps.
 - [NodeRings](https://noderings.com) `https://mcp.noderings.com/mcp`
   [![NodeRings MCP connector](https://glama.ai/mcp/connectors/com.noderings/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.noderings/mcp)
-  🔐 - Search and compare hosting plans, manage virtual machines, deploy one-click apps and manage GeoDNS records.
+  🔐 - Search and compare hosting plans, manage virtual machines and snapshots, and manage DNS zones and records.
 
 
 
