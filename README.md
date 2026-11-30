@@ -1325,6 +1325,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ComputeFirst](https://computefirst.net) `https://computefirst.net/mcp`
   [![ComputeFirst MCP connector](https://glama.ai/mcp/connectors/io.github.321zz321/computefirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.321zz321/computefirst)
   🔓 - Versioned deterministic tools for math, CSV and JSON, dates, text, hashing, identifiers and units; no key.
+- [Construct Computer Free Tools](https://construct.computer/tools/) `https://construct.computer/tools/mcp`
+  [![Construct Computer Free Tools MCP connector](https://glama.ai/mcp/connectors/computer.construct/tools/badges/score.svg)](https://glama.ai/mcp/connectors/computer.construct/tools)
+  🔓 - Check domain authority, make browser mockups, preview links, and make Gmail filters and MCP client configs.
 - [ContextStream](https://contextstream.io) `https://mcp.contextstream.io/mcp`
   [![ContextStream MCP connector](https://glama.ai/mcp/connectors/io.contextstream/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.contextstream/mcp)
   🔐 - Shared project context for Cursor, Claude Code, Codex, and Grok. Intelligence isn’t the bottleneck. Context is.
