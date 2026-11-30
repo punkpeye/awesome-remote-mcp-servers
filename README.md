@@ -3877,6 +3877,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
 
+- [Growth Radar](https://growthradar.app) `https://growthradar.app/api/mcp`
+  [![Growth Radar MCP connector](https://glama.ai/mcp/connectors/app.growthradar/growth-radar/badges/score.svg)](https://glama.ai/mcp/connectors/app.growthradar/growth-radar)
+  🔐 - SEO, AI visibility and analytics for your sites: a ranked fix list and a check on whether each change worked.
+
 - [hrva.cc](https://app.hrva.cc) `https://hrva.cc/mcp`
   [![hrva.cc MCP connector](https://glama.ai/mcp/connectors/cc.hrva/url-shortener/badges/score.svg)](https://glama.ai/mcp/connectors/cc.hrva/url-shortener)
   🔐 - Create and list short links and read their click statistics, with safety checks on every link.
