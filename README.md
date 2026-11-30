@@ -1008,6 +1008,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WolfSMS](https://usewolfsms.com) `https://usewolfsms.com/mcp`
   [![WolfSMS MCP connector](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms/badges/score.svg)](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms)
   🔐 - Read the SMS your Android phone receives, like delivery codes and alerts, filtered by sender or time; read-only.
+- [Z-API Omni](https://omni.z-api.io) `https://mcp.omni.z-api.io/mcp`
+  [![Z-API Omni MCP connector](https://glama.ai/mcp/connectors/io.z-api.omni.mcp/z-api-omni/badges/score.svg)](https://glama.ai/mcp/connectors/io.z-api.omni.mcp/z-api-omni)
+  🔐 - WhatsApp, Instagram, Messenger, Telegram API server: account, channel, webhook, template, flow tools; no sending.
 
 ### 📝 <a name="content-management"></a>Content Management
 
