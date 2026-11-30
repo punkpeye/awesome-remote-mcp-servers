@@ -2876,6 +2876,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SODAX](https://docs.sodax.com/builders-mcp) `https://builders.sodax.com/mcp`
   [![SODAX MCP connector](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp)
   🔓 - Live cross-network DeFi data: chains, tokens, swap quotes, money market rates, intent lookups and SDK docs.
+- [Spaces by Peakflo](https://spaces.peakflo.ai) `https://api.peakflo.ai/mcp`
+  [![Spaces by Peakflo MCP connector](https://glama.ai/mcp/connectors/ai.peakflo/spaces/badges/score.svg)](https://glama.ai/mcp/connectors/ai.peakflo/spaces)
+  🔐 - Hand off repetitive finance and ops work to cloud agents or people; query workflows, tables and reports.
 - [SpainCompanyAPI](https://spaincompanyapi.com/docs#mcp) `https://apiempresas.es/api/mcp`
   [![SpainCompanyAPI MCP connector](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas)
   🔓 - Spanish company lookup by tax ID: status, legal form, LEI, revoked tax IDs; KYB and sanctions with an API key.
