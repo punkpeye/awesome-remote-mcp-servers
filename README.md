@@ -1139,6 +1139,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Manage bookings, customers, memberships, loyalty, invoices, and WhatsApp messaging; API key or OAuth for calls.
 - [HubSpot](https://hubspot.com) `https://mcp.hubspot.com/anthropic`
   🔐 - Query and update HubSpot CRM contacts, companies, and deals.
+- [Notebird](https://www.notebird.app/developers) `https://mcp.notebird.app/mcp`
+  [![Notebird MCP connector](https://glama.ai/mcp/connectors/app.notebird/notebird/badges/score.svg)](https://glama.ai/mcp/connectors/app.notebird/notebird)
+  🔐 - Pastoral care for churches: find people, log care notes, and manage follow-up tasks.
 - [Oria CRM](https://realoria.com/crm/mcp) `https://realoria.com/api/mcp`
   [![Oria CRM MCP connector](https://glama.ai/mcp/connectors/com.realoria/crm/badges/score.svg)](https://glama.ai/mcp/connectors/com.realoria/crm)
   🔐 - Read pipeline, contacts, properties, viewings and auctions for a Romanian real-estate agency's CRM.
