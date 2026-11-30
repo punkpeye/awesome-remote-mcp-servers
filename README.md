@@ -5732,6 +5732,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Phishunt](https://phishunt.io) `https://mcp.phishunt.io/`
   [![Phishunt MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/phishunt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/phishunt)
   🔓 - Public phishing-domain feed: check a domain, search detections by brand, and pivot on campaigns and certs.
+- [pkgxray](https://pkgxray.ca/) `https://mcp.pkgxray.ca/mcp`
+  [![pkgxray MCP connector](https://glama.ai/mcp/connectors/io.github.adamsjack711-ux/pkgxray/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adamsjack711-ux/pkgxray)
+  🔓 - Checks supplied source snippets and npm metadata/advisories for supply-chain risks with cited findings.
 - [Preflight](https://preflight.allthepossibles.com) `https://preflight.allthepossibles.com/mcp`
   [![Preflight MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/preflight/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/preflight)
   🔓 - Scans an MCP server for security gaps before your agent connects.
