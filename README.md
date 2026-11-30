@@ -1300,7 +1300,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Carrick MCP connector](https://glama.ai/mcp/connectors/io.github.carrick-tools/carrick/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.carrick-tools/carrick)
   🔐 - Indexes TypeScript codebases across services and repositories so agents search functions by intent rather than name.
 - [Casama](https://docs.casama.ai/guide/mcp) `https://api.casama.ai/mcp/docs`
-  [![Casama MCP connector](https://glama.ai/mcp/connectors/io.github.stackwares/casama/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.stackwares/casama)
+  [![Casama MCP connector](https://glama.ai/mcp/connectors/ai.casama/casama/badges/score.svg)](https://glama.ai/mcp/connectors/ai.casama/casama)
   🔓 - Search Casama's docs and HTTP API reference.
 - [Ceraph React Native MCP](https://ceraph.dev) `https://mcp.ceraph.dev/mcp`
   [![Ceraph React Native MCP connector](https://glama.ai/mcp/connectors/dev.ceraph.mcp/ceraph-react-native-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ceraph.mcp/ceraph-react-native-mcp)
