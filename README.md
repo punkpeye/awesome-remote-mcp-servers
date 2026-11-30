@@ -5484,6 +5484,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SnoopScan](https://snoopscan.com) `https://api.snoopscan.com/mcp-oauth`
   [![SnoopScan MCP connector](https://glama.ai/mcp/connectors/com.snoopscan/snoopscan/badges/score.svg)](https://glama.ai/mcp/connectors/com.snoopscan/snoopscan)
   🔐 - Scrape, crawl, map and search the web as clean markdown, with schema-validated extraction.
+- [Socketlist](https://socketlist.com/mcp-server/) `https://socketlist.com/mcp`
+  [![Socketlist MCP connector](https://glama.ai/mcp/connectors/com.socketlist/socketlist/badges/score.svg)](https://glama.ai/mcp/connectors/com.socketlist/socketlist)
+  🔓 - Search 5,400+ scored MCP servers and get setup snippets and allowlist entries.
 - [Sourcey](https://sourcey.com) `https://mcp.sourcey.com/mcp`
   [![Sourcey MCP connector](https://glama.ai/mcp/connectors/com.sourcey/sourcey/badges/score.svg)](https://glama.ai/mcp/connectors/com.sourcey/sourcey)
   🔓 - Search and compare startup credits and offers, inspect their evidence, and read Agent Readiness grades.
