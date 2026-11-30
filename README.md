@@ -1829,6 +1829,21 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
+- [Forthcast Inventory](https://forthcast.io) `https://app.forthcast.io/mcp`
+  [![Forthcast Inventory MCP connector](https://glama.ai/mcp/connectors/io.forthcast/inventory/badges/score.svg)](https://glama.ai/mcp/connectors/io.forthcast/inventory)
+  🔓 - Shopify inventory forecasting and five no-login calculators for reorder point, safety stock, and dead stock.
+- [ForthClear](https://forthclear.io) `https://app.forthclear.io/mcp`
+  [![ForthClear MCP connector](https://glama.ai/mcp/connectors/io.forthclear/liquidation/badges/score.svg)](https://glama.ai/mcp/connectors/io.forthclear/liquidation)
+  🔓 - Direct B2B overstock and liquidation marketplace to browse wholesale lots, check unit economics, and submit quotes.
+- [Forthmatch 3PL Directory](https://forthmatch.io) `https://forthmatch.io/mcp`
+  [![Forthmatch 3PL Directory MCP connector](https://glama.ai/mcp/connectors/io.forthmatch/3pl-directory/badges/score.svg)](https://glama.ai/mcp/connectors/io.forthmatch/3pl-directory)
+  🔓 - Zero-login 3PL fulfillment directory across the US, UK, EU, Canada, and Australia with matched quote requests.
+- [ForthRoute](https://forthroute.io) `https://app.forthroute.io/mcp`
+  [![ForthRoute MCP connector](https://glama.ai/mcp/connectors/io.forthroute/returns/badges/score.svg)](https://glama.ai/mcp/connectors/io.forthroute/returns)
+  🔓 - Shopify returns and exchanges portal with return ROI calculators and authenticated approve/decline return tools.
+- [ForthSource Supplier Intel](https://forthsource.io) `https://app.forthsource.io/mcp`
+  [![ForthSource Supplier Intel MCP connector](https://glama.ai/mcp/connectors/io.forthsource.app/supplier-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.forthsource.app/supplier-intel)
+  🔓 - Read-only supplier intelligence with live OFAC sanctions screening, landed-cost math, quote comparisons, and RFQs.
 - [gaisho](https://gaisho.co) `https://mcp.gaisho.co/mcp`
   [![gaisho MCP connector](https://glama.ai/mcp/connectors/co.gaisho/gaisho/badges/score.svg)](https://glama.ai/mcp/connectors/co.gaisho/gaisho)
   🔐 - Shopping data for AI agents: product search, price ranges, price checks and seller vetting across US online stores.
@@ -1967,6 +1982,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tiana & Co. Seller Compliance](https://www.tiana-co.com/for-ai) `https://www.tiana-co.com/api/mcp`
   [![Tiana & Co. Seller Compliance MCP connector](https://glama.ai/mcp/connectors/io.github.1294962213sh/tiana-co-free-checks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.1294962213sh/tiana-co-free-checks)
   🔓 - Which certificate (CPC, GCC, FCC, FDA), what marketplaces ask, supplier blacklists, customs holds.
+- [TouchDrop B2B Postcards](https://touchdrop-studio-v3-wjm6o5deya-uc.a.run.app/preview) `https://touchdrop-studio-v3-wjm6o5deya-uc.a.run.app/mcp/b2b`
+  [![TouchDrop B2B Postcards MCP connector](https://glama.ai/mcp/connectors/app.run.a.touchdrop-studio-v3-wjm6o5deya-uc/touchdrop-b2b-postcards/badges/score.svg)](https://glama.ai/mcp/connectors/app.run.a.touchdrop-studio-v3-wjm6o5deya-uc/touchdrop-b2b-postcards)
+  🔓 - Generate 300 DPI Shopify storefront postcard previews, model AU/UK/US/NL win-back ROI, and draft mail briefs.
+- [TouchDrop Postcards](https://touchdrop-studio-v3-wjm6o5deya-uc.a.run.app/send) `https://touchdrop-studio-v3-wjm6o5deya-uc.a.run.app/mcp/b2c`
+  [![TouchDrop Postcards MCP connector](https://glama.ai/mcp/connectors/app.run.a.touchdrop-studio-v3-wjm6o5deya-uc/touchdrop-consumer-postcards/badges/score.svg)](https://glama.ai/mcp/connectors/app.run.a.touchdrop-studio-v3-wjm6o5deya-uc/touchdrop-consumer-postcards)
+  🔓 - Design custom 300 DPI personal postcards for birthdays, holidays, and travel with browser checkout links.
 - [Undercart](https://undercart.co/docs/mcp) `https://undercart.co/api/mcp`
   [![Undercart MCP connector](https://glama.ai/mcp/connectors/co.undercart/undercart/badges/score.svg)](https://glama.ai/mcp/connectors/co.undercart/undercart)
   🔐 - Research Shopify brands: revenue estimates, installed apps, live ads and captured marketing emails.
