@@ -5957,6 +5957,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SnapWidget](https://snapwidget.com/ai-agents) `https://snapwidget.com/mcp`
   [![SnapWidget MCP connector](https://glama.ai/mcp/connectors/com.snapwidget/snapwidget/badges/score.svg)](https://glama.ai/mcp/connectors/com.snapwidget/snapwidget)
   🔐 - Ask your AI agent to add your Instagram feed or your Google reviews to your website.
+- [SocialAPI](https://socialapi.sh) `https://api.socialapi.sh/mcp`
+  [![SocialAPI MCP connector](https://glama.ai/mcp/connectors/sh.socialapi/socialapi/badges/score.svg)](https://glama.ai/mcp/connectors/sh.socialapi/socialapi)
+  🔐 🔑 - Public profiles, posts, comments and trends from TikTok, Instagram, YouTube, X, Reddit and more, in one schema.
 - [SocialAPIs](https://socialapis.io) `https://mcp.socialapis.io/mcp`
   [![SocialAPIs MCP connector](https://glama.ai/mcp/connectors/io.github.SocialAPIsHub/social-media-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SocialAPIsHub/social-media-api)
   🔓 - Read public Facebook and Instagram pages, posts, groups, ads, Marketplace and reels; tool calls need a free API key.
