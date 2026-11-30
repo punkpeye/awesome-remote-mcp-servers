@@ -1193,6 +1193,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vericto](https://vericto.com/docs/mcp) `https://mcp.vericto.com/mcp`
   [![Vericto MCP connector](https://glama.ai/mcp/connectors/com.vericto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vericto/mcp)
   🔑 - Database guardrails for AI agents: check SQL against your Vericto rules before it runs, with a suggested fix.
+- [Ten Gates](https://github.com/Speakmen/continuity-manifesto) `https://101.133.237.151.sslip.io/mcp`
 
 ### 📊 <a name="data-visualization"></a>Data Visualization
 
