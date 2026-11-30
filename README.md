@@ -3338,6 +3338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [IsItHiring](https://isithiring.com/mcp-server) `https://isithiring.com/mcp`
+  [![IsItHiring MCP connector](https://glama.ai/mcp/connectors/com.isithiring/isithiring/badges/score.svg)](https://glama.ai/mcp/connectors/com.isithiring/isithiring)
+  🔓 - Check whether a company is really hiring and whether a job posting is stale, using employers' own careers pages.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
