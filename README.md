@@ -6142,7 +6142,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HelpCenter.io](https://helpcenter.io/integrations/mcp) `https://mcp.helpcenter.io`
   [![HelpCenter.io MCP connector](https://glama.ai/mcp/connectors/io.helpcenter/authoring/badges/score.svg)](https://glama.ai/mcp/connectors/io.helpcenter/authoring)
   🔐 - Write, organize, measure and restyle a HelpCenter.io help center: articles, categories, analytics and design.
-- [Humboard](https://humboard.com/docs/mcp/) `https://api.humboard.app/api/v1/mcp`
+- [Humboard](https://humboard.com/docs/mcp/) `https://api.humboard.com/api/v1/mcp`
   [![Humboard MCP connector](https://glama.ai/mcp/connectors/com.humboard/humboard/badges/score.svg)](https://glama.ai/mcp/connectors/com.humboard/humboard)
   🔑 - Work a feedback board and its support tickets: ideas, votes, statuses, duplicates, ticket replies and changelog.
 - [Intercom](https://intercom.com) `https://mcp.intercom.com/mcp`
