@@ -4765,6 +4765,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kaiku](https://kaiku.tech/en/docs/mcp) `https://mcp.kaiku.tech/mcp`
   [![Kaiku MCP connector](https://glama.ai/mcp/connectors/tech.kaiku.mcp/kaiku/badges/score.svg)](https://glama.ai/mcp/connectors/tech.kaiku.mcp/kaiku)
   🔓 - Issue tracker with a wiki for people and AI agents: search, file and update issues, comment, read and write pages.
+- [Kanbanq](https://www.kanbanq.app/docs/ai-connections) `https://mcp.kanbanq.app/mcp`
+  [![Kanbanq MCP connector](https://glama.ai/mcp/connectors/app.kanbanq/kanbanq/badges/score.svg)](https://glama.ai/mcp/connectors/app.kanbanq/kanbanq)
+  🔐 - Plan, move and discuss cards on Kanbanq boards for game teams, run cycles and coordinate with your team.
 - [Laraue Boards](https://boards.laraue.com) `https://boards.laraue.com/boards-mcp/mcp`
   [![Laraue Boards MCP connector](https://glama.ai/mcp/connectors/com.laraue/boards/badges/score.svg)](https://glama.ai/mcp/connectors/com.laraue/boards)
   🔑 - List, view, create, edit, and move issues in your Laraue Boards organization.
