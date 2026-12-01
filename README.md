@@ -1624,6 +1624,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [sinatra.dev](https://www.sinatra.dev) `https://api.sinatra.dev/v1/mcp`
   [![sinatra.dev MCP connector](https://glama.ai/mcp/connectors/dev.sinatra/sinatra/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sinatra/sinatra)
   🔐 - Hosted coding agent: start, follow, reply to and stop tasks that open GitHub pull requests.
+- [Siteplumb](https://siteplumb.danit.dev) `https://siteplumb.danit.dev/mcp`
+  [![Siteplumb MCP connector](https://glama.ai/mcp/connectors/dev.danit/siteplumb/badges/score.svg)](https://glama.ai/mcp/connectors/dev.danit/siteplumb)
+  🔓 - Audit a site's security headers, SEO, accessibility and links. Free quick check; full audit $0.05 USDC via x402.
 - [SkillAgent](https://skillagent.dev) `https://skillagent.dev/mcp`
   [![SkillAgent MCP connector](https://glama.ai/mcp/connectors/dev.skillagent/skills/badges/score.svg)](https://glama.ai/mcp/connectors/dev.skillagent/skills)
   🔓 - Search, rank and get install steps for AI agent skills, rules files and MCP servers indexed from GitHub.
