@@ -1390,6 +1390,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fixlight](https://fixlight.fernwaylabs.com/) `https://fixlight.fernwaylabs.com/mcp`
   [![Fixlight MCP connector](https://glama.ai/mcp/connectors/io.github.fernwaylabs/fixlight/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fernwaylabs/fixlight)
   🔓 - Checks a public web page for accessibility problems and explains each one in plain English.
+- [FMF Record](https://fmf-record.fmf-x402.workers.dev/go/awesome-remote-mcp) `https://fmf-record.fmf-x402.workers.dev/mcp`
+  [![FMF Record MCP connector](https://glama.ai/mcp/connectors/io.github.GeminiGeorge22/fmf-record/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.GeminiGeorge22/fmf-record)
+  🔓 - Seller and endpoint record from FMF Tools daily live tests.
 - [FMF Tools AI](https://mpp-ai.fmf-x402.workers.dev/go/awesome-remote-mcp) `https://mpp-ai.fmf-x402.workers.dev/mcp`
   [![FMF Tools AI MCP connector](https://glama.ai/mcp/connectors/io.github.GeminiGeorge22/fmf-ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.GeminiGeorge22/fmf-ai)
   🔓 - Pay-per-call embeddings, sentiment, classify, summarize, PII, chat, translate and rerank.
