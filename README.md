@@ -2446,6 +2446,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DigiData](https://www.digi-data.nl/en/mcp) `https://mcp.digi-data.nl/mcp`
   [![DigiData MCP connector](https://glama.ai/mcp/connectors/nl.digi-data.mcp/digi-data/badges/score.svg)](https://glama.ai/mcp/connectors/nl.digi-data.mcp/digi-data)
   🔐 - Read-only business data from Exact Online, Twinfield, AFAS and 30+ sources: list, query and aggregate tables.
+- [DilutionScan](https://dilutionscan.com/ai-agents) `https://mcp.dilutionscan.com/mcp`
+  [![DilutionScan MCP connector](https://glama.ai/mcp/connectors/com.dilutionscan/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dilutionscan/mcp)
+  🔐 - Small-cap dilution from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, each cited.
 - [Diogenes Web3 Security](https://diogenesgateway.com/#web3-security) `https://diogenesgateway.com/mcp/web3-security`
   [![Diogenes Web3 Security MCP connector](https://glama.ai/mcp/connectors/io.github.stand-out-of-my-sun/diogenes-web3-security-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.stand-out-of-my-sun/diogenes-web3-security-mcp)
   🔓 - EIP-712 and Permit2 phishing decoders, Solana priority fee oracle, and token honeypot auditor.
