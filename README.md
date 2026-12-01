@@ -495,6 +495,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Figma](https://figma.com) `https://mcp.figma.com/mcp`
   [![Figma MCP connector](https://glama.ai/mcp/connectors/com.figma.mcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.figma.mcp/mcp)
   🔐 - Read Figma files and turn frames and components into code.
+- [Flett](https://flett.app/docs/mcp) `https://flett.app/api/mcp`
+  [![Flett MCP connector](https://glama.ai/mcp/connectors/app.flett/whiteboard/badges/score.svg)](https://glama.ai/mcp/connectors/app.flett/whiteboard)
+  🔐 - Draw editable diagrams, slides and documents on shared whiteboards that people join from one link.
 - [Framevine](https://framevine.com/integrations) `https://mcp.framevine.com/mcp`
   [![Framevine MCP connector](https://glama.ai/mcp/connectors/com.framevine/framevine/badges/score.svg)](https://glama.ai/mcp/connectors/com.framevine/framevine)
   🔐 - Generate, extend and edit AI videos and images, then assemble them on a timeline.
