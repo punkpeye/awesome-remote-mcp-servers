@@ -5805,6 +5805,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ZKStamp Proof-100](https://z-text.org/zkstamp-proof-100-shielded-proof-of-existence/) `https://proof.zketernity.app/mcp`
   [![ZKStamp Proof-100 MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100)
   🔓 - Shielded proof-of-existence timestamps on BitcoinZ via zk-SNARKs; stamping needs a free sign-up key.
+- [AgentProof](https://aioceanblue.com/agentproof/) `https://agentproof.173.199.122.43.nip.io/mcp`
+  [![AgentProof MCP connector](https://glama.ai/mcp/connectors/io.nip.43.122.199.173.agentproof/agentproof/badges/score.svg)](https://glama.ai/mcp/connectors/io.nip.43.122.199.173.agentproof/agentproof)
+  🔓 - Verifiable MCP server: every agent action gets a signed, hash-chained audit log entry with Ed25519 signatures, verifiable offline by anyone.
   
 ### 📣 <a name="social-media"></a>Social Media
 
