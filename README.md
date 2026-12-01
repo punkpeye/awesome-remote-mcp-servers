@@ -1,4 +1,4 @@
-# Awesome Remote MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+<img width="1771" height="1130" alt="image" src="https://github.com/user-attachments/assets/52f2a54b-1ddf-46b0-98be-2c5e974b37cf" /># Awesome Remote MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [![Discord](https://img.shields.io/discord/1312302100125843476?logo=discord&label=discord)](https://glama.ai/mcp/discord)
 [![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/mcp?style=flat&logo=reddit&label=subreddit)](https://www.reddit.com/r/mcp/)
@@ -1621,6 +1621,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Show It Works](https://showitworks.app) `https://showitworks.app/api/mcp`
   [![Show It Works MCP connector](https://glama.ai/mcp/connectors/app.showitworks/show-it-works/badges/score.svg)](https://glama.ai/mcp/connectors/app.showitworks/show-it-works)
   🔓 - Public tool discovery; uploading verification videos and sharing viewer links require an API key.
+- [Simple & Pretty website checks](https://simpleandpretty.co/web-checks/mcp) `https://simpleandpretty.co/mcp`
+  [![Simple & Pretty website checks MCP connector](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks/badges/score.svg)](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks)
+  🔓 - Free website checks for AI visibility, email spoofing (SPF, DKIM, DMARC) and accessibility, with fix guides.
 - [sinatra.dev](https://www.sinatra.dev) `https://api.sinatra.dev/v1/mcp`
   [![sinatra.dev MCP connector](https://glama.ai/mcp/connectors/dev.sinatra/sinatra/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sinatra/sinatra)
   🔐 - Hosted coding agent: start, follow, reply to and stop tasks that open GitHub pull requests.
