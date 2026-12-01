@@ -1428,6 +1428,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GreatWait](https://greatwait.dev/) `https://api.greatwait.dev/mcp`
   [![GreatWait MCP connector](https://glama.ai/mcp/connectors/dev.greatwait/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.greatwait/mcp)
   🔐 - Schedule one-off or recurring HTTPS callbacks, inspect delivery history, and cancel scheduled work.
+- [Grivn](https://www.grivn.com/docs/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=listing&utm_campaign=mcp-directories) `https://www.grivn.com/mcp/`
+  [![Grivn MCP connector](https://glama.ai/mcp/connectors/com.grivn/grivn/badges/score.svg)](https://glama.ai/mcp/connectors/com.grivn/grivn)
+  🔑 - Create and manage deep links for iOS and Android apps; on the Growth plan, ask about clicks by device, country and UTM.
 - [Gydmation](https://gydmation.com/mcp-server) `https://gydmation-relay.gydmationai.workers.dev/mcp`
   [![Gydmation MCP connector](https://glama.ai/mcp/connectors/io.github.hacrootechnologies/gydmation/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hacrootechnologies/gydmation)
   🔐 - Build, check and fix n8n workflows: 1,100+ node definitions, curated templates and a validator.
