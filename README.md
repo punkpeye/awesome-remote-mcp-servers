@@ -5489,7 +5489,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search and compare startup credits and offers, inspect their evidence, and read Agent Readiness grades.
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) `https://api.sovereignsalesswarm.de/mcp`
   [![SovSales Radar MCP connector](https://glama.ai/mcp/connectors/de.sovereignsalesswarm/sovsales-radar/badges/score.svg)](https://glama.ai/mcp/connectors/de.sovereignsalesswarm/sovsales-radar)
-  🔐 - Read German public procurement tenders with KO-criteria checks and verbatim source citations.
+  🔐 - Read German public tenders and available evidence for your SovSales Radar profile.
 - [StatOrigin](https://statorigin.org) `https://statorigin.org/mcp`
   [![StatOrigin MCP connector](https://glama.ai/mcp/connectors/org.statorigin/statorigin/badges/score.svg)](https://glama.ai/mcp/connectors/org.statorigin/statorigin)
   🔓 - Verified industry statistics: search indicators, fetch values with publisher, report and source quote.
