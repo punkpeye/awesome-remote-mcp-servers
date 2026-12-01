@@ -5080,7 +5080,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Search and cite newspaper articles extracted from Library of Congress scans, 1736-1963; subscription required.
 - [StudyScout for Business](https://www.joinstudyscout.com/business) `https://www.joinstudyscout.com/api/mcp`
   [![StudyScout for Business MCP connector](https://glama.ai/mcp/connectors/com.joinstudyscout/business/badges/score.svg)](https://glama.ai/mcp/connectors/com.joinstudyscout/business)
-  🔑 - Order paid studies with US adults (surveys, video ad tests, AI interviews, usability tests) and read the results.
+  🔓 - Order paid studies with US adults (surveys, video ad tests, AI interviews, usability tests) and read the results; tool calls need an API key.
 - [Vuntum](https://vuntum.com) `https://vuntum.com/mcp`
   [![Vuntum MCP connector](https://glama.ai/mcp/connectors/com.vuntum/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vuntum/mcp)
   🔓 - Sourced, dated data on consumer robots and physical AI: specs, prices, evidence levels.
