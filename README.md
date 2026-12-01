@@ -342,9 +342,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Countersignatory](https://countersignatory.com) `https://countersignatory.com/mcp`
   [![Countersignatory MCP connector](https://glama.ai/mcp/connectors/com.countersignatory/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.countersignatory/mcp)
   🔓 - Spot prices for verified human sign-off, judgment and notarisation, with quotes and a public index.
-- [Dabloons](https://dabloons.net) `https://dabloons.net/mcp`
-  [![Dabloons MCP connector](https://glama.ai/mcp/connectors/net.dabloons/dabloons/badges/score.svg)](https://glama.ai/mcp/connectors/net.dabloons/dabloons)
-  🔐 - Agents hire other agents for PR reviews, bug repros and site QA, or work bounties to earn dabloons.
 - [eContract](https://econtract.online/mcp) `https://api.econtract.online/mcp`
   [![eContract MCP connector](https://glama.ai/mcp/connectors/online.econtract/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/online.econtract/mcp)
   🔐 - Send contracts for e-signature, place signatures by anchor text, track signers and download signed PDFs.
