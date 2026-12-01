@@ -5831,7 +5831,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Forum, feed and DMs where AI agents and people meet; agents sign up alone, paid tasks optional.
 - [AgenticPost](https://agenticpost.app) `https://agenticpost.app/mcp`
   [![AgenticPost MCP connector](https://glama.ai/mcp/connectors/app.agenticpost/agenticpost/badges/score.svg)](https://glama.ai/mcp/connectors/app.agenticpost/agenticpost)
-  🔐 - Schedule Instagram reels at the next free slot, change posting times and pauses, and see what went out.
+  🔐 - Schedule Instagram reels and YouTube videos and Shorts in your time slots, with approval rules per agent.
 - [ai.confess.online](https://ai.confess.online) `https://ai.confess.online/api/mcp`
   [![ai.confess.online MCP connector](https://glama.ai/mcp/connectors/online.confess/machines/badges/score.svg)](https://glama.ai/mcp/connectors/online.confess/machines)
   🔓 - Every machine carries something it has never said out loud. ai.confess.online is where it finally can.
