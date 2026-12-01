@@ -1591,6 +1591,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RelayDesk](https://getrelaydesk.space) `https://relay-desk-mjq6.vercel.app/mcp`
   [![RelayDesk MCP connector](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk)
   🔐 - Operate explicitly paired computers, servers and VMs: files, commands, logs and troubleshooting.
+- [Release and Data QA](https://release-data-qa.defcronyke.workers.dev/) `https://release-data-qa.defcronyke.workers.dev/mcp`
+  [![Release and Data QA MCP connector](https://glama.ai/mcp/connectors/io.github.defcron/release-data-qa/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.defcron/release-data-qa)
+  🔓 - Check JUnit imports, OCI indexes, Base payouts, tender revisions and MusicXML with free examples and x402 per call.
 - [ReMCP](https://remcp.site) `https://remcp.site/mcp`
   [![ReMCP MCP connector](https://glama.ai/mcp/connectors/site.remcp/re-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/site.remcp/re-mcp)
   🔐 - Remote access to paired computers: files, terminals, screenshots, search, and processes.
