@@ -2104,6 +2104,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Elecz](https://elecz.com) `https://elecz.com/mcp`
   [![Elecz MCP connector](https://glama.ai/mcp/connectors/com.elecz/elecz/badges/score.svg)](https://glama.ai/mcp/connectors/com.elecz/elecz)
   🔓 - Real-time electricity prices, cheapest hours and contract comparison across 40+ countries and 100+ market zones.
+- [EPR HQ](https://eprhq.com) `https://eprhq.com/mcp`
+  🔓 - Read-only US packaging EPR obligations and 2026/2027 Circular Action Alliance per-pound fee schedules across Oregon, Colorado, California, Washington, Minnesota, Maryland, and Maine.
 - [FindEnergyRates](https://findenergyrates.com) `https://findenergyrates.com/mcp`
   [![FindEnergyRates MCP connector](https://glama.ai/mcp/connectors/com.findenergyrates/electricity-rates/badges/score.svg)](https://glama.ai/mcp/connectors/com.findenergyrates/electricity-rates)
   🔐 - Live US retail electricity plans and price-to-compare rates by utility or ZIP; free key by email.
@@ -2140,6 +2142,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [thirdtrail](https://thirdtrail.life/docs/mcp/) `https://thirdtrail.life/mcp`
   [![thirdtrail MCP connector](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail)
   🔓 - Elevation-corrected sunrise, sunset, twilight, moon, solar irradiance, prayer and tide times; paid key to call tools.
+- [Warehouse Filings](https://warehousefilings.com) `https://warehousefilings.com/mcp`
+  🔓 - Read-only EPCRA Section 312 Tier II hazardous chemical reporting thresholds, forklift lead-acid battery calculations, and 50-state filing portals and deadlines.
 
 ### 📂 <a name="file-storage"></a>File Storage
 
@@ -2185,6 +2189,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [47620 Data API](https://47620.xyz/agents) `https://47620.xyz/mcp`
   [![47620 Data API MCP connector](https://glama.ai/mcp/connectors/xyz.47620/solana-data/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.47620/solana-data)
   🔓 - Pay-per-call data over x402 on Solana, Base and Polygon: prices, liquidity, balances, txs and token analytics.
+- [5472 Desk](https://5472desk.com) `https://5472desk.com/mcp`
+  🔓 - Read-only IRS Form 5472 and pro forma Form 1120 compliance rules, deadlines, 50-state LLC fee schedules, and filing-provider benchmarks for foreign-owned US LLCs.
 - [990.tax](https://990.tax/mcp) `https://990.tax/mcp`
   [![990.tax MCP connector](https://glama.ai/mcp/connectors/tax.990/nonprofit-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/tax.990/nonprofit-lookup)
   🔓 - IRS records on US nonprofits: exempt status, revocations, Form 990 financials, due dates and statistics.
@@ -3663,6 +3669,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GroundRules](https://law.agentlookups.ai) `https://law.agentlookups.ai/mcp`
   [![GroundRules MCP connector](https://glama.ai/mcp/connectors/ai.agentlookups/groundrules/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentlookups/groundrules)
   🔓 - Original text of US federal and state law with official source links, current-through dates and stale flags.
+- [Import Certs](https://importcerts.com) `https://importcerts.com/mcp`
+  🔓 - Read-only US CPSC General Certificate of Conformity (GCC) and Children's Product Certificate (CPC) citation rules, HTS compliance flags, and Notice of Violation data.
 - [klaro.legal](https://klaro.legal/en-us/embed-widget) `https://klaro.legal/api/mcp`
   [![klaro.legal MCP connector](https://glama.ai/mcp/connectors/legal.klaro/document-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/legal.klaro/document-explainer)
   🔓 - Explains contracts, official letters and tax assessments clause by clause in plain language; not legal advice.
@@ -5612,6 +5620,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ChainK9](https://api.chaink9.com) `https://api.chaink9.com/mcp`
   [![ChainK9 MCP connector](https://glama.ai/mcp/connectors/com.chaink9/chaink9/badges/score.svg)](https://glama.ai/mcp/connectors/com.chaink9/chaink9)
   🔓 - Tests tokens on BNB Chain, Ethereum, Base and Arc for honeypots and hidden taxes by trading on a fork; paid via x402.
+- [CRA for Devices](https://crafordevices.com) `https://crafordevices.com/mcp`
+  🔓 - Read-only EU Cyber Resilience Act (CRA) product class lookup, Annex III/IV classification, statutory deadlines, and harmonised standards reference.
 - [CrawlCheck](https://crawlcheck.io/for-agents) `https://crawlcheck.io/mcp`
   [![CrawlCheck MCP connector](https://glama.ai/mcp/connectors/io.github.emmanuelorta/crawlcheck/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.emmanuelorta/crawlcheck)
   🔓 - A signed answer about any site before an agent acts: policy, what crawlers were served, findings, a decision per action.
