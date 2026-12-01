@@ -4516,6 +4516,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MiCompress](https://micompress.com/mcp-server) `https://micompress.com/mcp`
   [![MiCompress MCP connector](https://glama.ai/mcp/connectors/com.micompress/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.micompress/mcp)
   🔓 - Compress images, PDFs, video, audio and Office files from a URL and get a download link to the smaller file.
+- [Migoo](https://migoo.ai/mcp-setup) `https://migoo.ai/mcp`
+  [![Migoo MCP connector](https://glama.ai/mcp/connectors/ai.migoo/migoo/badges/score.svg)](https://glama.ai/mcp/connectors/ai.migoo/migoo)
+  🔐 - AI video agent for generating product videos, marketing ads, and images from links or prompts.
 - [MockClip](https://mockclip.com/integrations) `https://mockclip.com/api/mcp`
   [![MockClip MCP connector](https://glama.ai/mcp/connectors/com.mockclip/mockclip/badges/score.svg)](https://glama.ai/mcp/connectors/com.mockclip/mockclip)
   🔑 - Create fake chat and phone-screen videos (WhatsApp, iMessage, ChatGPT, Discord, Tinder, Reddit) as MP4.
