@@ -2114,6 +2114,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Meteosource](https://mcp.meteosource.com) `https://mcp.meteosource.com/mcp`
   [![Meteosource MCP connector](https://glama.ai/mcp/connectors/com.meteosource.mcp/weather-mcp-server-by-meteosource/badges/score.svg)](https://glama.ai/mcp/connectors/com.meteosource.mcp/weather-mcp-server-by-meteosource)
   🔓 - Forecasts, severe-weather alerts, air quality, 20 years of history, solar and wind production; free API key needed.
+- [Named Storm Map](https://namedstorm.undtec.com/) `https://namedstorm.undtec.com/mcp`
+  [![Named Storm Map MCP connector](https://glama.ai/mcp/connectors/com.undtec/namedstorm/badges/score.svg)](https://glama.ai/mcp/connectors/com.undtec/namedstorm)
+  🔓 - Hurricane and hail history at any US point from NOAA data: storm frequency, storm severity and hail percentiles.
 - [NWS Weather](https://github.com/Thx93/mcp-weather-server) `https://agent-evidence.thx93.dev/weather/mcp`
   [![NWS Weather MCP connector](https://glama.ai/mcp/connectors/io.github.Thx93/weather/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Thx93/weather)
   🔓 - National Weather Service alerts by state code and five-period forecasts by latitude and longitude.
