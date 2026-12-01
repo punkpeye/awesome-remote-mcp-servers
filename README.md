@@ -4642,6 +4642,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ZoneFoundry for Sonos](https://zonefoundry.dev/guides/ai-agent-control/) `https://relay.zonefoundry.dev/mcp`
   [![ZoneFoundry for Sonos MCP connector](https://glama.ai/mcp/connectors/dev.zonefoundry/sonos/badges/score.svg)](https://glama.ai/mcp/connectors/dev.zonefoundry/sonos)
   🔐 - Control your Sonos speakers: play music, set volume, group rooms, move playback, announcements and reminders.
+- [ZOOOP](https://zooop.ai/api-docs#mcp) `https://mcp.zooop.ai/mcp`
+  [![ZOOOP MCP connector](https://glama.ai/mcp/connectors/ai.zooop/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.zooop/mcp)
+  🔐 - Make AI videos and images from one-click trend templates and top models, with photo uploads and task tracking.
 
 ### 💳 <a name="payments"></a>Payments
 
