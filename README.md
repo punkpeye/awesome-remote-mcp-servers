@@ -3263,6 +3263,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AIm Workout Journal](https://aim-journal.com) `https://aim-journal.com/mcp`
   [![AIm Workout Journal MCP connector](https://glama.ai/mcp/connectors/com.aim-journal/aim/badges/score.svg)](https://glama.ai/mcp/connectors/com.aim-journal/aim)
   🔐 - Workout journal your assistant writes to: log and correct workouts, plan a program, see records and volume.
+- [ALFCheck](https://alfcheck.com) `https://alfcheck.com/mcp`
+  🔓 - Read-only Florida AHCA public records server for all 3,023 licensed assisted living facilities: inspections, Class I/II deficiencies, fines, and emergency generator status.
 - [Bidwell Health](https://bidwellhealth.com/ai-connector) `https://tools.bidwellhealth.com/mcp`
   [![Bidwell Health MCP connector](https://glama.ai/mcp/connectors/com.bidwellhealth/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.bidwellhealth/connector)
   🔓 - Read-only information on Bidwell Health services, supported states, care limits, pricing, and visit guidance.
