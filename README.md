@@ -5254,7 +5254,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Find the best GTM APIs: list every API, see who is best for each, search every plan. Free, no key.
 - [DataToll](https://datatoll.app/) `https://datatoll.app/mcp/free`
   [![DataToll MCP connector](https://glama.ai/mcp/connectors/app.datatoll/commercial-intel/badges/score.svg)](https://glama.ai/mcp/connectors/app.datatoll/commercial-intel)
-  🔓 - Extract Google Ads creatives, ATS job postings, and Shopify prices & stock; free live samples, then x402 per call.
+  🔓 - Extract YouTube transcripts & chapters, Google Ads creatives, ATS job postings, and Shopify prices & stock; free live samples, then x402 per call.
 - [Desearch](https://desearch.ai) `https://mcp.desearch.ai/mcp`
   [![Desearch MCP connector](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch)
   🔓 - AI search, X search and web search for AI agents; tool discovery is open, search calls need a Desearch API key.
