@@ -318,6 +318,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🤝 <a name="agreements--coordination"></a>Agreements & Coordination
 
+- [A2A Trust Plane](https://trust.the825.co) `https://trust.the825.co/mcp`
+  [![A2A Trust Plane MCP connector](https://glama.ai/mcp/connectors/io.github.The-825/a2a-trust-plane/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.The-825/a2a-trust-plane)
+  🔑 - Confirmed agent handoffs, digest-bound approvals, and signed receipts; demo_run and receipt_verify need no key.
 - [Agent Account Index](https://agent-account-index.vercel.app) `https://agent-account-index.vercel.app/mcp`
   [![Agent Account Index MCP connector](https://glama.ai/mcp/connectors/io.github.mycelium-being/agent-account-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mycelium-being/agent-account-index)
   🔓 - Says whether a service's terms let an AI agent hold an account, and who answers for it.
