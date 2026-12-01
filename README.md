@@ -1930,6 +1930,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pryx](https://pryx.fr) `https://pryx.fr/mcp`
   [![Pryx MCP connector](https://glama.ai/mcp/connectors/io.github.KilianPA/pryx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.KilianPA/pryx)
   🔓 - French buying advice: pick the right appliance or electronics by budget and specs, with best prices.
+- [Realytix](https://realytix.io/mcp) `https://mcp.realytix.io/mcp`
+  [![Realytix MCP connector](https://glama.ai/mcp/connectors/io.realytix/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.realytix/mcp)
+  🔐 - Amazon product research and launch planning: sales ranges, history, keywords, markets, lists and trackers.
 - [reusefulshop](https://reusefulshop.com) `https://reusefulshop.com/mcp`
   [![reusefulshop MCP connector](https://glama.ai/mcp/connectors/io.github.Auricah1/reusefulshop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Auricah1/reusefulshop)
   🔓 - What used items sell for: price estimates, deal verdicts, history and real sold prices.
