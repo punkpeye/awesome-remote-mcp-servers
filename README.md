@@ -5364,7 +5364,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search luxury, department-store and duty-free retail jobs in Korea, with salary benchmarks.
 - [MapExporter](https://mapexporter.app/google-maps-scraper-mcp/) `https://mapexporter.app/mcp`
   [![MapExporter MCP connector](https://glama.ai/mcp/connectors/io.github.zbhydra/mapexporter/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zbhydra/mapexporter)
-  🔑 - Search Google Maps places and read reviews and public photos as structured JSON.
+  🔐 - Search Google Maps places and read reviews and public photos as structured JSON.
 - [MemeStack](https://memestack.ai/mcp-server) `https://mcp.memestack.ai/mcp`
   [![MemeStack MCP connector](https://glama.ai/mcp/connectors/ai.memestack/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.memestack/mcp)
   🔓 - Search memes, charts, infographics and screenshots by meaning, in-image text or similarity; paid tools use x402/L402.
