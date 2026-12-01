@@ -760,6 +760,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Handsome Hosting](https://hosting.handsome.co.il/connect?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://hosting.handsome.co.il/mcp`
   [![Handsome Hosting MCP connector](https://glama.ai/mcp/connectors/il.co.handsome.hosting/handsome-hosting/badges/score.svg)](https://glama.ai/mcp/connectors/il.co.handsome.hosting/handsome-hosting)
   🔐 - Deploy sites, apps and WordPress to managed servers, buy or connect domains, edit DNS, read logs and roll back.
+- [Hanoo](https://hanoo.io/docs/mcp) `https://mcp.hanoo.io/mcp`
+  [![Hanoo MCP connector](https://glama.ai/mcp/connectors/io.hanoo/hanoo/badges/score.svg)](https://glama.ai/mcp/connectors/io.hanoo/hanoo)
+  🔐 - Deploy, roll back and inspect Node.js, Python, Go, PHP and container apps on your own Ubuntu servers.
 - [Hatch](https://viberooster.com) `https://mcp.theroost.dev/mcp`
   [![Hatch MCP connector](https://glama.ai/mcp/connectors/com.viberooster/hatch/badges/score.svg)](https://glama.ai/mcp/connectors/com.viberooster/hatch)
   🔓 - Publish a live website from an agent in one tool call, expiring or permanent, with human review hooks.
