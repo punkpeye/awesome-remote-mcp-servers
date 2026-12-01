@@ -2495,7 +2495,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Regulatory filings, XBRL financials and company data from securities regulators in about 60 markets.
 - [FinFlashes](https://finflashes.com/mcp) `https://mcp.finflashes.com/mcp`
   [![FinFlashes MCP connector](https://glama.ai/mcp/connectors/com.finflashes/finflashes/badges/score.svg)](https://glama.ai/mcp/connectors/com.finflashes/finflashes)
-  🔐 - India's official economic statistics as first published with release times, plus market news and fund flows on Pro.
+  🔓 - India's official economic statistics as first published with release times (free sign-in); market news and flows on Pro.
 - [Firmoscop](https://firmoscop.ro/developers) `https://firmoscop.ro/mcp`
   [![Firmoscop MCP connector](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop)
   🔐 - Romanian companies from official registries: search, risk verdict by tax ID with cited sources, and prospect lists.
