@@ -763,6 +763,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hatch](https://viberooster.com) `https://mcp.theroost.dev/mcp`
   [![Hatch MCP connector](https://glama.ai/mcp/connectors/com.viberooster/hatch/badges/score.svg)](https://glama.ai/mcp/connectors/com.viberooster/hatch)
   🔓 - Publish a live website from an agent in one tool call, expiring or permanent, with human review hooks.
+- [Heaven](https://heaven.dev/docs/mcp) `https://heaven.dev/mcp`
+  [![Heaven MCP connector](https://glama.ai/mcp/connectors/dev.heaven/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.heaven/mcp)
+  🔐 - Create, snapshot and share persistent Linux VMs, run commands in them, and manage the pools whose resources they share.
 - [Heroku](https://heroku.com) `https://mcp.heroku.com/mcp`
   🔐 - Manage Heroku apps, dynos, add-ons, and logs.
 - [kad.dev](https://kad.dev) `https://kad.dev/mcp`
