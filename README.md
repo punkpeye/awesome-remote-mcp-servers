@@ -2767,6 +2767,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Polish Company Financials (Compabase)](https://compabase.com/docs/mcp/) `https://compabase.com/api/mcp/financials`
   [![Polish Company Financials (Compabase) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials)
   🔓 - Financial statements of Polish companies (KRS): revenue, profit, assets, industry rankings and sector benchmarks.
+- [Portfolio Terminal](https://portfolio-terminal.com/mcp) `https://portfolio-terminal.com/api/mcp`
+  [![Portfolio Terminal MCP connector](https://glama.ai/mcp/connectors/com.portfolio-terminal/portfolio-terminal/badges/score.svg)](https://glama.ai/mcp/connectors/com.portfolio-terminal/portfolio-terminal)
+  🔓 - ETF holdings and overlap, 13F holders, dividend and earnings calendars, plus tax-loss, withholding and fee math.
 - [PredixLab](https://predixlab.com) `https://api.predixlab.com/mcp/`
   [![PredixLab MCP connector](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab)
   🔐 - Daily US stock signals, screeners and options analysis over MCP. Read-only.
