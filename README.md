@@ -2651,6 +2651,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LiquidVision](https://liquidvision.app) `https://liquidvision.app/mcp`
   [![LiquidVision MCP connector](https://glama.ai/mcp/connectors/app.liquidvision/derivatives/badges/score.svg)](https://glama.ai/mcp/connectors/app.liquidvision/derivatives)
   🔓 - Crypto derivatives across 13 venues: open interest, funding, liquidations, Hyperliquid whale positions.
+- [LiquiLens](https://liquilens.in/agents/) `https://api.liquilens.in/mcp`
+  [![LiquiLens MCP connector](https://glama.ai/mcp/connectors/io.github.beepboop2025/liquilens/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.beepboop2025/liquilens)
+  🔓 - Filed figures for Indian banks and lenders with sources and dates, RBI NBFC register search and review packets.
 - [Liqwall](https://liqwall.com) `https://liqwall.com/mcp`
   [![Liqwall MCP connector](https://glama.ai/mcp/connectors/com.liqwall/market-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.liqwall/market-data)
   🔓 - Crypto liquidation maps by price on Hyperliquid and large exchanges, liquidations, funding, OI, Fear and Greed.
