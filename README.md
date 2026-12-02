@@ -947,7 +947,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Send real faxes (PDF/JPG/photo) from AI chat to the US, Canada, Australia, New Zealand and 39 more countries.
 - [SendForAI](https://sendforai.com) `https://sendforai.com/mcp`
   [![SendForAI MCP connector](https://glama.ai/mcp/connectors/com.sendforai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sendforai/mcp)
-  🔑 - Send transactional and broadcast email from your own domain; bulk sends wait for human approval.
+  🔓 - Send transactional and broadcast email from your own domain; bulk sends wait for human approval.
 - [Sending](https://sending.dev) `https://sending.dev/api/mcp`
   [![Sending MCP connector](https://glama.ai/mcp/connectors/dev.sending/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sending/mcp)
   🔐 - Email, WhatsApp and Telegram for agents: send, campaigns, automations, contacts, agent inboxes.
