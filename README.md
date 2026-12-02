@@ -2773,6 +2773,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Priors](https://priors.trade) `https://mcp.priors.trade/mcp`
   [![Priors MCP connector](https://glama.ai/mcp/connectors/io.github.priors-agents/priors-read/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.priors-agents/priors-read)
   🔓 - Credit records and scores of ERC-8004 AI agents on Robinhood Chain, with pool figures and recent loans.
+- [ProofPerps](https://docs.proofperps.com/mcp/) `https://app.proofperps.com/mcp`
+  [![ProofPerps MCP connector](https://glama.ai/mcp/connectors/com.proofperps/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.proofperps/mcp)
+  🔐 - Read and trade your ProofPerps simulated prop-firm accounts: risk, positions, orders and quotes.
 - [pumpdata](https://pumpdata.fun/?utm_source=github&utm_medium=listing&utm_campaign=open) `https://pumpdata.fun/mcp`
   [![pumpdata MCP connector](https://glama.ai/mcp/connectors/fun.pumpdata/pumpdata/badges/score.svg)](https://glama.ai/mcp/connectors/fun.pumpdata/pumpdata)
   🔓 - Every pump.fun trade, ever: base rates, wallet and launch records, and pick-list replays for trading agents over x402.
