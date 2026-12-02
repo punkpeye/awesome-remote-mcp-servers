@@ -3338,6 +3338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [OptimHire Executive Concierge](https://optimhireconcierge.com) `https://optimhireconcierge.com/mcp`
+  [![OptimHire Executive Concierge MCP connector](https://glama.ai/mcp/connectors/com.optimhireconcierge/executive-concierge/badges/score.svg)](https://glama.ai/mcp/connectors/com.optimhireconcierge/executive-concierge)
+  🔐 - Find live, verified jobs at your level and the people likely involved in hiring for the strongest one.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
