@@ -2140,6 +2140,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [thirdtrail](https://thirdtrail.life/docs/mcp/) `https://thirdtrail.life/mcp`
   [![thirdtrail MCP connector](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail)
   🔓 - Elevation-corrected sunrise, sunset, twilight, moon, solar irradiance, prayer and tide times; paid key to call tools.
+- [Trails of Tucson](https://trailsoftucson.com) `https://trailsoftucson.com/mcp`
+  [![Trails of Tucson MCP connector](https://glama.ai/mcp/connectors/com.trailsoftucson/trails-of-tucson/badges/score.svg)](https://glama.ai/mcp/connectors/com.trailsoftucson/trails-of-tucson)
+  🔓 - Tucson trail list, forecasts, heat ratings, closures, and access notes for 27 hikes.
 
 ### 📂 <a name="file-storage"></a>File Storage
 
