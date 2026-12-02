@@ -4040,7 +4040,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Miraqo](https://miraqo.io) `https://app.miraqo.io/mcp`
   [![Miraqo MCP connector](https://glama.ai/mcp/connectors/io.github.deleteweb/seo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.deleteweb/seo)
   🔐 - Rankings, audits, backlinks, Search Console and AI visibility for your Miraqo SEO projects.
-- [Morningscore](https://morningscore.io/seo-api/) `https://mcp.morningscore.io/mcp`
+- [Morningscore](https://morningscore.io/seo-mcp/) `https://mcp.morningscore.io/mcp`
   [![Morningscore MCP connector](https://glama.ai/mcp/connectors/io.morningscore/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.morningscore/mcp)
   🔐 - SEO and AI-visibility data: keywords, competitors, site health, backlinks, GEO score and articles.
 - [Nitrosend](https://nitrosend.com) `https://api.nitrosend.com/mcp`
