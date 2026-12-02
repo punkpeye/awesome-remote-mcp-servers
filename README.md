@@ -5025,7 +5025,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - New AI research papers, developer tool trends, AI news and startup funding rounds, each with filters.
 - [China Snapshot](https://china-snapshot.com) `https://china-snapshot.com/api/mcp`
   [![China Snapshot MCP connector](https://glama.ai/mcp/connectors/com.china-snapshot/china-snapshot/badges/score.svg)](https://glama.ai/mcp/connectors/com.china-snapshot/china-snapshot)
-  🔑 - Search dated, sourced Chinese government publications, indicator prints and platform attention with change tracking.
+  🔓 - Chinese government publications, indicator prints and platform attention; tool calls need a free key.
 - [CiteMe](https://citeme.app/mcp) `https://citeme.app/api/mcp`
   [![CiteMe MCP connector](https://glama.ai/mcp/connectors/app.citeme/citeme/badges/score.svg)](https://glama.ai/mcp/connectors/app.citeme/citeme)
   🔓 - Find scholarly sources, format citations in 60+ styles, and check a bibliography against real records.
