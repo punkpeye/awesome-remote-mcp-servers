@@ -1272,6 +1272,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ausca](https://ausca.com) `https://ausca.com/mcp`
   [![Ausca MCP connector](https://glama.ai/mcp/connectors/com.ausca/agent-services/badges/score.svg)](https://glama.ai/mcp/connectors/com.ausca/agent-services)
   🔓 - Pay per call for remote browsers, receive-only inboxes, OCR, document analysis, and media transcription.
+- [Aymu](https://aymu.dev/docs/mcp) `https://mcp.aymu.dev/mcp`
+  [![Aymu MCP connector](https://glama.ai/mcp/connectors/dev.aymu/aymu/badges/score.svg)](https://glama.ai/mcp/connectors/dev.aymu/aymu)
+  🔐 - Search Astro + Tailwind website templates and sections, compare previews, and prepare a verified install.
 - [Benchline](https://tools.fabwaseem.com/mcp/guide) `https://tools.fabwaseem.com/mcp`
   [![Benchline MCP connector](https://glama.ai/mcp/connectors/com.fabwaseem.tools/benchline/badges/score.svg)](https://glama.ai/mcp/connectors/com.fabwaseem.tools/benchline)
   🔓 - 72 dev tools: JSON, PDF, images, OCR, JWT, hashes, DNS, TLS, headers, llms.txt and OG images.
