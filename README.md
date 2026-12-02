@@ -2511,6 +2511,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Foresee](https://go-foresee.com) `https://agents.go-foresee.com/mcp`
   [![Foresee MCP connector](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee)
   🔓 - Compare live home and auto insurance quotes from carriers' own sites.
+- [Form4Lens](https://form4lens.com/docs) `https://mcp.form4lens.com/mcp`
+  [![Form4Lens MCP connector](https://glama.ai/mcp/connectors/com.form4lens/form4lens/badges/score.svg)](https://glama.ai/mcp/connectors/com.form4lens/form4lens)
+  🔑 - SEC Form 4 insider trades with per-row 10b5-1 evidence, cluster-buy detection, and 8-K events.
 - [Fruit Stand](https://fruitstand.dev) `https://api.fruitstand.dev/mcp`
   [![Fruit Stand MCP connector](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns)
   🔓 - Historical return data for funds and tickers.
