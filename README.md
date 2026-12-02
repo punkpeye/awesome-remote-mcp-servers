@@ -6409,7 +6409,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search fact-checked travel guides in 11 languages, build packing kits, and get booking links.
 - [Weeple Logistics Tools](https://www.weeple.in/tools/mcp-server) `https://www.weeple.in/mcp`
   [![Weeple Logistics Tools MCP connector](https://glama.ai/mcp/connectors/in.weeple/logistics/badges/score.svg)](https://glama.ai/mcp/connectors/in.weeple/logistics)
-  🔓 - Run 217 logistics calculators (CFT, CBM, freight, customs duty), search Indian pincodes and get transport quote links.
+  🔓 - Run 251 logistics calculators (CFT, CBM, freight, customs duty), search Indian pincodes and get transport quote links.
 
 - [What's On Miami](https://whatsonmiami.com/ai/) `https://whatsonmiami.com/mcp`
   [![What's On Miami MCP connector](https://glama.ai/mcp/connectors/com.whatsonmiami/whats-on-miami/badges/score.svg)](https://glama.ai/mcp/connectors/com.whatsonmiami/whats-on-miami)
