@@ -3323,6 +3323,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Splyt](https://splyt.fit/developers) `https://splyt.fit/mcp`
   [![Splyt MCP connector](https://glama.ai/mcp/connectors/fit.splyt/splyt/badges/score.svg)](https://glama.ai/mcp/connectors/fit.splyt/splyt)
   🔐 - Read your own Splyt workouts, personal records, training plan, habits and sleep (read-only).
+- [Tally Workout](https://tallyworkout.app/connect/mcp) `https://mcp.tallyworkout.app/api/mcp`
+  [![Tally Workout MCP connector](https://glama.ai/mcp/connectors/io.github.westvegh/tally-workout/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.westvegh/tally-workout)
+  🔐 - See logged sets, track progress by lift, plan workouts by date, move or skip days, and log a workout you describe.
 - [Trainzilla](https://trainzilla.app/solutions/ai-agent) `https://api.tzilla.live/mcp`
   [![Trainzilla MCP connector](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp)
   🔐 - For personal trainers: manage clients, workout and diet plans, check-ins, habits, sessions and billing.
