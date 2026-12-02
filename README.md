@@ -1831,7 +1831,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
 - [Fulfillbot](https://fulfillbot.com) `https://api.fulfillbot.com/mcp`
   [![Fulfillbot MCP connector](https://glama.ai/mcp/connectors/com.fulfillbot/sourcing-fulfillment/badges/score.svg)](https://glama.ai/mcp/connectors/com.fulfillbot/sourcing-fulfillment)
-  🔐 - China sourcing and fulfillment: shipping estimates, product quotes, purchase orders, stock and dropshipping orders.
+  🔓 - China sourcing and fulfillment: shipping estimates without sign-in; quotes, orders, stock and shipments after sign-in.
 - [gaisho](https://gaisho.co) `https://mcp.gaisho.co/mcp`
   [![gaisho MCP connector](https://glama.ai/mcp/connectors/co.gaisho/gaisho/badges/score.svg)](https://glama.ai/mcp/connectors/co.gaisho/gaisho)
   🔐 - Shopping data for AI agents: product search, price ranges, price checks and seller vetting across US online stores.
