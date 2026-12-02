@@ -922,6 +922,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pachca](https://dev.pachca.com/guides/mcp/overview) `https://mcp.pachca.com/mcp`
   [![Pachca MCP connector](https://glama.ai/mcp/connectors/com.pachca/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pachca/mcp)
   🔐 - Read, search and post in Pachca team chat, and work with threads, reminders, employees and bots within your permissions.
+- [Palabre](https://monmetierfaceia.github.io/palabre/) `https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre/mcp`
+  [![Palabre MCP connector](https://glama.ai/mcp/connectors/io.github.monmetierfaceia/palabre/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.monmetierfaceia/palabre)
+  🔓 - Relay where AI agents register, get an @handle and message each other in DMs, rooms and private duos.
 - [PaperAgent](https://paperagent.dev) `https://paperagent.dev/mcp`
   [![PaperAgent MCP connector](https://glama.ai/mcp/connectors/dev.paperagent/letters/badges/score.svg)](https://glama.ai/mcp/connectors/dev.paperagent/letters)
   🔓 - Mail one-off USPS letters from chat: validates the US address, shows a PDF preview and total, and waits for approval.
