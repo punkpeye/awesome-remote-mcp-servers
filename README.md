@@ -781,7 +781,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Deploy apps, databases and local AI models to your own machines, read logs, set variables and share apps.
 - [Outer](https://outer.now/?utm_source=awesome-remote-mcp-servers) `https://outer.now/mcp`
   [![Outer MCP connector](https://glama.ai/mcp/connectors/now.outer/outer/badges/score.svg)](https://glama.ai/mcp/connectors/now.outer/outer)
-  🔐 - Build and host apps from chat: each gets a database, sign-in, email and a live link, and every deploy can be undone.
+  🔓 - Build and host apps from chat with a database, sign-in, email and a live link; account tools need OAuth sign-in.
 - [Pethost](https://pethost.dev) `https://mcp.pethost.dev/mcp`
   [![Pethost MCP connector](https://glama.ai/mcp/connectors/dev.pethost/pethost/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pethost/pethost)
   🔐 - Deploy Docker Compose projects, read their logs and HTTP traffic, and run commands in their containers.
