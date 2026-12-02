@@ -3687,9 +3687,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ONYST RVG](https://onyst.legal/mcp/en) `https://api.onyst.legal/mcp`
   [![ONYST RVG MCP connector](https://glama.ai/mcp/connectors/legal.onyst/rvg/badges/score.svg)](https://glama.ai/mcp/connectors/legal.onyst/rvg)
   🔐 - German lawyers' fees under the RVG, values in dispute and invoices, every amount from the ONYST fee engine.
-- [PaidMCP](https://mcp.hgn.industries/) `https://mcp.hgn.industries/mcp`
-  [![PaidMCP MCP connector](https://glama.ai/mcp/connectors/io.github.HGN-ind/paid-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.HGN-ind/paid-mcp)
-  🔑 - Zero-LLM UK/global CBAM 2027, tariffs, FCDO/OFAC sanctions, AML, dual-use & GPDO checks (5 free calls/day).
 - [Pakistan Case Law](https://pakistancaselaw.com) `https://pakistancaselaw.com/mcp`
   [![Pakistan Case Law MCP connector](https://glama.ai/mcp/connectors/com.pakistancaselaw/caselaw/badges/score.svg)](https://glama.ai/mcp/connectors/com.pakistancaselaw/caselaw)
   🔓 - 230,000+ Pakistani court judgments: search by issue, question, court, judge or citation; walk the citation graph.
@@ -3714,6 +3711,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Thai Legal](https://legaltech.in.th) `https://mcp.legaltech.in.th/mcp`
   [![Thai Legal MCP connector](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal/badges/score.svg)](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal)
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
+- [TradeCheck MCP](https://mcp.hgn.industries/) `https://mcp.hgn.industries/mcp`
+  [![TradeCheck MCP connector](https://glama.ai/mcp/connectors/io.github.HGN-ind/tradecheck-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.HGN-ind/tradecheck-mcp)
+  🔑 - Zero-LLM UK/global CBAM 2027, tariffs, FCDO/OFAC sanctions, AML, dual-use & GPDO checks (5 free calls/day).
 
 - [UK Legislation Changes](https://uk-legal-changes.pages.dev) `https://uk-legal-changes.pages.dev/mcp`
   [![UK Legislation Changes MCP connector](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes)
