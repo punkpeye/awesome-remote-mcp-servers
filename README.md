@@ -4916,7 +4916,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - French rental law: rent caps at an address, tense and ABC zones, airport noise zones and unfurnished lease drafts.
 - [MuniMCP](https://munimcp.com) `https://munimcp.com/v1/mcp/municipal_permits_v1`
   [![MuniMCP MCP connector](https://glama.ai/mcp/connectors/com.munimcp/municipal-permits/badges/score.svg)](https://glama.ai/mcp/connectors/com.munimcp/municipal-permits)
-  🔓 - Search normalized US municipal building permits across 175 cities in 48 states/DC with free preview and paid API key.
+  🔓 - Search normalized US municipal building permits across 200 US cities in all 50 states/DC with free preview and paid API key.
 - [NebenkostenPro](https://nebenkostenpro.de/mcp) `https://nebenkostenpro.de/mcp`
   [![NebenkostenPro MCP connector](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten/badges/score.svg)](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten)
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
