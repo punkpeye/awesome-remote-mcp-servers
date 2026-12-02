@@ -3713,7 +3713,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
 - [TradeCheck MCP](https://mcp.hgn.industries/) `https://mcp.hgn.industries/mcp`
   [![TradeCheck MCP connector](https://glama.ai/mcp/connectors/io.github.HGN-ind/tradecheck-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.HGN-ind/tradecheck-mcp)
-  🔑 - Zero-LLM UK/global CBAM 2027, tariffs, FCDO/OFAC sanctions, AML, dual-use & GPDO checks (5 free calls/day).
+  🔓 - Zero-LLM UK/global CBAM 2027, tariffs, FCDO/OFAC sanctions, AML, dual-use & GPDO checks (5 free calls/day).
 
 - [UK Legislation Changes](https://uk-legal-changes.pages.dev) `https://uk-legal-changes.pages.dev/mcp`
   [![UK Legislation Changes MCP connector](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes)
