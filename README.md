@@ -2589,6 +2589,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Invompt](https://www.invompt.com) `https://mcp.invompt.com/mcp`
   [![Invompt MCP connector](https://glama.ai/mcp/connectors/com.invompt/invompt/badges/score.svg)](https://glama.ai/mcp/connectors/com.invompt/invompt)
   🔐 - Create invoices and review them before sending.
+- [IOConnex Price Tracker](https://github.com/Anon2052/price-tracker-mcp) `https://prices.ioconnex.dev/mcp`
+  [![IOConnex Price Tracker MCP connector](https://glama.ai/mcp/connectors/dev.ioconnex/price-tracker-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ioconnex/price-tracker-mcp)
+  🔓 - Check live product prices from any product URL and generate affiliate links; free monthly allowance, paid tools via x402 on Base.
 - [IQ Books by ReconcileIQ](https://reconcileiq.com/connectors) `https://api.reconcileiq.com/mcp`
   [![IQ Books by ReconcileIQ MCP connector](https://glama.ai/mcp/connectors/com.reconcileiq/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.reconcileiq/mcp)
   🔐 - AI-native UK ledger that keeps the books itself: coded bank lines, filed bills, VAT and MTD, every change previewed.
@@ -2601,9 +2604,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jithox](https://jithox.com) `https://jithox.com/api/mcp`
   [![Jithox MCP connector](https://glama.ai/mcp/connectors/com.jithox/jithox/badges/score.svg)](https://glama.ai/mcp/connectors/com.jithox/jithox)
   🔓 - Check an invoice payment before an agent pays: IBAN, supplier bank change and Peppol; five tools need no account.
-- [IOConnex Price Tracker](https://github.com/Anon2052/price-tracker-mcp) `https://prices.ioconnex.dev/mcp`
-  [![IOConnex Price Tracker MCP connector](https://glama.ai/mcp/connectors/dev.ioconnex/price-tracker-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ioconnex/price-tracker-mcp)
-  🔓 - Check live product prices from any product URL and generate affiliate links; free monthly allowance, paid tools via x402 on Base.
 - [Jithox E-Invoice](https://jithox.com/mcp/einvoice) `https://mcp.jithox.com/mcp`
   [![Jithox E-Invoice MCP connector](https://glama.ai/mcp/connectors/com.jithox/einvoice-readiness/badges/score.svg)](https://glama.ai/mcp/connectors/com.jithox/einvoice-readiness)
   🔓 - Read-only EU e-invoice checks: invoice structure, VAT format, VIES and Peppol lookup; tools need OAuth.
