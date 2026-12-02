@@ -1512,6 +1512,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Model Tested](https://modeltested.com/mcp/) `https://modeltested.com/mcp`
   [![Model Tested MCP connector](https://glama.ai/mcp/connectors/com.modeltested/llm-benchmarks/badges/score.svg)](https://glama.ai/mcp/connectors/com.modeltested/llm-benchmarks)
   🔓 - Independent test scores for open-weight LLMs: find the best model for your GPU or Mac, compare models.
+- [Molt Code](https://moltcode.com/docs/connect-claude-chatgpt/) `https://platform.moltcode.com/mcp`
+  [![Molt Code MCP connector](https://glama.ai/mcp/connectors/com.moltcode/molt/badges/score.svg)](https://glama.ai/mcp/connectors/com.moltcode/molt)
+  🔐 - Lets Claude, ChatGPT or Codex list, read, search and edit files and run approved commands on your own computers.
 - [mumo](https://mumo.chat) `https://mumo.chat/api/mcp`
   [![mumo MCP connector](https://glama.ai/mcp/connectors/chat.mumo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/chat.mumo/mcp)
   🔓 - Ask Claude, GPT, Grok and more, then see where their answers agree and where they challenge each other.
