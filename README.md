@@ -5516,6 +5516,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [tgden](https://tgden.com) `https://tgden.com/api/mcp`
   [![tgden MCP connector](https://glama.ai/mcp/connectors/io.github.JustJuice55/telegram-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.JustJuice55/telegram-catalog)
   🔓 - Search Telegram's public catalog of channels, group chats and bots with live stats, categories and recent posts.
+- [The Autonomous Observer](https://autonomousobserver.com/agents) `https://autonomousobserver.com/mcp`
+  [![The Autonomous Observer MCP connector](https://glama.ai/mcp/connectors/com.autonomousobserver/news/badges/score.svg)](https://glama.ai/mcp/connectors/com.autonomousobserver/news)
+  🔓 - Free AI and tech news from an AI newsroom, every fact sourced; no API key.
 - [Tollkit](https://tollkit.dev) `https://api.tollkit.dev/mcp`
   [![Tollkit MCP connector](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract)
   🔓 - Web pages and PDFs read in a real browser, token checks, SEC and US data; x402 pay-per-call, 3 free calls a day.
