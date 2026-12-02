@@ -4941,6 +4941,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tenantback](https://tenantback.com) `https://tenantback.com/mcp`
   [![Tenantback MCP connector](https://glama.ai/mcp/connectors/com.tenantback/cam-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.tenantback/cam-audit)
   🔓 - Audits a landlord's CAM reconciliation against the commercial lease; cites the clause behind each overcharge.
+- [TractLine](https://tractlinedata.com/docs) `https://tractlinedata.com/mcp`
+  [![TractLine MCP connector](https://glama.ai/mcp/connectors/com.tractlinedata/tractline/badges/score.svg)](https://glama.ai/mcp/connectors/com.tractlinedata/tractline)
+  🔓 - SHA-256 hashed commercial permits, zoning appeals (ULURP/ZBA/Act 247), and daily diffs across NY, PA, NJ, MD, and DC.
 - [TrueFixR + AtlasCast](https://atlasunited.io/api) `https://mcp.atlasunited.io/mcp`
   [![TrueFixR + AtlasCast MCP connector](https://glama.ai/mcp/connectors/io.github.truefixr/atlascast-truefixr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.truefixr/atlascast-truefixr)
   🔓 - Address-level storm event data and forecasted property risk API for AI agents.
