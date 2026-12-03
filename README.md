@@ -1386,7 +1386,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Run 200+ AI models for chat, image, video, speech and 3D, plus web search, batches and async jobs.
 - [Enrichr Web Capture](https://enrichr.dev) `https://enrichr.dev/mcp`
   [![Enrichr Web Capture MCP connector](https://glama.ai/mcp/connectors/dev.enrichr/web-capture/badges/score.svg)](https://glama.ai/mcp/connectors/dev.enrichr/web-capture)
-  🔐 - Reads a live website in a real browser: design tokens, fonts, animations, WebGL, assets.
+  🔓 - Reads live sites in a real browser: design tokens, fonts, animations, WebGL. Tool calls need sign-in.
 - [Favicon Tools](https://favicontools.com) `https://favicontools.com/api/mcp`
   [![Favicon Tools MCP connector](https://glama.ai/mcp/connectors/io.github.mewc/favicon-app-icons/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mewc/favicon-app-icons)
   🔓 - Check a site's favicons and app icons, and generate a full favicon, Apple touch, and PWA icon set.
