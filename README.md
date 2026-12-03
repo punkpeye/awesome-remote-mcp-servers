@@ -4654,6 +4654,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agentpay](https://entangleit.com/agentpay/) `https://entangleit.com/api/agentpay/mcp`
   [![agentpay MCP connector](https://glama.ai/mcp/connectors/com.entangleit/agentpay/badges/score.svg)](https://glama.ai/mcp/connectors/com.entangleit/agentpay)
   🔓 - Pay-per-call LLM (Fuse) and x402 APIs paid in BSV sats from prepaid agent wallets; free trial wallet, chat needs a key.
+- [Switch406](https://switch406.com) `https://switch406.com/mcp`
+  🔓 - Keyless x402 intelligence grid: 15 pay-per-call skills (web search and extraction, multi-chain token alpha scans, Polymarket arbitrage, quorum oracle, image generation) plus a 50%-off notarized cache, x402 stream passes, wallet-scoped KV with atomic CAS, and signal-gated batch scans — the payment is the auth.
 - [AurasPay](https://auraspay.com/mcp) `https://mcp.auraspay.com/api/mcp`
   [![AurasPay MCP connector](https://glama.ai/mcp/connectors/com.auraspay/merchant-payments/badges/score.svg)](https://glama.ai/mcp/connectors/com.auraspay/merchant-payments)
   🔐 - Review merchant payments and prepare payment links with separate human approval for changes.
