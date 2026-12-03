@@ -4707,6 +4707,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stripe](https://stripe.com) `https://mcp.stripe.com`
   [![Stripe MCP connector](https://glama.ai/mcp/connectors/com.stripe/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.stripe/mcp)
   🔐 - Manage Stripe customers, products, prices, invoices, and payments.
+- [Sublaunch](https://sublaunch.com/docs/mcp) `https://api.sublaunch.com/mcp`
+  [![Sublaunch MCP connector](https://glama.ai/mcp/connectors/com.sublaunch/sublaunch/badges/score.svg)](https://glama.ai/mcp/connectors/com.sublaunch/sublaunch)
+  🔐 - Run a paid Telegram, WhatsApp or Discord community: tiers, prices, courses, pages, members, revenue and emails.
 - [Teppi](https://teppi.xyz) `https://api.teppi.xyz/mcp`
   [![Teppi MCP connector](https://glama.ai/mcp/connectors/xyz.teppi/teppi/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.teppi/teppi)
   🔓 - Before paying an x402 endpoint or MCP server, read what paying it delivered: checked, signed, reproducible.
