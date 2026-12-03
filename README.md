@@ -4386,6 +4386,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [AIVideoWatch](https://aivideowatch.com/api-docs) `https://aivideowatch.com/api/mcp`
+  [![AIVideoWatch MCP connector](https://glama.ai/mcp/connectors/com.aivideowatch/pricing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aivideowatch/pricing-mcp)
+  🔓 - Live AI video pricing index, 299 direct API rates, and retry-adjusted cost-per-clip tools across 53 platforms.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
