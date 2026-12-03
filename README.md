@@ -704,6 +704,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
+- [CloudGPU](https://cloudgpu.app/docs/mcp?utm_source=github&utm_medium=github&utm_campaign=v4) ([GitHub](https://github.com/cloudgpu-app/cloudgpu-mcp)) — GPU rental (per-minute or hourly billing depending on the configuration) and an OpenAI-compatible model API on one balance for AI agents.
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
   [![Agentgates Compute MCP connector](https://glama.ai/mcp/connectors/ai.agentgates/compute/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentgates/compute)
   🔓 - Plans, live prices and quotes for confidential VMs (Intel TDX) rented by the hour in USDC over x402.
