@@ -3338,6 +3338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [YouxAI](https://youxai.app/docs/assistant) `https://mcp.youxai.app/account`
+  [![YouxAI MCP connector](https://glama.ai/mcp/connectors/app.youxai.mcp/youx-ai/badges/score.svg)](https://glama.ai/mcp/connectors/app.youxai.mcp/youx-ai)
+  🔓 - Fresh roles from employers' careers sites, FY2025 USCIS H-1B filing records, and your YouxAI matches and tracker.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
