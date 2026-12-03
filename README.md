@@ -2468,7 +2468,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [Evenroo](https://evenroo.com/agents/) `https://evenroo.com/mcp`
   [![Evenroo MCP connector](https://glama.ai/mcp/connectors/com.evenroo/evenroo/badges/score.svg)](https://glama.ai/mcp/connectors/com.evenroo/evenroo)
-  🔑 - Split group expenses: add and itemise bills, any currency, balances and settle-up, undo agent changes.
+  🔓 - Split group expenses: add and itemise bills, any currency, balances and settle-up, undo agent changes. Tool calls need a free agent key made in the app.
 - [EveryCalc](https://everycalc.xyz) `https://everycalc.xyz/mcp`
   [![EveryCalc MCP connector](https://glama.ai/mcp/connectors/xyz.everycalc/every-calc/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.everycalc/every-calc)
   🔓 - 69 free finance, military, school and everyday calculators as MCP tools, each result linking its web calculator.
