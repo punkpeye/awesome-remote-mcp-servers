@@ -4254,6 +4254,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [wordradar](https://www.wordradar.dev) `https://www.wordradar.dev/mcp`
   [![wordradar MCP connector](https://glama.ai/mcp/connectors/io.github.lian-yang/wordradar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lian-yang/wordradar)
   🔓 - Live keyword radar: first-seen dates on a million-word suggest ledger, HN launch tracking and SERP difficulty scores.
+- [Yap Factory](https://yapfactory.com/developers/mcp) `https://yapfactory.com/mcp`
+  [![Yap Factory MCP connector](https://glama.ai/mcp/connectors/com.yapfactory/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.yapfactory/mcp)
+  🔐 - Hire UGC creators: find creators, draft and publish campaigns, invite creators, follow deals, and schedule finished videos to your own TikTok and Instagram.
+
 - [Zebu Data - Customer Reviews](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/google-maps-store-review-scraper,delicious_zebu/yelp-reviews-scraper,delicious_zebu/tripadvisor-review-collector,delicious_zebu/ebay-product-reviews-scraper-with-advanced-filters,delicious_zebu/naver-shopping-reviews-scraper,delicious_zebu/coupang-reviews-scraper`
   [![Zebu Data - Customer Reviews MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews)
   🔐 - Reviews from Google Maps, Yelp, TripAdvisor, eBay, Naver and Coupang, with ratings and dates.
