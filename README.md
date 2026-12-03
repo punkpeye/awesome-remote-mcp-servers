@@ -1681,6 +1681,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tools That Don't Upload](https://toolsthatdontupload.com) `https://toolsthatdontupload.com/mcp`
   [![Tools That Don't Upload MCP connector](https://glama.ai/mcp/connectors/com.toolsthatdontupload/tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.toolsthatdontupload/tools)
   🔓 - Text, data, hashing, encoding, date, PDF, network and HWP/HWPX tools. Requests processed in memory, not stored.
+- [traceroot docs](https://traceroot.ai/docs) `https://traceroot.ai/docs/mcp`
+  [![traceroot docs MCP connector](https://glama.ai/mcp/connectors/ai.traceroot/traceroot-docs/badges/score.svg)](https://glama.ai/mcp/connectors/ai.traceroot/traceroot-docs)
+  🔓 - Search and read the traceroot documentation: setup guides, SDK and CLI reference, and API reference.
 - [Traffic Parrot](https://trafficparrot.com/ai/agent-trial.html) `https://mcp.trafficparrot.com/`
   [![Traffic Parrot MCP connector](https://glama.ai/mcp/connectors/com.trafficparrot/public/badges/score.svg)](https://glama.ai/mcp/connectors/com.trafficparrot/public)
   🔓 - Traffic Parrot simulates APIs and messaging. Request or withdraw a trial, read docs, send feedback.
