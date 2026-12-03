@@ -4055,6 +4055,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OnPage.dev](https://onpage.dev/mcp) `https://onpage.dev/mcp`
   [![OnPage.dev MCP connector](https://glama.ai/mcp/connectors/dev.onpage/onpage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.onpage/onpage)
   🔓 - Free SEO and AI-visibility audits: scores, fixes, schema, robots.txt, redirects and 25-page site audits, no account.
+- [OpenPageScore](https://openpagescore.com/mcp) `https://openpagescore.com/mcp`
+  [![OpenPageScore MCP connector](https://glama.ai/mcp/connectors/com.openpagescore/openpagescore/badges/score.svg)](https://glama.ai/mcp/connectors/com.openpagescore/openpagescore)
+  🔓 - Domain authority scores, referring domains, link gap and similar sites from the open Common Crawl web graph.
 - [PageLens](https://pagelens.io/docs/api) `https://app.pagelens.io/mcp`
   [![PageLens MCP connector](https://glama.ai/mcp/connectors/io.pagelens/pagelens/badges/score.svg)](https://glama.ai/mcp/connectors/io.pagelens/pagelens)
   🔓 - Web analytics for your site and which AI crawlers and assistants read it; tool calls need an API key.
