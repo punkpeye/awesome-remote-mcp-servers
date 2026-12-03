@@ -1302,6 +1302,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ceraph React Native MCP](https://ceraph.dev) `https://mcp.ceraph.dev/mcp`
   [![Ceraph React Native MCP connector](https://glama.ai/mcp/connectors/dev.ceraph.mcp/ceraph-react-native-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ceraph.mcp/ceraph-react-native-mcp)
   🔐 - Let your coding agent test React Native and Expo apps end-to-end on iOS and Android devices, simulators and emulators.
+  - [Chain Receipt](https://chainreceipt.link) `https://chainreceipt.link/api/mcp`
+    [![Chain Receipt MCP connector](https://glama.ai/mcp/connectors/io.github.CinianStudios/chain-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CinianStudios/chain-receipt)
+      🔑 - Create and verify signed, Bitcoin-anchored receipts for AI calls.
 - [Cherry Notes](https://cherrynotes.app) `https://api.cherrynotes.app/mcp`
   [![Cherry Notes MCP connector](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes/badges/score.svg)](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes)
   🔐 - Capture features, ideas and tasks on your phone; your AI coding agent picks them up and ships them.
