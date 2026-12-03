@@ -4028,6 +4028,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Maqui Analytics](https://somosmaqui.com/) `https://app.somosmaqui.com/api/mcp`
   [![Maqui Analytics MCP connector](https://glama.ai/mcp/connectors/io.github.luis-fuentes/maqui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luis-fuentes/maqui)
   🔐 - Read-only marketing analytics for client accounts, with a public synthetic demo via approved OAuth clients.
+- [MarketingTracer](https://www.marketingtracer.com/seo-mcp) `https://app.marketingtracer.com/rest/mcp/server`
+  [![MarketingTracer MCP connector](https://glama.ai/mcp/connectors/com.marketingtracer/marketingtracer/badges/score.svg)](https://glama.ai/mcp/connectors/com.marketingtracer/marketingtracer)
+  🔐 - Combine SEO, analytics, ads, AI visibility, speed, and uptime in one answer.
 - [Mencoro](https://mencoro.com) `https://api.mencoro.com/mcp`
   [![Mencoro MCP connector](https://glama.ai/mcp/connectors/com.mencoro/mencoro/badges/score.svg)](https://glama.ai/mcp/connectors/com.mencoro/mencoro)
   🔐 - Track brand rank, mentions, sentiment and Share of Voice in ChatGPT, Perplexity and Google AI answers.
