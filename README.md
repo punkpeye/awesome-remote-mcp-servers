@@ -3338,6 +3338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [hyreflow](https://hyreflow.ai) `https://recruit.hyreflow.ai/api/v2/mcp`
+  [![hyreflow MCP connector](https://glama.ai/mcp/connectors/ai.hyreflow/hyreflow/badges/score.svg)](https://glama.ai/mcp/connectors/ai.hyreflow/hyreflow)
+  🔐 - AI sourcing, scored shortlists and business development for recruitment agencies; 50+ tools, one credit balance.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
