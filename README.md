@@ -5386,6 +5386,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [No Stairs Please](https://nostairsplease.com) `https://nostairsplease.com/mcp`
   [![No Stairs Please MCP connector](https://glama.ai/mcp/connectors/com.nostairsplease/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nostairsplease/mcp)
   🔓 - Search 4,300+ under-400-capacity North American live music venues, booking contacts, and tour routing.
+- [Noland Context Capsules](https://capsules.nolandsoftwarellc.com) `https://capsules.nolandsoftwarellc.com/mcp`
+  [![Noland Context Capsules MCP connector](https://glama.ai/mcp/connectors/io.github.brendancribbs/noland-context-capsules/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brendancribbs/noland-context-capsules)
+  🔓 - Search 39 verified data capsules for AI agents, with 2 free samples and live MCP search.
 - [Octocrawl](https://octocrawl.dev/?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://mcp.octocrawl.dev/mcp`
   [![Octocrawl MCP connector](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl)
   🔓 - Scrape pages to Markdown with an evidence record and map a site's URLs; blocked pages are reported, not hidden.
