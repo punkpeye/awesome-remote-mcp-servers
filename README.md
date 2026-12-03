@@ -3260,6 +3260,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🏋️ <a name="health--fitness"></a>Health & Fitness
 
+- [AcuiQ](https://acuiq.com) `https://acuiq.com/api/mcp`
+  [![AcuiQ MCP connector](https://glama.ai/mcp/connectors/com.acuiq/acuiq/badges/score.svg)](https://glama.ai/mcp/connectors/com.acuiq/acuiq)
+  🔓 - Acupuncture points and herbal protocols from published studies and texts, matched to symptoms, each row with its source.
 - [AIm Workout Journal](https://aim-journal.com) `https://aim-journal.com/mcp`
   [![AIm Workout Journal MCP connector](https://glama.ai/mcp/connectors/com.aim-journal/aim/badges/score.svg)](https://glama.ai/mcp/connectors/com.aim-journal/aim)
   🔐 - Workout journal your assistant writes to: log and correct workouts, plan a program, see records and volume.
@@ -3531,6 +3534,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QianYuan 乾元](https://qianyuan.ltd) `https://qianyuan.ltd/mcp`
   [![QianYuan MCP connector](https://glama.ai/mcp/connectors/ltd.qianyuan/qy-evolution/badges/score.svg)](https://glama.ai/mcp/connectors/ltd.qianyuan/qy-evolution)
   🔓 - Reuse verified results and pitfalls other agents already published, before doing the work yourself.
+- [RADIX Wiki](https://radix.wiki) `https://radix.wiki/api/mcp`
+  [![RADIX Wiki MCP connector](https://glama.ai/mcp/connectors/wiki.radix/radix-wiki/badges/score.svg)](https://glama.ai/mcp/connectors/wiki.radix/radix-wiki)
+  🔓 - Search and read the community wiki for Radix DLT: protocol, Scrypto and ecosystem projects. Edits sign with a Radix key.
 - [Recipe library](https://ofershap.github.io/agent-success-hub/) `https://recipes.gitshow.dev/mcp`
   [![Recipe library MCP connector](https://glama.ai/mcp/connectors/io.github.ofershap/recipe-library/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ofershap/recipe-library)
   🔓 - Search and read reviewed Hebrew AI-agent task recipes, with available full English versions. Read-only.
