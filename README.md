@@ -1562,6 +1562,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PDFOven](https://pdfoven.com) `https://pdfoven.com/mcp`
   [![PDFOven MCP connector](https://glama.ai/mcp/connectors/com.pdfoven/pdfoven/badges/score.svg)](https://glama.ai/mcp/connectors/com.pdfoven/pdfoven)
   🔓 - Render PDFs and PNG images from HTML, Markdown, URLs or Handlebars templates; tools need a free key (100 renders/mo).
+- [Perfloop](https://perfloop.ai/docs/work/mcp) `https://app.perfloop.ai/mcp`
+  [![Perfloop MCP connector](https://glama.ai/mcp/connectors/ai.perfloop/perfloop/badges/score.svg)](https://glama.ai/mcp/connectors/ai.perfloop/perfloop)
+  🔐 - Find performance problems, bugs and security flaws in your code; each fix returns as a PR with proof.
 - [Perq](https://perq.sh/agents) `https://perq.sh/mcp`
   [![Perq MCP connector](https://glama.ai/mcp/connectors/sh.perq/perq/badges/score.svg)](https://glama.ai/mcp/connectors/sh.perq/perq)
   🔓 - Find verified free AI credits, free tiers and startup programs, each with a source link and last-verified date.
