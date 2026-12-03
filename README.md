@@ -3161,6 +3161,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AI Game Developer](https://ai-game.dev) `https://ai-game.dev/mcp`
   [![AI Game Developer MCP connector](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP)
   🔐 - Drive your own Unity, Unreal Engine or Godot editor: scenes, objects, assets, scripts and screenshots.
+- [Almighty 3D](https://almighty.you/mcp) `https://almighty.you/api/mcp`
+  [![Almighty 3D MCP connector](https://glama.ai/mcp/connectors/you.almighty/3d-tools/badges/score.svg)](https://glama.ai/mcp/connectors/you.almighty/3d-tools)
+  🔓 - Free browser 3D conversion pipelines, verified Unity/Unreal/Godot/Babylon.js/three.js animation import code, public 3D gallery search, and 3D Studio prompt prep.
 - [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
   [![Centering Lab MCP connector](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab)
   🔓 - Measure trading card centering from a photo and check PSA, BGS, CGC and SGC centering limits.
