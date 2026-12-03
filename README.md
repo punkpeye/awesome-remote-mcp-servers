@@ -1139,6 +1139,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Manage bookings, customers, memberships, loyalty, invoices, and WhatsApp messaging; API key or OAuth for calls.
 - [HubSpot](https://hubspot.com) `https://mcp.hubspot.com/anthropic`
   🔐 - Query and update HubSpot CRM contacts, companies, and deals.
+- [Neuron Expert](https://neuron.expert/integrations/mcp) `https://app.neuron.expert/api/v1/mcp`
+  [![Neuron Expert MCP connector](https://glama.ai/mcp/connectors/expert.neuron/neuron/badges/score.svg)](https://glama.ai/mcp/connectors/expert.neuron/neuron)
+  🔐 - Securely connect a Neuron Expert business to AI.
 - [Oria CRM](https://realoria.com/crm/mcp) `https://realoria.com/api/mcp`
   [![Oria CRM MCP connector](https://glama.ai/mcp/connectors/com.realoria/crm/badges/score.svg)](https://glama.ai/mcp/connectors/com.realoria/crm)
   🔐 - Read pipeline, contacts, properties, viewings and auctions for a Romanian real-estate agency's CRM.
