@@ -3119,6 +3119,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mon Batch Cooking](https://monbatchcooking.fr/assistant-ia) `https://api.monbatchcooking.fr/mcp`
   [![Mon Batch Cooking MCP connector](https://glama.ai/mcp/connectors/fr.monbatchcooking.api/mon-batch-cooking/badges/score.svg)](https://glama.ai/mcp/connectors/fr.monbatchcooking.api/mon-batch-cooking)
   🔓 - Search and read French batch cooking recipes, find dishes from pantry items and plan a cooking session.
+- [Only Recipes](https://onlyrecipes.app/ai/mcp) `https://onlyrecipes.app/mcp`
+  [![Only Recipes MCP connector](https://glama.ai/mcp/connectors/app.onlyrecipes/only-recipes/badges/score.svg)](https://glama.ai/mcp/connectors/app.onlyrecipes/only-recipes)
+  🔓 - Import recipes from any link, save and edit recipes, build grocery lists and plan meals by the week.
 - [Pour Picks](https://pourpicks.app/mcp) `https://mcp.pourpicks.app`
   [![Pour Picks MCP connector](https://glama.ai/mcp/connectors/io.github.bguillow-rgb/pour-picks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bguillow-rgb/pour-picks)
   🔓 - Bourbon and American whiskey catalog: search, compare, and find similar or cheaper bottles.
