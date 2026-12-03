@@ -2014,6 +2014,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Apex AI Academy](https://apexai.academy/developers/) `https://apexai.academy/mcp`
   [![Apex AI Academy MCP connector](https://glama.ai/mcp/connectors/academy.apexai/apex-ai-academy/badges/score.svg)](https://glama.ai/mcp/connectors/academy.apexai/apex-ai-academy)
   🔓 - Co-Learn with your Agent: AI lessons with Human and Agent views, plus courses, search, news and pricing.
+- [Ask Yi](https://askyi.app/mcp/) `https://askyi.app/api/mcp`
+  [![Ask Yi MCP connector](https://glama.ai/mcp/connectors/app.askyi/ask-yi/badges/score.svg)](https://glama.ai/mcp/connectors/app.askyi/ask-yi)
+  🔓 - Cast I Ching hexagrams and quote the judgment and line texts in Chinese and English.
 - [Born Then](https://bornthen.life) `https://bornthen.life/mcp`
   [![Born Then MCP connector](https://glama.ai/mcp/connectors/life.bornthen/bornthen/badges/score.svg)](https://glama.ai/mcp/connectors/life.bornthen/bornthen)
   🔓 - Roll random births weighted by human births (1 CE-2025) and query era demographics and events.
