@@ -4188,6 +4188,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SubmitMyStartup](https://submitmystartup.com/) `https://submitmystartup.com/mcp`
   [![SubmitMyStartup MCP connector](https://glama.ai/mcp/connectors/com.submitmystartup/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.submitmystartup/mcp)
   🔓 - Searches a free list of startup directories and launch sites with real submission results.
+- [submitnow](https://www.submitnow.dev/docs/integrations/cli-and-mcp) `https://www.submitnow.dev/mcp`
+  [![submitnow MCP connector](https://glama.ai/mcp/connectors/io.github.overstarry/submitnow/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.overstarry/submitnow)
+  🔓 - Free, open-source IndexNow batch submission, key diagnostics, sitemap inspection, redirect/canonical checks, and AI crawler (`robots.txt`/`llms.txt`) audits for Bing, ChatGPT Search, Copilot, Yandex, Naver, Seznam and Yep.
 - [Subtraq](https://subtraq.co) `https://subtraq.co/api/mcp`
   [![Subtraq MCP connector](https://glama.ai/mcp/connectors/co.subtraq/subtraq/badges/score.svg)](https://glama.ai/mcp/connectors/co.subtraq/subtraq)
   🔓 - Create short links, track clicks and attribute sales to the placement that brought them; tools need a key.
