@@ -6440,6 +6440,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - EU-hosted Git hosting with CI. Repos, PRs, issues, CI, secrets, releases, webhooks, branch protection. 102 tools.
 - [GitHub](https://github.com) `https://api.githubcopilot.com/mcp/`
   🔐 - Manage GitHub repositories, issues, pull requests, and Actions.
+- [MergeRamp](https://www.mergeramp.com/docs/mcp) `https://app.mergeramp.com/mcp`
+  [![MergeRamp MCP connector](https://glama.ai/mcp/connectors/com.mergeramp.app/merge-ramp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mergeramp.app/merge-ramp)
+  🔐 - Read-only view of GitHub merge queues, enrolled branches and each pull request's queue state.
 
 ### 🏢 <a name="workplace--productivity"></a>Workplace & Productivity
 
