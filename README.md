@@ -6422,6 +6422,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [What's Up In](https://whatsupin.ai/agents/) `https://whatsupin.ai/mcp`
   [![What's Up In MCP connector](https://glama.ai/mcp/connectors/ai.whatsupin/events/badges/score.svg)](https://glama.ai/mcp/connectors/ai.whatsupin/events)
   🔓 - Upcoming local events in 14 US cities by date, topic, neighborhood or artist, each linked to its source.
+- [WindowSticker.org](https://windowsticker.org/api-docs#mcp) `https://windowsticker.org/mcp`
+  [![WindowSticker.org MCP connector](https://glama.ai/mcp/connectors/org.windowsticker/window-sticker/badges/score.svg)](https://glama.ai/mcp/connectors/org.windowsticker/window-sticker)
+  🔓 - Original factory window stickers by VIN for 21 car makes: VIN decode, label check and a PDF link.
 - [Your Next Tours](https://yournext.tours/ai-assistant-integration/) `https://api.yournext.tours/api/mcp/guide`
   [![Your Next Tours MCP connector](https://glama.ai/mcp/connectors/tours.yournext/guide/badges/score.svg)](https://glama.ai/mcp/connectors/tours.yournext/guide)
   🔐 - Tour guide workspace: turn a PDF or web page into a tour program, open trips, add guests and edit your site.
