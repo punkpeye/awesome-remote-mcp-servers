@@ -2347,6 +2347,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BLIA — Bank Product Terms](https://www.bliahub.com) `https://mcp.bliahub.com/mcp`
   [![BLIA — Bank Product Terms MCP connector](https://glama.ai/mcp/connectors/com.bliahub/blia-catalogue/badges/score.svg)](https://glama.ai/mcp/connectors/com.bliahub/blia-catalogue)
   🔓 - Bank account terms as banks publish them, dated: fees, waivers, offers. Read-only. Canada today.
+- [BotSpot](https://botspot.trade/agents) `https://mcp.botspot.trade/mcp`
+  [![BotSpot MCP connector](https://glama.ai/mcp/connectors/io.github.grzesir/botspot-trading/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.grzesir/botspot-trading)
+  🔐 - Connect AI clients to 9 brokers for account inspection, LumiBot backtesting, and explicitly approved trades.
 - [BrinkerAdvisor Rates](https://mcp.brinkeradvisor.com/support) `https://mcp.brinkeradvisor.com/mcp`
   [![BrinkerAdvisor Rates MCP connector](https://glama.ai/mcp/connectors/com.brinkeradvisor.mcp/brinker-advisor-rates/badges/score.svg)](https://glama.ai/mcp/connectors/com.brinkeradvisor.mcp/brinker-advisor-rates)
   🔓 - Compare CD, money-market and Treasury rates from public records and build illustrative ladders.
