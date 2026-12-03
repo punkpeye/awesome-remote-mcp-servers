@@ -2068,6 +2068,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Was ist MCP?](https://was-ist-mcp.ch) `https://mcp.was-ist-mcp.ch/mcp`
   [![Was ist MCP? MCP connector](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server/badges/score.svg)](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server)
   🔓 - German-language MCP explainer for non-technical readers: search and read was-ist-mcp.ch. Optional OAuth login.
+- [ZoZin](https://zozin.be/chat) `https://zozin.be/api/mcp`
+  [![ZoZin MCP connector](https://glama.ai/mcp/connectors/be.zozin/zozin/badges/score.svg)](https://glama.ai/mcp/connectors/be.zozin/zozin)
+  🔓 - Interactive trainer for Dutch strong verbs: past tense, past participle and hebben/zijn, checked instantly.
 
 ### 🌳 <a name="environment"></a>Environment
 
