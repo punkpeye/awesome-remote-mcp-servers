@@ -788,6 +788,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Porkbun](https://porkbun.com/mcp) `https://mcp.porkbun.com/mcp`
   [![Porkbun MCP connector](https://glama.ai/mcp/connectors/com.porkbun/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.porkbun/mcp)
   🔐 - Manage domains, DNS, nameservers, DNSSEC, URL forwarding and static site deploys on your Porkbun account.
+- [Qovery](https://www.qovery.com) `https://mcp.qovery.com/mcp`
+  [![Qovery MCP connector](https://glama.ai/mcp/connectors/io.github.Qovery/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Qovery/mcp-server)
+  🔐 - Manage Qovery organizations, environments, services, logs and deployments on your Kubernetes.
+
+
+
 - [Render](https://render.com) `https://mcp.render.com/mcp`
   🔐 - Deploy and inspect Render services, databases, and logs.
 - [rentgpu.link](https://rentgpu.link/agents) `https://rentgpu.link/mcp`
