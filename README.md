@@ -5787,6 +5787,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SniffPup](https://sniffpup.com/docs/mcp) `https://sniffpup.com/api/mcp`
   [![SniffPup MCP connector](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup)
   🔓 - Passive scan of a live site you own for leaked API keys, exposed .env and .git files, open Supabase tables and headers.
+- [Solana Forensics MCP](https://solana-forensics-mcp.nguyenthanhnam-pye.workers.dev) `https://solana-forensics-mcp.nguyenthanhnam-pye.workers.dev/mcp`
+  [![Solana Forensics MCP connector](https://glama.ai/mcp/connectors/io.github.Drax3041-tech/solana-forensics-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Drax3041-tech/solana-forensics-mcp)
+  🔓 - Deterministic Solana SPL and Token-2022 rug forensics, extension safety audits, and top-20 holder risk.
 - [Solana Pulse](https://solana-pulse-gateway-1021990235790.us-central1.run.app) `https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp`
   [![Solana Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway)
   🔓 - Safety checks for AI agents on Solana: transaction preflight, intent matching and token safety verdicts.
