@@ -79,6 +79,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 * 🌐 - [Browser Automation](#browser-automation)
 * ☁️ - [Cloud Platforms](#cloud-platforms)
 * 💬 - [Communication](#communication)
+* 🏗️ - [Construction & Engineering](#construction--engineering)
 * 📝 - [Content Management](#content-management)
 * 👤 - [CRM](#crm)
 * 🗄️ - [Databases](#databases)
@@ -1008,6 +1009,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WolfSMS](https://usewolfsms.com) `https://usewolfsms.com/mcp`
   [![WolfSMS MCP connector](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms/badges/score.svg)](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms)
   🔐 - Read the SMS your Android phone receives, like delivery codes and alerts, filtered by sender or time; read-only.
+
+### 🏗️ <a name="construction--engineering"></a>Construction & Engineering
+
+- [Craft Quantities](https://craftquantities.com/developers/mcp/) `https://api.craftquantities.com/mcp`
+  [![Craft Quantities MCP connector](https://glama.ai/mcp/connectors/com.craftquantities/engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.craftquantities/engine)
+  🔓 - Construction material quantities from 1,257 cited calculators, whole-job takeoffs, drawings and cut plans.
 
 ### 📝 <a name="content-management"></a>Content Management
 
