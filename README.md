@@ -5452,6 +5452,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Recall Kitchen](https://recallkitchen.com/docs) `https://app.recallkitchen.com/mcp`
   [![Recall Kitchen MCP connector](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen/badges/score.svg)](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen)
   🔓 - Search US and Canadian government recall notices by keyword, UPC, product name, make and model, or photo.
+- [rel8ble Scrapers](https://apify.com/rel8ble) `https://mcp.apify.com?tools=rel8ble/alibaba-product-search-scraper,rel8ble/alibaba-product-details-scraper,rel8ble/alibaba-supplier-store-scraper,rel8ble/ebay-search-scraper,rel8ble/vinted-search-scraper,rel8ble/global-sources-scraper,rel8ble/alibaba-supplier-search-scraper,rel8ble/messe-frankfurt-exhibitors-scraper,rel8ble/alibaba-top-ranking-scraper,rel8ble/amazon-search-scraper,rel8ble/aliexpress-search-scraper,rel8ble/google-flights-scraper`
+  [![rel8ble Scrapers MCP connector](https://glama.ai/mcp/connectors/io.github.Rel8ble/rel8ble-scrapers-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Rel8ble/rel8ble-scrapers-mcp)
+  🔐 - Pay-per-result scrapers for Alibaba, AliExpress, Amazon, eBay and Vinted, B2B suppliers, trade fairs and flights.
 - [ReplyNodes](https://replynodes.com) `https://mcp.replynodes.com/mcp`
   [![ReplyNodes MCP connector](https://glama.ai/mcp/connectors/com.replynodes/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.replynodes/mcp)
   🔓 - Web search, extraction and public-data tools for agent research.
