@@ -3849,7 +3849,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [CitedIn](https://citedin.io) `https://citedin.io/mcp`
   [![CitedIn MCP connector](https://glama.ai/mcp/connectors/io.citedin/citedin/badges/score.svg)](https://glama.ai/mcp/connectors/io.citedin/citedin)
-  🔓 - Check AI crawler access, structured data and product pages; a token adds a CitedIn workspace's AI visibility.
+  🔓 - Check AI crawler access, structured data and product pages; a token adds your site's AI visibility, weekly tasks with agent prompts, and live checks of each change.
 
 - [CiteLadder](https://citeladder.com) `https://api.citeladder.com/mcp`
   [![CiteLadder MCP connector](https://glama.ai/mcp/connectors/com.citeladder/citeladder/badges/score.svg)](https://glama.ai/mcp/connectors/com.citeladder/citeladder)
