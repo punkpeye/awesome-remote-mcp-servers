@@ -4052,6 +4052,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nuqti](https://nuqti.com/mcp) `https://nuqti.com/api/public/mcp`
   [![Nuqti MCP connector](https://glama.ai/mcp/connectors/com.nuqti/nuqti-ahrefs-alternative-seo-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.nuqti/nuqti-ahrefs-alternative-seo-data)
   🔓 - SEO data: domain overview, backlinks, referring domains, link history, keyword ideas and on-page checks.
+- [OnboardSnap](https://onboardsnap.pro/mcp) `https://onboardsnap.pro/api/mcp`
+  [![OnboardSnap MCP connector](https://glama.ai/mcp/connectors/pro.onboardsnap/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/pro.onboardsnap/mcp)
+  🔐 - Marketing agency client onboarding: inspect launch blockers, confirm ad access, delegate tasks, and send chasers.
 - [OnPage.dev](https://onpage.dev/mcp) `https://onpage.dev/mcp`
   [![OnPage.dev MCP connector](https://glama.ai/mcp/connectors/dev.onpage/onpage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.onpage/onpage)
   🔓 - Free SEO and AI-visibility audits: scores, fixes, schema, robots.txt, redirects and 25-page site audits, no account.
