@@ -2493,6 +2493,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FinancialFilings](https://financialfilings.com/mcp/) `https://mcp.financialfilings.com/mcp`
   [![FinancialFilings MCP connector](https://glama.ai/mcp/connectors/eu.financialreports/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/eu.financialreports/mcp-server)
   🔐 - Regulatory filings, XBRL financials and company data from securities regulators in about 60 markets.
+- [FinHot](https://finhot.wangdada8208.xyz/en) `https://finhot.wangdada8208.xyz/api/mcp`
+  [![FinHot MCP connector](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot)
+  🔓 - Read-only bilingual (EN/ZH) China and global financial news, trending stories, topics, and market briefs.
 - [Firmoscop](https://firmoscop.ro/developers) `https://firmoscop.ro/mcp`
   [![Firmoscop MCP connector](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop)
   🔐 - Romanian companies from official registries: search, risk verdict by tax ID with cited sources, and prospect lists.
