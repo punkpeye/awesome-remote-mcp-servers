@@ -5329,6 +5329,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [imprimeur.paris](https://imprimeur.paris/en/mcp/) `https://mcp.imprimeur.paris/mcp`
   [![imprimeur.paris MCP connector](https://glama.ai/mcp/connectors/io.github.mojapiero/imprimeur-paris/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mojapiero/imprimeur-paris)
   🔓 - Directory of Paris print and copy shops: search by product or district, listings, print-file checks and quote drafts.
+- [IntelliFin B2B Permits & Form D Signal](https://tools.intellifin.org/signal-pipeline) `https://mcp.apify.com/?tools=intellifin-data/us-building-permits-mcp,intellifin-data/texas-business-permits-mcp,intellifin-data/sec-form-d-kyb-mcp`
+  [![IntelliFin B2B Permits & Form D Signal MCP connector](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows)
+  🔐 - Query US commercial building permits, TX sales tax and TDLR leads, and SEC Form D KYB filings.
 - [IOConnex Doc Convert](https://github.com/Anon2052/doc-convert-mcp) `https://convert.ioconnex.dev/mcp`
   [![IOConnex Doc Convert MCP connector](https://glama.ai/mcp/connectors/dev.ioconnex/doc-convert-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ioconnex/doc-convert-mcp)
   🔓 - Convert PDFs, Office docs, spreadsheets, and images (OCR) to clean Markdown/text for AI agents; free monthly allowance, paid tools via x402 on Base.
