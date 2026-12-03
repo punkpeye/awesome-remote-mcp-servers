@@ -1944,7 +1944,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Look up fragrances: verdicts, notes, drydowns, similar picks and bottle prices for your country.
 - [Sense2](https://sense2.com.au) `https://sense2.com.au/api/mcp`
   🔓 - Search 4,000+ Australian promotional products, get quantity-break quotes, browse categories and case studies.
-- [Shopify App Store Intelligence MCP](https://stockguard-qnwj.onrender.com/mcp-intel) `https://blueoceanstar--shopify-app-intel-mcp.apify.actor/mcp`
+- [Shopify App Store Intelligence MCP](https://stockguard.fly.dev/mcp-intel) `https://blueoceanstar--shopify-app-intel-mcp.apify.actor/mcp`
   [![Shopify App Store Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.tomphere/shopify-app-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tomphere/shopify-app-intel-mcp)
   🔑 - Search Shopify App Store, inspect pricing tiers, and analyze 1–3 star merchant review pain points.
 - [Shopify Speed Check](https://www.skaidigital.com/tools/shopify-speed-test) `https://tools.skaidigital.com/mcp`
