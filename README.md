@@ -4546,6 +4546,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RaoMusic](https://www.raomusic.com/plugin) `https://www.raomusic.com/api/mcp`
   [![RaoMusic MCP connector](https://glama.ai/mcp/connectors/io.github.raomusic/raomusic/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.raomusic/raomusic)
   🔐 - Generate full songs with vocals, instrumentals and sound effects from text, quoted in credits first.
+- [RenderHour](https://renderhour.com/developers) `https://renderhour.com/api/mcp`
+  [![RenderHour MCP connector](https://glama.ai/mcp/connectors/com.renderhour/renderhour/badges/score.svg)](https://glama.ai/mcp/connectors/com.renderhour/renderhour)
+  🔐 - Edit your footage into finished Reels, TikToks and Shorts with captions and music; AI shots from Veo, Kling or Seedance.
 - [Revid](https://www.revid.ai/mcp) `https://www.revid.ai/api/mcp`
   [![Revid MCP connector](https://glama.ai/mcp/connectors/ai.revid/revid/badges/score.svg)](https://glama.ai/mcp/connectors/ai.revid/revid)
   🔐 - Research what goes viral, make finished short-form videos and post them to TikTok, YouTube, Instagram and X.
