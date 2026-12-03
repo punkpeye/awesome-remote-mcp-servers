@@ -3332,6 +3332,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💼 <a name="jobs--careers"></a>Jobs & Careers
 
+- [AI Expat Jobs](https://aiexpatjobs.com) `https://aiexpatjobs.com/mcp`
+  [![AI Expat Jobs MCP connector](https://glama.ai/mcp/connectors/io.github.bprathamesh20/aiexpatjobs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bprathamesh20/aiexpatjobs)
+  🔓 - Search open AI, ML and data jobs in the UK, Netherlands and Germany, and check employers on visa-sponsor registers.
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
