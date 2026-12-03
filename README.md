@@ -5252,6 +5252,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datacircle](https://datacircle.dev) `https://api.datacircle.dev/mcp`
   [![Datacircle MCP connector](https://glama.ai/mcp/connectors/dev.datacircle/datacircle/badges/score.svg)](https://glama.ai/mcp/connectors/dev.datacircle/datacircle)
   🔓 - Find the best GTM APIs: list every API, see who is best for each, search every plan. Free, no key.
+- [DataScoop](https://datascoop.io/agents) `https://datascoop.io/mcp`
+  [![DataScoop MCP connector](https://glama.ai/mcp/connectors/io.datascoop/datascoop/badges/score.svg)](https://glama.ai/mcp/connectors/io.datascoop/datascoop)
+  🔓 - UK and US public registers with source and date: England care homes with history since 2011, Companies House.
 - [Desearch](https://desearch.ai) `https://mcp.desearch.ai/mcp`
   [![Desearch MCP connector](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch)
   🔓 - AI search, X search and web search for AI agents; tool discovery is open, search calls need a Desearch API key.
