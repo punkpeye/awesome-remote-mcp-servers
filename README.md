@@ -1780,7 +1780,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Trade across 22+ exchanges and brokers; dry-run by default, live trading on Kraken and Crypto.com.
 - [Axiocairn](https://axiocairn.com/connect) `https://mcp.axiocairn.com/mcp`
   [![Axiocairn MCP connector](https://glama.ai/mcp/connectors/com.axiocairn/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.axiocairn/mcp)
-  🔓 - US equity tail-risk analytics across Top 500 US equities: 2022 crash stress tests, crash-day Downside Beta (SPY <= -1%), Ledoit-Wolf crisis covariance, Euler MRC, Newey-West HAC alpha checks, and 20-day volatility regimes (keyless tools available; informational research only).
+  🔓 - Tail-risk and PORT attribution across full US equities & ETFs (500 instant + NYSE/NASDAQ/AMEX on-demand): 2022 daily-NAV stress tests, custom weights, crash-day Downside Beta (SPY <= -1%), crisis covariance (delta=0.08), Euler Risk Contribution, Newey-West HAC alpha checks, and 20-day volatility regimes (keyless tools available; informational research only).
 - [Bankrolled.ai Agent Hub](https://bankrolled.ai) `https://bankrolled.ai/mcp`
   [![Bankrolled.ai Agent Hub MCP connector](https://glama.ai/mcp/connectors/ai.bankrolled/bankrolledai-agent-hub/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bankrolled/bankrolledai-agent-hub)
   🔓 - Free, sourced money facts and deposit-insurance schemes for the US, UK, Canada, Australia and NZ; cites bankrolled.com.
