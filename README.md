@@ -1915,6 +1915,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PegaRex](https://pegarex.com.br) `https://pegarex.com.br/api/mcp`
   [![PegaRex MCP connector](https://glama.ai/mcp/connectors/br.com.pegarex/pega-rex/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.pegarex/pega-rex)
   🔓 - Search 1.8M+ live Brazilian used-car and motorcycle listings with FIPE prices, price ranges and cheapest states.
+- [Pereplata](https://pereplata.com.ua/mcp) `https://pereplata.com.ua/mcp`
+  [![Pereplata MCP connector](https://glama.ai/mcp/connectors/ua.com.pereplata/pereplata/badges/score.svg)](https://glama.ai/mcp/connectors/ua.com.pereplata/pereplata)
+  🔓 - Daily grocery prices, verified discounts and barcode lookup across 22 Ukrainian supermarket chains.
 - [Pokemon TCG Restock Alerts - bujusjujus](https://bujusjujus.com/api) `https://bujusjuj.us/mcp`
   [![Pokemon TCG Restock Alerts - bujusjujus MCP connector](https://glama.ai/mcp/connectors/com.bujusjujus/alerts/badges/score.svg)](https://glama.ai/mcp/connectors/com.bujusjujus/alerts)
   🔓 - Pokémon TCG restock alerts across US retailers: recent drops, MSRP, restock timing, webhooks. Tools need a free API key.
