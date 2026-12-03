@@ -498,7 +498,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Framevine](https://framevine.com/integrations) `https://mcp.framevine.com/mcp`
   [![Framevine MCP connector](https://glama.ai/mcp/connectors/com.framevine/framevine/badges/score.svg)](https://glama.ai/mcp/connectors/com.framevine/framevine)
   🔐 - Generate, extend and edit AI videos and images, then assemble them on a timeline.
-- [Framplates](https://framplates.com/developers) `https://framplates.com/mcp`
+- [Framplates](https://framplates.com/developers) `https://framplates.pages.dev/mcp`
   [![Framplates MCP connector](https://glama.ai/mcp/connectors/com.framplates/framplates/badges/score.svg)](https://glama.ai/mcp/connectors/com.framplates/framplates)
   🔓 - Search 18,000+ free and paid Framer website templates by keyword, category, feature and creator.
 - [Gradients Studio](https://www.gradients.studio/mcp) `https://www.gradients.studio/mcp`
