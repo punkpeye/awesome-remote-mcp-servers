@@ -5455,6 +5455,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ReplyNodes](https://replynodes.com) `https://mcp.replynodes.com/mcp`
   [![ReplyNodes MCP connector](https://glama.ai/mcp/connectors/com.replynodes/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.replynodes/mcp)
   🔓 - Web search, extraction and public-data tools for agent research.
+- [Rightmark](https://rightmark.ai/connect-ai/) `https://mcp.rightmark.ai/mcp`
+  [![Rightmark MCP connector](https://glama.ai/mcp/connectors/ai.rightmark/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.rightmark/mcp)
+  🔓 - Private AI training-data licensing: dataset appraisals across 13 families, lot search, and demand briefs.
 - [Sayod 111 Intelligence](https://sayod111.github.io/) `https://sayod111-mcp-gateway.sayodyalawi.workers.dev/mcp`
   [![Sayod 111 Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp)
   🔓 - Discover data tools for e-commerce stores, hiring signals, and financial advisers.
