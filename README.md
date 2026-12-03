@@ -2622,6 +2622,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Knoww](https://knoww.app) `https://mcp.knoww.app/mcp`
   [![Knoww MCP connector](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww/badges/score.svg)](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww)
   🔐 - Read-only Polymarket search, market details, order books, price history, and interactive market cards.
+- [Konfirmu](https://github.com/silvadvp-del/konfirmu-mcp) `https://mcp.2-29-155-209.sslip.io/mcp`
+  [![Konfirmu MCP connector](https://glama.ai/mcp/connectors/io.github.silvadvp-del/konfirmu/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.silvadvp-del/konfirmu)
+  🔓 - Deterministic EU verification: Decimal(28) math (EU APR, VAT, Price/SAC), GLEIF/OpenAlex entities, Ed25519 receipts.
 - [Konverter Pro](https://konverter-pro.de) `https://konverter-pro.de/api/v1/mcp`
   [![Konverter Pro MCP connector](https://glama.ai/mcp/connectors/de.konverter-pro/konverter-pro/badges/score.svg)](https://glama.ai/mcp/connectors/de.konverter-pro/konverter-pro)
   🔓 - German bank statements and PayPal, SumUp or Stripe reports to verified DATEV, Lexware or MT940 files; pay per job.
