@@ -3104,6 +3104,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fast Food Index](https://fastfoodindex.com/api/) `https://api.fastfoodindex.com/mcp`
   [![Fast Food Index MCP connector](https://glama.ai/mcp/connectors/com.fastfoodindex/fast-food-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.fastfoodindex/fast-food-index)
   🔓 - Real menu prices from 10 US chains — Big Mac Index by state, medians, price changes. Free, no key.
+- [findbyo](https://findbyo.com/mcp/) `https://api.findbyo.com/mcp`
+  [![findbyo MCP connector](https://glama.ai/mcp/connectors/com.findbyo/findbyo/badges/score.svg)](https://glama.ai/mcp/connectors/com.findbyo/findbyo)
+  🔓 - Check if a restaurant is BYO and find BYO venues nearby, with corkage fees, across Australia, NZ and 14 cities.
 - [G-Guest](https://g-guest.app/developers) `https://g-guest.app/api/mcp`
   [![G-Guest MCP connector](https://glama.ai/mcp/connectors/app.g-guest/g-guest/badges/score.svg)](https://glama.ai/mcp/connectors/app.g-guest/g-guest)
   🔓 - Check live availability and book, look up or cancel a table at real restaurants and local businesses.
