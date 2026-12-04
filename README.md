@@ -6796,6 +6796,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [turva.dev](https://turva.dev) `https://mcp.turva.dev/mcp`
   [![turva.dev MCP connector](https://glama.ai/mcp/connectors/dev.turva/turva-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.turva/turva-mcp)
   🔓 - Read the turva.dev service catalog, pricing, agent-readiness score, and published security scan results.
+- [Unstainly](https://unstainly.com/tools/mcp-server/) `https://unstainly.com/mcp`
+  [![Unstainly MCP connector](https://glama.ai/mcp/connectors/com.unstainly/stains/badges/score.svg)](https://glama.ai/mcp/connectors/com.unstainly/stains)
+  🔓 - Look up stain steps by fabric, safer cleaners, never-mix warnings, and laundry care symbols.
 - [ValorAI MCP](https://www.tryvalor.ai) `https://www.tryvalor.ai/mcp/public`
   [![ValorAI MCP connector](https://glama.ai/mcp/connectors/io.github.jchacker5/valor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jchacker5/valor-mcp)
   🔓 - Free, read-only VA disability help: claims Q&A with VA.gov sources, BDD checklist, rating math.
