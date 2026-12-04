@@ -2137,6 +2137,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sunrise-Sunset.org](https://sunrise-sunset.org/mcp) `https://api.sunrise-sunset.org/mcp`
   [![Sunrise-Sunset.org MCP connector](https://glama.ai/mcp/connectors/org.sunrise-sunset/sun-times/badges/score.svg)](https://glama.ai/mcp/connectors/org.sunrise-sunset/sun-times)
   🔓 - Sunrise, sunset, twilight, golden hour and moon times for any place and date, worldwide.
+- [Taiwan ESG](https://cubelv.com/en/mcp/taiwan-esg/) `https://app-api.cubelv.com/mcp/taiwan-esg`
+  [![Taiwan ESG MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-esg/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-esg)
+  🔓 - Taiwan ESG in English: company emissions and disclosures, carbon fees, carbon offsets, grid factors.
+- [Taiwan Weather](https://cubelv.com/en/mcp/taiwan-weather/) `https://app-api.cubelv.com/mcp/taiwan-weather`
+  [![Taiwan Weather MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-weather/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-weather)
+  🔓 - Taiwan weather in English: forecasts, typhoons, work and school closures, earthquakes, air quality.
 - [thirdtrail](https://thirdtrail.life/docs/mcp/) `https://thirdtrail.life/mcp`
   [![thirdtrail MCP connector](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail)
   🔓 - Elevation-corrected sunrise, sunset, twilight, moon, solar irradiance, prayer and tide times; paid key to call tools.
@@ -2281,6 +2287,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Taiwan IPO Lottery](https://cubelv.com/en/mcp/taiwan-ipo-lottery/) `https://app-api.cubelv.com/mcp/taiwan-ipo-lottery`
+  [![Taiwan IPO Lottery MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-ipo-lottery/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-ipo-lottery)
+  🔓 - Taiwan IPO share lottery in English: open applications, price spread, draw dates, winning rates.
+- [Taiwan Receipt Lottery](https://cubelv.com/en/mcp/taiwan-receipt-lottery/) `https://app-api.cubelv.com/mcp/taiwan-receipt-lottery`
+  [![Taiwan Receipt Lottery MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-receipt-lottery/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-receipt-lottery)
+  🔓 - Taiwan receipt lottery in English: winning numbers, receipt checks, prize amounts, claim periods.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
