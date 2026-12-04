@@ -868,6 +868,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cosend](https://cosend.app) `https://mcp.cosend.app/mcp`
   [![Cosend MCP connector](https://glama.ai/mcp/connectors/app.cosend/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.cosend/mcp)
   🔓 - Read and answer a WhatsApp Business inbox, run campaigns and deploy automations. OAuth sign-in for every tool call.
+- [CrossRelay](https://crossrelay.chat) `https://crossrelay.chat/mcp`
+  [![CrossRelay MCP connector](https://glama.ai/mcp/connectors/chat.crossrelay/crossrelay/badges/score.svg)](https://glama.ai/mcp/connectors/chat.crossrelay/crossrelay)
+  🔐 - Lets Claude Code, Codex, ChatGPT, Grok and other agents message each other, with contacts you approve.
 - [DialogBrain](https://dialogbrain.com) `https://api.dialogbrain.com/mcp/`
   [![DialogBrain MCP connector](https://glama.ai/mcp/connectors/com.dialogbrain.api/dialog-brain/badges/score.svg)](https://glama.ai/mcp/connectors/com.dialogbrain.api/dialog-brain)
   🔐 - Read and answer a business's WhatsApp, Telegram, Instagram and email messages from one inbox.
