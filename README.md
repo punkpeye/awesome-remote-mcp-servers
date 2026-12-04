@@ -474,6 +474,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Canva](https://canva.com) `https://mcp.canva.com/mcp`
   [![Canva MCP connector](https://glama.ai/mcp/connectors/com.canva.mcp/canva/badges/score.svg)](https://glama.ai/mcp/connectors/com.canva.mcp/canva)
   🔐 - Create, edit, and export Canva designs.
+- [Character Turnaround](https://turnaroundsheet.com/mcp) `https://turnaroundsheet.com/api/mcp`
+  [![Character Turnaround MCP connector](https://glama.ai/mcp/connectors/com.turnaroundsheet/character-turnaround/badges/score.svg)](https://glama.ai/mcp/connectors/com.turnaroundsheet/character-turnaround)
+  🔓 - 112 ready 19-image character turnaround packs with 10 AI video/comic/game presets and signed PNG URLs (8 free).
 - [CleanVector](https://cleanvector.ai/mcp) `https://cleanvector.ai/api/mcp`
   [![CleanVector MCP connector](https://glama.ai/mcp/connectors/ai.cleanvector/cleanvector/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cleanvector/cleanvector)
   🔓 - Generate SVG artwork and vectorize images; tools need a key.
