@@ -4185,6 +4185,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [stillindexed](https://stillindexed.com/mcp) `https://api.stillindexed.com/mcp`
   [![stillindexed MCP connector](https://glama.ai/mcp/connectors/com.stillindexed/seo-checkers/badges/score.svg)](https://glama.ai/mcp/connectors/com.stillindexed/seo-checkers)
   🔓 - Indexability, robots.txt, sitemap, TLS, domain-expiry and AI-crawler checks for any URL; no account.
+- [Stringers](https://stringers.io/en/start.html) `https://stringers.io/mcp`
+  [![Stringers MCP connector](https://glama.ai/mcp/connectors/io.stringers/stringers/badges/score.svg)](https://glama.ai/mcp/connectors/io.stringers/stringers)
+  🔐 - Indie mobile app intelligence across 520K+ App Store apps, paywall teardowns, ad libraries, and daily growth signals.
 - [SubmitMyStartup](https://submitmystartup.com/) `https://submitmystartup.com/mcp`
   [![SubmitMyStartup MCP connector](https://glama.ai/mcp/connectors/com.submitmystartup/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.submitmystartup/mcp)
   🔓 - Searches a free list of startup directories and launch sites with real submission results.
