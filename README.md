@@ -3838,7 +3838,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Query GA4, Google Ads and Search Console: reports, funnels, search terms, keyword ideas and URL inspection.
 - [CheckNewBrands](https://checknewbrands.com) `https://api.checknewbrands.com/mcp`
   [![CheckNewBrands MCP connector](https://glama.ai/mcp/connectors/com.checknewbrands/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.checknewbrands/mcp)
-  🔑 - Live ICANN RDAP domain checks (73+ TLDs), 31+ social handle checks, trademark pre-check signals, and brand comparison.
+  🔓 - Live ICANN RDAP domain checks (73+ TLDs), 31+ social handle checks, trademark pre-checks, and brand comparison; tools need an API key.
 - [ChimpanSEO](https://chimpanseo.app) `https://chimpanseo.app/api/mcp`
   [![ChimpanSEO MCP connector](https://glama.ai/mcp/connectors/app.chimpanseo/chimpanseo/badges/score.svg)](https://glama.ai/mcp/connectors/app.chimpanseo/chimpanseo)
   🔓 - Generate, schedule and publish GEO/AEO-optimized articles to WordPress; tools need an account.
