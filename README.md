@@ -4424,7 +4424,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Edit your own videos from chat: cut footage, add captions and motion graphics, and export an editable timeline.
 - [ClipAI](https://clipai.online/mcp) `https://clipai.online/api/mcp`
   [![ClipAI MCP connector](https://glama.ai/mcp/connectors/io.github.isi1314/clipai-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.isi1314/clipai-mcp)
-  🔐 - Turn long videos into scored, captioned 9:16 clips, then render and schedule them to TikTok, Instagram and YouTube.
+  🔐 - Turn long videos into scored, captioned 9:16 clips, then render and schedule them to TikTok, YouTube, Threads and more.
 - [CLIPCLIPER](https://clipcliper.com/mcp) `https://clipcliper.com/mcp`
   [![CLIPCLIPER MCP connector](https://glama.ai/mcp/connectors/com.clipcliper/clipcliper/badges/score.svg)](https://glama.ai/mcp/connectors/com.clipcliper/clipcliper)
   🔓 - Timestamped transcripts, chapters and clip ideas from YouTube, Twitch, Kick or TikTok links.
