@@ -2119,6 +2119,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Korea Ocean Leisure](https://korea-ocean-mcp.picks-site.workers.dev/) `https://korea-ocean-mcp.picks-site.workers.dev/mcp`
   [![Korea Ocean Leisure MCP connector](https://glama.ai/mcp/connectors/io.github.sean-park-funda/korea-ocean-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sean-park-funda/korea-ocean-mcp)
   🔓 - Korean tide times for 42 stations plus fishing, mudflat, beach, surf and scuba forecasts.
+- [Linker EU BESS Grid Reference](https://de-linker.com/eu-grid-compliance/) `https://eu-bess-grid-mcp.srchesterjohn.workers.dev/mcp`
+  [![Linker EU BESS Grid Reference MCP connector](https://glama.ai/mcp/connectors/io.github.Linker-Technology-GmbH/eu-bess-grid-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Linker-Technology-GmbH/eu-bess-grid-mcp)
+  🔓 - Read-only EU C&I BESS (30 kW–5 MWh) grid rules (VDE 4105/4110), CN 2026/ADR, and OEM pairing reference.
 - [Meteosource](https://mcp.meteosource.com) `https://mcp.meteosource.com/mcp`
   [![Meteosource MCP connector](https://glama.ai/mcp/connectors/com.meteosource.mcp/weather-mcp-server-by-meteosource/badges/score.svg)](https://glama.ai/mcp/connectors/com.meteosource.mcp/weather-mcp-server-by-meteosource)
   🔓 - Forecasts, severe-weather alerts, air quality, 20 years of history, solar and wind production; free API key needed.
