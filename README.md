@@ -1518,6 +1518,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NAIF Gravity](https://naifgravity.com/) `https://naifgravity.com/mcp`
   [![NAIF Gravity MCP connector](https://glama.ai/mcp/connectors/io.github.naief9961-tech/naif-fixgraph/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.naief9961-tech/naif-fixgraph)
   🔓 - Diagnose MCP, x402, API auth and webhook failures, then request bounded repair through the existing NAIF service.
+- [NativeCluster](https://www.nativecluster.com/docs/mcp?ref=awesome-remote-mcp) `https://www.nativecluster.com/mcp`
+  [![NativeCluster MCP connector](https://glama.ai/mcp/connectors/com.nativecluster/nativecluster/badges/score.svg)](https://glama.ai/mcp/connectors/com.nativecluster/nativecluster)
+  🔓 - Answers from NativeCluster's website: whether a Mac runs it, which models fit, install steps, Store apps and docs.
 - [naxytra](https://naxytra.com/agents) `https://xytara-mcp-executor.onrender.com/mcp`
   [![naxytra MCP connector](https://glama.ai/mcp/connectors/com.naxytra/xytara-mcp-executor/badges/score.svg)](https://glama.ai/mcp/connectors/com.naxytra/xytara-mcp-executor)
   🔓 - Deterministic EVM/crypto, x402 and text tools (hashing, ABI, EIP-712, Merkle); pay per call in USDC on Base.
