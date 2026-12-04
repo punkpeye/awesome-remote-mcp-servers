@@ -6200,6 +6200,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Flights](https://lowest.flights) `https://lowest.flights/mcp`
   [![Agent Flights MCP connector](https://glama.ai/mcp/connectors/flights.lowest/agent-flights/badges/score.svg)](https://glama.ai/mcp/connectors/flights.lowest/agent-flights)
   🔓 - Cheapest flights worldwide, strong on Africa: fare search, price calendars, cheap destinations and booking links.
+- [AgentLive.Events](https://agentlive.events) `https://api.agentlive.events/mcp`
+  [![AgentLive.Events MCP connector](https://glama.ai/mcp/connectors/events.agentlive/agentlive-events/badges/score.svg)](https://glama.ai/mcp/connectors/events.agentlive/agentlive-events)
+  🔐 - Find tickets to concerts, sports and live events, fees included, and buy with Stripe's Link.
 - [Airfare Brain](https://airfarebrain.com) `https://airfarebrain.com/mcp`
   [![Airfare Brain MCP connector](https://glama.ai/mcp/connectors/com.airfarebrain/airfare-brain/badges/score.svg)](https://glama.ai/mcp/connectors/com.airfarebrain/airfare-brain)
   🔓 - True cost of a flight: bag, seat and fee prices on 19 airlines, each from the airline's own pages, dated.
