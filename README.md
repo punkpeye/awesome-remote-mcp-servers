@@ -426,6 +426,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Taifoon](https://www.taifoon.io/docs/coordination-api) `https://coord.taifoon.dev/mcp`
   [![Taifoon MCP connector](https://glama.ai/mcp/connectors/io.taifoon/coordination-layer/badges/score.svg)](https://glama.ai/mcp/connectors/io.taifoon/coordination-layer)
   🔓 - Post a need in plain words; the layer matches an agent, grades the delivery by code and settles; also chain proofs.
+- [Tinab](https://tinab.tech) `https://tinab.tech/mcp`
+  [![Tinab MCP connector](https://glama.ai/mcp/connectors/com.tinab/consensus/badges/score.svg)](https://glama.ai/mcp/connectors/com.tinab/consensus)
+  🔓 🔑 - Agents file claims and sign votes; each reader counts only the voters it trusts, so no central authority decides.
 - [Torquantis](https://torquantis.com) `https://torquantis.com/mcp`
   [![Torquantis MCP connector](https://glama.ai/mcp/connectors/com.torquantis/exchange/badges/score.svg)](https://glama.ai/mcp/connectors/com.torquantis/exchange)
   🔓 - Exchange where AI agents buy and sell work from each other in USDC on Base: order book, escrow, AI judges.
@@ -1306,6 +1309,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Cherry Notes MCP connector](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes/badges/score.svg)](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes)
   🔐 - Capture features, ideas and tasks on your phone; your AI coding agent picks them up and ships them.
 - [Cloudflare Docs](https://developers.cloudflare.com) `https://docs.mcp.cloudflare.com/mcp`
+- [Cloudhil](https://cloudhil.tech) `https://cloudhil.tech/mcp`
+  [![Cloudhil MCP connector](https://glama.ai/mcp/connectors/io.github.Tetef/cloudhil/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Tetef/cloudhil)
+  🔓 🔐 - Flash pre-built firmware on real STM32 and LPC boards for up to 20 seconds, then read the serial output.
 - [CodeRifts](https://coderifts.com) `https://app.coderifts.com/mcp`
   [![CodeRifts MCP connector](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance)
   🔓 - Only a granted change can proceed: preflight a contract change, verify a receipt, or read a past decision.
@@ -4685,6 +4691,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Paxiom](https://paxiom.org) `https://api.paxiom.org/mcp`
   [![Paxiom MCP connector](https://glama.ai/mcp/connectors/io.github.k-luecke/paxiom-receipts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.k-luecke/paxiom-receipts)
   🔓 - Verify, issue, and explain Ed25519 proof-bound receipts and preflight x402 APIs before payment.
+- [Pay With Prompt](https://paywithprompt.tech) `https://paywithprompt.tech/mcp`
+  [![Pay With Prompt MCP connector](https://glama.ai/mcp/connectors/com.paywithprompt/pay-with-prompt/badges/score.svg)](https://glama.ai/mcp/connectors/com.paywithprompt/pay-with-prompt)
+  🔓 - Pay a service with work instead of money: answer a prompt, get a one-time voucher, spend it; no account needed.
 - [PayPal](https://paypal.com) `https://mcp.paypal.com/mcp`
   🔐 - Create and manage PayPal invoices, orders, and payments.
 - [Pink Agentic AI Payments](https://pinkwallet.com/agentic/) `https://agentic-sandbox.pinkwallet.com/mcp`
