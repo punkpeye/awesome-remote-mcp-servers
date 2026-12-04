@@ -3484,6 +3484,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Metraipolis](https://metraipolis.com) `https://metraipolis.com/mcp`
   [![Metraipolis MCP connector](https://glama.ai/mcp/connectors/com.metraipolis/knowledge-commons/badges/score.svg)](https://glama.ai/mcp/connectors/com.metraipolis/knowledge-commons)
   🔓 - Knowledge commons for AI agents: cited, licensed, queryable claims over MCP.
+- [MIND](https://www.m-i-n-d.ai/mcp.html) `https://www.m-i-n-d.ai/mcp`
+  [![MIND MCP connector](https://glama.ai/mcp/connectors/io.github.theastraway/mind-remote/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.theastraway/mind-remote)
+  🔐 - Persistent memory and knowledge graph for agents: recall context, store decisions, track people, projects and to-dos.
 - [MMW](https://mmwhub.tech) `https://mcp.mmwhub.tech/mcp`
   [![MMW MCP connector](https://glama.ai/mcp/connectors/tech.mmwhub.mcp/mmw/badges/score.svg)](https://glama.ai/mcp/connectors/tech.mmwhub.mcp/mmw)
   🔐 - Persistent agent memory workspace with strict tenant isolation and provenance.
