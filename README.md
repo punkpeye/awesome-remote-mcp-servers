@@ -6602,6 +6602,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Poly-Glot AI Workspace](https://hmoses.github.io/dev-guide.html) `https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp`
   [![Poly-Glot AI Workspace MCP connector](https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace)
   🔓 - Multilingual prompt workspace with 1,000+ templates in 35 languages, Compare Mode, and BYOM.
+- [Quarry](https://157.151.211.193.sslip.io/) `https://157.151.211.193.sslip.io/mcp`
+  [![Quarry MCP connector](https://glama.ai/mcp/connectors/io.github.ryansthunderbolt-del/quarry-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ryansthunderbolt-del/quarry-mcp)
+  🔑 - Pay-per-call tools for agents: slot lookup and holds, invoices, bid comparison, route costing, and contract clause scans, paid from prepaid credit packs with HTTP 402 when short.
 - [QuillHub](https://quillhub.ai/en/help/mcp-claude-cursor) `https://mcp.quillhub.ai/mcp`
   [![QuillHub MCP connector](https://glama.ai/mcp/connectors/ai.quillhub/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.quillhub/mcp)
   🔐 - Search meeting transcripts, pull decisions and action items, and transcribe files and links.
