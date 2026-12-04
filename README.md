@@ -2981,6 +2981,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Trust Check](https://trust-check.gm-tools.workers.dev) `https://trust-check.gm-tools.workers.dev/mcp`
   [![Trust Check MCP connector](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check)
   🔓 - Safety check for a Base token or address before you trade or pay it; USDC per call via x402.
+- [UK & France company registry lookup](https://apify.com/attentive_sunshine_2r9/company-registry-lookup) `https://mcp.apify.com/?tools=attentive_sunshine_2r9/company-registry-lookup`
+  [![UK & France company registry lookup MCP connector](https://glama.ai/mcp/connectors/io.github.RLouw/company-registry-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.RLouw/company-registry-lookup)
+  🔐 - Look up a UK or French company by name, number, or domain from official registers.
 - [Unlock Pulse](https://billibo6.github.io/unlockpulse/ai.html) `https://unlockpulse-mcp.unlockpulse.workers.dev/mcp`
   [![Unlock Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse)
   🔓 - Token unlock calendar for the next 60 days, rated by size vs circulating supply, with past-unlock price history.
@@ -3335,6 +3338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
+- [Company job lookup (ATS)](https://apify.com/attentive_sunshine_2r9/company-jobs-lookup) `https://mcp.apify.com/?tools=attentive_sunshine_2r9/company-jobs-lookup`
+  [![Company job lookup (ATS) MCP connector](https://glama.ai/mcp/connectors/io.github.RLouw/company-jobs-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.RLouw/company-jobs-lookup)
+  🔐 - Look up a company's open jobs from Greenhouse, Lever, Ashby, Workable, or SmartRecruiters.
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
