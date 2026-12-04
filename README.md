@@ -3341,6 +3341,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [Ontoloji.org](https://ontoloji.org/en) `https://ontoloji.org/mcp`
+  [![Ontoloji.org MCP connector](https://glama.ai/mcp/connectors/org.ontoloji/ontology-reference/badges/score.svg)](https://glama.ai/mcp/connectors/org.ontoloji/ontology-reference)
+  🔓 - Search bilingual (EN/TR) CC BY 4.0 Enterprise AI Ontology definitions, SQL chasm-trap patterns and 26 ERP, CRM, MES and MCP architecture guides.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
