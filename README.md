@@ -1031,6 +1031,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Docs MD](https://docs-md.com/agents) `https://docs-md.com/api/mcp`
   [![Docs MD MCP connector](https://glama.ai/mcp/connectors/com.docs-md/markdown-share/badges/score.svg)](https://glama.ai/mcp/connectors/com.docs-md/markdown-share)
   🔓 - Publish markdown as a rendered link with an expiry, read shares back as markdown, update or delete them.
+- [EazyReader](https://eazyreader.ai) `https://eazyreader.ai/mcp`
+  [![EazyReader MCP connector](https://glama.ai/mcp/connectors/ai.eazyreader/eazy-reader/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eazyreader/eazy-reader)
+  🔓 - Opens agent-written Markdown in a calm reading view, or publishes it as an unlisted link that expires.
 - [Fantasma](https://www.fantasma.io/mcp) `https://www.fantasma.io/api/mcp`
   [![Fantasma MCP connector](https://glama.ai/mcp/connectors/io.fantasma/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.fantasma/mcp)
   🔐 - Design Ghost themes from chat: pages, styles, patterns and previews, then publish to your Ghost site.
