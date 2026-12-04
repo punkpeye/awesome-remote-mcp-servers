@@ -6530,6 +6530,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [formset](https://www.getformset.com) `https://mcp.getformset.com/mcp`
   [![formset MCP connector](https://glama.ai/mcp/connectors/com.getformset/formset/badges/score.svg)](https://glama.ai/mcp/connectors/com.getformset/formset)
   🔐 - Describe a form in chat and get a hosted, shareable form back; ask about the answers in the same conversation.
+- [Founden](https://founden.ai/mcp) `https://founden.ai/v1/founden/mcp`
+  [![Founden MCP connector](https://glama.ai/mcp/connectors/ai.founden/founden/badges/score.svg)](https://glama.ai/mcp/connectors/ai.founden/founden)
+  🔓 - Sketch the company you want to start, with its first pages and domains checked, and open it in Founden to build.
 - [FoundRole](https://www.foundrole.com/ai-search-mcp) `https://www.foundrole.com/mcp`
   [![FoundRole MCP connector](https://glama.ai/mcp/connectors/io.github.foundrole/jobs-mcp-proxy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.foundrole/jobs-mcp-proxy)
   🔐 - Search jobs from company career pages, checked for ghost risk, pay vs market and visa sponsorship; track applications.
