@@ -1881,6 +1881,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![NaKus MCP connector](https://glama.ai/mcp/connectors/sk.nakus/na-kus-unit-price/badges/score.svg)](https://glama.ai/mcp/connectors/sk.nakus/na-kus-unit-price)
   🔓 - Slovak landed unit prices (€/piece, €/kg, €/wash) with nakus.sk buy_url — no Heureka.
 - [Nexez](https://nexez.ai/agents) `https://nexez.app/mcp`
+  [![Nexez MCP connector](https://glama.ai/mcp/connectors/ai.nexez/commerce/badges/score.svg)](https://glama.ai/mcp/connectors/ai.nexez/commerce)
   🔓 - Search merchants, inspect offers, and validate checkout or negotiation before buying.
 - [NFC Tap Builder by Tap.Giving](https://tap.giving) `https://tap.giving/mcp`
   [![NFC Tap Builder by Tap.Giving MCP connector](https://glama.ai/mcp/connectors/giving.tap/nfc-tap-builder-by-tapgiving/badges/score.svg)](https://glama.ai/mcp/connectors/giving.tap/nfc-tap-builder-by-tapgiving)
