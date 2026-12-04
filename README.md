@@ -3974,6 +3974,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![IndustryLens MCP connector](https://glama.ai/mcp/connectors/com.industry-lens/mcp-public/badges/score.svg)](https://glama.ai/mcp/connectors/com.industry-lens/mcp-public)
   🔓 - Competitive intelligence on B2B SaaS markets: competitor profiles, strategic moves, pricing changes and reports.
   
+- [inReels](https://www.inreels.ai/connect) `https://www.inreels.ai/api/mcp`
+  [![inReels MCP connector](https://glama.ai/mcp/connectors/ai.inreels/in-reels/badges/score.svg)](https://glama.ai/mcp/connectors/ai.inreels/in-reels)
+  🔐 - Make UGC video ads, product videos, images and voiceovers from a product link or photo (Seedance, Kling, Veo); every run is priced before it starts.
+
 - [Jepto](https://www.jepto.com/integration/mcp) `https://mcp.jepto.com`
   [![Jepto MCP connector](https://glama.ai/mcp/connectors/com.jepto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.jepto/mcp)
   🔐 - Query live Google Ads, GA4, Search Console, Meta Ads and Google Business Profile data, and manage KPIs and budgets.
