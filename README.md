@@ -1897,6 +1897,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OneFindMe](https://onefindme.com) `https://onefindme.com/mcp`
   [![OneFindMe MCP connector](https://glama.ai/mcp/connectors/com.onefindme/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.onefindme/search)
   🔓 - Search AliExpress in any language and get listings with price, rating, orders and a link.
+- [opencommerce](https://opencommerce.sh) `https://shop.opencommerce.sh/mcp?ref=awesome-remote-mcp-servers`
+  [![opencommerce MCP connector](https://glama.ai/mcp/connectors/sh.opencommerce/shop/badges/score.svg)](https://glama.ai/mcp/connectors/sh.opencommerce/shop)
+  🔐 - Search millions of online stores for the best price and buy; nothing is bought until you approve it.
 - [OpenRobotKits](https://openrobotkits.com/for-agents/) `https://openrobotkits.com/mcp`
   [![OpenRobotKits MCP connector](https://glama.ai/mcp/connectors/com.openrobotkits/openrobotkits/badges/score.svg)](https://glama.ai/mcp/connectors/com.openrobotkits/openrobotkits)
   🔓 - Live prices, stock and sellers for open-source robot kits (SO-101, Reachy Mini, Stringman). Read-only.
