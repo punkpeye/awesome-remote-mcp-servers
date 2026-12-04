@@ -1775,6 +1775,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Artemis pour pharmacies](https://sydera.ai/artemis) `https://artemis.sydera.ai/mcp`
   [![Artemis pour pharmacies MCP connector](https://glama.ai/mcp/connectors/ai.sydera/artemis/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sydera/artemis)
   🔐 - Read-only access to a French pharmacy's own sales, stock and margins, by product and month. No patient data.
+- [Ateliq](https://ateliq.co) `https://ateliq.co/api/mcp`
+  [![Ateliq MCP connector](https://glama.ai/mcp/connectors/co.ateliq/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.ateliq/mcp)
+  🔓 - AI for fashion and jewellery brands: search ateliq.co, read products, prices and AI agents, gold price, request a demo.
 - [Avahit](https://avahit.com) `https://avahit.com/api/mcp`
   [![Avahit MCP connector](https://glama.ai/mcp/connectors/com.avahit/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.avahit/catalog)
   🔓 - Search products from brand stores with prices re-checked daily, find alternatives and read price history.
