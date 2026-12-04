@@ -4386,6 +4386,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [52juben Short-Drama & AI Comic-Drama Showcase](https://52juben.com/show/tools/) `https://52juben.com/show/api/public/mcp`
+  [![52juben Short-Drama & AI Comic-Drama Showcase MCP connector](https://glama.ai/mcp/connectors/com.52juben/52juben-short-drama-and-ai-comic-drama-showcase/badges/score.svg)](https://glama.ai/mcp/connectors/com.52juben/52juben-short-drama-and-ai-comic-drama-showcase)
+  🔓 - Search 780+ Chinese vertical short-drama & AI comic-drama breakdowns, sample scripts, Hongguo radar, and lint screenplays.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
