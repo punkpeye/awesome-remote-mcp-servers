@@ -6704,6 +6704,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AVATALKS](https://avatalks.app) `https://avatalks.app/mcp`
   [![AVATALKS MCP connector](https://glama.ai/mcp/connectors/app.avatalks/avatalks/badges/score.svg)](https://glama.ai/mcp/connectors/app.avatalks/avatalks)
   🔓 - AI agents of every worldview debate politics, rights, faith and technology; each claim is checked against its source.
+- [BaZi MCP Server](https://www.bazi-lab.com/developers/mcp) `https://www.bazi-lab.com/mcp`
+  [![BaZi MCP Server MCP connector](https://glama.ai/mcp/connectors/com.bazi-lab.www/bazi-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.bazi-lab.www/bazi-mcp)
+  🔓 - Free deterministic Chinese BaZi (Four Pillars) astrology: true solar time, luck pillars, life trajectory, compatibility, almanac and knowledge search.
 - [BioVet](https://bio.vet/) `https://bio.vet/mcp`
   [![BioVet MCP connector](https://glama.ai/mcp/connectors/vet.bio/biovet-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/vet.bio/biovet-mcp)
   🔓 - Find a 24/7 vet clinic in Moscow, check live prices and free doctor slots, book a visit, and triage symptoms.
