@@ -2960,6 +2960,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TradingCalc](https://tradingcalc.io) `https://tradingcalc.io/api/mcp`
   [![TradingCalc MCP connector](https://glama.ai/mcp/connectors/io.github.SKalinin909/tradingcalc/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SKalinin909/tradingcalc)
   🔓 - Deterministic crypto futures, on-chain risk, and prediction-market math — 31 tools, not AI estimates.
+- [TradingLookup](https://tradinglookup.com/for-ai-agents/) `https://tradinglookup.com/mcp/directory`
+  [![TradingLookup Open Data MCP connector](https://glama.ai/mcp/connectors/io.github.tradinglookup/data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tradinglookup/data)
+  🔓 - Read-only CC BY 4.0 financial data: prop firm pricing and rule changes, retail CFD loss rates, crypto exchange access, economic calendars, and global market hours.
 - [TradingMCP](https://tradingmcp.ai) `https://mcp.cryptosieve.com/mcp`
   [![TradingMCP MCP connector](https://glama.ai/mcp/connectors/io.github.atilaahmettaner/tradingview-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.atilaahmettaner/tradingview-mcp)
   🔓 - Market screeners, technical analysis, backtests and charts for crypto, stocks and FX; tool calls need an API key.
