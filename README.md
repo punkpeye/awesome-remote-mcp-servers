@@ -2020,6 +2020,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Calculator for Grading](https://calculatorforgrading.com/ai-assistants/) `https://calculatorforgrading.com/mcp`
   [![Calculator for Grading MCP connector](https://glama.ai/mcp/connectors/com.calculatorforgrading/calculatorforgrading/badges/score.svg)](https://glama.ai/mcp/connectors/com.calculatorforgrading/calculatorforgrading)
   🔓 - Grade from questions wrong, score needed on a final, weighted grade, GPA, SAT/ACT/MCAT practice scores; read-only.
+- [Demo Maker Pro](https://demomakerpro.com/docs/connect-ai-apps) `https://app.demomakerpro.com/mcp`
+  [![Demo Maker Pro MCP connector](https://glama.ai/mcp/connectors/com.demomakerpro/demo-maker-pro/badges/score.svg)](https://glama.ai/mcp/connectors/com.demomakerpro/demo-maker-pro)
+  🔐 - Write or improve tooltips, translate, check and publish interactive software demos with a shareable link.
 - [DesarrolloMCP](https://desarrollomcp.com/servidor-mcp) `https://desarrollomcp.com/mcp`
   [![DesarrolloMCP MCP connector](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp)
   🔓 - Spanish-language MCP course: search and read lessons and articles; optional OAuth sign-in for your progress.
