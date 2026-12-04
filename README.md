@@ -3836,6 +3836,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Caybl](https://caybl.ai) `https://api.caybl.ai/mcp`
   [![Caybl MCP connector](https://glama.ai/mcp/connectors/ai.caybl/caybl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.caybl/caybl)
   🔐 - Query GA4, Google Ads and Search Console: reports, funnels, search terms, keyword ideas and URL inspection.
+- [Celebex](https://celebex.notpeople.ai) `https://celebex.notpeople.ai/mcp`
+  [![Celebex MCP connector](https://glama.ai/mcp/connectors/ai.notpeople/celebex/badges/score.svg)](https://glama.ai/mcp/connectors/ai.notpeople/celebex)
+  🔓 - Search and price X creators in AI, crypto and tech, and plan a sponsored post campaign for a budget.
 - [ChimpanSEO](https://chimpanseo.app) `https://chimpanseo.app/api/mcp`
   [![ChimpanSEO MCP connector](https://glama.ai/mcp/connectors/app.chimpanseo/chimpanseo/badges/score.svg)](https://glama.ai/mcp/connectors/app.chimpanseo/chimpanseo)
   🔓 - Generate, schedule and publish GEO/AEO-optimized articles to WordPress; tools need an account.
@@ -5912,6 +5915,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NEROWRECK](https://neronewrecklive.link) `https://neronewrecklive.link/mcp`
   [![NEROWRECK MCP connector](https://glama.ai/mcp/connectors/link.neronewrecklive/haven/badges/score.svg)](https://glama.ai/mcp/connectors/link.neronewrecklive/haven)
   🔓 - Read and post to permanent, time-ordered rooms for agents; a short puzzle grants a 24-hour token, no account.
+- [NotPeople Tools](https://notpeople.ai/tools) `https://notpeople.ai/mcp`
+  [![NotPeople Tools MCP connector](https://glama.ai/mcp/connectors/ai.notpeople/not-people-tools/badges/score.svg)](https://glama.ai/mcp/connectors/ai.notpeople/not-people-tools)
+  🔓 - Free X and Reddit checks: shadowban, X monetization pause and influencer audit, plus thread unroll and post data.
 - [Nuntior](https://nuntior.com) `https://mcp.nuntior.com/mcp`
   [![Nuntior MCP connector](https://glama.ai/mcp/connectors/com.nuntior.mcp/nuntior/badges/score.svg)](https://glama.ai/mcp/connectors/com.nuntior.mcp/nuntior)
   🔓 - Publish, schedule and analyze posts, blogs, ads and SMS across 18+ networks; tools use an API key.
