@@ -4079,6 +4079,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Proxy](https://useproxy.dev) `https://mcp.useproxy.dev/mcp`
   [![Proxy MCP connector](https://glama.ai/mcp/connectors/dev.useproxy/proxy/badges/score.svg)](https://glama.ai/mcp/connectors/dev.useproxy/proxy)
   🔐 - Search Meta, Google, LinkedIn and TikTok ad libraries for competitor ads, creatives and transcripts.
+- [PublicRows SEO Data](https://publicrows.com/guides/seo-mcp-server/) `https://mcp.apify.com/?tools=publicrows/keyword-search-volume,publicrows/keyword-expansion,publicrows/serp-rank-checker,publicrows/ai-overview-checker,publicrows/backlinks-summary,publicrows/domain-ranked-keywords,publicrows/website-traffic-estimates,publicrows/amazon-keyword-research`
+  [![PublicRows SEO Data MCP connector](https://glama.ai/mcp/connectors/com.publicrows/seo-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.publicrows/seo-data)
+  🔐 - Google keyword volume and ideas, SERP ranks, AI Overview citations, backlinks and traffic, billed per row via Apify.
 - [QQQ AI Visibility Checker](https://qqq.ee/en/mcp-server/) `https://qqq.ee/mcp`
   [![QQQ AI Visibility Checker MCP connector](https://glama.ai/mcp/connectors/ee.qqq/ai-visibility/badges/score.svg)](https://glama.ai/mcp/connectors/ee.qqq/ai-visibility)
   🔓 - Free AI visibility check: AI crawler access, AI search readiness and brand citations in ChatGPT, Gemini, Perplexity.
@@ -5431,6 +5434,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ProxyCove](https://proxycove.com) `https://mcp.proxycove.com/mcp`
   [![ProxyCove MCP connector](https://glama.ai/mcp/connectors/com.proxycove/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.proxycove/mcp-server)
   🔓 - Buy and manage residential, mobile and datacenter proxies in 170+ countries, prepaid per GB.
+- [PublicRows Web Tools](https://publicrows.com/guides/web-search-mcp/) `https://mcp.apify.com/?tools=publicrows/web-search-api,publicrows/document-to-data,publicrows/website-contact-details,publicrows/domain-dns-whois,publicrows/google-maps-business-leads`
+  [![PublicRows Web Tools MCP connector](https://glama.ai/mcp/connectors/com.publicrows/web-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.publicrows/web-tools)
+  🔐 - Web search as JSON, PDF and image to data, website contacts, WHOIS/DNS and Google Maps leads, billed per row.
 - [PubRecords](https://mcp-pubrecords-production.up.railway.app) `https://mcp-pubrecords-production.up.railway.app/mcp/`
   [![PubRecords MCP connector](https://glama.ai/mcp/connectors/io.github.bch1212/pubrecords/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bch1212/pubrecords)
   🔓 - Search US company filings, SEC reports, federal court cases, spending awards, licenses, and entity records.
