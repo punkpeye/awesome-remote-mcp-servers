@@ -6260,6 +6260,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ExplorersMap Travel Log](https://explorersmap.net/mcp) `https://explorersmap.net/mcp`
   [![ExplorersMap Travel Log MCP connector](https://glama.ai/mcp/connectors/net.explorersmap/explorers-map-travel-log/badges/score.svg)](https://glama.ai/mcp/connectors/net.explorersmap/explorers-map-travel-log)
   🔓 - Travel log: mark countries, regions and places, build trips, read stats and rankings; tools need a key.
+- [FarOut](https://farout.now/mcp-server) `https://farout.now/mcp`
+  [![FarOut MCP connector](https://glama.ai/mcp/connectors/now.farout/experiences/badges/score.svg)](https://glama.ai/mcp/connectors/now.farout/experiences)
+  🔓 - Find intense experiences worldwide (summits, expeditions, flying lessons, lab access) with checked prices and dates.
 - [FindLocal Events](https://findlocal.community/mcp) `https://mcp.findlocal.community/mcp`
   [![FindLocal Events MCP connector](https://glama.ai/mcp/connectors/community.findlocal/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/community.findlocal/mcp)
   🔐 - Local events (gigs, comedy, trivia, readings, storytimes) and venues in US metros and London, by city or distance.
