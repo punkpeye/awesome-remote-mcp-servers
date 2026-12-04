@@ -4312,6 +4312,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [is it DNS?](https://isitdns.net) `https://isitdns.net/mcp`
   [![is it DNS? MCP connector](https://glama.ai/mcp/connectors/net.isitdns/isitdns/badges/score.svg)](https://glama.ai/mcp/connectors/net.isitdns/isitdns)
   🔓 - Dig any public resolver, audit or sweep a domain, walk a delegation, read the live resolver board; no key.
+- [Kyde Score](https://kyde.com) `https://score.kyde.com/mcp`
+  [![Kyde Score MCP connector](https://glama.ai/mcp/connectors/com.kyde/score/badges/score.svg)](https://glama.ai/mcp/connectors/com.kyde/score)
+  🔑 - Detect silent failures in your AI agents: alerts when an agent loops, drifts or gets hijacked.
 - [Lowdown](https://lowdown-proxy.vercel.app) `https://lowdown-proxy.vercel.app/mcp`
   [![Lowdown MCP connector](https://glama.ai/mcp/connectors/io.github.PetShopBros/lowdown-proxy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PetShopBros/lowdown-proxy)
   🔓 - Dated facts about public MCP servers: daily connectivity checks, tool definition changes, Registry and package status.
