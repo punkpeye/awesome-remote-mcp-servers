@@ -3442,6 +3442,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FoxNose Knowledge](https://foxnose.net/docs/mcp) `https://mcp.foxnose.net/_mcp`
   [![FoxNose Knowledge MCP connector](https://glama.ai/mcp/connectors/net.foxnose/knowledge/badges/score.svg)](https://glama.ai/mcp/connectors/net.foxnose/knowledge)
   🔑 - Hybrid search over vectors, full text and structured filters, with auto-embeddings.
+- [GoMind](https://gominddb.ai) `https://mcp.gominddb.com`
+  [![GoMind MCP connector](https://glama.ai/mcp/connectors/com.gominddb/gomind/badges/score.svg)](https://glama.ai/mcp/connectors/com.gominddb/gomind)
+  🔐 - Shared memory and knowledge graph for AI agents: remember, recall, update and forget facts across chats.
 - [Gravity](https://www.gravitynotes.app/connect-ai-apps) `https://mcp.gravitynotes.app/mcp`
   [![Gravity MCP connector](https://glama.ai/mcp/connectors/app.gravitynotes/gravity/badges/score.svg)](https://glama.ai/mcp/connectors/app.gravitynotes/gravity)
   🔐 - Save, search and edit notes in your Gravity list, and move old notes back to the top.
