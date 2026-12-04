@@ -1642,6 +1642,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Specpack](https://prompt-generator-website.com/mcp-server) `https://prompt-generator-website.com/mcp`
   [![Specpack MCP connector](https://glama.ai/mcp/connectors/io.github.THE-KIPDEV/specpack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.THE-KIPDEV/specpack)
   🔓 - Turn a project description into a full build spec plus AGENTS.md and CLAUDE.md files.
+- [Specway API Library](https://specway.com/help/ai-and-agents/use-specway-in-ai-assistants) `https://specway.com/mcp`
+  [![Specway API Library MCP connector](https://glama.ai/mcp/connectors/com.specway/api-library/badges/score.svg)](https://glama.ai/mcp/connectors/com.specway/api-library)
+  🔓 - Look up endpoints, parameters, schemas and auth for 1,400+ public APIs, read from their OpenAPI docs.
 - [Speedbot.dev](https://speedbot.dev) `https://speedbot.dev/mcp/core`
   [![Speedbot.dev MCP connector](https://glama.ai/mcp/connectors/io.github.ulasarslan6262-ui/speedbot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ulasarslan6262-ui/speedbot)
   🔓 - Preview free Hire plans for independent AI agent code review, research, and data checks.
