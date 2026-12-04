@@ -6596,6 +6596,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PDFLean](https://pdflean.com) `https://mcp.pdflean.com/mcp`
   [![PDFLean MCP connector](https://glama.ai/mcp/connectors/com.pdflean.mcp/pdflean/badges/score.svg)](https://glama.ai/mcp/connectors/com.pdflean.mcp/pdflean)
   🔐 - PDF tools for AI agents: validate, extract, merge, split, compress, OCR, sign and redact PDFs.
+- [Pear](https://pearmcp.com) `https://pearmcp.com/api/mcp`
+  [![Pear MCP connector](https://glama.ai/mcp/connectors/io.github.AshtonAU/pear/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AshtonAU/pear)
+  🔐 - Access iCloud and Microsoft 365 calendars, contacts and mail, Microsoft To Do, and Gmail.
 - [Perizent](https://perizent.ir) `https://perizent.ir/api/mcp`
   [![Perizent MCP connector](https://glama.ai/mcp/connectors/io.github.ablmontazer1997/perizent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ablmontazer1997/perizent)
   🔓 - Build editable right-to-left Persian (Farsi) PowerPoint decks from a topic or text; tool calls need a Perizent key.
