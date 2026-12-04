@@ -2906,12 +2906,21 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Synci](https://synci.io) `https://api.synci.io/mcp`
   [![Synci MCP connector](https://glama.ai/mcp/connectors/io.synci/synci/badges/score.svg)](https://glama.ai/mcp/connectors/io.synci/synci)
   🔐 - Read-only bank, brokerage and crypto accounts: balances, transactions, holdings and connection health.
+- [Taiwan Economy](https://cubelv.com/en/mcp/taiwan-economy/) `https://app-api.cubelv.com/mcp/taiwan-economy`
+  [![Taiwan Economy MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-economy/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-economy)
+  🔓 - Taiwan economic data in English: CPI, business cycle signals, rates, release calendars, NTD rates.
+- [Taiwan ETFs](https://cubelv.com/en/mcp/taiwan-etfs/) `https://app-api.cubelv.com/mcp/taiwan-etfs`
+  [![Taiwan ETFs MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-etfs/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-etfs)
+  🔓 - Taiwan ETF data in English: full holdings, holding changes, distributions, fund size, mutual funds.
+- [Taiwan Futures](https://cubelv.com/en/mcp/taiwan-futures/) `https://app-api.cubelv.com/mcp/taiwan-futures`
+  [![Taiwan Futures MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-futures/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-futures)
+  🔓 - Taiwan futures and options in English: TAIFEX quotes, open interest, put/call ratios, option chains.
 - [Taiwan Market Open Data (Unofficial)](https://twse-mcp.taux.io/) `https://twse-mcp.taux.io/mcp`
   [![Taiwan Market Open Data MCP connector](https://glama.ai/mcp/connectors/io.github.taux-io/twse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.taux-io/twse-mcp)
   🔓 - Unofficial access to Taiwan Stock Exchange and Futures Exchange open data: stock, ETF and futures snapshots, live quotes and 275 datasets.
 - [Taiwan Stocks](https://cubelv.com/en/mcp/taiwan-stocks/) `https://app-api.cubelv.com/mcp/taiwan-stocks`
   [![Taiwan Stocks MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stocks/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stocks)
-  🔓 - Taiwan stock data in English: TWSE/TPEx quotes, institutional flows, filings, revenue and ETFs.
+  🔓 - Taiwan stock data in English: TWSE/TPEx quotes, institutional flows, filings, revenue, dividends.
 - [Tapetide](https://tapetide.com/mcp) `https://mcp.tapetide.com/mcp`
   [![Tapetide MCP connector](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp)
   🔐 - Indian stock market research: NSE and BSE quotes, financials, 326-ratio screener, FII/DII flows, options and filings.
