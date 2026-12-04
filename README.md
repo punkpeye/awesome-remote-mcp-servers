@@ -5452,6 +5452,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Recall Kitchen](https://recallkitchen.com/docs) `https://app.recallkitchen.com/mcp`
   [![Recall Kitchen MCP connector](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen/badges/score.svg)](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen)
   🔓 - Search US and Canadian government recall notices by keyword, UPC, product name, make and model, or photo.
+- [Reddit Archive: Historical Posts & Comments](https://mcpize.com/mcp/reddit-archive-history) `https://reddit-archive-history.mcpize.run/mcp`
+  [![Reddit Archive: Historical Posts & Comments MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/reddit-archive-history/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/reddit-archive-history)
+  🔐 - Historical Reddit posts, threads and comments by UTC date window back to 2008.
 - [ReplyNodes](https://replynodes.com) `https://mcp.replynodes.com/mcp`
   [![ReplyNodes MCP connector](https://glama.ai/mcp/connectors/com.replynodes/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.replynodes/mcp)
   🔓 - Web search, extraction and public-data tools for agent research.
