@@ -2598,6 +2598,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [IsraBase](https://israbase.com/developers) `https://israbase.com/mcp`
   [![IsraBase MCP connector](https://glama.ai/mcp/connectors/com.israbase/israbase/badges/score.svg)](https://glama.ai/mcp/connectors/com.israbase/israbase)
   🔓 - Israeli company, nonprofit and partnership registry from data.gov.il: search by name, number, city, year or type.
+- [Japan Corporate & Invoice Check](https://sugu-kuru.co.jp/en/mcp/houjin) `https://houjin.mcp.sugu-kuru.co.jp/mcp`
+  [![Japan Corporate & Invoice Check MCP connector](https://glama.ai/mcp/connectors/jp.co.sugu-kuru/mcp-houjin-bangou/badges/score.svg)](https://glama.ai/mcp/connectors/jp.co.sugu-kuru/mcp-houjin-bangou)
+  🔓 - Look up Japanese corporate numbers and verify JCT invoice T-numbers via NTA public data.
 - [Jithox](https://jithox.com) `https://jithox.com/api/mcp`
   [![Jithox MCP connector](https://glama.ai/mcp/connectors/com.jithox/jithox/badges/score.svg)](https://glama.ai/mcp/connectors/com.jithox/jithox)
   🔓 - Check an invoice payment before an agent pays: IBAN, supplier bank change and Peppol; five tools need no account.
