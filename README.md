@@ -4953,7 +4953,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Inspect real parcels, draft and edit urban plans, compare alternatives, and share 2D/3D designs.
 - [West Kite](https://westkite.com/mcp) `https://app.westkite.com/mcp`
   [![West Kite MCP connector](https://glama.ai/mcp/connectors/com.westkite/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.westkite/mcp)
-  🔐 - US real estate and geospatial data: 141M parcels, permits, sales, loans, zoning, businesses and site risks, sourced.
+  🔐 - The data API for the physical world: land, buildings, ownership, energy, transport, risk and economic activity.
 - [Zebu Data - Zillow Real Estate Data](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/zillow-property-data-scraper,delicious_zebu/zillow-property-details-scraper`
   [![Zebu Data - Zillow Real Estate Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/real-estate-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/real-estate-data)
   🔐 - Zillow listings and property details: price, Zestimate, rent estimate, history, schools, agents.
