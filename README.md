@@ -3786,7 +3786,11 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AI Monk Index](https://aniccaai.com/ai-monk-database) `https://aniccaai.com/.netlify/functions/ai-monk-mcp`
   [![AI Monk Index MCP connector](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index)
   🔓 - Research AI monk creator accounts: sourced profiles, video formats, offers and published playbooks.
-
+  
+- [App Pain API](https://hawkmill.com) `https://hawkmill.com/mcp`
+  [![App Pain API MCP connector](https://glama.ai/mcp/connectors/io.github.hawkmill/app-pain-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hawkmill/app-pain-api)
+  🔓 - Mine app-store reviews from 5 stores into ranked pain points with share %, severity and verbatim quotes.
+  
 - [App-Kit](https://app-kit.dev/mcp) `https://mcp.app-kit.dev/mcp`
   [![App-Kit MCP connector](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp)
   🔓 - SEO audit with 400 checks, text readability and grammar check, image conversion and PDF to images; free, no sign-up.
