@@ -2747,6 +2747,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Optionscanner](https://optionscanner.ai/learn/mcp) `https://optionscanner.ai/mcp`
   [![Optionscanner MCP connector](https://glama.ai/mcp/connectors/ai.optionscanner/optionscanner/badges/score.svg)](https://glama.ai/mcp/connectors/ai.optionscanner/optionscanner)
   🔓 - Price any options trade with up to eight legs, what-if scenarios on price, time and volatility, and the Learn library.
+- [Origami Entreprises](https://origami-entreprises.fr/mcp/) `https://mcp.origami-entreprises.fr/mcp`
+  [![Origami Entreprises MCP connector](https://glama.ai/mcp/connectors/fr.origami-entreprises/origami/badges/score.svg)](https://glama.ai/mcp/connectors/fr.origami-entreprises/origami)
+  🔐 - French company registry: 29M firms, filed accounts, directors, BODACC notices, INPI filings, PEP checks and alerts.
 - [Oxaide](https://oxaide.com/agents) `https://oxaide.com/mcp`
   [![Oxaide MCP connector](https://glama.ai/mcp/connectors/io.github.leewenjie/oxaide/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leewenjie/oxaide)
   🔓 - Cited Singapore company research (ACRA/URA/GeBIZ) at S$49/390/1500 per job.
