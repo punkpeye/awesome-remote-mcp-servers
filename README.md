@@ -1947,6 +1947,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shopify Speed Check](https://www.skaidigital.com/tools/shopify-speed-test) `https://tools.skaidigital.com/mcp`
   [![Shopify Speed Check MCP connector](https://glama.ai/mcp/connectors/com.skaidigital.tools/shopify-speed-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.skaidigital.tools/shopify-speed-check)
   🔓 - Check a Shopify store's PageSpeed and Core Web Vitals, find slowing apps, compare plan fees, get a headless estimate.
+- [Shopify Store Intel](https://craftcamp1.github.io/apify-mcp-servers/#shopify-store-intel) `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel`
+  [![Shopify Store Intel MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel)
+  🔐 - Verify Shopify storefronts, detect 120+ installed apps and pixels, and extract pricing and catalogs.
 - [Shortlist Price Index](https://shortlist-mcp.vercel.app) `https://shortlist-mcp.vercel.app/mcp`
   [![Shortlist Price Index MCP connector](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index)
   🔓 - Software entry prices and true 3-year cost for web hosting, SEO tools, cloud backup, antivirus and more.
@@ -3338,6 +3341,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Multi-ATS Career Jobs MCP](https://craftcamp1.github.io/apify-mcp-servers/#ats-career-jobs-mcp) `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
+  [![Multi-ATS Career Jobs MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp)
+  🔐 - Auto-detect ATS boards and extract live jobs from Greenhouse, Lever, Ashby, Workable, and SmartRecruiters.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -4211,6 +4217,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![SyncSignature Email Signatures MCP connector](https://glama.ai/mcp/connectors/com.syncsignature/email-signatures/badges/score.svg)](https://glama.ai/mcp/connectors/com.syncsignature/email-signatures)
   🔐 - Manage team email signatures: teammates, groups, templates, banner campaigns and click analytics.
 
+- [Technical SEO & llms.txt AI Auditor](https://craftcamp1.github.io/apify-mcp-servers/#seo-llms-auditor) `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
+  [![Technical SEO & llms.txt AI Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor)
+  🔐 - Audit page SEO, XML/gzip sitemaps, robots.txt AI crawlers, and llms.txt readiness via pure HTTP.
 - [The Profound Agency](https://theprofound.agency/mcp/) `https://theprofound.agency/api/mcp/`
   [![The Profound Agency MCP connector](https://glama.ai/mcp/connectors/agency.theprofound/the-profound-agency/badges/score.svg)](https://glama.ai/mcp/connectors/agency.theprofound/the-profound-agency)
   🔓 - Search, price, and order press placements across 1,600+ publications; free AI-visibility audits.
@@ -4962,6 +4971,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datamagnet](https://www.datamagnet.co/mcp/) `https://mcp.datamagnet.co/mcp`
   [![Datamagnet MCP connector](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet/badges/score.svg)](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet)
   🔐 - Live LinkedIn people, company and post data, ICP search and job-change signals for sales and recruiting agents.
+- [Domain Contact & Tech Stack Enricher](https://craftcamp1.github.io/apify-mcp-servers/#domain-contact-tech-enricher) `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher`
+  [![Domain Contact & Tech Stack Enricher MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher)
+  🔐 - Extract emails, phones, socials, DNS/MX/SPF/DMARC hygiene, and 70+ website tech-stack signatures.
 - [EximAgent](https://eximagent.ai) `https://mcp.eximagent.ai/mcp`
   [![EximAgent MCP connector](https://glama.ai/mcp/connectors/ai.eximagent/eximagent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eximagent/eximagent)
   🔐 - AI agent team for export-import: find buyers and write outreach, analyze trade data, check HS codes, tariffs and OFAC.
@@ -5371,6 +5383,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MeshArc web crawler](https://mesharc.dev) `https://mcp.mesharc.dev/mcp`
   [![MeshArc web crawler MCP connector](https://glama.ai/mcp/connectors/dev.mesharc/mesharc/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mesharc/mesharc)
   🔐 - Search, scrape and crawl sites to clean markdown, and track what changed between crawls.
+- [Mobile App Store Intel (iOS & Google Play)](https://craftcamp1.github.io/apify-mcp-servers/#mobile-app-store-intel) `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
+  [![Mobile App Store Intel MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel)
+  🔐 - Search Apple App Store and Google Play, profile apps, extract filtered reviews, and pull top charts.
 - [NanoParse](https://nanoparse.app) `https://nanoparse.app/mcp`
   [![NanoParse MCP connector](https://glama.ai/mcp/connectors/io.github.nanoparse-dev/nanoparse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nanoparse-dev/nanoparse-mcp)
   🔓 - Read any web page as clean Markdown plus 15 trust signals; $0.005 per page in USDC on Base via x402, 10 free.
