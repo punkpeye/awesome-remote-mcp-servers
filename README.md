@@ -3853,6 +3853,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CiteLadder](https://citeladder.com) `https://api.citeladder.com/mcp`
   [![CiteLadder MCP connector](https://glama.ai/mcp/connectors/com.citeladder/citeladder/badges/score.svg)](https://glama.ai/mcp/connectors/com.citeladder/citeladder)
   🔐 - Track how ChatGPT, Gemini and Claude answer buyer questions, which brands they name and sources cited.
+- [Clickflame](https://clickflame.com/connector-docs) `https://mcp.clickflame.com/mcp`
+  [![Clickflame MCP connector](https://glama.ai/mcp/connectors/com.clickflame/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.clickflame/connector)
+  🔐 - Local SEO research, site audits, a website builder and Shop Desk jobs, quotes and invoices for service businesses.
 - [CommunityMentions](https://communitymentions.com) `https://communitymentions.com/api/mcp`
   [![CommunityMentions MCP connector](https://glama.ai/mcp/connectors/com.communitymentions/communitymentions/badges/score.svg)](https://glama.ai/mcp/connectors/com.communitymentions/communitymentions)
   🔓 - Which subreddits AI answers cite for a product or niche, with each subreddit's most-cited threads. Read-only.
@@ -6139,6 +6142,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DevReply](https://devreply.com) `https://api.devreply.com/mcp`
   [![DevReply MCP connector](https://glama.ai/mcp/connectors/com.devreply/devreply/badges/score.svg)](https://glama.ai/mcp/connectors/com.devreply/devreply)
   🔐 - Read, triage and answer the users of your mobile and web apps from their in-app support chat.
+- [Electrician MCP](https://clickflame.com/mcp/electrician) `https://mcp.clickflame.com/mcp/electrician`
+  [![Electrician MCP MCP connector](https://glama.ai/mcp/connectors/com.clickflame/electrician/badges/score.svg)](https://glama.ai/mcp/connectors/com.clickflame/electrician)
+  🔐 - Electrician Shop Desk: call intake, job checklists, a voltage drop calculator, quotes, invoices and listings.
 - [EOSL.ai](https://eosl.ai/mcp/) `https://eosl.ai/mcp`
   [![EOSL.ai MCP connector](https://glama.ai/mcp/connectors/ai.eosl/eosl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eosl/eosl)
   🔓 - Hardware end-of-life lookups by part number, backed by vendor bulletins.
@@ -6148,23 +6154,44 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FrontDesk Chat](https://frontdeskchat.com/features/mcp/) `https://api.frontdeskchat.com/mcp`
   [![FrontDesk Chat MCP connector](https://glama.ai/mcp/connectors/io.github.5ak3t/frontdeskchat/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.5ak3t/frontdeskchat)
   🔐 - Read your AI website front desk's conversations, visitors, bookings and analytics, and draft desk changes for approval.
+- [Garage Door MCP](https://clickflame.com/mcp/garage-door) `https://mcp.clickflame.com/mcp/garage-door`
+  [![Garage Door MCP MCP connector](https://glama.ai/mcp/connectors/com.clickflame/garage-door/badges/score.svg)](https://glama.ai/mcp/connectors/com.clickflame/garage-door)
+  🔐 - Garage door Shop Desk: call intake, spring life and measuring, reverse test checklist, quotes and invoices.
 - [HelpCenter.io](https://helpcenter.io/integrations/mcp) `https://mcp.helpcenter.io`
   [![HelpCenter.io MCP connector](https://glama.ai/mcp/connectors/io.helpcenter/authoring/badges/score.svg)](https://glama.ai/mcp/connectors/io.helpcenter/authoring)
   🔐 - Write, organize, measure and restyle a HelpCenter.io help center: articles, categories, analytics and design.
+- [HVAC MCP](https://clickflame.com/mcp/hvac) `https://mcp.clickflame.com/mcp/hvac`
+  [![HVAC MCP MCP connector](https://glama.ai/mcp/connectors/com.clickflame/hvac/badges/score.svg)](https://glama.ai/mcp/connectors/com.clickflame/hvac)
+  🔐 - HVAC Shop Desk: call intake, a sizing rule of thumb, refrigerant by year, job checklists, quotes and invoices.
 - [Intercom](https://intercom.com) `https://mcp.intercom.com/mcp`
   🔐 - Search Intercom conversations, contacts, and help-center articles.
+- [Locksmith MCP](https://clickflame.com/mcp/locksmith) `https://mcp.clickflame.com/mcp/locksmith`
+  [![Locksmith MCP MCP connector](https://glama.ai/mcp/connectors/com.clickflame/locksmith/badges/score.svg)](https://glama.ai/mcp/connectors/com.clickflame/locksmith)
+  🔐 - Locksmith Shop Desk: call intake, right of entry notes, car key lookup by VIN, rekey plans and invoices.
+- [Mechanic MCP](https://clickflame.com/mcp/mechanic) `https://mcp.clickflame.com/mcp/mechanic`
+  [![Mechanic MCP MCP connector](https://glama.ai/mcp/connectors/com.clickflame/mechanic/badges/score.svg)](https://glama.ai/mcp/connectors/com.clickflame/mechanic)
+  🔐 - Repair shop desk: decode VINs, diagnose, quote parts and labor, run PPIs, get the OK and send the invoice.
 - [NexTool MCP for GLPI](https://nextoolsolutions.com/mcp) `https://mcp.nextoolsolutions.com/mcp`
   [![NexTool MCP for GLPI MCP connector](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi/badges/score.svg)](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi)
   🔐 - Search, create and update GLPI tickets, ITIL problems and changes, assets and knowledge base.
 - [ORYKSA AI Employees](https://mcp.oryksa.com) `https://mcp.oryksa.com`
   [![ORYKSA AI Employees MCP connector](https://glama.ai/mcp/connectors/com.oryksa/ai-employees/badges/score.svg)](https://glama.ai/mcp/connectors/com.oryksa/ai-employees)
   🔐 - Add an AI support agent to the site you build: it learns every page and answers visitors by chat and voice.
+- [Plumbing MCP](https://clickflame.com/mcp/plumbing) `https://mcp.clickflame.com/mcp/plumbing`
+  [![Plumbing MCP MCP connector](https://glama.ai/mcp/connectors/com.clickflame/plumbing/badges/score.svg)](https://glama.ai/mcp/connectors/com.clickflame/plumbing)
+  🔐 - Plumbing Shop Desk: call intake, water heater age from the serial, job checklists, quotes and invoices.
 - [Replai](https://replai.tw/en/guide/connect-ai-agents) `https://api.replai.tw/mcp`
   [![Replai MCP connector](https://glama.ai/mcp/connectors/tw.replai/replai/badges/score.svg)](https://glama.ai/mcp/connectors/tw.replai/replai)
   🔐 - Set up, test and publish an AI customer support Agent for your SaaS product.
+- [Roofing MCP](https://clickflame.com/mcp/roofing) `https://mcp.clickflame.com/mcp/roofing`
+  [![Roofing MCP MCP connector](https://glama.ai/mcp/connectors/com.clickflame/roofing/badges/score.svg)](https://glama.ai/mcp/connectors/com.clickflame/roofing)
+  🔐 - Roofing Shop Desk: call intake, roof squares by pitch, storm date checks, job checklists, quotes and invoices.
 - [SavantCat Answers](https://savantcat.cn/mcp/) `https://savantcat.cn/mcp`
   [![SavantCat Answers MCP connector](https://glama.ai/mcp/connectors/cn.savantcat/answers/badges/score.svg)](https://glama.ai/mcp/connectors/cn.savantcat/answers)
   🔓 - China's GB/T 47746-2026 AI customer-service standard: clause Q&A, self-check list and filing rules.
+- [Supercanic Auto Repair](https://clickflame.com/connector-docs) `https://mcp.clickflame.com/mcp/auto`
+  [![Supercanic Auto Repair MCP connector](https://glama.ai/mcp/connectors/com.clickflame/auto-repair/badges/score.svg)](https://glama.ai/mcp/connectors/com.clickflame/auto-repair)
+  🔐 - Auto repair Shop Desk: decode VINs, diagnose, quote parts and labor, get the customer's OK and send the invoice.
 - [WorkWing](https://www.workwing.io/developers) `https://api.workwing.io/mcp`
   [![WorkWing MCP connector](https://glama.ai/mcp/connectors/io.workwing/workwing/badges/score.svg)](https://glama.ai/mcp/connectors/io.workwing/workwing)
   🔐 - Field service jobs: find customers and engineers, read the schedule, create and book jobs, and add notes.
@@ -6426,6 +6453,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Your Next Tours MCP connector](https://glama.ai/mcp/connectors/tours.yournext/guide/badges/score.svg)](https://glama.ai/mcp/connectors/tours.yournext/guide)
   🔐 - Tour guide workspace: turn a PDF or web page into a tour program, open trips, add guests and edit your site.
 
+- [Mechanic Atlas Auto Manual](https://mechanic.us.com/mcp/) `https://mechanic.us.com/mcp`
+  [![Mechanic Atlas Auto Manual MCP connector](https://glama.ai/mcp/connectors/com.us.mechanic/auto-manual/badges/score.svg)](https://glama.ai/mcp/connectors/com.us.mechanic/auto-manual)
+  🔓 - Repair jobs by vehicle, factory manual links, NHTSA recalls and complaints, and mechanic pay by state.
 - [SimFuse](https://simfuse.app/agent/) `https://api.simfuse.app/agentic/mcp`
   [![SimFuse MCP connector](https://glama.ai/mcp/connectors/app.simfuse.api/sim-fuse-e-sim-storefront/badges/score.svg)](https://glama.ai/mcp/connectors/app.simfuse.api/sim-fuse-e-sim-storefront)
   🔓 - Travel eSIMs for 200+ countries: browse plans, check coverage, price a trip and check out.
