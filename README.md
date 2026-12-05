@@ -4037,6 +4037,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mimiq](https://www.mimiqai.com) `https://mcp.mimiqai.com/mcp`
   [![Mimiq MCP connector](https://glama.ai/mcp/connectors/io.github.victorgulchenko/mimiq-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.victorgulchenko/mimiq-mcp)
   🔓 - Test landing pages, copy and sign-up flows on simulated customers who say why they would stay or leave.
+- [Minds](https://getminds.ai) `https://getminds.ai/mcp`
+  [![Minds MCP connector](https://glama.ai/mcp/connectors/ai.getminds/minds/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getminds/minds)
+  🔐 - Synthetic market research: build AI audiences, ask them questions, run studies (MaxDiff, conjoint, NPS), read results.
 - [Miraqo](https://miraqo.io) `https://app.miraqo.io/mcp`
   [![Miraqo MCP connector](https://glama.ai/mcp/connectors/io.github.deleteweb/seo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.deleteweb/seo)
   🔐 - Rankings, audits, backlinks, Search Console and AI visibility for your Miraqo SEO projects.
