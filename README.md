@@ -2,7 +2,7 @@
 
 [![Discord](https://img.shields.io/discord/1312302100125843476?logo=discord&label=discord)](https://glama.ai/mcp/discord)
 [![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/mcp?style=flat&logo=reddit&label=subreddit)](https://www.reddit.com/r/mcp/)
-
+g
 > [!IMPORTANT]
 > [ray.run](https://ray.run/) – from idea to a production-grade MCP server in under a minute! 🦜
 
@@ -4501,6 +4501,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lexu](https://www.lexu.io/en/developers) `https://www.lexu.io/mcp`
   [![Lexu MCP connector](https://glama.ai/mcp/connectors/io.lexu/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.lexu/mcp)
   🔐 - Generate images, videos, music and voice-overs on one credit balance, priced before each job.
+- [Lissin](https://lissin.com) `https://api.lissin.com/api/v1/mcp`
+  [![Lissin MCP connector](https://glama.ai/mcp/connectors/com.lissin/lissin/badges/score.svg)](https://glama.ai/mcp/connectors/com.lissin/lissin)
+  🔐 - Create podcasts and spoken audio shows from any topic, question or source.
 - [LiveReacting](https://www.livereacting.com/mcp) `https://mcp.livereacting.com/mcp`
   [![LiveReacting MCP connector](https://glama.ai/mcp/connectors/com.livereacting/livereacting/badges/score.svg)](https://glama.ai/mcp/connectors/com.livereacting/livereacting)
   🔐 - Run 24/7 live streams of pre-recorded videos, or stream a recorded video at a set time to YouTube, Facebook and more.
