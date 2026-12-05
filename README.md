@@ -2398,6 +2398,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CryptoKeyhole](https://cryptokeyhole.com/mcp/) `https://cryptokeyhole.com/api/v1/mcp`
   [![CryptoKeyhole MCP connector](https://glama.ai/mcp/connectors/com.cryptokeyhole/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/com.cryptokeyhole/analytics)
   🔓 - On-chain and market metrics for Bitcoin, Ethereum and more from its own nodes, as exact values with provenance.
+- [CryptoMarkets](https://cryptomarkets.cc/developers) `https://cryptomarkets.cc/mcp`
+  [![CryptoMarkets MCP connector](https://glama.ai/mcp/connectors/cc.cryptomarkets/exchange-listings/badges/score.svg)](https://glama.ai/mcp/connectors/cc.cryptomarkets/exchange-listings)
+  🔓 - Crypto exchange listings, delistings and delisting warnings read from the exchanges' own announcement pages.
 - [date-firme](https://date-firme.dev-box.ro/llms.txt) `https://date-firme.dev-box.ro/mcp`
   [![date-firme MCP connector](https://glama.ai/mcp/connectors/ro.dev-box.date-firme/date-firme/badges/score.svg)](https://glama.ai/mcp/connectors/ro.dev-box.date-firme/date-firme)
   🔓 - Romanian company data (ONRC/ANAF): CUI lookup, financials, KYB risk, CAEN benchmarks, B2B leads; x402 USDC.
