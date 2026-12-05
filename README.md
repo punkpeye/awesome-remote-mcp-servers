@@ -198,6 +198,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Glasser](https://glasser.ai) `https://api.glasser.ai/mcp`
   [![Glasser MCP connector](https://glama.ai/mcp/connectors/ai.glasser/glasser/badges/score.svg)](https://glama.ai/mcp/connectors/ai.glasser/glasser)
   🔐 - One key to 1,000+ pay-per-call data APIs: enrichment, SEO, scraping, places, news and social data.
+- [gptenv x402 Service Catalog](https://gptenv-x402-catalog.defcronyke.workers.dev/) `https://gptenv-x402-catalog.defcronyke.workers.dev/mcp`
+  [![gptenv x402 Service Catalog MCP connector](https://glama.ai/mcp/connectors/io.github.gptenv/x402-services/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gptenv/x402-services)
+  🔓 - Find 106 checks for data, invoices, CI and publishing. Free examples and 0.04 USDC custom results via x402 on Base.
 - [Hubris](https://hubris.pw) `https://api.hubris.pw/mcp`
   [![Hubris MCP connector](https://glama.ai/mcp/connectors/pw.hubris.api/hubris/badges/score.svg)](https://glama.ai/mcp/connectors/pw.hubris.api/hubris)
   🔐 - Catalogue of 500+ LLMs with ruble pricing, account balance, and OpenAI-compatible chat completions.
