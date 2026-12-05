@@ -6416,6 +6416,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StickerByVIN](https://stickerbyvin.com) `https://stickerbyvin.com/mcp`
   [![StickerByVIN MCP connector](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker/badges/score.svg)](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker)
   🔓 - Check if a car's original window sticker (Monroney label) is on file for a VIN, plus recalls.
+- [Taiwan Transit](https://cubelv.com/en/mcp/taiwan-transit/) `https://app-api.cubelv.com/mcp/taiwan-transit`
+  [![Taiwan Transit MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-transit/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-transit)
+  🔓 - Taiwan transit in English: HSR and TRA timetables, fares, delays, metro, bus arrivals, YouBike.
 - [Things To Do API](https://thingstodoapi.com) `https://api.thingstodoapi.com/mcp`
   [![Things To Do API MCP connector](https://glama.ai/mcp/connectors/com.thingstodoapi/events/badges/score.svg)](https://glama.ai/mcp/connectors/com.thingstodoapi/events)
   🔓 - Local events in plain words: concerts, pop-ups, markets and classes, with times, venues and prices.
