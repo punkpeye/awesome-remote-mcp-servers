@@ -4685,6 +4685,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Paxiom](https://paxiom.org) `https://api.paxiom.org/mcp`
   [![Paxiom MCP connector](https://glama.ai/mcp/connectors/io.github.k-luecke/paxiom-receipts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.k-luecke/paxiom-receipts)
   🔓 - Verify, issue, and explain Ed25519 proof-bound receipts and preflight x402 APIs before payment.
+- [PayBot](https://paybot.kz) `https://paybot.kz/mcp`
+  [![PayBot MCP connector](https://glama.ai/mcp/connectors/io.github.kzaibot-sys/paybot-kaspi-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kzaibot-sys/paybot-kaspi-mcp)
+  🔐 - Accept Kaspi Pay payments in Kazakhstan: payment links, invoices, products, courses and store sites.
 - [PayPal](https://paypal.com) `https://mcp.paypal.com/mcp`
   🔐 - Create and manage PayPal invoices, orders, and payments.
 - [Pink Agentic AI Payments](https://pinkwallet.com/agentic/) `https://agentic-sandbox.pinkwallet.com/mcp`
