@@ -6479,6 +6479,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Bramvia](https://bramvia.net/mcp-server) `https://bramvia.net/mcp`
   [![Bramvia MCP connector](https://glama.ai/mcp/connectors/net.bramvia/bramvia/badges/score.svg)](https://glama.ai/mcp/connectors/net.bramvia/bramvia)
   🔓 - Business Central knowledge, NAV lifecycle dates, ERP migration estimates and compliance deadlines.
+- [bruno](https://get-bruno.com) `https://bruno.incwo.com/api/platform/v1/mcp`
+  [![bruno MCP connector](https://glama.ai/mcp/connectors/io.github.incwo/bruno/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.incwo/bruno)
+  🔐 - Manage authorized bruno workspaces, agents, conversations, missions and files through OAuth.
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
