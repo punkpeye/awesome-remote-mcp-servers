@@ -3457,6 +3457,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hunchful](https://hunchful.io) `https://hunchful.io/mcp`
   [![Hunchful MCP connector](https://glama.ai/mcp/connectors/io.hunchful/hunchful/badges/score.svg)](https://glama.ai/mcp/connectors/io.hunchful/hunchful)
   🔐 - Your AI's inbox and people search: message friends, find people by how they work, knock with consent.
+- [ilolink](https://ilolink.com/mcp) `https://mcp.ilolink.com/mcp`
+  [![ilolink MCP connector](https://glama.ai/mcp/connectors/com.ilolink/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.ilolink/mcp)
+  🔐 - Publish documents to shareable links with read analytics, and read or write a shared team registry of agent skills, specs and runbooks.
 - [Imashime](https://imashime.waitlab.workers.dev/en?ref=github) `https://imashime.waitlab.workers.dev/mcp`
   [![Imashime MCP connector](https://glama.ai/mcp/connectors/dev.workers.waitlab.imashime/imashime/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.waitlab.imashime/imashime)
   🔓 - Search notes on AI mistakes in everyday work, each with a better way to ask next time; optionally send yours privately.
