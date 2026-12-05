@@ -4528,6 +4528,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Phoenix Labs](https://phoenixlabs.space/developers) `https://api.phoenixlabs.space/mcp`
   [![Phoenix Labs MCP connector](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs)
   🔐 - Restore old video and turn stills into clips with sound; you approve a spending limit, top-ups by card or USDC.
+- [Picsart GenAI](https://picsart.github.io/picsart-mcp-cli-docs/guide/integrations/chatgpt) `https://api.picsart.com/gen-ai/mcp`
+  [![Picsart GenAI MCP connector](https://glama.ai/mcp/connectors/com.picsart.api/gen-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.picsart.api/gen-ai)
+  🔐 - Generate images, videos and audio; remove or replace image backgrounds, enhance images and convert them to SVG.
 - [Pixly](https://pixly.app) `https://pixly.app/api/mcp`
   [![Pixly MCP connector](https://glama.ai/mcp/connectors/app.pixly/pixly/badges/score.svg)](https://glama.ai/mcp/connectors/app.pixly/pixly)
   🔓 - Stage, declutter, and enhance real-estate listing photos, and turn them into listing videos.
