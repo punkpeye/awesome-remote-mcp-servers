@@ -5119,6 +5119,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SNEWPapers](https://snewpapers.com/connect) `https://mcp.snewpapers.com/mcp`
   [![SNEWPapers MCP connector](https://glama.ai/mcp/connectors/com.snewpapers/research/badges/score.svg)](https://glama.ai/mcp/connectors/com.snewpapers/research)
   🔐 - Search and cite newspaper articles extracted from Library of Congress scans, 1736-1963; subscription required.
+- [UTEC Industry Resource Center](https://resources.utec.co/ai-assistants/) `https://resources.utec.co/mcp`
+  [![UTEC Industry Resource Center MCP connector](https://glama.ai/mcp/connectors/co.utec/resources/badges/score.svg)](https://glama.ai/mcp/connectors/co.utec/resources)
+  🔓 - Heavy-industry engineering library for agents: robotics, PLCs, crane wheels, heat treating, CNC, material handling.
 - [Vuntum](https://vuntum.com) `https://vuntum.com/mcp`
   [![Vuntum MCP connector](https://glama.ai/mcp/connectors/com.vuntum/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vuntum/mcp)
   🔓 - Sourced, dated data on consumer robots and physical AI: specs, prices, evidence levels.
