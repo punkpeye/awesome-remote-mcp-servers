@@ -2942,6 +2942,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tickwire](https://tickwire.io/metatrader-mcp-server/) `https://api.tickwire.io/mcp`
   [![Tickwire MCP connector](https://glama.ai/mcp/connectors/io.tickwire/metatrader/badges/score.svg)](https://glama.ai/mcp/connectors/io.tickwire/metatrader)
   🔐 - MetaTrader 4 and 5 accounts: positions, quotes, candles, history, and audited idempotent orders.
+- [Tindica](https://tindica.com/assistants) `https://tindica.com/api/assistant-mcp`
+  [![Tindica MCP connector](https://glama.ai/mcp/connectors/com.tindica/assistant/badges/score.svg)](https://glama.ai/mcp/connectors/com.tindica/assistant)
+  🔓 - Find tools, draft photo captions, split KRW bills, check delivery payouts, and get supported device guidance.
 - [Toolrail](https://toolrail.dev) `https://toolrail.dev/mcp`
   [![Toolrail MCP connector](https://glama.ai/mcp/connectors/dev.toolrail/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.toolrail/mcp)
   🔓 - Chile and LATAM data: UF, RUT, business days, FX, VAT for 17 countries, tax units; free daily quota.
