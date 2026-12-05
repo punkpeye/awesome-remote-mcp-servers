@@ -2359,6 +2359,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CalcBright](https://calcbright.com/developers) `https://calcbright.com/mcp`
   [![CalcBright MCP connector](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright)
   🔓 - 100+ calculators: mortgage, take-home pay, sales tax/VAT, BMI, dates, units, live currency and gold prices.
+- [CalculatorLib](https://calculatorlib.com/mcp/docs) `https://calculatorlib.com/mcp`
+  [![CalculatorLib MCP connector](https://glama.ai/mcp/connectors/com.calculatorlib/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.calculatorlib/calculators)
+  🔓 - Search and run 8,000+ calculators: payroll and tax with legal sources, finance, health, math, geometry, units.
 - [Candor Finance](https://candor.money) `https://api.candor.money/mcp`
   [![Candor Finance MCP connector](https://glama.ai/mcp/connectors/money.candor/candor-finance/badges/score.svg)](https://glama.ai/mcp/connectors/money.candor/candor-finance)
   🔐 - Personal-finance workspace: connected accounts, spending, budgets, goals and investments.
