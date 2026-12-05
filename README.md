@@ -6018,6 +6018,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Citadel](https://thecitadelapp.com) `https://thecitadelapp.com/api/mcp`
   [![The Citadel MCP connector](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel/badges/score.svg)](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel)
   🔓 - 6-dimension dating profile and lead photo rubrics, profile readiness scoring, and service status diagnostics.
+- [Trawlyard Social Data](https://apify.com/pomlabs) `https://mcp.apify.com/?tools=pomlabs/youtube-comments-scraper,pomlabs/social-video-transcript,pomlabs/linkedin-company-scraper,pomlabs/youtube-transcript-scraper,pomlabs/instagram-profile-data,pomlabs/aliexpress-scraper,pomlabs/linkedin-profile-scraper,pomlabs/reddit-posts-comments-scraper,pomlabs/threads-scraper,pomlabs/video-downloader,pomlabs/page-time-machine,pomlabs/google-trends-scraper,pomlabs/ai-brand-visibility,pomlabs/mercadolivre-coupon-checker,pomlabs/image-moderation-tagger`
+  [![Trawlyard Social Data MCP connector](https://glama.ai/mcp/connectors/dev.workers.pomlabs.pom-data-api/pomlabs-social-data/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.pomlabs.pom-data-api/pomlabs-social-data)
+  🔐 - Social data: Reddit posts and comments (incl. deleted), Instagram, TikTok and YouTube transcripts, LinkedIn, Threads.
 - [TubeGrade](https://www.tubegrade.com/mcp/) `https://api.tubegrade.com/mcp`
   [![TubeGrade MCP connector](https://glama.ai/mcp/connectors/com.tubegrade/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tubegrade/mcp)
   🔐 - YouTube research: channel and video stats, transcripts, outlier videos, viral title formats and competitor tracking.
