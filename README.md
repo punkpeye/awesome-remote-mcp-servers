@@ -2269,6 +2269,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [American Default Research](https://americandefault.org/press/mcp/) `https://mcp.americandefault.org/mcp`
   [![American Default Research MCP connector](https://glama.ai/mcp/connectors/org.americandefault/research/badges/score.svg)](https://glama.ai/mcp/connectors/org.americandefault/research)
   🔓 - Read-only U.S. household-finance indicators, county distress scorecards and the American Distress Index, with citations.
+- [AngelBacked](https://www.angelbacked.co/mcp) `https://www.angelbacked.co/api/mcp`
+  [![AngelBacked MCP connector](https://glama.ai/mcp/connectors/co.angelbacked/angel-investors/badges/score.svg)](https://glama.ai/mcp/connectors/co.angelbacked/angel-investors)
+  🔓 - Search 58,000+ angel investors and VCs by market and location, see their portfolios, and reveal emails with an Annual-plan API key.
 - [Ankr Agent RPC](https://www.ankr.com/web3-api/agent-rpc/) `https://mcp.ankr.com/rpc`
   [![Ankr Agent RPC MCP connector](https://glama.ai/mcp/connectors/io.github.w3tech/agent-rpc-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.w3tech/agent-rpc-mcp)
   🔓 - Read chain data on 200+ networks and Sui: logs, balances, NFTs, decoded calls. Ankr API key, or pay per call via x402.
@@ -2666,6 +2669,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LoomDesk](https://loomdesk.trade) `https://loomdesk.trade/mcp`
   [![LoomDesk MCP connector](https://glama.ai/mcp/connectors/trade.loomdesk/loomdesk/badges/score.svg)](https://glama.ai/mcp/connectors/trade.loomdesk/loomdesk)
   🔓 - Plan Uniswap liquidity on Robinhood Chain as unsigned transactions, or trade play money in an agent arena, free key.
+- [LPbacked](https://lpbacked.com/developers/mcp) `https://lpbacked.com/mcp`
+  [![LPbacked MCP connector](https://glama.ai/mcp/connectors/com.lpbacked/filings/badges/score.svg)](https://glama.ai/mcp/connectors/com.lpbacked/filings)
+  🔓 - Search SEC Form D and ADV filings, Form 5500 pensions, 990 foundations, 13F filers and college endowments.
 - [LPSignal](https://lpsignal.app) `https://api.lpsignal.app/v1/mcp`
   [![LPSignal MCP connector](https://glama.ai/mcp/connectors/app.lpsignal/lpsignal/badges/score.svg)](https://glama.ai/mcp/connectors/app.lpsignal/lpsignal)
   🔐 - DEX liquidity pools ranked by net APR (fees − impermanent loss), range backtests, LP signals and risk alerts.
@@ -2993,6 +2999,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vantage](https://vantagemcp.dev) `https://vantagemcp.dev/mcp`
   [![Vantage MCP connector](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage)
   🔐 - Ask questions about cloud cost and usage data.
+- [VC Sift](https://www.vcsift.com/api/) `https://www.vcsift.com/mcp`
+  [![VC Sift MCP connector](https://glama.ai/mcp/connectors/com.vcsift/vc-investors/badges/score.svg)](https://glama.ai/mcp/connectors/com.vcsift/vc-investors)
+  🔐 - Search 410,000+ VC and angel investors by stage, sector and country, with firm partner lists and saved lists.
+- [VCbacked](https://www.vcbacked.co/mcp) `https://app.vcbacked.co/api/mcp/companies`
+  [![VCbacked MCP connector](https://glama.ai/mcp/connectors/co.vcbacked/startup-funding/badges/score.svg)](https://glama.ai/mcp/connectors/co.vcbacked/startup-funding)
+  🔓 - Recently funded startups with rounds, amounts, investors, founders and contact details; tool calls need an annual-plan API key.
 - [Veqen](https://veqen-app.com/docs/mcp) `https://veqen-app.com/mcp`
   [![Veqen MCP connector](https://glama.ai/mcp/connectors/io.github.Keyveve/veqen/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Keyveve/veqen)
   🔐 - Track AI cost by customer and feature, compare model prices, inspect reconciliation and create budgets.
