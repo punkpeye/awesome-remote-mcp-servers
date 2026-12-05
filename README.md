@@ -3052,6 +3052,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Wealthnow MCP connector](https://glama.ai/mcp/connectors/io.wealthnow/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.wealthnow/mcp)
   🔐 - Real-time stock and crypto quotes, fundamentals, SEC filings, insider, 13F and congress trades.
 
+- [X-RAY](https://x-ray.me/docs/connect) `https://mcp.x-ray.me`
+  [![X-RAY MCP connector](https://glama.ai/mcp/connectors/me.x-ray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/me.x-ray/mcp)
+  🔐 - Web3 players: who controls them, their capital, licences, sanctions and weekly moves, each fact sourced.
 - [X1 Wealth](https://x1wealth.com) `https://mcp.x1wealth.com/mcp`
   [![X1 Wealth MCP connector](https://glama.ai/mcp/connectors/com.x1wealth/x1/badges/score.svg)](https://glama.ai/mcp/connectors/com.x1wealth/x1)
   🔐 - Ask about your trusts, entities, policies and documents. Every answer cites a page or declines.
