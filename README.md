@@ -3086,6 +3086,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ask.recipes](https://ask.recipes) `https://mcp.ask.recipes/mcp`
   [![ask.recipes MCP connector](https://glama.ai/mcp/connectors/recipes.ask/ask-recipes/badges/score.svg)](https://glama.ai/mcp/connectors/recipes.ask/ask-recipes)
   🔐 - Recipe search, ingredient matching, nutrition filters and a private cookbook for any AI agent.
+- [BevSignal](https://bevsignal.io/docs) `https://bevsignal.io/mcp`
+  [![BevSignal MCP connector](https://glama.ai/mcp/connectors/io.bevsignal/bevsignal/badges/score.svg)](https://glama.ai/mcp/connectors/io.bevsignal/bevsignal)
+  🔐 - Prices, sale flags, store stock and daily price history from 8 Canadian liquor retailers; read-only, in CAD.
 - [Cork & Curve](https://corkandcurve.com/agents/) `https://corkandcurve.com/mcp`
   [![Cork & Curve MCP connector](https://glama.ai/mcp/connectors/com.corkandcurve/wine-travel/badges/score.svg)](https://glama.ai/mcp/connectors/com.corkandcurve/wine-travel)
   🔓 - Vineyards, tasting rooms and wine bars in 37 European wine regions, plus festivals and tours.
