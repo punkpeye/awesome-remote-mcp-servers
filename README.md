@@ -2083,6 +2083,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Boncourant](https://boncourant.fr/agents?utm_source=awesome_mcp&utm_medium=directory&utm_campaign=fr_geo_launch) `https://boncourant.fr/mcp`
   [![Boncourant MCP connector](https://glama.ai/mcp/connectors/fr.boncourant/boncourant/badges/score.svg)](https://glama.ai/mcp/connectors/fr.boncourant/boncourant)
   🔓 - French electricity bill and contract audits, tariff and subscribed-power checks, with versioned, cited methods.
+- [Carbon Node UK](https://carbonnode.co.uk/Mcp-Server) `https://carbonnode.co.uk/mcp`
+  [![Carbon Node UK MCP connector](https://glama.ai/mcp/connectors/uk.co.carbonnode/carbonnode-uk/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.carbonnode/carbonnode-uk)
+  🔓 - Deterministic UK DESNZ (2020–2026), UK SIC 2007 & 5-section SECR/PPN 06/21 GHG reporting; paid key to call tools.
 - [Cigo Aircare & Carsafe](https://cigo-mcp-system-wzoy.onrender.com/docs) `https://cigo-mcp-system-wzoy.onrender.com/mcp/`
   [![Cigo Aircare & Carsafe MCP connector](https://glama.ai/mcp/connectors/com.onrender.cigo-mcp-system-wzoy/cigo-aircare-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.onrender.cigo-mcp-system-wzoy/cigo-aircare-mcp)
   🔓 - HVAC filter specifications and power comparisons, vehicle cabin filter matching, and regional air-quality guidance.
