@@ -2228,6 +2228,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgenticBooks](https://www.agenticbooks.ai) `https://mcp.agenticbooks.ai/mcp`
   [![AgenticBooks MCP connector](https://glama.ai/mcp/connectors/ai.agenticbooks.mcp/agentic-books/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agenticbooks.mcp/agentic-books)
   🔐 - Double-entry startup books from live bank and billing feeds: P&L, balances, transaction review, period close.
+- [AgentNative SEC Filings](https://agentnative.dennery.ai/install) `https://agentnative.dennery.ai/mcp/sec-filings`
+  [![AgentNative SEC Filings MCP connector](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/sec-filings-insider-trades-8k-cftc-treasury-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/sec-filings-insider-trades-8k-cftc-treasury-data)
+  🔓 - SEC insider trades, 8-K events, 13D/13G, XBRL financials, CFTC and Treasury auctions; pay via x402 or MPP.
 - [Agentum](https://agentum.asimplek.cloud) `https://agentum.asimplek.cloud/mcp`
   [![Agentum MCP connector](https://glama.ai/mcp/connectors/io.github.Algiras/agentum-entity-resolver/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Algiras/agentum-entity-resolver)
   🔓 - Company registry lookup, EU VAT, sanctions, vendor KYB, IBAN and wallet checks; 5 free calls/day, then x402.
@@ -3609,6 +3612,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AcqPath MCP connector](https://glama.ai/mcp/connectors/com.getacqpath/acqpath/badges/score.svg)](https://glama.ai/mcp/connectors/com.getacqpath/acqpath)
   🔓 - Check observed machine-readable source-rights declarations before AI, RAG, indexing, training or search.
 
+- [AgentNative Courts](https://agentnative.dennery.ai/install) `https://agentnative.dennery.ai/mcp/courts`
+  [![AgentNative Courts MCP connector](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/court-cases-citations-judges-dockets-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/court-cases-citations-judges-dockets-data)
+  🔓 - Search court cases, follow citations, see dispositions, judges and dockets; pay per query via x402 or MPP.
+- [AgentNative Sanctions](https://agentnative.dennery.ai/install) `https://agentnative.dennery.ai/mcp/sanctions`
+  [![AgentNative Sanctions MCP connector](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/sanctions-lists-ofac-uk-eu-screening-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/sanctions-lists-ofac-uk-eu-screening-data)
+  🔓 - Screen names against OFAC SDN, US Consolidated Screening and EU sanctions lists; pay per query via x402 or MPP.
 - [Akashi Notari](https://akashi-notari.com) `https://anchor.akashi-notari.com/mcp`
   [![Akashi Notari MCP connector](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari)
   🔓 - Proof of existence for files: anchor a SHA-256 hash on Base and look up proofs; an anchor costs $0.01 over x402.
@@ -5017,6 +5026,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
+- [AgentNative](https://agentnative.dennery.ai/install) `https://agentnative.dennery.ai/mcp`
+  [![AgentNative MCP connector](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/data-exchange/badges/score.svg)](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/data-exchange)
+  🔓 - Official statistics, economic time series and sanctions screening; free search, paid queries via x402 or MPP.
 - [AgingResearch.News](https://agingresearch.news/connect) `https://agingresearch.news/api/mcp`
   [![AgingResearch.News MCP connector](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news)
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
@@ -6200,6 +6212,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Flights](https://lowest.flights) `https://lowest.flights/mcp`
   [![Agent Flights MCP connector](https://glama.ai/mcp/connectors/flights.lowest/agent-flights/badges/score.svg)](https://glama.ai/mcp/connectors/flights.lowest/agent-flights)
   🔓 - Cheapest flights worldwide, strong on Africa: fare search, price calendars, cheap destinations and booking links.
+- [AgentNative Live](https://agentnative.dennery.ai/install) `https://agentnative.dennery.ai/mcp/live`
+  [![AgentNative Live MCP connector](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/live-parking-transit-weather-air-quality/badges/score.svg)](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/live-parking-transit-weather-air-quality)
+  🔓 - Live parking, transit departures, weather alerts, air quality, bike share and EV charging readings.
 - [Airfare Brain](https://airfarebrain.com) `https://airfarebrain.com/mcp`
   [![Airfare Brain MCP connector](https://glama.ai/mcp/connectors/com.airfarebrain/airfare-brain/badges/score.svg)](https://glama.ai/mcp/connectors/com.airfarebrain/airfare-brain)
   🔓 - True cost of a flight: bag, seat and fee prices on 19 airlines, each from the airline's own pages, dated.
@@ -6692,6 +6707,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [acdoyle](https://acdoyle.dev) `https://acdoyle.dev/api/mcp`
   [![acdoyle MCP connector](https://glama.ai/mcp/connectors/io.github.granetb-acdoyle/acdoyle/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.granetb-acdoyle/acdoyle)
   🔓 - Three specialists for problem-solving, non-custodial budget execution and business advice; x402 pay-per-call.
+- [AgentNative Recalls](https://agentnative.dennery.ai/install) `https://agentnative.dennery.ai/mcp/recalls`
+  [![AgentNative Recalls MCP connector](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/product-recalls-nhtsa-cpsc-fda-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/product-recalls-nhtsa-cpsc-fda-data)
+  🔓 - Vehicle, consumer product, drug, food and device recalls from NHTSA, CPSC and FDA; pay via x402 or MPP.
 - [API Tool Calls](https://apitoolcalls.com/?utm_source=awesome-remote-mcp-servers&utm_medium=directory) `https://apitoolcalls.com/mcp`
   [![API Tool Calls MCP connector](https://glama.ai/mcp/connectors/com.apitoolcalls/api-tool-calls/badges/score.svg)](https://glama.ai/mcp/connectors/com.apitoolcalls/api-tool-calls)
   🔓 - API Tool Calls: Home cost planners, proofreading, QR and barcodes, page to Markdown, SEO checks and recalls.
