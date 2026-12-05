@@ -1208,6 +1208,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [rows.page](https://rows.page) `https://rows.page/mcp`
   [![rows.page MCP connector](https://glama.ai/mcp/connectors/page.rows/rows/badges/score.svg)](https://glama.ai/mcp/connectors/page.rows/rows)
   🔓 - Push CSV, JSON or Parquet from an agent and get a link a human can explore with filters, SQL and charts.
+- [SayShape](https://premmannava.github.io/sayshape/) `https://mcp.sayshape.workers.dev/mcp`
+  [![SayShape MCP connector](https://glama.ai/mcp/connectors/io.github.premmannava/sayshape-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.premmannava/sayshape-mcp)
+  🔓 - Interactive screens (calculators, comparisons, checklists, charts, forms) drawn inline as the AI writes (MCP App).
 
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
