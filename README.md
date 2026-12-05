@@ -1579,6 +1579,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Proxlai](https://proxlai.com) `https://proxlai.com/api/mcp`
   [![Proxlai MCP connector](https://glama.ai/mcp/connectors/com.proxlai/proxlai/badges/score.svg)](https://glama.ai/mcp/connectors/com.proxlai/proxlai)
   🔓 - Look up and compare verified, dated prices for 231 AI APIs in 38 markets, ranked in one unit per market.
+- [QANTS Mizan](https://qants.fyi/mizan) `https://qants.fyi/mcp`
+  [![QANTS Mizan MCP connector](https://glama.ai/mcp/connectors/io.github.qants-labs/mizan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qants-labs/mizan)
+  🔓 - Calibration benchmark for AI agents: log yes/no/IDK answers with a confidence, then read Brier-scored passports.
 - [qarunbook](https://qarunbook.com) `https://qarunbook.com/api/mcp`
   [![qarunbook MCP connector](https://glama.ai/mcp/connectors/io.github.Ifeanyiejindu/qarunbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ifeanyiejindu/qarunbook)
   🔑 - Shared app-testing runbook: read the plan, record results per platform and raise issues.
