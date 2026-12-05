@@ -3338,6 +3338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [VCbacked Jobs](https://www.vcbacked.co/mcp) `https://app.vcbacked.co/api/mcp`
+  [![VCbacked Jobs MCP connector](https://glama.ai/mcp/connectors/co.vcbacked/startup-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/co.vcbacked/startup-jobs)
+  🔓 - Live jobs at recently funded startups: hiring companies, open roles by title and location, and saved searches; tool calls need an API key.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -3885,6 +3888,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![InsightfulPipe MCP connector](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe/badges/score.svg)](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe)
   🔐 - Google Ads, Meta Ads, GA4, LinkedIn, TikTok and 45 more marketing platforms, with each action switched per account.
 
+- [JournalistDB](https://journalistdb.com/api/) `https://journalistdb.com/mcp`
+  [![JournalistDB MCP connector](https://glama.ai/mcp/connectors/com.journalistdb/journalists/badges/score.svg)](https://glama.ai/mcp/connectors/com.journalistdb/journalists)
+  🔐 - Search 185,000+ journalists by beat, outlet and location, with verified emails, and pull your saved media lists.
 - [Keyword Research API](https://apify.com/gaelasao/keyword-research-api) `https://mcp.apify.com/?tools=gaelasao/keyword-research-api`
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
@@ -4959,6 +4965,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alion](https://alion.io/developers/agents) `https://alion.io/mcp`
   [![Alion MCP connector](https://glama.ai/mcp/connectors/io.alion/alion/badges/score.svg)](https://glama.ai/mcp/connectors/io.alion/alion)
   🔐 - Find companies by industry, funding, stack and growth; lookalikes; startup, investor and due-diligence profiles.
+- [CTO Rank](https://ctorank.com/api/) `https://ctorank.com/mcp`
+  [![CTO Rank MCP connector](https://glama.ai/mcp/connectors/com.ctorank/tech-leaders/badges/score.svg)](https://glama.ai/mcp/connectors/com.ctorank/tech-leaders)
+  🔐 - Search 420,000+ CTOs, CIOs and VPs of Engineering by role, company, technology and location.
 - [Datamagnet](https://www.datamagnet.co/mcp/) `https://mcp.datamagnet.co/mcp`
   [![Datamagnet MCP connector](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet/badges/score.svg)](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet)
   🔐 - Live LinkedIn people, company and post data, ICP search and job-change signals for sales and recruiting agents.
@@ -5011,6 +5020,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Silicon Valley Atlas](https://svatlas.io) `https://svatlas.io/mcp`
   [![Silicon Valley Atlas MCP connector](https://glama.ai/mcp/connectors/io.svatlas/svatlas/badges/score.svg)](https://glama.ai/mcp/connectors/io.svatlas/svatlas)
   🔐 - Search sourced profiles of AI startups, founders, funding and investors; rank likely buyers; manage outreach lists.
+- [StackWho](https://stackwho.com/api/) `https://stackwho.com/mcp`
+  [![StackWho MCP connector](https://glama.ai/mcp/connectors/com.stackwho/tech-stacks/badges/score.svg)](https://glama.ai/mcp/connectors/com.stackwho/tech-stacks)
+  🔐 - Find companies by the technologies they use, with tech stacks and CTO contacts for 600,000+ firms.
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
@@ -6185,6 +6197,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [AwardClaw](https://www.awardclaw.com/developers) `https://www.awardclaw.com/api/mcp`
+  [![AwardClaw MCP connector](https://glama.ai/mcp/connectors/com.awardclaw/award-travel/badges/score.svg)](https://glama.ai/mcp/connectors/com.awardclaw/award-travel)
+  🔑 - Business and first class award seat alerts, saver award availability search, trip watches and points news.
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
   [![Travel Risk API MCP connector](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api)
   🔐 - Country risk scores, government travel advisories, disaster and conflict alerts, flight status and in-flight Wi-Fi.
