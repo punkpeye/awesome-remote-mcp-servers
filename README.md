@@ -3338,6 +3338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Hire Overseas](https://www.hireoverseas.com) `https://api.hireoverseas.com/mcp`
+  [![Hire Overseas MCP connector](https://glama.ai/mcp/connectors/io.github.Hire-Overseas/hire-overseas-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Hire-Overseas/hire-overseas-mcp)
+  🔓 - Search and shortlist pre-vetted offshore candidates (EAs, admins, SDRs) from Hire Overseas.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
