@@ -4527,7 +4527,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Mureka songs in your own voice, stems, sheet music and speech on your Mureka account. Not affiliated with Mureka.
 - [Neattrim](https://neattrim.com/docs/mcp) `https://api.neattrim.com/mcp`
   [![Neattrim MCP connector](https://glama.ai/mcp/connectors/com.neattrim/core/badges/score.svg)](https://glama.ai/mcp/connectors/com.neattrim/core)
-  🔐 - Trim, compress, convert, subtitle, transcribe and translate video, audio and images on Neattrim's servers.
+  🔓 - Trim, compress, convert, subtitle, transcribe and translate video, audio and images on Neattrim's servers. Job tools ask for OAuth sign-in.
 - [Phoenix Labs](https://phoenixlabs.space/developers) `https://api.phoenixlabs.space/mcp`
   [![Phoenix Labs MCP connector](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs)
   🔐 - Restore old video and turn stills into clips with sound; you approve a spending limit, top-ups by card or USDC.
