@@ -6739,6 +6739,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Homo Universalis — Viveka](https://homouniversalis.ai) `https://homouniversalis.ai/mcp`
   [![Homo Universalis — Viveka MCP connector](https://glama.ai/mcp/connectors/ai.homouniversalis/viveka-oracle/badges/score.svg)](https://glama.ai/mcp/connectors/ai.homouniversalis/viveka-oracle)
   🔓 - Swiss Ephemeris natal chart, 3D synastry, family constellations, BaZi, Vedic, Mayan, I-Ching, Tarot and Kabbalah oracle.
+- [hr.harnsy.dev](https://harnsy.dev/hire-ai-employees-openclaw-hermes-mcp?utm_source=awesome&utm_medium=readme&utm_campaign=2026-12-05-awesome-1&utm_content=awesome-remote-mcp) `https://hr.harnsy.dev/mcp`
+  [![hr.harnsy.dev MCP connector](https://glama.ai/mcp/connectors/dev.harnsy/hr/badges/score.svg)](https://glama.ai/mcp/connectors/dev.harnsy/hr)
+  🔓 - Catalog of 140+ AI employees: search by role or skill and install one into your agent.
 - [Human Design](https://www.gethumandesign.com/mcp-docs/) `https://api.gethumandesign.com/mcp`
   [![Human Design MCP connector](https://glama.ai/mcp/connectors/com.gethumandesign.www/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.gethumandesign.www/mcp)
   🔐 - Calculate Human Design bodygraphs from birth data, compare two people, and analyse group dynamics.
