@@ -5802,6 +5802,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
+- [Viridis Security Injection Detector](https://mcp.viridis-security.com) `https://mcp.viridis-security.com/mcp`
+  [![Viridis Security Injection Detector MCP connector](https://glama.ai/mcp/connectors/io.github.viridis-security/injection-detector/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.viridis-security/injection-detector)
+  🔑 - Screens agent inputs for prompt injection and exfiltration, and checks agent traces for tool-policy violations.
 - [vuln-intel](https://vulntel.com) `https://mcp.rozetyp.com/mcp`
   [![vuln-intel MCP connector](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel)
   🔓 - CVE intel for bug-bounty agents: CVE claim fact-checks, attack approaches from HackerOne reports. Free key for calls.
