@@ -5505,6 +5505,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StudiePoint AI](https://studiepoint.ai) `https://studiepoint.ai/api/mcp`
   [![StudiePoint AI MCP connector](https://glama.ai/mcp/connectors/ai.studiepoint/studie-point-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.studiepoint/studie-point-ai)
   🔓 - Search scholarships, convert African GPAs, check visas, match students, and estimate study costs.
+- [SubprocRadar](https://subproc-radar.pages.dev) `https://subproc-radar.pages.dev/mcp`
+  [![SubprocRadar MCP connector](https://glama.ai/mcp/connectors/dev.pages.subproc-radar/subproc-radar-saa-s-subprocessor-and-ai-stack-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.subproc-radar/subproc-radar-saa-s-subprocessor-and-ai-stack-mcp)
+  🔓 - Query 329+ B2B SaaS GDPR Art. 28 subprocessor & AI stacks or run live domain extraction on demand.
 - [Surface](https://nova-otter-delta-cloud.grok.me) `https://nova-otter-delta-cloud.grok.me/mcp`
   [![Surface MCP connector](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface/badges/score.svg)](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface)
   🔓 - preflight_url tool that unwraps short links and tells agents whether to fetch or skip a URL.
