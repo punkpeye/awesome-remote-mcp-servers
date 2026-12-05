@@ -5032,6 +5032,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CovaSyn](https://covasyn.com/en/mcp) `https://mcp.covasyn.com/mcp`
   [![CovaSyn MCP connector](https://glama.ai/mcp/connectors/com.covasyn/chemistry/badges/score.svg)](https://glama.ai/mcp/connectors/com.covasyn/chemistry)
   🔓 - Chemistry tools for pharma and biotech: NMR, MS, ICH M7 toxicity, stability, HPLC, DoE; tool calls need a key or OAuth.
+- [cq](https://cq.pilab.co.kr/) `https://cq-api.pilab.co.kr/mcp`
+  [![cq MCP connector](https://glama.ai/mcp/connectors/io.github.playideas/cq/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.playideas/cq)
+  🔐 - Run and track ML experiments on your lab's own GPU machines from one conversation.
 - [DeepDNA](https://deepdna.ai/docs/#mcp) `https://deepdna.ai/mcp`
   [![DeepDNA MCP connector](https://glama.ai/mcp/connectors/ai.deepdna/knowledge/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deepdna/knowledge)
   🔓 - Cited drug–gene (mostly CPIC/DPWG), gene and rsID variant lookups for 12 genes; educational, not medical advice.
