@@ -731,6 +731,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fruit Stand](https://fruitstand.dev) `https://api.fruitstand.dev/mcp`
   [![Fruit Stand MCP connector](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns)
   🔓 - Historical return data for funds and tickers.
+- [FundScout India](https://fundscout.salesup.workers.dev/) `https://fundscout.salesup.workers.dev/mcp`
+  [![FundScout India MCP connector](https://glama.ai/mcp/connectors/io.github.yc-droid/fundscout/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yc-droid/fundscout)
+  🔓 - Indian mutual fund NAVs, returns, fund comparisons and SIP/lumpsum calculations from official AMFI data.
+- [GrantScout](https://grantscout.salesup.workers.dev/) `https://grantscout.salesup.workers.dev/mcp`
+  [![GrantScout MCP connector](https://glama.ai/mcp/connectors/io.github.yc-droid/grantscout/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yc-droid/grantscout)
+  🔓 - Searches US federal grant opportunities on Grants.gov with deadlines, eligibility and award details.
 - [GROUNDTRUTH](https://groundtruths.xyz) `https://api.groundtruths.xyz/mcp`
   [![GROUNDTRUTH MCP connector](https://glama.ai/mcp/connectors/xyz.groundtruths/groundtruth/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.groundtruths/groundtruth)
   🔓 - Pump.fun and Robinhood Chain memecoin outcomes and creator records; 5 free calls a day, then x402.
@@ -1480,6 +1486,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [crosscheck](https://crosscheckapi.com/llms.txt) `https://crosscheckapi.com/mcp`
   [![crosscheck MCP connector](https://glama.ai/mcp/connectors/com.crosscheckapi/crosscheck/badges/score.svg)](https://glama.ai/mcp/connectors/com.crosscheckapi/crosscheck)
   🔓 - Security review of skills and MCP servers before install; paid per call via x402.
+- [DepScout](https://depscout.salesup.workers.dev/) `https://depscout.salesup.workers.dev/mcp`
+  [![DepScout MCP connector](https://glama.ai/mcp/connectors/io.github.yc-droid/depscout/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yc-droid/depscout)
+  🔓 - Checks open-source packages and lockfiles for known vulnerabilities and malware (npm, PyPI, Go, Maven, Cargo, NuGet).
 - [Forge](https://forge.magery.ai) `https://forge.magery.ai/mcp`
   [![Forge MCP connector](https://glama.ai/mcp/connectors/ai.magery.forge/forge-magery/badges/score.svg)](https://glama.ai/mcp/connectors/ai.magery.forge/forge-magery)
   🔓 - Security audits of shipped code, in plain English.
@@ -1759,6 +1768,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Perspect](https://tryperspect.com) `https://perspect-ai-backend.onrender.com/mcp`
   [![Perspect MCP connector](https://glama.ai/mcp/connectors/com.tryperspect/perspect/badges/score.svg)](https://glama.ai/mcp/connectors/com.tryperspect/perspect)
   🔓 - Convene a panel of expert AI personas to debate a decision from every side; debates need a Pro key.
+- [RecallScout](https://recallscout.salesup.workers.dev/) `https://recallscout.salesup.workers.dev/mcp`
+  [![RecallScout MCP connector](https://glama.ai/mcp/connectors/io.github.yc-droid/recallscout/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yc-droid/recallscout)
+  🔓 - US safety recalls for vehicles (by VIN), child car seats, consumer products and food from NHTSA, CPSC and FDA.
 - [RemoveDuplicates.org](https://removeduplicates.org/) `https://removeduplicates.org/mcp`
   [![RemoveDuplicates.org MCP connector](https://glama.ai/mcp/connectors/org.removeduplicates/remove-duplicatesorg/badges/score.svg)](https://glama.ai/mcp/connectors/org.removeduplicates/remove-duplicatesorg)
   🔓 - Remove duplicate lines or CSV/TSV rows; stateless, text is never stored.
