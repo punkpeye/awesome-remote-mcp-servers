@@ -3881,6 +3881,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![hrva.cc MCP connector](https://glama.ai/mcp/connectors/cc.hrva/url-shortener/badges/score.svg)](https://glama.ai/mcp/connectors/cc.hrva/url-shortener)
   🔐 - Create and list short links and read their click statistics, with safety checks on every link.
 
+- [HTF Agentic Keyword Planner Export Review](https://apify.com/apifmcpfactory/keyword-demand-evidence) `https://mcp.apify.com?tools=apifmcpfactory/keyword-demand-evidence`
+  [![HTF Agentic Keyword Planner Export Review MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/keyword-demand-evidence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/keyword-demand-evidence)
+  🔐 - Review Google Keyword Planner exports, keeping search ranges, missing values and bid currency.
 - [InsightfulPipe](https://insightfulpipe.com) `https://main.insightfulmcp.com/`
   [![InsightfulPipe MCP connector](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe/badges/score.svg)](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe)
   🔐 - Google Ads, Meta Ads, GA4, LinkedIn, TikTok and 45 more marketing platforms, with each action switched per account.
