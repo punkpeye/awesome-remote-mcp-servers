@@ -6539,6 +6539,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [hedwigAI](https://mcp.hedwigai.com) `https://mcp.hedwigai.com`
   [![hedwigAI MCP connector](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai/badges/score.svg)](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai)
   🔐 - Workbooks that research themselves: buyer lists, weekly reports and KPI trackers, every claim cited and kept current.
+- [Indox](https://indox.org/en-US/developers/sdk/mcp) `https://mcp.indox.org/mcp`
+  [![Indox MCP connector](https://glama.ai/mcp/connectors/org.indox/indox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/org.indox/indox-mcp)
+  🔐 - Convert documents, images, video, 3D models and fonts, pull PDF tables to Excel or CSV, and run PDF tools.
 - [iSomor](https://tryisomor.com/en/mcp) `https://tryisomor.com/api/isomor/mcp`
   [![iSomor MCP connector](https://glama.ai/mcp/connectors/com.tryisomor/i-somor/badges/score.svg)](https://glama.ai/mcp/connectors/com.tryisomor/i-somor)
   🔐 - Translate a user's uploaded text PDFs into English or Chinese and fetch translated or bilingual PDF links.
