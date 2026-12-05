@@ -160,6 +160,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alba.design](https://alba.design) `https://alba.design/mcp`
   [![Alba.design MCP connector](https://glama.ai/mcp/connectors/design.alba/albadesign/badges/score.svg)](https://glama.ai/mcp/connectors/design.alba/albadesign)
   🔓 - Remote MCP server of the Alba.design builder: create a website or store draft, get features, pricing and doc search.
+- [Apify Data Tools MCP](https://apify.com/topaz_anemone) `https://mcp.apify.com/?tools=topaz_anemone/sec-edgar-filings-mcp,topaz_anemone/prediction-markets-mcp,topaz_anemone/tradingview-screener-mcp,topaz_anemone/academic-research-mcp-pro,topaz_anemone/telegram-channel-monitor-pro,topaz_anemone/tech-launch-intel-mcp`
+  [![Apify Data Tools MCP connector](https://glama.ai/mcp/connectors/io.github.dannischros-star/apify-data-tools-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dannischros-star/apify-data-tools-mcp)
+  🔐 - Six public-API tools: SEC Form D/4 & XBRL, Polymarket/Kalshi odds, TradingView screens, papers, Telegram, dev trends.
 - [code402](https://code402.dev) `https://mcp.code402.dev/mcp`
   [![code402 MCP connector](https://glama.ai/mcp/connectors/io.github.89rat/code402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.89rat/code402)
   🔓 - Storefront for x402 APIs: discover services, probe payment terms and list your own API.
