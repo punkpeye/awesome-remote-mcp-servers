@@ -1108,6 +1108,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webflow](https://webflow.com) `https://mcp.webflow.com/mcp`
   [![Webflow MCP connector](https://glama.ai/mcp/connectors/com.webflow/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.webflow/mcp)
   🔐 - Manage Webflow sites, collections, and CMS items.
+- [Webkio](https://developer.webkio.com/mcp) `https://api.webkio.com/mcp`
+  [![Webkio MCP connector](https://glama.ai/mcp/connectors/com.webkio/website-builder/badges/score.svg)](https://glama.ai/mcp/connectors/com.webkio/website-builder)
+  🔓 - Search small-business website designs and put a draft site online with the business name on it.
 - [WebZum](https://webzum.com) `https://webzum.com/api/mcp`
   [![WebZum MCP connector](https://glama.ai/mcp/connectors/io.github.suprraz/webzum/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.suprraz/webzum)
   🔓 - Builds complete small-business websites with local SEO, a logo and hosting in 5 minutes; also hosts HTML.
