@@ -3261,6 +3261,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ### 🏋️ <a name="health--fitness"></a>Health & Fitness
 
 - [AIm Workout Journal](https://aim-journal.com) `https://aim-journal.com/mcp`
+- [AskCycle](https://askcycle.com) `https://askcycle.com/mcp`
+  [![AskCycle MCP connector](https://glama.ai/mcp/connectors/com.askcycle/ask-cycle/badges/score.svg)](https://glama.ai/mcp/connectors/com.askcycle/ask-cycle)
+  🔐 - Menstrual cycle tracking and insights through MCP.
   [![AIm Workout Journal MCP connector](https://glama.ai/mcp/connectors/com.aim-journal/aim/badges/score.svg)](https://glama.ai/mcp/connectors/com.aim-journal/aim)
   🔐 - Workout journal your assistant writes to: log and correct workouts, plan a program, see records and volume.
 - [Bidwell Health](https://bidwellhealth.com/ai-connector) `https://tools.bidwellhealth.com/mcp`
