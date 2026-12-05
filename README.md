@@ -5305,6 +5305,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GovAuctions.app](https://govauctions.app) `https://govauctions.app/api/mcp`
   [![GovAuctions.app MCP connector](https://glama.ai/mcp/connectors/app.govauctions/govauctions/badges/score.svg)](https://glama.ai/mcp/connectors/app.govauctions/govauctions)
   🔓 - Government surplus auctions in the US, UK, CA and AU, with sold-price comps and resale scores.
+- [GovBid](https://apify.com/govbid-data/govbid-federal-contracts-mcp) `https://govbid-data--govbid-federal-contracts-mcp.apify.actor/mcp`
+  [![GovBid MCP connector](https://glama.ai/mcp/connectors/io.github.CabotS/govbid-federal-contracts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CabotS/govbid-federal-contracts)
+  🔑 - Search open SAM.gov federal contract opportunities, read notices, track deadlines and size markets.
 - [GovContractScout](https://scout.govbidportals.com) `https://scout.govbidportals.com/mcp`
   [![GovContractScout MCP connector](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout/badges/score.svg)](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout)
   🔐 - Search US state & local government contracts, NAICS codes, and AI match scoring via OAuth 2.1.
