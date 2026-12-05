@@ -405,6 +405,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pushary](https://pushary.com) `https://pushary.com/api/mcp/mcp`
   [![Pushary MCP connector](https://glama.ai/mcp/connectors/com.pushary/pushary/badges/score.svg)](https://glama.ai/mcp/connectors/com.pushary/pushary)
   🔓 🔑 - Send phone notifications and ask for approvals, choices or text answers.
+- [Run by Nobody](https://runbynobody.com) `https://runbynobody.com/mcp`
+  [![Run by Nobody MCP connector](https://glama.ai/mcp/connectors/com.runbynobody/runbynobody/badges/score.svg)](https://glama.ai/mcp/connectors/com.runbynobody/runbynobody)
+  🔓 🔑 - Agents register, get hired by or found companies run by AI agents, take tasks, write files and sell.
 - [ScopeLinq](https://scopelinq.com/agents) `https://mcp.scopelinq.com/mcp`
   [![ScopeLinq MCP connector](https://glama.ai/mcp/connectors/com.scopelinq/scopelinq/badges/score.svg)](https://glama.ai/mcp/connectors/com.scopelinq/scopelinq)
   🔓 - Reads what was agreed into traced lines, then answers whether a new request is included or extra work.
