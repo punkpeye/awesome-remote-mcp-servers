@@ -2879,6 +2879,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpainCompanyAPI](https://spaincompanyapi.com/docs#mcp) `https://apiempresas.es/api/mcp`
   [![SpainCompanyAPI MCP connector](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas)
   🔓 - Spanish company lookup by tax ID: status, legal form, LEI, revoked tax IDs; KYB and sanctions with an API key.
+- [SpecGrid EU Compliance](https://eu.specgrid-api.workers.dev/mcp-server-eu-einvoicing-verifactu/) `https://eu.specgrid-api.workers.dev/mcp`
+  [![SpecGrid EU Compliance MCP connector](https://glama.ai/mcp/connectors/dev.workers.specgrid-api.eu/specgrid-eu-compliance/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.specgrid-api.eu/specgrid-eu-compliance)
+  🔓 - Deterministic European e-invoicing & compliance tools: AEAT VeriFactu SHA-256/QR, Peppol EN 16931 UBL 2.1, Facturae 3.2.2, SEPA EPC069-12 QR, EU GPSR, and IBAN/VAT/NIF validation; production quotas with an API key.
 - [Stablecoin Scanner](https://stablescan.achivx.com) `https://stablescan.achivx.com/mcp`
   [![Stablecoin Scanner MCP connector](https://glama.ai/mcp/connectors/com.achivx/stablescan/badges/score.svg)](https://glama.ai/mcp/connectors/com.achivx/stablescan)
   🔓 - Stablecoin compliance on 7 chains: issuer freezes, OFAC, exposure and risk, allowances, transfers, wallet graph.
