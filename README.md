@@ -2505,6 +2505,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FLOPS Index](https://app.flopsindex.com/i/) `https://app.flopsindex.com/mcp`
   [![FLOPS Index MCP connector](https://glama.ai/mcp/connectors/com.flopsindex.app/flopsindex-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.flopsindex.app/flopsindex-mcp)
   🔓 - Indicative GPU rental reference prices (spot, on-demand, DePIN), refreshed every 6 hours, each with a verify URL.
+- [FLUX by FlowFi](https://flowfiengine.app/flux/connect) `https://flowfiengine.app/api/mcp`
+  [![FLUX by FlowFi MCP connector](https://glama.ai/mcp/connectors/app.flowfiengine/flux/badges/score.svg)](https://glama.ai/mcp/connectors/app.flowfiengine/flux)
+  🔓 - Solana token safety check before a buy (GO, CAUTION or STOP for your size), what's moving and Early Radar; $0.02 via x402.
 - [FocusPulse](https://www.focuspulse.pro/mcp-docs.html) `https://mcp.focuspulse.pro/mcp`
   [![FocusPulse MCP connector](https://glama.ai/mcp/connectors/pro.focuspulse/focuspulse/badges/score.svg)](https://glama.ai/mcp/connectors/pro.focuspulse/focuspulse)
   🔓 - India and US news stories linked to listed companies, commodities and indices, with sources.
