@@ -5516,6 +5516,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TCI Job Finder](https://tcijobfinder.com) `https://tcijobfinder.com/api/mcp`
   [![TCI Job Finder MCP connector](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder)
   🔓 - Search current job vacancies in the Turks and Caicos Islands, with links to the job page and the official advert.
+- [TeamStation AI](https://teamstation.dev) `https://mcp.teamstation.dev/mcp`
+  [![TeamStation AI MCP connector](https://glama.ai/mcp/connectors/dev.teamstation.mcp/teamstation-ai/badges/score.svg)](https://glama.ai/mcp/connectors/dev.teamstation.mcp/teamstation-ai)
+  🔓 - Published answers on building LATAM engineering teams: guidance, capacity plans, pricing and AWS Marketplace.
 - [TerraLab MCP](https://terra-lab.ai/mcp) `https://mcp.terra-lab.ai/mcp`
   [![TerraLab MCP connector](https://glama.ai/mcp/connectors/ai.terra-lab/terralab/badges/score.svg)](https://glama.ai/mcp/connectors/ai.terra-lab/terralab)
   🔓 - Extract open map data, convert GIS files and coordinates, and retrieve elevation and French cadastral parcels.
