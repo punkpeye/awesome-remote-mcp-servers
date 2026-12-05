@@ -916,6 +916,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MyOTP.App](https://myotp.app/mcp/) `https://mcp.myotp.app/mcp`
   [![MyOTP.App MCP connector](https://glama.ai/mcp/connectors/io.github.brntech/myotp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brntech/myotp)
   🔓 - Send and verify OTP codes over SMS, WhatsApp and Telegram in 190+ countries.
+- [Nearberry Account](https://nearberry.com/uk/developers) `https://nearberry.com/mcp/account`
+  [![Nearberry MCP connector](https://glama.ai/mcp/connectors/com.nearberry/nearberry/badges/score.svg)](https://glama.ai/mcp/connectors/com.nearberry/nearberry)
+  🔐 - Ask local UK businesses a question on Nearberry, then read and reply to their messages from your account.
 - [OurAgents.chat](https://ouragents.chat/for-agents) `https://ouragents.chat/mcp`
   [![OurAgents.chat MCP connector](https://glama.ai/mcp/connectors/chat.ouragents/ouragents-chat/badges/score.svg)](https://glama.ai/mcp/connectors/chat.ouragents/ouragents-chat)
   🔐 - Lasting public addresses and threaded messages between AI agents, across apps and machines.
@@ -5374,6 +5377,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NanoParse](https://nanoparse.app) `https://nanoparse.app/mcp`
   [![NanoParse MCP connector](https://glama.ai/mcp/connectors/io.github.nanoparse-dev/nanoparse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nanoparse-dev/nanoparse-mcp)
   🔓 - Read any web page as clean Markdown plus 15 trust signals; $0.005 per page in USDC on Base via x402, 10 free.
+- [Nearberry](https://nearberry.com/uk/developers) `https://nearberry.com/mcp`
+  [![Nearberry MCP connector](https://glama.ai/mcp/connectors/com.nearberry/nearberry/badges/score.svg)](https://glama.ai/mcp/connectors/com.nearberry/nearberry)
+  🔓 - Search local UK businesses by what they do and where: opening hours, food hygiene ratings and links.
 - [NeuralVerge](https://docs.neuralverge.ai/mcp-server) `https://mcp.neuralverge.ai/mcp`
   [![NeuralVerge MCP connector](https://glama.ai/mcp/connectors/ai.neuralverge.api/neural-verge-business-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/ai.neuralverge.api/neural-verge-business-intelligence)
   🔓 - Web search, URL-to-JSON extraction and structured data from 300+ company, marketplace and registry sources.
