@@ -2738,6 +2738,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OpenFinance](https://openfinance.tech/agents) `https://api.openfinance.tech/agent/mcp`
   [![OpenFinance MCP connector](https://glama.ai/mcp/connectors/tech.openfinance/trading/badges/score.svg)](https://glama.ai/mcp/connectors/tech.openfinance/trading)
   🔐 - Easy trading for AI agents: crypto and stock perps, Polymarket, swaps, bridges and token launches.
+- [Opitios](https://trading.opitios.com/claude/en/) `https://api.opitios.com/api/mcp`
+  [![Opitios MCP connector](https://glama.ai/mcp/connectors/com.opitios.trading/opitios/badges/score.svg)](https://glama.ai/mcp/connectors/com.opitios.trading/opitios)
+  🔓 - US and China A-share stock data: valuation, earnings, unusual options, dark pool prints and ARK fund trades.
 - [OptimistFi](https://optimistfi.com/mcp) `https://mcp.optimistfi.com/mcp`
   [![OptimistFi MCP connector](https://glama.ai/mcp/connectors/com.optimistfi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.optimistfi/mcp)
   🔓 - Perpetual futures on 40 venues, 21 prop firms' rules and prices, and SEC-sourced theses on 6,100+ US stocks.
