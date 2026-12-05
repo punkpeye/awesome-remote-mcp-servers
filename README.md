@@ -4537,6 +4537,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PopNow](https://popnow.ai/mcp) `https://api.popnow.ai/mcp`
   [![PopNow MCP connector](https://glama.ai/mcp/connectors/io.github.popnow-ai/popnow-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.popnow-ai/popnow-mcp)
   🔐 - Generate images, videos, music and speech, apply video effects and upscale, with a credit quote before each run.
+- [PremiereCopilot](https://www.premierecopilot.com/en/mcp) `https://mcp.premierecopilot.com/mcp`
+  [![PremiereCopilot MCP connector](https://glama.ai/mcp/connectors/com.premierecopilot.mcp/premierecopilot/badges/score.svg)](https://glama.ai/mcp/connectors/com.premierecopilot.mcp/premierecopilot)
+  🔐 - Edit Premiere Pro and DaVinci Resolve timelines: cuts, captions, reframing, effects, titles and rough cuts.
 - [Qencode](https://qencode.com) `https://mcp.qencode.com/mcp`
   [![Qencode MCP connector](https://glama.ai/mcp/connectors/com.qencode/qencode/badges/score.svg)](https://glama.ai/mcp/connectors/com.qencode/qencode)
   🔐 - Transcode video to HLS/MP4, monitor jobs, and manage Qencode Media Storage.
