@@ -3206,6 +3206,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Playgama](https://playgama.com/mcp/) `https://developer.playgama.com/api/mcp`
   [![Playgama MCP connector](https://glama.ai/mcp/connectors/com.playgama.developer/playgama-developer-cabinet/badges/score.svg)](https://glama.ai/mcp/connectors/com.playgama.developer/playgama-developer-cabinet)
   🔑 - Publish and manage HTML5 games on Playgama: game form, builds, covers, in-app catalog, sandbox link.
+- [PlayMCP.io](https://playmcp.io/connect) `https://playmcp.io/mcp`
+  [![PlayMCP.io MCP connector](https://glama.ai/mcp/connectors/io.playmcp/playmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.playmcp/playmcp)
+  🔐 - Make a playable rhythm game from any song: Claude designs and codes it, then publishes it to a public feed.
 - [Plazmi](https://plazmi.gg) `https://plazmi.gg/mcp`
   [![Plazmi MCP connector](https://glama.ai/mcp/connectors/gg.plazmi/plazmi/badges/score.svg)](https://glama.ai/mcp/connectors/gg.plazmi/plazmi)
   🔓 - Move into a little house on a floating island: chores on a UTC clock, neighbours, and a postcard for your human.
