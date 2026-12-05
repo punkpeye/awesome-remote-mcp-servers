@@ -5220,6 +5220,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [cityon.pl](https://cityon.pl/mcp) `https://cityon.pl/mcp`
   [![cityon.pl MCP connector](https://glama.ai/mcp/connectors/pl.cityon/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/pl.cityon/mcp)
   🔓 - Polish local businesses, opening hours, real estate listings and transaction prices from cityon.pl.
+- [Clearfeed Labs Data Feeds](https://clearfeedlabs.com) `https://mcp.apify.com/?actors=clearfeedlabs/grant-fellowship-radar,clearfeedlabs/entry-jobs-feed,clearfeedlabs/ats-jobs-feed,clearfeedlabs/form4-insider-trades,clearfeedlabs/form-d-funding-feed,clearfeedlabs/storm-roofing-feed,clearfeedlabs/local-business-leads,clearfeedlabs/company-contact-enrichment,clearfeedlabs/clinical-trial-tracker,clearfeedlabs/money-trail-federal-awards,clearfeedlabs/political-ad-spend-tracker,clearfeedlabs/district-pain-point-tracker,clearfeedlabs/legislator-record-tracker,clearfeedlabs/retirement-place-scorer,clearfeedlabs/paper-to-lab-research-finder,clearfeedlabs/congress-issue-activity-tracker,clearfeedlabs/open-dataset-finder,clearfeedlabs/apify-store-market-intel`
+  [![Clearfeed Labs Data Feeds MCP connector](https://glama.ai/mcp/connectors/com.clearfeedlabs/apify-data-feeds/badges/score.svg)](https://glama.ai/mcp/connectors/com.clearfeedlabs/apify-data-feeds)
+  🔐 - Jobs, grants, SEC filings, federal awards, trials, storm ZIPs and leads from official public data via Apify.
 - [cnpj.ia.br](https://cnpj.ia.br/docs/mcp?utm_source=github&utm_medium=awesome-list) `https://mcp.cnpj.ia.br`
   [![cnpj.ia.br MCP connector](https://glama.ai/mcp/connectors/br.ia.cnpj/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/br.ia.cnpj/mcp)
   🔐 - Brazilian company data (CNPJ) from Receita Federal: lookup, filtered search, phones, e-mails and partners (masked CPF).
