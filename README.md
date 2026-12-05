@@ -3338,6 +3338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [HTF Agentic Employer Job Search and Pay Review](https://apify.com/apifmcpfactory/employer-job-search-pay-review) `https://mcp.apify.com?tools=apifmcpfactory/employer-job-search-pay-review`
+  [![HTF Agentic Employer Job Search and Pay Review MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/employer-job-search-pay-review/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/employer-job-search-pay-review)
+  🔐 - Search employer boards from Ashby, Greenhouse and Lever and compare published pay bands.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
