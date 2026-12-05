@@ -2936,6 +2936,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tickerz](https://tickerz.com/connect) `https://tickerz.com/mcp`
   [![Tickerz MCP connector](https://glama.ai/mcp/connectors/com.tickerz/tickerz/badges/score.svg)](https://glama.ai/mcp/connectors/com.tickerz/tickerz)
   🔓 - Daily indexes of memecoin launches, Kalshi and Polymarket volume and x402 payments, on-chain in Bitcoin.
+- [Ticketbai WS](https://ticketbaiws.eus/en/desarrolladores/mcp/) `https://api.ticketbaiws.eus/mcp-api`
+  [![Ticketbai WS MCP connector](https://glama.ai/mcp/connectors/eus.ticketbaiws/ticketbaiws/badges/score.svg)](https://glama.ai/mcp/connectors/eus.ticketbaiws/ticketbaiws)
+  🔐 - Issue, query and cancel TicketBAI (Basque Country) and Verifactu (Spain) invoices, plus LROE, SII and B2B e-invoicing.
 - [TickFeed](https://tickfeed.pro) `https://api.tickfeed.pro/mcp`
   [![TickFeed MCP connector](https://glama.ai/mcp/connectors/pro.tickfeed/tickfeed/badges/score.svg)](https://glama.ai/mcp/connectors/pro.tickfeed/tickfeed)
   🔐 - Live bid/ask and OHLC candles for 60 forex pairs and 11 metals, with freshness labels and gap reports.
