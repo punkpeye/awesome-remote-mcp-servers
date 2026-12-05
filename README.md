@@ -987,6 +987,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ThunderPhone](https://thunderphone.com) `https://api.thunderphone.com/v1/mcp`
   [![ThunderPhone MCP connector](https://glama.ai/mcp/connectors/io.github.thunderphone/thunderphone/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thunderphone/thunderphone)
   🔐 - Build, test and run AI phone agents: numbers, inbound and outbound calls, campaigns and transcripts.
+- [Timbré](https://timbre.at/en/mcp) `https://rqqazttexbqpsmjnvowj.supabase.co/functions/v1/mcp`
+  [![Timbré MCP connector](https://glama.ai/mcp/connectors/io.github.ludovsim/timbre-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ludovsim/timbre-mcp)
+  🔓 - Send a printed photo postcard worldwide: preview, pay €3.99, then print and mail under envelope. No account.
 - [Tokolaku](https://tokolaku.id/developers) `https://api.tokolaku.id/mcp`
   [![Tokolaku MCP connector](https://glama.ai/mcp/connectors/id.tokolaku/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/id.tokolaku/mcp)
   🔐 - Send WhatsApp Business messages and manage inbox conversations, products, orders and webhooks for Indonesian SMBs.
