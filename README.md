@@ -4917,6 +4917,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NebenkostenPro](https://nebenkostenpro.de/mcp) `https://nebenkostenpro.de/mcp`
   [![NebenkostenPro MCP connector](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten/badges/score.svg)](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten)
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
+- [Ohana](https://liveohana.ai) `https://liveohana.ai/mcp`
+  [![Ohana MCP connector](https://glama.ai/mcp/connectors/ai.liveohana/ohana/badges/score.svg)](https://glama.ai/mcp/connectors/ai.liveohana/ohana)
+  🔓 - Search furnished sublets and mid-term rentals in the US, read listing details and host profiles, and estimate rent.
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
