@@ -2942,7 +2942,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tickwire](https://tickwire.io/metatrader-mcp-server/) `https://api.tickwire.io/mcp`
   [![Tickwire MCP connector](https://glama.ai/mcp/connectors/io.tickwire/metatrader/badges/score.svg)](https://glama.ai/mcp/connectors/io.tickwire/metatrader)
   🔐 - MetaTrader 4 and 5 accounts: positions, quotes, candles, history, and audited idempotent orders.
-- [Toolrail](https://toolrail.dev) `https://toolrail.dev/mcp`
+- [Token Verdict (x402)](https://token-verdict.tariffdata.workers.dev/llms.txt) `https://token-verdict.tariffdata.workers.dev/mcp`
+  [![Token Verdict (x402) MCP connector](https://glama.ai/mcp/connectors/dev.workers.tariffdata.token-verdict/token-verdict/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.tariffdata.token-verdict/token-verdict)
+    🔓 - Pre-swap token safety: A-F grade, honeypot sell simulation, taxes and liquidity on 6 chains, paid per call via x402.
+  - [Toolrail](https://toolrail.dev) `https://toolrail.dev/mcp`
   [![Toolrail MCP connector](https://glama.ai/mcp/connectors/dev.toolrail/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.toolrail/mcp)
   🔓 - Chile and LATAM data: UF, RUT, business days, FX, VAT for 17 countries, tax units; free daily quota.
 - [TraderSpy](https://traderspy.app/mcp) `https://mcp.traderspy.app/mcp`
