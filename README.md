@@ -2729,7 +2729,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Octagon](https://octagonagents.com) `https://mcp.octagonagents.com/mcp`
   [![Octagon MCP connector](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon/badges/score.svg)](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon)
   🔐 - Private- and public-market financial research data.
-- [OilPicker](https://oilpicker.com/ai) `https://oilpicker.com/api/mcp`
+- [OilPicker](https://oilpicker.com/ai) `https://oilpicker.com/api/mcp?utm_source=awesome`
   [![OilPicker MCP connector](https://glama.ai/mcp/connectors/com.oilpicker/oilpicker/badges/score.svg)](https://glama.ai/mcp/connectors/com.oilpicker/oilpicker)
   🔓 - Korean local-currency (지역화폐) rates, merchant search and deep links; tools/call paid with x402 (USDC on Base).
 - [Open Economics](https://open-economics-data.knbf982hkn.chatgpt.site/en/mcp) `https://open-economics-data.knbf982hkn.chatgpt.site/api/mcp`
