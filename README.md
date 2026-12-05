@@ -4297,6 +4297,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FlareWarden](https://flarewarden.com/mcp) `https://mcp.flarewarden.com/mcp`
   [![FlareWarden MCP connector](https://glama.ai/mcp/connectors/com.flarewarden/website-monitoring/badges/score.svg)](https://glama.ai/mcp/connectors/com.flarewarden/website-monitoring)
   🔓 - Check if a site or service like Stripe is down from six regions, no account; sign in to set up uptime monitoring.
+- [Flowhawk](https://flowhawk.dev/docs/coding-agents) `https://api.flowhawk.dev/mcp`
+  [![Flowhawk MCP connector](https://glama.ai/mcp/connectors/io.github.Wimonder/flowhawk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Wimonder/flowhawk)
+  🔐 - Flow health, traces, logs, issues, incidents and on-call; ask the agent to investigate an incident.
 - [Flowsery](https://flowsery.com) `https://mcp.flowsery.com/mcp`
   [![Flowsery MCP connector](https://glama.ai/mcp/connectors/com.flowsery/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.flowsery/mcp-server)
   🔐 - Web analytics, revenue attribution, visitor profiles and AI-found bugs from session recordings.
