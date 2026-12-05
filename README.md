@@ -3865,6 +3865,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CRAFT Content](https://tools.gtmhelix.com/connectors/) `https://craft-content.gtmhelix.com/mcp`
   [![CRAFT Content MCP connector](https://glama.ai/mcp/connectors/io.github.shashwatgtm/craft-content-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shashwatgtm/craft-content-mcp)
   🔓 - Eight B2B content tools: case studies, newsletters, webinars, repurposing and thought leadership.
+- [Creator River](https://www.creatorriver.com/mcp) `https://www.creatorriver.com/api/mcp`
+  [![Creator River MCP connector](https://glama.ai/mcp/connectors/com.creatorriver/creatorriver/badges/score.svg)](https://glama.ai/mcp/connectors/com.creatorriver/creatorriver)
+  🔐 - Search 10M+ YouTube, TikTok, Instagram and X creators, reveal business emails, send outreach and track replies.
 - [CreatorsJet](https://www.creatorsjet.com/mcp) `https://api.creatorsjet.com/mcp`
   [![CreatorsJet MCP connector](https://glama.ai/mcp/connectors/com.creatorsjet/creatorsjet/badges/score.svg)](https://glama.ai/mcp/connectors/com.creatorsjet/creatorsjet)
   🔐 - Creator media kits, link-in-bio pages, deal requests, analytics, agency rosters and sponsor brand search.
