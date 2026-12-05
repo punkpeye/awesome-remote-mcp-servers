@@ -5070,7 +5070,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Cited specs for industrial robots, CNC machines, PLCs and controller alarm codes, each value linked to its OEM source.
 - [MedCP](https://medcp.app/developers?utm_source=awesome-remote-mcp-servers&utm_medium=listing&utm_campaign=launch-2026-12) `https://api.medcp.app/mcp`
   [![MedCP MCP connector](https://glama.ai/mcp/connectors/app.medcp/medcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.medcp/medcp)
-  🔑 - MCP server for PubMed/MEDLINE: search and read 33.8 million articles, 8.1 million full texts, trials, FDA/EMA medicines.
+  🔓 - MCP server for PubMed/MEDLINE: search and read 33.8 million articles, 8.1 million full texts, trials, FDA/EMA medicines.
 - [MedicineData MCP](https://medicine.shanchuangkj.com/en/mcp) `https://medicine.shanchuangkj.com/mcp/`
   [![MedicineData MCP connector](https://glama.ai/mcp/connectors/com.shanchuangkj/medicine-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.shanchuangkj/medicine-data)
   🔓 - Chinese pharma data: 22 tools (21 query + 1 free) for drugs, targets, trials, deals and patents; queries need a key.
