@@ -1958,6 +1958,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Store Canary](https://storecanary.app/mcp) `https://mcp.storecanary.app/mcp`
   [![Store Canary MCP connector](https://glama.ai/mcp/connectors/io.github.erikras/store-canary/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.erikras/store-canary)
   🔓 - Free read-only WooCommerce store checks: SSL, exposed files, SEO basics, speed, products and store policies.
+- [Suppliers Net](https://suppliers.net/developers) `https://suppliers.net/mcp`
+  [![Suppliers Net MCP connector](https://glama.ai/mcp/connectors/io.github.Dragoonhawx/suppliers-net/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Dragoonhawx/suppliers-net)
+  🔓 - Dated Australian wholesale food prices across 75 staples, split-order basket optimizer, and cross-supplier substitutes.
 - [teas.co.uk](https://teas.co.uk/ai/) `https://teas.co.uk/mcp`
   [![teas.co.uk MCP connector](https://glama.ai/mcp/connectors/uk.co.teas/shop/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.teas/shop)
   🔓 - Search, compare and buy tea, coffee and hot chocolate from a UK shop; sign in to track orders.
