@@ -5508,6 +5508,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Surface](https://nova-otter-delta-cloud.grok.me) `https://nova-otter-delta-cloud.grok.me/mcp`
   [![Surface MCP connector](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface/badges/score.svg)](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface)
   🔓 - preflight_url tool that unwraps short links and tells agents whether to fetch or skip a URL.
+- [Talcoe US Government Bids](https://talcoe.com/mcp#us-government-bids) `https://mcp.apify.com/?tools=talcoe/us-government-bids-rfps,talcoe/usaspending-awards,talcoe/sbir-awards`
+  [![Talcoe US Government Bids MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/us-government-bids/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/us-government-bids)
+  🔐 - Open US government bids and RFPs from SAM.gov and state and city portals, plus federal awards.
 - [TANDIU](https://www.tandiu.cn) `https://www.tandiu.cn/mcp`
   [![TANDIU MCP connector](https://glama.ai/mcp/connectors/cn.tandiu/data/badges/score.svg)](https://glama.ai/mcp/connectors/cn.tandiu/data)
   🔓 - Daily AI infrastructure data for agents: LLM API prices, GPU rental, self-hosting costs, cloud agents and AI funding.
