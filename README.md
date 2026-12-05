@@ -1497,6 +1497,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [McpStamp Check](https://www.mcpstamp.com/check/) `https://mcp.zovo.one/stamp/mcp`
   [![McpStamp Check MCP connector](https://glama.ai/mcp/connectors/io.github.theluckystrike/mcpstamp-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.theluckystrike/mcpstamp-check)
   🔓 - Scores any remote MCP server for Claude, ChatGPT, Gemini and MCP Registry readiness, with a fix per failed check.
+- [mechacut](https://mechacut.studio) `https://mechacut.studio/mcp`
+  [![mechacut MCP connector](https://glama.ai/mcp/connectors/io.github.mechacut/mechacut/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mechacut/mechacut)
+  🔓 - Deterministic transforms for agents: exact math, money, dates, units and hashes, with a sha256 on every answer.
 - [MemorySync Documentation](https://docs.memorysync.io/mcp/overview) `https://docs.memorysync.io/mcp`
   [![MemorySync Docs MCP connector](https://glama.ai/mcp/connectors/io.memorysync/docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.memorysync/docs)
   🔓 - Search and read MemorySync's API, SDK and integration docs.
