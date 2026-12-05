@@ -4914,6 +4914,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Miramo](https://www.miramo.fr/outils/mcp) `https://mcp.miramo.fr/mcp`
   [![Miramo MCP connector](https://glama.ai/mcp/connectors/fr.miramo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/fr.miramo/mcp)
   🔓 - French rental law: rent caps at an address, tense and ABC zones, airport noise zones and unfurnished lease drafts.
+- [mireforma](https://mireforma.net) `https://mireforma.net/mcp/public`
+  [![mireforma MCP connector](https://glama.ai/mcp/connectors/net.mireforma/mireforma/badges/score.svg)](https://glama.ai/mcp/connectors/net.mireforma/mireforma)
+  🔓 - Permits, ICIO tax and renovation subsidies for every municipality in Spain, plus official manufacturer prices.
 - [NebenkostenPro](https://nebenkostenpro.de/mcp) `https://nebenkostenpro.de/mcp`
   [![NebenkostenPro MCP connector](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten/badges/score.svg)](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten)
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
