@@ -2869,7 +2869,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Point-in-time SEC filings, dilution forensics, market data and fundamentals for US equities.
 - [Snapstock](https://snapstock.app) `https://snapstock.app/mcp`
   [![Snapstock MCP connector](https://glama.ai/mcp/connectors/app.snapstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.snapstock/mcp)
-  🔑 - Dividend safety scores, SEC-filed dividend history, red flags and comparisons for US stocks, REITs and ETFs.
+  🔓 - Dividend safety scores, SEC-filed dividend history, red flags and comparisons for US stocks, REITs and ETFs.
 - [SnowSignals TrendVane](https://snowsignals.io) `https://snowsignals.io/mcp`
   [![SnowSignals TrendVane MCP connector](https://glama.ai/mcp/connectors/io.snowsignals/snowsignals/badges/score.svg)](https://glama.ai/mcp/connectors/io.snowsignals/snowsignals)
   🔓 - Market-phase state per currency across timeframes (not trade signals); free phase stats, metered live reads.
