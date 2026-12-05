@@ -5017,6 +5017,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
+- [AgentNative](https://agentnative.dennery.ai/install) `https://agentnative.dennery.ai/mcp`
+  [![AgentNative MCP connector](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/data-exchange/badges/score.svg)](https://glama.ai/mcp/connectors/com.cazimedia.agentnative/data-exchange)
+  🔓 - Official statistics, economic time series and sanctions screening; free search, paid queries via x402 or MPP.
 - [AgingResearch.News](https://agingresearch.news/connect) `https://agingresearch.news/api/mcp`
   [![AgingResearch.News MCP connector](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news)
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
