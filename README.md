@@ -5555,6 +5555,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VeritaHire Jobs](https://veritahire.com/for-ai/) `https://veritahire.com/mcp`
   [![VeritaHire Jobs MCP connector](https://glama.ai/mcp/connectors/com.veritahire/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.veritahire/jobs)
   🔓 - Search ~2.5M live US jobs from 19,000+ employers' own career sites, with posted pay, apply links and still-open checks.
+- [VNCNT Labs Local & Market Data](https://vncntlabs.com/mcp/) `https://mcp.apify.com/?tools=vncntlabs/local-business-leads,vncntlabs/website-contact-scraper,vncntlabs/review-monitor,vncntlabs/app-reviews-scraper,vncntlabs/google-jobs-scraper,vncntlabs/google-hotels-scraper,vncntlabs/trustpilot-company-comparison,vncntlabs/sam-gov-contract-opportunities,vncntlabs/uk-visa-sponsors`
+  [![VNCNT Labs Local & Market Data MCP connector](https://glama.ai/mcp/connectors/io.github.PravinrajV/vncntlabs-local/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PravinrajV/vncntlabs-local)
+  🔐 - Local leads, website contacts, reviews, jobs, hotels, SAM.gov federal bids and UK visa sponsors.
 - [Web Data Toolkit](https://web-data-toolkit.vercel.app) `https://web-data-toolkit.vercel.app/mcp`
   [![Web Data Toolkit MCP connector](https://glama.ai/mcp/connectors/io.github.leekung125/web-data-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leekung125/web-data-toolkit)
   🔓 - YouTube transcripts, Google Trends, and Google Play and App Store reviews; use the free public demo key or your own.
