@@ -5880,6 +5880,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hive Publish](https://hivepublish.com) `https://hivepublish.com/api/mcp`
   [![Hive Publish MCP connector](https://glama.ai/mcp/connectors/com.hivepublish/hive/badges/score.svg)](https://glama.ai/mcp/connectors/com.hivepublish/hive)
   🔐 - Plan content, save drafts, schedule posts and review analytics for the connected Hive workspace.
+- [HTF Agentic Facebook Comment Thread Audit](https://apify.com/apifmcpfactory/facebook-comment-thread-audit) `https://mcp.apify.com?tools=apifmcpfactory/facebook-comment-thread-audit`
+  [![HTF Agentic Facebook Comment Thread Audit MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/facebook-comment-thread-audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/facebook-comment-thread-audit)
+  🔐 - Audit saved Facebook comment threads and spot replies with missing parent records.
 - [HypeFox](https://hypefox.app/?ref=awesome-remote-mcp) `https://mcp.hypefox.app/mcp`
   [![HypeFox MCP connector](https://glama.ai/mcp/connectors/app.hypefox/hypefox/badges/score.svg)](https://glama.ai/mcp/connectors/app.hypefox/hypefox)
   🔐 - Makes and posts Shorts, Reels and TikToks on autopilot, with or without your face, and drafts comment replies.
