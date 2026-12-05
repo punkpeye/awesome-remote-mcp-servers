@@ -4722,6 +4722,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 📋 <a name="project-management"></a>Project Management
 
+- [AgenticOS Workspace](https://agenticos.hk/en/mcp/) `https://api-v2.agenticos.hk/mcp/workspace`
+  [![AgenticOS Workspace MCP connector](https://glama.ai/mcp/connectors/hk.agenticos/workspace/badges/score.svg)](https://glama.ai/mcp/connectors/hk.agenticos/workspace)
+  🔐 - Shared task board, handoffs, SOP search, and human-approved staged actions for AI clients.
 - [AgileHero](https://agilehero.io) `https://mcp.agilehero.io/mcp`
   [![AgileHero MCP connector](https://glama.ai/mcp/connectors/io.agilehero/agilehero/badges/score.svg)](https://glama.ai/mcp/connectors/io.agilehero/agilehero)
   🔐 - Manage agile boards, epics, roadmaps, retrospectives, whiteboards, and wiki pages.
