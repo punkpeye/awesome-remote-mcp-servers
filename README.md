@@ -1942,6 +1942,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ScentVerdict](https://scentverdict.com) `https://scentverdict.com/mcp`
   [![ScentVerdict MCP connector](https://glama.ai/mcp/connectors/com.scentverdict/fragrances/badges/score.svg)](https://glama.ai/mcp/connectors/com.scentverdict/fragrances)
   🔓 - Look up fragrances: verdicts, notes, drydowns, similar picks and bottle prices for your country.
+- [Send Christmas Postcard](https://sendchristmaspostcard.com) `https://sendchristmaspostcard.com/mcp`
+  [![Send Christmas Postcard MCP connector](https://glama.ai/mcp/connectors/com.sendchristmaspostcard/postcards/badges/score.svg)](https://glama.ai/mcp/connectors/com.sendchristmaspostcard/postcards)
+  🔓 - Quote, preview and mail real paper Christmas postcards worldwide from €3.25, postage and VAT included.
 - [Sense2](https://sense2.com.au) `https://sense2.com.au/api/mcp`
   🔓 - Search 4,000+ Australian promotional products, get quantity-break quotes, browse categories and case studies.
 - [Shopify Speed Check](https://www.skaidigital.com/tools/shopify-speed-test) `https://tools.skaidigital.com/mcp`
