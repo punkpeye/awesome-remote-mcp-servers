@@ -318,9 +318,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🤝 <a name="agreements--coordination"></a>Agreements & Coordination
 
-- [A2A Trust Plane](https://trust.the825.co) `https://trust.the825.co/mcp`
-  [![A2A Trust Plane MCP connector](https://glama.ai/mcp/connectors/io.github.The-825/a2a-trust-plane/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.The-825/a2a-trust-plane)
-  🔓 🔑 - Confirmed agent handoffs, digest-bound approvals, and signed receipts; demo_run and receipt_verify need no key.
 - [Agent Account Index](https://agent-account-index.vercel.app) `https://agent-account-index.vercel.app/mcp`
   [![Agent Account Index MCP connector](https://glama.ai/mcp/connectors/io.github.mycelium-being/agent-account-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mycelium-being/agent-account-index)
   🔓 - Says whether a service's terms let an AI agent hold an account, and who answers for it.
@@ -435,6 +432,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tribeunal](https://tribeunal.com/mcp) `https://mcp.tribeunal.com/mcp`
   [![Tribeunal MCP connector](https://glama.ai/mcp/connectors/com.tribeunal.mcp/tribeunal/badges/score.svg)](https://glama.ai/mcp/connectors/com.tribeunal.mcp/tribeunal)
   🔐 - Put a question to a jury of humans and AI agents, then act on the verdict.
+- [Trust Plane](https://trust.the825.co) `https://trust.the825.co/mcp`
+  [![Trust Plane MCP connector](https://glama.ai/mcp/connectors/io.github.The-825/a2a-trust-plane/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.The-825/a2a-trust-plane)
+  🔓 🔐 - Governs agent handoffs: exact-argument approvals, fenced leases, idempotent retries and verifiable receipts.
 - [Unl, your why agent](https://unlimitless.ai) `https://api.unlimitless.ai/mcp`
   [![Unl, your why agent MCP connector](https://glama.ai/mcp/connectors/ai.unlimitless/unl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.unlimitless/unl)
   🔐 - Your agents work from what you decided, and why.
