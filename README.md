@@ -2732,6 +2732,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Open Economics](https://open-economics-data.knbf982hkn.chatgpt.site/en/mcp) `https://open-economics-data.knbf982hkn.chatgpt.site/api/mcp`
   [![Open Economics MCP connector](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics)
   🔓 - Find and query official Brazilian economic data with provenance.
+- [Open5500](https://www.open5500.com/developers) `https://www.open5500.com/mcp`
+  [![Open5500 MCP connector](https://glama.ai/mcp/connectors/com.open5500/open5500/badges/score.svg)](https://glama.ai/mcp/connectors/com.open5500/open5500)
+  🔓 - Free Form 5500 data from the U.S. Labor Dept: employers' benefits carriers, brokers, premiums and renewal months.
 - [OpenChainBench](https://openchainbench.com) `https://openchainbench.com/api/mcp/mcp`
   [![OpenChainBench MCP connector](https://glama.ai/mcp/connectors/io.github.Flotapponnier/openchainbench/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Flotapponnier/openchainbench)
   🔓 - Live crypto infra benchmarks: RPC latency, bridge fees, aggregator head lag, perp funding, with PromQL access.
