@@ -1787,6 +1787,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BirkinBagStock](https://birkinbagstock.com) `https://birkinbagstock.com/mcp`
   [![BirkinBagStock MCP connector](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp)
   🔓 - Independent Hermès resale index: inventory, market prices, auction calendar and results.
+- [Boatwork - Marine Businesses MCP](https://boatwork.co/pro-mcp/) `https://mcp.boatwork.co/pro-mcp`
+  [![Boatwork - Marine Businesses MCP connector](https://glama.ai/mcp/connectors/co.boatwork.mcp/boatwork-marine-businesses-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.boatwork.mcp/boatwork-marine-businesses-mcp)
+  🔓 - Claim and run a marine business storefront on Boatwork: manage services, bookings, invoices, leads and reviews.
 - [Cambridge China Bridge](https://camchinabridge.co.uk) `https://camchinabridge.co.uk/mcp`
   [![Cambridge China Bridge MCP connector](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing)
   🔓 - UK import duty, landed cost, anti-dumping and UK compliance checks for goods from China, plus CNY and freight planning.
@@ -6221,6 +6224,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Auto.dev](https://www.auto.dev/agents) `https://mcp.auto.dev/mcp`
   [![Auto.dev MCP connector](https://glama.ai/mcp/connectors/dev.auto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.auto/mcp)
   🔐 - Decode VINs, search US dealer listings, and look up specs, OEM build data, recalls, payments and taxes.
+- [Boatwork - Boat Owners MCP](https://boatwork.co/mcp/search-mcp/) `https://mcp.boatwork.co/boat-owner-mcp`
+  [![Boatwork - Boat Owners MCP connector](https://glama.ai/mcp/connectors/co.boatwork.mcp/boatwork-boat-owners-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.boatwork.mcp/boatwork-boat-owners-mcp)
+  🔓 - Search 11,000+ marine service pros and charters, check 2026 boat maintenance costs, request estimates and book online.
 - [busik.ch](https://busik.ch) `https://busik.ch/api/mcp`
   [![busik.ch MCP connector](https://glama.ai/mcp/connectors/ch.busik/fahrten/badges/score.svg)](https://glama.ai/mcp/connectors/ch.busik/fahrten)
   🔓 - Minibus trips between Ukraine, Germany and Switzerland: search departures, prices, seats and booking links.
