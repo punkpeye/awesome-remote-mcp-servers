@@ -2317,6 +2317,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Based Loans](https://based.loans) `https://mcp.based.loans/mcp`
   [![Based Loans MCP connector](https://glama.ai/mcp/connectors/io.github.0xVarius/basedloans/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xVarius/basedloans)
   🔓 - Borrow USDC against Base tokens with no liquidations, or lend USDC: quotes, token risk and unsigned txs.
+- [bckstage](https://bckstage.dev) `https://mcp.bckstage.dev/mcp`
+  [![bckstage MCP connector](https://glama.ai/mcp/connectors/dev.bckstage/backtesting/badges/score.svg)](https://glama.ai/mcp/connectors/dev.bckstage/backtesting)
+  🔐 - Backtest Python strategies on Indian F&O tick data and bars (NSE, BSE, MCX) in a private sandbox next to the data.
 - [Before the Lot](https://beforethelot.com/connect) `https://beforethelot.com/mcp`
   [![Before the Lot MCP connector](https://glama.ai/mcp/connectors/com.beforethelot/before-the-lot/badges/score.svg)](https://glama.ai/mcp/connectors/com.beforethelot/before-the-lot)
   🔓 - Car-buying math and state rules: out-the-door prices, dealer quote checks, leases, trade-ins and local tax in 50 states.
