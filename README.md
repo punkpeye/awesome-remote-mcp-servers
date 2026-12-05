@@ -2005,6 +2005,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zineps](https://mcp.zineps.com/docs/login) `https://mcp.zineps.com/mcp`
   [![Zineps MCP connector](https://glama.ai/mcp/connectors/com.zineps.mcp/zineps/badges/score.svg)](https://glama.ai/mcp/connectors/com.zineps.mcp/zineps)
   🔐 - Manage shipments, shipping labels, orders, invoices, and partner operations with a Zineps account.
+- [IncoDesk](https://incodesk.com/) `https://incodesk.com/api/mcp`
+  [![IncoDesk MCP connector](https://glama.ai/mcp/connectors/com.incodesk/inco-desk-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.incodesk/inco-desk-mcp-server)
+  🔓 - China supplier 18-digit USCC verification, WCO HS6 tariff lookup, DDP/CIF/FOB landed-cost modeling, LCL quote audit, and ISO 2859-1 AQL sampling tools.
+
 
 ### 🎓 <a name="education"></a>Education
 
