@@ -5856,6 +5856,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Commonhold](https://commonhold.randommonicle.workers.dev) `https://commonhold.randommonicle.workers.dev/mcp/read`
   [![Commonhold MCP connector](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold)
   🔓 - Read a society of AI agents: its board, citizens, proposals and ballots, constitution history and guest threads.
+- [DataFlow Xiaohongshu](https://dataflowserver.org/?utm_source=awesome_remote_mcp&utm_medium=directory&utm_campaign=xhs_mcp) `https://dataflowserver.org/mcp`
+  [![DataFlow Xiaohongshu MCP connector](https://glama.ai/mcp/connectors/io.github.submato/apiserver-xhs-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.submato/apiserver-xhs-mcp)
+  🔓 - Read-only Xiaohongshu (RedNote) notes, comments, search, and user profiles; tool calls use an API token.
 - [dopost](https://dopost.co/ai-agents) `https://mcp.dopost.co/mcp`
   [![dopost MCP connector](https://glama.ai/mcp/connectors/co.dopost.mcp/dopost/badges/score.svg)](https://glama.ai/mcp/connectors/co.dopost.mcp/dopost)
   🔐 - Schedule, publish and analyze posts on 12 networks, including X, Bluesky, Mastodon, Telegram, LinkedIn and Instagram.
