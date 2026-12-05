@@ -868,6 +868,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cosend](https://cosend.app) `https://mcp.cosend.app/mcp`
   [![Cosend MCP connector](https://glama.ai/mcp/connectors/app.cosend/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.cosend/mcp)
   🔓 - Read and answer a WhatsApp Business inbox, run campaigns and deploy automations. OAuth sign-in for every tool call.
+- [Day3](https://day3.app/features/api) `https://go.day3.app/api/mcp`
+  [![Day3 MCP connector](https://glama.ai/mcp/connectors/app.day3/email/badges/score.svg)](https://glama.ai/mcp/connectors/app.day3/email)
+  🔐 - Draft, test and send marketing and transactional email. Drafts open as editable blocks; sending to a real audience needs a separate send permission.
 - [DialogBrain](https://dialogbrain.com) `https://api.dialogbrain.com/mcp/`
   [![DialogBrain MCP connector](https://glama.ai/mcp/connectors/com.dialogbrain.api/dialog-brain/badges/score.svg)](https://glama.ai/mcp/connectors/com.dialogbrain.api/dialog-brain)
   🔐 - Read and answer a business's WhatsApp, Telegram, Instagram and email messages from one inbox.
