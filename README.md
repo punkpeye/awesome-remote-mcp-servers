@@ -1565,6 +1565,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Perq](https://perq.sh/agents) `https://perq.sh/mcp`
   [![Perq MCP connector](https://glama.ai/mcp/connectors/sh.perq/perq/badges/score.svg)](https://glama.ai/mcp/connectors/sh.perq/perq)
   🔓 - Find verified free AI credits, free tiers and startup programs, each with a source link and last-verified date.
+- [Playbook MCP](https://playbookmcp.com/) `https://playbookmcp.com/mcp`
+  [![Playbook MCP MCP connector](https://glama.ai/mcp/connectors/io.github.HalberdLLC/playbook-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.HalberdLLC/playbook-mcp)
+  🔑 - Search and read step-by-step playbooks for launching, growing and shipping software; 4 volumes free.
 - [Ply UI](https://ply-ui.com) `https://mcp.ply-ui.com/mcp`
   [![Ply UI MCP connector](https://glama.ai/mcp/connectors/io.github.ply-ui-ng/ply-ui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ply-ui-ng/ply-ui)
   🔓 - List, search and inspect copy-in Angular + Tailwind components for coding agents.
