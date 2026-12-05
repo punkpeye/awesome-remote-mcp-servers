@@ -4037,7 +4037,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MGRAM](https://mgram.biz/en) `https://mcp.mgram.biz/mcp`
   [![MGRAM MCP connector](https://glama.ai/mcp/connectors/io.github.mgram-web/mgram/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mgram-web/mgram)
   🔐 - Run Telegram ads: bot broadcasts, Reply Ads, channel subscribers and bot starts, quoted before any spend.
-
 - [Mimiq](https://www.mimiqai.com) `https://mcp.mimiqai.com/mcp`
   [![Mimiq MCP connector](https://glama.ai/mcp/connectors/io.github.victorgulchenko/mimiq-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.victorgulchenko/mimiq-mcp)
   🔓 - Test landing pages, copy and sign-up flows on simulated customers who say why they would stay or leave.
