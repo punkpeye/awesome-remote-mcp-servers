@@ -2298,7 +2298,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Trade across 22+ exchanges and brokers; dry-run by default, live trading on Kraken and Crypto.com.
 - [Axiocairn](https://axiocairn.com/connect) `https://mcp.axiocairn.com/mcp`
   [![Axiocairn MCP connector](https://glama.ai/mcp/connectors/com.axiocairn/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.axiocairn/mcp)
-  🔓 - Deterministic US equity & ETF tail-risk, Euler PORT attribution, continuous crash stress replay (-5% to -60% shocks & crisis covariance), and SEC 13F crowding (7 tools; keyless sandbox available; informational research only).
+  🔓 - US equity and ETF tail-risk statistics across 7 read-only tools: basket stress tests (-5% to -60%), down-day beta, Euler crisis-volatility shares (constant-correlation shrinkage, 8% fixed intensity), Gaussian VaR99 vs. empirical ES99, and Newey-West alpha t-tests. Dated results; 3 free keyless calls/day; informational research only.
 - [BankRegReports](https://www.bankregreports.com/mcp/) `https://api.bankregreports.com/api/mcp/`
   [![BankRegReports MCP connector](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports/badges/score.svg)](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports)
   🔓 - US bank and credit union data from call reports, UBPR, FDIC, NCUA and SEC filings: profiles, peers and screens.
