@@ -3332,6 +3332,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💼 <a name="jobs--careers"></a>Jobs & Careers
 
+- [ATS Signal Fleet](https://ats-signal-x402-api.xiongbojian007.workers.dev) `https://ats-signal-x402-api.xiongbojian007.workers.dev/mcp`
+  [![ATS Signal Fleet MCP connector](https://glama.ai/mcp/connectors/io.github.xiongQvQ/ats-signal-fleet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xiongQvQ/ats-signal-fleet)
+  🔓 - Auto-detect ATS across 641+ domains to extract live jobs, USD salaries, hiring velocity and 70+ tech-stack signals.
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
