@@ -5329,6 +5329,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [IntelliFin B2B Permits & Form D Signal](https://tools.intellifin.org/signal-pipeline) `https://mcp.apify.com/?tools=intellifin-data/us-building-permits-mcp,intellifin-data/texas-business-permits-mcp,intellifin-data/sec-form-d-kyb-mcp`
   [![IntelliFin B2B Permits & Form D Signal MCP connector](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows)
   🔐 - Query US commercial building permits, TX sales tax and TDLR leads, and SEC Form D KYB filings.
+- [itda (잇다)](https://itda.cloud/docs) `https://itda.cloud/mcp`
+  [![itda (잇다) MCP connector](https://glama.ai/mcp/connectors/cloud.itda/itda/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.itda/itda)
+  🔓 - Korean public data (weather, air, transit, pharmacies), golf tee times, and consults with real people where available.
 - [JobsPipe](https://docs.jobspipe.dev/ai-agents/mcp) `https://mcp.jobspipe.dev/mcp`
   [![JobsPipe MCP connector score](https://glama.ai/mcp/connectors/dev.jobspipe/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.jobspipe/mcp)
   🔐 - Search live jobs from 30+ boards and ATS feeds, read full postings, and save searches to catch new matches.
