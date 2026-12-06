@@ -5939,6 +5939,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PostNext](https://postnext.io/mcp) `https://mcp.postnext.io/api`
   [![PostNext MCP connector](https://glama.ai/mcp/connectors/io.postnext/postnext/badges/score.svg)](https://glama.ai/mcp/connectors/io.postnext/postnext)
   🔐 - Draft, schedule and publish to X, Instagram, LinkedIn, TikTok and more, plus channel analytics.
+- [PostPen](https://postpen.ai) `https://mcp.postpen.ai`
+  [![PostPen MCP connector](https://glama.ai/mcp/connectors/ai.postpen/postpen/badges/score.svg)](https://glama.ai/mcp/connectors/ai.postpen/postpen)
+  🔐 - Draft, schedule and publish posts to LinkedIn, X, Facebook, Instagram, Threads and YouTube.
 - [PostQuest](https://post-quest.com/mcp) `https://mcp.post-quest.com/mcp`
   [![PostQuest MCP connector](https://glama.ai/mcp/connectors/com.post-quest/postquest/badges/score.svg)](https://glama.ai/mcp/connectors/com.post-quest/postquest)
   🔐 - Draft, validate, schedule and publish posts to 10 networks, with platform rule checks and post analytics.
