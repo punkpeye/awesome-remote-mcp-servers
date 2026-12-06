@@ -2248,7 +2248,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AIStrategyMiner](https://aistrategyminer.com/en/docs/ai/connect) `https://aistrategyminer.com/mcp`
   [![AIStrategyMiner MCP connector](https://glama.ai/mcp/connectors/com.aistrategyminer/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aistrategyminer/mcp)
   🔓 - Draft and validate trading strategy flows from templates, then open them in a visual no-code Strategy Builder.
-- [Algolab MCP](https://algolab.vn/mcp) `https://mcp.algolab.vn/free`
+- [AlgoEnt Tools](https://tools.algoent.com/mcp-docs) `https://tools.algoent.com/mcp`
+-   [![AlgoEnt Tools MCP connector](https://glama.ai/mcp/connectors/io.github.AlgoEntertainment-TM/algoent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AlgoEntertainment-TM/algoent-tools)
+-     🔓 - Calculates selling fees for Japanese marketplaces (BOOTH, Mercari, Rakuma, Yahoo! Auctions) with official formulas.
+- - [Algolab MCP](https://algolab.vn/mcp) `https://mcp.algolab.vn/free`
   [![Algolab MCP connector](https://glama.ai/mcp/connectors/vn.algolab/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/vn.algolab/mcp)
   🔓 - Vietnam stock market data: prices, financials, broker research, macro indicators and a VN-Index forecast.
 - [algoum](https://algoum.de/) `https://api.algoum.de/v1/mcp`
