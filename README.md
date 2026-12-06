@@ -3602,6 +3602,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Agents buy what search can't find: measured knowledge and data its sellers hold the rights to, paid via x402.
 
 ### ⚖️ <a name="legal"></a>Legal
+- [Estreat NDPA](https://estreat.ng/) `https://mcp.estreat.ng/mcp`
+  🔓 - Read-only Nigeria Data Protection Act (NDPA) 2023 and NDPC GAID 2025 reference: Schedule 2 CAR checklists, 72-hour WAT breach deadline calculation, CAR filing rules, and Part IV data subject rights.
 - [Abmahnexperte.de](https://abmahnexperte.de/) `https://mein.abmahnexperte.de/mcp`
   [![Abmahnexperte.de MCP connector](https://glama.ai/mcp/connectors/de.abmahnexperte/abmahnung/badges/score.svg)](https://glama.ai/mcp/connectors/de.abmahnexperte/abmahnung)
   🔓 - Guides on German Abmahnungen (cease and desist letters); a form passes yours to a lawyer for a free first assessment.
