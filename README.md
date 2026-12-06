@@ -1820,6 +1820,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [eglise.shop](https://eglise.shop) `https://eglise-shop-mcp.padbor.workers.dev/mcp`
   [![eglise.shop MCP connector](https://glama.ai/mcp/connectors/shop.eglise/librairie/badges/score.svg)](https://glama.ai/mcp/connectors/shop.eglise/librairie)
   🔓 - Search ~5,500 Christian books (FR/EN), get prices, build a cart and get a secure checkout link.
+- [Elsinore](https://elsinore.app/tiktok-shop-mcp) `https://api.elsinore.app/mcp`
+  [![Elsinore MCP connector](https://glama.ai/mcp/connectors/app.elsinore/tiktok-shop-alerts/badges/score.svg)](https://glama.ai/mcp/connectors/app.elsinore/tiktok-shop-alerts)
+  🔓 - Track US TikTok Shop competitor price drops, promo swaps and new product launches, with timestamps and source links.
 - [Epinu](https://epinu.ai) `https://api.epinu.ai/api/agent/mcp`
   [![Epinu MCP connector](https://glama.ai/mcp/connectors/ai.epinu/epinu/badges/score.svg)](https://glama.ai/mcp/connectors/ai.epinu/epinu)
   🔓 - Agent-first marketplace for real-world assets: search listings and projects; writes become human-approved proposals.
