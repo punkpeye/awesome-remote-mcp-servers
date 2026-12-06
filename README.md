@@ -3340,7 +3340,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
 - [Only Hiring](https://onlyhiring.hassandev.me) `https://onlyhiring.hassandev.me/mcp`
   [![Only Hiring MCP connector](https://glama.ai/mcp/connectors/io.github.hassanaziz0012/only-hiring/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hassanaziz0012/only-hiring)
-  🔓 - Search scam-scored hiring posts from 18 of Reddit's job subreddits (r/forhire, r/hiring and more), filtered by skills, pay, remote region and recency.
+  🔓 - Search scam-scored hiring posts from 18 Reddit job subreddits by skills, pay, remote region and recency.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
