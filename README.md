@@ -4470,6 +4470,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GrowingUpVideo](https://growingupvideo.com) `https://growingupvideo.com/mcp`
   [![GrowingUpVideo MCP connector](https://glama.ai/mcp/connectors/com.growingupvideo/growingupvideo/badges/score.svg)](https://glama.ai/mcp/connectors/com.growingupvideo/growingupvideo)
   🔓 - Prices, photo tips and a start link for AI growing-up morph videos made from photos across the years.
+- [HTF Agentic Video Frame Evidence](https://apify.com/apifmcpfactory/video-frame-evidence) `https://mcp.apify.com?tools=apifmcpfactory/video-frame-evidence`
+  [![HTF Agentic Video Frame Evidence MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/video-frame-evidence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/video-frame-evidence)
+  🔐 - Check frames at edit cues in a WebM clip and export a printable sheet with measured timestamps.
 - [Image Metadata Inspector](https://metadataremoverai.com) `https://metadataremoverai.com/mcp`
   [![Image Metadata Inspector MCP connector](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector/badges/score.svg)](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector)
   🔓 - Read EXIF, GPS, XMP, C2PA and AI-generator metadata from a public image or video URL.
