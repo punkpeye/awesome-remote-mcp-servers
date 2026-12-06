@@ -1162,6 +1162,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Read and build curated catalog data with a receipt on every value; review decisions stay with a person.
 - [Convex](https://convex.dev) `https://mcp.convex.dev/mcp`
   🔓 - Query and manage Convex deployments, tables, and functions.
+- [DataMask](https://getdatamask.site/mcp-server/) `https://getdatamask.site/mcp`
+  [![DataMask MCP connector](https://glama.ai/mcp/connectors/site.getdatamask/schema-masking/badges/score.svg)](https://glama.ai/mcp/connectors/site.getdatamask/schema-masking)
+  🔓 - Plan masking of personal data in a Postgres schema: a method per column, mask.sql and check.sql.
 - [datatomcp](https://datatomcp.com) `https://app.datatomcp.com/mcp`
   [![datatomcp MCP connector](https://glama.ai/mcp/connectors/com.datatomcp/datatomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.datatomcp/datatomcp)
   🔐 - Query your CSV files and Google Sheets with exact filters, groups and totals; read-only, EU-hosted.
