@@ -1202,6 +1202,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [chartlink](https://chartlink.app) `https://chartlink.app/mcp`
   [![chartlink MCP connector](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink)
   🔓 - Charts and tables with live-updating embed links, drafted from one message; tools need a key.
+- [Loops](https://loops.thijsmorlion.com) `https://loops.thijsmorlion.com/mcp`
+  [![Loops MCP connector](https://glama.ai/mcp/connectors/io.github.morliont/loops/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.morliont/loops)
+  🔓 - Draw causal loop diagrams in chat, edit them on request, and share every diagram via its own link.
 - [ngx-json-render UI](https://ngx-json-render.vercel.app) `https://ngx-json-render.vercel.app/mcp`
   [![ngx-json-render UI MCP connector](https://glama.ai/mcp/connectors/io.github.shteynu/ngx-json-render-ui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shteynu/ngx-json-render-ui)
   🔓 - Renders dashboards, forms and tables as Angular Material components inline in the chat (MCP App).
