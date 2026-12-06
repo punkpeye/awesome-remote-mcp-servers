@@ -4172,6 +4172,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Soundlink](https://www.getsoundlink.com/docs/mcp-server) `https://api.getsoundlink.com/mcp`
   [![Soundlink MCP connector](https://glama.ai/mcp/connectors/com.getsoundlink.api/soundlink-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.getsoundlink.api/soundlink-mcp-server)
   🔐 - Read-only Meta-to-Spotify attribution, cost per listener, campaign comparisons, and returning-listener analytics.
+- [Spley Labs Data APIs](https://spleyapp.github.io/spley-mcp-data-apis/) `https://mcp.apify.com/?actors=spleylabs/app-store-review-intel,spleylabs/shopify-catalog-intel,spleylabs/remote-tech-jobs-api,spleylabs/sec-startup-funding-api,spleylabs/tech-launch-radar`
+  [![Spley Labs Data APIs MCP connector](https://glama.ai/mcp/connectors/io.github.spleyapp/spley-mcp-data-apis/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.spleyapp/spley-mcp-data-apis)
+  🔐 - Zero-proxy Pay-Per-Event data APIs for iOS/Android app reviews, Shopify catalogs & app audits, Greenhouse/Ashby/Lever jobs, SEC Form D filings, and Show HN/GitHub launches.
 - [Spytrend](https://spytrend.com/mcp/?utm_source=awesome-remote-mcp&utm_medium=directory&utm_campaign=mcp-launch) `https://mcp.spytrend.com/mcp`
   [![Spytrend MCP connector](https://glama.ai/mcp/connectors/com.spytrend/spytrend/badges/score.svg)](https://glama.ai/mcp/connectors/com.spytrend/spytrend)
   🔐 - Search Meta and TikTok ads, find the advertisers behind them, and rank what is scaling.
