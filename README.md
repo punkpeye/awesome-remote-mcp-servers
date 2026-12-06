@@ -4525,6 +4525,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mureka MCP Server by useapi.net](https://useapi.net/docs/api-mureka-v1/mcp) `https://api.useapi.net/v1/mureka/mcp`
   [![Mureka MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/mureka/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/mureka)
   🔐 - Mureka songs in your own voice, stems, sheet music and speech on your Mureka account. Not affiliated with Mureka.
+- [OpenGen](https://opengen.dev/docs/mcp) `https://opengen.dev/mcp`
+  [![OpenGen MCP connector](https://glama.ai/mcp/connectors/dev.opengen/open-gen-opengendev/badges/score.svg)](https://glama.ai/mcp/connectors/dev.opengen/open-gen-opengendev)
+  🔐 - Pay-as-you-go image, video, and audio generation gateway comparing providers on published pricing and observed latency.
 - [Phoenix Labs](https://phoenixlabs.space/developers) `https://api.phoenixlabs.space/mcp`
   [![Phoenix Labs MCP connector](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs)
   🔐 - Restore old video and turn stills into clips with sound; you approve a spending limit, top-ups by card or USDC.
