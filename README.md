@@ -4218,6 +4218,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TheQRCode.io](https://theqrcode.io/mcp) `https://mcp.theqrcode.io/mcp`
   [![TheQRCode.io MCP connector](https://glama.ai/mcp/connectors/io.theqrcode/qr-code-generator/badges/score.svg)](https://glama.ai/mcp/connectors/io.theqrcode/qr-code-generator)
   🔓 - Generate QR codes, list saved codes, and read scan analytics by time, device and approximate location.
+- [Toffu](https://toffu.ai/agents) `https://mcp.toffu.ai/mcp`
+  [![Toffu MCP connector](https://glama.ai/mcp/connectors/ai.toffu/toffu/badges/score.svg)](https://glama.ai/mcp/connectors/ai.toffu/toffu)
+  🔐 - Ad accounts across Google, Meta, LinkedIn, TikTok and more: performance, plus edits previewed before apply, with undo.
 - [Tracetify](https://tracetify.com/mcp) `https://tracetify.com/api/mcp`
   [![Tracetify MCP connector](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp)
   🔓 - Find competitors, trace how they grew from dated public sources, and see their ads; tools need an account.
