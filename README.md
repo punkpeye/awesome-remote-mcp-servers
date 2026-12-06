@@ -2251,7 +2251,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AlgoEnt Tools](https://tools.algoent.com/mcp-docs) `https://tools.algoent.com/mcp`
 -   [![AlgoEnt Tools MCP connector](https://glama.ai/mcp/connectors/io.github.AlgoEntertainment-TM/algoent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AlgoEntertainment-TM/algoent-tools)
 -     🔓 - Calculates selling fees for Japanese marketplaces (BOOTH, Mercari, Rakuma, Yahoo! Auctions) with official formulas.
-- - [Algolab MCP](https://algolab.vn/mcp) `https://mcp.algolab.vn/free`
+- - [Algolab MCP](https://algolab.vn/mcp) `https://mcp.algolab.vn/free` 
   [![Algolab MCP connector](https://glama.ai/mcp/connectors/vn.algolab/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/vn.algolab/mcp)
   🔓 - Vietnam stock market data: prices, financials, broker research, macro indicators and a VN-Index forecast.
 - [algoum](https://algoum.de/) `https://api.algoum.de/v1/mcp`
