@@ -4293,7 +4293,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Check a public domain's TLS certificate, chain and registration expiry without an account or API key.
 - [EzStat](https://ezstat.dev) `https://mcp.ezstat.dev`
   [![EzStat MCP connector](https://glama.ai/mcp/connectors/dev.ezstat/ezstat-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ezstat/ezstat-mcp-server)
-  🔑 - Record and read custom metrics and alerts for AI agents, with a free tier and no card required.
+  🔓 - Record and read custom metrics and alerts for AI agents, with a free tier and no card required.
 - [Fixter](https://fixter.dev) `https://mcp.fixter.dev/mcp`
   [![Fixter MCP connector](https://glama.ai/mcp/connectors/dev.fixter.mcp/fixter/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fixter.mcp/fixter)
   🔐 - Query production logs, traces, metrics and error issues, get the root cause, and open a fix as a pull request.
