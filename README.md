@@ -4992,7 +4992,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [plek](https://useplek.com) `https://useplek.com/mcp/`
   [![plek MCP connector](https://glama.ai/mcp/connectors/com.useplek/plek/badges/score.svg)](https://glama.ai/mcp/connectors/com.useplek/plek)
-  🔑 - Find US local businesses (Google Maps or open data) with emails, phones and socials from their sites; pay per result.
+  🔓 - Find US local businesses (Google Maps or open data) with emails, phones and socials; API key for calls.
 
 - [PumpGTM](https://pumpgtm.com/docs/mcp) `https://mcp.pumpgtm.com/mcp`
   [![PumpGTM MCP connector](https://glama.ai/mcp/connectors/com.pumpgtm/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pumpgtm/mcp)
