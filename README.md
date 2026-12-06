@@ -6242,6 +6242,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Doorfarer](https://doorfarer.com) `https://doorfarer.com/mcp`
   [![Doorfarer MCP connector](https://glama.ai/mcp/connectors/com.doorfarer/doorfarer/badges/score.svg)](https://glama.ai/mcp/connectors/com.doorfarer/doorfarer)
   🔓 - Door-to-door trip search: compares every reachable airport including the ground leg, with price calendars.
+- [Drive.Ski](https://drive.ski) `https://drive.ski/mcp`
+  [![Drive.Ski MCP connector](https://glama.ai/mcp/connectors/ski.drive/drive-ski/badges/score.svg)](https://glama.ai/mcp/connectors/ski.drive/drive-ski)
+  🔓 - When to leave for 10 Colorado ski resorts and head home, with hourly drive curves and CDOT radar receipts.
 - [EasyGroupFlights](https://easygroupflights.com/group-flights-mcp/) `https://mcp.easygroupflights.com/mcp`
   [![EasyGroupFlights MCP connector](https://glama.ai/mcp/connectors/com.easygroupflights/easygroupflights/badges/score.svg)](https://glama.ai/mcp/connectors/com.easygroupflights/easygroupflights)
   🔓 - Request group flight quotes for 10+ travellers from a human specialist desk; live fares for smaller parties.
