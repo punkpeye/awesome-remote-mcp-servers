@@ -3996,7 +3996,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [LesiAI Audit](https://www.lesiai.cn/mcp/) `https://api.lesiai.cn/api/v1/mcp/audit`
   [![LesiAI Audit MCP connector](https://glama.ai/mcp/connectors/cn.lesiai/lesiai-audit/badges/score.svg)](https://glama.ai/mcp/connectors/cn.lesiai/lesiai-audit)
-  🔑 - AI visibility audit of any website: score, F-R-T-X layers and fix list, or all 16 checks with evidence.
+  🔓 - AI visibility audit of any website: score, F-R-T-X layers and fix list, or all 16 checks with evidence.
 
 - [Limurse](https://limurse.ai/developers/mcp) `https://api.limurse.ai/mcp`
   [![Limurse MCP connector](https://glama.ai/mcp/connectors/ai.limurse/limurse/badges/score.svg)](https://glama.ai/mcp/connectors/ai.limurse/limurse)
@@ -5349,7 +5349,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [LesiAI Insight](https://www.lesiai.cn/mcp/) `https://api.lesiai.cn/api/v1/mcp/insight`
   [![LesiAI Insight MCP connector](https://glama.ai/mcp/connectors/cn.lesiai/lesiai-insight/badges/score.svg)](https://glama.ai/mcp/connectors/cn.lesiai/lesiai-insight)
-  🔑 - Search Chinese companies, industry benchmarks and policy text for market research.
+  🔓 - Search Chinese companies, industry benchmarks and policy text for market research.
 
 - [LightRay](https://www.lightray.ai/claude?ref=AR) `https://app.lightray.ai/mcp`
   [![LightRay MCP connector](https://glama.ai/mcp/connectors/ai.lightray/lightray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lightray/lightray)
