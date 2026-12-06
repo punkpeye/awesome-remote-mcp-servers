@@ -4579,6 +4579,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [snapWONDERS Vaultify](https://snapwonders.com/developers) `https://snapwonders.com/mcp`
   [![snapWONDERS Vaultify MCP connector](https://glama.ai/mcp/connectors/com.snapwonders/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.snapwonders/mcp)
   🔓 - Forensic photo and video analysis, hidden-file steganography and media format conversion.
+- [SonaVid](https://sonavid.com/docs/mcp) `https://sonavid.com/mcp`
+  [![SonaVid MCP connector](https://glama.ai/mcp/connectors/com.sonavid/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sonavid/mcp)
+  🔑 - Narrate silent videos: AI script timed to the footage, voiceover in 50+ languages, music and MP4 render.
 - [Soundza](https://soundza.com/developers) `https://mcp.soundza.com/mcp/oauth`
   [![Soundza MCP connector](https://glama.ai/mcp/connectors/com.soundza/soundza/badges/score.svg)](https://glama.ai/mcp/connectors/com.soundza/soundza)
   🔐 - Search and download free sound effects, music and ambience, with rich metadata and previews.
