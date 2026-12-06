@@ -3993,6 +3993,11 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lekta](https://lekta.dev) `https://lekta.dev/mcp`
   [![Lekta MCP connector](https://glama.ai/mcp/connectors/dev.lekta/lektadev/badges/score.svg)](https://glama.ai/mcp/connectors/dev.lekta/lektadev)
   🔓 - Audit a site's visibility in AI answer engines (AEO/GEO).
+
+- [LesiAI Audit](https://www.lesiai.cn/mcp/) `https://api.lesiai.cn/api/v1/mcp/audit`
+  [![LesiAI Audit MCP connector](https://glama.ai/mcp/connectors/cn.lesiai/lesiai-audit/badges/score.svg)](https://glama.ai/mcp/connectors/cn.lesiai/lesiai-audit)
+  🔑 - AI visibility audit of any website: score, F-R-T-X layers and fix list, or all 16 checks with evidence.
+
 - [Limurse](https://limurse.ai/developers/mcp) `https://api.limurse.ai/mcp`
   [![Limurse MCP connector](https://glama.ai/mcp/connectors/ai.limurse/limurse/badges/score.svg)](https://glama.ai/mcp/connectors/ai.limurse/limurse)
   🔐 - Find bookable creators, benchmark market rates and draft campaign briefs; read-only, booking happens on Limurse.
@@ -5341,6 +5346,11 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jsonify](https://jsonify.com) `https://factory.jsonify.com/mcp`
   [![Jsonify MCP connector](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify)
   🔐 - Collect web data, manage pipelines, query datasets, and explore dashboards with Jsonify.
+
+- [LesiAI Insight](https://www.lesiai.cn/mcp/) `https://api.lesiai.cn/api/v1/mcp/insight`
+  [![LesiAI Insight MCP connector](https://glama.ai/mcp/connectors/cn.lesiai/lesiai-insight/badges/score.svg)](https://glama.ai/mcp/connectors/cn.lesiai/lesiai-insight)
+  🔑 - Search Chinese companies, industry benchmarks and policy text for market research.
+
 - [LightRay](https://www.lightray.ai/claude?ref=AR) `https://app.lightray.ai/mcp`
   [![LightRay MCP connector](https://glama.ai/mcp/connectors/ai.lightray/lightray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lightray/lightray)
   🔓 - Company report on who owns and runs a company, its filings, court matters and press.
