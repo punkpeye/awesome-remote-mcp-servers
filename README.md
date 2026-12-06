@@ -1609,6 +1609,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Runx](https://runx.ai) `https://api.runx.ai/mcp`
   [![Runx MCP connector](https://glama.ai/mcp/connectors/ai.runx/runx/badges/score.svg)](https://glama.ai/mcp/connectors/ai.runx/runx)
   🔓 - Search the skill catalog and inspect a skill's manifest, authority, and install command.
+- [S&P web checks](https://simpleandpretty.co/web-checks/guides/mcp) `https://simpleandpretty.co/web-checks/mcp`
+  [![S&P web checks MCP connector](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks/badges/score.svg)](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks)
+  🔓 - Free website checks: AI visibility, email spoofing, accessibility, design, and speed, with fix guides.
 - [Sato Hub](https://satohub.ai/mcp) `https://satohub.ai/api/mcp`
   [![Sato Hub MCP connector](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents/badges/score.svg)](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents)
   🔓 - Search a scored index of crypto-agent tooling, then preflight a repo, package, endpoint or token.
@@ -1621,9 +1624,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Show It Works](https://showitworks.app) `https://showitworks.app/api/mcp`
   [![Show It Works MCP connector](https://glama.ai/mcp/connectors/app.showitworks/show-it-works/badges/score.svg)](https://glama.ai/mcp/connectors/app.showitworks/show-it-works)
   🔓 - Public tool discovery; uploading verification videos and sharing viewer links require an API key.
-- [Simple & Pretty website checks](https://simpleandpretty.co/web-checks/mcp) `https://simpleandpretty.co/mcp`
-  [![Simple & Pretty website checks MCP connector](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks/badges/score.svg)](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks)
-  🔓 - Free website checks for AI visibility, email spoofing (SPF, DKIM, DMARC) and accessibility, with fix guides.
 - [sinatra.dev](https://www.sinatra.dev) `https://api.sinatra.dev/v1/mcp`
   [![sinatra.dev MCP connector](https://glama.ai/mcp/connectors/dev.sinatra/sinatra/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sinatra/sinatra)
   🔐 - Hosted coding agent: start, follow, reply to and stop tasks that open GitHub pull requests.
