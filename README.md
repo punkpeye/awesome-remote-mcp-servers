@@ -1654,6 +1654,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Synap](https://synap.linkrra.com) `https://pool.linkrra.com/mcp`
   [![Synap MCP connector](https://glama.ai/mcp/connectors/com.linkrra/synap/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkrra/synap)
   🔓 - OpenAI-compatible inference on open models: list models and prices, estimate cost, run chat billed per token.
+- [TandemClick](https://tandemclick.com/) `https://tandemclick.com/mcp`
+  [![TandemClick MCP connector](https://glama.ai/mcp/connectors/com.tandemclick/tandemclick/badges/score.svg)](https://glama.ai/mcp/connectors/com.tandemclick/tandemclick)
+  🔐 - Gives AI agents their own cursor, keyboard and clipboard to operate Mac and Windows apps in background windows.
 - [tealmac UI](https://ui.tealmac.com) `https://ui.tealmac.com/mcp`
   [![tealmac UI MCP connector](https://glama.ai/mcp/connectors/com.tealmac/ui/badges/score.svg)](https://glama.ai/mcp/connectors/com.tealmac/ui)
   🔓 - Search the shadcn registry, read props and get install commands for 554 free React components.
