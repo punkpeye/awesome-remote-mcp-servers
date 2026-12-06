@@ -5308,6 +5308,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GovContractScout](https://scout.govbidportals.com) `https://scout.govbidportals.com/mcp`
   [![GovContractScout MCP connector](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout/badges/score.svg)](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout)
   🔐 - Search US state & local government contracts, NAICS codes, and AI match scoring via OAuth 2.1.
+- [Grounded Screen](https://extract.sentinelintel.org/) `https://extract.sentinelintel.org/mcp`
+  [![Grounded Screen MCP connector](https://glama.ai/mcp/connectors/org.sentinelintel.extract/grounded-screen-remote/badges/score.svg)](https://glama.ai/mcp/connectors/org.sentinelintel.extract/grounded-screen-remote)
+  🔓 - Grounded Extract at 0.005 USDC per call and Grounded Screen at 0.003 USDC per call, paid per tool call over x402.
 - [Headcount Labs](https://headcountlabs.com/mcp/) `https://api.headcountlabs.com/mcp/public`
   [![Headcount Labs MCP connector](https://glama.ai/mcp/connectors/com.headcountlabs/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.headcountlabs/jobs)
   🔓 - Search and count 8 million+ open jobs from employer career sites, with published pay and a link to each posting.
