@@ -4531,6 +4531,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mureka MCP Server by useapi.net](https://useapi.net/docs/api-mureka-v1/mcp) `https://api.useapi.net/v1/mureka/mcp`
   [![Mureka MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/mureka/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/mureka)
   🔐 - Mureka songs in your own voice, stems, sheet music and speech on your Mureka account. Not affiliated with Mureka.
+- [Navidix Studio](https://navidixstudio.com/en/ai-api-cursor-mcp.html) `https://api.navidixstudio.com/v1/mcp`
+  [![Navidix Studio MCP connector](https://glama.ai/mcp/connectors/com.navidixstudio.api/navidix-studio/badges/score.svg)](https://glama.ai/mcp/connectors/com.navidixstudio.api/navidix-studio)
+  🔐 - Generate 4K images, cinema video, Persian/multilingual TTS, music and chat across 470+ models on one wallet.
 - [Phoenix Labs](https://phoenixlabs.space/developers) `https://api.phoenixlabs.space/mcp`
   [![Phoenix Labs MCP connector](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs)
   🔐 - Restore old video and turn stills into clips with sound; you approve a spending limit, top-ups by card or USDC.
