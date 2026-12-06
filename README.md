@@ -5747,6 +5747,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PkgGuard](https://api.youraitools.co/pkgguard/) `https://api.youraitools.co/pkgguard/mcp`
   [![PkgGuard MCP connector](https://glama.ai/mcp/connectors/co.youraitools/pkgguard/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/pkgguard)
   🔓 - Checks packages and lockfiles against OSV.dev for known vulnerabilities and malware; 30 free calls/day, then x402 USDC.
+- [PolicyCortex Evidence Review](https://policycortex.com) `https://api.policycortex.com/mcp`
+  [![PolicyCortex Evidence Review MCP connector](https://glama.ai/mcp/connectors/com.policycortex/evidence-review/badges/score.svg)](https://glama.ai/mcp/connectors/com.policycortex/evidence-review)
+  🔓 - Read-only compliance evidence review: inspect POA&Ms, verify SHA3-256 hash-chained evidence ledgers, and check NIST SP 800-53, 800-171, CMMC, FedRAMP 20x, OSCAL 1.1.2, and eMASS readiness.
 - [Prompt Injection Scanner](https://tools.openkrill.app/#injection-scan) `https://injectionscan.openkrill.app/mcp`
   [![Prompt Injection Scanner MCP connector](https://glama.ai/mcp/connectors/app.openkrill/injection-scan/badges/score.svg)](https://glama.ai/mcp/connectors/app.openkrill/injection-scan)
   🔓 - Check text before your agent reads it: hidden instructions, invisible characters and links that leak data.
