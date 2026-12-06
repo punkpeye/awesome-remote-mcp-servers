@@ -1008,6 +1008,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WolfSMS](https://usewolfsms.com) `https://usewolfsms.com/mcp`
   [![WolfSMS MCP connector](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms/badges/score.svg)](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms)
   🔐 - Read the SMS your Android phone receives, like delivery codes and alerts, filtered by sender or time; read-only.
+- [YoAgent Mail](https://yoagent.dev) `https://api.yoagent.dev/mcp/mail`
+  [![YoAgent Mail MCP connector](https://glama.ai/mcp/connectors/dev.yoagent/mail/badges/score.svg)](https://glama.ai/mcp/connectors/dev.yoagent/mail)
+  🔐 - Email inboxes your agent runs on your own domain or yoagent.email: read, search, reply, send and wait for codes.
 
 ### 📝 <a name="content-management"></a>Content Management
 
