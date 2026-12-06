@@ -5723,12 +5723,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Odile Gate](https://gate.odilelabs.com) `https://gate.odilelabs.com/mcp`
   [![Odile Gate MCP connector](https://glama.ai/mcp/connectors/com.odilelabs/gate/badges/score.svg)](https://glama.ai/mcp/connectors/com.odilelabs/gate)
   🔓 - Gateway for the API your AI agent calls: per-app keys, allowed calls, loop breaker, approvals and an audit log.
-- [openipdata.org](https://openipdata.org/mcp) `https://mcp.openipdata.org/mcp`
-  [![openipdata.org MCP connector](https://glama.ai/mcp/connectors/org.openipdata/openipdata/badges/score.svg)](https://glama.ai/mcp/connectors/org.openipdata/openipdata)
-  🔓 - IP geolocation, ASN and IP risk lookups of up to 1000 addresses; free, no key, CC0 data.
 - [Onchain Diary](https://theonchaindiary.com) `https://theonchaindiary.com/api/mcp`
   [![Onchain Diary MCP connector](https://glama.ai/mcp/connectors/com.theonchaindiary/onchain-diary-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.theonchaindiary/onchain-diary-mcp-server)
   🔓 - Search and read Web3 security education: 120 articles and a 230-term crypto scam glossary.
+- [openipdata.org](https://openipdata.org/mcp) `https://mcp.openipdata.org/mcp`
+  [![openipdata.org MCP connector](https://glama.ai/mcp/connectors/org.openipdata/openipdata/badges/score.svg)](https://glama.ai/mcp/connectors/org.openipdata/openipdata)
+  🔓 - IP geolocation, ASN and IP risk lookups of up to 1000 addresses; free, no key, CC0 data.
 - [Orbylon](https://orbylon.com) `https://orbylon.com/api/mcp`
   [![Orbylon MCP connector](https://glama.ai/mcp/connectors/com.orbylon/readiness/badges/score.svg)](https://glama.ai/mcp/connectors/com.orbylon/readiness)
   🔓 - Checks whether AI agents can find, trust and pay a business, and looks up a verified domain key and prices.
