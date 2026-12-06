@@ -4648,9 +4648,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [402MCP](https://402mcp.org) `https://402mcp.org/api/v1/mcp`
   [![402MCP MCP connector](https://glama.ai/mcp/connectors/org.402mcp/registry/badges/score.svg)](https://glama.ai/mcp/connectors/org.402mcp/registry)
   🔓 - Decodes HTTP 402 challenges (L402, x402, MPP) and recommends agent payment rails from an open registry.
-- [Aether](https://explorer.157-245-252-221.sslip.io) `https://explorer.157-245-252-221.sslip.io/mcp`
+- [Aether](https://explorer.aethchain.org) `https://mcp.aethchain.org/mcp`
   [![Aether MCP connector](https://glama.ai/mcp/connectors/io.github.whoyoujoshin/aether-wallet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.whoyoujoshin/aether-wallet)
-  🔓 - Read-only view of the Aether testnet: balances, transactions, miners and its directory of x402-paid services.
+  🔓 - Read-only view of Aether mainnet: balances, transactions, miners and its directory of paid services.
 - [agentpay](https://entangleit.com/agentpay/) `https://entangleit.com/api/agentpay/mcp`
   [![agentpay MCP connector](https://glama.ai/mcp/connectors/com.entangleit/agentpay/badges/score.svg)](https://glama.ai/mcp/connectors/com.entangleit/agentpay)
   🔓 - Pay-per-call LLM (Fuse) and x402 APIs paid in BSV sats from prepaid agent wallets; free trial wallet, chat needs a key.
