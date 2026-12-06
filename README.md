@@ -4446,6 +4446,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dora](https://doravideo.com) `https://doravideo.com/mcp`
   [![Dora MCP connector](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp)
   🔐 - Generate finished AI videos and images from a prompt or a photo.
+- [EasyTranscriber](https://www.easytranscriber.com/mcp) `https://mcp.easytranscriber.com/mcp`
+  [![EasyTranscriber MCP connector](https://glama.ai/mcp/connectors/com.easytranscriber/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.easytranscriber/mcp)
+  🔑 - YouTube transcripts with timestamps, AI summaries, YouTube search, channel uploads, playlists and comments.
 - [Eikino](https://eikino.com) `https://eikino.com/mcp`
   [![Eikino MCP connector](https://glama.ai/mcp/connectors/com.eikino/eikino/badges/score.svg)](https://glama.ai/mcp/connectors/com.eikino/eikino)
   🔓 - Geolocate photos or video frames and check media for AI generation signs.
