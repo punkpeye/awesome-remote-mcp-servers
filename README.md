@@ -644,9 +644,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Wunderlust](https://wunderlust.xyz) `https://wunderlust.xyz/api/mcp`
   [![Wunderlust MCP connector](https://glama.ai/mcp/connectors/xyz.wunderlust/wunderlust/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.wunderlust/wunderlust)
   🔓 - Search hand-picked sites, skills, UI components and AI tools, with the idea worth exploring and its caveats.
-
-
-
   
 ### 🌐 <a name="browser-automation"></a>Browser Automation
 
