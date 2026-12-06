@@ -1145,6 +1145,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ppl](https://withppl.com) `https://withppl.com/mcp`
   [![ppl MCP connector](https://glama.ai/mcp/connectors/io.github.ppl-crm/ppl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ppl-crm/ppl)
   🔐 - Personal CRM as agent memory: contacts, notes, journal, tasks, reminders, semantic search; 120 tools.
+- [Rice CRM](https://ricecrm.ai) `https://mcp.ricecrm.ai/mcp`
+  [![Rice CRM MCP connector](https://glama.ai/mcp/connectors/ai.ricecrm/rice/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ricecrm/rice)
+  🔐 - Search and update accounts, contacts, deals and tasks in an agent-native CRM; risky edits wait for review.
 - [SignalRaven](https://signalraven.ai) `https://api.signalraven.ai/mcp`
   [![SignalRaven MCP connector](https://glama.ai/mcp/connectors/io.github.signalraven/signalraven/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.signalraven/signalraven)
   🔐 - LinkedIn buying-intent signals, prospect and account research, and openers from your workspace.
