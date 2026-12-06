@@ -4386,6 +4386,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [Agent2Avatar](https://avatar-docs.agent2x.app/) `https://avatar-api.agent2x.app/mcp`
+  [![Agent2Avatar MCP connector](https://glama.ai/mcp/connectors/app.agent2x/agent2avatar/badges/score.svg)](https://glama.ai/mcp/connectors/app.agent2x/agent2avatar)
+  🔓 - Control a lip-synced 3D VRM avatar with 6-language Piper TTS, facial expressions, and 24 preset body motions.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
