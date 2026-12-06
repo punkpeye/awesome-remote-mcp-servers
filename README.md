@@ -497,7 +497,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Read Figma files and turn frames and components into code.
 - [fillprompt](https://fillprompt.com/mcp) `https://fillprompt.com/api/mcp`
   [![fillprompt MCP connector](https://glama.ai/mcp/connectors/com.fillprompt/fillprompt/badges/score.svg)](https://glama.ai/mcp/connectors/com.fillprompt/fillprompt)
-  🔓 - Search 9,500+ free image, video and text prompts and get the full prompt with fill-in slots and author credit.
+  🔓 - Search 17,800+ free image, video and text prompts and get the full prompt with fill-in slots and author credit.
 - [Framevine](https://framevine.com/integrations) `https://mcp.framevine.com/mcp`
   [![Framevine MCP connector](https://glama.ai/mcp/connectors/com.framevine/framevine/badges/score.svg)](https://glama.ai/mcp/connectors/com.framevine/framevine)
   🔐 - Generate, extend and edit AI videos and images, then assemble them on a timeline.
