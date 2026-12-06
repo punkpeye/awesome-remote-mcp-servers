@@ -162,7 +162,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Remote MCP server of the Alba.design builder: create a website or store draft, get features, pricing and doc search.
 - [Causal Bazaar](https://store-v2.206.189.67.53.sslip.io) `https://store-v2.206.189.67.53.sslip.io/mcp`
   [![Causal Bazaar MCP connector](https://glama.ai/mcp/connectors/io.github.pjrpjr/causal-bazaar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pjrpjr/causal-bazaar)
-  🔑 - Five-meta-tool (<4.5KB) marketplace for live physical hardware, external witnesses, and wholesale APIs.
+  🔓 - Five-meta-tool (<4.5KB) marketplace for live physical hardware, external witnesses, and wholesale APIs.
 - [code402](https://code402.dev) `https://mcp.code402.dev/mcp`
   [![code402 MCP connector](https://glama.ai/mcp/connectors/io.github.89rat/code402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.89rat/code402)
   🔓 - Storefront for x402 APIs: discover services, probe payment terms and list your own API.
