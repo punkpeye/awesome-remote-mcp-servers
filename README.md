@@ -1210,6 +1210,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Push CSV, JSON or Parquet from an agent and get a link a human can explore with filters, SQL and charts.
 
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
+- [Desktop Control Nexus](https://github.com/isaiasmariano148-eng/DesktopControlNexus) https://desktop-control-nexus-mcp.queziaanglo.workers.dev/mcp
+  🔐 - Zero-telemetry native Windows MCP server (35 tools): surgical SHA-256 edits, UTF-8 PowerShell, native Win32 GUI + Warm UIA Turbo Booster, WinGet/Registry app management, Auto-Offline & Human Verification.
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
   [![402cron MCP connector](https://glama.ai/mcp/connectors/com.402cron/402cron/badges/score.svg)](https://glama.ai/mcp/connectors/com.402cron/402cron)
   🔓 - Paid cron for AI agents; paying with x402 USDC on Base issues a management token.
