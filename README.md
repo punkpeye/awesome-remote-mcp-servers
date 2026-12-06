@@ -2469,6 +2469,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EveryCalc](https://everycalc.xyz) `https://everycalc.xyz/mcp`
   [![EveryCalc MCP connector](https://glama.ai/mcp/connectors/xyz.everycalc/every-calc/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.everycalc/every-calc)
   🔓 - 69 free finance, military, school and everyday calculators as MCP tools, each result linking its web calculator.
+- [Extractivio](https://www.extractivio.com/docs/mcp) `https://www.extractivio.com/api/mcp`
+  [![Extractivio MCP connector](https://glama.ai/mcp/connectors/com.extractivio/extractivio/badges/score.svg)](https://glama.ai/mcp/connectors/com.extractivio/extractivio)
+  🔑 - Convert PDF bank statements to Excel, CSV, QBO and OFX with a per-row running-balance check.
 - [ExitValue.ai](https://exitvalue.ai/ai-connector) `https://exitvalue.ai/api/mcp`
   [![ExitValue.ai MCP connector](https://glama.ai/mcp/connectors/ai.exitvalue/ma-multiples/badges/score.svg)](https://glama.ai/mcp/connectors/ai.exitvalue/ma-multiples)
   🔓 - Median EV/EBITDA and EV/Revenue multiples by industry and deal size from closed M&A transactions.
