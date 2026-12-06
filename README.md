@@ -436,7 +436,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Unl, your why agent MCP connector](https://glama.ai/mcp/connectors/ai.unlimitless/unl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.unlimitless/unl)
   🔐 - Your agents work from what you decided, and why.
 - [Velopact](https://velopact.com/developers) `https://velopact.com/mcp`
-  🔓 - Create zero-login Client Deal Rooms, interactive proposals, e-signing links, SHA-256 notarization proofs, contract redlines, risk scans, and edge short links.
+  🔓 - Create zero-login deal rooms, proposals, e-signing links, SHA-256 proofs, contract diffs, and edge short links.
 - [Verifi](https://verifi.cloud) `https://verifi.cloud/mcp`
   [![Verifi MCP connector](https://glama.ai/mcp/connectors/cloud.verifi/human-verification/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.verifi/human-verification)
   🔓 - Send a claim to a real human who accepts, rejects or corrects it; paid per request via x402 on Base.
