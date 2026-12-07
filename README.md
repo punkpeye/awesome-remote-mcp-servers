@@ -3002,7 +3002,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [VeraxGuard](https://api.veraxguard.com) `https://api.veraxguard.com/mcp`
   [![VeraxGuard MCP connector](https://glama.ai/mcp/connectors/com.veraxguard.api/company-registry/badges/score.svg)](https://glama.ai/mcp/connectors/com.veraxguard.api/company-registry)
-  🔑 - Is it safe to pay this company? Checks EU VAT, the official registry, LEI and EU/US sanctions in one call.
+  🔓 - Is it safe to pay this company? EU VAT, registry, LEI and EU/US sanctions in one call; free key for tool calls.
 - [VeriApi.Pro](https://veriapi.pro/yapay-zeka) `https://api.veriapi.pro/v1/mcp`
   [![VeriApi.Pro MCP connector](https://glama.ai/mcp/connectors/io.github.veriapipro/veriapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.veriapipro/veriapi)
   🔓 - Turkey data: exchange rates, gold, fuel, pharmacies on duty, prayer times, weather, quakes. Free API key for calls.
