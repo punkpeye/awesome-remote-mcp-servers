@@ -1181,6 +1181,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Refix](https://www.refix.ai/) `https://mcp.refix.ai/mcp`
   [![Refix MCP connector](https://glama.ai/mcp/connectors/ai.refix.mcp/refix/badges/score.svg)](https://glama.ai/mcp/connectors/ai.refix.mcp/refix)
   🔐 - Analyze connected company data, watch ongoing business goals, and read findings.
+- [SaveSlot](https://saveslot.ai) `https://api.saveslot.ai/mcp`
+  [![SaveSlot MCP connector](https://glama.ai/mcp/connectors/ai.saveslot/saveslot/badges/score.svg)](https://glama.ai/mcp/connectors/ai.saveslot/saveslot)
+  🔐 - Shared structured database for all your AI agents: record and query personal or work data with SQL, source evidence, full history, and explicit conflict handling across ChatGPT, Claude, Cursor, Codex, and web tables.
 - [Speak To Your Database](https://speaktoyourdatabase.com) `https://speaktoyourdatabase.com/mcp`
   [![Speak To Your Database MCP connector](https://glama.ai/mcp/connectors/com.speaktoyourdatabase/styd/badges/score.svg)](https://glama.ai/mcp/connectors/com.speaktoyourdatabase/styd)
   🔐 - Ask your Odoo, PostgreSQL or MySQL data in plain words and get real numbers, computed read-only from your data.
