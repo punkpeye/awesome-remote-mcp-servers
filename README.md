@@ -1515,6 +1515,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mumo](https://mumo.chat) `https://mumo.chat/api/mcp`
   [![mumo MCP connector](https://glama.ai/mcp/connectors/chat.mumo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/chat.mumo/mcp)
   🔓 - Ask Claude, GPT, Grok and more, then see where their answers agree and where they challenge each other.
+- [Mushi Mushi](https://kensaur.us/mushi-mushi/docs/quickstart/mcp) `https://kensaur.us/mushi-mushi/hosted-mcp/`
+  [![Mushi Mushi MCP connector](https://glama.ai/mcp/connectors/io.github.kensaurus/mushi-mushi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kensaurus/mushi-mushi)
+  🔐 - Bug reports from your app's users, explained in plain English with the file and line, and a fix prompt for your editor.
 - [NAIF Gravity](https://naifgravity.com/) `https://naifgravity.com/mcp`
   [![NAIF Gravity MCP connector](https://glama.ai/mcp/connectors/io.github.naief9961-tech/naif-fixgraph/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.naief9961-tech/naif-fixgraph)
   🔓 - Diagnose MCP, x402, API auth and webhook failures, then request bounded repair through the existing NAIF service.
