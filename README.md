@@ -4455,6 +4455,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Eikino](https://eikino.com) `https://eikino.com/mcp`
   [![Eikino MCP connector](https://glama.ai/mcp/connectors/com.eikino/eikino/badges/score.svg)](https://glama.ai/mcp/connectors/com.eikino/eikino)
   🔓 - Geolocate photos or video frames and check media for AI generation signs.
+- [Endless](https://endless.app/docs/connect) `https://mcp.endless.app`
+  [![Endless MCP connector](https://glama.ai/mcp/connectors/app.endless/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.endless/mcp)
+  🔐 - Search and read workspace assets, projects, chats and canvases, run social research, and generate AI media.
 - [eroq](https://eroq.ai/mcp) `https://eroq.ai/mcp`
   [![eroq MCP connector](https://glama.ai/mcp/connectors/ai.eroq/eroq/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eroq/eroq)
   🔐 - Generate videos, images, voices and songs on Seedance, Kling, Veo and eroq's own uncensored engines.
