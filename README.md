@@ -850,6 +850,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Atendio](https://atendio.co/conecta-tu-claude) `https://atendio.co/api/mcp`
   [![Atendio MCP connector](https://glama.ai/mcp/connectors/co.atendio/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.atendio/mcp)
   🔐 - Read WhatsApp conversations and analytics, and manage the rules of a business's AI WhatsApp assistant.
+- [Bulko](https://bulko.io/en/mcp/) `https://bulko.io/mcp`
+  [![Bulko MCP connector](https://glama.ai/mcp/connectors/io.bulko/cold-email/badges/score.svg)](https://glama.ai/mcp/connectors/io.bulko/cold-email)
+  🔑 - Launch B2B cold email campaigns, verify emails, check suppressions and read AI-classified replies.
 - [BumbleBox](https://bumblebox.ai/integrations) `https://api.bumblebox.ai/api/mcp`
   [![BumbleBox MCP connector](https://glama.ai/mcp/connectors/ai.bumblebox/mail/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bumblebox/mail)
   🔓 - Search, triage and draft replies across Gmail, Outlook and IMAP mailboxes; sending only at the level you set.
