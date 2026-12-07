@@ -5962,7 +5962,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Read public Facebook and Instagram pages, posts, groups, ads, Marketplace and reels; tool calls need a free API key.
 - [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats) `https://socialblade-creator-stats.mcpize.run/mcp`
   [![SocialBlade Creator Stats MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats)
-  🔑 - SocialBlade creator stats, 15-day growth history and spike dates for YouTube, TikTok, Instagram and Twitch.
+  🔓 - SocialBlade creator stats, 15-day growth history and spike dates for YouTube, TikTok, Instagram and Twitch; keyless x402 pay per call or a free MCPize plan.
 - [SocialBu](https://socialbu.com/mcp-server) `https://socialbu.com/mcp`
   [![SocialBu MCP connector](https://glama.ai/mcp/connectors/io.github.usamaejaz/socialbu-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usamaejaz/socialbu-mcp)
   🔐 - Create, schedule, publish, and analyze social media content; manage accounts, teams, and automations.
