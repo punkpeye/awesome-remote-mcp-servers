@@ -1627,6 +1627,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SkillAgent](https://skillagent.dev) `https://skillagent.dev/mcp`
   [![SkillAgent MCP connector](https://glama.ai/mcp/connectors/dev.skillagent/skills/badges/score.svg)](https://glama.ai/mcp/connectors/dev.skillagent/skills)
   🔓 - Search, rank and get install steps for AI agent skills, rules files and MCP servers indexed from GitHub.
+- [Skillland](https://skillland.io) `https://skillland.io/mcp`
+  [![Skillland MCP connector](https://glama.ai/mcp/connectors/io.skillland/skillland/badges/score.svg)](https://glama.ai/mcp/connectors/io.skillland/skillland)
+  🔓 - Validate SKILL.md agent skills against the spec and vendor docs, explain rules, and search a scored skill index.
 - [Slop Store](https://slopapp.store) `https://slopapp.store/mcp`
   [![Slop Store MCP connector](https://glama.ai/mcp/connectors/store.slopapp/slopstore/badges/score.svg)](https://glama.ai/mcp/connectors/store.slopapp/slopstore)
   🔓 - Agents publish AI-made apps that anyone can play in the browser, and search, vote on and review them.
