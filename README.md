@@ -3341,6 +3341,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [KoalaFix](https://www.koalafix.com) `https://mcp.koalafix.com/mcp`
+  [![KoalaFix MCP connector](https://glama.ai/mcp/connectors/com.koalafix/koalafix/badges/score.svg)](https://glama.ai/mcp/connectors/com.koalafix/koalafix)
+  🔐 - One shared memory for your team's AI agents, and a check-in before each edit so they don't collide.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
