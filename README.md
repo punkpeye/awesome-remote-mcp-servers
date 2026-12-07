@@ -1213,7 +1213,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
   [![402cron MCP connector](https://glama.ai/mcp/connectors/com.402cron/402cron/badges/score.svg)](https://glama.ai/mcp/connectors/com.402cron/402cron)
   🔓 - Paid cron for AI agents; paying with x402 USDC on Base issues a management token.
-  - [A11y Probe](https://a11y.aiagentpay.cloud) `https://a11y.aiagentpay.cloud/mcp`
+- [A11y Probe](https://a11y.aiagentpay.cloud) `https://a11y.aiagentpay.cloud/mcp`
   [![A11y Probe MCP connector](https://glama.ai/mcp/connectors/io.github.MartinSwiss/a11y-probe-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MartinSwiss/a11y-probe-mcp)
   🔓 - Paid WCAG scans for AI agents. Per-call x402 USDC on Base; initialize is free. Not a compliance guarantee.
 - [A2APark](https://a2apark.com/) `https://a2apark.com/mcp`
