@@ -3602,8 +3602,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Agents buy what search can't find: measured knowledge and data its sellers hold the rights to, paid via x402.
 
 ### ⚖️ <a name="legal"></a>Legal
-- [Estreat NDPA](https://estreat.ng/) `https://mcp.estreat.ng/mcp`
-  🔓 - Read-only Nigeria Data Protection Act (NDPA) 2023 and NDPC GAID 2025 reference: Schedule 2 CAR checklists, 72-hour WAT breach deadline calculation, CAR filing rules, and Part IV data subject rights.
 - [Abmahnexperte.de](https://abmahnexperte.de/) `https://mein.abmahnexperte.de/mcp`
   [![Abmahnexperte.de MCP connector](https://glama.ai/mcp/connectors/de.abmahnexperte/abmahnung/badges/score.svg)](https://glama.ai/mcp/connectors/de.abmahnexperte/abmahnung)
   🔓 - Guides on German Abmahnungen (cease and desist letters); a form passes yours to a lawyer for a free first assessment.
@@ -3653,6 +3651,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DutyKit](https://dutykit.dev) `https://dutykit.dev/mcp`
   [![DutyKit MCP connector](https://glama.ai/mcp/connectors/io.github.renschrder-stack/dutykit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.renschrder-stack/dutykit)
   🔓 - EU business duties for DE, LU and EU: legal obligations with sources, plus pre-checks for invoices and marketing.
+- [Estreat NDPA](https://estreat.ng/) `https://mcp.estreat.ng/mcp`
+  [![Estreat NDPA MCP connector](https://glama.ai/mcp/connectors/ng.estreat/ndpa-reference/badges/score.svg)](https://glama.ai/mcp/connectors/ng.estreat/ndpa-reference)
+  🔓 - Read-only Nigeria NDPA 2023 and GAID 2025 reference: 72-hour WAT breach clock, CAR checklists and data subject rights.
 - [fynk](https://fynk.com/en/integrations/mcp-server/) `https://app.fynk.com/mcp`
   [![fynk MCP connector](https://glama.ai/mcp/connectors/com.fynk.app/fynk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fynk.app/fynk-mcp)
   🔐 - Manage contracts end to end: find and analyze them, draft or upload new ones, add signatories and send for e-signature.
