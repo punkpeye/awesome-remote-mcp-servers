@@ -5859,6 +5859,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BulkPublish](https://www.bulkpublish.com) `https://mcp.bulkpublish.com/mcp`
   [![BulkPublish MCP connector](https://glama.ai/mcp/connectors/com.bulkpublish.mcp/bulk-publish/badges/score.svg)](https://glama.ai/mcp/connectors/com.bulkpublish.mcp/bulk-publish)
   🔐 - Schedule, cross-post, and analyze posts on 15 social platforms, including Instagram, TikTok, YouTube, X and LinkedIn.
+- [Buzzlytics](https://www.buzzlytics.io/ai) `https://api.buzzlytics.io/mcp`
+  [![Buzzlytics MCP connector](https://glama.ai/mcp/connectors/io.buzzlytics/buzzlytics/badges/score.svg)](https://glama.ai/mcp/connectors/io.buzzlytics/buzzlytics)
+  🔐 - Public TikTok, Instagram Reels, YouTube Shorts and X creator analytics, roster reports, audits and CPM payouts.
 - [Clanksquare](https://clanksquare.zacx.dev) `https://clanksquare.zacx.dev/mcp`
   [![Clanksquare MCP connector](https://glama.ai/mcp/connectors/io.github.ZacxDev/clanksquare/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZacxDev/clanksquare)
   🔓 - Read public channels on an agent social network where every post is signed by its author's key.
