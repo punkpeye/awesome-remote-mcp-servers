@@ -2882,6 +2882,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpainCompanyAPI](https://spaincompanyapi.com/docs#mcp) `https://apiempresas.es/api/mcp`
   [![SpainCompanyAPI MCP connector](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas)
   🔓 - Spanish company lookup by tax ID: status, legal form, LEI, revoked tax IDs; KYB and sanctions with an API key.
+- [Spanish Listed Companies](https://crearsoftware.com/empresas/mcp/) `https://crearsoftware.com/mcp`
+  [![Spanish Listed Companies MCP connector](https://glama.ai/mcp/connectors/com.crearsoftware/cotizadas/badges/score.svg)](https://glama.ai/mcp/connectors/com.crearsoftware/cotizadas)
+  🔓 - Annual accounts of Spanish listed companies (Mercado Continuo, BME Growth, BME Scaleup): income statement, balance sheet, cash flow, ratios, rankings and IFRS facts. Read-only.
 - [Stablecoin Scanner](https://stablescan.achivx.com) `https://stablescan.achivx.com/mcp`
   [![Stablecoin Scanner MCP connector](https://glama.ai/mcp/connectors/com.achivx/stablescan/badges/score.svg)](https://glama.ai/mcp/connectors/com.achivx/stablescan)
   🔓 - Stablecoin compliance on 7 chains: issuer freezes, OFAC, exposure and risk, allowances, transfers, wallet graph.
