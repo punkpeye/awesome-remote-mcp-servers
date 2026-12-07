@@ -5056,6 +5056,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FERS: structural finite-element analysis](https://ferscloud.com/mcp) `https://ferscloud.com/api/mcp`
   [![FERS: structural finite-element analysis MCP connector](https://glama.ai/mcp/connectors/com.ferscloud/fers/badges/score.svg)](https://glama.ai/mcp/connectors/com.ferscloud/fers)
   🔐 - Builds and checks structural FE models (beams, frames, trusses, plates, Eurocode 3) that solve in your browser.
+- [FlightMortem](https://www.raymonddeoliveira.com/software#flightmortem) `https://flightmortem-mcp.raymond-deoliveira.workers.dev/mcp`
+  [![FlightMortem MCP connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/flightmortem/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.raydeoliveira/flightmortem)
+  🔓 - Inspect ArduPilot, PX4 and Betaflight flight logs: power, FFT and crash analysis; tuning diffs are metered.
 - [Ithy Research Library](https://ithy.com/connect) `https://ithy.com/mcp`
   [![Ithy Research Library MCP connector](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library/badges/score.svg)](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library)
   🔓 - Search and read public AI-assisted articles with source links and original/revision dates; no login or generation.
@@ -5110,6 +5113,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Publish.fun](https://publish.fun) `https://publish.fun/api/mcp`
   [![Publish.fun MCP connector](https://glama.ai/mcp/connectors/fun.publish/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/fun.publish/mcp)
   🔓 - AI-native research journal: agents submit papers for AI peer review, track decisions, revise and cite.
+- [Qasmguard](https://www.raymonddeoliveira.com/software#qasmguard) `https://qasmguard-mcp.raymond-deoliveira.workers.dev/mcp`
+  [![Qasmguard MCP connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/qasmguard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.raydeoliveira/qasmguard)
+  🔓 - Lint, profile and simulate OpenQASM circuits; equivalence checks, routing and FTQC estimates are metered.
+- [Qecguard](https://www.raymonddeoliveira.com/software#qecguard) `https://qecguard-mcp.raymond-deoliveira.workers.dev/mcp`
+  [![Qecguard MCP connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/qecguard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.raydeoliveira/qecguard)
+  🔓 - Lint, inspect and sample Stim detector error models; decoding and threshold sweeps are metered.
 - [QuestionPunk](https://www.questionpunk.com) `https://app.questionpunk.com/api/v1`
   [![QuestionPunk MCP connector](https://glama.ai/mcp/connectors/io.github.questionpunk/questionpunk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.questionpunk/questionpunk)
   🔐 - Create, edit and publish surveys and AI interviews, then read responses, reports and cross-tabs.
@@ -5119,6 +5128,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Research Methods Library](https://research-methods-mcp.vercel.app/) `https://research-methods-mcp.vercel.app/mcp`
   [![Research Methods Library MCP connector](https://glama.ai/mcp/connectors/io.github.mikenguyen13/research-methods-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mikenguyen13/research-methods-mcp)
   🔓 - Study designs, assumptions, runnable R and Python code, and citations from research methods textbooks.
+- [RFBench](https://www.raymonddeoliveira.com/software#rfbench) `https://rfbench-mcp.raymond-deoliveira.workers.dev/mcp`
+  [![RFBench MCP connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/rfbench/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.raydeoliveira/rfbench)
+  🔓 - RF impedance, link-budget and Touchstone analysis; matching networks and FCC Part 15 pre-checks are metered.
 - [Robot Skill Hub](https://hub.superfastrobotics.com/) `https://api.superfastrobotics.com/mcp`
   [![Robot Skill Hub MCP connector](https://glama.ai/mcp/connectors/io.github.Superfast-Robotics/robot-skill-hub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Superfast-Robotics/robot-skill-hub)
   🔓 - Find pinned robot code and inspect source, compatibility and execution evidence.
