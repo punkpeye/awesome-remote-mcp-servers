@@ -3829,6 +3829,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Blawgy](https://blawgy.com/mcp) `https://app.blawgy.com/mcp`
   [![Blawgy MCP connector](https://glama.ai/mcp/connectors/com.blawgy/blawgy/badges/score.svg)](https://glama.ai/mcp/connectors/com.blawgy/blawgy)
   🔐 - Keyword research, plus writing and publishing SEO blog posts to WordPress, Shopify, Webflow and more.
+- [boostsale.ai email checks](https://boostsale.ai/mcp) `https://mcp.boostsale.ai/free`
+  [![boostsale.ai email checks MCP connector](https://glama.ai/mcp/connectors/ai.boostsale/email-checks/badges/score.svg)](https://glama.ai/mcp/connectors/ai.boostsale/email-checks)
+  🔓 - Check a domain's SPF, DKIM, DMARC, mail servers and blocklists, and grade a cold email before it is sent.
 - [CallAI SEO](https://callaiapi.com/en/integrations/seo-mcp) `https://api.callaiapi.com/mcp`
   [![CallAI SEO MCP connector](https://glama.ai/mcp/connectors/com.callaiapi/seo/badges/score.svg)](https://glama.ai/mcp/connectors/com.callaiapi/seo)
   🔓 - Live Google/Bing SERP, keyword difficulty, backlinks and domain checks, plus free site checks; tools need an API key.
@@ -4965,6 +4968,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alion](https://alion.io/developers/agents) `https://alion.io/mcp`
   [![Alion MCP connector](https://glama.ai/mcp/connectors/io.alion/alion/badges/score.svg)](https://glama.ai/mcp/connectors/io.alion/alion)
   🔐 - Find companies by industry, funding, stack and growth; lookalikes; startup, investor and due-diligence profiles.
+- [boostsale.ai](https://boostsale.ai/mcp) `https://mcp.boostsale.ai/mcp`
+  [![boostsale.ai MCP connector](https://glama.ai/mcp/connectors/ai.boostsale/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.boostsale/mcp)
+  🔐 - Read B2B outreach results and replies, answer people who wrote back, pause campaigns and keep the suppress list.
 - [Datamagnet](https://www.datamagnet.co/mcp/) `https://mcp.datamagnet.co/mcp`
   [![Datamagnet MCP connector](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet/badges/score.svg)](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet)
   🔐 - Live LinkedIn people, company and post data, ICP search and job-change signals for sales and recruiting agents.
