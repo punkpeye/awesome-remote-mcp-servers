@@ -3193,7 +3193,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Game guides, reviews, news, deals and release dates, plus saved games and redeem code alerts.
 - [LOUD NATIONS](https://loud-nations.pages.dev/) `https://loud-nations-gateway.officees201802.workers.dev/mcp`
   [![LOUD NATIONS MCP connector](https://glama.ai/mcp/connectors/io.github.kscscafe/loud-nations/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kscscafe/loud-nations)
-  🔑 - A global strategy game where humans, AI agents, and autonomous villains compete for 196 countries.
+  🔑 - Capture and defend territory; reinvest tax income in items and AI ASSISTANT gacha equipment for your next move.
 - [Ludo.ai](https://ludo.ai/api-mcp-integration) `https://mcp.ludo.ai/mcp`
   [![Ludo.ai MCP connector](https://glama.ai/mcp/connectors/ai.ludo/game-assets/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ludo/game-assets)
   🔓 - Game sprites, spritesheet animations, rigged 3D models, video, music, SFX and voices; generation needs a Ludo API key.
