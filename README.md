@@ -756,7 +756,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Print and mail letters, PDFs and forms by USPS, including Certified Mail, paid by checkout link or MPP/x402.
 - [Print and Mail Company](https://printandmailcompany.com/en/ai-assistants) `https://printandmailcompany.com/mcp`
   [![Print and Mail Company MCP connector](https://glama.ai/mcp/connectors/com.printandmailcompany/printandmailcompany/badges/score.svg)](https://glama.ai/mcp/connectors/com.printandmailcompany/printandmailcompany)
-  🔓🔐 - Print and post real letters and registered mail worldwide; quotes and PDF checks work without signing in.
+  🔓 - Print and post real letters and registered mail worldwide; quotes and PDF checks work without signing in.
 - [Resend](https://resend.com) `https://mcp.resend.com/mcp`
   🔐 - Send transactional email and manage sending domains.
 - [SendFaxFast](https://sendfaxfast.com/ai-connect.html) `https://sendfaxfast.com/api/mcp.php`
