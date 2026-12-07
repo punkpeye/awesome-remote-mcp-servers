@@ -2452,6 +2452,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Diogenes Web3 Security](https://diogenesgateway.com/#web3-security) `https://diogenesgateway.com/mcp/web3-security`
   [![Diogenes Web3 Security MCP connector](https://glama.ai/mcp/connectors/io.github.stand-out-of-my-sun/diogenes-web3-security-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.stand-out-of-my-sun/diogenes-web3-security-mcp)
   🔓 - EIP-712 and Permit2 phishing decoders, Solana priority fee oracle, and token honeypot auditor.
+- [Dovafy FundingRadar](https://funding.dovafy.com) `https://funding.dovafy.com/mcp`
+  [![Dovafy FundingRadar MCP connector](https://glama.ai/mcp/connectors/com.dovafy.funding/funding-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dovafy.funding/funding-radar-mcp)
+  🔓 - Cross-exchange perpetual funding arbitrage, 4-leg break-even & 7d stability across 7 exchanges; free sample + x402.
 - [Eagle Virtual](https://eaglevirtual.com/mcp) `https://mcp.eaglevirtual.com/mcp`
   [![Eagle Virtual MCP connector](https://glama.ai/mcp/connectors/com.eaglevirtual/stablecoin-freeze-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/com.eaglevirtual/stablecoin-freeze-tracker)
   🔓 - Check any wallet against the dated on-chain record of USDT and USDC blacklistings, freezes and seizures.
