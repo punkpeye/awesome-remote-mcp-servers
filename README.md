@@ -2080,6 +2080,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ampworth](https://ampworth.com/developers) `https://ampworth.com/mcp`
   [![Ampworth MCP connector](https://glama.ai/mcp/connectors/com.ampworth/ampworth/badges/score.svg)](https://glama.ai/mcp/connectors/com.ampworth/ampworth)
   🔓 - UK solar PV and heat pump calculators that follow the MCS standards and show their working, plus guides.
+- [BatteryID by Auton](https://batteryid.app) `https://batteryid.app/mcp`
+  [![BatteryID by Auton MCP connector](https://glama.ai/mcp/connectors/app.batteryid/batteryid-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.batteryid/batteryid-mcp)
+  🔓 - EU Battery Regulation (EU) 2023/1542 scope checker, DIN 99100 JSON-LD validator, carbon footprint, and passport tools.
 - [Boncourant](https://boncourant.fr/agents?utm_source=awesome_mcp&utm_medium=directory&utm_campaign=fr_geo_launch) `https://boncourant.fr/mcp`
   [![Boncourant MCP connector](https://glama.ai/mcp/connectors/fr.boncourant/boncourant/badges/score.svg)](https://glama.ai/mcp/connectors/fr.boncourant/boncourant)
   🔓 - French electricity bill and contract audits, tariff and subscribed-power checks, with versioned, cited methods.
@@ -3648,6 +3651,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [disclosedby](https://disclosedby.com) `https://disclosedby.com/api/mcp`
   [![disclosedby MCP connector](https://glama.ai/mcp/connectors/com.disclosedby/record/badges/score.svg)](https://glama.ai/mcp/connectors/com.disclosedby/record)
   🔓 - Dated quotes of GDPR art. 28 subprocessor lists: who lists whom, what changed, and what a list said on a date.
+- [DpaLedger](https://dpaledger.eu) `https://dpaledger.eu/mcp`
+  [![DpaLedger MCP connector](https://glama.ai/mcp/connectors/eu.dpaledger/dpaledger-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/eu.dpaledger/dpaledger-mcp)
+  🔓 - GDPR Art. 28 SaaS sub-processor catalog across 288 vendors (6,566 entries) with live US DoC DPF registry checks.
 - [DutyKit](https://dutykit.dev) `https://dutykit.dev/mcp`
   [![DutyKit MCP connector](https://glama.ai/mcp/connectors/io.github.renschrder-stack/dutykit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.renschrder-stack/dutykit)
   🔓 - EU business duties for DE, LU and EU: legal obligations with sources, plus pre-checks for invoices and marketing.
@@ -5618,6 +5624,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ChainK9](https://api.chaink9.com) `https://api.chaink9.com/mcp`
   [![ChainK9 MCP connector](https://glama.ai/mcp/connectors/com.chaink9/chaink9/badges/score.svg)](https://glama.ai/mcp/connectors/com.chaink9/chaink9)
   🔓 - Tests tokens on BNB Chain, Ethereum, Base and Arc for honeypots and hidden taxes by trading on a fork; paid via x402.
+- [CRAForge](https://craforge.eu) `https://craforge.eu/mcp`
+  [![CRAForge MCP connector](https://glama.ai/mcp/connectors/eu.craforge/craforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/eu.craforge/craforge-mcp)
+  🔓 - EU Cyber Resilience Act SBOM validator (CycloneDX, SPDX, BSI TR-03183-2 v2.1.0), ENISA EUVD, and CSAF VEX tools.
 - [CrawlCheck](https://crawlcheck.io/for-agents) `https://crawlcheck.io/mcp`
   [![CrawlCheck MCP connector](https://glama.ai/mcp/connectors/io.github.emmanuelorta/crawlcheck/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.emmanuelorta/crawlcheck)
   🔓 - A signed answer about any site before an agent acts: policy, what crawlers were served, findings, a decision per action.
