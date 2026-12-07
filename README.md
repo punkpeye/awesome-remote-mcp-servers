@@ -812,7 +812,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Symbioza MCP connector](https://glama.ai/mcp/connectors/dev.symbioza/symbioza/badges/score.svg)](https://glama.ai/mcp/connectors/dev.symbioza/symbioza)
   🔐 - Run a GPU job under a hard dollar cap and collect the files it writes.
 - [Tinyworks](https://tinyworks.io/mcp/) `https://app.tinyworks.io/api/mcp`
-  🔐 - Build, preview, host, and run business websites on Cloudflare's edge with forms, bookings, live collections, email, and Stripe checkout.
+  [![Tinyworks MCP connector](https://glama.ai/mcp/connectors/io.tinyworks/tinyworks/badges/score.svg)](https://glama.ai/mcp/connectors/io.tinyworks/tinyworks)
+  🔐 - Build, preview, host, and run AI-built websites with forms, bookings, live collections, email, Stripe checkout, and human-approved publishing.
 - [TrustyCap](https://trustycap.com) `https://mcp.trustycap.com/mcp`
   [![TrustyCap MCP connector](https://glama.ai/mcp/connectors/com.trustycap/trustycap/badges/score.svg)](https://glama.ai/mcp/connectors/com.trustycap/trustycap)
   🔓 - Add production storage, data, jobs, webhooks, email and secrets to an app, and meter the usage.
