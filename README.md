@@ -1277,8 +1277,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - 72 dev tools: JSON, PDF, images, OCR, JWT, hashes, DNS, TLS, headers, llms.txt and OG images.
 - [Bevelkit](https://66-226-151-250.sslip.io/kit) `https://66-226-151-250.sslip.io/kit/mcp`
   [![Bevelkit MCP connector](https://glama.ai/mcp/connectors/io.github.christurtleday-hue/bevelkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christurtleday-hue/bevelkit)
-    🔑 - Dev checks for AI agents: hallucinated packages, CORS, JWT, cron, JSON repair, token counts, docs.
-   [Bitrise](https://bitrise.io) `https://mcp.bitrise.io/mcp`
+  🔑 - Dev checks for AI agents: hallucinated packages, CORS, JWT, cron, JSON repair, token counts, docs.
+- [Bitrise](https://bitrise.io) `https://mcp.bitrise.io/mcp`
   [![Bitrise MCP connector](https://glama.ai/mcp/connectors/io.github.bitrise-io/bitrise-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bitrise-io/bitrise-mcp)
   🔐 - Trigger and inspect Bitrise CI builds and artifacts.
 - [BlockVectra](https://blockvectra.com) `https://docs.blockvectra.com/mcp`
