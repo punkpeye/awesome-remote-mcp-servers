@@ -2343,7 +2343,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Crypto investigations and trading data: fund tracing, address labels, AML risk, DEX trades, OHLCV and trader PnL.
 - [Black Flag Alert](https://blackflagalert.com/developers) `https://blackflagalert.com/api/mcp`
   [![Black Flag Alert MCP connector](https://glama.ai/mcp/connectors/com.blackflagalert/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.blackflagalert/mcp)
-  🔑 - UK company credit risk for 5.1M England & Wales firms: R-Score, 5y financials, CCJs, petitions, and verified contacts.
+  🔓 - UK company credit risk for 5.1M England & Wales firms: R-Score, 5y financials, CCJs, petitions, and verified contacts; public tools/list, free 14-day API key or OAuth 2.1 for tools/call.
 - [BlazePhoenix](https://blazephoenix.xyz) `https://blazephoenix.xyz/mcp`
   [![BlazePhoenix MCP connector](https://glama.ai/mcp/connectors/xyz.blazephoenix/blaze-phoenix-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.blazephoenix/blaze-phoenix-mcp)
   🔓 - Quotes and verified swap calldata for an on-chain DEX aggregator, computed on your own RPC.
