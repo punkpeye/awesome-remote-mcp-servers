@@ -2284,6 +2284,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [IMBA Wallet Agent Docs](https://api-docs.imbawallet.com) `https://imbawallet.com/mcp/docs`
+  [![IMBA Wallet Agent Docs MCP connector](https://glama.ai/mcp/connectors/com.imbawallet/agent-docs/badges/score.svg)](https://glama.ai/mcp/connectors/com.imbawallet/agent-docs)
+  🔓 - Read-only documentation and live catalog MCP for IMBA Wallet prepaid agentic wallets, virtual Visa/MasterCard cards, 150+ country Travel eSIM, and 20,000+ digital gift cards.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
