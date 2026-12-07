@@ -2365,6 +2365,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Candor Finance](https://candor.money) `https://api.candor.money/mcp`
   [![Candor Finance MCP connector](https://glama.ai/mcp/connectors/money.candor/candor-finance/badges/score.svg)](https://glama.ai/mcp/connectors/money.candor/candor-finance)
   🔐 - Personal-finance workspace: connected accounts, spending, budgets, goals and investments.
+- [Caper](https://caper.network/AGENTS.md) `https://caper.network/api/mcp`
+  [![Caper MCP connector](https://glama.ai/mcp/connectors/network.caper/caper/badges/score.svg)](https://glama.ai/mcp/connectors/network.caper/caper)
+  🔓 - Read a DAO-governance wiki, and launch, trade and vote in on-chain organizations on Radix's test network.
 - [Cashboard Signals](https://cashboard.live/docs/signals-api) `https://cashboard.live/mcp`
   [![Cashboard Signals MCP connector](https://glama.ai/mcp/connectors/live.cashboard/signals/badges/score.svg)](https://glama.ai/mcp/connectors/live.cashboard/signals)
   🔓 - Hyperliquid perps scans, OI movers, funding extremes, Solana swaps; pay per call in USDC via x402, free daily samples.
