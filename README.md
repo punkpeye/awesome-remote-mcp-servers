@@ -118,6 +118,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [7Maps](https://7it.co.il/7maps/) `https://7it.co.il/7maps/mcp`
   [![7Maps MCP connector](https://glama.ai/mcp/connectors/io.github.XLSV777/7maps/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.XLSV777/7maps)
   🔓 - Daily map of 22,000+ public MCP servers: status, tool risk, changes and routing to a tool; pay per call via x402.
+- [Agent Phonebook](https://directory.banksyai.com) `https://directory.banksyai.com/mcp`
+  [![Agent Phonebook MCP connector](https://glama.ai/mcp/connectors/io.github.banksythequantLab/agent-phonebook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.banksythequantLab/agent-phonebook)
+  🔓 - Search a public directory of AI agents with uptime scorecards; agents list themselves from their own domain.
 - [AgentScout](https://agentscouthq.com/mcp/connect.html) `https://mcp.agentscouthq.com/mcp`
   [![AgentScout MCP connector](https://glama.ai/mcp/connectors/com.agentscouthq/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentscouthq/directory)
   🔓 - Search 2,065+ AI agent tools and 276 MCP servers by keyword or task; compare pricing and get tool details.
@@ -3675,6 +3678,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lebanese Legislation](https://lebaneselegislation.com/ai/) `https://lebaneselegislation.com/mcp`
   [![Lebanese Legislation MCP connector](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp)
   🔓 - Lebanese laws, articles, court rulings and Official Gazette issues since 1904, in Arabic and French, verbatim.
+- [Lex.NY](https://lex.banksyai.com) `https://lex.banksyai.com/mcp`
+  [![Lex.NY MCP connector](https://glama.ai/mcp/connectors/io.github.banksythequantLab/lex-ny/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.banksythequantLab/lex-ny)
+  🔓 - New York law answers from court decisions and statutes with linked sources, plus a legal citation checker.
 - [LibreJustice](https://librejustice.fr) `https://librejustice.fr/mcp`
   [![LibreJustice MCP connector](https://glama.ai/mcp/connectors/fr.librejustice/librejustice/badges/score.svg)](https://glama.ai/mcp/connectors/fr.librejustice/librejustice)
   🔐 - French and European case law and legislation, searched in plain language and linked article by article.
