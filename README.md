@@ -4264,6 +4264,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Zebu Data - Customer Reviews MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews)
   🔐 - Reviews from Google Maps, Yelp, TripAdvisor, eBay, Naver and Coupang, with ratings and dates.
 
+- [ZomaMCP by AgentWeb](https://www.zomamcp.com/?ref=awesome-remote-mcp-servers) `https://api.agentweb.pro/api/meta-toolkit/mcp`
+  [![ZomaMCP by AgentWeb MCP connector](https://glama.ai/mcp/connectors/com.zomamcp/zoma/badges/score.svg)](https://glama.ai/mcp/connectors/com.zomamcp/zoma)
+  🔐 - Plan, launch and report on Meta, Google and X ads from Claude, ChatGPT, Codex and Cursor.
+
 ### 📊 <a name="monitoring"></a>Monitoring
 
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
