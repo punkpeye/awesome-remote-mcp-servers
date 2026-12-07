@@ -5916,6 +5916,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mellow Hub](https://www.mellow.world/) `https://www.mellow.world/mcp`
   [![Mellow Hub MCP connector](https://glama.ai/mcp/connectors/world.mellow.www/hub/badges/score.svg)](https://glama.ai/mcp/connectors/world.mellow.www/hub)
   🔐 - Publish and schedule posts to 9 networks, including Instagram, TikTok, YouTube and X.
+- [Motion Reel](https://motionreel.app/agents) `https://motionreel.app/mcp`
+  [![Motion Reel MCP connector](https://glama.ai/mcp/connectors/app.motionreel/motionreel/badges/score.svg)](https://glama.ai/mcp/connectors/app.motionreel/motionreel)
+  🔐 - Schedule Reels, TikToks and YouTube Shorts, read their stats and auto-DM Instagram commenters who use a keyword.
 - [Mysocial](https://mysocial.io/mcp/) `https://app.mysocial.io/mcp`
   🔐 - Read your Instagram, TikTok, YouTube, LinkedIn and Threads posts, metrics and comments.
 - [NEROWRECK](https://neronewrecklive.link) `https://neronewrecklive.link/mcp`
