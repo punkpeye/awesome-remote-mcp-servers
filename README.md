@@ -4917,11 +4917,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zebu Data - Zillow Real Estate Data](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/zillow-property-data-scraper,delicious_zebu/zillow-property-details-scraper`
   [![Zebu Data - Zillow Real Estate Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/real-estate-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/real-estate-data)
   🔐 - Zillow listings and property details: price, Zestimate, rent estimate, history, schools, agents.
+
 ### 🤖 <a name="robotics--simulation"></a>Robotics & Simulation
 
-- [SceneAgent](https://sceneagent.dev) `https://app.sceneagent.dev/mcp`
+- [SceneAgent](https://sceneagent.dev/?utm_source=awesome-remote-mcp-servers&utm_campaign=agent-marketplaces) `https://app.sceneagent.dev/mcp`
   [![SceneAgent MCP connector](https://glama.ai/mcp/connectors/dev.sceneagent/sceneagent/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sceneagent/sceneagent)
-  🔐 - Turns 3D scans, Gaussian splats and video into sim-ready robot scenes for Isaac Sim, Isaac Lab and MuJoCo.
+  🔐 - Turns 3D scans and video into sim-ready robot scenes for Isaac Sim and MuJoCo, then evaluates policies in them.
 
 ### 🚗 <a name="sales"></a>Sales
 
