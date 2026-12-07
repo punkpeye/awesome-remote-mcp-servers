@@ -59,6 +59,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 ## Remote MCP Server List
 
 | Name | Category | URL | Authentication | Maintainer |
+| Invariant Earth | Geospatial Data | `https://api.invariant-ai.com/mcp` | OAuth2.1 | [Invariant AI](https://docs.invariant-ai.com) |
 |------|----------|-------------|----------------|------------|
 | Airtable | Database | `https://mcp.airtable.com/mcp` | OAuth2.1 | [Airtable](https://airtable.com) |
 | Asana | Project Management | `https://mcp.asana.com/sse` | OAuth2.1 | [Asana](https://asana.com) |
