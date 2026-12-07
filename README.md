@@ -2130,7 +2130,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - National Weather Service alerts by state code and five-period forecasts by latitude and longitude.
 - [PastClimate](https://www.pastclimate.com) `https://mcp.pastclimate.com/mcp`
   [![PastClimate MCP connector](https://glama.ai/mcp/connectors/com.pastclimate/historical-weather/badges/score.svg)](https://glama.ai/mcp/connectors/com.pastclimate/historical-weather)
-  🔐 - Historical weather and climate for tens of thousands of towns: daily records, normals, records and best months.
+  🔑 - Historical weather and climate for tens of thousands of towns: daily records, normals, records and best months.
 - [Powietrze PL (powietrze-mcp)](https://powietrze.compabase.com) `https://powietrze.compabase.com/mcp`
   [![Powietrze PL (powietrze-mcp) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/powietrze-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/powietrze-mcp)
   🔓 - Air quality in Poland: live GIOŚ measurements (PM2.5, PM10, NO2, O3), smog warnings, 3-day forecast and pollen.
