@@ -4067,6 +4067,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pageree](https://pageree.com) `https://mcp.pageree.com/`
   [![Pageree MCP connector](https://glama.ai/mcp/connectors/com.pageree/landing-pages/badges/score.svg)](https://glama.ai/mcp/connectors/com.pageree/landing-pages)
   🔐 - Publish landing pages from your assistant with a working lead form, then improve them from per-section visitor data.
+- [Passlet](https://www.passlet.io/article/passlet-mcp-server-claude-chatgpt-wallet-passes) `https://mcp.passlet.io/mcp`
+  [![Passlet MCP connector](https://glama.ai/mcp/connectors/io.passlet/passlet/badges/score.svg)](https://glama.ai/mcp/connectors/io.passlet/passlet)
+  🔐 - Design, issue and update Apple Wallet and Google Wallet passes: membership cards, loyalty cards and event tickets.
 - [Peak Answer](https://peakanswer.com) `https://peakanswer.com/api/mcp`
   [![Peak Answer MCP connector](https://glama.ai/mcp/connectors/com.peakanswer/peak-answer/badges/score.svg)](https://glama.ai/mcp/connectors/com.peakanswer/peak-answer)
   🔐 - Whether AI search recommends your brand, which buying questions competitors win, and the technical faults stopping engines reading you.
