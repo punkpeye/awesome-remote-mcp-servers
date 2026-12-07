@@ -6215,6 +6215,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AirFreightPrice](https://airfreightprice.com) `https://mcp.airfreightprice.com/mcp`
   [![AirFreightPrice MCP connector](https://glama.ai/mcp/connectors/com.airfreightprice/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.airfreightprice/mcp)
   🔓 - Air cargo routes, airports and carriers with dated Freightos Air Index rates; submit quote requests.
+- [Airside](https://airsidelounges.com/mcp-server/) `https://airsidelounges.com/mcp`
+  [![Airside MCP connector](https://glama.ai/mcp/connectors/com.airsidelounges/airside/badges/score.svg)](https://glama.ai/mcp/connectors/com.airsidelounges/airside)
+  🔓 - Airport lounge prices from every seller, dated, plus hours, memberships and entry checks at 91 airports.
 - [Alice Flights](https://mcp.alice.co.il) `https://mcp.alice.co.il/mcp`
   [![Alice Flights MCP connector](https://glama.ai/mcp/connectors/il.co.alice/flights/badges/score.svg)](https://glama.ai/mcp/connectors/il.co.alice/flights)
   🔐 - Search worldwide flights via Israeli travel app Alice, with English and Hebrew results.
