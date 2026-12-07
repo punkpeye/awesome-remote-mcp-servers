@@ -1005,6 +1005,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [wacli.me](https://wacli.me) `https://wacli.me/mcp`
   [![wacli.me MCP connector](https://glama.ai/mcp/connectors/me.wacli/whatsapp/badges/score.svg)](https://glama.ai/mcp/connectors/me.wacli/whatsapp)
   🔐 - Link your WhatsApp account to read, search and send messages.
+- [WAValidator](https://wavalidator.com/mcp-docs/) `https://wavalidator.com/mcp/`
+  [![WAValidator MCP connector](https://glama.ai/mcp/connectors/com.wavalidator/whatsapp-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.wavalidator/whatsapp-checker)
+  🔑 - Check whether phone numbers are registered on WhatsApp, one at a time or up to 100 per call.
 - [WolfSMS](https://usewolfsms.com) `https://usewolfsms.com/mcp`
   [![WolfSMS MCP connector](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms/badges/score.svg)](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms)
   🔐 - Read the SMS your Android phone receives, like delivery codes and alerts, filtered by sender or time; read-only.
