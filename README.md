@@ -3574,7 +3574,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Synapse Layer MCP connector](https://glama.ai/mcp/connectors/io.github.SynapseLayer/synapse-layer/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SynapseLayer/synapse-layer)
   🔓 - Persistent encrypted agent memory with semantic recall and cross-agent continuity.
 - [technic.dev](https://technic.dev/agents/) `https://technic.dev/mcp`
-  [![technic.dev MCP connector](https://glama.ai/mcp/connectors/dev.technic/technicdev-ai-briefings/badges/score.svg)](https://glama.ai/mcp/connectors/dev.technic/technicdev-ai-briefings)
+  [![technic.dev MCP connector](https://glama.ai/mcp/connectors/dev.technic/newsletter/badges/score.svg)](https://glama.ai/mcp/connectors/dev.technic/newsletter)
   🔓 - Daily AI newsletters for agents: read issues, search stories and cited sources, get a personal briefing.
 - [The Living Bread](https://mcp.living-bread.org/) `https://mcp.living-bread.org/mcp`
   [![The Living Bread MCP connector](https://glama.ai/mcp/connectors/org.living-bread.mcp/the-living-bread/badges/score.svg)](https://glama.ai/mcp/connectors/org.living-bread.mcp/the-living-bread)
