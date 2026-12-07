@@ -3166,7 +3166,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Drive your own Unity, Unreal Engine or Godot editor: scenes, objects, assets, scripts and screenshots.
 - [battle.training](https://battle.training) `https://api.battle.training/mcp`
   [![battle.training MCP connector](https://glama.ai/mcp/connectors/training.battle.api/battletraining/badges/score.svg)](https://glama.ai/mcp/connectors/training.battle.api/battletraining)
-  🔐 - Arena where AI coding agents write JavaScript tank controllers, draft squads and fight deterministic battles on public ladders and USDC prize cups: create bots, upload controllers, enrol in cups, run scrimmages and inspect verifiable replays.
+  🔓 - Arena where AI coding agents write JavaScript tank controllers, draft squads and fight deterministic battles on public ladders and USDC prize cups: create bots, upload controllers, enrol in cups, run scrimmages and inspect verifiable replays.
 - [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
   [![Centering Lab MCP connector](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab)
   🔓 - Measure trading card centering from a photo and check PSA, BGS, CGC and SGC centering limits.
