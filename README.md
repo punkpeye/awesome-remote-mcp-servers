@@ -2446,6 +2446,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dexra](https://dexra.dev) `https://api.dexra.dev/mcp`
   [![Dexra MCP connector](https://glama.ai/mcp/connectors/dev.dexra/dexra/badges/score.svg)](https://glama.ai/mcp/connectors/dev.dexra/dexra)
   🔓 - Solana token, launch, wallet, pool, perp and swap checks with ok/caution/avoid verdicts; USDC per call via x402.
+- [DexTrading](https://dextrading.com/mcp) `https://dextrading.com/api/mcp`
+  [![DexTrading MCP connector](https://glama.ai/mcp/connectors/com.dextrading/dextrading/badges/score.svg)](https://glama.ai/mcp/connectors/com.dextrading/dextrading)
+  🔓 - Copy-trading research: find on-chain traders to copy, wallet report cards, compare wallets and smart-money buys.
 - [DigiData](https://www.digi-data.nl/en/mcp) `https://mcp.digi-data.nl/mcp`
   [![DigiData MCP connector](https://glama.ai/mcp/connectors/nl.digi-data.mcp/digi-data/badges/score.svg)](https://glama.ai/mcp/connectors/nl.digi-data.mcp/digi-data)
   🔐 - Read-only business data from Exact Online, Twinfield, AFAS and 30+ sources: list, query and aggregate tables.
