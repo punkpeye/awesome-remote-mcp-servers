@@ -3301,7 +3301,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Today's on-duty pharmacies in all 81 provinces of Türkiye and the TRNC, by district or nearest to a location.
 - [OctoKampo](https://octokampo.com/en) `https://octokampo.com/api/mcp`
   [![OctoKampo MCP connector](https://glama.ai/mcp/connectors/com.octokampo/octo-kampo/badges/score.svg)](https://glama.ai/mcp/connectors/com.octokampo/octo-kampo)
-  🔑 - Scores meals, ingredients, OTC Korean herbal formulas and supplements against your Eight-Constitution profile.
+  🔓 - Scores meals, ingredients, OTC Korean herbal formulas and supplements against your Eight-Constitution profile.
 - [P.R.O. Apple Health](https://proapp.uk/apple-health-mcp) `https://mcp.proapp.uk`
   [![P.R.O. Apple Health MCP connector](https://glama.ai/mcp/connectors/io.github.runwithfun/pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.runwithfun/pro)
   🔐 - Your Apple Health workouts, sleep, HRV and training plan in ChatGPT, Claude, Gemini and Grok. Free, from any device.
