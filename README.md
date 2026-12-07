@@ -5599,7 +5599,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Gate for AI agent steps: ALLOW or DENY before a step runs, sealed into signed receipts that verify offline.
 - [AI Code Security Gate](https://ai-code-security-gate.onrender.com) `https://ai-code-security-gate.onrender.com/mcp`
   [![AI Code Security Gate MCP connector](https://glama.ai/mcp/connectors/io.github.mohedwa1234-rgb/ai-code-security-gate/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mohedwa1234-rgb/ai-code-security-gate)
-  🔑 - Scans AI-generated code before it merges; blocks leaked secrets, injections and unsafe patterns.
+  🔓 - Scans AI-generated code before it merges; blocks leaked secrets, injections and unsafe patterns.
 - [APIR Agent Verification](https://apir.ai/developers) `https://apir.ai/api/mcp`
   [![APIR Agent Verification MCP connector](https://glama.ai/mcp/connectors/ai.apir/verify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.apir/verify)
   🔓 - Verify an AI agent's signed credential and the human mandate behind it; keys are public for offline checks.
