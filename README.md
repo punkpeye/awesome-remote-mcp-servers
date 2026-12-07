@@ -3341,9 +3341,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
-- [KoalaFix](https://www.koalafix.com) `https://mcp.koalafix.com/mcp`
-  [![KoalaFix MCP connector](https://glama.ai/mcp/connectors/com.koalafix/koalafix/badges/score.svg)](https://glama.ai/mcp/connectors/com.koalafix/koalafix)
-  🔐 - One shared memory for your team's AI agents, and a check-in before each edit so they don't collide.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
@@ -3469,6 +3466,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [knowsme](https://knowsme.dev) `https://mcp.knowsme.dev/mcp`
   [![knowsme MCP connector](https://glama.ai/mcp/connectors/dev.knowsme.mcp/knowsme/badges/score.svg)](https://glama.ai/mcp/connectors/dev.knowsme.mcp/knowsme)
   🔐 - One memory for you and your AI agents: your notes, rules and projects follow you across machines, AI apps and agents.
+- [KoalaFix](https://www.koalafix.com) `https://mcp.koalafix.com/mcp`
+  [![KoalaFix MCP connector](https://glama.ai/mcp/connectors/com.koalafix/koalafix/badges/score.svg)](https://glama.ai/mcp/connectors/com.koalafix/koalafix)
+  🔐 - One shared memory for your team's AI agents, and a check-in before each edit so they don't collide.
 - [Lochless](https://lochless.io) `https://api.lochless.io/mcp`
   [![Lochless MCP connector](https://glama.ai/mcp/connectors/io.lochless/lochless/badges/score.svg)](https://glama.ai/mcp/connectors/io.lochless/lochless)
   🔐 - Every match, not the top 10: searches your documents and returns each relevant one, with quotes.
