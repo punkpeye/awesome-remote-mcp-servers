@@ -4848,6 +4848,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dominick Prevete: Instant DSCR Term Sheet](https://dominickprevete.com/instant-term-sheet) `https://dominickprevete.com/api/mcp/pricing`
   [![Dominick Prevete: Instant DSCR Term Sheet MCP connector](https://glama.ai/mcp/connectors/com.dominickprevete/instant-term-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.dominickprevete/instant-term-sheet)
   🔓 - Written DSCR term sheets by email for business-purpose loans on 1-4 unit US investment property.
+- [Invariant Earth](https://docs.invariant-ai.com/mcp/installation) `https://api.invariant-ai.com/mcp`
+  [![Invariant Earth MCP connector](https://glama.ai/mcp/connectors/io.github.in-variant/invariant-earth/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.in-variant/invariant-earth)
+  🔐 - Data infrastructure for the physical world: 500+ sources and 1,000+ US fields on land, power, hazards and permits.
 
 - [Dominick Prevete: Instant Fix-and-Flip Term Sheet](https://dominickprevete.com/fix-and-flip-loans#connect) `https://dominickprevete.com/api/mcp/fix-and-flip`
   [![Dominick Prevete: Instant Fix-and-Flip Term Sheet MCP connector](https://glama.ai/mcp/connectors/com.dominickprevete/instant-fix-and-flip-term-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.dominickprevete/instant-fix-and-flip-term-sheet)
