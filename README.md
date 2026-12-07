@@ -6641,6 +6641,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [specgit](https://specgit.com/mcp) `https://specgit.com/api/agent`
   [![specgit MCP connector](https://glama.ai/mcp/connectors/com.specgit/docs-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.specgit/docs-agent)
   🔐 - Collaborate live on GitHub Markdown docs, Canvas boards, and Bases: edit, suggest, comment, and publish.
+- [SummitScribe](https://summitscribe.app/developers/agents) `https://summitscribe.app/api/mcp`
+  [![SummitScribe MCP connector](https://glama.ai/mcp/connectors/app.summitscribe/summitscribe/badges/score.svg)](https://glama.ai/mcp/connectors/app.summitscribe/summitscribe)
+  🔐 - Search your meeting notes, transcripts and action items, and quote what was said. Read-only.
 - [TakeMeUp.cv](https://takemeup.cv/en/ai-assistants) `https://takemeup.cv/api/mcp`
   [![TakeMeUp.cv MCP connector](https://glama.ai/mcp/connectors/cv.takemeup/takemeup/badges/score.svg)](https://glama.ai/mcp/connectors/cv.takemeup/takemeup)
   🔓 - CV & resume builder for Europe: country formats in 14 languages, ATS checks, cover letters, job tracker; needs sign-in.
