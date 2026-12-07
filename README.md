@@ -2876,6 +2876,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SODAX](https://docs.sodax.com/builders-mcp) `https://builders.sodax.com/mcp`
   [![SODAX MCP connector](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp)
   🔓 - Live cross-network DeFi data: chains, tokens, swap quotes, money market rates, intent lookups and SDK docs.
+- [Solana Perps & Prediction Sentinel](https://solana-perps-pred-sentinel.yan8925298.workers.dev) `https://solana-perps-pred-sentinel.yan8925298.workers.dev/mcp`
+  [![Solana Perps & Prediction Sentinel MCP connector](https://glama.ai/mcp/connectors/io.github.xgbtxy/solana-perps-pred-sentinel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xgbtxy/solana-perps-pred-sentinel)
+  🔓 - Read-only Solana perps funding/basis radar (Drift, Jupiter) and Polymarket/Kalshi prediction orderbook depth & divergence analytics via x402 Solana USDC.
 - [SpainCompanyAPI](https://spaincompanyapi.com/docs#mcp) `https://apiempresas.es/api/mcp`
   [![SpainCompanyAPI MCP connector](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas)
   🔓 - Spanish company lookup by tax ID: status, legal form, LEI, revoked tax IDs; KYB and sanctions with an API key.
