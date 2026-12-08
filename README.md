@@ -1281,6 +1281,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BlockVectra](https://blockvectra.com) `https://docs.blockvectra.com/mcp`
   [![BlockVectra MCP connector](https://glama.ai/mcp/connectors/com.blockvectra/docs/badges/score.svg)](https://glama.ai/mcp/connectors/com.blockvectra/docs)
   🔓 - Docs, chains, pricing and public EVM RPC reads without a key; indexed data and account tools require an API key.
+- [Bot-n-Stop](https://bot-n-shop.netlify.app/agents/) `https://bot-n-stop-mcp.botnstop.workers.dev/mcp`
+  [![Bot-n-Stop MCP connector](https://glama.ai/mcp/connectors/io.github.bot-n-stop/csv-json-comparison-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bot-n-stop/csv-json-comparison-check)
+  🔓 - Compare CSV/JSON datasets for missing records and changed values. Free check and first report.
 - [BotKelp](https://www.botkelp.com) `https://agent-scaffold-mcp.vercel.app/mcp`
   [![BotKelp MCP connector](https://glama.ai/mcp/connectors/app.vercel.agent-scaffold-mcp/bot-kelp/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.agent-scaffold-mcp/bot-kelp)
   🔓 - Generate stamped Next.js scaffolds from a verified component catalog with INTEGRITY.json checks.
