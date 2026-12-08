@@ -1070,6 +1070,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Manulyx](https://manulyx.com/connectors) `https://manulyx.com/api/mcp`
   [![Manulyx MCP connector](https://glama.ai/mcp/connectors/com.manulyx/manulyx/badges/score.svg)](https://glama.ai/mcp/connectors/com.manulyx/manulyx)
   🔐 - Online LaTeX editor: start papers in journal templates, edit, cite by DOI and compile to PDF.
+- [Mirin](https://mirin.com/docs/mcp) `https://mcp.mirin.com`
+  [![Mirin MCP connector](https://glama.ai/mcp/connectors/com.mirin/website-builder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mirin/website-builder)
+  🔓 - Audit small-business sites for AI readability and SEO, preview custom homepage designs, and launch hosted builds.
 - [Posy](https://posy.page) `https://posy.page/api/mcp`
   [![Posy MCP connector](https://glama.ai/mcp/connectors/io.github.Himanshu-Sangshetti/posy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Himanshu-Sangshetti/posy)
   🔐 - Build and edit a hand-made link-in-bio page: add links, pick a look, publish it at posy.page.
