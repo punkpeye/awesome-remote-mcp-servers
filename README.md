@@ -5705,6 +5705,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kestrova Solidity Security Scanner](https://kestrova-api.onrender.com/scanner) `https://kestrova-api.onrender.com/mcp`
   [![Kestrova Solidity Security Scanner MCP connector](https://glama.ai/mcp/connectors/com.onrender.kestrova-api/kestrova/badges/score.svg)](https://glama.ai/mcp/connectors/com.onrender.kestrova-api/kestrova)
   🔓 - Slither static analysis of Solidity contracts: free findings preview, full report for 1 USDC via x402 on Base or Solana.
+- [Keysquid](https://keysquid.com/mcp-server) `https://keysquid.com/mcp`
+  [![Keysquid MCP connector](https://glama.ai/mcp/connectors/com.keysquid/keysquid/badges/score.svg)](https://glama.ai/mcp/connectors/com.keysquid/keysquid)
+  🔐 - Rotate, revoke and audit API keys (OpenAI, Stripe, GitHub, Cloudflare and more) by name only; secret values are never returned, and rotations and kills wait for passkey approval.
 - [Lattice](https://lattice.namiq.io) `https://lattice.namiq.io/mcp`
   [![Lattice MCP connector](https://glama.ai/mcp/connectors/io.namiq/lattice/badges/score.svg)](https://glama.ai/mcp/connectors/io.namiq/lattice)
   🔓 - CVE, KEV, ATT&CK, CWE and detection graph; links marked declared or inferred. 3 tools keyless, all 7 with a free key.
