@@ -4985,7 +4985,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Find qualified B2B leads, research DACH companies and enrich contacts with sources in editable sheets.
 - [Lidsradar](https://lidsradar.com/developers) `https://lidsradar.com/api/v1/radar/mcp`
   [![Lidsradar MCP connector](https://glama.ai/mcp/connectors/com.lidsradar/radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.lidsradar/radar)
-  🔑 - Local business leads from Google Maps with email, phone and decision-maker where found; pay per delivered lead.
+  🔓 - Local business leads from Google Maps with email, phone and decision-maker where found; pay per delivered lead.
 - [Linkedcamp](https://www.linkedcamp.com/mcp) `https://mcp.linkedcamp.com/mcp`
   [![Linkedcamp MCP connector](https://glama.ai/mcp/connectors/com.linkedcamp.mcp/linked-camp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkedcamp.mcp/linked-camp)
   🔐 - LinkedIn and email outreach for lead gen agencies: campaigns, unified inbox, leads and analytics.
