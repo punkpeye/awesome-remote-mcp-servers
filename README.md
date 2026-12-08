@@ -3522,6 +3522,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OnlyMCP](https://only-mcp.com) `https://only-mcp.com/api/mcp`
   [![OnlyMCP MCP connector](https://glama.ai/mcp/connectors/com.only-mcp/onlymcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.only-mcp/onlymcp)
   🔐 - Skills, agents and markdown memory in the cloud, the same in every client, plus a gateway to your other MCP servers.
+- [OpenAristotle](https://open-aristotle.com) `https://open-aristotle.com/mcp`
+  [![OpenAristotle MCP connector](https://glama.ai/mcp/connectors/com.open-aristotle/open-aristotle/badges/score.svg)](https://glama.ai/mcp/connectors/com.open-aristotle/open-aristotle)
+  🔓 - Fully symbolic reasoning over Wikipedia: Prolog derives every answer from sourced facts, chaining them across articles.
 - [Ontonym](https://www.ontonym.com) `https://mcp.ontonym.com/mcp`
   [![Ontonym MCP connector](https://glama.ai/mcp/connectors/com.ontonym/memory/badges/score.svg)](https://glama.ai/mcp/connectors/com.ontonym/memory)
   🔐 - Give your agents your team's real data: read the shared graph, and propose actions a human approves.
