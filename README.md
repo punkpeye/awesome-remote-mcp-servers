@@ -2403,7 +2403,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - SEC EDGAR filings and fundamentals for agents under governed, receipted access; analysis only, never financial advisory.
 - [Context Elite](https://contextelite.com/developers) `https://contextelite.com/mcp`
   [![Context Elite MCP connector](https://glama.ai/mcp/connectors/com.contextelite/context-elite-earnings-call-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.contextelite/context-elite-earnings-call-intelligence)
-  🔑 - Earnings call insights for 5,000+ listed companies by business function, with analyst questions and guidance.
+  🔓 🔑 - Earnings call insights for 5,000+ listed companies by business function, with analyst questions and guidance.
 - [CortexCloud](https://api.cortexcloud.org) `https://api.cortexcloud.org/mcp`
   [![CortexCloud MCP connector](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud)
   🔓 - Pay-per-call on-chain data: token balances, NFTs, tx history, wallet intel, token risk, whale alerts.
