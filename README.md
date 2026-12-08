@@ -4545,7 +4545,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Generate full songs with vocals, instrumentals and sound effects from text, quoted in credits first.
 - [Reelfinery](https://reelfinery.com/docs/) `https://reelfinery.com/mcp`
   [![Reelfinery MCP connector](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery/badges/score.svg)](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery)
-  🔐 - 52 hosted AI media tools: video, image, 250+ voices, music, 3D; pay only for successful generations.
+  🔐 - 59 hosted AI media tools: video (incl. one-shot 45s film with native sound), image, 250+ voices, music, 3D; pay only for successful generations.
 - [Revid](https://www.revid.ai/mcp) `https://www.revid.ai/api/mcp`
   [![Revid MCP connector](https://glama.ai/mcp/connectors/ai.revid/revid/badges/score.svg)](https://glama.ai/mcp/connectors/ai.revid/revid)
   🔐 - Research what goes viral, make finished short-form videos and post them to TikTok, YouTube, Instagram and X.
