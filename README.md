@@ -1826,6 +1826,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ESEO](https://eseo.su/developers) `https://eseo.su/api/mcp`
   [![ESEO MCP connector](https://glama.ai/mcp/connectors/su.eseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/su.eseo/mcp)
   🔓 - SEO score, limits check and AI generation of product cards for Wildberries, Ozon and Yandex Market.
+- [EveryMkr](https://everymkr.com) `https://mcp.everymkr.com/mcp`
+  [![EveryMkr MCP connector](https://glama.ai/mcp/connectors/com.everymkr/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.everymkr/mcp)
+  🔓 - Search custom manufacturing blanks, load print/CAD specs, preflight artwork, and compare neutral factory quotes.
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
