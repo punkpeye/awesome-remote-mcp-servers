@@ -2467,6 +2467,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [El Tablero](https://eltablero.ar/docs) `https://eltablero.ar/api/mcp`
   [![El Tablero MCP connector](https://glama.ai/mcp/connectors/ar.eltablero/el-tablero-argentina-economic-data/badges/score.svg)](https://glama.ai/mcp/connectors/ar.eltablero/el-tablero-argentina-economic-data)
   🔓 - Argentine economic data from BCRA and INDEC: FX, inflation, rates, reserves, projections and release calendar.
+- [EloEdge](https://eloedge.com/docs/agent) `https://eloedge.com/api/mcp/mcp`
+  [![EloEdge MCP connector](https://glama.ai/mcp/connectors/com.eloedge/kalshi-prediction-markets/badges/score.svg)](https://glama.ai/mcp/connectors/com.eloedge/kalshi-prediction-markets)
+  🔑 - Calibrated Kalshi & Polymarket probabilities, 7 live sports feeds (Beta), and 30-second Polymarket Outliers alerts; read-only.
+- [EloEdge Data](https://eloedge.com/data) `https://eloedge.com/api/mcp-data/mcp`
+  [![EloEdge Data MCP connector](https://glama.ai/mcp/connectors/com.eloedge/prediction-market-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.eloedge/prediction-market-data)
+  🔑 - Read-only SQL and Apache Parquet queries over 6.7B+ rows of settled Kalshi/Polymarket markets, 1s crypto prices, and track records.
 
 - [emissaoja](https://emissaoja.com.br/emitir-nota-fiscal-por-ia) `https://emissaoja.com.br/mcp`
   [![emissaoja MCP connector](https://glama.ai/mcp/connectors/br.com.emissaoja/nfse/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.emissaoja/nfse)
