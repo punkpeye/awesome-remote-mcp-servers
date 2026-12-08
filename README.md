@@ -3927,6 +3927,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DripRaven](https://dripraven.com) `https://app.dripraven.com/mcp`
   [![DripRaven MCP connector](https://glama.ai/mcp/connectors/com.dripraven/dripraven/badges/score.svg)](https://glama.ai/mcp/connectors/com.dripraven/dripraven)
   🔐 - WhatsApp Business campaigns: import and segment contacts, schedule broadcasts and track delivery.
+- [EmailTimer.app](https://emailtimer.app/integrations/mcp/) `https://api.emailtimer.app/mcp`
+  [![EmailTimer.app MCP connector](https://glama.ai/mcp/connectors/app.emailtimer/emailtimer/badges/score.svg)](https://glama.ai/mcp/connectors/app.emailtimer/emailtimer)
+  🔐 - Make and edit live email countdown timers and personalised images, then get the embed code for any email platform.
 - [ExtensionDash](https://extensiondash.com/) `https://extensiondash.com/mcp`
   [![ExtensionDash MCP connector](https://glama.ai/mcp/connectors/io.github.tonic20/extensions-dashboard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tonic20/extensions-dashboard)
   🔓 - Research Chrome and Firefox extension catalogs as a guest; OAuth unlocks your listing and keyword tracking.
