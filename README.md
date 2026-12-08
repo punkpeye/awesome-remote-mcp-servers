@@ -3328,7 +3328,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - For personal trainers: manage clients, workout and diet plans, check-ins, habits, sessions and billing.
 - [Vitruvian Stories](https://healthstories-59u.pages.dev/) `https://vitruvian-stories-mcp.ksystemnotifications.workers.dev/mcp`
   [![Vitruvian Stories MCP connector](https://glama.ai/mcp/connectors/dev.workers.ksystemnotifications.vitruvian-stories-mcp/vitruvian-stories/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.ksystemnotifications.vitruvian-stories-mcp/vitruvian-stories)
-  🔓 - Free read-only lookup, search and compare of 366 open-web health modalities with sources. Not medical advice.
+  🔓 - Free read-only lookup, search and compare of 575 remedies with evidence tiers and sources, plus 94 example stories. Not medical advice.
 - [Vlada Health](https://www.vladahealth.com/data-access) `https://mcp-secure.vladahealth.com/mcp`
   [![Vlada Health MCP connector](https://glama.ai/mcp/connectors/io.github.btenner84/vlada/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.btenner84/vlada)
   🔐 - US healthcare data: hospital and payer prices, Medicare Advantage, Medicaid, providers and drugs, each with its source.
