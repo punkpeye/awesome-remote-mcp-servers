@@ -5779,6 +5779,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [pwned.coffee](https://pwned.coffee/) `https://pwned.coffee/mcp`
   [![pwned.coffee MCP connector](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee/badges/score.svg)](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee)
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
+- [Redwood Agent Supply](https://redwoodagentsupply.com) `https://redwoodagentsupply.com/mcp`
+  [![Redwood Agent Supply MCP connector](https://glama.ai/mcp/connectors/io.github.thejdubb02/redwood-agent-supply/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thejdubb02/redwood-agent-supply)
+  🔓 - Free npm and PyPI package advisory check before an agent installs, plus pay-per-call package, lockfile and agent config checks; USDC on Base via x402.
 - [satledger](https://satledger.org) `https://api.satledger.org/mcp`
   [![satledger MCP connector](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt)
   🔓 - RFC 3161 timestamp over a digest you supply; USDC per call over x402, no account, verifies offline.
