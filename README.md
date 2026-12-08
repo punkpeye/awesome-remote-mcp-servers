@@ -1654,6 +1654,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Synap](https://synap.linkrra.com) `https://pool.linkrra.com/mcp`
   [![Synap MCP connector](https://glama.ai/mcp/connectors/com.linkrra/synap/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkrra/synap)
   🔓 - OpenAI-compatible inference on open models: list models and prices, estimate cost, run chat billed per token.
+- [Take My Repo](https://takemyrepo.com) `https://takemyrepo.com/api/mcp/public`
+  [![Take My Repo MCP connector](https://glama.ai/mcp/connectors/com.takemyrepo/takemyrepo/badges/score.svg)](https://glama.ai/mcp/connectors/com.takemyrepo/takemyrepo)
+  🔓 - Search GitHub repos and Hugging Face models in plain words, read reviews from people who ran them.
 - [tealmac UI](https://ui.tealmac.com) `https://ui.tealmac.com/mcp`
   [![tealmac UI MCP connector](https://glama.ai/mcp/connectors/com.tealmac/ui/badges/score.svg)](https://glama.ai/mcp/connectors/com.tealmac/ui)
   🔓 - Search the shadcn registry, read props and get install commands for 554 free React components.
