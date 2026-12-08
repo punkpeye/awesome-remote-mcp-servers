@@ -2279,6 +2279,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Cancellation Rules](https://cancelrules.undtec.com/) `https://cancelrules.undtec.com/mcp`
+  [![Cancellation Rules MCP connector](https://glama.ai/mcp/connectors/com.undtec/cancelrules/badges/score.svg)](https://glama.ai/mcp/connectors/com.undtec/cancelrules)
+  🔓 - Insurance cancellation and nonrenewal notice rules of every US state, personal and commercial lines, with statutes.
 - [Carrier Lookup](https://carriers.undtec.com/) `https://carriers.undtec.com/mcp`
   [![Carrier Lookup MCP connector](https://glama.ai/mcp/connectors/com.undtec/carriers/badges/score.svg)](https://glama.ai/mcp/connectors/com.undtec/carriers)
   🔓 - Search US insurance companies in the NAIC registry by name or NAIC code.
