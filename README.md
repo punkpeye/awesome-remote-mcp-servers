@@ -1311,7 +1311,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cloudflare Docs](https://developers.cloudflare.com) `https://docs.mcp.cloudflare.com/mcp`
 - [Cloudhil](https://cloudhil.tech) `https://cloudhil.tech/mcp`
   [![Cloudhil MCP connector](https://glama.ai/mcp/connectors/io.github.Tetef/cloudhil/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Tetef/cloudhil)
-  🔓 🔐 - Flash pre-built firmware on real STM32 and LPC boards for up to 20 seconds, then read the serial output.
+  🔓 🔐 - Run firmware on real STM32 and LPC boards for up to 20 seconds and read the serial output; no account needed.
 - [CodeRifts](https://coderifts.com) `https://app.coderifts.com/mcp`
   [![CodeRifts MCP connector](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance)
   🔓 - Only a granted change can proceed: preflight a contract change, verify a receipt, or read a past decision.
