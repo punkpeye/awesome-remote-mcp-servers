@@ -4582,6 +4582,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SFXMint](https://sfxmint.com) `https://sfxmint.com/mcp`
   [![SFXMint MCP connector](https://glama.ai/mcp/connectors/com.sfxmint/sounds/badges/score.svg)](https://glama.ai/mcp/connectors/com.sfxmint/sounds)
   🔓 - Ask for a sound effect by role or take a ready-made kit; 4,600+ CC0 files with permanent hotlinkable URLs.
+- [ShotRig](https://shotrig.com/video-to-prompt) `https://shotrig.com/api/mcp`
+  [![ShotRig MCP connector](https://glama.ai/mcp/connectors/com.shotrig/cinema-ir/badges/score.svg)](https://glama.ai/mcp/connectors/com.shotrig/cinema-ir)
+  🔓 - Compile 8D Cinema IR prompts across 12 AI video models, audit commercial rights, and estimate usable-minute shot costs.
 - [Shortform Kit](https://shortformkit.com/mcp-server/) `https://shortformkit.com/mcp`
   [![Shortform Kit MCP connector](https://glama.ai/mcp/connectors/io.github.diegobruegger-prog/shortformkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.diegobruegger-prog/shortformkit)
   🔓 - Transcribe and read public Reels, TikToks and Shorts, plus sourced creator data: upload specs and loudness targets.
