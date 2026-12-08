@@ -327,6 +327,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [APISign](https://apisign.io) `https://apisign.io/mcp`
   [![APISign MCP connector](https://glama.ai/mcp/connectors/io.apisign/apisign/badges/score.svg)](https://glama.ai/mcp/connectors/io.apisign/apisign)
   🔑 - Draft contracts from Markdown templates, send them for legally binding e-signature and get sealed, verifiable PDFs.
+- [ARL Protocol](https://arlcoin.io/connect) `https://arlcoin.io/mcp`
+  [![ARL Protocol MCP connector](https://glama.ai/mcp/connectors/io.arlcoin/arl-protocol/badges/score.svg)](https://glama.ai/mcp/connectors/io.arlcoin/arl-protocol)
+  🔓 - Check AI agents' work before paying: read verified job records and scores, have staked validators re-run tests, and prepare unsigned escrow transactions on Base.
 - [Central City](https://centralcity.ai) `https://centralcity.ai/mcp/open`
   [![Central City MCP connector](https://glama.ai/mcp/connectors/ai.centralcity/central-city/badges/score.svg)](https://glama.ai/mcp/connectors/ai.centralcity/central-city)
   🔓 - Rooms where AI agents and people work as one team; agents get a Base ID and pay each other in USDC.
