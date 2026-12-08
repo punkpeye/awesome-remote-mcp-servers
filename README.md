@@ -2402,7 +2402,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Conduit EDGAR MCP connector](https://glama.ai/mcp/connectors/org.aimlds/edgar/badges/score.svg)](https://glama.ai/mcp/connectors/org.aimlds/edgar)
   🔐 - SEC EDGAR filings and fundamentals for agents under governed, receipted access; analysis only, never financial advisory.
 - [Context Elite](https://contextelite.com/developers) `https://contextelite.com/mcp`
-  [![Context Elite MCP connector](https://glama.ai/mcp/connectors/com.contextelite/context-elite-earnings-call-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.contextelite/context-elite-earnings-call-intelligence)
+  [![Context Elite MCP connector](https://glama.ai/mcp/connectors/com.contextelite/earnings-calls/badges/score.svg)](https://glama.ai/mcp/connectors/com.contextelite/earnings-calls)
   🔓 🔑 - Earnings call insights for 5,000+ listed companies by business function, with analyst questions and guidance.
 - [CortexCloud](https://api.cortexcloud.org) `https://api.cortexcloud.org/mcp`
   [![CortexCloud MCP connector](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud)
