@@ -4371,6 +4371,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SolidPing](https://www.solidping.io) `https://solidping.io/api/v1/mcp?auth=required`
   [![SolidPing MCP connector](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping)
   🔐 - Create, run and diagnose uptime checks across 40+ types, read incidents, and manage status pages and maintenance.
+- [Squasher](https://squasher.ai) `https://mcp.squasher.ai/mcp`
+  [![Squasher MCP connector](https://glama.ai/mcp/connectors/io.github.squasher-ai/squasher/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.squasher-ai/squasher)
+  🔐 - Query production errors, logs, traces, metrics, and incidents from Squasher, AI-native observability.
 - [Tá Rodando](https://tarodando.com.br) `https://tarodando.com.br/mcp`
   [![Tá Rodando MCP connector](https://glama.ai/mcp/connectors/br.com.tarodando/ta-rodando/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.tarodando/ta-rodando)
   🔐 - Manage uptime monitors, alert channels and a PT-BR public status page from your agent.
