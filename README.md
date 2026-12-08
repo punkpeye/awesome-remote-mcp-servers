@@ -6811,6 +6811,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vibe Manufacturing](https://vibe-manufacturing.com/agents) `https://vibe-manufacturing.com/api/mcp`
   [![Vibe Manufacturing MCP connector](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder)
   🔓 - Describe a hardware product, get a sourcing plan per part, matched manufacturers and quote requests.
+- [Volumet](https://www.volumet.net/developers) `https://www.volumet.net/mcp`
+  [![Volumet MCP connector](https://glama.ai/mcp/connectors/net.volumet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.volumet/mcp)
+  🔓 - Pick a 3D laser scanning service, price a LiDAR scanner rental and send an enquiry to Volumet in Singapore.
 - [Zip1](https://zip1.io) `https://zip1.io/mcp`
   🔓 - Shorten URLs with custom or emoji slugs, optional password and click limits, and read their click analytics.
 - [Zodiacs](https://zodiacs.org/developers/ai/) `https://zodiacs.org/mcp`
