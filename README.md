@@ -3374,6 +3374,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alcoven](https://alcoven.co) `https://app.alcoven.co/mcp`
   [![Alcoven MCP connector](https://glama.ai/mcp/connectors/co.alcoven/alcoven/badges/score.svg)](https://glama.ai/mcp/connectors/co.alcoven/alcoven)
   🔐 - Open your team's project from the AI you use: read and write its brief, documents, tasks and notes.
+- [Almanac](https://almanac.io) `https://almanac.io/mcp`
+  [![Almanac MCP connector](https://glama.ai/mcp/connectors/io.almanac/almanac/badges/score.svg)](https://glama.ai/mcp/connectors/io.almanac/almanac)
+  🔐 - Read, search, write, and comment on your team's markdown docs in GitHub, with history that names the agent.
 - [Analytics Legends](https://analyticslegends.ai/mcp-server/) `https://analyticslegends.ai/mcp`
   [![Analytics Legends MCP connector](https://glama.ai/mcp/connectors/ai.analyticslegends/sap-analytics/badges/score.svg)](https://glama.ai/mcp/connectors/ai.analyticslegends/sap-analytics)
   🔓 - SAP AI & analytics market data: consulting firms, day-rate bands, job radar and news, each record citable.
