@@ -1342,6 +1342,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Public discovery; authenticated tools evaluate/read/export. $10/1,000 completed records. EU27/UK/US pilot; no execution.
 - [DeepWiki](https://deepwiki.com) `https://mcp.deepwiki.com/mcp`
   🔓 - Ask questions about any public GitHub repository's generated wiki.
+- [desk2app](https://desk2app.com/docs/mcp) `https://desk2app.digeo.nl/mcp`
+  [![desk2app MCP connector](https://glama.ai/mcp/connectors/nl.digeo.desk2app/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/nl.digeo.desk2app/mcp)
+  🔐 - Put AI-built web apps on iPhone: push notifications with deep links, Face ID approvals and QR pairing.
 - [DevKit quick-tools](https://devkit.bigfloppy.net) `https://devkit.bigfloppy.net/mcp`
   [![DevKit quick-tools MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.devkit/devkit/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.devkit/devkit)
   🔓 - Free base64, hash, slug, UUID, timestamp and URL-encoding tools with a JSON API; no signup, 60 req/min per IP.
