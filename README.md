@@ -1333,7 +1333,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Convert documents, images and data files between formats, and merge, split, compress or protect PDFs.
 - [CronDoctor](https://crondoctor.site/mcp-server/) `https://crondoctor.site/mcp`
   [![CronDoctor MCP connector](https://glama.ai/mcp/connectors/site.crondoctor/cron-check/badges/score.svg)](https://glama.ai/mcp/connectors/site.crondoctor/cron-check)
-  🔓 - Check a cron schedule: valid or not, what each field means, the interval and next runs in a time zone.
+  🔓 - Check a cron schedule (what each field means, next runs in a time zone), or explain why a cron job failed from its output.
 - [Cuelark Tools](https://tools.cuelark.com/mcp) `https://tools.cuelark.com/mcp`
   [![Cuelark Tools MCP connector](https://glama.ai/mcp/connectors/com.cuelark/tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.cuelark/tools)
   🔓 - Exact text and data tools: JSON, tokens, cron, dates, US tax, routing checks, and citations.
