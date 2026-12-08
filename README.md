@@ -1512,6 +1512,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Model Tested](https://modeltested.com/mcp/) `https://modeltested.com/mcp`
   [![Model Tested MCP connector](https://glama.ai/mcp/connectors/com.modeltested/llm-benchmarks/badges/score.svg)](https://glama.ai/mcp/connectors/com.modeltested/llm-benchmarks)
   🔓 - Independent test scores for open-weight LLMs: find the best model for your GPU or Mac, compare models.
+- [Mostra](https://mostradev.com) `https://api.mostradev.com/mcp`
+  [![Mostra MCP connector](https://glama.ai/mcp/connectors/com.mostradev/mostra/badges/score.svg)](https://glama.ai/mcp/connectors/com.mostradev/mostra)
+  🔐 - Build, verify and share interactive pages with people, then wait for their answers and get them back as data.
 - [mumo](https://mumo.chat) `https://mumo.chat/api/mcp`
   [![mumo MCP connector](https://glama.ai/mcp/connectors/chat.mumo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/chat.mumo/mcp)
   🔓 - Ask Claude, GPT, Grok and more, then see where their answers agree and where they challenge each other.
