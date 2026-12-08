@@ -5516,7 +5516,14 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search scholarships, convert African GPAs, check visas, match students, and estimate study costs.
 - [Surface](https://nova-otter-delta-cloud.grok.me) `https://nova-otter-delta-cloud.grok.me/mcp`
   [![Surface MCP connector](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface/badges/score.svg)](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface)
-  🔓 - preflight_url tool that unwraps short links and tells agents whether to fetch or skip a URL.
+   🔓 - preflight_url tool that unwraps short links and tells agents whether to fetch or skip a URL.
+  - [SwiftForged B2B Signal Radar](https://apify.com/swiftforged/b2b-signal-startup-lead-radar-mcp) `https://swiftforged--b2b-signal-startup-lead-radar-mcp.apify.actor/mcp`
+  🔑 - Scan 5 live B2B sources (Hacker News, Product Hunt, Reddit, Google News funding, and GitHub Trending) with 0–100 lead scoring, domain extraction, and `newOnly` incremental deduplication.
+- [SwiftForged B2B Web Intel](https://apify.com/swiftforged/b2b-web-intel-mcp) `https://swiftforged--b2b-web-intel-mcp.apify.actor/mcp`
+  🔑 - 10-tool zero-API-key web intelligence server: clean LLM Markdown fetching, B2B contact/tech stack enrichment, ad pixel detection, DNS/SSL/DMARC checks, and sitemap extraction.
+- [SwiftForged Reddit Buying-Intent](https://apify.com/swiftforged/reddit-buying-intent-mcp) `https://swiftforged--reddit-buying-intent-mcp.apify.actor/mcp`
+  🔑 - Extract public Reddit posts, search results, and nested comment threads with 0–100 buying-intent lead scoring, clean LLM Markdown, and `newOnly` daily monitoring.
+ 
 - [TANDIU](https://www.tandiu.cn) `https://www.tandiu.cn/mcp`
   [![TANDIU MCP connector](https://glama.ai/mcp/connectors/cn.tandiu/data/badges/score.svg)](https://glama.ai/mcp/connectors/cn.tandiu/data)
   🔓 - Daily AI infrastructure data for agents: LLM API prices, GPU rental, self-hosting costs, cloud agents and AI funding.
