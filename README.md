@@ -4457,7 +4457,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Google Flow Music (Lyria 3.5) songs, covers, remixes and stems on your own account. Not affiliated with Google.
 - [FlowAPI](https://useflowapi.com/mcp) `https://useflowapi.com/mcp`
   [![FlowAPI MCP connector](https://glama.ai/mcp/connectors/io.github.opusnewbee-pixel/flowapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.opusnewbee-pixel/flowapi)
-  🔑 - Generate images and video with Nano Banana Pro, Seedance 2.5, Veo 3.1 Fast and 10 more models; pay per output.
+  🔓 - Generate images and video with Nano Banana Pro, Seedance 2.5, Veo 3.1 Fast and 10 more models (anonymous discovery; API key for generation).
 - [FXI Studio](https://www.fxi.studio/mcp/info) `https://mcp.fxi.studio/mcp`
   [![FXI Studio MCP connector](https://glama.ai/mcp/connectors/io.github.fueledximagination/fxi-studio/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fueledximagination/fxi-studio)
   🔐 - Generate cinematic images and video clips and frame-chain shots into continuous motion, billed to your FXI credits.
