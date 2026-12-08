@@ -2520,6 +2520,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Foresee](https://go-foresee.com) `https://agents.go-foresee.com/mcp`
   [![Foresee MCP connector](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee)
   🔓 - Compare live home and auto insurance quotes from carriers' own sites.
+- [ForexNewsRadar](https://forexnewsradar.com) `https://forexnewsradar.com/mcp`
+  [![ForexNewsRadar MCP connector](https://glama.ai/mcp/connectors/com.forexnewsradar/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.forexnewsradar/mcp)
+  🔓 - Post-news FX & Gold (XAUUSD) BUY/SELL macro drift predictions and whipsaw VETO across 18 pairs; free keyless EUR/USD.
 - [Fruit Stand](https://fruitstand.dev) `https://api.fruitstand.dev/mcp`
   [![Fruit Stand MCP connector](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns)
   🔓 - Historical return data for funds and tickers.
