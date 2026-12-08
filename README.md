@@ -4698,7 +4698,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Approval layer for AI agent payments: per-agent budgets and rules allow, ask a human, or block; test-money sandbox.
 - [POA Network](https://poa.net/agents/) `https://poa.net/mcp`
   [![POA Network MCP connector](https://glama.ai/mcp/connectors/net.poa/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.poa/mcp)
-  🔓 - Query native-USDC Chain 77 stats, txs, balances, x402 sandbox, and Security Challenge #01 over Streamable HTTP.
+  🔓 - Free x402 USDC payment sandbox for AI agents (no ETH gas), live chain queries, and a live bug bounty.
 - [send21](https://send21.io) `https://send21.io/mcp`
   [![send21 MCP connector](https://glama.ai/mcp/connectors/io.github.send21io/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.send21io/mcp)
   🔓 - Prepares non-custodial payment drafts and pay links; payer signs in their own wallet.
