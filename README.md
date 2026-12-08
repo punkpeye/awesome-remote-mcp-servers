@@ -2909,6 +2909,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stoxly](https://www.stoxlyonline.com/mcp) `https://www.stoxlyonline.com/api/mcp`
   [![Stoxly MCP connector](https://glama.ai/mcp/connectors/io.github.wizard-exe/stoxly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wizard-exe/stoxly)
   🔓 - Free stock and ETF fundamental analysis: 10-criteria score, verdict, and key metrics for any ticker.
+- [Strata](https://strataagent.pythonanywhere.com) `https://strataagent.pythonanywhere.com/mcp`
+  [![Strata MCP connector](https://glama.ai/mcp/connectors/io.github.qhuanwrites/strata-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qhuanwrites/strata-mcp)
+  🔓 - Solana token risk in one call: mint and freeze authority, top-10 holder concentration, liquidity, supply and a 0-100 risk score. Also market data, wallet balances, trending tokens and ticker-to-mint resolution. Free tier, then $0.01 per call via x402 on Base.
 - [SwapWallet](https://swapwallet.app/docs/mcp) `https://swapwallet.app/mcp`
   [![SwapWallet MCP connector](https://glama.ai/mcp/connectors/app.swapwallet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.swapwallet/mcp)
   🔐 - Read balances, P&L and history; request swaps, transfers and withdrawals that the user approves in Telegram.
