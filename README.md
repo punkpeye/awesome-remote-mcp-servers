@@ -4139,6 +4139,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SaaSCity](https://saascity.io/mcp) `https://saascity.io/api/mcp`
   [![SaaSCity MCP connector](https://glama.ai/mcp/connectors/io.saascity/saascity/badges/score.svg)](https://glama.ai/mcp/connectors/io.saascity/saascity)
   🔓 - Audit a homepage before launch, pick launch directories by DR, link type and price, and list on SaaSCity.
+- [sandbox.co](https://sandbox.co/mcp) `https://mcp.sandbox.co/public`
+  [![sandbox.co MCP connector](https://glama.ai/mcp/connectors/co.sandbox/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.sandbox/mcp)
+  🔓 - Compare verified GTM tools with sourced pricing and search published operator growth plays.
 - [Say It Again](https://sayitagain.ai/docs/api) `https://app.sayitagain.ai/mcp`
   [![Say It Again MCP connector](https://glama.ai/mcp/connectors/ai.sayitagain/sayitagain/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sayitagain/sayitagain)
   🔐 - Read a store's product page, write 3 scripts and make an AI UGC video with a generated presenter.
