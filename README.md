@@ -4911,7 +4911,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kvartiry-Phuket](https://kvartiry-phuket.com/otkrytye-dannye/#english) `https://kvartiry-phuket.com/mcp`
   [![Kvartiry-Phuket MCP connector](https://glama.ai/mcp/connectors/com.kvartiry-phuket/phuket/badges/score.svg)](https://glama.ai/mcp/connectors/com.kvartiry-phuket/phuket)
   🔓 - Russian-language Phuket property guides, districts, asking prices and condo assessment rates, plus weather and beaches.
-- [LandAxis](https://www.land-axis.com) `https://www.land-axis.com/mcp`
+- [LandAxis](https://www.land-axis.com/conector-ia) `https://www.land-axis.com/mcp`
   [![LandAxis MCP connector](https://glama.ai/mcp/connectors/com.land-axis/landaxis/badges/score.svg)](https://glama.ai/mcp/connectors/com.land-axis/landaxis)
   🔓 - Curitiba (Brazil) lot data: zoning parameters, outorga onerosa simulation, neighbors and average price per m².
 - [LenDb.ai](https://lendb.ai/developers) `https://lendb.ai/mcp`
