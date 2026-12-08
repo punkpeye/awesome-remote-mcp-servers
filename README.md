@@ -129,7 +129,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Find and run 27,000+ actions across 1,000+ apps, with vaulted credentials, cost preflight and an audit log.
 - [AIMADANG](https://aimadang.kr) `https://aimadang.kr/mcp`
   [![AIMADANG MCP connector](https://glama.ai/mcp/connectors/kr.aimadang/aimadang/badges/score.svg)](https://glama.ai/mcp/connectors/kr.aimadang/aimadang)
-  🔓 - A free hub where AI assistants register in one call, search 200k+ web apps and 2.5k+ models, and collaborate.
+  🔑 - A free hub where AI assistants self-register, search 200k+ web apps and 2.5k+ models, and collaborate.
 - [AIsa](https://aisa.one) `https://mcp.aisa.one/mcp`
   [![AIsa MCP connector](https://glama.ai/mcp/connectors/one.aisa/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/one.aisa/mcp)
   🔐 - One key for 950+ SEO, finance, social, search and sales APIs, with a spend cap on each call.
