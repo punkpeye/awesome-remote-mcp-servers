@@ -2305,7 +2305,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Car-buying math and state rules: out-the-door prices, dealer quote checks, leases, trade-ins and local tax in 50 states.
 - [BeliefState](https://beliefstate.ai) `https://beliefstate.ai/mcp`
   [![BeliefState MCP connector](https://glama.ai/mcp/connectors/ai.beliefstate/investor-research/badges/score.svg)](https://glama.ai/mcp/connectors/ai.beliefstate/investor-research)
-  🔐 - Cited investor theses, investment risks, catalysts, research changes and publication-based outcomes.
+  🔐 - Research stocks by name or ticker with free company snapshots, SEC filings and cited investor views.
 - [Benefits City](https://aiagentscity.com/benefits) `https://aiagentscity.com/benefits/mcp`
   [![Benefits City MCP connector](https://glama.ai/mcp/connectors/io.github.entradox/benefits-city/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.entradox/benefits-city)
   🔓 - US bank, savings and credit-card signup bonuses, each source-checked, with expiry dates.
