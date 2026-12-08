@@ -6793,6 +6793,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Strike a Block](https://strikeablock.com) `https://strikeablock.com/mcp`
   [![Strike a Block MCP connector](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block/badges/score.svg)](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block)
   🔓 - Preview a one-line inscription as a keepsake block, browse the public vault and verify a block's proof of work.
+- [StyleTwin](https://styletwin.app/ai-chats) `https://api.styletwin.app/mcp`
+  [![StyleTwin MCP connector](https://glama.ai/mcp/connectors/app.styletwin/styletwin/badges/score.svg)](https://glama.ai/mcp/connectors/app.styletwin/styletwin)
+  🔓 - Build weather-aware outfits, plan weeks and trips, and manage your real digital wardrobe in Claude and ChatGPT.
 - [Toolalize](https://toolalize.com) `https://toolalize.com/mcp`
   [![Toolalize MCP connector](https://glama.ai/mcp/connectors/io.github.Vertisky/toolalize-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Vertisky/toolalize-mcp)
   🔓 - Convert units (NIST SP 811 / SI factors) and currencies with live rates, and list every supported unit, in 13 languages.
