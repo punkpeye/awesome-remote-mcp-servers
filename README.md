@@ -1148,6 +1148,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SignalRaven](https://signalraven.ai) `https://api.signalraven.ai/mcp`
   [![SignalRaven MCP connector](https://glama.ai/mcp/connectors/io.github.signalraven/signalraven/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.signalraven/signalraven)
   🔐 - LinkedIn buying-intent signals, prospect and account research, and openers from your workspace.
+- [supacrm](https://supacrm.ai) `https://mcp.supacrm.ai/mcp`
+  [![supacrm MCP connector](https://glama.ai/mcp/connectors/io.github.alexandre-sarfati/supacrm/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.alexandre-sarfati/supacrm)
+  🔐 - Open-source CRM your assistant reads and writes: one row per person, every channel, reminders; never sends.
 - [TalaLevel](https://talalevel.com) `https://app.talalevel.com/mcp`
   [![TalaLevel MCP connector](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level/badges/score.svg)](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level)
   🔐 - Search leads, read their calls, texts and emails, add notes and tasks, and draft or send follow-ups you confirm.
