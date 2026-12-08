@@ -2999,6 +2999,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vantage](https://vantagemcp.dev) `https://vantagemcp.dev/mcp`
   [![Vantage MCP connector](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage)
   🔐 - Ask questions about cloud cost and usage data.
+- [VatVigil](https://vatvigil.eu/mcp-server) `https://vatvigil.eu/mcp`
+  [![VatVigil MCP connector](https://glama.ai/mcp/connectors/eu.vatvigil/vatvigil/badges/score.svg)](https://glama.ai/mcp/connectors/eu.vatvigil/vatvigil)
+  🔓 - EU, UK and Swiss VAT number checks on VIES, HMRC and UID, VIES status and VAT rates; monitoring tools need OAuth.
 - [Veqen](https://veqen-app.com/docs/mcp) `https://veqen-app.com/mcp`
   [![Veqen MCP connector](https://glama.ai/mcp/connectors/io.github.Keyveve/veqen/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Keyveve/veqen)
   🔐 - Track AI cost by customer and feature, compare model prices, inspect reconciliation and create budgets.
