@@ -5827,6 +5827,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![ZKStamp Proof-100 MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100)
   🔓 - Shielded proof-of-existence timestamps on BitcoinZ via zk-SNARKs; stamping needs a free sign-up key.
   
+- **[OLEG x402 Audit Tools](https://github.com/foredstudio/oleg-x402-tools)** (`https://x402.fored.id/mcp`) - Remote Streamable HTTP MCP server exposing 81 tools (41 paid x402 Base USDC APIs + 40 free preview tools) for DNS/TLS, HTTP security headers, X.509 certificates, OpenAPI linting, RDAP, email anti-spoofing, and npm/PyPI/GitHub supply-chain audits.
+
 ### 📣 <a name="social-media"></a>Social Media
 
 - [0bull](https://0bull.net) `https://0bull.net/mcp`
