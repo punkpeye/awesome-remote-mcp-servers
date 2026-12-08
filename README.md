@@ -4812,6 +4812,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TrackingTime](https://trackingtime.co) `https://mcp.trackingtime.co/mcp`
   [![TrackingTime MCP connector](https://glama.ai/mcp/connectors/io.github.TrackingTime/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TrackingTime/mcp-server)
   🔐 - Start and stop timers, log time and report on hours, projects, tasks and customers.
+- [Treina Nóis Tickets](https://tickets.treinanois.com.br/en/ai-teams/) `https://tickets.treinanois.com.br/mcp/`
+  [![Treina Nóis Tickets MCP connector](https://glama.ai/mcp/connectors/br.com.treinanois/tickets/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.treinanois/tickets)
+  🔐 - Search, create, comment on and hand off tickets on team boards, with the signed-in user's own permissions.
 - [Weft](https://letsweft.com/?utm_source=awesome-remote-mcp&utm_medium=repo&utm_campaign=evergreen) `https://letsweft.com/api/mcp`
   [![Weft MCP connector](https://glama.ai/mcp/connectors/com.letsweft/weft/badges/score.svg)](https://glama.ai/mcp/connectors/com.letsweft/weft)
   🔐 - Scrumban board your AI drives: agents claim tasks with leases, report progress, and close them on artifacts.
