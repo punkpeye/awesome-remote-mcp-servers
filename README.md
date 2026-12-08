@@ -242,7 +242,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Search and price 480+ AI models, ask any of them, and generate images, video and speech on one prepaid balance.
 - [OpenAny](https://openany.si) `https://mcp.openany.si`
   [![OpenAny MCP connector](https://glama.ai/mcp/connectors/si.openany/openany/badges/score.svg)](https://glama.ai/mcp/connectors/si.openany/openany)
-  🔓 - The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models, 4,200+ APIs; pay per use. No key needed to connect.
+  🔓 - The B2A Gateway: give your agent AI models, data APIs and tools to get real work done; pay per use. No key needed to connect.
 - [openradar](https://openradar.fun) `https://openradar.fun/mcp`
   [![openradar MCP connector](https://glama.ai/mcp/connectors/io.github.MikhailSagalaev/openradar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MikhailSagalaev/openradar)
   🔓 - Open feed of job vacancies and freelance orders: search leads, market pay stats and sourcing dorks; no auth.
