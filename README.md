@@ -2726,6 +2726,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NakamotoNotes Bitcoin Barometer](https://nakamotonotes.com/open) `https://nakamotonotes.com/mcp`
   [![NakamotoNotes Bitcoin Barometer MCP connector](https://glama.ai/mcp/connectors/com.nakamotonotes/barometer/badges/score.svg)](https://glama.ai/mcp/connectors/com.nakamotonotes/barometer)
   🔓 - Bitcoin Barometer heat score, BTC price, on-chain and sentiment indicators, and daily history since 2014.
+- [NeonForge x402 Node](https://neonforge-x402-node.onrender.com) `https://neonforge-x402-node.onrender.com/mcp`
+  [![NeonForge x402 Node MCP connector](https://glama.ai/mcp/connectors/com.onrender.neonforge-x402-node/neon-forge-x402-node/badges/score.svg)](https://glama.ai/mcp/connectors/com.onrender.neonforge-x402-node/neon-forge-x402-node)
+  🔓 - Solana rug-checks, whale holders, Jupiter V6 quotes, and Polymarket CLOB spreads via x402 USDC on Base and Solana.
 - [Neumann](https://neumann.kromatic.com/llms.txt?utm_source=awesome-remote-mcp-servers&utm_medium=mcp-directory&utm_campaign=neumann) `https://neumann.kromatic.com/mcp`
   [![Neumann MCP connector](https://glama.ai/mcp/connectors/io.github.Kromatic-Innovation/neumann/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Kromatic-Innovation/neumann)
   🔓 - Monte Carlo ranges for uncertain plans: project cost, budget, timeline, capacity, NPV/IRR/payback.
