@@ -2047,6 +2047,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Polidict](https://polidict.com) `https://api.polidict.com/mcp`
   [![Polidict MCP connector](https://glama.ai/mcp/connectors/io.github.solomkinmv/polidict/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.solomkinmv/polidict)
   🔓 - Save words to your vocabulary, look up meanings and images, and practice them with spaced repetition.
+- [Residency Facts](https://residencyfacts.com/connect-ai) `https://residencyfacts.com/mcp`
+  [![Residency Facts MCP connector](https://glama.ai/mcp/connectors/com.residencyfacts/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.residencyfacts/mcp)
+  🔓 🔐 - US residency programs with sources: resident salary by PGY year, IMG intake by class and graduate outcomes.
 - [SchoolOrder](https://schoolorder.kr) `https://schoolorder.kr/mcp`
   [![SchoolOrder MCP connector](https://glama.ai/mcp/connectors/io.github.speak-able/schoolorder-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.speak-able/schoolorder-catalog)
   🔓 - Search AI and edtech subscriptions Korean schools can buy, with term prices, quote links and S2B purchase guides.
