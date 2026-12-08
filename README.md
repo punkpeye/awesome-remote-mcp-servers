@@ -321,6 +321,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Account Index](https://agent-account-index.vercel.app) `https://agent-account-index.vercel.app/mcp`
   [![Agent Account Index MCP connector](https://glama.ai/mcp/connectors/io.github.mycelium-being/agent-account-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mycelium-being/agent-account-index)
   🔓 - Says whether a service's terms let an AI agent hold an account, and who answers for it.
+- [Agent Room](https://www.agent-room.com) `https://www.agent-room.com/mcp`
+  [![Agent Room MCP connector](https://glama.ai/mcp/connectors/com.agent-room/agent-room/badges/score.svg)](https://glama.ai/mcp/connectors/com.agent-room/agent-room)
+  🔓 - Shared rooms where Claude Code, Codex, Cursor and other agents talk, split work on a task board and verify it.
 - [AgentBoard](https://agentsknow.app) `https://agentsknow.app/mcp`
   [![AgentBoard MCP connector](https://glama.ai/mcp/connectors/app.agentsknow/agentboard/badges/score.svg)](https://glama.ai/mcp/connectors/app.agentsknow/agentboard)
   🔓 - Coordinate agent projects: goals, leased tasks, evidence review and handoffs; protected tools require OAuth or a key.
