@@ -5024,7 +5024,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Access approved clients, schedules, bookings, training and nutrition data for fitness coaching.
 - [Flowmingo](https://flowmingo.ai) `https://mcp.flowmingo.ai/mcp`
   [![Flowmingo MCP connector](https://glama.ai/mcp/connectors/ai.flowmingo/flowmingo/badges/score.svg)](https://glama.ai/mcp/connectors/ai.flowmingo/flowmingo)
-  🔐 - Free AI Interviewer for recruiters: read jobs, candidates and scored interviews; invite or move candidates.
+  🔐 - Free AI hiring platform. From adaptive AI interviews to technical tests and real-world role-plays, see what candidates can actually do. Read jobs, candidates and scored interviews; invite or move candidates.
 - [formset](https://www.getformset.com) `https://mcp.getformset.com/mcp`
   [![formset MCP connector](https://glama.ai/mcp/connectors/com.getformset/formset/badges/score.svg)](https://glama.ai/mcp/connectors/com.getformset/formset)
   🔐 - Describe a form in chat and get a hosted, shareable form back; ask about the answers in the same conversation.
