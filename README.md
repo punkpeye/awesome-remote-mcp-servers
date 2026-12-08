@@ -3555,6 +3555,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Scento Perfume API (MCP server)](https://www.scento.com/developers/perfume-mcp-server) `https://www.scento.com/mcp`
   [![Scento Perfume API MCP connector](https://glama.ai/mcp/connectors/com.scento/perfume-compendium/badges/score.svg)](https://glama.ai/mcp/connectors/com.scento/perfume-compendium)
   🔓 - Perfume portraits, raw materials, scent pairings and occasion edits, with a scento.com page on every answer.
+- [ScrapLibra](https://scraplibra.com/mcp-docs/) `https://telelibra-cloud-222446907059.europe-west1.run.app/mcp`
+  [![ScrapLibra MCP connector](https://glama.ai/mcp/connectors/io.github.16bitSega/scraplibra-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.16bitSega/scraplibra-mcp)
+  🔐 - Remote Streamable HTTP MCP gateway connecting Claude Desktop, Cursor, and Gemini CLI to a 20-folder Obsidian Markdown vault with compact TOON serialization (-36.7% to -45% tokens).
 - [Sensefold](https://sensefold.app/for-agents) `https://api.sensefold.app/mcp`
   [![Sensefold MCP connector](https://glama.ai/mcp/connectors/app.sensefold/sensefold/badges/score.svg)](https://glama.ai/mcp/connectors/app.sensefold/sensefold)
   🔐 - Search, read and write your saved articles, threads, PDFs, notes and AI chats as Markdown.
