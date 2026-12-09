@@ -3078,6 +3078,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![YABA MCP connector](https://glama.ai/mcp/connectors/day.yaba/yaba/badges/score.svg)](https://glama.ai/mcp/connectors/day.yaba/yaba)
   🔐 - Family budget for couples: read spending, budget pace, bills and balances; add or fix entries if allowed.
 
+- [YieldPulse x402](https://yieldpulse.psyverse.fun) `https://yieldpulse.psyverse.fun/mcp`
+  [![YieldPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/yieldpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/yieldpulse-x402)
+  🔓 - Real-time 6-chain DeFi & stablecoin Net-APY oracle (14,900+ pools, gas/bridge breakeven & emission trap filter); x402 USDC.
+
 - [Zolva](https://zolvaagent.app/docs/mcp) `https://zolvaagent.app/mcp`
   [![Zolva MCP connector](https://glama.ai/mcp/connectors/app.zolvaagent/zolva/badges/score.svg)](https://glama.ai/mcp/connectors/app.zolvaagent/zolva)
   🔓 - Trading agents on Robinhood Chain: each hourly buy, sell or hold with its reason, plus stock token and crypto prices.
