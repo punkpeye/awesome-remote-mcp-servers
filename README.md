@@ -5264,6 +5264,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CrawlerData](https://crawlerdata.com) `https://api.crawlerdata.com/mcp`
   [![CrawlerData MCP connector](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp/badges/score.svg)](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp)
   🔐 - Google Search results with AI Overviews and their cited sources, plus News, Images, Local and Shopping data.
+- [Creator & B2B Intelligence (Apify)](https://ajengayu89.github.io/creator-b2b-mcp-scrapers/) `https://ajengayu89--substack-intelligence-scraper.apify.actor/mcp`
+  [![Creator & B2B Intelligence MCP connector](https://glama.ai/mcp/connectors/actor.apify.ajengayu89--substack-intelligence-scraper/creator-and-b2b-intelligence-mcp-apify/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.ajengayu89--substack-intelligence-scraper/creator-and-b2b-intelligence-mcp-apify)
+  🔑 - HTTP-first Substack scraper & MCP server for clean RAG Markdown, sponsor domains, and /about emails.
 - [CuratorSearch](https://curatorsearch.com/developers) `https://curatorsearch.com/mcp`
   [![CuratorSearch MCP connector](https://glama.ai/mcp/connectors/com.curatorsearch/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.curatorsearch/jobs)
   🔓 - Search live museum and curatorial jobs, one institution's openings, and the sector's pay-transparency rate.
