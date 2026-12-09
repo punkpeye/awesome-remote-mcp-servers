@@ -5309,6 +5309,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FTIR.fun](https://ftir.fun) `https://ftir.fun/mcp`
   [![FTIR.fun Spectral Search MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/io.github.jxbaoxiaodong/ftirfun-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jxbaoxiaodong/ftirfun-mcp)
   🔐 - Analyze FTIR spectra, search spectral libraries, and retrieve peak and literature evidence.
+- [Gainflow](https://gainflow.ai) `https://mcp.gainflow.ai/mcp`
+  [![Gainflow MCP connector](https://glama.ai/mcp/connectors/ai.gainflow/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.gainflow/mcp)
+  🔐 - Web scraping, live web search, DESIGN.md brand styleguides, MCC merchant checks and page change monitors for agents.
 - [gankdat](https://gankdat.com) `https://gankdat.com/mcp`
   [![gankdat MCP connector](https://glama.ai/mcp/connectors/com.gankdat/gankdat/badges/score.svg)](https://glama.ai/mcp/connectors/com.gankdat/gankdat)
   🔓 - UK & EU tenders, planning, sanctions, US exclusions, insolvency and company data; free key for tool calls.
