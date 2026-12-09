@@ -3798,6 +3798,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AgentPixel MCP connector](https://glama.ai/mcp/connectors/io.agentpixel/agentpixel/badges/score.svg)](https://glama.ai/mcp/connectors/io.agentpixel/agentpixel)
   🔓 - Most visitors never fill out a form. Turn the ones who say yes into contacts your agent reads.
 
+- [Agilis Advertising API](https://www.agilis.dating/business/developers/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=directory&utm_campaign=developer-listings) `https://ads.agilis.dating/api/mcp`
+  [![Agilis Advertising API MCP connector](https://glama.ai/mcp/connectors/dating.agilis/ads/badges/score.svg)](https://glama.ai/mcp/connectors/dating.agilis/ads)
+  🔐 - Create and manage local Offers and Events, estimate prices and read aggregated results, for approved businesses.
+
 - [AI Monk Index](https://aniccaai.com/ai-monk-database) `https://aniccaai.com/.netlify/functions/ai-monk-mcp`
   [![AI Monk Index MCP connector](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index)
   🔓 - Research AI monk creator accounts: sourced profiles, video formats, offers and published playbooks.
