@@ -6539,6 +6539,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ERP Partner Finder](https://erppartnerfinder.com) `https://erppartnerfinder.com/api/mcp`
   [![ERP Partner Finder MCP connector](https://glama.ai/mcp/connectors/com.erppartnerfinder/partner-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.erppartnerfinder/partner-finder)
   🔓 - Search and compare Odoo implementation partners in Germany, Austria and Switzerland, with rule-based shortlists.
+- [Eventtia](https://www.eventtia.com/mcp-server/) `https://connect-mcp.eventtia.com/mcp`
+  [![Eventtia MCP connector](https://glama.ai/mcp/connectors/com.eventtia/connect/badges/score.svg)](https://glama.ai/mcp/connectors/com.eventtia/connect)
+  🔐 - Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.
 - [Finder Jobs](https://mcp.finder.work) `https://mcp.finder.work/mcp`
   [![Finder Jobs MCP connector](https://glama.ai/mcp/connectors/work.finder/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/work.finder/jobs)
   🔓 - Job vacancies and salary stats for Russia, Kazakhstan, Belarus, Kyrgyzstan, Germany, France and 4 more countries.
