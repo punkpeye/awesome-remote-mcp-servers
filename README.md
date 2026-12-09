@@ -4401,6 +4401,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [AIyting](https://aiyting.com) `https://aiyting.com/api/mcp`
+  [![AIyting MCP connector](https://glama.ai/mcp/connectors/io.github.liangyu112212/aiyting-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.liangyu112212/aiyting-mcp)
+  🔑 - Generate images and videos with GPT Image, Gemini, Seedream, Kling, Seedance, Veo and MiniMax with live cost quotes.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
