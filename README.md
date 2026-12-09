@@ -868,7 +868,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cosend](https://cosend.app) `https://mcp.cosend.app/mcp`
   [![Cosend MCP connector](https://glama.ai/mcp/connectors/app.cosend/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.cosend/mcp)
   🔓 - Read and answer a WhatsApp Business inbox, run campaigns and deploy automations. OAuth sign-in for every tool call.
-- [Dial](https://getdial.ai) `https://getdial.ai/mcp`
+- [Dial](https://getdial.ai/?utm_source=awesome_remote_mcp_punkpeye&utm_medium=referral&utm_campaign=geo_listings&utm_content=awesome_list) `https://getdial.ai/mcp`
   [![Dial MCP connector](https://glama.ai/mcp/connectors/ai.getdial/dial/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getdial/dial)
   🔐 - Real phone numbers for AI agents: SMS, iMessage, WhatsApp, AI voice calls, and inbound events.
 - [DialogBrain](https://dialogbrain.com) `https://api.dialogbrain.com/mcp/`
