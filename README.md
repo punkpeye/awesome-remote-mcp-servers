@@ -2894,6 +2894,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stablecoin Scanner](https://stablescan.achivx.com) `https://stablescan.achivx.com/mcp`
   [![Stablecoin Scanner MCP connector](https://glama.ai/mcp/connectors/com.achivx/stablescan/badges/score.svg)](https://glama.ai/mcp/connectors/com.achivx/stablescan)
   🔓 - Stablecoin compliance on 7 chains: issuer freezes, OFAC, exposure and risk, allowances, transfers, wallet graph.
+- [Stackcut](https://stackcut.io/agents) `https://stackcut.io/mcp`
+  [![Stackcut MCP connector](https://glama.ai/mcp/connectors/io.stackcut/stackcut/badges/score.svg)](https://glama.ai/mcp/connectors/io.stackcut/stackcut)
+  🔓 - Verified SaaS cancellation guides, renewal negotiation playbooks, and cheaper software alternatives.
 - [StackEasy](https://www.stackeasy.ai/mcp) `https://data.stackeasy.ai/mcp`
   [![StackEasy MCP connector](https://glama.ai/mcp/connectors/ai.stackeasy/credit-cards/badges/score.svg)](https://glama.ai/mcp/connectors/ai.stackeasy/credit-cards)
   🔐 - Read-only view of your credit cards: balances, utilization, best card for a purchase and missed rewards.
