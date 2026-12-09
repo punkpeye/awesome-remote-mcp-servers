@@ -1588,6 +1588,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Razi Tools](https://www.razi.pro/developer) `https://www.razi.pro/api/mcp`
   [![Razi Tools MCP connector](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools)
   🔓 - File and text tools: merge, split and compress PDFs, OCR, image compression, QR codes and JWTs.
+- [Rectifier](https://rectifier.imbik.ai/) `https://mcp.rectifier.imbik.ai/mcp`
+  [![Rectifier MCP connector](https://glama.ai/mcp/connectors/ai.imbik/rectifier/badges/score.svg)](https://glama.ai/mcp/connectors/ai.imbik/rectifier)
+  🔐 - Finds 2-5x more bugs than other AI reviewers. Your coding agent gets findings while it edits and fixes them.
 - [RelayDesk](https://getrelaydesk.space) `https://relay-desk-mjq6.vercel.app/mcp`
   [![RelayDesk MCP connector](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk)
   🔐 - Operate explicitly paired computers, servers and VMs: files, commands, logs and troubleshooting.
