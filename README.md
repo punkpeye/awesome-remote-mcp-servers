@@ -2137,6 +2137,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Powietrze PL (powietrze-mcp)](https://powietrze.compabase.com) `https://powietrze.compabase.com/mcp`
   [![Powietrze PL (powietrze-mcp) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/powietrze-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/powietrze-mcp)
   🔓 - Air quality in Poland: live GIOŚ measurements (PM2.5, PM10, NO2, O3), smog warnings, 3-day forecast and pollen.
+- [PriceOfElectricity.com](https://www.priceofelectricity.com/mcp-ai-connector) `https://www.priceofelectricity.com/mcp`
+  [![PriceOfElectricity.com MCP connector](https://glama.ai/mcp/connectors/com.priceofelectricity/electricity-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.priceofelectricity/electricity-prices)
+  🔓 - US electricity rates by state from EIA data: rankings, price history, bill and appliance costs, peak hours.
 - [ROVE Snow Forecast](https://rove-ski.com/en/ai) `https://rove-ski.com/mcp`
   [![ROVE Snow Forecast MCP connector](https://glama.ai/mcp/connectors/com.rove-ski/snow-forecast/badges/score.svg)](https://glama.ai/mcp/connectors/com.rove-ski/snow-forecast)
   🔐 - Free 15-day snow forecasts and conditions for 667 ski resorts in North America and Japan.
