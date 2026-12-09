@@ -3038,6 +3038,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [XFINLAB Intelligence](https://www.xfinlab.com/intelligence-api.html) `https://api.xfinlab.com/api/mcp`
   [![XFINLAB Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab)
    🔓 - Market events, FinBERT sentiment, technical analysis, and AI news intelligence feeds; tools need a free API key.
+- [XRechnung Validator](https://checkxrechnung.com/en/docs) `https://checkxrechnung.com/mcp`
+  [![XRechnung Validator MCP connector](https://glama.ai/mcp/connectors/io.github.wenboteng/xrechnung-validator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wenboteng/xrechnung-validator)
+  🔓 - Validate German XRechnung (UBL/CII) and ZUGFeRD e-invoices against the official KoSIT rules.
 - [xupersplit](https://split.xuper.fun) `https://split.xuper.fun/api/mcp`
   [![xupersplit MCP connector](https://glama.ai/mcp/connectors/io.github.kanylbullen/xupersplit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kanylbullen/xupersplit)
   🔓 - Split group expenses with no account: create a split, record who paid, see who owes whom and settle up.
@@ -4711,6 +4714,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [send21](https://send21.io) `https://send21.io/mcp`
   [![send21 MCP connector](https://glama.ai/mcp/connectors/io.github.send21io/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.send21io/mcp)
   🔓 - Prepares non-custodial payment drafts and pay links; payer signs in their own wallet.
+- [SEPA Validator](https://checksepa.com/docs) `https://checksepa.com/mcp`
+  [![SEPA Validator MCP connector](https://glama.ai/mcp/connectors/io.github.wenboteng/sepa-validator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wenboteng/sepa-validator)
+  🔓 - Validate SEPA pain.001/pain.008 payment files and camt.053/054 statements, and convert camt to JSON or CSV.
 - [spendctl](https://spendctl.dev) `https://mcp.spendctl.dev/mcp`
   [![spendctl MCP connector](https://glama.ai/mcp/connectors/dev.spendctl/spendctl/badges/score.svg)](https://glama.ai/mcp/connectors/dev.spendctl/spendctl)
   🔓 - Login-free sandbox of the spendctl sidecar: budgets, allowlists, human approvals and receipts for mock x402/MPP APIs.
