@@ -3752,7 +3752,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [Adworkin](https://adworkin.com/mcp) `https://app.adworkin.com/api/mcp`
   [![Adworkin MCP connector](https://glama.ai/mcp/connectors/com.adworkin/adworkin/badges/score.svg)](https://glama.ai/mcp/connectors/com.adworkin/adworkin)
-  🔐 - Ask about ecommerce store sales, ad spend and blended ROAS across Shopify, Meta Ads, Google Ads, TikTok Ads and GA4.
+  🔐 - Ask about ecommerce sales, ad spend and blended ROAS across Shopify, Meta, Google, TikTok, Pinterest and ChatGPT Ads.
 
 - [AEO Backlink](https://docs.advancelabs.dev/aeo-toolkit/reference/mcp-registry-install/) `https://aeo.advancelabs.dev/api/mcp/backlink/mcp`
   [![AEO Backlink MCP connector](https://glama.ai/mcp/connectors/dev.advancelabs/aeo-backlink/badges/score.svg)](https://glama.ai/mcp/connectors/dev.advancelabs/aeo-backlink)
