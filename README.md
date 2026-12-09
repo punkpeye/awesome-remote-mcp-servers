@@ -4753,6 +4753,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Work with your Atwork sheets, tasks and pages from Claude, ChatGPT or any MCP client, with one OAuth scope per tool.
 - [ClickUp](https://clickup.com) `https://mcp.clickup.com/mcp`
   🔐 - Manage ClickUp tasks, docs, and spaces.
+- [Crewdeck](https://crewdeck.space/developers/mcp) `https://mcp.crewdeck.space/mcp`
+  [![Crewdeck MCP connector](https://glama.ai/mcp/connectors/space.crewdeck/crewdeck/badges/score.svg)](https://glama.ai/mcp/connectors/space.crewdeck/crewdeck)
+  🔐 - Issues, sprints, docs, helpdesk tickets and time tracking: find, create and update your team's work from chat.
 - [Critical Path Partners](https://criticalpathpartners.ca/connect-claude.html) `https://mcp.criticalpathpartners.ca/mcp`
   [![Critical Path Partners MCP connector](https://glama.ai/mcp/connectors/io.github.danafitkowski/cpp-cpm-engine/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danafitkowski/cpp-cpm-engine)
   🔓 - Forensic delay analysis of Primavera P6 schedules: windows analysis, time impact, DCMA-14 checks and Monte Carlo risk.
