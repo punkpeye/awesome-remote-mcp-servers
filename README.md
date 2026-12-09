@@ -6335,6 +6335,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [localhum](https://localhum.app/assistants) `https://localhum.app/mcp`
   [![localhum MCP connector](https://glama.ai/mcp/connectors/app.localhum/localhum/badges/score.svg)](https://glama.ai/mcp/connectors/app.localhum/localhum)
   🔓 - What's on at San Diego's small venues tonight or this week: live music, trivia, comedy, open mics, happy hours.
+- [LuxAtolls Maldives Resorts](https://luxatolls.com/mcp/) `https://luxatolls.com/api/mcp`
+  [![LuxAtolls Maldives Resorts MCP connector](https://glama.ai/mcp/connectors/com.luxatolls/resorts/badges/score.svg)](https://glama.ai/mcp/connectors/com.luxatolls/resorts)
+  🔓 - Maldives resorts: starting prices, transfers, meal plans, house reefs, menus, atolls and flights to Malé.
 - [MAQAMI Travel](https://maqami.co) `https://mcp.maqami.co/`
   [![MAQAMI Travel MCP connector](https://glama.ai/mcp/connectors/co.maqami.mcp/maqami-travel/badges/score.svg)](https://glama.ai/mcp/connectors/co.maqami.mcp/maqami-travel)
   🔓 - Search hotels and flights with live rates and hotel details, then send a secure checkout link on book.maqami.co.
