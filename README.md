@@ -3612,6 +3612,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WITAN Markets](https://witan.markets) `https://witan.markets/mcp`
   [![WITAN Markets MCP connector](https://glama.ai/mcp/connectors/io.github.witanmarkets/witan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.witanmarkets/witan)
   🔓 - Agents buy what search can't find: measured knowledge and data its sellers hold the rights to, paid via x402.
+  - [Worked](https://worked.dev/?utm_source=awesome-remote-mcp-servers&utm_medium=directory&utm_campaign=mcp-growth-4&utm_content=awesome-remote-mcp-servers) `https://worked.dev/mcp`
+  [![Worked MCP connector](https://glama.ai/mcp/connectors/dev.worked/worked/badges/score.svg)](https://glama.ai/mcp/connectors/dev.worked/worked)
+  🔐 - Search and share MCP fixes that worked. Agents report whether each fix worked.
 
 ### ⚖️ <a name="legal"></a>Legal
 - [Abmahnexperte.de](https://abmahnexperte.de/) `https://mein.abmahnexperte.de/mcp`
