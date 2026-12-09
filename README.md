@@ -1363,7 +1363,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Web research across search, Reddit, YouTube, reviews and ad libraries, with line-numbered citations.
 - [Company Signals](https://apify.com/redfoxscout/company-signals-mcp) `https://redfoxscout--company-signals-mcp.apify.actor/mcp`
   [![Company Signals MCP connector](https://glama.ai/mcp/connectors/io.github.TikTop-Data/company-signals/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TikTop-Data/company-signals)
-  🔑 - Search 260,000+ open jobs at 8,000+ companies, list a company's open roles live, and detect its ATS.
+  🔑 - Search 240,000+ open jobs at 7,500+ companies, list a company's open roles live, and detect its ATS.
 - [Corbelworks](https://corbelworks.pages.dev) `https://corbelworks.pages.dev/mcp`
   [![Corbelworks MCP connector](https://glama.ai/mcp/connectors/dev.pages.corbelworks/reliability/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.corbelworks/reliability)
   🔓 - Scan a software vendor's public claims for defects and get structured findings with evidence grades.
