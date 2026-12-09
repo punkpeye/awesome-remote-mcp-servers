@@ -5431,6 +5431,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PdfParse](https://pdfparse.net/mcp) `https://mcp.pdfparse.net/mcp`
   [![PdfParse MCP connector](https://glama.ai/mcp/connectors/io.github.PabloG6/pdfparse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PabloG6/pdfparse)
   🔐 - Extract PDFs into structured tables, query saved records, and configure document inbox workflows.
+- [PendingDelete.net](https://pendingdelete.net/mcp-server) `https://mcp.pendingdelete.net/mcp`
+  [![PendingDelete.net MCP connector](https://glama.ai/mcp/connectors/net.pendingdelete/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.pendingdelete/mcp)
+  🔓 - Search domain names in pending delete or recently released and look up any domain's registry status and drop time.
 - [PeopleSearch.im](https://peoplesearch.im/mcp) `https://peoplesearch.im/api/mcp`
   [![PeopleSearch.im MCP connector](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder/badges/score.svg)](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder)
   🔓 - Search people and companies in plain English and get verified work emails; tool calls sign in with OAuth or an API key.
