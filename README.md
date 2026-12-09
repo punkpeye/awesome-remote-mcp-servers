@@ -3888,6 +3888,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Distribution MCP connector](https://glama.ai/mcp/connectors/tech.distribution/distribution/badges/score.svg)](https://glama.ai/mcp/connectors/tech.distribution/distribution)
   🔓 - Launch distribution on X: creators on sale by audience and the all in price range per post, no account needed.
 
+- [Fledly](https://fledly.app/) `https://fledly.app/mcp`
+  [![Fledly MCP connector](https://glama.ai/mcp/connectors/app.fledly/fledly/badges/score.svg)](https://glama.ai/mcp/connectors/app.fledly/fledly)
+  🔐 - App Store market research: young iPhone apps earning on Top Grossing, scored app ideas and keyword rank tracking.
+
 - [GrowSurf](https://docs.growsurf.com/build-with-ai) `https://mcp.growsurf.com`
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
