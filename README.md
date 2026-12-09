@@ -2478,6 +2478,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![emissaoja MCP connector](https://glama.ai/mcp/connectors/br.com.emissaoja/nfse/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.emissaoja/nfse)
   🔓 - Issue, track and cancel Brazilian service invoices (NFS-e) via Emissor Nacional, no certificate; OAuth to issue.
 
+- [EU ETF Check](https://api.ucitsfinder.com/#mcp) `https://api.ucitsfinder.com/mcp`
+  [![EU ETF Check MCP connector](https://glama.ai/mcp/connectors/com.ucitsfinder/ucits-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.ucitsfinder/ucits-finder)
+  🔓 - Checks if EU retail investors can buy a ticker (PRIIPs) and lists UCITS ETF alternatives to US ETFs.
+
 - [EveryCalc](https://everycalc.xyz) `https://everycalc.xyz/mcp`
   [![EveryCalc MCP connector](https://glama.ai/mcp/connectors/xyz.everycalc/every-calc/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.everycalc/every-calc)
   🔓 - 69 free finance, military, school and everyday calculators as MCP tools, each result linking its web calculator.
