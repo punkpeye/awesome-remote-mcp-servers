@@ -3098,6 +3098,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ask.recipes](https://ask.recipes) `https://mcp.ask.recipes/mcp`
   [![ask.recipes MCP connector](https://glama.ai/mcp/connectors/recipes.ask/ask-recipes/badges/score.svg)](https://glama.ai/mcp/connectors/recipes.ask/ask-recipes)
   🔐 - Recipe search, ingredient matching, nutrition filters and a private cookbook for any AI agent.
+- [CoPantry](https://www.copantry.com/mcp) `https://api.copantry.com/mcp`
+  [![CoPantry MCP connector](https://glama.ai/mcp/connectors/com.copantry/copantry/badges/score.svg)](https://glama.ai/mcp/connectors/com.copantry/copantry)
+  🔐 - Household recipes, pantry with expiry dates, meal plan and shopping lists for what is missing.
 - [Cork & Curve](https://corkandcurve.com/agents/) `https://corkandcurve.com/mcp`
   [![Cork & Curve MCP connector](https://glama.ai/mcp/connectors/com.corkandcurve/wine-travel/badges/score.svg)](https://glama.ai/mcp/connectors/com.corkandcurve/wine-travel)
   🔓 - Vineyards, tasting rooms and wine bars in 37 European wine regions, plus festivals and tours.
