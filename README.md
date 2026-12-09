@@ -3146,6 +3146,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RestaurantDoctorAI Profit Check](https://restaurantdoctorai.com/ai-assistants) `https://restaurantdoctorai.com/api/mcp`
   [![RestaurantDoctorAI Profit Check MCP connector](https://glama.ai/mcp/connectors/com.restaurantdoctorai/profit-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.restaurantdoctorai/profit-check)
   🔓 - Free 12-question restaurant profit check that returns a grade and the biggest money leak.
+- [Safe to Heat](https://safetoheat.com/tools/mcp-server/) `https://safetoheat.com/mcp`
+  [![Safe to Heat MCP connector](https://glama.ai/mcp/connectors/com.safetoheat/lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.safetoheat/lookup)
+  🔓 - Look up whether a dish, container, wrap or package is safe in the microwave, dishwasher, oven or freezer.
 - [Scern](https://scern.app) `https://api.scern.app/mcp`
   [![Scern MCP connector](https://glama.ai/mcp/connectors/app.scern.api/scern/badges/score.svg)](https://glama.ai/mcp/connectors/app.scern.api/scern)
   🔓 - Deterministic US packaged food evaluation: health scores, ingredient flags, FDA recalls, corporate ownership.
