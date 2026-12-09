@@ -3350,6 +3350,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [HTF Agentic Take-Two Jobs API](https://apify.com/apifmcpfactory/taketwo-jobs-api) `https://mcp.apify.com?tools=apifmcpfactory/taketwo-jobs-api`
+  [![HTF Agentic Take-Two Jobs API MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/taketwo-jobs-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/taketwo-jobs-api)
+  🔐 - Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
