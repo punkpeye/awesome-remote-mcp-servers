@@ -4836,6 +4836,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Assetfy](https://assetfy.com/produkt/ai-mcp-anbindung/) `https://mcp.assetfy.com/mcp`
   [![Assetfy MCP connector](https://glama.ai/mcp/connectors/com.assetfy/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.assetfy/mcp)
   🔐 - German property data: parcels, zoning plans with PDFs, land values, LoD2 buildings and listings.
+- [Bali Estate](https://baliestate.co) `https://baliestate.co/api/mcp`
+  [![Bali Estate MCP connector](https://glama.ai/mcp/connectors/co.baliestate/bali-estate/badges/score.svg)](https://glama.ai/mcp/connectors/co.baliestate/bali-estate)
+  🔓 - Search Bali villas, apartments and land for rent and sale, with area median prices and buying guides.
 - [baseray](https://baseray.ai/docs/mcp) `https://api.baseray.ai/mcp`
   [![baseray MCP connector](https://glama.ai/mcp/connectors/ai.baseray/baseray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.baseray/baseray)
   🔐 - Building data: address, use, size, height, age, roof, solar panels and registered businesses.
@@ -6242,6 +6245,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Auto.dev](https://www.auto.dev/agents) `https://mcp.auto.dev/mcp`
   [![Auto.dev MCP connector](https://glama.ai/mcp/connectors/dev.auto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.auto/mcp)
   🔐 - Decode VINs, search US dealer listings, and look up specs, OEM build data, recalls, payments and taxes.
+- [Bali Events](https://balievents.co) `https://api.balievents.co/functions/v1/ask-events/mcp`
+  [![Bali Events MCP connector](https://glama.ai/mcp/connectors/co.balievents.api/bali-events/badges/score.svg)](https://glama.ai/mcp/connectors/co.balievents.api/bali-events)
+  🔓 - Find what is on in Bali tonight or this weekend: events, venues, ticket prices and booking links by area.
 - [busik.ch](https://busik.ch) `https://busik.ch/api/mcp`
   [![busik.ch MCP connector](https://glama.ai/mcp/connectors/ch.busik/fahrten/badges/score.svg)](https://glama.ai/mcp/connectors/ch.busik/fahrten)
   🔓 - Minibus trips between Ukraine, Germany and Switzerland: search departures, prices, seats and booking links.
