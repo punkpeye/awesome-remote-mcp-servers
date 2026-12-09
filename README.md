@@ -1930,6 +1930,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PoloPan Fashion MCP](https://polopan.com) `https://mcp-server.polopan.com/mcp`
   [![PoloPan Fashion MCP connector](https://glama.ai/mcp/connectors/com.polopan.mcp-server/mcp-fashion/badges/score.svg)](https://glama.ai/mcp/connectors/com.polopan.mcp-server/mcp-fashion)
   🔓 - Shop fashion: break an outfit photo into items, get in-stock looks for an occasion and check out.
+- [Pricemend](https://pricemend.com/mcp) `https://pricemend.com/mcp`
+  [![Pricemend MCP connector](https://glama.ai/mcp/connectors/io.github.omarelmenoufy/pricemend/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omarelmenoufy/pricemend)
+  🔓 - Retailer return policies, deadlines, eligibility, price adjustments and statutory rights across 20 countries.
 - [ProductGuru](https://myproduct.guru/developers) `https://myproduct.guru/mcp`
   [![ProductGuru MCP connector](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup)
   🔓 - Look up a product by EAN or UPC barcode: name, brand, category, specs and official government recall notices.
