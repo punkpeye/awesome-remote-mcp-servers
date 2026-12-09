@@ -4827,6 +4827,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ybug](https://ybug.io/features/mcp-server) `https://mcp.ybug.io/mcp`
   [![Ybug MCP connector](https://glama.ai/mcp/connectors/io.ybug.mcp/ybug/badges/score.svg)](https://glama.ai/mcp/connectors/io.ybug.mcp/ybug)
   🔐 - Read website bug reports with screenshots and console logs, and triage status, priority, tags, and assignees.
+- [ZAVQERA](https://zavqera.com/ai) `https://zavqera.com/mcp`
+  [![ZAVQERA MCP connector](https://glama.ai/mcp/connectors/io.github.abdalrhmanata-gif/zavqera/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abdalrhmanata-gif/zavqera)
+  🔐 - Save plans from chat as team checklists with owners, due dates and proof, and see what to do next.
 
 ### 🏠 <a name="real-estate"></a>Real Estate
 
