@@ -3350,6 +3350,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [HTF Agentic Accenture Jobs API](https://apify.com/apifmcpfactory/accenture-jobs-api) `https://mcp.apify.com?tools=apifmcpfactory/accenture-jobs-api`
+  [![HTF Agentic Accenture Jobs API MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/accenture-jobs-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/accenture-jobs-api)
+  🔐 - Collect Accenture job listings as JSON or CSV, with change detection and hiring reports.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
