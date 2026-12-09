@@ -1591,6 +1591,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RelayDesk](https://getrelaydesk.space) `https://relay-desk-mjq6.vercel.app/mcp`
   [![RelayDesk MCP connector](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk)
   🔐 - Operate explicitly paired computers, servers and VMs: files, commands, logs and troubleshooting.
+- [RelayMCP](https://vanguardagentsystems.com/mcp) `https://vanguardagentsystems.com/v1/mcp`
+  🔐 - REST-to-MCP bridge: point it at your OpenAPI spec and every operationId becomes a callable tool for Claude, Cursor and ChatGPT; free tier, no card.
 - [ReMCP](https://remcp.site) `https://remcp.site/mcp`
   [![ReMCP MCP connector](https://glama.ai/mcp/connectors/site.remcp/re-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/site.remcp/re-mcp)
   🔐 - Remote access to paired computers: files, terminals, screenshots, search, and processes.
