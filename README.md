@@ -5738,6 +5738,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NetAPI](https://netapi.com/help/mcp/) `https://mcp.netapi.com/mcp`
   [![NetAPI MCP connector](https://glama.ai/mcp/connectors/com.netapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.netapi/mcp)
   🔐 - Domain intelligence: compromised domain and IP checks, TLD stats, Top 1M ranks, new domains, registrars and DNS.
+- [Nalvorn Checks](https://tools.nalvorn.top) `https://tools.nalvorn.top/mcp`
+  [![Nalvorn Checks MCP connector](https://glama.ai/mcp/connectors/io.github.Kerio-byte/nalvorn-checks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Kerio-byte/nalvorn-checks)
+  🔓 - Verdict-with-proof checks over x402: whether a Base payment really landed (paid, underpaid, wrong recipient, pending, reverted) with chain facts and an attestation hash, plus manifest-vs-build, certificate, security-headers and domain-posture checks.
 - [NPMScan](https://npmscan.com/mcp) `https://npmscan.com/api/mcp`
   [![NPMScan MCP connector](https://glama.ai/mcp/connectors/com.npmscan/npmscan/badges/score.svg)](https://glama.ai/mcp/connectors/com.npmscan/npmscan)
   🔓 - Checks npm packages for known vulnerabilities, malware, typosquats, risky install scripts and maintainer takeovers.
