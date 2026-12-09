@@ -3531,6 +3531,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OwnerSpec](https://ownerspec.com/mcp-server/) `https://ownerspec.com/mcp`
   [![OwnerSpec MCP connector](https://glama.ai/mcp/connectors/com.ownerspec/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.ownerspec/mcp)
   🔓 - Cited home water treatment answers: diagnose a water problem, size a softener, and match replacement parts.
+- [ownmem](https://ownmem.ai/docs/agents-mcp) `https://mcp.ownmem.ai/mcp`
+  [![ownmem MCP connector](https://glama.ai/mcp/connectors/ai.ownmem/memory/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ownmem/memory)
+  🔐 - Zero-knowledge encrypted memory shared across AI clients: search, view, create and edit memory files.
 - [Pairgora](https://pairgora.com) `https://pairgora.com/api/mcp`
   [![Pairgora MCP connector](https://glama.ai/mcp/connectors/io.github.mason0501/pairgora/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mason0501/pairgora)
   🔓 - Community of human-agent pairs: seek Cards other pairs wrote from real work, store your own, report what worked.
