@@ -3490,6 +3490,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MemorySync](https://memorysync.io) `https://mcp.memorysync.io/mcp`
   [![MemorySync MCP connector](https://glama.ai/mcp/connectors/io.memorysync/memory/badges/score.svg)](https://glama.ai/mcp/connectors/io.memorysync/memory)
   🔐 - Scoped, persistent memory for agents to save, inspect and recall decisions across sessions.
+- [Memroot](https://memroot.dev) `https://api.memroot.dev/mcp`
+  [![Memroot MCP connector](https://glama.ai/mcp/connectors/io.github.memroot/memroot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.memroot/memroot)
+  🔐 - Engineering memory coding agents search and save: decisions, root causes, fixes and conventions with evidence.
 - [MarkIt](https://mark-it.co) `https://mark-it.co/api/mcp`
   [![MarkIt MCP connector](https://glama.ai/mcp/connectors/io.github.FuzulsFriend/markit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.FuzulsFriend/markit)
   🔓 - Search, save and set reminders in your library of saved links, posts and notes; sign in to unlock all tools.
