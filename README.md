@@ -5032,6 +5032,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [Talcoe Y Combinator Companies](https://talcoe.com/mcp#yc-companies) `https://mcp.apify.com/?tools=talcoe/yc-companies`
+  [![Talcoe Y Combinator Companies MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/yc-companies/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/yc-companies)
+  🔐 - Y Combinator companies by batch, industry, status and hiring, with team size and location.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
