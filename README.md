@@ -3350,6 +3350,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Talcoe Job Postings](https://talcoe.com/mcp#job-postings) `https://mcp.apify.com/?tools=talcoe/ats-careers-multi,talcoe/greenhouse-jobs,talcoe/lever-jobs,talcoe/ashby-jobs,talcoe/workday-jobs,talcoe/smartrecruiters-jobs,talcoe/usajobs,talcoe/remote-jobs-aggregator`
+  [![Talcoe Job Postings MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/job-postings/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/job-postings)
+  🔐 - One feed of new jobs from 10,716 career boards, plus Greenhouse, Lever, Ashby, Workday and USAJOBS.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
