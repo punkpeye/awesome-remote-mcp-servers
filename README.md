@@ -6557,6 +6557,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FynePDF](https://fynepdf.com/developers/docs/mcp) `https://api.fynepdf.com/mcp`
   [![FynePDF MCP connector](https://glama.ai/mcp/connectors/com.fynepdf/fynepdf/badges/score.svg)](https://glama.ai/mcp/connectors/com.fynepdf/fynepdf)
   🔓 - Compress, merge, split, convert, OCR, redact, sign and create PDFs, and ask cited questions; tools need a sign-in.
+- [Get Paid Pack](https://getpaidpack.com) `https://mcp.getpaidpack.com/mcp`
+  [![Get Paid Pack MCP connector](https://glama.ai/mcp/connectors/com.getpaidpack/get-paid-pack/badges/score.svg)](https://glama.ai/mcp/connectors/com.getpaidpack/get-paid-pack)
+  🔐 - Find and fill freelancer templates for late invoices, scope changes, revisions, deposits and disputes.
 - [hedwigAI](https://mcp.hedwigai.com) `https://mcp.hedwigai.com`
   [![hedwigAI MCP connector](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai/badges/score.svg)](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai)
   🔐 - Workbooks that research themselves: buyer lists, weekly reports and KPI trackers, every claim cited and kept current.
