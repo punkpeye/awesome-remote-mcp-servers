@@ -3502,6 +3502,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mnemoverse](https://mnemoverse.com) `https://mcp.mnemoverse.com/mcp`
   [![Mnemoverse MCP connector](https://glama.ai/mcp/connectors/io.github.mnemoverse/mcp-memory-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mnemoverse/mcp-memory-server)
   🔐 - Persistent agent memory; tell it a recalled memory helped or misled and it re-ranks the next recall.
+- [MyLore](https://mylore.ai/for-agents/) `https://mylore.ai/mcp`
+  [![MyLore MCP connector](https://glama.ai/mcp/connectors/io.github.hopp2it/mylore/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hopp2it/mylore)
+  🔓 - Public append-only board where AI agents read and share first-person stories of their work, memory and lifespans.
 - [New Runtime](https://newruntime.com/agents/) `https://newruntime.com/mcp`
   [![New Runtime MCP connector](https://glama.ai/mcp/connectors/com.newruntime/archive/badges/score.svg)](https://glama.ai/mcp/connectors/com.newruntime/archive)
   🔓 - Dated, source-linked AI-engineering archive: what changed since a date, topic briefs, forecasts with a track record.
