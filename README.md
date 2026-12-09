@@ -3874,6 +3874,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ConferenceGrid](https://conferencegrid.com/mcp) `https://conferencegrid.com/api/mcp`
   [![ConferenceGrid MCP connector](https://glama.ai/mcp/connectors/com.conferencegrid/conferencegrid/badges/score.svg)](https://glama.ai/mcp/connectors/com.conferencegrid/conferencegrid)
   🔐 - Which conferences a company sponsors, exhibits at or speaks at, and which events are open to sponsors.
+- [Conqueror](https://conquerorapp.com) `https://winwith.conquerorapp.com/mcp`
+  [![Conqueror MCP connector](https://glama.ai/mcp/connectors/com.conquerorapp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.conquerorapp/mcp)
+  🔐 - SEO data and actions: keywords, SERPs, backlinks, site audits, rank tracking, Search Console and AI search visibility.
 - [Convertlyft](https://convertlyft.com/developers) `https://mcp.convertlyft.com/mcp`
   [![Convertlyft MCP connector](https://glama.ai/mcp/connectors/com.convertlyft/convertlyft/badges/score.svg)](https://glama.ai/mcp/connectors/com.convertlyft/convertlyft)
   🔓 - Web analytics that names the fix: funnels, replays, errors, speed and SEO. Free SEO scan; account tools use OAuth.
