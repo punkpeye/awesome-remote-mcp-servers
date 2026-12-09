@@ -3350,6 +3350,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [GWIX](https://gwix.ai/mcp) `https://api.gwix.ai/mcp`
+  [![GWIX MCP connector](https://glama.ai/mcp/connectors/ai.gwix/gwix/badges/score.svg)](https://glama.ai/mcp/connectors/ai.gwix/gwix)
+  🔐 - Curated market intelligence for AI with citations: pay, hiring, workforce, government economic data.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
