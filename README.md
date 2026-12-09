@@ -5341,6 +5341,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hugging Bay](https://huggingbay.xyz) `https://huggingbay.xyz/api/mcp`
   [![Hugging Bay MCP connector](https://glama.ai/mcp/connectors/io.github.barneywohl/hugging-bay/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.barneywohl/hugging-bay)
   🔓 - Search open models, read license labels, and get hosted file links and SHA-256 hashes.
+- [Image to Text OCR with Boxes, HEIC to JPG](https://apify.com/fluidfaith/image-to-text-ocr) `https://mcp.apify.com/?tools=fluidfaith/image-to-text-ocr`
+  [![Image to Text OCR with Boxes, HEIC to JPG MCP connector](https://glama.ai/mcp/connectors/io.github.faithdrivencreator/image-to-text-ocr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.faithdrivencreator/image-to-text-ocr)
+  🔐 - Text from any image (JPEG, PNG, WebP, HEIC, AVIF) with line boxes and confidence; converts HEIC photos to upright JPG.
 - [imprimeur.paris](https://imprimeur.paris/en/mcp/) `https://mcp.imprimeur.paris/mcp`
   [![imprimeur.paris MCP connector](https://glama.ai/mcp/connectors/io.github.mojapiero/imprimeur-paris/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mojapiero/imprimeur-paris)
   🔓 - Directory of Paris print and copy shops: search by product or district, listings, print-file checks and quote drafts.
