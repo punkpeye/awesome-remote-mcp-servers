@@ -2741,6 +2741,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Octagon](https://octagonagents.com) `https://mcp.octagonagents.com/mcp`
   [![Octagon MCP connector](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon/badges/score.svg)](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon)
   🔐 - Private- and public-market financial research data.
+- [Odyn](https://odyn.app/claude) `https://my.odyn.app/mcp`
+  [![Odyn MCP connector](https://glama.ai/mcp/connectors/app.odyn/odyn/badges/score.svg)](https://glama.ai/mcp/connectors/app.odyn/odyn)
+  🔐 - Read-only access to your Odyn portfolios: multi-currency Net Worth, Cash Flow, PnL, IRR, and returns.
 - [Open Economics](https://open-economics-data.knbf982hkn.chatgpt.site/en/mcp) `https://open-economics-data.knbf982hkn.chatgpt.site/api/mcp`
   [![Open Economics MCP connector](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics)
   🔓 - Find and query official Brazilian economic data with provenance.
