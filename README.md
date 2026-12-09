@@ -3564,6 +3564,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sensefold](https://sensefold.app/for-agents) `https://api.sensefold.app/mcp`
   [![Sensefold MCP connector](https://glama.ai/mcp/connectors/app.sensefold/sensefold/badges/score.svg)](https://glama.ai/mcp/connectors/app.sensefold/sensefold)
   🔐 - Search, read and write your saved articles, threads, PDFs, notes and AI chats as Markdown.
+- [Sharebench](https://sharebench.ai) `https://mcp-public.sharebench.ai`
+  [![Sharebench MCP connector](https://glama.ai/mcp/connectors/ai.sharebench/registry/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sharebench/registry)
+  🔓 - Free public library of reviewed AI skills, prompts and knowledge that any AI app can search and use, no signup.
 - [SlashYear](https://slashyear.com) `https://slashyear.com/mcp`
   [![SlashYear MCP connector](https://glama.ai/mcp/connectors/com.slashyear/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.slashyear/mcp)
   🔓 - Dated historical events, each a verbatim sentence from a cited Wikipedia revision, searchable by year, day or subject.
