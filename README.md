@@ -3896,6 +3896,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![hrva.cc MCP connector](https://glama.ai/mcp/connectors/cc.hrva/url-shortener/badges/score.svg)](https://glama.ai/mcp/connectors/cc.hrva/url-shortener)
   🔐 - Create and list short links and read their click statistics, with safety checks on every link.
 
+- [HTF Agentic llms.txt Suite](https://apify.com/apifmcpfactory/llms-txt-suite) `https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite`
+  [![HTF Agentic llms.txt Suite MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/llms-txt-suite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/llms-txt-suite)
+  🔐 - Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file.
 - [InsightfulPipe](https://insightfulpipe.com) `https://main.insightfulmcp.com/`
   [![InsightfulPipe MCP connector](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe/badges/score.svg)](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe)
   🔐 - Google Ads, Meta Ads, GA4, LinkedIn, TikTok and 45 more marketing platforms, with each action switched per account.
