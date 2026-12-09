@@ -3005,10 +3005,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vantage](https://vantagemcp.dev) `https://vantagemcp.dev/mcp`
   [![Vantage MCP connector](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage)
   🔐 - Ask questions about cloud cost and usage data.
+  - [Vedetta](https://vedetta.dethboy.com/install) `https://vedetta.dethboy.com/mcp`
+  [![Vedetta MCP connector](https://glama.ai/mcp/connectors/io.github.lacryptorina/vedetta-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lacryptorina/vedetta-mcp)
+  🔑 - Pay-per-call crypto sentiment and divergence reads, with a free track-record and USDC on each paid call.
 - [Veqen](https://veqen-app.com/docs/mcp) `https://veqen-app.com/mcp`
   [![Veqen MCP connector](https://glama.ai/mcp/connectors/io.github.Keyveve/veqen/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Keyveve/veqen)
   🔐 - Track AI cost by customer and feature, compare model prices, inspect reconciliation and create budgets.
-
 - [VeriApi.Pro](https://veriapi.pro/yapay-zeka) `https://api.veriapi.pro/v1/mcp`
   [![VeriApi.Pro MCP connector](https://glama.ai/mcp/connectors/io.github.veriapipro/veriapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.veriapipro/veriapi)
   🔓 - Turkey data: exchange rates, gold, fuel, pharmacies on duty, prayer times, weather, quakes. Free API key for calls.
