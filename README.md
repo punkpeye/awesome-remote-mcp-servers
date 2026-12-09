@@ -3295,7 +3295,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
 - [Gymmy](https://hellogymmy.com) `https://hellogymmy.com/api/mcp`
   [![Gymmy MCP connector](https://glama.ai/mcp/connectors/com.hellogymmy/gymmy/badges/score.svg)](https://glama.ai/mcp/connectors/com.hellogymmy/gymmy)
-  🔐 - Find gyms and classes in France and Europe, see schedules and prices, and book drop-ins or classes from your AI.
+  🔓 - Find gyms and classes in France and Europe, see schedules and prices, and book drop-ins or classes from your AI.
 - [JustGains](https://justgains.com) `https://justgains.com/connect/mcp`
   [![JustGains MCP connector](https://glama.ai/mcp/connectors/com.justgains/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.justgains/mcp-server)
   🔐 - Your workouts, lift history and food diary: build and save workouts, check progress, and log meals and bodyweight.
