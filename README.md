@@ -5595,6 +5595,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Zhiyike MCP connector](https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike/badges/score.svg)](https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike)
   🔓 - AI news cards with official publish dates and sources; browse and search recent AI releases.
 
+   - [ClearStream Real-Time Web Data MCP](https://apify.com/clearstream) `https://mcp.apify.com/?tools=clearstream/youtube-transcript-chapters-mcp,clearstream/linkedin-jobs-realtime-api,clearstream/google-ads-transparency-api,clearstream/linkedin-company-scraper-api,clearstream/youtube-channel-search-api`
+     [![ClearStream Real-Time Web Data MCP connector](https://glama.ai/mcp/connectors/io.github.badisimo99/clearstream-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.badisimo99/clearstream-mcp)
+     🔐 - Pure-HTTP real-time YouTube transcripts/RAG chunks, LinkedIn jobs & company enrichment, Google Ads Transparency spy, and YouTube channel search.
 ### 🔒 <a name="security"></a>Security
 
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
