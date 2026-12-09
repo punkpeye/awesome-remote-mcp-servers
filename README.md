@@ -4636,6 +4636,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Varosity](https://varosity.ai) `https://varosity.ai/api/mcp`
   [![Varosity MCP connector](https://glama.ai/mcp/connectors/io.github.jonkludt/varosity/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonkludt/varosity)
   🔐 - Generate video, images, voice and music with 60+ models (Veo 3.1, Kling 3.0, Seedance, FLUX, ElevenLabs).
+- [Audio Loudness Normalizer (EBU R128) & Silence Trimmer](https://hojicha39.github.io/audio-loudness-master-mcp/) `https://mcp.apify.com/?tools=alpery/audio-loudness-master-mcp`
+  [![Audio Loudness Normalizer MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/audio-loudness-normalizer-ebu-r128-silence-trimmer-and-master/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/audio-loudness-normalizer-ebu-r128-silence-trimmer-and-master)
+  🔐 - Two-pass FFmpeg EBU R128 loudness mastering (-14/-16/-19/-23 LUFS), dead-air silence trimmer, and multi-format export.
+- [Subtitle QC, CPS Validator, SRT/VTT Repair & Burn-In](https://hojicha39.github.io/subtitle-qc-burnin-mcp/) `https://mcp.apify.com/?tools=alpery/subtitle-qc-burnin-mcp`
+  [![Subtitle QC & Burn-In MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/subtitle-qc-cps-validator-srtvtt-repair-and-burn-in/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/subtitle-qc-cps-validator-srtvtt-repair-and-burn-in)
+  🔐 - Netflix/YouTube/Shorts subtitle QC (CPS, CPL, overlaps), SRT/VTT/ASS auto-repair, and FFmpeg caption burn-in.
 - [Video QC, EBU R128 Loudness & Contact Sheet](https://hojicha39.github.io/video-qc-loudness-mcp/) `https://mcp.apify.com/?tools=alpery/video-qc-loudness-mcp`
   [![Video QC, EBU R128 Loudness & Contact Sheet MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/video-qc-ebu-r128-loudness-and-contact-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/video-qc-ebu-r128-loudness-and-contact-sheet)
   🔐 - FFprobe/FFmpeg video & audio delivery QC, EBU R128 LUFS loudness, anomaly checks, and signed JPEG contact sheets.
