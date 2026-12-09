@@ -4867,6 +4867,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dubai Data](https://datadubai.ae/mcp/) `https://mcp.datadubai.ae/mcp`
   [![Dubai Data MCP connector](https://glama.ai/mcp/connectors/ae.datadubai/dubai-real-estate/badges/score.svg)](https://glama.ai/mcp/connectors/ae.datadubai/dubai-real-estate)
   🔓 - Dubai property statistics from Land Department open data: prices, rents, yields, sales by area, project and developer.
+- [Dubai Real Estate Data](https://www.dubairealestatedata.com/mcp) `https://www.dubairealestatedata.com/api/mcp`
+  [![Dubai Real Estate Data MCP connector](https://glama.ai/mcp/connectors/com.dubairealestatedata/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dubairealestatedata/mcp)
+  🔐 - Dubai sold prices from Land Department records: area and project medians, rents, yields and dated monthly reports.
 
 - [Edifiable](https://edifiable.fr/api) `https://edifiable.fr/api/mcp`
   [![Edifiable MCP connector](https://glama.ai/mcp/connectors/fr.edifiable/edifiable/badges/score.svg)](https://glama.ai/mcp/connectors/fr.edifiable/edifiable)
