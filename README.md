@@ -5517,6 +5517,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Statsnet](https://statsnet.co) `https://statsnet.co/mcp`
   [![Statsnet MCP connector](https://glama.ai/mcp/connectors/io.github.usenetstate/statsnet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usenetstate/statsnet)
   🔓 - Company data for Kazakhstan, Uzbekistan and Kyrgyzstan: registration, executives and finances.
+- [Steadyline Data Web Tools](https://steadylinedata.com/mcp/) `https://mcp.apify.com?tools=steadyline/ats-jobs-feed,steadyline/sec-form-d-funded-companies,steadyline/website-contact-extractor,steadyline/business-contact-record-verifier,steadyline/website-team-extractor,steadyline/email-pattern-finder,steadyline/company-name-to-domain,steadyline/website-company-profiler,steadyline/tech-stack-detector,steadyline/email-deliverability-checker,steadyline/phone-number-validator,steadyline/domain-intel,steadyline/site-discovery,steadyline/website-screenshot,steadyline/pdf-document-to-markdown,steadyline/http-request-runner,steadyline/app-store-reviews,steadyline/web-page-to-llm-context,steadyline/shopify-store-profiler,steadyline/dataset-llm-slimmer`
+  [![Steadyline Data Web Tools MCP connector](https://glama.ai/mcp/connectors/com.steadylinedata/web-data-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.steadylinedata/web-data-tools)
+  🔐 - Pay-per-result web data for agents: website contact scraper, team pages, hiring signals (Workday, Greenhouse, Lever, Ashby), Shopify store profiler, web page to token-lean Markdown, and 14 more.
 - [String Web Access](https://usestring.ai) `https://mcp.usestring.ai/v1/mcp`
   [![String Web Access MCP connector](https://glama.ai/mcp/connectors/ai.usestring/web-access/badges/score.svg)](https://glama.ai/mcp/connectors/ai.usestring/web-access)
   🔐 - Search the web, fetch any URL and map a site — clean Markdown, past anti-bot blocks.
