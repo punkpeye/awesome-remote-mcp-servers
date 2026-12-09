@@ -993,6 +993,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Unitpost](https://www.unitpost.com/ai/mcp) `https://mcp.unitpost.com/mcp`
   [![Unitpost MCP connector](https://glama.ai/mcp/connectors/com.unitpost/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.unitpost/mcp)
   🔐 - Send transactional email, campaigns and SMS; manage contacts, templates, domains, webhooks and inbound email.
+- [Versendo](https://versendo.de) `https://versendo.de/mcp`
+  [![Versendo MCP connector](https://glama.ai/mcp/connectors/de.versendo/versendo/badges/score.svg)](https://glama.ai/mcp/connectors/de.versendo/versendo)
+  🔓 - Send real paper letters by Deutsche Post to recipients in Germany, also as registered mail, with PDF preview.
 - [voicehook](https://voicehook.ai/?utm_source=awesome-remote-mcp&utm_campaign=d13-remote-list) `https://voicehook.ai/mcp`
   [![voicehook MCP connector](https://glama.ai/mcp/connectors/io.github.voicehook-ai/voicehook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.voicehook-ai/voicehook)
   🔓 - Talk with your agents: a voice call in the browser that your agent can start or join.
