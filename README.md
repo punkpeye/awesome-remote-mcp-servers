@@ -2580,6 +2580,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HowToRomania](https://howtoromania.io) `https://api.howtoromania.io/mcp`
   [![HowToRomania MCP connector](https://glama.ai/mcp/connectors/io.howtoromania/api/badges/score.svg)](https://glama.ai/mcp/connectors/io.howtoromania/api)
   🔓 - Romanian company lookup (ANAF/ONRC), financials, KYB risk, court cases, e-Factura and legislation; 100 free credits.
+- [HTF Agentic IBAN Validator](https://apify.com/apifmcpfactory/iban-validator) `https://mcp.apify.com?tools=apifmcpfactory/iban-validator`
+  [![HTF Agentic IBAN Validator MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/iban-validator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/iban-validator)
+  🔐 - Bulk-check IBAN checksums and country structures before reviewing a customer or supplier payment list.
 - [Hundo](https://hundo.finance/connect) `https://hundo.finance/mcp`
   [![Hundo MCP connector](https://glama.ai/mcp/connectors/finance.hundo/hundo/badges/score.svg)](https://glama.ai/mcp/connectors/finance.hundo/hundo)
   🔐 - Personal ledger: net worth, accounts, budgets and IOUs, with drafts you confirm; needs a paid plan.
