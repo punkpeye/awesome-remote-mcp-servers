@@ -4875,6 +4875,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GetParcelData](https://getparceldata.com/mcp) `https://api.getparceldata.com/mcp`
   [![GetParcelData MCP connector](https://glama.ai/mcp/connectors/com.getparceldata/parcels/badges/score.svg)](https://glama.ai/mcp/connectors/com.getparceldata/parcels)
   🔓 - US parcel boundaries and assessor data by APN, point, radius or polygon. Coverage is free; lookups need an API key.
+- [getParkFlow](https://www.getparkflow.app/ai) `https://www.getparkflow.app/mcp`
+  [![getParkFlow MCP connector](https://glama.ai/mcp/connectors/app.getparkflow/parkflow/badges/score.svg)](https://glama.ai/mcp/connectors/app.getparkflow/parkflow)
+  🔐 - Parking for apartments, HOAs, garages and event lots: lot maps, residents, plate lookups, permits and revenue reports.
 - [GigNGo](https://gigngo.org/mcp-server) `https://gigngo.org/mcp`
   [![GigNGo MCP connector](https://glama.ai/mcp/connectors/org.gigngo/gigngo/badges/score.svg)](https://glama.ai/mcp/connectors/org.gigngo/gigngo)
   🔓 - Find US locals for home jobs and errands, watch videos of their real work, and draft a job post the person reviews.
