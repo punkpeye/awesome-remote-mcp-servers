@@ -4482,6 +4482,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GrooveSheet](https://www.groovesheet.net/developers) `https://api.groovesheet.net/mcp`
   [![GrooveSheet MCP connector](https://glama.ai/mcp/connectors/net.groovesheet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.groovesheet/mcp)
   🔐 - Find sheet music, tabs and MIDI for songs, and transcribe your own recordings via one-time upload links.
+- [Ground State Foundry](https://groundstatefoundry.com/skills) `https://api.groundstatefoundry.com/mcp`
+  [![Ground State Foundry MCP connector](https://glama.ai/mcp/connectors/io.github.Ground-State-Foundry/voice-models/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ground-State-Foundry/voice-models)
+  🔓 - Guide and live prices for real-time voice APIs: accent conversion, voice isolation, call translation.
 - [GrowingUpVideo](https://growingupvideo.com) `https://growingupvideo.com/mcp`
   [![GrowingUpVideo MCP connector](https://glama.ai/mcp/connectors/com.growingupvideo/growingupvideo/badges/score.svg)](https://glama.ai/mcp/connectors/com.growingupvideo/growingupvideo)
   🔓 - Prices, photo tips and a start link for AI growing-up morph videos made from photos across the years.
