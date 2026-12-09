@@ -2601,6 +2601,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Invompt](https://www.invompt.com) `https://mcp.invompt.com/mcp`
   [![Invompt MCP connector](https://glama.ai/mcp/connectors/com.invompt/invompt/badges/score.svg)](https://glama.ai/mcp/connectors/com.invompt/invompt)
   🔐 - Create invoices and review them before sending.
+- [Ipê Data](https://ipe.com.ai/docs/mcp) `https://ipe.com.ai/mcp`
+  [![Ipê Data MCP connector](https://glama.ai/mcp/connectors/ai.com.ipe/ipe-data/badges/score.svg)](https://glama.ai/mcp/connectors/ai.com.ipe/ipe-data)
+  🔐 - Brazilian listed companies (B3) from public filings: KPIs with source page, financials, fund holdings and macro.
 - [IQ Books by ReconcileIQ](https://reconcileiq.com/connectors) `https://api.reconcileiq.com/mcp`
   [![IQ Books by ReconcileIQ MCP connector](https://glama.ai/mcp/connectors/com.reconcileiq/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.reconcileiq/mcp)
   🔐 - AI-native UK ledger that keeps the books itself: coded bank lines, filed bills, VAT and MTD, every change previewed.
