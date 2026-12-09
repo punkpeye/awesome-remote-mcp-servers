@@ -1172,6 +1172,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Query MongoDB Atlas clusters and manage collections and indexes.
 - [Neon](https://neon.tech) `https://mcp.neon.tech/mcp`
   🔐 - Provision and query Neon Postgres projects and branches.
+- [OpenDQV Cloud](https://opendqv.com) `https://mcp.opendqv.com/mcp`
+  [![OpenDQV Cloud MCP connector](https://glama.ai/mcp/connectors/com.opendqv/cloud/badges/score.svg)](https://glama.ai/mcp/connectors/com.opendqv/cloud)
+  🔐 - Validate records against your data-quality contracts, read contracts and audit trails, and draft new rules.
 - [PostData](https://postdata.cloud) `https://api.postdata.cloud/mcp`
   [![PostData MCP connector](https://glama.ai/mcp/connectors/cloud.postdata/postdata/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.postdata/postdata)
   🔓 - Free, no-signup IoT sensor store: get a device name, read readings and history, wait for a flashed board to report.
