@@ -5166,7 +5166,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Extract web content and metadata, map site resources and detect page changes; x402 pay-per-call.
 - [1lookup.dev](https://1lookup.dev/mcp) `https://mcp.1lookup.dev/mcp`
   [![1lookup.dev MCP connector](https://glama.ai/mcp/connectors/io.github.1lookup-dev/1lookup/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.1lookup-dev/1lookup)
-  🔐 - Validate phones and emails, check IPs, and look up company, registry and social data: 100 lookups on one key.
+  🔓 - Validate phones and emails, check IPs, and look up company, registry and social data: 100 lookups on one key.
 - [Agent Company Index](https://agentcompanyindex.com) `https://agentcompanyindex.com/mcp`
   [![Agent Company Index MCP connector](https://glama.ai/mcp/connectors/com.agentcompanyindex/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentcompanyindex/directory)
   🔓 - Sourced B2B provider profiles: who each offering fits, who it doesn't, limits and unknowns, with checked dates.
