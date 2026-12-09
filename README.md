@@ -1202,6 +1202,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [chartlink](https://chartlink.app) `https://chartlink.app/mcp`
   [![chartlink MCP connector](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink)
   🔓 - Charts and tables with live-updating embed links, drafted from one message; tools need a key.
+- [Mermaid, Graphviz & Chart to PNG, SVG or PDF](https://apify.com/fluidfaith/mermaid-chart-renderer) `https://mcp.apify.com/?tools=fluidfaith/mermaid-chart-renderer`
+  [![Mermaid, Graphviz & Chart to PNG, SVG or PDF MCP connector](https://glama.ai/mcp/connectors/io.github.faithdrivencreator/mermaid-chart-renderer/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.faithdrivencreator/mermaid-chart-renderer)
+  🔐 - Render Mermaid, Graphviz, Vega-Lite, Chart.js or SVG code to a PNG, SVG or PDF link, with the error line when the code is wrong.
 - [ngx-json-render UI](https://ngx-json-render.vercel.app) `https://ngx-json-render.vercel.app/mcp`
   [![ngx-json-render UI MCP connector](https://glama.ai/mcp/connectors/io.github.shteynu/ngx-json-render-ui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shteynu/ngx-json-render-ui)
   🔓 - Renders dashboards, forms and tables as Angular Material components inline in the chat (MCP App).
