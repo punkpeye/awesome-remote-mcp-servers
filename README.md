@@ -5975,6 +5975,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QPost](https://qpost.dev) `https://qpost.dev/mcp`
   [![QPost MCP connector](https://glama.ai/mcp/connectors/io.github.arslan2012/qpost-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arslan2012/qpost-mcp)
   🔓 - Publish and schedule videos and images on TikTok, Instagram and YouTube, with post stats; tools need an API key.
+- [Refract](https://refract.social/mcp) `https://mcp.refract.social`
+  [![Refract MCP connector](https://glama.ai/mcp/connectors/social.refract/refract/badges/score.svg)](https://glama.ai/mcp/connectors/social.refract/refract)
+  🔐 - Draft, approve and schedule posts to 19 social networks, with a version written for each network.
 - [Runsheet](https://runsheet.buildifyapp.in/mcp) `https://runsheet.buildifyapp.in/api/mcp`
   [![Runsheet MCP connector](https://glama.ai/mcp/connectors/in.buildifyapp.runsheet/youtube-scheduler/badges/score.svg)](https://glama.ai/mcp/connectors/in.buildifyapp.runsheet/youtube-scheduler)
   🔐 - Read a YouTube channel's schedule and stats, schedule, publish and retitle videos, and draft copy, all on approval.
