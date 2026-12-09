@@ -940,6 +940,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PostalForm](https://postalform.com/developers) `https://postalform.com/mcp`
   [![PostalForm MCP connector](https://glama.ai/mcp/connectors/com.postalform/postalform/badges/score.svg)](https://glama.ai/mcp/connectors/com.postalform/postalform)
   🔓 - Print and mail letters, PDFs and forms by USPS, including Certified Mail, paid by checkout link or MPP/x402.
+- [Prosode](https://prosode.dev) `https://prosode.dev/v1/mcp`
+  [![Prosode MCP connector](https://glama.ai/mcp/connectors/io.github.jordan-gibbs/prosode/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jordan-gibbs/prosode)
+  🔐 - Create private writing-voice models trained on 20-200 real writing samples, and draft or revise text in your own voice.
 - [Resend](https://resend.com) `https://mcp.resend.com/mcp`
   🔐 - Send transactional email and manage sending domains.
 - [SendFaxFast](https://sendfaxfast.com/ai-connect.html) `https://sendfaxfast.com/api/mcp.php`
