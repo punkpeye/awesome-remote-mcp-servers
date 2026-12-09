@@ -4049,6 +4049,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MentionAgent](https://mentionagent.ai/mcp/) `https://mentionagent.ai/mcp`
   [![MentionAgent MCP connector](https://glama.ai/mcp/connectors/ai.mentionagent/mentionagent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mentionagent/mentionagent)
   🔐 - Link building outreach from your agent: review drafts, approve the batch, answer publisher replies, record placements.
+- [Mimetic](https://trymimetic.com/docs/mcp) `https://mcp.trymimetic.com/mcp`
+  [![Mimetic MCP connector](https://glama.ai/mcp/connectors/com.trymimetic/mimetic/badges/score.svg)](https://glama.ai/mcp/connectors/com.trymimetic/mimetic)
+  🔐 - Site audits ranked by revenue impact, with GA4, Search Console, Google Ads and Shopify data for sites you own.
 - [Mimiq](https://www.mimiqai.com) `https://mcp.mimiqai.com/mcp`
   [![Mimiq MCP connector](https://glama.ai/mcp/connectors/io.github.victorgulchenko/mimiq-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.victorgulchenko/mimiq-mcp)
   🔓 - Test landing pages, copy and sign-up flows on simulated customers who say why they would stay or leave.
