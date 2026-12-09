@@ -1609,6 +1609,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Runx](https://runx.ai) `https://api.runx.ai/mcp`
   [![Runx MCP connector](https://glama.ai/mcp/connectors/ai.runx/runx/badges/score.svg)](https://glama.ai/mcp/connectors/ai.runx/runx)
   🔓 - Search the skill catalog and inspect a skill's manifest, authority, and install command.
+- [S&P web checks](https://simpleandpretty.co/web-checks/guides/mcp) `https://simpleandpretty.co/web-checks/mcp`
+  [![S&P web checks MCP connector](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks/badges/score.svg)](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks)
+  🔓 - Free website checks: AI visibility, email spoofing, accessibility, design, and speed, with fix guides.
 - [Sato Hub](https://satohub.ai/mcp) `https://satohub.ai/api/mcp`
   [![Sato Hub MCP connector](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents/badges/score.svg)](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents)
   🔓 - Search a scored index of crypto-agent tooling, then preflight a repo, package, endpoint or token.
