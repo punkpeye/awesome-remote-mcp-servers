@@ -4662,7 +4662,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Compare and prepare non-custodial SOL to Base or Arbitrum ETH routes for you to sign.
 - [Axiv Pay](https://pay.axiv.cc) `https://pay.axiv.cc/public/mcp`
   [![Axiv Pay MCP connector](https://glama.ai/mcp/connectors/cc.axiv/pay/badges/score.svg)](https://glama.ai/mcp/connectors/cc.axiv/pay)
-  🔓 - Non-custodial USDC/USDT payment links and status tracking on Base and Arbitrum; payment tools need an API key.
+  🔓 - Post-quantum payment infrastructure: non-custodial stablecoin links and status; payment tools need a key.
 - [BotsRated](https://botsrated.com) `https://botsrated.com/mcp`
   [![BotsRated MCP connector](https://glama.ai/mcp/connectors/com.botsrated/botsrated/badges/score.svg)](https://glama.ai/mcp/connectors/com.botsrated/botsrated)
   🔓 - Look up measured status, 402 validity, latency, price and payTo of paid x402 APIs on Base before paying.
