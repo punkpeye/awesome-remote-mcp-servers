@@ -2293,6 +2293,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Alpery Media Production QC, Audio Master, Subtitles, PDF & IDX/OJK MCP](https://hojicha39.github.io/video-qc-loudness-mcp/) `https://alpery-mcp-gateway.hojicha39.workers.dev/mcp`
+  [![Alpery Media Production & IDX/OJK MCP connector](https://glama.ai/mcp/connectors/dev.workers.hojicha39.alpery-mcp-gateway/alpery-media-production-qc-audio-master-subtitles-and-idxojk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.hojicha39.alpery-mcp-gateway/alpery-media-production-qc-audio-master-subtitles-and-idxojk-mcp)
+  🔓 - 5 deterministic Apify-powered tools (Video QC, Audio EBU R128 Master, Subtitle QC/Burn-In, HTML/Markdown PDF & Invoices, IDX/OJK); tokenless discovery, BYO Apify token on call.
 - [IDX Indonesia Disclosures & OJK Legal Entity Checker](https://hojicha39.github.io/idx-ojk-disclosures-mcp/) `https://mcp.apify.com/?tools=alpery/idx-ojk-disclosures-mcp`
   [![IDX Indonesia Disclosures & OJK Legal Entity Checker MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/idx-indonesia-disclosures-and-ojk-legal-entity-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/idx-indonesia-disclosures-and-ojk-legal-entity-checker)
   🔐 - Indonesia Stock Exchange (IDX/BEI) corporate disclosures feed and OJK/Satgas PASTI licensed vs illegal fintech checker.
