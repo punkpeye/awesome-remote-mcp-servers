@@ -548,6 +548,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Omakase Icons](https://icons.oma-kase.com/) `https://icons.oma-kase.com/mcp`
   [![Omakase Icons MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.oma-kase/icons/badges/score.svg)](https://glama.ai/mcp/connectors/com.oma-kase/icons)
   🔓 - Search 152 MIT SVG icons and paste React, Vue, Svelte or SVG code in any style.
+- [OneInvite](https://oneinvite.io) `https://oneinvite.io/mcp`
+  🔐🔑 - All-in-one wedding and event platform (182 tools): create animated digital invitations, export 300 DPI CMYK print suites, manage RSVPs and interactive room seating charts, and deliver AI face-matched guest photos.
 - [OODS Foundry](https://oods-foundry.com) `https://oods-foundry.com/mcp`
   [![OODS Foundry MCP connector](https://glama.ai/mcp/connectors/com.oods-foundry/foundry/badges/score.svg)](https://glama.ai/mcp/connectors/com.oods-foundry/foundry)
   🔓 - Read a design system's component catalog and registry, and draw and certify charts from your own data.
