@@ -6177,6 +6177,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NexTool MCP for GLPI](https://nextoolsolutions.com/mcp) `https://mcp.nextoolsolutions.com/mcp`
   [![NexTool MCP for GLPI MCP connector](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi/badges/score.svg)](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi)
   🔐 - Search, create and update GLPI tickets, ITIL problems and changes, assets and knowledge base.
+- [OctaDezx](https://octadezx.com/ai-agent-mcp-server) `https://octadezx.com/mcp`
+  [![OctaDezx MCP connector](https://glama.ai/mcp/connectors/com.octadezx/octa-dezx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.octadezx/octa-dezx-mcp)
+  🔐 - Manage omnichannel AI support chats, verified orders, bookings, and knowledge across web, WhatsApp, and voice.
 - [ORYKSA AI Employees](https://mcp.oryksa.com) `https://mcp.oryksa.com`
   [![ORYKSA AI Employees MCP connector](https://glama.ai/mcp/connectors/com.oryksa/ai-employees/badges/score.svg)](https://glama.ai/mcp/connectors/com.oryksa/ai-employees)
   🔐 - Add an AI support agent to the site you build: it learns every page and answers visitors by chat and voice.
