@@ -5476,6 +5476,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sayod 111 Intelligence](https://sayod111.github.io/) `https://sayod111-mcp-gateway.sayodyalawi.workers.dev/mcp`
   [![Sayod 111 Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp)
   🔓 - Discover data tools for e-commerce stores, hiring signals, and financial advisers.
+- [Scaff Search](https://search.scaff.dev/docs/agents) `https://search.scaff.dev/mcp`
+  [![Scaff Search MCP connector](https://glama.ai/mcp/connectors/io.github.scaff-search/scaff-search/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.scaff-search/scaff-search)
+  🔓 - Free web search with no API key: titles, URLs and snippets. Requests are logged for research.
 - [Scoopkit](https://scoopkit.dev) `https://api.scoopkit.dev/mcp`
   [![Scoopkit MCP connector](https://glama.ai/mcp/connectors/dev.scoopkit/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.scoopkit/mcp)
   🔓 - AI-industry news as deduplicated, classified events; a free key unlocks listing, search and archive.
