@@ -6500,6 +6500,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Bramvia](https://bramvia.net/mcp-server) `https://bramvia.net/mcp`
   [![Bramvia MCP connector](https://glama.ai/mcp/connectors/net.bramvia/bramvia/badges/score.svg)](https://glama.ai/mcp/connectors/net.bramvia/bramvia)
   🔓 - Business Central knowledge, NAV lifecycle dates, ERP migration estimates and compliance deadlines.
+- [Breaker1](https://breaker1.com/for-agents) `https://ssesweekhcliexsnshum.supabase.co/functions/v1/mcp`
+  [![Breaker1 MCP connector](https://glama.ai/mcp/connectors/com.breaker1/scheduling/badges/score.svg)](https://glama.ai/mcp/connectors/com.breaker1/scheduling)
+  🔓 - Find mutually free times and book meetings on Breaker1 calendars; OAuth sign-in manages your own bookings.
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
