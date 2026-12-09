@@ -4947,6 +4947,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RealtyCrawl](https://realtycrawl.dev) `https://realtycrawl.dev/mcp`
   [![RealtyCrawl MCP connector](https://glama.ai/mcp/connectors/dev.realtycrawl/realty-crawl/badges/score.svg)](https://glama.ai/mcp/connectors/dev.realtycrawl/realty-crawl)
   🔓 - Discover real estate capabilities and source-linked observations; data calls require an API key and credits.
+- [Regroupe Immo](https://dev.regroupe-immo.fr/mcp) `https://mcp.regroupe-immo.fr`
+  [![Regroupe Immo MCP connector](https://glama.ai/mcp/connectors/fr.regroupe-immo/regroupe-immo/badges/score.svg)](https://glama.ai/mcp/connectors/fr.regroupe-immo/regroupe-immo)
+  🔐 - Annonces immobilières de 10 000+ sites français : recherche, historique des prix, ventes DVF et alertes.
 - [RemplirPDF](https://remplirpdf.fr/mcp) `https://remplirpdf.fr/api/mcp`
   [![RemplirPDF MCP connector](https://glama.ai/mcp/connectors/fr.remplirpdf/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/fr.remplirpdf/mcp-server)
   🔐 - French rental documents (leases, rent receipts, inventories, notices) filled and returned as PDFs.
