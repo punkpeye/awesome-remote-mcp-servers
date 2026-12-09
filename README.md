@@ -5942,6 +5942,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OmniSocials](https://omnisocials.com) `https://mcp.omnisocials.com/`
   [![OmniSocials MCP connector](https://glama.ai/mcp/connectors/com.omnisocials.mcp/omni-socials/badges/score.svg)](https://glama.ai/mcp/connectors/com.omnisocials.mcp/omni-socials)
   🔑 - Publish and schedule posts across social networks.
+- [Oposto](https://oposto.app) `https://api.oposto.app/functions/v1/mcp`
+  [![Oposto MCP connector](https://glama.ai/mcp/connectors/app.oposto/oposto/badges/score.svg)](https://glama.ai/mcp/connectors/app.oposto/oposto)
+  🔐 - Write, schedule and track posts, carousels and videos in your brand's voice on 8 social networks.
 - [OwlStat](https://owlstat.io/instagram-mcp/) `https://mcp.owlstat.io/mcp`
   [![OwlStat MCP connector](https://glama.ai/mcp/connectors/io.owlstat/owlstat/badges/score.svg)](https://glama.ai/mcp/connectors/io.owlstat/owlstat)
   🔐 - Instagram and TikTok analytics across many accounts: reach, views, saves, shares, competitors and reports.
