@@ -5681,6 +5681,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fencer Intel](https://intel.fencer.dev) `https://intel.fencer.dev/mcp`
   [![Fencer Intel MCP connector](https://glama.ai/mcp/connectors/dev.fencer/intel/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fencer/intel)
   🔓 - Search a free merged vulnerability feed, get one CVE, list a live feed, or check a lockfile.
+- [Fileverity](https://fileverity.com/en/mcp) `https://mcp.fileverity.com/mcp`
+  [![Fileverity MCP connector](https://glama.ai/mcp/connectors/com.fileverity/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fileverity/mcp)
+  🔐 - Check text, images, documents and voice recordings for AI generation and tampering.
 - [Forge](https://forge.magery.ai) `https://forge.magery.ai/mcp`
   [![Forge MCP connector](https://glama.ai/mcp/connectors/ai.magery.forge/forge-magery/badges/score.svg)](https://glama.ai/mcp/connectors/ai.magery.forge/forge-magery)
   🔓 - Security audits of shipped code, in plain English.
