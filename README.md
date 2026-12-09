@@ -4291,6 +4291,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EventSend](https://eventsend.io) `https://eventsend.io/mcp`
   [![EventSend MCP connector](https://glama.ai/mcp/connectors/io.eventsend/eventsend/badges/score.svg)](https://glama.ai/mcp/connectors/io.eventsend/eventsend)
   🔐 - Query your product's event history, delivery health and plan usage, e.g. what failed in checkout today.
+- [NormStack](https://normstack.io/mcp-server) `https://normstack.io/mcp`
+  [![NormStack MCP connector](https://glama.ai/mcp/connectors/io.github.GabrielSDG/normstack-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.GabrielSDG/normstack-mcp)
+  🔓 - Continuous 4-pillar web compliance auditing (WCAG 2.2/EAA, EU AI Act Art. 50, GDPR/LGPD & OWASP headers); tools require a NormStack API key.
 - [OpenUptime](https://openuptime.app/docs/mcp) `https://openuptime.app/api/mcp`
   [![OpenUptime MCP connector](https://glama.ai/mcp/connectors/app.openuptime/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.openuptime/mcp)
   🔐 - Manage uptime monitors, incidents and public status pages.
