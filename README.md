@@ -5901,6 +5901,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hive Publish](https://hivepublish.com) `https://hivepublish.com/api/mcp`
   [![Hive Publish MCP connector](https://glama.ai/mcp/connectors/com.hivepublish/hive/badges/score.svg)](https://glama.ai/mcp/connectors/com.hivepublish/hive)
   🔐 - Plan content, save drafts, schedule posts and review analytics for the connected Hive workspace.
+- [HTF Agentic TikTok Discovery Change Review](https://apify.com/apifmcpfactory/tiktok-discovery-review) `https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review`
+  [![HTF Agentic TikTok Discovery Change Review MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/tiktok-discovery-review/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/tiktok-discovery-review)
+  🔐 - Compare two dated TikTok samples, with engagement changes and original source links.
 - [HypeFox](https://hypefox.app/?ref=awesome-remote-mcp) `https://mcp.hypefox.app/mcp`
   [![HypeFox MCP connector](https://glama.ai/mcp/connectors/app.hypefox/hypefox/badges/score.svg)](https://glama.ai/mcp/connectors/app.hypefox/hypefox)
   🔐 - Makes and posts Shorts, Reels and TikToks on autopilot, with or without your face, and drafts comment replies.
