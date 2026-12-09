@@ -258,6 +258,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Rokha](https://rokha.ai) `https://rokha.ai/mcp/jsonrpc`
   [![Rokha MCP connector](https://glama.ai/mcp/connectors/ai.rokha/rokha/badges/score.svg)](https://glama.ai/mcp/connectors/ai.rokha/rokha)
   🔓 - Search a registry of agent skills and MCP servers, run them for real with traces, and hire proven agents for USDC.
+- [SaaSStack Radar](https://saasstack.psyverse.fun) `https://saasstack.psyverse.fun/mcp`
+  [![SaaSStack Radar MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/saasstack-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/saasstack-radar)
+  🔓 - 16-vendor cloud/DB/Auth/GPU TCO calculator, billing-cliff detector & 12-program B2B affiliate auditor.
+
 - [ScorpTech x402 Tools](https://scorptech.it.com/api/x402/docs) `https://scorptech.it.com/api/x402/mcp`
   [![ScorpTech x402 Tools MCP connector](https://glama.ai/mcp/connectors/com.it.scorptech/x402/badges/score.svg)](https://glama.ai/mcp/connectors/com.it.scorptech/x402)
   🔓 - 1,012 pay-per-call tools: web data, SEO, security, OSINT, SEC filings and Solana/EVM lookups; USDC via x402.
