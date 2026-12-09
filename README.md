@@ -6590,6 +6590,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MeetNotes](https://getmeetnotes.com/mcp/) `https://getmeetnotes.com/mcp`
   [![MeetNotes MCP connector](https://glama.ai/mcp/connectors/com.getmeetnotes/meetnotes/badges/score.svg)](https://glama.ai/mcp/connectors/com.getmeetnotes/meetnotes)
   🔐 - Search, read and export meeting transcripts, minutes and action items, and import audio for transcription.
+- [Mojobase](https://mojobase.ai/mcp?utm_source=awesome-remote-mcp-servers&utm_campaign=mcp-listing) `https://app.mojobase.ai/mcp`
+  [![Mojobase MCP connector](https://glama.ai/mcp/connectors/ai.mojobase/mojobase/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mojobase/mojobase)
+  🔐 - Work across a business's email, team chat, calendar, tasks, files, customers and numbers from one server.
 - [Multi Calendar](https://lumman.co/mcp/multi-calendar) `https://calendar.lumman.co/mcp`
   [![Multi Calendar MCP connector](https://glama.ai/mcp/connectors/co.lumman/calendar/badges/score.svg)](https://glama.ai/mcp/connectors/co.lumman/calendar)
   🔐 - Find free time and manage events across Outlook.com, Microsoft 365 and Google calendars, with booking pages and polls.
