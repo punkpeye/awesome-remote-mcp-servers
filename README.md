@@ -2050,6 +2050,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Polidict](https://polidict.com) `https://api.polidict.com/mcp`
   [![Polidict MCP connector](https://glama.ai/mcp/connectors/io.github.solomkinmv/polidict/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.solomkinmv/polidict)
   🔓 - Save words to your vocabulary, look up meanings and images, and practice them with spaced repetition.
+- [QuizClap](https://quizclap.com/ai-guide) `https://quizclap.com/mcp`
+  [![QuizClap MCP connector](https://glama.ai/mcp/connectors/io.github.NusaAI/quizclap/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.NusaAI/quizclap)
+  🔓 - Run live classroom quizzes, polls and anonymous Q&A with LaTeX math and Moodle import. OAuth 2.1 or API key.
 - [SchoolOrder](https://schoolorder.kr) `https://schoolorder.kr/mcp`
   [![SchoolOrder MCP connector](https://glama.ai/mcp/connectors/io.github.speak-able/schoolorder-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.speak-able/schoolorder-catalog)
   🔓 - Search AI and edtech subscriptions Korean schools can buy, with term prices, quote links and S2B purchase guides.
