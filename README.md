@@ -5558,6 +5558,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Unique Domains](https://unique.domains/api/mcp) `https://mcp.unique.domains/mcp`
   [![Unique Domains MCP connector](https://glama.ai/mcp/connectors/domains.unique/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/domains.unique/mcp-server)
   🔓 - Is a domain name taken, what nine registrars charge for it, and its renewal traps, from 37 million names read daily.
+- [Unstuck](https://unstuckapi.com) `https://unstuckapi.com/mcp`
+  [![Unstuck MCP connector](https://glama.ai/mcp/connectors/com.unstuckapi/unstuck/badges/score.svg)](https://glama.ai/mcp/connectors/com.unstuckapi/unstuck)
+  🔑 - Lead finding for agents: tech leads, email find/verify, Maps, SEC, and web search.
 - [URLpipe](https://urlpipe.dev/mcp-server) `https://urlpipe.dev/mcp`
   [![URLpipe MCP connector](https://glama.ai/mcp/connectors/dev.urlpipe/urlpipe/badges/score.svg)](https://glama.ai/mcp/connectors/dev.urlpipe/urlpipe)
   🔓 - Read any page after its JavaScript runs: Markdown, screenshots, metadata and Lighthouse. Tool calls need a free API key.
