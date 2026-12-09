@@ -6087,6 +6087,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FootballGPT](https://footballgpt.co/chatgpt) `https://footballgpt.co/api/mcp/stream`
   [![FootballGPT MCP connector](https://glama.ai/mcp/connectors/co.footballgpt/footballgpt/badges/score.svg)](https://glama.ai/mcp/connectors/co.footballgpt/footballgpt)
   🔐 - Football coaching advice, session plans and animated practices, using your FootballGPT coaching profile.
+- [GridIron Data](https://www.gridirondata.com/pages/guide-mcp.html) `https://api.gridirondata.com/mcp`
+  [![GridIron Data MCP connector](https://glama.ai/mcp/connectors/io.github.avansledright/gridiron-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.avansledright/gridiron-data)
+  🔐 - NFL fantasy projections, stats, snap shares, injuries and player-prop odds; tool calls need a free account.
 - [MYOPL Pickleball Knowledge](https://myopl.net/opl-intelligence/connect-your-ai/) `https://api.myopl.net/mcp`
   [![MYOPL Pickleball Knowledge MCP connector](https://glama.ai/mcp/connectors/net.myopl/pickleball-public-knowledge/badges/score.svg)](https://glama.ai/mcp/connectors/net.myopl/pickleball-public-knowledge)
   🔓 - Official 2026 USA Pickleball rules, free 4-decimal player ratings, and court/club directory.
