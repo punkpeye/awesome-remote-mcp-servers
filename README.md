@@ -3624,6 +3624,48 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Akashi Notari](https://akashi-notari.com) `https://anchor.akashi-notari.com/mcp`
   [![Akashi Notari MCP connector](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari)
   🔓 - Proof of existence for files: anchor a SHA-256 hash on Base and look up proofs; an anchor costs $0.01 over x402.
+- [Amacunia Biennial Update Sentinel](https://mcs150.amacunia.fr/) `https://mcs150.amacunia.fr/mcp`
+  [![Amacunia Biennial Update Sentinel MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/usdot-mcs150-biennial-update-deadline/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/usdot-mcs150-biennial-update-deadline)
+  🔓 - Next MCS-150 biennial update due date for a USDOT number, and whether the last was missed; $0.005 per call over x402.
+- [Amacunia Carrier Status History](https://carrier-history.amacunia.fr/) `https://carrier-history.amacunia.fr/mcp`
+  [![Amacunia Carrier Status History MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/usdot-carrier-status-history/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/usdot-carrier-status-history)
+  🔓 - A US carrier's FMCSA registration status on a past date and what changed since; the lookup is paid over x402.
+- [Amacunia CLIA Certificate Renewal Sentinel](https://clia.amacunia.fr/) `https://clia.amacunia.fr/mcp`
+  [![Amacunia CLIA Certificate Renewal Sentinel MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/clia-laboratory-certificate-expiration-renewal/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/clia-laboratory-certificate-expiration-renewal)
+  🔓 - CLIA certificate expiry of a US clinical laboratory and whether its renewal window is open; $0.01 per call over x402.
+- [Amacunia Deadline Rules](https://deadline-rules.amacunia.fr/) `https://deadline-rules.amacunia.fr/mcp`
+  [![Amacunia Deadline Rules MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/legal-deadline-rules-mcs150-bodacc-insolvency/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/legal-deadline-rules-mcs150-bodacc-insolvency)
+  🔓 - Free: last day and rule text for US MCS-150 updates, French insolvency claims and creditor objections.
+- [Amacunia Disaster Deadline Sentinel](https://disasters.amacunia.fr/) `https://disasters.amacunia.fr/mcp`
+  [![Amacunia Disaster Deadline Sentinel MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/us-disaster-relief-deadlines/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/us-disaster-relief-deadlines)
+  🔓 - FEMA assistance deadline and IRS postponed tax date for a US county disaster; $0.01 per call over x402.
+- [Amacunia NPDES Permit Renewal Sentinel](https://npdes.amacunia.fr/) `https://npdes.amacunia.fr/mcp`
+  [![Amacunia NPDES Permit Renewal Sentinel MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/npdes-permit-expiration-renewal-application-deadline/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/npdes-permit-expiration-renewal-application-deadline)
+  🔓 - Renewal application due date of a US NPDES water discharge permit, and whether it binds; $0.01 per call over x402.
+- [Amacunia Operating Authority Sentinel](https://authority.amacunia.fr/) `https://authority.amacunia.fr/mcp`
+  [![Amacunia Operating Authority Sentinel MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/usdot-carrier-operating-authority-insurance/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/usdot-carrier-operating-authority-insurance)
+  🔓 - US carrier operating authority, insurance on file, suspension and MCS-150 status; from $0.01 per call over x402.
+- [Amacunia Public Company Filing Deadlines](https://filing-deadlines.amacunia.fr/) `https://filing-deadlines.amacunia.fr/mcp`
+  [![Amacunia Public Company Filing Deadlines MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/10-k-10-q-8-k-form-4-filing-deadlines/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/10-k-10-q-8-k-form-4-filing-deadlines)
+  🔓 - Due dates and on-time verdicts for US public company filings (10-K, 10-Q, 8-K, Form 4); from $0.01 per call over x402.
+- [Amacunia Revalidation Deadline Sentinel](https://revalidation.amacunia.fr/) `https://revalidation.amacunia.fr/mcp`
+  [![Amacunia Revalidation Deadline Sentinel MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/medicare-npi-enrollment-revalidation-due-date/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/medicare-npi-enrollment-revalidation-due-date)
+  🔓 - Medicare revalidation due date of a US provider NPI and whether CMS has set it; $0.01 per call over x402.
+- [Amacunia Sentinelle catnat](https://catnat.amacunia.fr/) `https://catnat.amacunia.fr/mcp`
+  [![Amacunia Sentinelle catnat MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/france-catnat-natural-disaster-claim-deadline/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/france-catnat-natural-disaster-claim-deadline)
+  🔓 - French CatNat natural-disaster decrees per commune and the insurance claim deadline; $0.01 per call over x402.
+- [Amacunia Sentinelle créances](https://creances.amacunia.fr/) `https://creances.amacunia.fr/mcp`
+  [![Amacunia Sentinelle créances MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/bodacc-insolvency-claim-deadline/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/bodacc-insolvency-claim-deadline)
+  🔓 - French insolvency notices (BODACC) per company and the creditor claim filing deadline; $0.01 per call over x402.
+- [Amacunia Sentinelle oppositions](https://oppositions.amacunia.fr/) `https://oppositions.amacunia.fr/mcp`
+  [![Amacunia Sentinelle oppositions MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/bodacc-creditor-opposition-deadline/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/bodacc-creditor-opposition-deadline)
+  🔓 - French business sales and mergers (BODACC) and the creditors' objection deadline; $0.01 per call over x402.
+- [Amacunia Sentinelle phyto](https://phyto.amacunia.fr/) `https://phyto.amacunia.fr/mcp`
+  [![Amacunia Sentinelle phyto MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/france-phyto-pesticide-grace-period/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/france-phyto-pesticide-grace-period)
+  🔓 - Whether a French pesticide is still sellable or usable per Anses E-Phy, and until when; $0.01 per call over x402.
+- [Amacunia Sentinelle syndic](https://syndic.amacunia.fr/) `https://syndic.amacunia.fr/mcp`
+  [![Amacunia Sentinelle syndic MCP connector](https://glama.ai/mcp/connectors/fr.amacunia/france-condominium-syndic-mandate-end/badges/score.svg)](https://glama.ai/mcp/connectors/fr.amacunia/france-condominium-syndic-mandate-end)
+  🔓 - Current syndic and mandate end date of a French condominium, or by area; from $0.01 per call over x402.
 - [Antevo Trademark](https://antevo.ch/trademark/) `https://trademark.antevo.ch/mcp`
   [![Antevo Trademark MCP connector](https://glama.ai/mcp/connectors/ch.antevo/trademark/badges/score.svg)](https://glama.ai/mcp/connectors/ch.antevo/trademark)
   🔓 - Checks a brand name across 50+ national and regional trademark registers, with each office's opposition deadline.
