@@ -5799,6 +5799,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Sanctions-screening signal for AI agents: check a person or organization against OFAC and EU lists.
 - [Semgrep](https://semgrep.dev) `https://mcp.semgrep.ai/mcp`
   🔐 - Scan code for security and correctness findings with Semgrep rules.
+- [ShipGuard x402](https://shipguard.psyverse.fun) `https://shipguard.psyverse.fun/mcp`
+  [![ShipGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/shipguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/shipguard-x402)
+  🔓 - Scan live web apps for exposed .env/.git, Supabase service_role JWT leaks, client JS secrets, and CORS/CSP headers.
 - [Site Passport](https://sitepassport.org) `https://sitepassport.org/.well-known/mcp.json`
   [![Site Passport MCP connector](https://glama.ai/mcp/connectors/org.sitepassport/check-wordpress-agent-readiness/badges/score.svg)](https://glama.ai/mcp/connectors/org.sitepassport/check-wordpress-agent-readiness)
   🔓 - Check whether AI agents can safely operate a WordPress site: llms.txt, robots.txt and schema.org.
