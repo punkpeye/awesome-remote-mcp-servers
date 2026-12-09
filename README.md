@@ -4989,6 +4989,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GetSales](https://getsales.io/blog/outreach-mcp-server/) `https://mcp2.getsales.io/mcp/public`
   [![GetSales MCP connector](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp)
   🔐 - Drive a GetSales workspace: tables, people, companies, enrichment, workflows, inbox, tasks, signals.
+- [HTF Agentic Website Business Contact Review](https://apify.com/apifmcpfactory/website-business-contact-review) `https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review`
+  [![HTF Agentic Website Business Contact Review MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/website-business-contact-review/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/website-business-contact-review)
+  🔐 - Find published organisation inboxes, telephone links and contact forms with their source pages.
 - [Leadbase](https://www.leadbase.io) `https://www.leadbase.io/api/mcp`
   [![Leadbase MCP connector](https://glama.ai/mcp/connectors/io.leadbase/leadbase/badges/score.svg)](https://glama.ai/mcp/connectors/io.leadbase/leadbase)
   🔐 - Find qualified B2B leads, research DACH companies and enrich contacts with sources in editable sheets.
