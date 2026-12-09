@@ -2645,6 +2645,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kunkafa](https://kunkafa.com) `https://kunkafa.com/mcp`
   [![Kunkafa MCP connector](https://glama.ai/mcp/connectors/com.kunkafa/kunkafa/badges/score.svg)](https://glama.ai/mcp/connectors/com.kunkafa/kunkafa)
   🔓 - Market forecasts for stocks, crypto, gold, oil and FX with Kunkafa's confidence and track record; data needs OAuth.
+- [Kuotia](https://kuotia.com/servidor-mcp/) `https://kuotia.com/mcp`
+  [![Kuotia MCP connector](https://glama.ai/mcp/connectors/com.kuotia/kuotia/badges/score.svg)](https://glama.ai/mcp/connectors/com.kuotia/kuotia)
+  🔓 - Spanish tax deadlines, cuota de autónomos and IRPF estimates, and sourced guides for autónomos in Spain.
 - [Kyrodata](https://kyrodata.com) `https://mcp.kyrodata.com/mcp`
   [![Kyrodata MCP connector](https://glama.ai/mcp/connectors/com.kyrodata/kyrodata/badges/score.svg)](https://glama.ai/mcp/connectors/com.kyrodata/kyrodata)
   🔐 - Brazilian exports and imports by HS code and partner, plus crop production, climate and commodity forecasts.
