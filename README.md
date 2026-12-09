@@ -3350,6 +3350,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [HTF Agentic Workday Jobs API](https://apify.com/apifmcpfactory/workday-jobs-api) `https://mcp.apify.com?tools=apifmcpfactory/workday-jobs-api`
+  [![HTF Agentic Workday Jobs API MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/workday-jobs-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/workday-jobs-api)
+  🔐 - Collect Workday careers listings as JSON or CSV, with job details, change detection and hiring reports.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
