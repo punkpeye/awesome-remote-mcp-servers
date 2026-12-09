@@ -2517,6 +2517,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FLOPS Index](https://app.flopsindex.com/i/) `https://app.flopsindex.com/mcp`
   [![FLOPS Index MCP connector](https://glama.ai/mcp/connectors/com.flopsindex.app/flopsindex-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.flopsindex.app/flopsindex-mcp)
   🔓 - Indicative GPU rental reference prices (spot, on-demand, DePIN), refreshed every 6 hours, each with a verify URL.
+- [FlowFin 360](https://flowfin360.de/funktionen/mcp-ki-agenten) `https://flowfin360.de/api/mcp`
+  [![FlowFin 360 MCP connector](https://glama.ai/mcp/connectors/de.flowfin360/flow-fin-360/badges/score.svg)](https://glama.ai/mcp/connectors/de.flowfin360/flow-fin-360)
+  🔑 - German GoBD accounting, DATEV export, PSD2 banking, e-invoicing & ERP with 204 fail-closed RBAC tools.
 - [FocusPulse](https://www.focuspulse.pro/mcp-docs.html) `https://mcp.focuspulse.pro/mcp`
   [![FocusPulse MCP connector](https://glama.ai/mcp/connectors/pro.focuspulse/focuspulse/badges/score.svg)](https://glama.ai/mcp/connectors/pro.focuspulse/focuspulse)
   🔓 - India and US news stories linked to listed companies, commodities and indices, with sources.
