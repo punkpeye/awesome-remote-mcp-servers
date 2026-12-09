@@ -4893,6 +4893,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Haulest](https://haulest.com/developers/mcp) `https://haulest.com/mcp`
   [![Haulest MCP connector](https://glama.ai/mcp/connectors/com.haulest/haulest/badges/score.svg)](https://glama.ai/mcp/connectors/com.haulest/haulest)
   🔓 - Moving cost ranges, reviewed movers, USDOT and Companies House licence checks, guides, and quote requests.
+- [Home Toolkit](https://hometoolkit.org/mcp) `https://hometoolkit.org/mcp`
+  [![Home Toolkit MCP connector](https://glama.ai/mcp/connectors/io.github.orthus-studio/hometoolkit-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.orthus-studio/hometoolkit-mcp)
+  🔓 - 20 offline homeowner calculators for HVAC sizing, serial-age decoding, appliance error codes, plumbing, and hazards.
 - [HomeCalc.ca](https://homecalc.ca/connector) `https://homecalc.ca/api/mcp`
   [![HomeCalc.ca MCP connector](https://glama.ai/mcp/connectors/ca.homecalc/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/ca.homecalc/calculators)
   🔓 - 34 read-only Canadian mortgage, tax and home-buying tools, including nationwide land transfer tax coverage.
