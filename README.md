@@ -560,6 +560,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PaintColorHQ](https://www.paintcolorhq.com/api) `https://www.paintcolorhq.com/api/mcp`
   [![PaintColorHQ MCP connector](https://glama.ai/mcp/connectors/io.github.pcameron80/paintcolorhq-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pcameron80/paintcolorhq-mcp)
   🔓 - Find a paint color by name or number and get its closest real equivalents across 13 brands (CIEDE2000).
+- [PaintLoom](https://paintloom.ai/developers) `https://api.paintloom.ai/mcp`
+  [![PaintLoom MCP connector](https://glama.ai/mcp/connectors/ai.paintloom.api/paint-loom/badges/score.svg)](https://glama.ai/mcp/connectors/ai.paintloom.api/paint-loom)
+  🔐 - Turn prompts or photos into 2.5D paint-by-numbers, KDP activity books, Cricut SVGs, parallax packs, and timelapses.
 - [PaletteGet](https://paletteget.com/) `https://paletteget-mcp.y7206062.workers.dev/mcp`
   [![PaletteGet MCP connector](https://glama.ai/mcp/connectors/io.github.yang7206/paletteget/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yang7206/paletteget)
   🔓 - Curated app, web and mini program palettes with measured WCAG contrast and CSS variables.
