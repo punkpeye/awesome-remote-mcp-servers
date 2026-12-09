@@ -954,6 +954,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Signatoro](https://signatoro.com) `https://signatoro.com/mcp`
   [![Signatoro MCP connector](https://glama.ai/mcp/connectors/com.signatoro/signatoro/badges/score.svg)](https://glama.ai/mcp/connectors/com.signatoro/signatoro)
   🔓 - Fetch the saved email signature people and their AI agents append to every email they send or draft.
+- [SkipCalls](https://skipcalls.com/for-agents) `https://be.skipcalls.com/mcp`
+  [![SkipCalls MCP connector](https://glama.ai/mcp/connectors/com.skipcalls/skipcalls/badges/score.svg)](https://glama.ai/mcp/connectors/com.skipcalls/skipcalls)
+  🔐 - Configure AI phone receptionists, review calls and transcripts, and manage contacts.
 - [Skysay](https://skysay.ai/docs/mcp) `https://api.skysay.ai/mcp`
   [![Skysay MCP connector](https://glama.ai/mcp/connectors/io.github.skysay-ai/skysay/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.skysay-ai/skysay)
   🔐 - Phone numbers, AI voice calls, SMS and campaigns; country availability varies. 100+ countries covered.
