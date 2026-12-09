@@ -2695,6 +2695,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Marian MCP connector](https://glama.ai/mcp/connectors/com.marianmortgage/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.marianmortgage/mcp)
   🔓 - Pre-launch US mortgage whose rate only goes down: explain it, compare it with refinancing, or join the waitlist.
 
+- [MarketCrew](https://marketcrew.ai) `https://marketcrew.ai/mcp`
+  [![MarketCrew MCP connector](https://glama.ai/mcp/connectors/ai.marketcrew/market-data/badges/score.svg)](https://glama.ai/mcp/connectors/ai.marketcrew/market-data)
+  🔓 - Live quotes, technical indicators, key levels and news for 1,200+ US stocks, ETFs, indices and crypto.
 - [MarketMaster](https://marketmaster.live/developers) `https://api.marketmaster.live/mcp`
   [![MarketMaster MCP connector](https://glama.ai/mcp/connectors/live.marketmaster/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/live.marketmaster/mcp)
   🔓 - Kalshi and Polymarket data: cross-venue matching, arbitrage after fees and whale trades; free key.
