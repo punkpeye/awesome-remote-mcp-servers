@@ -5823,6 +5823,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
+- [vciy](https://vciy.com/mcp) `https://app.vciy.com/api/v1/mcp`
+  [![vciy MCP connector](https://glama.ai/mcp/connectors/ai.voxell/vciy/badges/score.svg)](https://glama.ai/mcp/connectors/ai.voxell/vciy)
+  🔓 - Crush scanner noise against 410k+ CVE receipts, audit fix commits, and verify CycloneDX/OpenVEX against CISA KEV.
 - [vuln-intel](https://vulntel.com) `https://mcp.rozetyp.com/mcp`
   [![vuln-intel MCP connector](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel)
   🔓 - CVE intel for bug-bounty agents: CVE claim fact-checks, attack approaches from HackerOne reports. Free key for calls.
