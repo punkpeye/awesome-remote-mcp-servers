@@ -4084,7 +4084,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Track how ChatGPT, Gemini, Perplexity, Claude and Google AI answers mention your brand, sources and competitors.
 - [PinHeat](https://pinheat.com/docs/api#mcp) `https://pinheat.com/api/mcp`
   [![PinHeat MCP connector](https://glama.ai/mcp/connectors/com.pinheat/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pinheat/mcp)
-  🔑 - Geo-grid Google Maps rank tracker: find a business, run a rank scan, read its rank at every grid point.
+  🔓 🔑 - Geo-grid Google Maps rank tracker: find a business, run a rank scan, read its rank at every grid point.
 - [PixelFlow](https://pixelflow.so/features/mcp?source=awesome_remote) `https://api.pixelflow.so/mcp`
   [![PixelFlow MCP connector](https://glama.ai/mcp/connectors/so.pixelflow/pixelflow/badges/score.svg)](https://glama.ai/mcp/connectors/so.pixelflow/pixelflow)
   🔐 - Server-side conversion tracking for Meta, TikTok, etc. Set up tracking and ask about events.
