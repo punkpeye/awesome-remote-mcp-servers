@@ -5508,6 +5508,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SnoopScan](https://snoopscan.com) `https://api.snoopscan.com/mcp-oauth`
   [![SnoopScan MCP connector](https://glama.ai/mcp/connectors/com.snoopscan/snoopscan/badges/score.svg)](https://glama.ai/mcp/connectors/com.snoopscan/snoopscan)
   🔐 - Scrape, crawl, map and search the web as clean markdown, with schema-validated extraction.
+- [SourceTier](https://sourcetier.com/developers) `https://sourcetier.com/mcp`
+  [![SourceTier MCP connector](https://glama.ai/mcp/connectors/com.sourcetier/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.sourcetier/catalog)
+  🔓 - Technology products, vendors and observed prices with a source and retrieval date for every value.
 - [Sourcey](https://sourcey.com) `https://mcp.sourcey.com/mcp`
   [![Sourcey MCP connector](https://glama.ai/mcp/connectors/com.sourcey/sourcey/badges/score.svg)](https://glama.ai/mcp/connectors/com.sourcey/sourcey)
   🔓 - Search and compare startup credits and offers, inspect their evidence, and read Agent Readiness grades.
