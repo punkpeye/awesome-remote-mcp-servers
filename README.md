@@ -3957,6 +3957,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GoodLeads](https://goodleads.club) `https://mcp.goodleads.club/mcp`
   [![GoodLeads MCP connector](https://glama.ai/mcp/connectors/club.goodleads/new-business-owner-contacts/badges/score.svg)](https://glama.ai/mcp/connectors/club.goodleads/new-business-owner-contacts)
   🔓 - Reach the owner of a newly formed business the morning after the state posts it, from the state's own filing.
+- [Google Ads by Loopthink](https://www.loopthink.ai/connect/google-ads) `https://mcp.eu.loopthink.ai/chatgpt/google-ads`
+  [![Google Ads by Loopthink MCP connector](https://glama.ai/mcp/connectors/ai.loopthink/google-ads/badges/score.svg)](https://glama.ai/mcp/connectors/ai.loopthink/google-ads)
+  🔐 - Google Ads reports on campaigns, keywords and search terms, plus guarded changes that never enable or remove anything.
+- [Google Analytics by Loopthink](https://www.loopthink.ai/connect/google-analytics) `https://mcp.eu.loopthink.ai/chatgpt/google-analytics`
+  [![Google Analytics by Loopthink MCP connector](https://glama.ai/mcp/connectors/ai.loopthink/google-analytics/badges/score.svg)](https://glama.ai/mcp/connectors/ai.loopthink/google-analytics)
+  🔐 - Read-only GA4 reports on sessions, traffic sources, conversions and realtime users.
+- [Google Search Console by Loopthink](https://www.loopthink.ai/connect/google-search-console) `https://mcp.eu.loopthink.ai/chatgpt/google-search-console`
+  [![Google Search Console by Loopthink MCP connector](https://glama.ai/mcp/connectors/ai.loopthink/google-search-console/badges/score.svg)](https://glama.ai/mcp/connectors/ai.loopthink/google-search-console)
+  🔐 - Read-only Search Console reports on queries, pages, clicks, rankings and sitemaps.
 - [GSC Magic](https://gscmagic.com) `https://mcp.gscmagic.com/mcp`
   [![GSC Magic MCP connector](https://glama.ai/mcp/connectors/com.gscmagic/gsc-magic/badges/score.svg)](https://glama.ai/mcp/connectors/com.gscmagic/gsc-magic)
   🔐 - Search Console, Bing, GA4, IndexNow and Core Web Vitals with SEO reports: quick wins, drops, decay, index health.
