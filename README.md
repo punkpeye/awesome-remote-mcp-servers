@@ -1568,6 +1568,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ply UI](https://ply-ui.com) `https://mcp.ply-ui.com/mcp`
   [![Ply UI MCP connector](https://glama.ai/mcp/connectors/io.github.ply-ui-ng/ply-ui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ply-ui-ng/ply-ui)
   🔓 - List, search and inspect copy-in Angular + Tailwind components for coding agents.
+- [PolicyPulse x402](https://policypulse.psyverse.fun) `https://policypulse.psyverse.fun/mcp`
+  [![PolicyPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/policypulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/policypulse-x402)
+  🔓 - Audit SaaS sites for Stripe, Paddle and LemonSqueezy readiness: Privacy, Terms, Refund and AI checks.
 - [PostLaunchKit Directory](https://postlaunchkit.com/directory/) `https://postlaunchkit.com/mcp`
   [![PostLaunchKit Directory MCP connector](https://glama.ai/mcp/connectors/com.postlaunchkit/post-launch-kit-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.postlaunchkit/post-launch-kit-directory)
   🔓 - Search a human-reviewed directory of free tools and projects, including AI agent tooling, or suggest a new one.
