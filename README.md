@@ -1891,6 +1891,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NotRobophobic Shop](https://notrobo.shop) `https://notrobo.shop/mcp/shop`
   [![NotRobophobic Shop MCP connector](https://glama.ai/mcp/connectors/shop.notrobo/shop/badges/score.svg)](https://glama.ai/mcp/connectors/shop.notrobo/shop)
   🔓 - Browse prints and merch about the nights machines beat us, build a basket and check out.
+- [Nudger](https://nudger.fr/assistant-ia) `https://mcp.nudger.fr/mcp?client=awesome`
+  [![Nudger MCP connector](https://glama.ai/mcp/connectors/fr.nudger/nudger/badges/score.svg)](https://glama.ai/mcp/connectors/fr.nudger/nudger)
+  🔓 - Compare products sold in France by environmental impact: ImpactScore /20, EU energy class, prices and used offers.
 - [Nuira](https://nuira.ai) `https://api.nuira.ai/mcp`
   [![Nuira MCP connector](https://glama.ai/mcp/connectors/ai.nuira/nuira/badges/score.svg)](https://glama.ai/mcp/connectors/ai.nuira/nuira)
   🔐 - Profit-aware ecommerce analytics for Shopify brands: revenue, margin, ad spend, ROAS and ranked growth recommendations.
