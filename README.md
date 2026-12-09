@@ -3888,6 +3888,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Distribution MCP connector](https://glama.ai/mcp/connectors/tech.distribution/distribution/badges/score.svg)](https://glama.ai/mcp/connectors/tech.distribution/distribution)
   🔓 - Launch distribution on X: creators on sale by audience and the all in price range per post, no account needed.
 
+- [Fame4You Website-Check](https://www.fame4you.io/website-check#mcp) `https://www.fame4you.io/api/mcp`
+  [![Fame4You Website-Check MCP connector](https://glama.ai/mcp/connectors/io.fame4you/fame4you-seo-and-geo-audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.fame4you/fame4you-seo-and-geo-audit)
+  🔓 - Audit any public website for technical SEO, 24 search & AI crawlers, JSON-LD entities, and GEO visibility.
 - [GrowSurf](https://docs.growsurf.com/build-with-ai) `https://mcp.growsurf.com`
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
