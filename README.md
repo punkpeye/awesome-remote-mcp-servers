@@ -4055,6 +4055,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Miraqo](https://miraqo.io) `https://app.miraqo.io/mcp`
   [![Miraqo MCP connector](https://glama.ai/mcp/connectors/io.github.deleteweb/seo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.deleteweb/seo)
   🔐 - Rankings, audits, backlinks, Search Console and AI visibility for your Miraqo SEO projects.
+- [Mula MCP](https://makemula.ai) `https://mcp.makemula.ai/mcp?preset=demo&compact=1`
+  [![Mula MCP connector](https://glama.ai/mcp/connectors/ai.makemula/mula-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.makemula/mula-mcp)
+  🔓 - Publisher AdOps and yield tools for GAM 360 draft staging, Prebid ortb2 audits, and CTV VAST pods.
+
 - [Nitrosend](https://nitrosend.com) `https://api.nitrosend.com/mcp`
   [![Nitrosend MCP connector](https://glama.ai/mcp/connectors/com.nitrosend/nitrosend/badges/score.svg)](https://glama.ai/mcp/connectors/com.nitrosend/nitrosend)
   🔐 - Draft campaigns and flows, manage audiences, send tests, and inspect results in your Nitrosend account.
