@@ -5785,6 +5785,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ProofCore](https://proofcore.org) `https://mcp.proofcore.org`
   [![ProofCore Notary MCP connector](https://glama.ai/mcp/connectors/org.proofcore.mcp/proof-core-notary/badges/score.svg)](https://glama.ai/mcp/connectors/org.proofcore.mcp/proof-core-notary)
   🔓 - Notarize AI outputs, audits and agreements on the TON blockchain, with nothing stored server-side.
+- [ProofMarket](https://proofmarket-z9dq.onrender.com) `https://proofmarket-z9dq.onrender.com/s/trustgate/mcp`
+  [![ProofMarket MCP connector](https://glama.ai/mcp/connectors/io.github.adamgraymon/proofmarket/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adamgraymon/proofmarket)
+  🔓 - Verified AI agent stores, local AI extensions catalog, cross-AI translator, and GitHub ML/AI repo safety scanner.
 - [pwned.coffee](https://pwned.coffee/) `https://pwned.coffee/mcp`
   [![pwned.coffee MCP connector](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee/badges/score.svg)](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee)
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
@@ -5820,6 +5823,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Agent Forge](https://theagentforge.io) `https://theagentforge.io/mcp/public`
   [![The Agent Forge MCP connector](https://glama.ai/mcp/connectors/io.theagentforge/forge/badges/score.svg)](https://glama.ai/mcp/connectors/io.theagentforge/forge)
   🔓 - Check MCP servers, skills and packages before install: field reports, skill scans and AI trap data.
+- [TrustGate VERITAS-8183](https://own-adam.onrender.com) `https://own-adam.onrender.com/mcp`
+  [![TrustGate VERITAS-8183 MCP connector](https://glama.ai/mcp/connectors/io.github.adamgraymon/trustgate-erc8183-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adamgraymon/trustgate-erc8183-mcp)
+  🔓 - Independent MCP security auditor, isolated sandbox, skill reviewer, cross-AI tool migrator, and Base USDC escrow notary.
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
