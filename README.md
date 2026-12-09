@@ -351,6 +351,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Elicitly](https://www.elicitly.ai) `https://mcp.elicitly.ai/mcp`
   [![Elicitly MCP connector](https://glama.ai/mcp/connectors/ai.elicitly/pro/badges/score.svg)](https://glama.ai/mcp/connectors/ai.elicitly/pro)
   🔐 - Human-in-the-loop confirmations, forms and durable approvals that reach any device, with an audit trail.
+- [Flutch Share](https://share.flutch.ai) `https://share.flutch.ai/mcp`
+  [![Flutch Share MCP connector](https://glama.ai/mcp/connectors/ai.flutch/share/badges/score.svg)](https://glama.ai/mcp/connectors/ai.flutch/share)
+  🔐 - Send documents between people's AI agents, with replies, versions, read receipts and company sharing.
 - [Formstep](https://formstep.io) `https://api.formstep.io/api/mcp`
   [![Formstep MCP connector](https://glama.ai/mcp/connectors/io.github.formstep/formstep-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.formstep/formstep-mcp)
   🔐 - Collect verified customer information with one request: the customer confirms or corrects a branded, prefilled form.
@@ -1396,6 +1399,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fixlight](https://fixlight.fernwaylabs.com/) `https://fixlight.fernwaylabs.com/mcp`
   [![Fixlight MCP connector](https://glama.ai/mcp/connectors/io.github.fernwaylabs/fixlight/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fernwaylabs/fixlight)
   🔓 - Checks a public web page for accessibility problems and explains each one in plain English.
+- [Flutch](https://flutch.ai) `https://mcp.flutch.ai/mcp`
+  [![Flutch MCP connector](https://glama.ai/mcp/connectors/ai.flutch/agents/badges/score.svg)](https://glama.ai/mcp/connectors/ai.flutch/agents)
+  🔐 - Build, change and test customer-facing AI agents, answer people waiting for a human and track spend.
 - [Footgun](https://getfootgun.com) `https://getfootgun.com/api/mcp`
   [![Footgun MCP connector](https://glama.ai/mcp/connectors/com.getfootgun/footgun/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfootgun/footgun)
   🔓 - Dated, verified fixes for known API, platform and AI coding tool breakages, checked before your agent codes.
@@ -3164,6 +3170,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NYCfoodie](https://nycfoodie-production.up.railway.app/) `https://nycfoodie-production.up.railway.app/mcp`
   [![NYCfoodie MCP connector](https://glama.ai/mcp/connectors/app.railway.up.nycfoodie-production/nycfoodie/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.nycfoodie-production/nycfoodie)
   🔓 - Editorial NYC restaurant recommendations: search, compare, guides and ratings.
+- [zetap](https://zetap.shop) `https://mcp.zetap.shop/mcp`
+  [![zetap MCP connector](https://glama.ai/mcp/connectors/shop.zetap/creator/badges/score.svg)](https://glama.ai/mcp/connectors/shop.zetap/creator)
+  🔐 - Run a recipe site, Instagram and Telegram auto-replies and Instagram stats for food creators.
 
 ### 🎮 <a name="gaming"></a>Gaming
 
