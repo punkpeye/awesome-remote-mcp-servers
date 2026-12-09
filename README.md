@@ -748,6 +748,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fiskmas](https://fiskmas.dev) `https://mcp.fiskmas.dev/mcp`
   [![Fiskmas MCP connector](https://glama.ai/mcp/connectors/dev.fiskmas/fiskmas/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fiskmas/fiskmas)
   🔓 - Create, deploy and monitor Docker apps on live HTTPS URLs.
+- [Floo](https://getfloo.com) `https://api.getfloo.com/mcp`
+  [![Floo MCP connector](https://glama.ai/mcp/connectors/com.getfloo/floo/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfloo/floo)
+  🔐 - Build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage.
 - [Floot](https://floot.com) `https://mcp.floot.com/mcp`
   [![Floot MCP connector](https://glama.ai/mcp/connectors/com.floot/floot/badges/score.svg)](https://glama.ai/mcp/connectors/com.floot/floot)
   🔐 - Build React apps with serverless endpoints, Postgres and auth, run SQL, and publish to a live URL.
