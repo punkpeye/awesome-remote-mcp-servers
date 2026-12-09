@@ -2726,6 +2726,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MORVS](https://morvs.ai/api/mcp/) `https://api.morvs.ai/mcp`
   [![MORVS MCP connector](https://glama.ai/mcp/connectors/io.github.morvs-ai/morvs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.morvs-ai/morvs)
   🔓 - Source-linked US public records: SEC filings, FDA recalls, federal enforcement, sanctions and debarment indexes.
+- [Muteware e-invoice tools](https://muteware.com/developers/mcp/#e-invoice) `https://muteware.com/mcp/e-invoice`
+  [![Muteware e-invoice tools MCP connector](https://glama.ai/mcp/connectors/com.muteware/e-invoice-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.muteware/e-invoice-tools)
+  🔓 - Read and check e-invoices as XML: XRechnung, Peppol BIS, ZUGFeRD and Factur-X, with totals, VAT and IBAN.
+- [Muteware finance tools](https://muteware.com/developers/mcp/) `https://muteware.com/mcp`
+  [![Muteware finance tools MCP connector](https://glama.ai/mcp/connectors/com.muteware/finance-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.muteware/finance-tools)
+  🔓 - Check IBANs and EU VAT numbers (VIES), calculate VAT, read e-invoices and make test data for software.
 - [NablaZ Reader](https://read.nablaz.io) `https://read.nablaz.io/mcp`
   [![NablaZ Reader MCP connector](https://glama.ai/mcp/connectors/io.nablaz/reader/badges/score.svg)](https://glama.ai/mcp/connectors/io.nablaz/reader)
   🔓 - Read NablaZ's open record: agent actions under permission, cited onchain. Evidence, not a verdict.
@@ -5389,6 +5395,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MeshArc web crawler](https://mesharc.dev) `https://mcp.mesharc.dev/mcp`
   [![MeshArc web crawler MCP connector](https://glama.ai/mcp/connectors/dev.mesharc/mesharc/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mesharc/mesharc)
   🔐 - Search, scrape and crawl sites to clean markdown, and track what changed between crawls.
+- [Muteware Dutch tenders](https://muteware.com/developers/mcp/#tenders) `https://muteware.com/mcp/tenders`
+  [![Muteware Dutch tenders MCP connector](https://glama.ai/mcp/connectors/com.muteware/dutch-tenders/badges/score.svg)](https://glama.ai/mcp/connectors/com.muteware/dutch-tenders)
+  🔓 - Search and read public tenders in the Netherlands (TenderNed): open calls, awards, deadlines and CPV codes.
 - [NanoParse](https://nanoparse.app) `https://nanoparse.app/mcp`
   [![NanoParse MCP connector](https://glama.ai/mcp/connectors/io.github.nanoparse-dev/nanoparse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nanoparse-dev/nanoparse-mcp)
   🔓 - Read any web page as clean Markdown plus 15 trust signals; $0.005 per page in USDC on Base via x402, 10 free.
