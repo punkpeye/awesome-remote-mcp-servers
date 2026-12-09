@@ -6204,6 +6204,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mazdek AI](https://mazdek.ai) `https://api.mazdek.ai/api/mcp`
   [![mazdek AI MCP connector](https://glama.ai/mcp/connectors/ai.mazdek/mazdek-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mazdek/mazdek-ai)
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
+- [北京智通翻译有限公司](https://zhityun.com/en/developers) `https://api.zhityun.com/api/mcp`
+  [![北京智通翻译有限公司 MCP connector](https://glama.ai/mcp/connectors/io.github.52doho/smartlink-translation/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.52doho/smartlink-translation)
+  🔓 - Look up translation requirements and order progress, estimate costs, and check translator declarations.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
