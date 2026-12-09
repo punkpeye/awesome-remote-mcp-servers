@@ -5338,6 +5338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Horizon](https://horizon.alchemylab.sh/developers) `https://horizon.alchemylab.sh/api/mcp`
   [![Horizon MCP connector](https://glama.ai/mcp/connectors/sh.alchemylab.horizon/briefing/badges/score.svg)](https://glama.ai/mcp/connectors/sh.alchemylab.horizon/briefing)
   🔓 - Daily AI briefing, AI regulation tracker (EU AI Act, US federal & state, UK), regional lenses and search.
+- [HTF Agentic Professional People Evidence Search](https://apify.com/apifmcpfactory/professional-people-evidence-search) `https://mcp.apify.com?tools=apifmcpfactory/professional-people-evidence-search`
+  [![HTF Agentic Professional People Evidence Search MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/professional-people-evidence-search/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/professional-people-evidence-search)
+  🔐 - Find a bounded list of people with public employer evidence and a source link for each match.
 - [Hugging Bay](https://huggingbay.xyz) `https://huggingbay.xyz/api/mcp`
   [![Hugging Bay MCP connector](https://glama.ai/mcp/connectors/io.github.barneywohl/hugging-bay/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.barneywohl/hugging-bay)
   🔓 - Search open models, read license labels, and get hosted file links and SHA-256 hashes.
