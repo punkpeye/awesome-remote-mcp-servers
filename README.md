@@ -2146,6 +2146,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sunrise-Sunset.org](https://sunrise-sunset.org/mcp) `https://api.sunrise-sunset.org/mcp`
   [![Sunrise-Sunset.org MCP connector](https://glama.ai/mcp/connectors/org.sunrise-sunset/sun-times/badges/score.svg)](https://glama.ai/mcp/connectors/org.sunrise-sunset/sun-times)
   🔓 - Sunrise, sunset, twilight, golden hour and moon times for any place and date, worldwide.
+- [Taiwan ESG](https://cubelv.com/en/mcp/taiwan-esg/) `https://app-api.cubelv.com/mcp/taiwan-esg`
+  [![Taiwan ESG MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-esg/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-esg)
+  🔓 - Taiwan ESG in English: company emissions and disclosures, carbon fees, carbon offsets, grid factors.
+- [Taiwan Weather](https://cubelv.com/en/mcp/taiwan-weather/) `https://app-api.cubelv.com/mcp/taiwan-weather`
+  [![Taiwan Weather MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-weather/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-weather)
+  🔓 - Taiwan weather in English: forecasts, typhoons, work and school closures, earthquakes, air quality.
 - [thirdtrail](https://thirdtrail.life/docs/mcp/) `https://thirdtrail.life/mcp`
   [![thirdtrail MCP connector](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail)
   🔓 - Elevation-corrected sunrise, sunset, twilight, moon, solar irradiance, prayer and tide times; paid key to call tools.
@@ -2293,6 +2299,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Taiwan IPO Lottery](https://cubelv.com/en/mcp/taiwan-ipo-lottery/) `https://app-api.cubelv.com/mcp/taiwan-ipo-lottery`
+  [![Taiwan IPO Lottery MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-ipo-lottery/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-ipo-lottery)
+  🔓 - Taiwan IPO share lottery in English: open applications, price spread, draw dates, winning rates.
+- [Taiwan Receipt Lottery](https://cubelv.com/en/mcp/taiwan-receipt-lottery/) `https://app-api.cubelv.com/mcp/taiwan-receipt-lottery`
+  [![Taiwan Receipt Lottery MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-receipt-lottery/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-receipt-lottery)
+  🔓 - Taiwan receipt lottery in English: winning numbers, receipt checks, prize amounts, claim periods.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -2918,9 +2930,21 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Synci](https://synci.io) `https://api.synci.io/mcp`
   [![Synci MCP connector](https://glama.ai/mcp/connectors/io.synci/synci/badges/score.svg)](https://glama.ai/mcp/connectors/io.synci/synci)
   🔐 - Read-only bank, brokerage and crypto accounts: balances, transactions, holdings and connection health.
+- [Taiwan Economy](https://cubelv.com/en/mcp/taiwan-economy/) `https://app-api.cubelv.com/mcp/taiwan-economy`
+  [![Taiwan Economy MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-economy/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-economy)
+  🔓 - Taiwan economic data in English: CPI, business cycle signals, rates, release calendars, NTD rates.
+- [Taiwan ETFs](https://cubelv.com/en/mcp/taiwan-etfs/) `https://app-api.cubelv.com/mcp/taiwan-etfs`
+  [![Taiwan ETFs MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-etfs/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-etfs)
+  🔓 - Taiwan ETF data in English: full holdings, holding changes, distributions, fund size, mutual funds.
+- [Taiwan Futures](https://cubelv.com/en/mcp/taiwan-futures/) `https://app-api.cubelv.com/mcp/taiwan-futures`
+  [![Taiwan Futures MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-futures/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-futures)
+  🔓 - Taiwan futures and options in English: TAIFEX quotes, open interest, put/call ratios, option chains.
 - [Taiwan Market Open Data (Unofficial)](https://twse-mcp.taux.io/) `https://twse-mcp.taux.io/mcp`
   [![Taiwan Market Open Data MCP connector](https://glama.ai/mcp/connectors/io.github.taux-io/twse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.taux-io/twse-mcp)
   🔓 - Unofficial access to Taiwan Stock Exchange and Futures Exchange open data: stock, ETF and futures snapshots, live quotes and 275 datasets.
+- [Taiwan Stocks](https://cubelv.com/en/mcp/taiwan-stocks/) `https://app-api.cubelv.com/mcp/taiwan-stocks`
+  [![Taiwan Stocks MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stocks/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stocks)
+  🔓 - Taiwan stock data in English: TWSE/TPEx quotes, institutional flows, filings, revenue, dividends.
 - [Tapetide](https://tapetide.com/mcp) `https://mcp.tapetide.com/mcp`
   [![Tapetide MCP connector](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp)
   🔐 - Indian stock market research: NSE and BSE quotes, financials, 326-ratio screener, FII/DII flows, options and filings.
@@ -3152,6 +3176,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TableJourney](https://tablejourney.com/agents/) `https://tablejourney.com/mcp`
   [![TableJourney MCP connector](https://glama.ai/mcp/connectors/com.tablejourney/food-travel/badges/score.svg)](https://glama.ai/mcp/connectors/com.tablejourney/food-travel)
   🔓 - Restaurants, markets and street food in 200+ cities, plus food festivals and bookable tours.
+- [Taiwan Restaurants](https://cubelv.com/en/mcp/taiwan-restaurants/) `https://app-api.cubelv.com/mcp/taiwan-restaurants`
+  [![Taiwan Restaurants MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-restaurants/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-restaurants)
+  🔓 - Taiwan restaurants in English: by area, cuisine, price, occasion; phones, websites, hours, map links.
 - [Ullas Opskrifter](https://ullasopskrifter.dk) `https://ullasopskrifter.dk/mcp`
   [![Ullas Opskrifter MCP connector](https://glama.ai/mcp/connectors/dk.ullasopskrifter/recipes/badges/score.svg)](https://glama.ai/mcp/connectors/dk.ullasopskrifter/recipes)
   🔓 - Search and read Danish recipes, ingredients and categories; read-only.
@@ -6410,6 +6437,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StickerByVIN](https://stickerbyvin.com) `https://stickerbyvin.com/mcp`
   [![StickerByVIN MCP connector](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker/badges/score.svg)](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker)
   🔓 - Check if a car's original window sticker (Monroney label) is on file for a VIN, plus recalls.
+- [Taiwan Transit](https://cubelv.com/en/mcp/taiwan-transit/) `https://app-api.cubelv.com/mcp/taiwan-transit`
+  [![Taiwan Transit MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-transit/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-transit)
+  🔓 - Taiwan transit in English: HSR and TRA timetables, fares, delays, metro, bus arrivals, YouBike.
 - [Things To Do API](https://thingstodoapi.com) `https://api.thingstodoapi.com/mcp`
   [![Things To Do API MCP connector](https://glama.ai/mcp/connectors/com.thingstodoapi/events/badges/score.svg)](https://glama.ai/mcp/connectors/com.thingstodoapi/events)
   🔓 - Local events in plain words: concerts, pop-ups, markets and classes, with times, venues and prices.
