@@ -3681,6 +3681,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [klaro.legal](https://klaro.legal/en-us/embed-widget) `https://klaro.legal/api/mcp`
   [![klaro.legal MCP connector](https://glama.ai/mcp/connectors/legal.klaro/document-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/legal.klaro/document-explainer)
   🔓 - Explains contracts, official letters and tax assessments clause by clause in plain language; not legal advice.
+- [KYB Company Registry & OFAC Sanctions](https://apify.com/hgreene624/transatlantic-kyb-sanctions) `https://hgreene624--transatlantic-kyb-sanctions.apify.actor/mcp`
+  [![KYB Company Registry & OFAC Sanctions MCP connector](https://glama.ai/mcp/connectors/io.github.hgreene624/transatlantic-kyb-sanctions/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hgreene624/transatlantic-kyb-sanctions)
+  🔑 - Verify EU, UK, and US companies via official registries, GLEIF LEI ownership trees, VIES VAT, and OFAC/UN/EU.
 - [Lebanese Legislation](https://lebaneselegislation.com/ai/) `https://lebaneselegislation.com/mcp`
   [![Lebanese Legislation MCP connector](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp)
   🔓 - Lebanese laws, articles, court rulings and Official Gazette issues since 1904, in Arabic and French, verbatim.
@@ -3730,6 +3733,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UK Legislation Changes](https://uk-legal-changes.pages.dev) `https://uk-legal-changes.pages.dev/mcp`
   [![UK Legislation Changes MCP connector](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes)
   🔓 - Point-in-time amendment history for 506 UK legislation provisions across employment, equality, consumer and company law.
+- [USPTO & EPO Patent Search](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp) `https://hgreene624--uspto-epo-patent-ip-mcp.apify.actor/mcp`
+  [![USPTO & EPO Patent Search MCP connector](https://glama.ai/mcp/connectors/io.github.hgreene624/uspto-epo-patent-ip-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hgreene624/uspto-epo-patent-ip-mcp)
+  🔑 - Query official USPTO ODP, EPO OPS, and CourtListener for patent claims, DOCDB families, and federal litigation.
 - [Vespper](https://www.vespper.com/) `https://mcp.vespper.com/mcp`
   [![Vespper MCP connector](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp)
   🔐 - Reads .docx files as HTML and writes edits back as native Word tracked changes.
@@ -4977,6 +4983,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alion](https://alion.io/developers/agents) `https://alion.io/mcp`
   [![Alion MCP connector](https://glama.ai/mcp/connectors/io.alion/alion/badges/score.svg)](https://glama.ai/mcp/connectors/io.alion/alion)
   🔐 - Find companies by industry, funding, stack and growth; lookalikes; startup, investor and due-diligence profiles.
+- [B2B Hiring Intent & ATS Compensation](https://apify.com/hgreene624/b2b-hiring-techstack-intent) `https://hgreene624--b2b-hiring-techstack-intent.apify.actor/mcp`
+  [![B2B Hiring Intent & ATS Compensation MCP connector](https://glama.ai/mcp/connectors/io.github.hgreene624/b2b-hiring-techstack-intent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hgreene624/b2b-hiring-techstack-intent)
+  🔑 - Extract live Greenhouse, Lever, Ashby, SmartRecruiters, and Workable jobs, salary bands, DNS SaaS, and SEC Form D.
 - [Datamagnet](https://www.datamagnet.co/mcp/) `https://mcp.datamagnet.co/mcp`
   [![Datamagnet MCP connector](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet/badges/score.svg)](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet)
   🔐 - Live LinkedIn people, company and post data, ICP search and job-change signals for sales and recruiting agents.
@@ -5428,6 +5437,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Parlel](https://parlel.com) `https://api.parlel.com/mcp`
   [![Parlel MCP connector](https://glama.ai/mcp/connectors/com.parlel.api/parlel/badges/score.svg)](https://glama.ai/mcp/connectors/com.parlel.api/parlel)
   🔓 - Free search of people, companies and open roles on an open professional network.
+- [PDF Table Extractor](https://apify.com/hgreene624/pdf-table-json) `https://hgreene624--pdf-table-json.apify.actor/mcp`
+  [![PDF Table Extractor MCP connector](https://glama.ai/mcp/connectors/io.github.hgreene624/pdf-table-json/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hgreene624/pdf-table-json)
+  🔑 - Deterministically extract multi-page PDF tables and merged cells into structured JSON, CSV, and Markdown.
 - [PdfParse](https://pdfparse.net/mcp) `https://mcp.pdfparse.net/mcp`
   [![PdfParse MCP connector](https://glama.ai/mcp/connectors/io.github.PabloG6/pdfparse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PabloG6/pdfparse)
   🔐 - Extract PDFs into structured tables, query saved records, and configure document inbox workflows.
@@ -5669,6 +5681,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Domain Intelligence](https://oti-labs.com/mcp-server) `https://oti-labs.com/mcp`
   [![Domain Intelligence MCP connector](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence)
   🔓 - WHOIS/RDAP, DNS, SSL, live subdomains with IPs and SPF/DMARC/DKIM for any domain; 1,000 free lookups a month.
+- [Domain Tech-Stack & DNS OSINT](https://apify.com/hgreene624/domain-techstack-dns-osint) `https://hgreene624--domain-techstack-dns-osint.apify.actor/mcp`
+  [![Domain Tech-Stack & DNS OSINT MCP connector](https://glama.ai/mcp/connectors/io.github.hgreene624/domain-techstack-dns-osint/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hgreene624/domain-techstack-dns-osint)
+  🔑 - Detect 160+ web technologies, audit SPF/DMARC/DKIM/BIMI email auth, RDAP domain age, TLS certs, and BGP ASN.
 - [DomainCanary](https://domaincanary.com/guides/check-your-domain-from-chatgpt-or-claude) `https://domaincanary.com/mcp`
   [![DomainCanary MCP connector](https://glama.ai/mcp/connectors/com.domaincanary/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.domaincanary/mcp)
   🔓 - Check a domain's DMARC, SPF and DKIM, build an SPF record, explain bounces, read DMARC reports.
