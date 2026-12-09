@@ -3654,6 +3654,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datakoot Regulatory Intel](https://datakoot.com/regulatory-intel) `https://regulatory.datakoot.com/mcp`
   [![Datakoot Regulatory Intel MCP connector](https://glama.ai/mcp/connectors/com.datakoot/federal-register-rules/badges/score.svg)](https://glama.ai/mcp/connectors/com.datakoot/federal-register-rules)
   🔓 - Federal Register rules, proposed rules, notices and executive orders, searchable by agency and term.
+- [Dayanak](https://dayanak.ai/) `https://mcp.dayanak.ai/mcp`
+  [![Dayanak MCP connector](https://glama.ai/mcp/connectors/ai.dayanak/turkish-legal-research/badges/score.svg)](https://glama.ai/mcp/connectors/ai.dayanak/turkish-legal-research)
+  🔐 - Turkish legal research: case law, legislation, regulator decisions; verifies citations and quotes against sources.
 - [Dilligence](https://dilligence.ia.br/agentes) `https://dilligence.ia.br/mcp`
   [![Dilligence MCP connector](https://glama.ai/mcp/connectors/br.ia.dilligence/certidoes/badges/score.svg)](https://glama.ai/mcp/connectors/br.ia.dilligence/certidoes)
   🔓 - Brazilian company clearance certificates (certidões) by CNPJ: fetched from each agency, PDFs read, positives flagged.
