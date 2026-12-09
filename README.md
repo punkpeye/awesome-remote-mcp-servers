@@ -5160,6 +5160,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - One question goes to 3-4 models; a chair returns one verdict with a confidence score and the dissent that held.
 
 ### 🔎 <a name="search--data-extraction"></a>Search & Data Extraction
+- [AIDriveLab AI News](https://ainews.pcfox.cn/agent) `https://ainews.pcfox.cn/api/mcp`
+  🔓 - Real-time bilingual AI industry news, hot-topic clusters, daily/weekly briefings, and structured developer summaries; no auth required.
 
 - [1cent](https://1cent.maxzoa.ru) `https://1cent.maxzoa.ru/mcp`
   [![1cent MCP connector](https://glama.ai/mcp/connectors/ru.maxzoa/1cent/badges/score.svg)](https://glama.ai/mcp/connectors/ru.maxzoa/1cent)
