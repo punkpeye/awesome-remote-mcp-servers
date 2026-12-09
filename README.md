@@ -5699,6 +5699,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [InjectScan](https://api.youraitools.co/injectscan/) `https://api.youraitools.co/injectscan/mcp`
   [![InjectScan MCP connector](https://glama.ai/mcp/connectors/co.youraitools/injectscan/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/injectscan)
   🔓 - Scores text, web pages and MCP tool definitions for prompt injection; 30 free calls/day, then x402 USDC.
+- [Intelliacore](https://intelliacore.fr/en/api/) `https://api.intelliacore.fr/mcp`
+  [![Intelliacore MCP connector](https://glama.ai/mcp/connectors/io.github.HamzaQai/intelliacore-afip/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.HamzaQai/intelliacore-afip)
+  🔓 - Fraud checks (Proven vs Reported) for websites, IBANs, PDF invoices in RAM, brand lookalikes, and crypto wallets.
 - [IP Judge](https://ipjudge.org) `https://ipjudge.org/mcp`
   [![IP Judge MCP connector](https://glama.ai/mcp/connectors/org.ipjudge/ipjudge/badges/score.svg)](https://glama.ai/mcp/connectors/org.ipjudge/ipjudge)
   🔓 - Checks if an IP is residential, datacenter or proxy, and whether ChatGPT, Claude, Gemini or Muse support its region.
