@@ -6094,6 +6094,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![OpenMapp MCP connector](https://glama.ai/mcp/connectors/com.openmapp/openmapp/badges/score.svg)](https://glama.ai/mcp/connectors/com.openmapp/openmapp)
   🔓 - Find US BJJ gyms with weekly schedules, open mats, and visitor drop-in prices.
 
+- [DeuceWire](https://deucewire.com/developers) `https://deucewire.com/mcp`
+  [![DeuceWire tennis data MCP connector](https://glama.ai/mcp/connectors/com.deucewire/tennis/badges/score.svg)](https://glama.ai/mcp/connectors/com.deucewire/tennis)
+  🔓 - Tennis data: today's ATP and WTA matches, Pinnacle and Betfair prices, Elo, player profiles, H2H, Slam entry lines.
 - [DraftKings API](https://draftkingsapi.com) `https://draftkingsapi.com/api/mcp`
   [![DraftKings API MCP connector](https://glama.ai/mcp/connectors/com.draftkingsapi/server/badges/score.svg)](https://glama.ai/mcp/connectors/com.draftkingsapi/server)
   🔓 - Unofficial DraftKings data: Pick6 lines and line moves, DFS salaries, sportsbook odds, EV and arbitrage.
