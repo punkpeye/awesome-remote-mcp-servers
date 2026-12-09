@@ -6404,6 +6404,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SlickTrip](https://slicktrip.com) `https://mcp.slicktrip.com/mcp`
   [![SlickTrip MCP connector](https://glama.ai/mcp/connectors/com.slicktrip/slicktrip/badges/score.svg)](https://glama.ai/mcp/connectors/com.slicktrip/slicktrip)
   🔓 - Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts.
+- [Standard Issue Data](https://standardissuedata.com/vin-lookup-api#example) `https://standardissuedata.com/playground/mcp`
+  [![Standard Issue Data MCP connector](https://glama.ai/mcp/connectors/com.standardissuedata/vehicle-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.standardissuedata/vehicle-data)
+  🔓 - Try a keyless BMW M3 VIN lookup with a $30,000 bid and $30,500 confirmed sale.
 - [Stay Otter](https://stayotter.com/connect) `https://stayotter.com/api/mcp`
   [![Stay Otter MCP connector](https://glama.ai/mcp/connectors/com.stayotter/stay-otter/badges/score.svg)](https://glama.ai/mcp/connectors/com.stayotter/stay-otter)
   🔓 - Vetted stays from Booking.com, Vrbo and Expedia with live totals, the block checked on the map, and price watches.
