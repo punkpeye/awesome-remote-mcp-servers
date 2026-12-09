@@ -4291,6 +4291,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EventSend](https://eventsend.io) `https://eventsend.io/mcp`
   [![EventSend MCP connector](https://glama.ai/mcp/connectors/io.eventsend/eventsend/badges/score.svg)](https://glama.ai/mcp/connectors/io.eventsend/eventsend)
   🔐 - Query your product's event history, delivery health and plan usage, e.g. what failed in checkout today.
+- [Monitor Hub](https://monitorhubs.com/mcp) `https://mcp.monitorhubs.com/mcp`
+  [![Monitor Hub MCP connector](https://glama.ai/mcp/connectors/com.monitorhubs/monitorhub/badges/score.svg)](https://glama.ai/mcp/connectors/com.monitorhubs/monitorhub)
+  🔐 - Check uptime, API and server metrics, review incidents, manage monitors and update status pages.
 - [OpenUptime](https://openuptime.app/docs/mcp) `https://openuptime.app/api/mcp`
   [![OpenUptime MCP connector](https://glama.ai/mcp/connectors/app.openuptime/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.openuptime/mcp)
   🔐 - Manage uptime monitors, incidents and public status pages.
