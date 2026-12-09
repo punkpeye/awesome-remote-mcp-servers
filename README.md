@@ -4935,6 +4935,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NebenkostenPro](https://nebenkostenpro.de/mcp) `https://nebenkostenpro.de/mcp`
   [![NebenkostenPro MCP connector](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten/badges/score.svg)](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten)
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
+- [open深楼市 (Open Shenzhen Real Estate)](https://www.openshenzhen.cn/research/agent) `https://www.openshenzhen.cn/api/research/mcp`
+  [![open深楼市 MCP connector](https://glama.ai/mcp/connectors/io.github.renzheng0415/open-shenloushi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.renzheng0415/open-shenloushi)
+  🔓 - Read-only Shenzhen real estate data: official daily filings, unit prices, inventory, resale samples and rental yields.
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
