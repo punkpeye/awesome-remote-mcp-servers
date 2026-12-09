@@ -5957,6 +5957,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Postmately](https://postmately.com/en/mcp-social-media/) `https://api.postmately.com/mcp`
   [![Postmately MCP connector](https://glama.ai/mcp/connectors/com.postmately/postmately/badges/score.svg)](https://glama.ai/mcp/connectors/com.postmately/postmately)
   🔐 - Make carousels and short videos, schedule and publish them to 10 networks, and read post metrics.
+- [Postmoderno](https://postmoderno.io) `https://mcp.postmoderno.io/mcp`
+  [![Postmoderno MCP connector](https://glama.ai/mcp/connectors/io.postmoderno/postmoderno/badges/score.svg)](https://glama.ai/mcp/connectors/io.postmoderno/postmoderno)
+  🔐 - Draft, preview, schedule and publish posts and threads to your social accounts, with saved voice and strategy notes.
 - [PostNext](https://postnext.io/mcp) `https://mcp.postnext.io/api`
   [![PostNext MCP connector](https://glama.ai/mcp/connectors/io.postnext/postnext/badges/score.svg)](https://glama.ai/mcp/connectors/io.postnext/postnext)
   🔐 - Draft, schedule and publish to X, Instagram, LinkedIn, TikTok and more, plus channel analytics.
