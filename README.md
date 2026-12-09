@@ -2374,6 +2374,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Candor Finance](https://candor.money) `https://api.candor.money/mcp`
   [![Candor Finance MCP connector](https://glama.ai/mcp/connectors/money.candor/candor-finance/badges/score.svg)](https://glama.ai/mcp/connectors/money.candor/candor-finance)
   🔐 - Personal-finance workspace: connected accounts, spending, budgets, goals and investments.
+- [Cashflo.AI](https://gpsfinance.com.au/cashflo-ai/) `https://cashfloai.gpsfinance.com.au/mcp`
+  [![Cashflo.AI MCP connector](https://glama.ai/mcp/connectors/au.com.gpsfinance/cashflo-ai/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.gpsfinance/cashflo-ai)
+  🔓 - Explore, compare and arrange Australian home, business, commercial property, equipment, car and personal finance.
 - [Cashboard Signals](https://cashboard.live/docs/signals-api) `https://cashboard.live/mcp`
   [![Cashboard Signals MCP connector](https://glama.ai/mcp/connectors/live.cashboard/signals/badges/score.svg)](https://glama.ai/mcp/connectors/live.cashboard/signals)
   🔓 - Hyperliquid perps scans, OI movers, funding extremes, Solana swaps; pay per call in USDC via x402, free daily samples.
