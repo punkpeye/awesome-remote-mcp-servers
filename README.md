@@ -1494,6 +1494,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MCP Checkup](https://mcpcheckup.com) `https://mcpcheckup.com/mcp`
   [![MCP Checkup MCP connector](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp)
   🔓 - Look up, check and monitor public MCP servers before connecting, with signed attestations.
+- [MCP Connector Check](https://toolbridge.cloud/mcp-check) `https://toolbridge.cloud/v1/public/mcp-check/mcp`
+  [![MCP Connector Check MCP connector](https://glama.ai/mcp/connectors/cloud.toolbridge/mcp-connector-check/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.toolbridge/mcp-connector-check)
+  🔓 - Find why a remote MCP server won't connect to Claude or ChatGPT: DNS, OAuth discovery, PKCE, registration.
 - [McpStamp Check](https://www.mcpstamp.com/check/) `https://mcp.zovo.one/stamp/mcp`
   [![McpStamp Check MCP connector](https://glama.ai/mcp/connectors/io.github.theluckystrike/mcpstamp-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.theluckystrike/mcpstamp-check)
   🔓 - Scores any remote MCP server for Claude, ChatGPT, Gemini and MCP Registry readiness, with a fix per failed check.
