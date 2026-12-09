@@ -4597,6 +4597,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Soundza](https://soundza.com/developers) `https://mcp.soundza.com/mcp/oauth`
   [![Soundza MCP connector](https://glama.ai/mcp/connectors/com.soundza/soundza/badges/score.svg)](https://glama.ai/mcp/connectors/com.soundza/soundza)
   🔐 - Search and download free sound effects, music and ambience, with rich metadata and previews.
+- [Stagecut](https://stagecut.dev) `https://mcp.stagecut.dev`
+  [![Stagecut MCP connector](https://glama.ai/mcp/connectors/dev.stagecut/launch-film/badges/score.svg)](https://glama.ai/mcp/connectors/dev.stagecut/launch-film)
+  🔐 - Turn live URLs, logged-in screens, or PNGs into beat-locked 1080p/4K60 launch films mastered to -14 LUFS.
 - [StudioSphere Pulse](https://pulse.studiosphere.space) `https://mcp.studiosphere.space/mcp`
   [![StudioSphere Pulse MCP connector](https://glama.ai/mcp/connectors/space.studiosphere/pulse/badges/score.svg)](https://glama.ai/mcp/connectors/space.studiosphere/pulse)
   🔓 - Audio analysis for authorized public URLs: BPM, musical key, and waveform peaks.
