@@ -435,6 +435,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Unl, your why agent](https://unlimitless.ai) `https://api.unlimitless.ai/mcp`
   [![Unl, your why agent MCP connector](https://glama.ai/mcp/connectors/ai.unlimitless/unl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.unlimitless/unl)
   🔐 - Your agents work from what you decided, and why.
+- [UseBeads](https://usebeads.com) `https://usebeads.com/mcp`
+  [![UseBeads MCP connector](https://glama.ai/mcp/connectors/com.usebeads/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.usebeads/mcp)
+  🔓 - A shared task board for coding agents: each claims the next ready task on a lease, and can wait for a person's answer.
 - [Verifi](https://verifi.cloud) `https://verifi.cloud/mcp`
   [![Verifi MCP connector](https://glama.ai/mcp/connectors/cloud.verifi/human-verification/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.verifi/human-verification)
   🔓 - Send a claim to a real human who accepts, rejects or corrects it; paid per request via x402 on Base.
