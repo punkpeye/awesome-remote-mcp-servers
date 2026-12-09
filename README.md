@@ -3350,6 +3350,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Joblumi](https://joblumi.com/mcp/) `https://joblumi.com/api/mcp`
+  [![Joblumi MCP connector](https://glama.ai/mcp/connectors/com.joblumi/career-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.joblumi/career-mcp)
+  🔓 - Grade a CV for German ATS, build a German CV and DIN 5008 cover letter as Word/PDF, check job ads, find jobs in Germany.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
