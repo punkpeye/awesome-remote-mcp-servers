@@ -781,7 +781,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Deploy apps, databases and local AI models to your own machines, read logs, set variables and share apps.
 - [Panes](https://usepanes.com) `https://api.usepanes.com/mcp/agent`
   [![Panes MCP connector](https://glama.ai/mcp/connectors/io.github.logancsack/panes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logancsack/panes)
-  🔑 - Persistent Windows VMs with Excel, Word, PowerPoint, PowerShell, and live desktop control for AI agents.
+  🔓 - Persistent Windows VMs with Excel, Word, PowerPoint, PowerShell, and live desktop control for AI agents.
 - [Pethost](https://pethost.dev) `https://mcp.pethost.dev/mcp`
   [![Pethost MCP connector](https://glama.ai/mcp/connectors/dev.pethost/pethost/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pethost/pethost)
   🔐 - Deploy Docker Compose projects, read their logs and HTTP traffic, and run commands in their containers.
