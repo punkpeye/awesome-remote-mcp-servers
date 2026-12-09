@@ -1865,6 +1865,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Make Parts Now](https://makepartsnow.com/developers) `https://makepartsnow.com/mcp`
   [![Make Parts Now MCP connector](https://glama.ai/mcp/connectors/com.makepartsnow/manufacturing/badges/score.svg)](https://glama.ai/mcp/connectors/com.makepartsnow/manufacturing)
   🔓 - Quote and order custom 3D printed and CNC machined parts from CAD files: SLS, FDM, aluminum and brass, US shipping.
+- [MarginMkr](https://marginmkr.com) `https://mcp.marginmkr.com/mcp`
+  [![MarginMkr MCP connector](https://glama.ai/mcp/connectors/com.marginmkr/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.marginmkr/mcp)
+  🔓 - Audit ecommerce SaaS, payment interchange, US import tariffs, marketplace take rates, sales-tax nexus, and unit margins.
 - [McClipFace](https://mcclipface.com) `https://mcclipface.com/mcp`
   [![McClipFace MCP connector](https://glama.ai/mcp/connectors/co.getclippy/clippy/badges/score.svg)](https://glama.ai/mcp/connectors/co.getclippy/clippy)
   🔓 - Free coupon code lookup for AI assistants. Finds live promo codes for 1,300+ online stores before checkout.
