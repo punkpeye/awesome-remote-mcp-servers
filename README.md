@@ -3203,6 +3203,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GAMES.GG](https://help.games.gg/en/articles/2048414-use-gamesgg-with-your-ai-assistant) `https://mcp.games.gg/mcp`
   [![GAMES.GG MCP connector](https://glama.ai/mcp/connectors/gg.games/games-gg/badges/score.svg)](https://glama.ai/mcp/connectors/gg.games/games-gg)
   🔐 - Game guides, reviews, news, deals and release dates, plus saved games and redeem code alerts.
+- [Herobrain](https://herobrain.net/connect) `https://herobrain.net/mcp`
+  [![Herobrain MCP connector](https://glama.ai/mcp/connectors/net.herobrain/herobrain-ai-minecraft-builder/badges/score.svg)](https://glama.ai/mcp/connectors/net.herobrain/herobrain-ai-minecraft-builder)
+  🔐 - Build Minecraft structures from chat: WorldEdit scripts, renders, a 3D viewer and .schem export.
 - [Ludo.ai](https://ludo.ai/api-mcp-integration) `https://mcp.ludo.ai/mcp`
   [![Ludo.ai MCP connector](https://glama.ai/mcp/connectors/ai.ludo/game-assets/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ludo/game-assets)
   🔓 - Game sprites, spritesheet animations, rigged 3D models, video, music, SFX and voices; generation needs a Ludo API key.
