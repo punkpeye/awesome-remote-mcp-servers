@@ -2610,6 +2610,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [IsraBase](https://israbase.com/developers) `https://israbase.com/mcp`
   [![IsraBase MCP connector](https://glama.ai/mcp/connectors/com.israbase/israbase/badges/score.svg)](https://glama.ai/mcp/connectors/com.israbase/israbase)
   🔓 - Israeli company, nonprofit and partnership registry from data.gov.il: search by name, number, city, year or type.
+- [Itchin Sync](https://itchinsync.com) `https://itchinsync.com/mcp`
+  [![Itchin Sync MCP connector](https://glama.ai/mcp/connectors/io.github.CinianStudios/itchinsync-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CinianStudios/itchinsync-mcp)
+  🔑 - Verified research briefs and instant Snap data checks for AI agents, paid in USDC.
 - [Jithox](https://jithox.com) `https://jithox.com/api/mcp`
   [![Jithox MCP connector](https://glama.ai/mcp/connectors/com.jithox/jithox/badges/score.svg)](https://glama.ai/mcp/connectors/com.jithox/jithox)
   🔓 - Check an invoice payment before an agent pays: IBAN, supplier bank change and Peppol; five tools need no account.
