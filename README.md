@@ -6257,6 +6257,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [China Footnotes](https://chinafootnotes.com) `https://chinafootnotes.com/mcp`
   [![China Footnotes MCP connector](https://glama.ai/mcp/connectors/com.chinafootnotes/china-footnotes/badges/score.svg)](https://glama.ai/mcp/connectors/com.chinafootnotes/china-footnotes)
   🔓 - Sourced, dated travel facts for first-time visitors to China: hours, tickets, booking and passport notes.
+- [DCL Guide](https://dclguide.com) `https://dclguide.com/api/mcp`
+  [![DCL Guide MCP connector](https://glama.ai/mcp/connectors/com.dclguide/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dclguide/mcp)
+  🔓 - Query live Disney Cruise fares, stateroom noise flags, booking windows, gratuities, and restaurant menus.
 - [Déstaire](https://destaire.com) `https://destaire.com/mcp`
   [![Déstaire MCP connector](https://glama.ai/mcp/connectors/com.destaire/destaire/badges/score.svg)](https://glama.ai/mcp/connectors/com.destaire/destaire)
   🔓 - A curated guide to exceptional hotels and private stays, with editorial content and city guides.
