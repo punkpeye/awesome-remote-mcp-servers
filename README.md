@@ -5270,6 +5270,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datacircle](https://datacircle.dev) `https://api.datacircle.dev/mcp`
   [![Datacircle MCP connector](https://glama.ai/mcp/connectors/dev.datacircle/datacircle/badges/score.svg)](https://glama.ai/mcp/connectors/dev.datacircle/datacircle)
   🔓 - Find the best GTM APIs: list every API, see who is best for each, search every plan. Free, no key.
+- [DataToll](https://datatoll.app/) `https://datatoll.app/mcp`
+  [![DataToll MCP connector](https://glama.ai/mcp/connectors/app.datatoll/commercial-intel/badges/score.svg)](https://glama.ai/mcp/connectors/app.datatoll/commercial-intel)
+  🔓 - Public YouTube transcripts, Google Ads creatives, multi-ATS jobs, Shopify prices and stock, and app store reviews; free with no API key (100 calls/24h, up to 50 items/call).
 - [Desearch](https://desearch.ai) `https://mcp.desearch.ai/mcp`
   [![Desearch MCP connector](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch)
   🔓 - AI search, X search and web search for AI agents; tool discovery is open, search calls need a Desearch API key.
