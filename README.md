@@ -6183,6 +6183,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Replai](https://replai.tw/en/guide/connect-ai-agents) `https://api.replai.tw/mcp`
   [![Replai MCP connector](https://glama.ai/mcp/connectors/tw.replai/replai/badges/score.svg)](https://glama.ai/mcp/connectors/tw.replai/replai)
   🔐 - Set up, test and publish an AI customer support Agent for your SaaS product.
+- [Reponly](https://reponly.com/docs/mcp) `https://reponly.com/mcp`
+  [![Reponly MCP connector](https://glama.ai/mcp/connectors/com.reponly/inbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.reponly/inbox)
+  🔐 - Triage and answer live chats from all your websites, track follow-ups, and search what customers ask.
 - [SavantCat Answers](https://savantcat.cn/mcp/) `https://savantcat.cn/mcp`
   [![SavantCat Answers MCP connector](https://glama.ai/mcp/connectors/cn.savantcat/answers/badges/score.svg)](https://glama.ai/mcp/connectors/cn.savantcat/answers)
   🔓 - China's GB/T 47746-2026 AI customer-service standard: clause Q&A, self-check list and filing rules.
