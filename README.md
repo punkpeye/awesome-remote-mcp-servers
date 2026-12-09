@@ -6503,6 +6503,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
+- [ClaudeRewrite](https://removeclaudewatermark.com) `https://removeclaudewatermark.com/api/mcp`
+  [![ClaudeRewrite MCP connector](https://glama.ai/mcp/connectors/io.github.aidevelopers2/claudeclear-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aidevelopers2/claudeclear-mcp)
+  🔐 - Rewrites text in fresh wording with a non-Claude model and strips hidden characters; free allowance, then paid.
 - [Compass OS](https://compass-os.dev/mcp) `https://compass-os.dev/api/mcp`
   [![Compass OS MCP connector](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career/badges/score.svg)](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career)
   🔐 - Your career in your AI app: tracked roles, profile, resumes, wins and interview stories.
