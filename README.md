@@ -3350,6 +3350,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [GCC Domestic](https://www.gccdomestic.com) `https://www.gccdomestic.com/mcp`
+  [![GCC Domestic MCP connector](https://glama.ai/mcp/connectors/com.gccdomestic/gccdomestic/badges/score.svg)](https://glama.ai/mcp/connectors/com.gccdomestic/gccdomestic)
+  🔓 - Find licensed domestic-worker agencies in the six Gulf states, verify a licence and compare maid salaries.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -6242,6 +6245,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Auto.dev](https://www.auto.dev/agents) `https://mcp.auto.dev/mcp`
   [![Auto.dev MCP connector](https://glama.ai/mcp/connectors/dev.auto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.auto/mcp)
   🔐 - Decode VINs, search US dealer listings, and look up specs, OEM build data, recalls, payments and taxes.
+- [BinaSmart](https://bina.et) `https://bina.et/mcp`
+  [![BinaSmart MCP connector](https://glama.ai/mcp/connectors/et.bina/binasmart/badges/score.svg)](https://glama.ai/mcp/connectors/et.bina/binasmart)
+  🔓 - Fixed-price ride quotes and bookings in Addis Ababa, plus Ethiopian jobs, tenders, hotels and pharmacies.
 - [busik.ch](https://busik.ch) `https://busik.ch/api/mcp`
   [![busik.ch MCP connector](https://glama.ai/mcp/connectors/ch.busik/fahrten/badges/score.svg)](https://glama.ai/mcp/connectors/ch.busik/fahrten)
   🔓 - Minibus trips between Ukraine, Germany and Switzerland: search departures, prices, seats and booking links.
