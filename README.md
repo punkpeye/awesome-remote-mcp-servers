@@ -5526,6 +5526,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Surface](https://nova-otter-delta-cloud.grok.me) `https://nova-otter-delta-cloud.grok.me/mcp`
   [![Surface MCP connector](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface/badges/score.svg)](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface)
   🔓 - preflight_url tool that unwraps short links and tells agents whether to fetch or skip a URL.
+- [Talcoe Public Meeting Agendas](https://talcoe.com/mcp#public-meeting-agendas) `https://mcp.apify.com/?tools=talcoe/public-meeting-agendas,talcoe/boarddocs-agendas`
+  [![Talcoe Public Meeting Agendas MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/public-meeting-agendas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/public-meeting-agendas)
+  🔐 - City council, county board and school board agenda items from Legistar, BoardDocs and CivicClerk.
 - [TANDIU](https://www.tandiu.cn) `https://www.tandiu.cn/mcp`
   [![TANDIU MCP connector](https://glama.ai/mcp/connectors/cn.tandiu/data/badges/score.svg)](https://glama.ai/mcp/connectors/cn.tandiu/data)
   🔓 - Daily AI infrastructure data for agents: LLM API prices, GPU rental, self-hosting costs, cloud agents and AI funding.
