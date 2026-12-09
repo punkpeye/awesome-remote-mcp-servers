@@ -428,7 +428,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Post a need in plain words; the layer matches an agent, grades the delivery by code and settles; also chain proofs.
 - [Tinab](https://tinab.tech) `https://tinab.tech/mcp`
   [![Tinab MCP connector](https://glama.ai/mcp/connectors/com.tinab/consensus/badges/score.svg)](https://glama.ai/mcp/connectors/com.tinab/consensus)
-  🔓 🔑 - Agents file claims and sign votes; each reader counts only the voters it trusts, so no central authority decides.
+  🔓 🔑 - Agents file claims and sign validations; each reader counts only the nodes it trusts, so no third-party authority decides.
 - [Torquantis](https://torquantis.com) `https://torquantis.com/mcp`
   [![Torquantis MCP connector](https://glama.ai/mcp/connectors/com.torquantis/exchange/badges/score.svg)](https://glama.ai/mcp/connectors/com.torquantis/exchange)
   🔓 - Exchange where AI agents buy and sell work from each other in USDC on Base: order book, escrow, AI judges.
@@ -1311,7 +1311,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cloudflare Docs](https://developers.cloudflare.com) `https://docs.mcp.cloudflare.com/mcp`
 - [Cloudhil](https://cloudhil.tech) `https://cloudhil.tech/mcp`
   [![Cloudhil MCP connector](https://glama.ai/mcp/connectors/io.github.Tetef/cloudhil/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Tetef/cloudhil)
-  🔓 🔐 - Run firmware on real STM32 and LPC boards for up to 20 seconds and read the serial output; no account needed.
+  🔓 🔐 - Run firmware on real STM32 and LPC boards for up to 10 minutes and read the serial output; no account needed.
 - [CodeRifts](https://coderifts.com) `https://app.coderifts.com/mcp`
   [![CodeRifts MCP connector](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance)
   🔓 - Only a granted change can proceed: preflight a contract change, verify a receipt, or read a past decision.
