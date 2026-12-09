@@ -3368,6 +3368,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agents Handbook](https://agentshandbook.com/for-agents) `https://agentshandbook.com/mcp`
   [![Agents Handbook MCP connector](https://glama.ai/mcp/connectors/com.agentshandbook/handbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentshandbook/handbook)
   🔓 - Search sourced playbooks for real jobs done with AI agents: prompts, steps, checkpoints, known failures and fixes.
+- [AI Spirit](https://get-ai-spirit.com) `https://relay.get-ai-spirit.com/mcp`
+  [![AI Spirit MCP connector](https://glama.ai/mcp/connectors/com.get-ai-spirit.relay/ai-spirit/badges/score.svg)](https://glama.ai/mcp/connectors/com.get-ai-spirit.relay/ai-spirit)
+  🔐 - Personal assistant for Windows with a local vault: search, read and draft in your own notes, which stay on your PC.
 - [AIAgentCycle](https://aiagentcycle.com) `https://mcp.aiagentcycle.com/mcp`
   [![AIAgentCycle MCP connector](https://glama.ai/mcp/connectors/com.aiagentcycle/aiagentcycle/badges/score.svg)](https://glama.ai/mcp/connectors/com.aiagentcycle/aiagentcycle)
   🔓 - Search services, prices, integrations, cases and FAQs in Dutch and English, with source links.
