@@ -6278,6 +6278,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [esimoa](https://www.esimoa.com) `https://api.esimoa.com/mcp`
   [![esimoa MCP connector](https://glama.ai/mcp/connectors/com.esimoa/esim/badges/score.svg)](https://glama.ai/mcp/connectors/com.esimoa/esim)
   🔓 - Search and compare travel eSIM plans by country, days, data, local number and network, with links to buy on esimoa.
+- [EuroCarIndex](https://eurocarindex.com/en/ai-assistants/) `https://eurocarindex.com/mcp`
+  [![EuroCarIndex MCP connector](https://glama.ai/mcp/connectors/com.eurocarindex/prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.eurocarindex/prices)
+  🔓 - Used-car asking prices, price history, depreciation and import costs across eight European markets.
 - [ExplorersMap Travel Log](https://explorersmap.net/mcp) `https://explorersmap.net/mcp`
   [![ExplorersMap Travel Log MCP connector](https://glama.ai/mcp/connectors/net.explorersmap/explorers-map-travel-log/badges/score.svg)](https://glama.ai/mcp/connectors/net.explorersmap/explorers-map-travel-log)
   🔓 - Travel log: mark countries, regions and places, build trips, read stats and rankings; tools need a key.
