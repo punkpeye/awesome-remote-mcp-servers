@@ -2882,9 +2882,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpainCompanyAPI](https://spaincompanyapi.com/docs#mcp) `https://apiempresas.es/api/mcp`
   [![SpainCompanyAPI MCP connector](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas)
   🔓 - Spanish company lookup by tax ID: status, legal form, LEI, revoked tax IDs; KYB and sanctions with an API key.
-- [Vitela: Spanish Listed Companies](https://vitela.ai/mcp/) `https://vitela.ai/mcp`
-  [![Spanish Listed Companies MCP connector](https://glama.ai/mcp/connectors/com.crearsoftware/cotizadas/badges/score.svg)](https://glama.ai/mcp/connectors/com.crearsoftware/cotizadas)
-  🔓 - Annual accounts of Spanish listed companies (Mercado Continuo, BME Growth, BME Scaleup): income statement, balance sheet, cash flow, ratios, rankings and IFRS facts. Read-only.
 - [Stablecoin Scanner](https://stablescan.achivx.com) `https://stablescan.achivx.com/mcp`
   [![Stablecoin Scanner MCP connector](https://glama.ai/mcp/connectors/com.achivx/stablescan/badges/score.svg)](https://glama.ai/mcp/connectors/com.achivx/stablescan)
   🔓 - Stablecoin compliance on 7 chains: issuer freezes, OFAC, exposure and risk, allowances, transfers, wallet graph.
@@ -3017,6 +3014,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VetAgent](https://vetagent.dev) `https://vetagent.dev/mcp`
   [![VetAgent MCP connector](https://glama.ai/mcp/connectors/dev.vetagent/vetagent/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vetagent/vetagent)
   🔓 - Pre-trade crypto token risk check: sell simulation, taxes, liquidity depth and pair age.
+- [Vitela: Listed Companies Worldwide](https://vitela.ai/mcp/) `https://vitela.ai/mcp`
+  [![Vitela MCP connector](https://glama.ai/mcp/connectors/ai.vitela/cotizadas/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vitela/cotizadas)
+  🔓 - Annual accounts of 10,000+ listed companies in 80 countries (SEC, ESEF filings and national exchanges): income statement, balance sheet, cash flow, ratios, rankings and reported XBRL facts. Read-only.
 - [W System EU Business Data](https://wsystem.dev/eu-business-data-mcp-server) `https://api.wsystem.dev/mcp/`
   [![W System EU Business Data MCP connector](https://glama.ai/mcp/connectors/io.github.zifengw/eu-business-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zifengw/eu-business-data-mcp)
   🔓 - EU VAT (VIES), EORI, company registers, EU/UN/OFAC/UK sanctions, KYB and e-invoice checks; 20 free calls/day.
