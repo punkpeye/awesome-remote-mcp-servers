@@ -4461,7 +4461,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dora](https://doravideo.com) `https://doravideo.com/mcp`
   [![Dora MCP connector](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp)
   🔐 - Generate finished AI videos and images from a prompt or a photo.
-- [Eikino](https://eikino.com) `https://eikino.com/mcp`
+- [Easyimate](https://easyimate.com) `https://easyimate.com/mcp`
+  [![Easyimate MCP connector](https://glama.ai/mcp/connectors/com.easyimate/easyimate/badges/score.svg)](https://glama.ai/mcp/connectors/com.easyimate/easyimate)
+    🔐 - Make narrated 2D animated explainer videos in 26 looks and 31 languages.
+  - [Eikino](https://eikino.com) `https://eikino.com/mcp`
   [![Eikino MCP connector](https://glama.ai/mcp/connectors/com.eikino/eikino/badges/score.svg)](https://glama.ai/mcp/connectors/com.eikino/eikino)
   🔓 - Geolocate photos or video frames and check media for AI generation signs.
 - [eroq](https://eroq.ai/mcp) `https://eroq.ai/mcp`
