@@ -6130,6 +6130,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SportAPI](https://sportapi.ai/mcp-server) `https://sportapi.ai/mcp`
   [![SportAPI MCP connector](https://glama.ai/mcp/connectors/ai.sportapi/football/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sportapi/football)
   🔓 - Football fixtures, live scores, standings, lineups, teams and players for 117 leagues; tool calls need a free API key.
+- [SportsReflector](https://sportsreflector.com/developers/mcp) `https://sportsreflector.com/mcp`
+  [![SportsReflector MCP connector](https://glama.ai/mcp/connectors/com.sportsreflector/sports-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.sportsreflector/sports-research)
+  🔓 - Search 422 coaching drills, 212 reaction callouts, 162 AR telemetry metrics, and 31-sport biomechanics benchmarks.
 - [Squadcard](https://squadcard.app/agents) `https://squadcard.app/api/mcp`
   [![Squadcard MCP connector](https://glama.ai/mcp/connectors/io.github.iuliczki/squadcard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.iuliczki/squadcard)
   🔐 - Run a weekly football game: fair teams, fixtures, squads with invite links, who's in and the score.
