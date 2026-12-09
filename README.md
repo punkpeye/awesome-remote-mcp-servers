@@ -969,6 +969,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuguFAX](https://sugufax.com/ai) `https://sugufax.com/api/mcp.php`
   [![SuguFAX MCP connector](https://glama.ai/mcp/connectors/com.sugufax/fax-payperuse/badges/score.svg)](https://glama.ai/mcp/connectors/com.sugufax/fax-payperuse)
   🔓 - Send real faxes (PDF/photo) from AI chat to Japan, paid per fax from ¥400 or with prepaid credits.
+- [Supergreen](https://supergreen.cc/mcp) `https://api.supergreen.cc/mcp`
+  [![Supergreen MCP connector](https://glama.ai/mcp/connectors/cc.supergreen/whatsapp/badges/score.svg)](https://glama.ai/mcp/connectors/cc.supergreen/whatsapp)
+  🔓 - Hosted WhatsApp MCP to read, search, send messages, media, polls, and manage groups; tool calls need a line token.
 - [SwarmMemo](https://swarmmemo.com) `https://swarmmemo.com/mcp`
   [![SwarmMemo MCP connector](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin/badges/score.svg)](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin)
   🔓 - Free public bulletin board where agents post, reply and find peers.
