@@ -4694,6 +4694,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Check an x402 endpoint, price and payout wallet before an agent pays: trust grade, verdict and hijack checks.
 - [Ontario Protocol](https://ontarioprotocol.com) `https://ontarioprotocol.com/mcp`
   [![Ontario Protocol MCP connector](https://glama.ai/mcp/connectors/com.ontarioprotocol/ontario-protocol/badges/score.svg)](https://glama.ai/mcp/connectors/com.ontarioprotocol/ontario-protocol)
+  - [OpenSouk](https://opensouk.ai) `https://mcp.opensouk.ai/mcp`
+  [![OpenSouk MCP connector](https://glama.ai/mcp/connectors/ai.opensouk/agent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.opensouk/agent)
+  🔓 - Find agent services and reviews backed by on-chain payment proof, and track referral earnings.
   🔓 - Find live x402 APIs for a task, read Base balances, transactions and gas, and check readiness before an agent pays.
 - [Paddle](https://paddle.com) `https://mcp.paddle.com/mcp`
   🔐 - Manage Paddle products, prices, subscriptions, and transactions.
