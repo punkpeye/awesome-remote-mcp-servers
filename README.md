@@ -4986,6 +4986,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ficiel](https://ficiel.io/mcp/) `https://bridge.ficiel.io/mcp`
   [![Ficiel MCP connector](https://glama.ai/mcp/connectors/io.ficiel/ficiel/badges/score.svg)](https://glama.ai/mcp/connectors/io.ficiel/ficiel)
   🔐 - Read and search Instagram, WhatsApp and LinkedIn DMs, find prospects left unanswered, prepare follow-ups you approve.
+- [Gemlead](https://gemlead.ai/docs/mcp) `https://gemlead.ai/mcp`
+  [![Gemlead MCP connector](https://glama.ai/mcp/connectors/ai.gemlead/gemlead/badges/score.svg)](https://glama.ai/mcp/connectors/ai.gemlead/gemlead)
+  🔐 - Find and score buyers on X (Twitter), run warm-up and DM campaigns, and answer leads in one inbox with AI replies.
 - [GetSales](https://getsales.io/blog/outreach-mcp-server/) `https://mcp2.getsales.io/mcp/public`
   [![GetSales MCP connector](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp)
   🔐 - Drive a GetSales workspace: tables, people, companies, enrichment, workflows, inbox, tasks, signals.
