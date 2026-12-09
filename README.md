@@ -2824,6 +2824,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![ReportGem MCP connector](https://glama.ai/mcp/connectors/com.reportgem/report-gem-global-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.reportgem/report-gem-global-research)
   🔓 - Search 16M+ global investment bank reports, filings, earnings-call notes and charts; read cited source passages.
 
+- [ReserveWatch](https://thereservewatch.com/developers) `https://thereservewatch.com/mcp`
+  [![ReserveWatch MCP connector](https://glama.ai/mcp/connectors/com.thereservewatch/reserve-watch/badges/score.svg)](https://glama.ai/mcp/connectors/com.thereservewatch/reserve-watch)
+  🔓 - On-chain reserve health for tokenized commodity tokens, with XRPL lending vault tools at activation.
 - [RevExOS](https://revexos.com/mcp) `https://revexos.com/api/mcp`
   [![RevExOS MCP connector](https://glama.ai/mcp/connectors/com.revexos/revexos/badges/score.svg)](https://glama.ai/mcp/connectors/com.revexos/revexos)
   🔓 - Quote-to-cash tools: parse invoices and POs, 3-way match, proration, revenue schedules, dunning emails.
