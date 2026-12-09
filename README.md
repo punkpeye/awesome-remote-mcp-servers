@@ -3851,6 +3851,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Caybl](https://caybl.ai) `https://api.caybl.ai/mcp`
   [![Caybl MCP connector](https://glama.ai/mcp/connectors/ai.caybl/caybl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.caybl/caybl)
   🔐 - Query GA4, Google Ads and Search Console: reports, funnels, search terms, keyword ideas and URL inspection.
+- [Chadix Local SEO](https://mcp.chadix.ai) `https://mcp.chadix.ai/mcp`
+  🔐 - 61-pin Google Maps radius benchmarks (28,538-listing study), 4-engine AI visibility playbooks, and local SEO audits.
+
 - [ChimpanSEO](https://chimpanseo.app) `https://chimpanseo.app/api/mcp`
   [![ChimpanSEO MCP connector](https://glama.ai/mcp/connectors/app.chimpanseo/chimpanseo/badges/score.svg)](https://glama.ai/mcp/connectors/app.chimpanseo/chimpanseo)
   🔓 - Generate, schedule and publish GEO/AEO-optimized articles to WordPress; tools need an account.
