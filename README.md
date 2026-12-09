@@ -3425,6 +3425,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Digital Garden](https://digitalgarden.si/agents/) `https://mcp.digitalgarden.si/mcp`
   [![Digital Garden MCP connector](https://glama.ai/mcp/connectors/si.digitalgarden.mcp/digital-garden-by-alicia-notes/badges/score.svg)](https://glama.ai/mcp/connectors/si.digitalgarden.mcp/digital-garden-by-alicia-notes)
   🔓 - Search and cite Alicia’s notes on WebGPU, three.js, Houdini, glTF, OpenUSD and AI workflows.
+
+- [DIO/ODI MCP](https://mcp.danielberanek.cz/) `https://mcp.danielberanek.cz/mcp`
+  [![DIO/ODI MCP connector](https://glama.ai/mcp/connectors/io.github.dan-beranek/dio-odi-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dan-beranek/dio-odi-mcp)
+  🔓 - Read versioned DIO/ODI reference data, SKOS vocabulary, failure taxonomy and integration mappings.
 - [docs2mcp](https://docs2mcp.com) `https://mcp.docs2mcp.com/mcp`
   [![docs2mcp MCP connector](https://glama.ai/mcp/connectors/com.docs2mcp/docs2mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.docs2mcp/docs2mcp)
   🔐 - Query your own PDFs and documents, with every answer linking to the exact page and region it came from.
