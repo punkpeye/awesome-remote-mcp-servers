@@ -1542,6 +1542,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OpenRouter](https://openrouter.ai) `https://mcp.openrouter.ai/mcp`
   [![OpenRouter MCP connector](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router/badges/score.svg)](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router)
   🔐 - Look up OpenRouter model metadata and pricing, and run completions.
+- [Orpheus](https://useorpheus.com/?utm_source=awesome-remote-mcp-servers&utm_medium=directory&utm_campaign=growth) `https://useorpheus.com/mcp`
+  [![Orpheus MCP connector](https://glama.ai/mcp/connectors/com.useorpheus/orpheus/badges/score.svg)](https://glama.ai/mcp/connectors/com.useorpheus/orpheus)
+  🔑 - Read a workspace's agent sessions, asks and rooms and ask the member a question; no tool types into a terminal.
 - [OtaKit](https://otakit.app) `https://console.otakit.app/mcp`
   [![OtaKit MCP connector](https://glama.ai/mcp/connectors/io.github.OtaKit/otakit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.OtaKit/otakit)
   🔐 - Ship over-the-air updates for Capacitor apps: publish releases with approval, control rollouts, read health, revert.
