@@ -1748,6 +1748,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🛒 <a name="e-commerce"></a>E-Commerce
 
+- [BestPrintOnDemand](https://bestprintondemand.co/data) `https://bestprintondemand.co/mcp`
+  [![BestPrintOnDemand MCP connector](https://glama.ai/mcp/connectors/co.bestprintondemand/print-on-demand-costs/badges/score.svg)](https://glama.ai/mcp/connectors/co.bestprintondemand/print-on-demand-costs)
+  🔓 - Live US and EU print-on-demand base costs, shipping rates, landed costs, price change history, fulfillment turnaround times, and 2026 holiday order cutoffs across Printify, Printful, Gelato, CustomCat, Tapstitch, Gooten, and SPOD.
 - [3Descu](https://quote.3descu.com/) `https://zzamnvhadwibvafqcfpd.supabase.co/functions/v1/mcp`
   [![3Descu MCP connector](https://glama.ai/mcp/connectors/io.github.cadi27tech/3descu-quote/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cadi27tech/3descu-quote)
   🔓 - Quote FDM and SLA 3D printing from an ISO 9001:2015 certified EU factory; measures public STL or OBJ links.
