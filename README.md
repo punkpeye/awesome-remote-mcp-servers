@@ -2924,6 +2924,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tapetide](https://tapetide.com/mcp) `https://mcp.tapetide.com/mcp`
   [![Tapetide MCP connector](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp)
   🔐 - Indian stock market research: NSE and BSE quotes, financials, 326-ratio screener, FII/DII flows, options and filings.
+- [TapTax](https://taptax.co.uk/integrations/claude) `https://api.taptax.co.uk/mcp`
+  [![TapTax MCP connector](https://glama.ai/mcp/connectors/uk.co.taptax/taptax/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.taptax/taptax)
+  🔓 - UK tax for sole traders: tax estimates, tax codes, MTD deadlines and calculators; books and invoices sign in with OAuth.
 - [Tensorust Ontology](https://shop.tensorust.com/mcp) `https://shop.tensorust.com/api/mcp`
   [![Tensorust Ontology MCP connector](https://glama.ai/mcp/connectors/com.tensorust.shop/tensorust-ontology/badges/score.svg)](https://glama.ai/mcp/connectors/com.tensorust.shop/tensorust-ontology)
   🔓 - US company ownership, BDC loan marks, banned-vendor grant exposure and contractor credit from public filings.
