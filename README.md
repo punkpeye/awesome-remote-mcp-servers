@@ -5615,6 +5615,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgenticRail](https://agenticrail.nz/docs/) `https://mcp.agenticrail.nz/`
   [![AgenticRail MCP connector](https://glama.ai/mcp/connectors/nz.agenticrail/gate/badges/score.svg)](https://glama.ai/mcp/connectors/nz.agenticrail/gate)
   🔓 - Gate for AI agent steps: ALLOW or DENY before a step runs, sealed into signed receipts that verify offline.
+- [AI Adoption Controls Framework](https://aacf.adriansaxton.com/) `https://aacf.adriansaxton.com/mcp`
+  [![AI Adoption Controls Framework MCP connector](https://glama.ai/mcp/connectors/com.adriansaxton/aacf/badges/score.svg)](https://glama.ai/mcp/connectors/com.adriansaxton/aacf)
+  🔓 - Look up AI adoption controls, Level 3 criteria and cross-references to ISO/IEC 42001, NIST AI RMF and the EU AI Act.
 - [APIR Agent Verification](https://apir.ai/developers) `https://apir.ai/api/mcp`
   [![APIR Agent Verification MCP connector](https://glama.ai/mcp/connectors/ai.apir/verify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.apir/verify)
   🔓 - Verify an AI agent's signed credential and the human mandate behind it; keys are public for offline checks.
