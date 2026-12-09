@@ -1210,6 +1210,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Push CSV, JSON or Parquet from an agent and get a link a human can explore with filters, SQL and charts.
 
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
+- [OLEG x402 Audit Tools](https://x402.fored.id/) `https://x402.fored.id/mcp`
+  [![foredstudio/oleg-x402-tools MCP server](https://glama.ai/mcp/servers/foredstudio/oleg-x402-tools/badges/score.svg)](https://glama.ai/mcp/servers/foredstudio/oleg-x402-tools)
+  🔓 - 90 pay-per-call Web3, Smart-Contract, DevSecOps, DNS/TLS & AI-readiness security audit APIs (173 MCP tools, 13+ FiatDock services) paid via x402 Base USDC, plus instant web audit at [fored.id/audit](https://fored.id/audit).
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
   [![402cron MCP connector](https://glama.ai/mcp/connectors/com.402cron/402cron/badges/score.svg)](https://glama.ai/mcp/connectors/com.402cron/402cron)
   🔓 - Paid cron for AI agents; paying with x402 USDC on Base issues a management token.
