@@ -6521,6 +6521,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dollea Beauty Coworking](https://coworking.dollea.de/agents/?language=en) `https://coworking.dollea.de/mcp/coworking`
   [![Dollea Beauty Coworking MCP connector](https://glama.ai/mcp/connectors/de.dollea/coworking/badges/score.svg)](https://glama.ai/mcp/connectors/de.dollea/coworking)
   🔓 - Public beauty workspace catalog in Munich; OAuth for personal prices and rental booking.
+- [Dvina](https://dvina.ai/docs/dvina-mcp/overview) `https://mcp.dvina.ai/mcp`
+  [![Dvina MCP connector](https://glama.ai/mcp/connectors/ai.dvina/dvina/badges/score.svg)](https://glama.ai/mcp/connectors/ai.dvina/dvina)
+  🔐 - An AI that lives in your apps, data and computer, sees what matters as it happens, and does the work before you ask.
 - [EasyPDF](https://www.easypdf.fr/ai-assistants) `https://www.easypdf.fr/mcp`
   [![EasyPDF MCP connector](https://glama.ai/mcp/connectors/io.github.Lorenzino69/easypdf/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Lorenzino69/easypdf)
   🔐 - Edit text inside PDFs with fonts and layout kept, then compress, merge, split, convert or translate them.
