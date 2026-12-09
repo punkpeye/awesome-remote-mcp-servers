@@ -5491,6 +5491,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ScrapingBot](https://scrapingbot.io/mcp) `https://scrapingbot.io/api/mcp`
   [![ScrapingBot MCP connector](https://glama.ai/mcp/connectors/io.scrapingbot/scrapingbot/badges/score.svg)](https://glama.ai/mcp/connectors/io.scrapingbot/scrapingbot)
   🔓 - Public TikTok, Instagram, Google and Amazon data, page scraping and AI extraction; a free key unlocks the tools.
+- [SearchPipe](https://searchpipe.tech?utm_source=github-punkpeye-remote&utm_medium=referral) `https://searchpipe.tech/mcp/`
+  [![SearchPipe MCP connector](https://glama.ai/mcp/connectors/tech.searchpipe/searchpipe/badges/score.svg)](https://glama.ai/mcp/connectors/tech.searchpipe/searchpipe)
+  🔑 - Web search API and MCP server for AI agents: ranked results, source URLs, optional AI answers, and claim verification with span-level quotes.
 - [SerpKite](https://serpkite.com/docs/mcp) `https://api.serpkite.com/v1/mcp`
   [![SerpKite MCP connector](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite)
   🔐 - Google web, news, maps, scholar and shopping results, plus public webpages as Markdown, for AI agents. OAuth or API key.
