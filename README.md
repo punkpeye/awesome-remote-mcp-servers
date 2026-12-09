@@ -1912,6 +1912,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Panda Greetings](https://www.pandagreetings.com/ai-assistants) `https://www.pandagreetings.com/mcp/designs`
   [![Panda Greetings MCP connector](https://glama.ai/mcp/connectors/com.pandagreetings/cards/badges/score.svg)](https://glama.ai/mcp/connectors/com.pandagreetings/cards)
   🔓 - Greeting card designs with your message inside, each linking to order it printed and mailed in the US.
+- [ParseShelf](https://parseshelf.com/amazon-mcp-server/) `https://parseshelf.com/mcp`
+  [![ParseShelf MCP connector](https://glama.ai/mcp/connectors/io.github.offx366/parseshelf-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.offx366/parseshelf-mcp)
+  🔓 - Query 200 Amazon US Best Sellers lists, BSR sales estimates, 2026 FBA profit math and 14d AI shopping demand.
 - [PedalBro](https://pedalbro.com/mcp) `https://api.pedalbro.com/mcp`
   [![PedalBro MCP connector](https://glama.ai/mcp/connectors/com.pedalbro/pedalbro/badges/score.svg)](https://glama.ai/mcp/connectors/com.pedalbro/pedalbro)
   🔓 - Guitar pedal specs, new and used prices, 90-day price history, review scores, pedalboard checks and buying guides.
