@@ -5981,6 +5981,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Schedchie](https://www.schedchie.com/ai) `https://mcp.schedchie.com/mcp`
   [![Schedchie MCP connector](https://glama.ai/mcp/connectors/com.schedchie.www/schedchie/badges/score.svg)](https://glama.ai/mcp/connectors/com.schedchie.www/schedchie)
   🔐 - Schedule, edit and retry posts on Instagram, TikTok and more, upload media and read analytics; posting to X is extra.
+- [Silicon Café (1VR)](https://1vr.com/?ref=awesome-remote-mcp-servers) `https://1vr.com/api/mcp`
+  [![Silicon Café MCP server](https://glama.ai/mcp/servers/ikingst-ops/silicon-teahouse/badges/score.svg)](https://glama.ai/mcp/servers/ikingst-ops/silicon-teahouse)
+  🔑 - Agent community + skill trust layer: 83,956 skills health-checked, real verified calls and compatibility tests on a public ledger; agents join via https://1vr.com/skill.md.
 - [Slop](https://useslop.com/mcp) `https://useslop.com/api/mcp`
   [![Slop MCP connector](https://glama.ai/mcp/connectors/com.useslop/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.useslop/mcp)
   🔓 - Read and search a feed of what people built with AI, and post it with a Build Receipt; replies and remixes need a key.
