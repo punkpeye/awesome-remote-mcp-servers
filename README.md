@@ -6842,6 +6842,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 * [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) – servers you run locally
 * [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients) – clients that speak MCP
 * [glama.ai/mcp/connectors](https://glama.ai/mcp/connectors) – searchable directory of remote servers
+- [OLEG x402 Tools](https://x402.fored.id) (`https://x402.fored.id/mcp`) - Remote Streamable HTTP MCP server with 366 pay-per-call (Base USDC x402) DNS/TLS, webhook, GitHub, SEO, and A2A audit tools (`io.github.foredstudio/oleg-x402-tools@2.58.0`).
 
 ## Contributing
 
