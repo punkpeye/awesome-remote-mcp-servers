@@ -704,6 +704,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
+- [AceRDP.io](https://acerdp.io/api-docs) `https://acerdp.io/mcp`
+  [![AceRDP.io MCP connector](https://glama.ai/mcp/connectors/io.acerdp/acerdp/badges/score.svg)](https://glama.ai/mcp/connectors/io.acerdp/acerdp)
+  🔐 - Order, power, renew, upgrade, secure and repair Windows RDP and Linux VPS servers, paid from an account balance.
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
   [![Agentgates Compute MCP connector](https://glama.ai/mcp/connectors/ai.agentgates/compute/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentgates/compute)
   🔓 - Plans, live prices and quotes for confidential VMs (Intel TDX) rented by the hour in USDC over x402.
