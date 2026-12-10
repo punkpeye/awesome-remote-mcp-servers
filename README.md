@@ -6563,6 +6563,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [hedwigAI](https://mcp.hedwigai.com) `https://mcp.hedwigai.com`
   [![hedwigAI MCP connector](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai/badges/score.svg)](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai)
   🔐 - Workbooks that research themselves: buyer lists, weekly reports and KPI trackers, every claim cited and kept current.
+- [HTF Agentic Google Sheets Keyed Reconciliation](https://apify.com/apifmcpfactory/sheet-keyed-reconciliation) `https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation`
+  [![HTF Agentic Google Sheets Keyed Reconciliation MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/sheet-keyed-reconciliation/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/sheet-keyed-reconciliation)
+  🔐 - Preview Google Sheets changes by SKU, verify approved writes, and export the review.
 - [iSomor](https://tryisomor.com/en/mcp) `https://tryisomor.com/api/isomor/mcp`
   [![iSomor MCP connector](https://glama.ai/mcp/connectors/com.tryisomor/i-somor/badges/score.svg)](https://glama.ai/mcp/connectors/com.tryisomor/i-somor)
   🔐 - Translate a user's uploaded text PDFs into English or Chinese and fetch translated or bilingual PDF links.
