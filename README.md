@@ -6563,6 +6563,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [hedwigAI](https://mcp.hedwigai.com) `https://mcp.hedwigai.com`
   [![hedwigAI MCP connector](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai/badges/score.svg)](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai)
   🔐 - Workbooks that research themselves: buyer lists, weekly reports and KPI trackers, every claim cited and kept current.
+- [HTF Agentic LinkedIn Profile Evidence Review](https://apify.com/apifmcpfactory/linkedin-profile-evidence-review) `https://mcp.apify.com?tools=apifmcpfactory/linkedin-profile-evidence-review`
+  [![HTF Agentic LinkedIn Profile Evidence Review MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/linkedin-profile-evidence-review/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/linkedin-profile-evidence-review)
+  🔐 - Review supplied professional records with source references, dates and date warnings.
 - [iSomor](https://tryisomor.com/en/mcp) `https://tryisomor.com/api/isomor/mcp`
   [![iSomor MCP connector](https://glama.ai/mcp/connectors/com.tryisomor/i-somor/badges/score.svg)](https://glama.ai/mcp/connectors/com.tryisomor/i-somor)
   🔐 - Translate a user's uploaded text PDFs into English or Chinese and fetch translated or bilingual PDF links.
