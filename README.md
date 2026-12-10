@@ -4851,6 +4851,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Buzzedin](https://buzzedin.com) `https://buzzedin.com/mcp`
   [![Buzzedin MCP connector](https://glama.ai/mcp/connectors/com.buzzedin/nyc-apartments/badges/score.svg)](https://glama.ai/mcp/connectors/com.buzzedin/nyc-apartments)
   🔓 - Search NYC rental listings and lease takeovers by price, neighborhood, commute and amenities, and start an alert.
+- [Casa × Truth](https://casaxtruth.eu/en/mcp) `https://casaxtruth.eu/mcp`
+  [![Casa × Truth MCP connector](https://glama.ai/mcp/connectors/eu.casaxtruth/casaxtruth/badges/score.svg)](https://glama.ai/mcp/connectors/eu.casaxtruth/casaxtruth)
+  🔓 - Official Spanish data per address: flood zones, radon, noise, seismic code, sunlight and cadastre, with sources.
 - [Casafari Comparables](https://developers.casafari.com/docs/comparables-valuation) `https://platform.casafari.com/mcp/comparables`
   [![Casafari Comparables MCP connector](https://glama.ai/mcp/connectors/com.casafari/comparables/badges/score.svg)](https://glama.ai/mcp/connectors/com.casafari/comparables)
   🔐 - Comparable properties and price estimates for a home in Europe, by address, coordinates or Spanish cadastral reference.
