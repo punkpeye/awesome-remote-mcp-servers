@@ -1264,6 +1264,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Apple RAG MCP](https://apple-rag.com) `https://mcp.apple-rag.com`
   [![Apple RAG MCP connector](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server)
   🔓 - Search official Apple developer docs and WWDC transcripts with RAG and Jev ranking.
+- [asn1click](https://asn1click.com) `https://mcp.asn1click.com/mcp`
+  [![asn1click MCP connector](https://glama.ai/mcp/connectors/com.asn1click/asn1click/badges/score.svg)](https://glama.ai/mcp/connectors/com.asn1click/asn1click)
+  🔓 - Decode, encode, generate and debug ASN.1 messages: ETSI V2X built in (CAM, DENM, CPM…) or your own ASN.1 files.
 - [Astro Docs](https://astro.build) `https://mcp.docs.astro.build/mcp`
   🔓 - Search the Astro documentation.
 - [Atlantic Agentic Labs](https://docs.atlanticagenticlabs.com/mcp/public/) `https://ask.atlanticagenticlabs.com/mcp`
