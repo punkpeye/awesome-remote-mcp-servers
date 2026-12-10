@@ -2909,9 +2909,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stoxly](https://www.stoxlyonline.com/mcp) `https://www.stoxlyonline.com/api/mcp`
   [![Stoxly MCP connector](https://glama.ai/mcp/connectors/io.github.wizard-exe/stoxly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wizard-exe/stoxly)
   🔓 - Free stock and ETF fundamental analysis: 10-criteria score, verdict, and key metrics for any ticker.
-- [Strata](https://strataagent.pythonanywhere.com) `https://strataagent.pythonanywhere.com/mcp`
-  [![Strata MCP connector](https://glama.ai/mcp/connectors/io.github.qhuanwrites/strata-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qhuanwrites/strata-mcp)
-  🔓 - Solana token risk in one call: mint and freeze authority, top-10 holder concentration, liquidity, supply and a 0-100 risk score. Also market data, wallet balances, trending tokens and ticker-to-mint resolution. Free tier, then $0.01 per call via x402 on Base.
 - [SwapWallet](https://swapwallet.app/docs/mcp) `https://swapwallet.app/mcp`
   [![SwapWallet MCP connector](https://glama.ai/mcp/connectors/app.swapwallet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.swapwallet/mcp)
   🔐 - Read balances, P&L and history; request swaps, transfers and withdrawals that the user approves in Telegram.
@@ -3089,10 +3086,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cubicle](https://cubicle.algotrada.com) `https://cubicle.algotrada.com/deck/api/mcp`
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
-
-- [Strata Solana Tools](https://strataagent.pythonanywhere.com/learn) `https://strataagent.pythonanywhere.com/mcp`
-  [![Strata Solana Tools MCP connector](https://glama.ai/mcp/connectors/io.github.qhuanwrites/strata-solana/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qhuanwrites/strata-solana)
-  🔓 - Solana token due diligence: mint and freeze authority, holder concentration, a 0-100 risk score, wallet holdings and paper search. Free tier, no API key.
 
 ### 🍽️ <a name="food--dining"></a>Food & Dining
 
