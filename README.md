@@ -4163,6 +4163,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Segwise](https://segwise.ai/integration-docs/mcp) `https://mcp.segwise.ai/mcp`
   [![Segwise MCP connector](https://glama.ai/mcp/connectors/ai.segwise.mcp/segwise/badges/score.svg)](https://glama.ai/mcp/connectors/ai.segwise.mcp/segwise)
   🔐 - Read-only creative performance, tag-level insights, attribution data, and competitor ad analysis from Segwise.
+- [SentientMail](https://sentientmail.com) `https://app.sentientmail.com/api/mcp`
+  [![SentientMail MCP connector](https://glama.ai/mcp/connectors/com.sentientmail/email-platform/badges/score.svg)](https://glama.ai/mcp/connectors/com.sentientmail/email-platform)
+  🔐 - Email marketing platform: templates, audiences, journeys, and sends, gated by the scopes the account grants.
 - [SEO Expert: Digital Darts](https://www.digitaldarts.com.au/shopify-seo-expert-digital-darts-app/mcp) `https://seo.digitaldarts.com.au/mcp`
   [![SEO Expert: Digital Darts MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/seo-expert/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/seo-expert)
   🔐 - Audit a Shopify store's SEO and fix meta tags, alt text, structured data and broken links from chat.
