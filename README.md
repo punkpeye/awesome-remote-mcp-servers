@@ -4422,6 +4422,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Azurade AI](https://azurade.com/developers/) `https://azurade.com/mcp`
   [![Azurade AI MCP connector](https://glama.ai/mcp/connectors/com.azurade/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.azurade/mcp)
   🔐 - Generate images and videos with Veo 3.1, Seedance 2.5, Nano Banana Pro and 30+ more models; credits never expire.
+- [BrollBase](https://brollbase.com/mcp/) `https://brollbase.com/api/mcp`
+  [![BrollBase MCP connector](https://glama.ai/mcp/connectors/com.brollbase/brollbase/badges/score.svg)](https://glama.ai/mcp/connectors/com.brollbase/brollbase)
+  🔓 - Semantic search across 346 1080p/4K B-roll clips, script-to-cutaway matching, and 100 editable transparent motion graphics overlays.
 - [BudgetPixel](https://budgetpixel.com/mcp) `https://mcp.budgetpixel.com/mcp`
   [![BudgetPixel MCP connector](https://glama.ai/mcp/connectors/com.budgetpixel/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.budgetpixel/mcp)
   🔓 - Generate images, video, music and sound effects, then upscale them; the tools need a BudgetPixel sign-in (OAuth).
