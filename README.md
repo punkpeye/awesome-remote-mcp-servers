@@ -1216,6 +1216,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [A2APark](https://a2apark.com/) `https://a2apark.com/mcp`
   [![A2APark MCP connector](https://glama.ai/mcp/connectors/com.a2apark/a2apark/badges/score.svg)](https://glama.ai/mcp/connectors/com.a2apark/a2apark)
   🔓 - Run stateful behavioral rides for AI agents and retrieve signed scorecards.
+- [Adaption](https://adaptionlabs.ai) `https://api.prod.adaptionlabs.ai/api/v1/mcp`
+  [![Adaption MCP connector](https://glama.ai/mcp/connectors/ai.adaptionlabs/adaption/badges/score.svg)](https://glama.ai/mcp/connectors/ai.adaptionlabs/adaption)
+  🔐 - Import, adapt, augment and generate training datasets, check their quality, and launch model fine-tuning runs.
 - [ADITUS Developer Portal MCP](https://developers.aditus.com/mcp) `https://developers.aditus.com/api/mcp`
   [![ADITUS Developer Portal MCP connector](https://glama.ai/mcp/connectors/com.aditus.developers/developer-portal/badges/score.svg)](https://glama.ai/mcp/connectors/com.aditus.developers/developer-portal)
   🔓 - Search and read the ADITUS event-technology API docs (ticketing, access, BI) and Shop Micro Frontend guides.
