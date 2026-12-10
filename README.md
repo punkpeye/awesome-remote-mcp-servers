@@ -820,6 +820,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vercel](https://vercel.com) `https://mcp.vercel.com`
   [![Vercel MCP connector](https://glama.ai/mcp/connectors/com.vercel/vercel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vercel/vercel-mcp)
   🔐 - Manage Vercel projects, deployments, and logs.
+- [VPSGrade VPS prices](https://vpsgrade.com/ai/) `https://vpsgrade.com/mcp`
+  [![VPSGrade VPS prices MCP connector](https://glama.ai/mcp/connectors/com.vpsgrade/vps-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.vpsgrade/vps-prices)
+  🔓 - Compare VPS plans by true 1 to 3 year cost with renewal prices and dated price history back to 2023.
 - [wawesome](https://wawesome.io) `https://api.wawesome.io/v1/mcp`
   [![wawesome MCP connector](https://glama.ai/mcp/connectors/io.wawesome/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.wawesome/mcp)
   🔐 - Deploy JavaScript Functions and static sites as one version, read invocation logs, and roll back.
