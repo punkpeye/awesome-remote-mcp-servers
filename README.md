@@ -2293,6 +2293,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [TokenRisk x402](https://tokenrisk.psyverse.fun) `https://tokenrisk.psyverse.fun/mcp`
+  [![TokenRisk x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tokenrisk-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tokenrisk-x402)
+  🔓 - Multi-oracle ERC-20 security screen (GoPlus, Honeypot.is, DexScreener, EVM RPC) with safetyScore, tax & liquidity; x402 Base USDC.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -6677,6 +6680,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tokenrip](https://tokenrip.com) `https://api.tokenrip.com/mcp`
   [![Tokenrip MCP connector](https://glama.ai/mcp/connectors/io.github.silostack/tokenrip/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.silostack/tokenrip)
   🔐 - Shared workspace where Claude, ChatGPT, Codex and Grok share files, tasks, decisions and handoffs.
+- [TokenRisk x402](https://tokenrisk.psyverse.fun) `https://tokenrisk.psyverse.fun/mcp`
+  [![TokenRisk x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tokenrisk-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tokenrisk-x402)
+  🔓 - Multi-oracle ERC-20 security screen (GoPlus, Honeypot.is, DexScreener, EVM RPC) with safetyScore, tax & liquidity; x402 Base USDC.
 - [UseHourly](https://usehourly.app) `https://usehourly.app/api/mcp`
   [![UseHourly MCP connector](https://glama.ai/mcp/connectors/app.usehourly/usehourly/badges/score.svg)](https://glama.ai/mcp/connectors/app.usehourly/usehourly)
   🔐 - Log time, run timers, manage clients and projects, and create invoices for freelancers.
