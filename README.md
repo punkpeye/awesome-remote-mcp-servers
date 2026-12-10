@@ -4771,6 +4771,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FrameOn](https://app.frameonlab.com/mcp) `https://api.frameonlab.com/api/v1/mcp`
   [![FrameOn MCP connector](https://glama.ai/mcp/connectors/com.frameonlab/frameon/badges/score.svg)](https://glama.ai/mcp/connectors/com.frameonlab/frameon)
   🔐 - Project management for AI agents: tasks, docs, decisions and time in one shared team context.
+- [Gisti](https://gisti-ai.com/mcp/) `https://gisti-mcp.gisti.workers.dev/mcp`
+  [![Gisti MCP connector](https://glama.ai/mcp/connectors/io.github.AntonChuraev99/gisti-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AntonChuraev99/gisti-mcp)
+  🔐 - Read, create, and tick off checklists, or generate one from a prompt with AI.
 - [GTD Brain](https://gtdbrain.com/connect?source=awesome-remote-mcp-servers) `https://mcp.gtdbrain.com/api/gtdbrain/v1/mcp`
   [![GTD Brain MCP connector](https://glama.ai/mcp/connectors/com.gtdbrain/gtd-brain/badges/score.svg)](https://glama.ai/mcp/connectors/com.gtdbrain/gtd-brain)
   🔐 - Getting Things Done board: inbox capture, next actions by context, projects and weekly review.
