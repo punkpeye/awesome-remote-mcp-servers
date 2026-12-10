@@ -4848,9 +4848,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dominick Prevete: Instant DSCR Term Sheet](https://dominickprevete.com/instant-term-sheet) `https://dominickprevete.com/api/mcp/pricing`
   [![Dominick Prevete: Instant DSCR Term Sheet MCP connector](https://glama.ai/mcp/connectors/com.dominickprevete/instant-term-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.dominickprevete/instant-term-sheet)
   🔓 - Written DSCR term sheets by email for business-purpose loans on 1-4 unit US investment property.
-- [Invariant Earth](https://docs.invariant-ai.com/mcp/installation) `https://api.invariant-ai.com/mcp`
-  [![Invariant Earth MCP connector](https://glama.ai/mcp/connectors/io.github.in-variant/invariant-earth/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.in-variant/invariant-earth)
-  🔐 - Data infrastructure for the physical world: 500+ sources and 1,000+ US fields on land, power, hazards and permits.
 
 - [Dominick Prevete: Instant Fix-and-Flip Term Sheet](https://dominickprevete.com/fix-and-flip-loans#connect) `https://dominickprevete.com/api/mcp/fix-and-flip`
   [![Dominick Prevete: Instant Fix-and-Flip Term Sheet MCP connector](https://glama.ai/mcp/connectors/com.dominickprevete/instant-fix-and-flip-term-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.dominickprevete/instant-fix-and-flip-term-sheet)
@@ -4899,6 +4896,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Irish Rent Check](https://rent-check-production.up.railway.app/) `https://rent-check-production.up.railway.app/mcp`
   [![Irish rent check MCP connector](https://glama.ai/mcp/connectors/app.railway.up.rent-check-production/irish-rent-check/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.rent-check-production/irish-rent-check)
   🔓 - Irish rents by county (CSO/RTB), free; paid town and property-price tools return x402/MPP terms.
+- [Isotach](https://docs.isotach.ai/mcp) `https://api.isotach.ai/mcp`
+  [![Isotach MCP connector](https://glama.ai/mcp/connectors/io.github.isotachai/earth/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.isotachai/earth)
+  🔐 - Data about any US place from an address or coordinate: power, grid, land, parcels and owners, flood, hazards, permits.
 - [Isto Intents](https://istointents.com/assistants/) `https://istointents.com/mcp`
   [![Isto Intents MCP connector](https://glama.ai/mcp/connectors/com.istointents/intents/badges/score.svg)](https://glama.ai/mcp/connectors/com.istointents/intents)
   🔓 - Private standing purchase intents: a portal watches used-car and home listings (SK/CZ), notifies you.
