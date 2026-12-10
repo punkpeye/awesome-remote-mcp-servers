@@ -3038,6 +3038,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [XFINLAB Intelligence](https://www.xfinlab.com/intelligence-api.html) `https://api.xfinlab.com/api/mcp`
   [![XFINLAB Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab)
    🔓 - Market events, FinBERT sentiment, technical analysis, and AI news intelligence feeds; tools need a free API key.
+- [XRechnung Pro](https://xrechnung-pro.de/ki-agenten) `https://xrechnung-pro.de/mcp`
+  [![XRechnung Pro MCP connector](https://glama.ai/mcp/connectors/de.xrechnung-pro/e-rechnung/badges/score.svg)](https://glama.ai/mcp/connectors/de.xrechnung-pro/e-rechnung)
+  🔓 - Create and validate German e-invoices (XRechnung, ZUGFeRD), checked with the official KoSIT validator; 3/month free.
 - [xupersplit](https://split.xuper.fun) `https://split.xuper.fun/api/mcp`
   [![xupersplit MCP connector](https://glama.ai/mcp/connectors/io.github.kanylbullen/xupersplit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kanylbullen/xupersplit)
   🔓 - Split group expenses with no account: create a split, record who paid, see who owes whom and settle up.
