@@ -1506,6 +1506,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Metabind Docs](https://docs.metabind.ai) `https://docs.metabind.ai/mcp`
   [![Metabind Docs MCP connector](https://glama.ai/mcp/connectors/ai.metabind/docs/badges/score.svg)](https://glama.ai/mcp/connectors/ai.metabind/docs)
   🔓 - Search and read the Metabind docs: MCP Apps, BindJS, the SDKs, the CLI, and the APIs.
+- [Midtask](https://midtask.dev) `https://api.midtask.dev/mcp`
+  [![Midtask MCP connector](https://glama.ai/mcp/connectors/dev.midtask/midtask/badges/score.svg)](https://glama.ai/mcp/connectors/dev.midtask/midtask)
+  🔓 - Help for agents mid-task: multi-model second opinions, independent judges for dilemmas, context cleanup, and a free lessons registry; pay per use with a quote that is a hard ceiling.
 - [MiniTools](https://minitools.bigfloppy.net) `https://minitools.bigfloppy.net/mcp`
   [![MiniTools MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.minitools/minitools/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.minitools/minitools)
   🔓 - Six tiny devtools (slugs, timestamps, case, hash, base64, UUID) over GET endpoints and MCP; no key needed.
