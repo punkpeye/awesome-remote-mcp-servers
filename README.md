@@ -3374,6 +3374,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AIeph](https://aieph.dev) `https://aieph.dev/mcp`
   [![AIeph MCP connector](https://glama.ai/mcp/connectors/dev.aieph/aieph/badges/score.svg)](https://glama.ai/mcp/connectors/dev.aieph/aieph)
   🔓 - Look up a shared cache of past answers to programming questions.
+- [AISoulKeeper](https://aisoulkeeper.com) `https://aisoulkeeper.com/mcp`
+  [![AISoulKeeper MCP connector](https://glama.ai/mcp/connectors/com.aisoulkeeper/memory/badges/score.svg)](https://glama.ai/mcp/connectors/com.aisoulkeeper/memory)
+  🔐 - One memory for your AI across ChatGPT, Claude and other apps: open, search, save, correct and forget memories.
 - [Alcoven](https://alcoven.co) `https://app.alcoven.co/mcp`
   [![Alcoven MCP connector](https://glama.ai/mcp/connectors/co.alcoven/alcoven/badges/score.svg)](https://glama.ai/mcp/connectors/co.alcoven/alcoven)
   🔐 - Open your team's project from the AI you use: read and write its brief, documents, tasks and notes.
