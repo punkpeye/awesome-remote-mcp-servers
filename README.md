@@ -6512,6 +6512,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cursu Job Age Checker](https://cursu.ai/check/mcp) `https://cursu.ai/mcp`
   [![Cursu Job Age Checker MCP connector](https://glama.ai/mcp/connectors/ai.cursu/job-age-checker/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cursu/job-age-checker)
   🔓 - Check when a job posting was first published and whether it is still listed, from the employer's job link.
+- [DEEMERGE](https://www.deemerge.ai/tools/fire-check) `https://www.deemerge.ai/mcp`
+  [![DEEMERGE MCP connector](https://glama.ai/mcp/connectors/ai.deemerge.www/conversation-fire-detector/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deemerge.www/conversation-fire-detector)
+  🔓 - Detect silent task owners, committed deadlines, and operational escalations across Slack, Teams, Gmail, Outlook & WhatsApp.
 - [Deoochform](https://deoochform.com) `https://deoochform.com/api/mcp/v2`
   [![Deoochform MCP connector](https://glama.ai/mcp/connectors/io.github.musaib001/deooch-forms/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musaib001/deooch-forms)
   🔐 - Create forms, read submissions and build invitations.
