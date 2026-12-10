@@ -1264,6 +1264,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Apple RAG MCP](https://apple-rag.com) `https://mcp.apple-rag.com`
   [![Apple RAG MCP connector](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server)
   🔓 - Search official Apple developer docs and WWDC transcripts with RAG and Jev ranking.
+- [ArchRay](https://archray.dev) `https://mcp.archray.dev/mcp`
+  [![ArchRay MCP connector](https://glama.ai/mcp/connectors/io.github.loofare/archray/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.loofare/archray)
+  🔓 - Verified minimal-safe-version security upgrade advisories and dependency/middleware triage for AI coding agents.
 - [Astro Docs](https://astro.build) `https://mcp.docs.astro.build/mcp`
   🔓 - Search the Astro documentation.
 - [Atlantic Agentic Labs](https://docs.atlanticagenticlabs.com/mcp/public/) `https://ask.atlanticagenticlabs.com/mcp`
