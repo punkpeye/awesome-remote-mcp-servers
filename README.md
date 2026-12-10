@@ -4759,6 +4759,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [dot•requirements](https://dotrequirements.io) `https://app.dotrequirements.io/mcp`
   [![dot•requirements MCP connector](https://glama.ai/mcp/connectors/io.dotrequirements/dotrequirements/badges/score.svg)](https://glama.ai/mcp/connectors/io.dotrequirements/dotrequirements)
   🔐 - Draft testable requirements specs from chat, style-check them, publish to your team, and see test coverage.
+- [dotts](https://dotts.se/features/mcp-integration/) `https://app.dotts.se/api/mcp`
+  [![dotts MCP connector](https://glama.ai/mcp/connectors/se.dotts/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/se.dotts/mcp)
+  🔐 - Read client feedback pinned on live sites, reply, assign and resolve comments, and run a pre-flight check.
 - [Edworking MCP](https://mcp.edworking.com) `https://mcp.edworking.com/mcp`
   [![Edworking MCP connector](https://glama.ai/mcp/connectors/io.github.Edworking/edworking-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Edworking/edworking-mcp)
   🔐 - Read and manage Edworking projects, tasks, conversations and files with scoped access.
