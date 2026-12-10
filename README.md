@@ -6260,6 +6260,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [China Footnotes](https://chinafootnotes.com) `https://chinafootnotes.com/mcp`
   [![China Footnotes MCP connector](https://glama.ai/mcp/connectors/com.chinafootnotes/china-footnotes/badges/score.svg)](https://glama.ai/mcp/connectors/com.chinafootnotes/china-footnotes)
   🔓 - Sourced, dated travel facts for first-time visitors to China: hours, tickets, booking and passport notes.
+- [Commlo](https://commlo.com/connect) `https://public.commlo.com/mcp`
+  [![Commlo MCP connector](https://glama.ai/mcp/connectors/com.commlo/commute-network/badges/score.svg)](https://glama.ai/mcp/connectors/com.commlo/commute-network)
+  🔓 - Door-to-downtown rail commute times for US home addresses in Chicago, NY/NJ and DC, station access included.
 - [Déstaire](https://destaire.com) `https://destaire.com/mcp`
   [![Déstaire MCP connector](https://glama.ai/mcp/connectors/com.destaire/destaire/badges/score.svg)](https://glama.ai/mcp/connectors/com.destaire/destaire)
   🔓 - A curated guide to exceptional hotels and private stays, with editorial content and city guides.
