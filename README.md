@@ -1302,6 +1302,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ceraph React Native MCP](https://ceraph.dev) `https://mcp.ceraph.dev/mcp`
   [![Ceraph React Native MCP connector](https://glama.ai/mcp/connectors/dev.ceraph.mcp/ceraph-react-native-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ceraph.mcp/ceraph-react-native-mcp)
   🔐 - Let your coding agent test React Native and Expo apps end-to-end on iOS and Android devices, simulators and emulators.
+- [cf-x402-mcp](https://cf-x402-mcp.yan8925298.workers.dev) `https://cf-x402-mcp.yan8925298.workers.dev/mcp`
+  [![cf-x402-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.xgbtxy/cf-x402-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xgbtxy/cf-x402-mcp)
+  🔓 - Pay-per-call developer tools over x402 Base USDC: CI sieve, security triage, web-to-MD, LLM router, and x402 audit.
 - [Cherry Notes](https://cherrynotes.app) `https://api.cherrynotes.app/mcp`
   [![Cherry Notes MCP connector](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes/badges/score.svg)](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes)
   🔐 - Capture features, ideas and tasks on your phone; your AI coding agent picks them up and ships them.
