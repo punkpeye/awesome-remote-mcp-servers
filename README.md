@@ -5482,6 +5482,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Scoutee](https://scoutee.org/en/mcp-public-tenders) `https://scoutee.org/api/mcp/public`
   [![Scoutee MCP connector](https://glama.ai/mcp/connectors/org.scoutee/scoutee/badges/score.svg)](https://glama.ai/mcp/connectors/org.scoutee/scoutee)
   🔓 - Search public tenders across Europe and North America and read notice previews.
+- [ScrapeTable](https://www.scrapetable.com/docs/mcp) `https://www.scrapetable.com/mcp`
+  [![ScrapeTable MCP connector](https://glama.ai/mcp/connectors/com.scrapetable/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.scrapetable/mcp)
+  🔐 - Google Maps business search, website emails and socials, and open data on chains, cars, movies and companies.
 - [ScrapeUnblocker](https://www.scrapeunblocker.com) `https://mcp.scrapeunblocker.com/mcp`
   [![ScrapeUnblocker MCP connector](https://glama.ai/mcp/connectors/com.scrapeunblocker.mcp/scrape-unblocker/badges/score.svg)](https://glama.ai/mcp/connectors/com.scrapeunblocker.mcp/scrape-unblocker)
   🔓 - Fetch pages past anti-bot blocks as HTML or parsed JSON, plus Google search and 100+ site plugins; tools need a key.
