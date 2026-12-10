@@ -4037,6 +4037,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mailzzy](https://mailzzy.com) `https://api.mailzzy.com/crm/mcp/`
   [![Mailzzy MCP connector](https://glama.ai/mcp/connectors/com.mailzzy/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailzzy/mcp)
   🔐 - Build audiences, draft and send email campaigns, manage contacts, segments and templates, and read campaign reports.
+- [Manalens](https://manalens.dev/?utm_source=github&utm_medium=listing&utm_campaign=awesome_remote_mcp) `https://api.manalens.dev/mcp`
+  [![Manalens MCP connector](https://glama.ai/mcp/connectors/dev.manalens/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.manalens/mcp)
+  🔐 - Game analytics and Steam marketing tools: wishlist attribution, funnels, crashes, and launch plans.
 - [Manifold MCP](https://www.manifoldmcp.com) `https://mcp.manifoldmcp.com/mcp`
   [![Manifold MCP connector](https://glama.ai/mcp/connectors/com.manifoldmcp/manifold/badges/score.svg)](https://glama.ai/mcp/connectors/com.manifoldmcp/manifold)
   🔐 - Hosted marketing data with no API keys of your own, pay per call: SEO, AI search, Reddit, social, ads and work emails.
