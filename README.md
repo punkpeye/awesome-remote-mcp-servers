@@ -4443,6 +4443,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ClipFlux](https://clipflux.ai/mcp) `https://mcp.clipflux.ai/mcp`
   [![ClipFlux MCP connector](https://glama.ai/mcp/connectors/ai.clipflux/clipflux/badges/score.svg)](https://glama.ai/mcp/connectors/ai.clipflux/clipflux)
   🔐 - Make faceless YouTube videos and Shorts from chat: script, scenes, voice, captions and posting to YouTube.
+- [ClipSwarm](https://clipswarm.ai) `https://clipswarm.ai/v1/mcp`
+  [![ClipSwarm MCP connector](https://glama.ai/mcp/connectors/ai.clipswarm/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.clipswarm/mcp)
+  🔐 - Turn YouTube, Kick and Twitch streams into captioned vertical shorts, edit clips with an AI editor, schedule social posts and share public watch links.
 - [ClipUGC](https://clipugc.com) `https://clipugc.com/mcp`
   [![ClipUGC MCP connector](https://glama.ai/mcp/connectors/io.github.clipugc/clipugc/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.clipugc/clipugc)
   🔐 - Make UGC videos for mobile apps with AI influencers who keep the same face.
