@@ -1811,6 +1811,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Coupossum](https://coupossum.com) `https://coupossum.com/mcp`
   [![Coupossum MCP connector](https://glama.ai/mcp/connectors/com.coupossum/coupossum/badges/score.svg)](https://glama.ai/mcp/connectors/com.coupossum/coupossum)
   🔓 - Find current coupon codes, deals and products on sale from thousands of online stores, with end dates and countries.
+- [CutFile Preflight](https://cutfile-preflight.vercel.app) `https://cutfile-preflight.vercel.app/mcp`
+  [![CutFile Preflight MCP connector](https://glama.ai/mcp/connectors/app.vercel.cutfile-preflight/cutfile-preflight/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.cutfile-preflight/cutfile-preflight)
+  🔓 - Checks SVG cut files for Cricut Design Space and Etsy digital-download ZIPs against sourced, dated rules.
 - [datawebot](https://www.datawebot.com) `https://mcp.datawebot.com/mcp`
   [![datawebot MCP connector](https://glama.ai/mcp/connectors/com.datawebot/datawebot/badges/score.svg)](https://glama.ai/mcp/connectors/com.datawebot/datawebot)
   🔐 - Product search across online shops worldwide, with every seller's price and a direct link to the product page.
