@@ -3023,6 +3023,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VetAgent](https://vetagent.dev) `https://vetagent.dev/mcp`
   [![VetAgent MCP connector](https://glama.ai/mcp/connectors/dev.vetagent/vetagent/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vetagent/vetagent)
   🔓 - Pre-trade crypto token risk check: sell simulation, taxes, liquidity depth and pair age.
+- [Vitela: Listed Companies Worldwide](https://vitela.ai/mcp/) `https://vitela.ai/mcp`
+  [![Vitela MCP connector](https://glama.ai/mcp/connectors/ai.vitela/cotizadas/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vitela/cotizadas)
+  🔓 - Annual accounts of 10,000+ listed companies in 80 countries (SEC, ESEF filings and national exchanges): income statement, balance sheet, cash flow, ratios, rankings and reported XBRL facts. Read-only.
 - [W System EU Business Data](https://wsystem.dev/eu-business-data-mcp-server) `https://api.wsystem.dev/mcp/`
   [![W System EU Business Data MCP connector](https://glama.ai/mcp/connectors/io.github.zifengw/eu-business-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zifengw/eu-business-data-mcp)
   🔓 - EU VAT (VIES), EORI, company registers, EU/UN/OFAC/UK sanctions, KYB and e-invoice checks; 20 free calls/day.
