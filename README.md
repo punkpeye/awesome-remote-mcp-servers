@@ -4082,6 +4082,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pineprompt](https://pineprompt.com) `https://pineprompt.com/mcp`
   [![Pineprompt MCP connector](https://glama.ai/mcp/connectors/com.pineprompt/pineprompt/badges/score.svg)](https://glama.ai/mcp/connectors/com.pineprompt/pineprompt)
   🔐 - Track how ChatGPT, Gemini, Perplexity, Claude and Google AI answers mention your brand, sources and competitors.
+- [Pipelinica](https://pipelinica.com/mcp/) `https://app.pipelinica.com/mcp`
+  [![Pipelinica MCP connector](https://glama.ai/mcp/connectors/com.pipelinica/pipelinica/badges/score.svg)](https://glama.ai/mcp/connectors/com.pipelinica/pipelinica)
+  🔐 - Facebook Ads, Google Ads, GA4, Search Console and 6 more: read reports, and change campaigns only where you allow it.
 - [PixelFlow](https://pixelflow.so/features/mcp?source=awesome_remote) `https://api.pixelflow.so/mcp`
   [![PixelFlow MCP connector](https://glama.ai/mcp/connectors/so.pixelflow/pixelflow/badges/score.svg)](https://glama.ai/mcp/connectors/so.pixelflow/pixelflow)
   🔐 - Server-side conversion tracking for Meta, TikTok, etc. Set up tracking and ask about events.
