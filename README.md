@@ -3090,6 +3090,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
 
+- [Strata Solana Tools](https://strataagent.pythonanywhere.com/learn) `https://strataagent.pythonanywhere.com/mcp`
+  [![Strata Solana Tools MCP connector](https://glama.ai/mcp/connectors/io.github.qhuanwrites/strata-solana/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qhuanwrites/strata-solana)
+  🔓 - Solana token due diligence: mint and freeze authority, holder concentration, a 0-100 risk score, wallet holdings and paper search. Free tier, no API key.
+
 ### 🍽️ <a name="food--dining"></a>Food & Dining
 
 - [Agent Chef](https://agentchef.net) `https://agentchef.net/mcp`
