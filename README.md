@@ -3679,6 +3679,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![GroundRules MCP connector](https://glama.ai/mcp/connectors/ai.agentlookups/groundrules/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentlookups/groundrules)
   🔓 - Original text of US federal and state law with official source links, current-through dates and stale flags.
 - [Japan Gov & e-Gov Law](https://fortune-linebot-rrwjs5trvq-an.a.run.app/en/jp-api) `https://fortune-linebot-rrwjs5trvq-an.a.run.app/mcp`
+  [![Japan Gov & e-Gov Law MCP connector](https://glama.ai/mcp/connectors/io.github.yatagarasu-lab/streamcraft-jp-gov-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yatagarasu-lab/streamcraft-jp-gov-mcp)
   🔓 - Live Japanese statutes & clause search via Digital Agency e-Gov Law API v2, 320+ daily jGrants/KKJ public subsidies, and 2027 Japanese labor compliance calculators (47-prefecture social insurance & freelance work injury).
 - [klaro.legal](https://klaro.legal/en-us/embed-widget) `https://klaro.legal/api/mcp`
   [![klaro.legal MCP connector](https://glama.ai/mcp/connectors/legal.klaro/document-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/legal.klaro/document-explainer)
