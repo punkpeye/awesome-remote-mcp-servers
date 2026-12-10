@@ -6820,6 +6820,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [turva.dev](https://turva.dev) `https://mcp.turva.dev/mcp`
   [![turva.dev MCP connector](https://glama.ai/mcp/connectors/dev.turva/turva-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.turva/turva-mcp)
   🔓 - Read the turva.dev service catalog, pricing, agent-readiness score, and published security scan results.
+- [TwoCut Calculators](https://twocutweb.com/tools/) `https://mcp.twocutweb.com/mcp`
+  [![TwoCut Calculators MCP connector](https://glama.ai/mcp/connectors/io.github.okyono4747/twocut-calculators-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.okyono4747/twocut-calculators-mcp)
+  🔓 - 33 construction and DIY material calculators (concrete, pavers, drywall, plywood) with steps and calculator links.
 - [ValorAI MCP](https://www.tryvalor.ai) `https://www.tryvalor.ai/mcp/public`
   [![ValorAI MCP connector](https://glama.ai/mcp/connectors/io.github.jchacker5/valor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jchacker5/valor-mcp)
   🔓 - Free, read-only VA disability help: claims Q&A with VA.gov sources, BDD checklist, rating math.
