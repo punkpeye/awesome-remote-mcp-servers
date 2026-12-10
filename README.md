@@ -3802,6 +3802,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AI Monk Index MCP connector](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index)
   🔓 - Research AI monk creator accounts: sourced profiles, video formats, offers and published playbooks.
 
+- [Apex Platform Genome Radar](https://pjrpjr.github.io/apex-platform-genome-radar/) `https://bazaar.fastmesh.dev/x402/cards/apex_platform_genome_radar_live/mcp`
+  [![Apex Platform Genome Radar MCP connector](https://glama.ai/mcp/connectors/io.github.pjrpjr/apex-platform-genome-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pjrpjr/apex-platform-genome-radar)
+  🔓 - Platform intelligence across 116 Agent-Native tools, launches and X demos; paid with x402 USDC or Creem wallet.
+
 - [App-Kit](https://app-kit.dev/mcp) `https://mcp.app-kit.dev/mcp`
   [![App-Kit MCP connector](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp)
   🔓 - SEO audit with 400 checks, text readability and grammar check, image conversion and PDF to images; free, no sign-up.
