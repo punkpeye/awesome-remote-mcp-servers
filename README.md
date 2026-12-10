@@ -6338,6 +6338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [localhum](https://localhum.app/assistants) `https://localhum.app/mcp`
   [![localhum MCP connector](https://glama.ai/mcp/connectors/app.localhum/localhum/badges/score.svg)](https://glama.ai/mcp/connectors/app.localhum/localhum)
   🔓 - What's on at San Diego's small venues tonight or this week: live music, trivia, comedy, open mics, happy hours.
+- [Mapmira](https://mapmira.com/docs/#mcp) `https://api.mapmira.com/mcp`
+  [![Mapmira MCP connector](https://glama.ai/mcp/connectors/com.mapmira/mapmira/badges/score.svg)](https://glama.ai/mcp/connectors/com.mapmira/mapmira)
+  🔑 - Geocoding, car routing, distance matrices, isochrones, GPS map matching with speed limits and static maps.
 - [MAQAMI Travel](https://maqami.co) `https://mcp.maqami.co/`
   [![MAQAMI Travel MCP connector](https://glama.ai/mcp/connectors/co.maqami.mcp/maqami-travel/badges/score.svg)](https://glama.ai/mcp/connectors/co.maqami.mcp/maqami-travel)
   🔓 - Search hotels and flights with live rates and hotel details, then send a secure checkout link on book.maqami.co.
