@@ -4516,6 +4516,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lexu](https://www.lexu.io/en/developers) `https://www.lexu.io/mcp`
   [![Lexu MCP connector](https://glama.ai/mcp/connectors/io.lexu/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.lexu/mcp)
   🔐 - Generate images, videos, music and voice-overs on one credit balance, priced before each job.
+- [LGDA Autonomic Pacing Node](https://lgda-technologies.github.io/lgda-room/) `https://lgda-music.fly.dev/mcp`
+  [![LGDA Autonomic Pacing Node MCP connector](https://glama.ai/mcp/connectors/io.github.lgda-technologies/lgda-autonomic-node/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lgda-technologies/lgda-autonomic-node)
+  🔓 - Play human-recorded wellness music for $0.05 a session, with signed HRV receipts.
 - [LiveReacting](https://www.livereacting.com/mcp) `https://mcp.livereacting.com/mcp`
   [![LiveReacting MCP connector](https://glama.ai/mcp/connectors/com.livereacting/livereacting/badges/score.svg)](https://glama.ai/mcp/connectors/com.livereacting/livereacting)
   🔐 - Run 24/7 live streams of pre-recorded videos, or stream a recorded video at a set time to YouTube, Facebook and more.
