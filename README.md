@@ -6784,6 +6784,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Perspect](https://tryperspect.com) `https://perspect-ai-backend.onrender.com/mcp`
   [![Perspect MCP connector](https://glama.ai/mcp/connectors/com.tryperspect/perspect/badges/score.svg)](https://glama.ai/mcp/connectors/com.tryperspect/perspect)
   🔓 - Convene a panel of expert AI personas to debate a decision from every side; debates need a Pro key.
+- [Priority Zero](https://priorityzero.app/ai) `https://mcp.priorityzero.app/mcp`
+  [![Priority Zero MCP connector](https://glama.ai/mcp/connectors/app.priorityzero/priority-zero/badges/score.svg)](https://glama.ai/mcp/connectors/app.priorityzero/priority-zero)
+  🔐 - Real-world errands in Los Angeles: a local agent picks up, shops, waits in line or books, once you approve the price.
 - [Private SuperIntelligence](https://privatesuperintelligence.si) `https://privatesuperintelligence.si/mcp`
   [![Private SuperIntelligence MCP connector](https://glama.ai/mcp/connectors/si.privatesuperintelligence/private-superintelligence/badges/score.svg)](https://glama.ai/mcp/connectors/si.privatesuperintelligence/private-superintelligence)
   🔓 - Read about Private SuperIntelligence, a private AI concierge, search its guides and join the waitlist.
