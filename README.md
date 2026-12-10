@@ -1119,6 +1119,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Atimeüs](https://www.atimeus.com/fonctionnalites-erp/ia-et-serveur-mcp) `https://atimeus.app/mcp`
   [![Atimeüs MCP connector](https://glama.ai/mcp/connectors/com.atimeus/atimeus/badges/score.svg)](https://glama.ai/mcp/connectors/com.atimeus/atimeus)
   🔐 - ERP for IT services firms: search records, run indicators, manage timesheets and update data.
+- [BackCRM](https://backcrm.ai) `https://mcp.backcrm.ai/mcp`
+  [![BackCRM MCP connector](https://glama.ai/mcp/connectors/ai.backcrm/backcrm/badges/score.svg)](https://glama.ai/mcp/connectors/ai.backcrm/backcrm)
+  🔐 - CRM for AI agents: manage contacts, deals, pipelines and customer context through MCP.
 - [Bullpen](https://bullpen.sale) `https://bullpen.sale/mcp`
   [![Bullpen MCP connector](https://glama.ai/mcp/connectors/sale.bullpen/bullpen/badges/score.svg)](https://glama.ai/mcp/connectors/sale.bullpen/bullpen)
   🔓 - AI phone crew gets past phone trees and hold to a real person, then rings your rep in; OAuth to place calls.
