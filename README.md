@@ -2846,6 +2846,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sentio Connect](https://connect.sentio.xyz) `https://connect.sentio.xyz/v1/mcp`
   [![Sentio Connect MCP connector](https://glama.ai/mcp/connectors/xyz.sentio/connect/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.sentio/connect)
   🔐 - Wallet balances, token prices, portfolio value, DeFi positions and holding history across EVM chains and Sui.
+- [SharpWake](https://sharpwake.com) `https://api.sharpwake.com/mcp`
+  [![SharpWake MCP connector](https://glama.ai/mcp/connectors/com.sharpwake/polymarket/badges/score.svg)](https://glama.ai/mcp/connectors/com.sharpwake/polymarket)
+  🔓 - Polymarket whale bets, brand-new wallets and the delay-adjusted track record of each signal type.
 - [Shingou](https://shingou.io) `https://api.shingou.io/mcp`
   [![Shingou MCP connector](https://glama.ai/mcp/connectors/io.shingou/sentiment/badges/score.svg)](https://glama.ai/mcp/connectors/io.shingou/sentiment)
   🔓 - Hourly news sentiment and market events for 30 crypto pairs, with source links and hashed history; free key.
