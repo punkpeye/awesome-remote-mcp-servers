@@ -4464,6 +4464,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Eikino](https://eikino.com) `https://eikino.com/mcp`
   [![Eikino MCP connector](https://glama.ai/mcp/connectors/com.eikino/eikino/badges/score.svg)](https://glama.ai/mcp/connectors/com.eikino/eikino)
   🔓 - Geolocate photos or video frames and check media for AI generation signs.
+- [Eptx](https://eptx.space/developers#mcp) `https://api.eptx.space/mcp`
+  [![Eptx MCP connector](https://glama.ai/mcp/connectors/space.eptx/eptx/badges/score.svg)](https://glama.ai/mcp/connectors/space.eptx/eptx)
+  🔐 - Remove photo backgrounds, restore old photos, transcribe, clean up noisy speech and make voiceovers on private servers.
 - [eroq](https://eroq.ai/mcp) `https://eroq.ai/mcp`
   [![eroq MCP connector](https://glama.ai/mcp/connectors/ai.eroq/eroq/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eroq/eroq)
   🔐 - Generate videos, images, voices and songs on Seedance, Kling, Veo and eroq's own uncensored engines.
