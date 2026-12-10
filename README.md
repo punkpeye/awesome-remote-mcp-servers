@@ -686,6 +686,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![pilotfish MCP connector](https://glama.ai/mcp/connectors/io.github.gAI-ventures/pilotfish-managed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gAI-ventures/pilotfish-managed)
   🔐 - Run whole web tasks in a cloud browser signed in with your saved logins; returns answers, files and replays.
 
+- [RenderForge](https://edge.lonestarrust.com/) `https://edge.lonestarrust.com/mcp`
+  [![RenderForge MCP connector](https://glama.ai/mcp/connectors/io.github.PappyDev/renderforge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PappyDev/renderforge)
+  🔓 - Convert webpages and docs (OCR) to Markdown, render PDFs/screenshots, & run SEO/contact/table audits; API key for calls.
+
 - [screenshot.com.ar](https://screenshot.com.ar) `https://screenshot.com.ar/mcp`
   [![screenshot.com.ar MCP connector](https://glama.ai/mcp/connectors/ar.com.screenshot/screenshot/badges/score.svg)](https://glama.ai/mcp/connectors/ar.com.screenshot/screenshot)
   🔐 - Read any public page as clean markdown or capture it as an image in real Chrome; free tier, plans in ARS.
