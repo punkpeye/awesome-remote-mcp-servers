@@ -4510,6 +4510,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Klox](https://klox.ai/agent) `https://klox.ai/mcp`
   [![Klox MCP connector](https://glama.ai/mcp/connectors/ai.klox/klox/badges/score.svg)](https://glama.ai/mcp/connectors/ai.klox/klox)
   🔐 - Plan and edit AI videos on canvases: script, storyboard, shots and final cut.
+- [LayerGrab](https://layergrab.com/ai-info) `https://layergrab.com/api/mcp`
+  [![LayerGrab MCP connector](https://glama.ai/mcp/connectors/com.layergrab/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.layergrab/mcp)
+  🔓 - Split flat images into up to 16 named transparent PNG/PSD layers over a filled background; job lookup uses a key.
 - [Lazybird](https://lazybird.app/chatgpt-claude-connector) `https://api.lazybird.app/mcp`
   [![Lazybird MCP connector](https://glama.ai/mcp/connectors/io.github.lazybirdai/lazybird/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lazybirdai/lazybird)
   🔐 - Search 500+ AI voices in 150+ languages, turn scripts into MP3 voiceovers, and design or clone voices.
