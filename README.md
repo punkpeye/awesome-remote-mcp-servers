@@ -2843,6 +2843,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sector Pulse](https://sector-pulse.app) `https://sector-pulse.app/api/mcp`
   [![Sector Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse)
   🔓 - US sector rotation: 30 sector baskets ranked each session, with a daily record; history needs a key.
+- [greenai.guide](https://greenai.guide/for-ai-agents/) `https://greenai.guide/mcp`
+  [![greenai.guide MCP connector](https://glama.ai/mcp/connectors/guide.greenai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/guide.greenai/mcp)
+  🔓 - Green AI guides, how-to answers and directories of courses, PhDs, research and funding for cutting AI's energy, carbon and water.
 - [Sentio Connect](https://connect.sentio.xyz) `https://connect.sentio.xyz/v1/mcp`
   [![Sentio Connect MCP connector](https://glama.ai/mcp/connectors/xyz.sentio/connect/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.sentio/connect)
   🔐 - Wallet balances, token prices, portfolio value, DeFi positions and holding history across EVM chains and Sui.
