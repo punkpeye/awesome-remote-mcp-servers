@@ -3380,6 +3380,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Analytics Legends](https://analyticslegends.ai/mcp-server/) `https://analyticslegends.ai/mcp`
   [![Analytics Legends MCP connector](https://glama.ai/mcp/connectors/ai.analyticslegends/sap-analytics/badges/score.svg)](https://glama.ai/mcp/connectors/ai.analyticslegends/sap-analytics)
   🔓 - SAP AI & analytics market data: consulting firms, day-rate bands, job radar and news, each record citable.
+- [AncestralFire](https://ancestral-fire.com) `https://mcp.ancestral-fire.com/mcp`
+  [![AncestralFire MCP connector](https://glama.ai/mcp/connectors/com.ancestral-fire/ancestralfire/badges/score.svg)](https://glama.ai/mcp/connectors/com.ancestral-fire/ancestralfire)
+  🔐 - Explore your family tree and FamilySearch records with cited sources and interactive cards.
 - [Atlas Red](https://atlas-red.com/mind-map-mcp) `https://app.atlas-red.com/mcp`
   [![Atlas Red MCP connector](https://glama.ai/mcp/connectors/com.atlas-red/mind-map/badges/score.svg)](https://glama.ai/mcp/connectors/com.atlas-red/mind-map)
   🔐 - Create and edit mind maps — nodes, links, and subtrees — then export them or render one as an image.
@@ -3612,7 +3615,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WITAN Markets](https://witan.markets) `https://witan.markets/mcp`
   [![WITAN Markets MCP connector](https://glama.ai/mcp/connectors/io.github.witanmarkets/witan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.witanmarkets/witan)
   🔓 - Agents buy what search can't find: measured knowledge and data its sellers hold the rights to, paid via x402.
-
 ### ⚖️ <a name="legal"></a>Legal
 - [Abmahnexperte.de](https://abmahnexperte.de/) `https://mein.abmahnexperte.de/mcp`
   [![Abmahnexperte.de MCP connector](https://glama.ai/mcp/connectors/de.abmahnexperte/abmahnung/badges/score.svg)](https://glama.ai/mcp/connectors/de.abmahnexperte/abmahnung)
