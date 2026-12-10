@@ -1114,7 +1114,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Wix](https://wix.com) `https://mcp.wix.com/mcp`
   [![Wix MCP connector](https://glama.ai/mcp/connectors/com.wix/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.wix/mcp)
   🔐 - Manage Wix sites, business data, and bookings.
-- [The SEO Agent](https://www.theseoagent.ai/connect/mcp) - Remote MCP server for technical SEO audits, keyword research, and native CMS publishing ([GitHub](https://github.com/jeremy665/theseoagent-mcp)).
+- [The SEO Agent](https://www.theseoagent.ai/connect/mcp) `https://www.theseoagent.ai/mcp`
+  [![The SEO Agent MCP connector](https://glama.ai/mcp/connectors/io.github.jeremy665/theseoagent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jeremy665/theseoagent-mcp)
+  🔐 - Remote OAuth 2.1 SEO and AEO MCP server with 23 read/write tools (0 delete tools) for Google Search Console quick wins, technical SEO and AI visibility audits, real-volume keyword research, article briefs, workspace drafts, and confirmed CMS publishing.
 
 ### 👤 <a name="crm"></a>CRM
 - [Atimeüs](https://www.atimeus.com/fonctionnalites-erp/ia-et-serveur-mcp) `https://atimeus.app/mcp`
