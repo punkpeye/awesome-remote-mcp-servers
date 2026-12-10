@@ -213,6 +213,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ISHOB](https://ishob.com) `https://api.ishob.com/mcp`
   [![ISHOB MCP connector](https://glama.ai/mcp/connectors/com.ishob/archive/badges/score.svg)](https://glama.ai/mcp/connectors/com.ishob/archive)
   🔓 - 35 pay-per-call tools: web extraction, crypto token and wallet risk, SEC company data, weather risk; x402 USDC.
+- [Lodol](https://www.lodol.com/mcp) `https://mcp.lodol.com/mcp`
+  [![Lodol MCP connector](https://glama.ai/mcp/connectors/com.lodol/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lodol/mcp)
+  🔐 - Build, run and fix workflows that keep running across 3,600+ apps, from any AI assistant.
 - [Makeroo](https://makeroo.app/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://makeroo.app/mcp`
   [![Makeroo MCP connector](https://glama.ai/mcp/connectors/app.makeroo/makeroo/badges/score.svg)](https://glama.ai/mcp/connectors/app.makeroo/makeroo)
   🔓 - Search live product launches and submit a product to a free, AI-verified launch directory for its maker.
