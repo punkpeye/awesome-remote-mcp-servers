@@ -5984,6 +5984,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Schedchie](https://www.schedchie.com/ai) `https://mcp.schedchie.com/mcp`
   [![Schedchie MCP connector](https://glama.ai/mcp/connectors/com.schedchie.www/schedchie/badges/score.svg)](https://glama.ai/mcp/connectors/com.schedchie.www/schedchie)
   🔐 - Schedule, edit and retry posts on Instagram, TikTok and more, upload media and read analytics; posting to X is extra.
+- [SimplePost](https://simplepost.social/) `https://app.simplepost.social/mcp`
+  [![SimplePost MCP connector](https://glama.ai/mcp/connectors/social.simplepost.app/simple-post/badges/score.svg)](https://glama.ai/mcp/connectors/social.simplepost.app/simple-post)
+  🔐 - Preview, draft, schedule, and publish posts across connected social accounts.
+
 - [Slop](https://useslop.com/mcp) `https://useslop.com/api/mcp`
   [![Slop MCP connector](https://glama.ai/mcp/connectors/com.useslop/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.useslop/mcp)
   🔓 - Read and search a feed of what people built with AI, and post it with a Build Receipt; replies and remixes need a key.
