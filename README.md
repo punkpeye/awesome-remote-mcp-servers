@@ -1208,6 +1208,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [rows.page](https://rows.page) `https://rows.page/mcp`
   [![rows.page MCP connector](https://glama.ai/mcp/connectors/page.rows/rows/badges/score.svg)](https://glama.ai/mcp/connectors/page.rows/rows)
   🔓 - Push CSV, JSON or Parquet from an agent and get a link a human can explore with filters, SQL and charts.
+- [tierlistmaps](https://tierlistmaps.com/mcp) `https://tierlistmaps.com/mcp`
+  [![tierlistmaps MCP connector](https://glama.ai/mcp/connectors/com.tierlistmaps/maps/badges/score.svg)](https://glama.ai/mcp/connectors/com.tierlistmaps/maps)
+  🔓 - Tier lists, 2x2 maps, alignment charts and maps of countries with logos, plus a link to edit them and export a PNG.
 
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
