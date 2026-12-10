@@ -2957,6 +2957,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Toolrail](https://toolrail.dev) `https://toolrail.dev/mcp`
   [![Toolrail MCP connector](https://glama.ai/mcp/connectors/dev.toolrail/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.toolrail/mcp)
   🔓 - Chile and LATAM data: UF, RUT, business days, FX, VAT for 17 countries, tax units; free daily quota.
+- [Trade Dialer](https://trade-dialer.com/mcp-server) `https://mcp.trade-dialer.com/mcp`
+  [![Trade Dialer MCP connector](https://glama.ai/mcp/connectors/com.trade-dialer.mcp/trade-dialer/badges/score.svg)](https://glama.ai/mcp/connectors/com.trade-dialer.mcp/trade-dialer)
+  🔓 - Stock exchange open/closed status, trading hours, holidays and early closes for 25 markets, incl. US overnight sessions.
 - [TraderSpy](https://traderspy.app/mcp) `https://mcp.traderspy.app/mcp`
   [![TraderSpy MCP connector](https://glama.ai/mcp/connectors/app.traderspy/traderspy/badges/score.svg)](https://glama.ai/mcp/connectors/app.traderspy/traderspy)
   🔓 - Crypto futures signals, whale positions on four exchanges, indicators and a screener; free key.
