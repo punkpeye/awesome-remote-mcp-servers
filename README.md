@@ -2631,6 +2631,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kema Invoice](https://invoice.kema-studio.com) `https://mcp.kema-studio.com/api/mcp`
   [![Kema Invoice MCP connector](https://glama.ai/mcp/connectors/com.kema-studio/invoice/badges/score.svg)](https://glama.ai/mcp/connectors/com.kema-studio/invoice)
   🔐 - Compliant French e-invoicing for freelancers: create, issue, certify and track invoices, quotes and deposits.
+- [KING MAKER](https://kingmaker.guru/developers) `https://kingmaker.guru/api/mcp`
+  [![KING MAKER MCP connector](https://glama.ai/mcp/connectors/guru.kingmaker/kingmaker/badges/score.svg)](https://glama.ai/mcp/connectors/guru.kingmaker/kingmaker)
+  🔓 - Solana and Hyperliquid trading data: REX AI perps ideas, memecoin safety scores, smart money, funding.
 - [Knoww](https://knoww.app) `https://mcp.knoww.app/mcp`
   [![Knoww MCP connector](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww/badges/score.svg)](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww)
   🔐 - Read-only Polymarket search, market details, order books, price history, and interactive market cards.
