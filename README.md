@@ -5008,6 +5008,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Pinpoint dealership sales tools MCP connector](https://glama.ai/mcp/connectors/ai.usepinpoint/pinpoint-dealership-sales-tools/badges/score.svg)](https://glama.ai/mcp/connectors/ai.usepinpoint/pinpoint-dealership-sales-tools)
   🔓 - Car dealership sales tools from Pinpoint, the sales intelligence platform for car dealerships.
 
+- [Plunko](https://plunko.no/en/api) `https://plunko.no/api/mcp`
+  [![Plunko MCP connector](https://glama.ai/mcp/connectors/no.plunko/plunko/badges/score.svg)](https://glama.ai/mcp/connectors/no.plunko/plunko)
+  🔐 - Norwegian companies: search, events like new CEO or bankruptcy, lead tables and enrichment.
+
 - [PumpGTM](https://pumpgtm.com/docs/mcp) `https://mcp.pumpgtm.com/mcp`
   [![PumpGTM MCP connector](https://glama.ai/mcp/connectors/com.pumpgtm/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pumpgtm/mcp)
   🔐 - Find buyers, run LinkedIn, email and X outreach from your own accounts, and approve drafted replies.
