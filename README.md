@@ -5744,6 +5744,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NPMScan](https://npmscan.com/mcp) `https://npmscan.com/api/mcp`
   [![NPMScan MCP connector](https://glama.ai/mcp/connectors/com.npmscan/npmscan/badges/score.svg)](https://glama.ai/mcp/connectors/com.npmscan/npmscan)
   🔓 - Checks npm packages for known vulnerabilities, malware, typosquats, risky install scripts and maintainer takeovers.
+- [NullClear Arbiter](https://nullclear.dev) `https://api.nullclear.dev/mcp`
+  [![NullClear Arbiter MCP connector](https://glama.ai/mcp/connectors/io.github.Nullclear-Protocol/nullclear/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nullclear-Protocol/nullclear)
+  🔓 - Zero-key 7-chain EVM & Solana pre-sign transaction firewall, proxy/bytecode forensics, recursive calldata & EIP-712 decoder, stateful tx simulator, Drop-in Guarded JSON-RPC, and x402 deferred schema-escrow clearing (14 tools).
 - [Odile Gate](https://gate.odilelabs.com) `https://gate.odilelabs.com/mcp`
   [![Odile Gate MCP connector](https://glama.ai/mcp/connectors/com.odilelabs/gate/badges/score.svg)](https://glama.ai/mcp/connectors/com.odilelabs/gate)
   🔓 - Gateway for the API your AI agent calls: per-app keys, allowed calls, loop breaker, approvals and an audit log.
