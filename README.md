@@ -4070,6 +4070,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OnPage.dev](https://onpage.dev/mcp) `https://onpage.dev/mcp`
   [![OnPage.dev MCP connector](https://glama.ai/mcp/connectors/dev.onpage/onpage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.onpage/onpage)
   🔓 - Free SEO and AI-visibility audits: scores, fixes, schema, robots.txt, redirects and 25-page site audits, no account.
+- [OpenQR](https://openqr.io) `https://mcp.openqr.io/mcp`
+  [![OpenQR MCP connector](https://glama.ai/mcp/connectors/io.openqr/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.openqr/mcp)
+  🔐 - Create dynamic QR codes you can edit after printing, read scan stats by country and device, and manage folders.
 - [PageLens](https://pagelens.io/docs/api) `https://app.pagelens.io/mcp`
   [![PageLens MCP connector](https://glama.ai/mcp/connectors/io.pagelens/pagelens/badges/score.svg)](https://glama.ai/mcp/connectors/io.pagelens/pagelens)
   🔓 - Web analytics for your site and which AI crawlers and assistants read it; tool calls need an API key.
