@@ -6826,6 +6826,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vibe Manufacturing](https://vibe-manufacturing.com/agents) `https://vibe-manufacturing.com/api/mcp`
   [![Vibe Manufacturing MCP connector](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder)
   🔓 - Describe a hardware product, get a sourcing plan per part, matched manufacturers and quote requests.
+- [Xuanji Oracle](https://xuanjioracle.com/mcp-guide) `https://xuanjioracle.com/mcp`
+  [![Xuanji Oracle MCP connector](https://glama.ai/mcp/connectors/com.xuanjioracle/xuanji-oracle-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.xuanjioracle/xuanji-oracle-mcp)
+  🔓 - Deterministic true-solar-time Chinese Four Pillars Bazi, 80-Year Life K-Line, 9-Palace Qimen Dunjia, and Taoist Daily Oracle calculations.
 - [Zip1](https://zip1.io) `https://zip1.io/mcp`
   🔓 - Shorten URLs with custom or emoji slugs, optional password and click limits, and read their click analytics.
 - [Zodiacs](https://zodiacs.org/developers/ai/) `https://zodiacs.org/mcp`
