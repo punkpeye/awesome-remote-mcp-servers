@@ -3122,6 +3122,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gaplessly](https://gaplessly.com/docs/mcp) `https://gaplessly.com/api/mcp`
   [![Gaplessly MCP connector](https://glama.ai/mcp/connectors/com.gaplessly/booking/badges/score.svg)](https://glama.ai/mcp/connectors/com.gaplessly/booking)
   🔓 - Live appointment and table times at salons, clinics and restaurants on Gaplessly, with a link to book.
+- [Go Brewing](https://gobrewing.com/pages/developers) `https://gobrewing.com/api/agent/mcp`
+  [![Go Brewing MCP connector](https://glama.ai/mcp/connectors/com.gobrewing/go-brewing/badges/score.svg)](https://glama.ai/mcp/connectors/com.gobrewing/go-brewing)
+  🔓 - Non-alcoholic beers: search with price, stock and medals, find stores near a US zip, and get a checkout link.
 - [HeyYumi](https://heyyumi.ai) `https://mcp.heyyumi.ai/mcp`
   [![HeyYumi MCP connector](https://glama.ai/mcp/connectors/ai.heyyumi/heyyumi/badges/score.svg)](https://glama.ai/mcp/connectors/ai.heyyumi/heyyumi)
   🔐 - Search verified Korean restaurants and bars by filters, then request a table booking in chat.
