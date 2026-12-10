@@ -1281,8 +1281,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BlockVectra](https://blockvectra.com) `https://docs.blockvectra.com/mcp`
   [![BlockVectra MCP connector](https://glama.ai/mcp/connectors/com.blockvectra/docs/badges/score.svg)](https://glama.ai/mcp/connectors/com.blockvectra/docs)
   🔓 - Docs, chains, pricing and public EVM RPC reads without a key; indexed data and account tools require an API key.
-- [BotKelp](https://www.botkelp.com) `https://agent-scaffold-mcp.vercel.app/mcp`
-  [![BotKelp MCP connector](https://glama.ai/mcp/connectors/app.vercel.agent-scaffold-mcp/bot-kelp/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.agent-scaffold-mcp/bot-kelp)
+- [BotKelp](https://www.botkelp.com) `https://www.botkelp.com/mcp`
+  [![BotKelp MCP connector](https://glama.ai/mcp/connectors/com.botkelp/bot-kelp/badges/score.svg)](https://glama.ai/mcp/connectors/com.botkelp/bot-kelp)
   🔓 - Generate stamped Next.js scaffolds from a verified component catalog with INTEGRITY.json checks.
 - [Breakwire](https://breakwire.org) `https://breakwire.org/mcp?ref=awesome-remote-mcp`
   [![Breakwire MCP connector](https://glama.ai/mcp/connectors/org.breakwire/breakwire/badges/score.svg)](https://glama.ai/mcp/connectors/org.breakwire/breakwire)
