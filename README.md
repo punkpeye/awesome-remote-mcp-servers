@@ -3472,6 +3472,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Imashime](https://imashime.waitlab.workers.dev/en?ref=github) `https://imashime.waitlab.workers.dev/mcp`
   [![Imashime MCP connector](https://glama.ai/mcp/connectors/dev.workers.waitlab.imashime/imashime/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.waitlab.imashime/imashime)
   🔓 - Search notes on AI mistakes in everyday work, each with a better way to ask next time; optionally send yours privately.
+- [Invited](https://invited.you) `https://invited.you/mcp`
+  [![Invited MCP connector](https://glama.ai/mcp/connectors/you.invited/invited/badges/score.svg)](https://glama.ai/mcp/connectors/you.invited/invited)
+  🔐 - Reads the parts of your AI profile you chose to share, so answers are personalised to you.
 - [Kika](https://getkika.app/mcp) `https://api.getkika.app/mcp`
   [![Kika MCP connector](https://glama.ai/mcp/connectors/io.github.usekika/kika/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usekika/kika)
   🔐 - Shared memory for a client engagement: decisions, blockers, promises and what was already tried.
