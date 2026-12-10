@@ -2293,6 +2293,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Alpery Media Production QC, Audio Master, Subtitles, PDF & IDX/OJK MCP](https://hojicha39.github.io/video-qc-loudness-mcp/) `https://alpery-mcp-gateway.hojicha39.workers.dev/mcp`
+  [![Alpery Media Production & IDX/OJK MCP connector](https://glama.ai/mcp/connectors/dev.workers.hojicha39.alpery-mcp-gateway/alpery-media-production-qc-audio-master-subtitles-and-idxojk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.hojicha39.alpery-mcp-gateway/alpery-media-production-qc-audio-master-subtitles-and-idxojk-mcp)
+  🔓 - 5 deterministic Apify-powered tools (Video QC, Audio EBU R128 Master, Subtitle QC/Burn-In, HTML/Markdown PDF & Invoices, IDX/OJK); tokenless discovery, BYO Apify token on call.
+- [IDX Indonesia Disclosures & OJK Legal Entity Checker](https://hojicha39.github.io/idx-ojk-disclosures-mcp/) `https://mcp.apify.com/?tools=alpery/idx-ojk-disclosures-mcp`
+  [![IDX Indonesia Disclosures & OJK Legal Entity Checker MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/idx-indonesia-disclosures-and-ojk-legal-entity-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/idx-indonesia-disclosures-and-ojk-legal-entity-checker)
+  🔐 - Indonesia Stock Exchange (IDX/BEI) corporate disclosures feed and OJK/Satgas PASTI licensed vs illegal fintech checker.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -4633,6 +4639,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Varosity](https://varosity.ai) `https://varosity.ai/api/mcp`
   [![Varosity MCP connector](https://glama.ai/mcp/connectors/io.github.jonkludt/varosity/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonkludt/varosity)
   🔐 - Generate video, images, voice and music with 60+ models (Veo 3.1, Kling 3.0, Seedance, FLUX, ElevenLabs).
+- [Audio Loudness Normalizer (EBU R128) & Silence Trimmer](https://hojicha39.github.io/audio-loudness-master-mcp/) `https://mcp.apify.com/?tools=alpery/audio-loudness-master-mcp`
+  [![Audio Loudness Normalizer MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/audio-loudness-normalizer-ebu-r128-silence-trimmer-and-master/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/audio-loudness-normalizer-ebu-r128-silence-trimmer-and-master)
+  🔐 - Two-pass FFmpeg EBU R128 loudness mastering (-14/-16/-19/-23 LUFS), dead-air silence trimmer, and multi-format export.
+- [Subtitle QC, CPS Validator, SRT/VTT Repair & Burn-In](https://hojicha39.github.io/subtitle-qc-burnin-mcp/) `https://mcp.apify.com/?tools=alpery/subtitle-qc-burnin-mcp`
+  [![Subtitle QC & Burn-In MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/subtitle-qc-cps-validator-srtvtt-repair-and-burn-in/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/subtitle-qc-cps-validator-srtvtt-repair-and-burn-in)
+  🔐 - Netflix/YouTube/Shorts subtitle QC (CPS, CPL, overlaps), SRT/VTT/ASS auto-repair, and FFmpeg caption burn-in.
+- [Video QC, EBU R128 Loudness & Contact Sheet](https://hojicha39.github.io/video-qc-loudness-mcp/) `https://mcp.apify.com/?tools=alpery/video-qc-loudness-mcp`
+  [![Video QC, EBU R128 Loudness & Contact Sheet MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/video-qc-ebu-r128-loudness-and-contact-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/video-qc-ebu-r128-loudness-and-contact-sheet)
+  🔐 - FFprobe/FFmpeg video & audio delivery QC, EBU R128 LUFS loudness, anomaly checks, and signed JPEG contact sheets.
 - [VideoBGRemover](https://videobgremover.net/mcp) `https://videobgremover.net/api/mcp`
   [![VideoBGRemover MCP connector](https://glama.ai/mcp/connectors/net.videobgremover/video-background-remover/badges/score.svg)](https://glama.ai/mcp/connectors/net.videobgremover/video-background-remover)
   🔐 - Remove video backgrounds, track processing tasks, and download transparent WebM with source audio.
