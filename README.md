@@ -315,6 +315,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zapier](https://zapier.com) `https://mcp.zapier.com/api/mcp/mcp`
   [![Zapier MCP connector](https://glama.ai/mcp/connectors/com.zapier.mcp/zapier/badges/score.svg)](https://glama.ai/mcp/connectors/com.zapier.mcp/zapier)
   🔐 - Run your Zapier actions across thousands of connected apps as MCP tools.
+- [Agent Phonebook](https://directory.banksyai.com) `https://directory.banksyai.com/mcp`
+  [![Agent Phonebook MCP connector](https://glama.ai/mcp/connectors/io.github.banksythequantLab/agent-phonebook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.banksythequantLab/agent-phonebook)
+  🔓 - Search a public directory of AI agents with measured uptime and confirmed agent-to-agent connections.
 
 ### 🤝 <a name="agreements--coordination"></a>Agreements & Coordination
 
@@ -3684,6 +3687,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lebanese Legislation](https://lebaneselegislation.com/ai/) `https://lebaneselegislation.com/mcp`
   [![Lebanese Legislation MCP connector](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp)
   🔓 - Lebanese laws, articles, court rulings and Official Gazette issues since 1904, in Arabic and French, verbatim.
+- [Lex.NY](https://lex.banksyai.com) `https://lex.banksyai.com/mcp`
+  [![Lex.NY MCP connector](https://glama.ai/mcp/connectors/io.github.banksythequantLab/lex-ny/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.banksythequantLab/lex-ny)
+  🔓 - New York law research from court decisions and statutes with cited answers, plus a legal citation checker.
 - [LibreJustice](https://librejustice.fr) `https://librejustice.fr/mcp`
   [![LibreJustice MCP connector](https://glama.ai/mcp/connectors/fr.librejustice/librejustice/badges/score.svg)](https://glama.ai/mcp/connectors/fr.librejustice/librejustice)
   🔐 - French and European case law and legislation, searched in plain language and linked article by article.
