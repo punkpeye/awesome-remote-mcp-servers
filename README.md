@@ -1178,6 +1178,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Prisma](https://prisma.io) `https://mcp.prisma.io/mcp`
   [![Prisma MCP connector](https://glama.ai/mcp/connectors/io.prisma/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.prisma/mcp)
   🔐 - Manage Prisma Postgres databases and run migrations.
+- [QueryGate](https://acriftphase.github.io/alphalab-docs/querygate/index.html) `https://querygate.mcpize.run`
+  [![QueryGate MCP connector](https://glama.ai/mcp/connectors/io.github.acriftphase/querygate/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.acriftphase/querygate)
+  🔐 - Empirical PostgreSQL migration lock, relfilenode rewrite, and EXPLAIN regression checks without DB credentials.
 - [Refix](https://www.refix.ai/) `https://mcp.refix.ai/mcp`
   [![Refix MCP connector](https://glama.ai/mcp/connectors/ai.refix.mcp/refix/badges/score.svg)](https://glama.ai/mcp/connectors/ai.refix.mcp/refix)
   🔐 - Analyze connected company data, watch ongoing business goals, and read findings.
@@ -2654,6 +2657,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Layerz](https://layerz.cc/for-agents) `https://layerz.cc/mcp`
   [![Layerz MCP connector](https://glama.ai/mcp/connectors/cc.layerz.app/layerz/badges/score.svg)](https://glama.ai/mcp/connectors/cc.layerz.app/layerz)
   🔐 - Build, version and audit structured financial models from your agent, and export them to Excel.
+- [LedgerPulse](https://acriftphase.github.io/alphalab-docs/ledgerpulse/index.html) `https://ledgerpulse.mcpize.run`
+  [![LedgerPulse MCP connector](https://glama.ai/mcp/connectors/io.github.acriftphase/ledgerpulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.acriftphase/ledgerpulse)
+  🔐 - Deterministic Decimal Stripe payout reconciliation, dispute fees, and QBO, Xero, and QuickBooks IIF exports.
 - [legible-check](https://github.com/EzeAlfaro/legible-check-mcp) `https://legible-check.ezealfa.workers.dev/mcp`
   [![legible-check MCP connector](https://glama.ai/mcp/connectors/io.github.EzeAlfaro/legible-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.EzeAlfaro/legible-check)
   🔓 - DeFi verdicts, token risk, EVM data, web-to-Markdown and AI tools; free API key or x402 USDC.
