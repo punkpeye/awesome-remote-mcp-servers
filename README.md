@@ -1615,6 +1615,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Screwtape.ai](https://screwtape.ai) `https://screwtape.ai/mcp`
   [![Screwtape.ai MCP connector](https://glama.ai/mcp/connectors/ai.screwtape/screwtape/badges/score.svg)](https://glama.ai/mcp/connectors/ai.screwtape/screwtape)
   🔓 - Pass, fail, or retry verdicts on agent output, plus multi-agent consensus scoring and false-consensus risk.
+- [SeeRepo](https://seerepo.com) `https://seerepo.com/api/mcp`
+  [![SeeRepo MCP connector](https://glama.ai/mcp/connectors/com.seerepo/seerepo/badges/score.svg)](https://glama.ai/mcp/connectors/com.seerepo/seerepo)
+  🔐 - A living map of your repo: what each module does, where code lives and what a change breaks.
 - [Settlens](https://settlens.com) `https://settlens.com/mcp`
   [![Settlens MCP connector](https://glama.ai/mcp/connectors/com.settlens/settlens/badges/score.svg)](https://glama.ai/mcp/connectors/com.settlens/settlens)
   🔓 - Evaluate x402 V2 payment requirements against spending policies, without signing or sending payments.
