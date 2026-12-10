@@ -2062,6 +2062,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Talkfirst](https://talkfirst.io/?utm_source=awesome-remote-mcp&utm_medium=catalog) `https://mcp.talkfirst.io/mcp`
   [![Talkfirst MCP connector](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst)
   🔐 - Speaking practice in English, Polish, Lithuanian and Czech (beta): pronunciation, voice chats, quizzes, audio lessons.
+- [Wren](https://www.wrenapp.ai/docs/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=listing&utm_campaign=web_launch_2026) `https://mcp.wrenapp.ai/mcp`
+  [![Wren MCP connector](https://glama.ai/mcp/connectors/ai.wrenapp/wren/badges/score.svg)](https://glama.ai/mcp/connectors/ai.wrenapp/wren)
+  🔓 - Write handwritten study pages, multi-page notebooks and figures into your Wren notebook as editable ink.
 - [Underlayer](https://underlayerhq.com/docs/mcp) `https://underlayerhq.com/api/mcp`
   [![Underlayer MCP connector](https://glama.ai/mcp/connectors/com.underlayerhq/underlayer/badges/score.svg)](https://glama.ai/mcp/connectors/com.underlayerhq/underlayer)
   🔐 - Build, publish and track in-product training courses: screens, learners, completions, certificates and SCORM export.
