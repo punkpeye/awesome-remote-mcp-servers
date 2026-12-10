@@ -3344,6 +3344,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💼 <a name="jobs--careers"></a>Jobs & Careers
 
+- [ATSPrep](https://atsprep.com/mcp) `https://atsprep.com/mcp`
+  [![ATSPrep MCP connector](https://glama.ai/mcp/connectors/io.github.Devabubakar/atsprep/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Devabubakar/atsprep)
+  🔓 - Check a resume, match it to a job post, improve bullets and LinkedIn text, draft letters and prep for interviews.
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
