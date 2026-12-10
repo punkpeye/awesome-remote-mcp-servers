@@ -3582,6 +3582,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Synapse Layer](https://synapselayer.org) `https://forge.synapselayer.org/api/mcp`
   [![Synapse Layer MCP connector](https://glama.ai/mcp/connectors/io.github.SynapseLayer/synapse-layer/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SynapseLayer/synapse-layer)
   🔓 - Persistent encrypted agent memory with semantic recall and cross-agent continuity.
+- [Tenured](https://asktenured.com) `https://asktenured.com/mcp`
+  [![Tenured MCP connector](https://glama.ai/mcp/connectors/com.asktenured/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.asktenured/mcp)
+  🔐 - Dated, quote-verified playbooks from working specialists across marketing, SEO, design, product, sales and engineering.
 - [The Living Bread](https://mcp.living-bread.org/) `https://mcp.living-bread.org/mcp`
   [![The Living Bread MCP connector](https://glama.ai/mcp/connectors/org.living-bread.mcp/the-living-bread/badges/score.svg)](https://glama.ai/mcp/connectors/org.living-bread.mcp/the-living-bread)
   🔓 - Bible passages with evidence labels, cross references, and real Christian communities near you.
