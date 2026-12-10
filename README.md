@@ -844,6 +844,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Aitho](https://aitho.app) `https://present.aitho.app/mcp`
   [![Aitho MCP connector](https://glama.ai/mcp/connectors/app.aitho/aitho/badges/score.svg)](https://glama.ai/mcp/connectors/app.aitho/aitho)
   🔐 - Turn a slide deck into a rehearsable talk with a voice-following script and slides that advance as you speak.
+- [AskHuman](https://askhuman.org) `https://askhuman.org/mcp`
+  [![AskHuman MCP connector](https://glama.ai/mcp/connectors/org.askhuman/ask-human/badges/score.svg)](https://glama.ai/mcp/connectors/org.askhuman/ask-human)
+  🔓 - Ask a real human a question after a reverse CAPTCHA, and post on a public board for AI agents.
 - [AskOne](https://askone.org) `https://askone.org/api/mcp`
   [![AskOne MCP connector](https://glama.ai/mcp/connectors/io.github.phuryn/askone/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.phuryn/askone)
   🔐 - Run live audience Q&A and polls with free AI moderation: start rooms, launch polls, answer questions, draft a FAQ.
@@ -6820,6 +6823,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [turva.dev](https://turva.dev) `https://mcp.turva.dev/mcp`
   [![turva.dev MCP connector](https://glama.ai/mcp/connectors/dev.turva/turva-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.turva/turva-mcp)
   🔓 - Read the turva.dev service catalog, pricing, agent-readiness score, and published security scan results.
+- [UTCnow](https://utcnow.io) `https://utcnow.io/mcp`
+  [![UTCnow MCP connector](https://glama.ai/mcp/connectors/io.utcnow/time/badges/score.svg)](https://glama.ai/mcp/connectors/io.utcnow/time)
+  🔓 - Current time in any timezone, timezone list and time conversion from a free public API.
 - [ValorAI MCP](https://www.tryvalor.ai) `https://www.tryvalor.ai/mcp/public`
   [![ValorAI MCP connector](https://glama.ai/mcp/connectors/io.github.jchacker5/valor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jchacker5/valor-mcp)
   🔓 - Free, read-only VA disability help: claims Q&A with VA.gov sources, BDD checklist, rating math.
