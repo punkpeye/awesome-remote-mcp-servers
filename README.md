@@ -3558,6 +3558,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Rootr](https://rootr.io) `https://rootr.io/mcp`
   [![Rootr MCP connector](https://glama.ai/mcp/connectors/io.github.inspirio-co/rootr-cli/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.inspirio-co/rootr-cli)
   🔐 - Read, search and write team docs, tables, issues and CRM records, with answers citing their source.
+- [saves](https://usesaves.com) `https://usesaves.com/mcp`
+  [![saves MCP connector](https://glama.ai/mcp/connectors/com.usesaves/saves/badges/score.svg)](https://glama.ai/mcp/connectors/com.usesaves/saves)
+  🔐 - AI bookmark manager: save, search, read and organize links and posts saved from X, Instagram and TikTok.
 - [Scento Perfume API (MCP server)](https://www.scento.com/developers/perfume-mcp-server) `https://www.scento.com/mcp`
   [![Scento Perfume API MCP connector](https://glama.ai/mcp/connectors/com.scento/perfume-compendium/badges/score.svg)](https://glama.ai/mcp/connectors/com.scento/perfume-compendium)
   🔓 - Perfume portraits, raw materials, scent pairings and occasion edits, with a scento.com page on every answer.
