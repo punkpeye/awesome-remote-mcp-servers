@@ -255,6 +255,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QVeris](https://qveris.ai) `https://mcp.qveris.ai/mcp`
   [![QVeris MCP connector](https://glama.ai/mcp/connectors/io.github.QVerisAI/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.QVerisAI/mcp)
   🔐 - Find professional data services and tools, check what they cover, call them and audit usage.
+- [Rig Index](https://rigindex.dev) `https://rigindex.dev/mcp`
+  [![Rig Index MCP connector](https://glama.ai/mcp/connectors/dev.rigindex/rig-index/badges/score.svg)](https://glama.ai/mcp/connectors/dev.rigindex/rig-index)
+  🔓 - Directory of MCP servers and agent tools, each started or connected to by a script every week; search it and read the last check.
 - [Rokha](https://rokha.ai) `https://rokha.ai/mcp/jsonrpc`
   [![Rokha MCP connector](https://glama.ai/mcp/connectors/ai.rokha/rokha/badges/score.svg)](https://glama.ai/mcp/connectors/ai.rokha/rokha)
   🔓 - Search a registry of agent skills and MCP servers, run them for real with traces, and hire proven agents for USDC.
