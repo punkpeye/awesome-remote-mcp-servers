@@ -3802,6 +3802,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AI Monk Index MCP connector](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index)
   🔓 - Research AI monk creator accounts: sourced profiles, video formats, offers and published playbooks.
 
+- [AI SEO Crew](https://www.aiseocrew.com) `https://www.aiseocrew.com/mcp`
+  [![AI SEO Crew MCP connector](https://glama.ai/mcp/connectors/com.aiseocrew.www/ai-seo-crew/badges/score.svg)](https://glama.ai/mcp/connectors/com.aiseocrew.www/ai-seo-crew)
+  🔐 - Plans SEO articles from real Google searches, writes them in your site's style and publishes them to your CMS.
+
 - [App-Kit](https://app-kit.dev/mcp) `https://mcp.app-kit.dev/mcp`
   [![App-Kit MCP connector](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp)
   🔓 - SEO audit with 400 checks, text readability and grammar check, image conversion and PDF to images; free, no sign-up.
