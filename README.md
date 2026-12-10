@@ -4121,6 +4121,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Recala](https://recala.co/developers/agents/) `https://recala-production.up.railway.app/mcp`
   [![Recala MCP connector](https://glama.ai/mcp/connectors/io.github.annamau/recala/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.annamau/recala)
   🔐 - Manage articles, topics and search visibility with human-approved publishing.
+- [RedCopilot](https://redcopilot.certifiedkarma.com) `https://api.certifiedkarma.com/mcp`
+  [![RedCopilot MCP connector](https://glama.ai/mcp/connectors/com.certifiedkarma/redcopilot/badges/score.svg)](https://glama.ai/mcp/connectors/com.certifiedkarma/redcopilot)
+  🔐 - Live Reddit marketing data: what people are talking about, what is trending and which threads to answer. Read-only.
 - [RedirX](https://redirx.dev) `https://redirx-mcp-server.onrender.com/mcp`
   [![RedirX MCP connector](https://glama.ai/mcp/connectors/dev.redirx/redirx/badges/score.svg)](https://glama.ai/mcp/connectors/dev.redirx/redirx)
   🔓 - Map old site URLs to new ones during a migration, review proposals and export approved redirects; calls need sign-in.
