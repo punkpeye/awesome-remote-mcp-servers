@@ -1714,6 +1714,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VibeRaven Guides](https://viberaven.dev) `https://viberaven.dev/mcp`
   [![VibeRaven Guides MCP connector](https://glama.ai/mcp/connectors/io.github.ohad6k/viberaven-guides/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ohad6k/viberaven-guides)
   🔓 - Explains VibeRaven findings and returns launch guides and checklists for Vercel + Supabase apps, read-only.
+- [Vuto](https://vuto.ai/developers) `https://vuto.ai/mcp`
+  [![Vuto MCP connector](https://glama.ai/mcp/connectors/ai.vuto/vuto/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vuto/vuto)
+  🔑 - Uncensored Vuto 2 coding, reasoning, image, docs search, and 580+ Tool Hub connectors over Streamable HTTP.
 - [Watermelon UI](https://ui.watermelon.sh/developers/mcp) `https://mcp.watermelon.sh/mcp`
   [![Watermelon UI MCP connector](https://glama.ai/mcp/connectors/sh.watermelon/ui/badges/score.svg)](https://glama.ai/mcp/connectors/sh.watermelon/ui)
   🔓 - Search free React, Tailwind and shadcn components, blocks and dashboards and get source plus install commands.
