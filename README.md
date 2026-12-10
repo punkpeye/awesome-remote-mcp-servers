@@ -1542,6 +1542,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OpenRouter](https://openrouter.ai) `https://mcp.openrouter.ai/mcp`
   [![OpenRouter MCP connector](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router/badges/score.svg)](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router)
   🔐 - Look up OpenRouter model metadata and pricing, and run completions.
+- [OrisBuild](https://orisbuild.com/mcp) `https://orisbuild.com/api/mcp`
+  [![OrisBuild MCP connector](https://glama.ai/mcp/connectors/com.orisbuild/oris-build/badges/score.svg)](https://glama.ai/mcp/connectors/com.orisbuild/oris-build)
+  🔓 - Search curated no-signup local-first web tools, find free software alternatives, and auto-submit indie tools.
 - [OtaKit](https://otakit.app) `https://console.otakit.app/mcp`
   [![OtaKit MCP connector](https://glama.ai/mcp/connectors/io.github.OtaKit/otakit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.OtaKit/otakit)
   🔐 - Ship over-the-air updates for Capacitor apps: publish releases with approval, control rollouts, read health, revert.
