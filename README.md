@@ -2957,6 +2957,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Toolrail](https://toolrail.dev) `https://toolrail.dev/mcp`
   [![Toolrail MCP connector](https://glama.ai/mcp/connectors/dev.toolrail/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.toolrail/mcp)
   🔓 - Chile and LATAM data: UF, RUT, business days, FX, VAT for 17 countries, tax units; free daily quota.
+- [TradeFacts](https://tradefacts.io/docs.html#mcp) `https://tradefacts.io/mcp`
+  [![TradeFacts MCP connector](https://glama.ai/mcp/connectors/io.tradefacts/tariff-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.tradefacts/tariff-data)
+  🔓 - Official US, Canadian and Mexican tariff schedules: duty rates, trade-agreement columns and recent US tariff actions.
 - [TraderSpy](https://traderspy.app/mcp) `https://mcp.traderspy.app/mcp`
   [![TraderSpy MCP connector](https://glama.ai/mcp/connectors/app.traderspy/traderspy/badges/score.svg)](https://glama.ai/mcp/connectors/app.traderspy/traderspy)
   🔓 - Crypto futures signals, whale positions on four exchanges, indicators and a screener; free key.
