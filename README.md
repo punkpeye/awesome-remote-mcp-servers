@@ -5359,6 +5359,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jsonify](https://jsonify.com) `https://factory.jsonify.com/mcp`
   [![Jsonify MCP connector](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify)
   🔐 - Collect web data, manage pipelines, query datasets, and explore dashboards with Jsonify.
+- [Lansary Company Intelligence](https://lansary.com/agents/) `https://mcp.lansary.com/mcp`
+  [![Lansary Company Intelligence MCP connector](https://glama.ai/mcp/connectors/com.lansary/company-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.lansary/company-intelligence)
+  🔓 - Source-cited company intelligence for any MCP client. Free search; 3 free records a day, then x402 pricing.
 - [LightRay](https://www.lightray.ai/claude?ref=AR) `https://app.lightray.ai/mcp`
   [![LightRay MCP connector](https://glama.ai/mcp/connectors/ai.lightray/lightray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lightray/lightray)
   🔓 - Company report on who owns and runs a company, its filings, court matters and press.
