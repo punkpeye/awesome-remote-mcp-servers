@@ -2185,6 +2185,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [OddsPulse x402](https://oddspulse.psyverse.fun/) `https://oddspulse.psyverse.fun/mcp`
   [![OddsPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/oddspulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/oddspulse-x402)
+  🔓 - Live Polymarket CLOB 50-level slippage, NegRisk Dutch-book arb, bond APY and Kalshi cross-arb oracle.
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
   🔓 - UK CIS calculators: deductions, filing deadlines, late return penalties, gross payment test and verification.
@@ -3743,6 +3744,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [NichePulse x402](https://nichepulse.psyverse.fun/) `https://nichepulse.psyverse.fun/mcp`
   [![NichePulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/nichepulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/nichepulse-x402)
+  🔓 - Market demand and saturation oracle probing App Store ratings, Hacker News velocity and npm supply.
 - [402registry](https://402registry.com) `https://402registry.com/mcp`
   [![402registry MCP connector](https://glama.ai/mcp/connectors/com.402registry/402registry/badges/score.svg)](https://glama.ai/mcp/connectors/com.402registry/402registry)
   🔓 - Can AI crawlers see a website: free lookup of its last dated verdict; a new check is paid with x402 in USDC on Base.
