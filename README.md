@@ -5814,6 +5814,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Solana Pulse](https://solana-pulse-gateway-1021990235790.us-central1.run.app) `https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp`
   [![Solana Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway)
   🔓 - Safety checks for AI agents on Solana: transaction preflight, intent matching and token safety verdicts.
+- [Sovereign Verify](https://pjrpjr.github.io/sovereign-verify-mcp/) `https://bazaar.fastmesh.dev/x402/cards/sovereign_supramolecular_chain_sealer/mcp`
+  [![Sovereign Verify MCP connector](https://glama.ai/mcp/connectors/io.github.pjrpjr/sovereign-verify-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pjrpjr/sovereign-verify-mcp)
+  🔓 - Cross-regulation EU/US compliance verifier & Ed25519/RFC3161 sealer (CBAM, CRA, DORA, AI Act, SEC 8-K); paid via x402.
 - [TamingDNS](https://tamingdns.com/mcp) `https://tamingdns.com/mcp`
   [![TamingDNS MCP connector](https://glama.ai/mcp/connectors/com.tamingdns/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tamingdns/mcp)
   🔓 - Checks SPF, DKIM, DMARC, MX, MTA-STS, TLS-RPT, BIMI, DANE and DNSSEC, and analyses email headers.
