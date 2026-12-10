@@ -2779,6 +2779,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Polish Company Financials (Compabase)](https://compabase.com/docs/mcp/) `https://compabase.com/api/mcp/financials`
   [![Polish Company Financials (Compabase) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials)
   🔓 - Financial statements of Polish companies (KRS): revenue, profit, assets, industry rankings and sector benchmarks.
+- [Polycool Polymarket](https://polycoolapp.com/polymarket-mcp) `https://polycoolapp.com/mcp`
+  [![Polycool Polymarket MCP connector](https://glama.ai/mcp/connectors/com.polycoolapp/polymarket/badges/score.svg)](https://glama.ai/mcp/connectors/com.polycoolapp/polymarket)
+  🔓 - Read-only Polymarket data: market odds by topic, top traders by category, trader profiles with true win rate, smart money, whale trades and the leaderboard.
 - [PredixLab](https://predixlab.com) `https://api.predixlab.com/mcp/`
   [![PredixLab MCP connector](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab)
   🔐 - Daily US stock signals, screeners and options analysis over MCP. Read-only.
