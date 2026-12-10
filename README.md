@@ -4989,6 +4989,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GetSales](https://getsales.io/blog/outreach-mcp-server/) `https://mcp2.getsales.io/mcp/public`
   [![GetSales MCP connector](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp)
   🔐 - Drive a GetSales workspace: tables, people, companies, enrichment, workflows, inbox, tasks, signals.
+- [HTF Agentic EU Procurement Lead Review](https://apify.com/apifmcpfactory/eu-procurement-lead-review) `https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review`
+  [![HTF Agentic EU Procurement Lead Review MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/eu-procurement-lead-review/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/eu-procurement-lead-review)
+  🔐 - Review published EU tenders by CPV and prioritise leads by the original tender dates.
 - [Leadbase](https://www.leadbase.io) `https://www.leadbase.io/api/mcp`
   [![Leadbase MCP connector](https://glama.ai/mcp/connectors/io.leadbase/leadbase/badges/score.svg)](https://glama.ai/mcp/connectors/io.leadbase/leadbase)
   🔐 - Find qualified B2B leads, research DACH companies and enrich contacts with sources in editable sheets.
