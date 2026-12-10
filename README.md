@@ -4354,6 +4354,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Opservo](https://getopservo.com/docs/mcp) `https://api.getopservo.com/mcp`
   [![Opservo MCP connector](https://glama.ai/mcp/connectors/com.getopservo/opservo/badges/score.svg)](https://glama.ai/mcp/connectors/com.getopservo/opservo)
   🔐 - Ask why Linux servers and Kubernetes clusters are slow or failing: health, issues, logs, incident timelines. Read-only.
+- [rAIdar by TechniHub](https://radar.technihub.net) `https://mcp.technihub.net/mcp`
+  [![rAIdar by TechniHub MCP connector](https://glama.ai/mcp/connectors/net.technihub/ai-radar/badges/score.svg)](https://glama.ai/mcp/connectors/net.technihub/ai-radar)
+  🔓 - Is ChatGPT or Claude down, AI reliability ranking, new AI models with prices, AI rules and AI security advisories.
 - [RealUptime](https://docs.realuptime.io/mcp) `https://mcp.realuptime.io/public`
   [![RealUptime MCP connector](https://glama.ai/mcp/connectors/io.realuptime/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.realuptime/mcp)
   🔓 - Check whether a popular service is down, from multi-region probe readings beside the vendor's own status.
