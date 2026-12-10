@@ -1219,6 +1219,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ADITUS Developer Portal MCP](https://developers.aditus.com/mcp) `https://developers.aditus.com/api/mcp`
   [![ADITUS Developer Portal MCP connector](https://glama.ai/mcp/connectors/com.aditus.developers/developer-portal/badges/score.svg)](https://glama.ai/mcp/connectors/com.aditus.developers/developer-portal)
   🔓 - Search and read the ADITUS event-technology API docs (ticketing, access, BI) and Shop Micro Frontend guides.
+- [Aegis-402](https://api-402.lumorb.com) `https://api-402.lumorb.com/mcp`
+  [![Aegis-402 MCP connector](https://glama.ai/mcp/connectors/io.github.xiaokaizhou/aegis-402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xiaokaizhou/aegis-402)
+  🔓 - Free live preview + 12 pay-per-call x402 (Base USDC) tools: EVM token honeypot & DEX liquidity audit, wallet risk, email MX/SPF/DMARC verifier, live ATS jobs, edge HTML-to-Markdown, ISO-20022, SEC EDGAR XBRL, OSV SBOM & EU VIES VAT.
 - [Aeon](https://www.aeon.fun/connect) `https://www.aeon.fun/connect/mcp`
   [![Aeon MCP connector](https://glama.ai/mcp/connectors/fun.aeon/aeon/badges/score.svg)](https://glama.ai/mcp/connectors/fun.aeon/aeon)
   🔐 - Run and manage your Aeon autonomous agent on GitHub Actions: skills, runs, memory, strategy and settings.
