@@ -2323,6 +2323,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Barakah Halal Stock Screen](https://barakahprofits.com) `https://app.barakahprofits.com/mcp`
   [![Barakah Halal Stock Screen MCP connector](https://glama.ai/mcp/connectors/com.barakahprofits.app/halal-screen/badges/score.svg)](https://glama.ai/mcp/connectors/com.barakahprofits.app/halal-screen)
   🔓 - Halal (Sharia) screen for US stocks: AAOIFI-style checks plus the dated history of each verdict change.
+- [Base Stock Sentinel MCP](https://base-stock-sentinel-mcp.yan8925298.workers.dev) `https://base-stock-sentinel-mcp.yan8925298.workers.dev/mcp`
+  [![Base Stock Sentinel MCP connector](https://glama.ai/mcp/connectors/io.github.xgbtxy/base-stock-sentinel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xgbtxy/base-stock-sentinel-mcp)
+  🔓 - Read-only Base B20 tokenized stock analytics: corporate-action multiplier drift, cross-pool DEX spread, slippage curves, and TWAP plans via x402.
 - [Base Web3 M2M Hub](https://auditor-x402.onrender.com) `https://auditor-x402.onrender.com/mcp/v1`
   [![Base Web3 M2M Hub MCP connector](https://glama.ai/mcp/connectors/com.onrender.auditor-x402/base-web3-m2m-hub/badges/score.svg)](https://glama.ai/mcp/connectors/com.onrender.auditor-x402/base-web3-m2m-hub)
   🔓 - Live Base Mainnet data: gas, DEX arbitrage, whale tracking, Aave loans, token security; pay per call via x402.
