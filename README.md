@@ -4288,6 +4288,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ConnectorReport](https://connectorreport.com/mcp) `https://connectorreport.com/api/mcp`
   [![ConnectorReport MCP connector](https://glama.ai/mcp/connectors/com.connectorreport/connectorreport/badges/score.svg)](https://glama.ai/mcp/connectors/com.connectorreport/connectorreport)
   🔓 - Dated, hands-on test results for remote MCP servers: pass rate, sign-in method, gotchas and fix recipes.
+- [EMETZOR Monitor](https://emetzor.com/monitor/) `https://emetzor.com/monitor/api/v1/monitor/mcp`
+  [![EMETZOR Monitor MCP connector](https://glama.ai/mcp/connectors/io.github.rajapdavid/emetzor-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rajapdavid/emetzor-monitor)
+  🔑 - Daily website, TLS certificate and email-domain (SPF, DKIM, DMARC) checks with change alerts and client reports.
 - [EventSend](https://eventsend.io) `https://eventsend.io/mcp`
   [![EventSend MCP connector](https://glama.ai/mcp/connectors/io.eventsend/eventsend/badges/score.svg)](https://glama.ai/mcp/connectors/io.eventsend/eventsend)
   🔐 - Query your product's event history, delivery health and plan usage, e.g. what failed in checkout today.
