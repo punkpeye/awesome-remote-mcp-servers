@@ -4046,6 +4046,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mencoro](https://mencoro.com) `https://api.mencoro.com/mcp`
   [![Mencoro MCP connector](https://glama.ai/mcp/connectors/com.mencoro/mencoro/badges/score.svg)](https://glama.ai/mcp/connectors/com.mencoro/mencoro)
   🔐 - Track brand rank, mentions, sentiment and Share of Voice in ChatGPT, Perplexity and Google AI answers.
+- [Mentd](https://getmentd.com/docs) `https://getmentd.com/mcp`
+  [![Mentd MCP connector](https://glama.ai/mcp/connectors/com.getmentd/mentd/badges/score.svg)](https://glama.ai/mcp/connectors/com.getmentd/mentd)
+  🔐 - Check whether ChatGPT, Perplexity, Gemini and Google AI Mode name your brand for buyer questions, then get ranked fixes; $0.01 per answer.
 - [MentionAgent](https://mentionagent.ai/mcp/) `https://mentionagent.ai/mcp`
   [![MentionAgent MCP connector](https://glama.ai/mcp/connectors/ai.mentionagent/mentionagent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mentionagent/mentionagent)
   🔐 - Link building outreach from your agent: review drafts, approve the batch, answer publisher replies, record placements.
