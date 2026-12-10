@@ -3502,6 +3502,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mnemoverse](https://mnemoverse.com) `https://mcp.mnemoverse.com/mcp`
   [![Mnemoverse MCP connector](https://glama.ai/mcp/connectors/io.github.mnemoverse/mcp-memory-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mnemoverse/mcp-memory-server)
   🔐 - Persistent agent memory; tell it a recalled memory helped or misled and it re-ranks the next recall.
+- [Moustaqim](https://moustaqim.com/en/ai-connector/) `https://moustaqim.com/mcp`
+  [![Moustaqim MCP connector](https://glama.ai/mcp/connectors/io.github.sampositif/moustaqim/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sampositif/moustaqim)
+  🔓 - Quran verses and search, prayer times for 14,700 cities, Hijri date and Muslim name meanings.
 - [New Runtime](https://newruntime.com/agents/) `https://newruntime.com/mcp`
   [![New Runtime MCP connector](https://glama.ai/mcp/connectors/com.newruntime/archive/badges/score.svg)](https://glama.ai/mcp/connectors/com.newruntime/archive)
   🔓 - Dated, source-linked AI-engineering archive: what changed since a date, topic briefs, forecasts with a track record.
