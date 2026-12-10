@@ -3511,6 +3511,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NEXUS AGI](https://nexus.eblas.link/en) `https://nexus.eblas.link/mcp`
   [![NEXUS AGI MCP connector](https://glama.ai/mcp/connectors/link.eblas.nexus/nexus-agi/badges/score.svg)](https://glama.ai/mcp/connectors/link.eblas.nexus/nexus-agi)
   🔐 - Shared memory that keeps AI agents from repeating costly mistakes: past decisions, rules and incidents, shared by all.
+- [Notations](https://notations.app) `https://notations.app/api/mcp/mcp`
+  [![Notations MCP connector](https://glama.ai/mcp/connectors/app.notations/notations/badges/score.svg)](https://glama.ai/mcp/connectors/app.notations/notations)
+  🔐 - Search, read, write and version your Markdown notes from MCP clients.
 - [NotebookLM MCP Server by useapi.net](https://useapi.net/docs/api-gemini-notebook-v1/mcp) `https://api.useapi.net/v1/gemini-notebook/mcp`
   [![NotebookLM MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/gemini-notebook/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/gemini-notebook)
   🔐 - NotebookLM (Gemini Notebook) sources, cited chat, podcasts, slides on your Google account. Not affiliated with Google.
