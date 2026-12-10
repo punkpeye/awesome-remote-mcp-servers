@@ -5603,6 +5603,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
+- [AnvilRange](https://anvilrange.com/mcp-connect) `https://anvilrange.com/mcp`
+  [![AnvilRange MCP connector](https://glama.ai/mcp/connectors/io.github.dll-create/anvilrange-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dll-create/anvilrange-mcp)
+  🔑 - Provision 1-second air-gapped gVisor (`runsc --network=none`) multi-zone cyber ranges to test AI pentesting agents, WAF/Gateway/Firewall/SIEM Zero-FP rules, and MCP tool poisoning.
 - [attest](https://attest.rta.lat) `https://attest.rta.lat/mcp`
   [![attest MCP connector](https://glama.ai/mcp/connectors/io.github.mrpkk/attest/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mrpkk/attest)
   🔓 - Verifies AI agent artifacts against JSON Schema and catches positional prompt injection.
