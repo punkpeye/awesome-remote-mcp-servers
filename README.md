@@ -3332,6 +3332,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Reps: Gym Workout Log (repsworkout.com)](https://repsworkout.com/connect?utm_source=awesome-remote) `https://api.repsworkout.com/mcp`
   [![Reps MCP connector](https://glama.ai/mcp/connectors/com.repsworkout/reps/badges/score.svg)](https://glama.ai/mcp/connectors/com.repsworkout/reps)
   🔐 - Read your gym log (workouts, PRs, lift progress, routines, plan) and save routines and plans you approve.
+- [Simple Muscle](https://simplemuscle.ai/) `https://api.simplemuscle.ai/mcp`
+  [![Simple Muscle MCP connector](https://glama.ai/mcp/connectors/ai.simplemuscle.api/simple-muscle/badges/score.svg)](https://glama.ai/mcp/connectors/ai.simplemuscle.api/simple-muscle)
+  🔓 🔐 - Browse exercises and connect an account to build strength plans and analyze workouts.
+
 - [Splyt](https://splyt.fit/developers) `https://splyt.fit/mcp`
   [![Splyt MCP connector](https://glama.ai/mcp/connectors/fit.splyt/splyt/badges/score.svg)](https://glama.ai/mcp/connectors/fit.splyt/splyt)
   🔐 - Read your own Splyt workouts, personal records, training plan, habits and sleep (read-only).
