@@ -524,6 +524,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Redesign rooms, exteriors and gardens from photos, render sketches, edit images, and create videos and 3D models.
 - [Made Good Designs](https://madegooddesigns.com/inspiration/) `https://madegooddesigns.com/inspiration/mcp`
   🔓 - Search a curated gallery of typography and brand-design inspiration with colour palettes.
+- [MagicPixel](https://magicpixel.art/guides/connect) `https://magicpixel.art/mcp`
+  [![MagicPixel MCP connector](https://glama.ai/mcp/connectors/art.magicpixel/magic-pixel/badges/score.svg)](https://glama.ai/mcp/connectors/art.magicpixel/magic-pixel)
+  🔐 - Generate pixel art sprites, variants, directions and textures for games in your own style, saved to your library.
 - [MagicScreenshots](https://www.magicscreenshots.com/agents) `https://www.magicscreenshots.com/api/mcp`
   [![MagicScreenshots MCP connector](https://glama.ai/mcp/connectors/io.github.Humanleap/magicscreenshots-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Humanleap/magicscreenshots-mcp)
   🔓 - Search App Store screenshots and preview references; generation and Pro tools require a user key.
