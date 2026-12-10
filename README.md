@@ -4336,6 +4336,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [measuremy.site](https://measuremy.site) `https://a.measuremy.site/mcp`
   [![measuremy.site MCP connector](https://glama.ai/mcp/connectors/site.measuremy/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/site.measuremy/analytics)
   🔐 - Cookieless web analytics your AI agent can read: visits, sources, pages, funnels, traffic spikes and tracked links.
+- [mettr](https://mettr.app/docs/mcp) `https://mettr.app/mcp`
+  [![mettr MCP connector](https://glama.ai/mcp/connectors/app.mettr/mettr/badges/score.svg)](https://glama.ai/mcp/connectors/app.mettr/mettr)
+  🔐 - Live analytics: who is online, sources, funnels, revenue and errors; set alerts, labels and dashboards.
 - [Ned Watch](https://ned.watch) `https://api.ned.watch/mcp`
   [![Ned Watch MCP connector](https://glama.ai/mcp/connectors/watch.ned/ned-watch/badges/score.svg)](https://glama.ai/mcp/connectors/watch.ned/ned-watch)
   🔓 - Know when your agent silently stops: deadman, overrun, HTTP, TLS and content watches; the first call issues a key.
