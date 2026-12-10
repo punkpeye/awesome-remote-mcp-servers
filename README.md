@@ -3089,6 +3089,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cubicle](https://cubicle.algotrada.com) `https://cubicle.algotrada.com/deck/api/mcp`
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
+| [JLJ Treasury](https://treasury-api.specgrid-api.workers.dev/) | https://treasury-api.specgrid-api.workers.dev/mcp | 🔓 | Deterministic AEB Norma 43 parser, SEPA ISO 20022 (pain.001/pain.008/camt.053) XML generator & bank reconciliation (5 free calls/day without API key). |
 
 ### 🍽️ <a name="food--dining"></a>Food & Dining
 
