@@ -5014,6 +5014,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Quibbly](https://quibbly.co/linkedin-mcp) `https://server.quibbly.co/mcp`
   [![Quibbly MCP connector](https://glama.ai/mcp/connectors/co.quibbly/linkedin-inbox/badges/score.svg)](https://glama.ai/mcp/connectors/co.quibbly/linkedin-inbox)
   🔐 - Read your LinkedIn inbox, see who watched your videos, set follow-ups and draft replies you send yourself.
+- [Raven](https://ravenoutreach.com/docs/mcp) `https://api.ravenoutreach.com/mcp`
+  [![Raven MCP connector](https://glama.ai/mcp/connectors/com.ravenoutreach/raven/badges/score.svg)](https://glama.ai/mcp/connectors/com.ravenoutreach/raven)
+  🔐 - Live B2B web research, verified published business emails, grounded outreach drafting, and Lead List tables.
 - [Realtimer](https://realtimer.ai/help/claude/) `https://realtimer.ai/api/mcp`
   [![Realtimer MCP connector](https://glama.ai/mcp/connectors/ai.realtimer/calls/badges/score.svg)](https://glama.ai/mcp/connectors/ai.realtimer/calls)
   🔐 - Read your saved sales call transcripts and AI summaries: find calls by client or topic and read them in full.
