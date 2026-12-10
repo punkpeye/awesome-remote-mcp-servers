@@ -5047,6 +5047,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ComputeFinder](https://computefinder.net/) `https://computefinder.net/mcp`
   [![ComputeFinder MCP connector](https://glama.ai/mcp/connectors/net.computefinder/compute-finder/badges/score.svg)](https://glama.ai/mcp/connectors/net.computefinder/compute-finder)
   🔓 - Evidence-led compute directory: providers, programmes and site records as dated MCP resources; no prices or rankings.
+- [Context Windows](https://www.contextwindows.ai) `https://www.contextwindows.ai/mcp`
+  [![Context Windows MCP connector](https://glama.ai/mcp/connectors/ai.contextwindows/context-windows/badges/score.svg)](https://glama.ai/mcp/connectors/ai.contextwindows/context-windows)
+  🔐 - Search 3,000+ enterprise AI case studies from named companies and see which AI use cases pay off.
 - [CovaSyn](https://covasyn.com/en/mcp) `https://mcp.covasyn.com/mcp`
   [![CovaSyn MCP connector](https://glama.ai/mcp/connectors/com.covasyn/chemistry/badges/score.svg)](https://glama.ai/mcp/connectors/com.covasyn/chemistry)
   🔓 - Chemistry tools for pharma and biotech: NMR, MS, ICH M7 toxicity, stability, HPLC, DoE; tool calls need a key or OAuth.
