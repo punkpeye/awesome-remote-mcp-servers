@@ -6209,6 +6209,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [Strong Tower Consulting Freight Intelligence](https://mcp.strongtoweronline.com/) `https://mcp.strongtoweronline.com/mcp`
+  🔓 - Zero-auth freight MCP server for ANSI X12 204/990/214/210/997/322 EDI validation, U.S. EIA regional diesel FSC math, 50-state USDOT FMCSA carrier census aggregates, LTL NMFC Docket 2025-1 density classification, carrier lane economics, and Freight AI governance scoring.
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
   [![Travel Risk API MCP connector](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api)
   🔐 - Country risk scores, government travel advisories, disaster and conflict alerts, flight status and in-flight Wi-Fi.
