@@ -2231,6 +2231,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Tollgate](https://skinwinking.com) `https://skinwinking.com/mcp`
   [![Agent Tollgate MCP connector](https://glama.ai/mcp/connectors/com.skinwinking/agent-tollgate/badges/score.svg)](https://glama.ai/mcp/connectors/com.skinwinking/agent-tollgate)
   🔓 - Order book imbalance, token rug-pull audits and swap routes for agents; paid per call in USDC via x402.
+- [AgentCost](https://agentcost.tech/docs/mcp) `https://agentcost.tech/api/mcp`
+  [![AgentCost MCP connector](https://glama.ai/mcp/connectors/tech.agentcost/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/tech.agentcost/mcp)
+  🔓 - Live prices, cost estimates and retirement dates for 4,100+ LLMs, plus your own LLM spend with a project key.
 - [AgentForge](https://agentforge-taupe.vercel.app) `https://agentforge-taupe.vercel.app/mcp`
   [![AgentForge MCP connector](https://glama.ai/mcp/connectors/io.github.acarchidi/agentforge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.acarchidi/agentforge)
   🔓 - DeFi safety: pre-sign EVM tx simulation, sanctions and scam address checks, risk-scored token launches; x402 USDC.
