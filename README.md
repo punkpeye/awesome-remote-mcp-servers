@@ -771,6 +771,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lium](https://docs.lium.io/developers/mcp) `https://docs.lium.io/mcp`
   [![Lium MCP connector](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs)
   🔓 - Search and read the docs of Lium, a GPU rental marketplace: rent GPU pods by the second via CLI, SDK or REST API.
+- [MacRental](https://macrental.eu/) `https://macrental.eu/mcp`
+  [![MacRental MCP connector](https://glama.ai/mcp/connectors/eu.macrental/mac-rental/badges/score.svg)](https://glama.ai/mcp/connectors/eu.macrental/mac-rental)
+  🔓 - Rent a dedicated Mac mini or Mac Studio by the day or month: live stock, prices, order links.
 - [NetActuate](https://netactuate.com) `https://netactuate.com/mcp`
   [![NetActuate MCP connector](https://glama.ai/mcp/connectors/com.netactuate/net-actuate/badges/score.svg)](https://glama.ai/mcp/connectors/com.netactuate/net-actuate)
   🔓 - Read-only answers from NetActuate's published network data: data centers, compliance, exchanges, products and pricing.
