@@ -6518,6 +6518,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Doconda](https://doconda.com) `https://api.eu.doconda.com/mcp`
   [![Doconda MCP connector](https://glama.ai/mcp/connectors/com.doconda/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.doconda/mcp)
   🔐 - Create, review and edit editable Word, PowerPoint, Excel and PDF files from any AI agent.
+- [Docspout](https://docspout.com/docs#mcp) `https://docspout.com/mcp`
+  [![Docspout MCP connector](https://glama.ai/mcp/connectors/com.docspout/docspout/badges/score.svg)](https://glama.ai/mcp/connectors/com.docspout/docspout)
+  🔐 - Render multi-page Typst PDFs from visual templates and JSON with OAuth 2.1, signed links, and idempotent retries.
 - [Document Player](https://documentplayer.com/connect-ai/) `https://documentplayer.com/mcp`
   [![Document Player MCP connector](https://glama.ai/mcp/connectors/com.documentplayer/document-player/badges/score.svg)](https://glama.ai/mcp/connectors/com.documentplayer/document-player)
   🔐 - Send text to a reader window to read along and listen, with per-sentence playback controls.
