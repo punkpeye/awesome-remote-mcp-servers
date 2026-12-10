@@ -2921,6 +2921,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Taiwan Market Open Data (Unofficial)](https://twse-mcp.taux.io/) `https://twse-mcp.taux.io/mcp`
   [![Taiwan Market Open Data MCP connector](https://glama.ai/mcp/connectors/io.github.taux-io/twse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.taux-io/twse-mcp)
   🔓 - Unofficial access to Taiwan Stock Exchange and Futures Exchange open data: stock, ETF and futures snapshots, live quotes and 275 datasets.
+- [TapePulse](https://www.tapepulse.app/agents) `https://www.tapepulse.app/mcp`
+  [![TapePulse MCP connector](https://glama.ai/mcp/connectors/app.tapepulse.www/tapepulse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.tapepulse.www/tapepulse-mcp)
+  🔓 - Derived CME futures order flow, 5Y NY/Asia playbooks, macro blackouts, and 4,000-replay Time Machine Monte Carlo.
 - [Tapetide](https://tapetide.com/mcp) `https://mcp.tapetide.com/mcp`
   [![Tapetide MCP connector](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp)
   🔐 - Indian stock market research: NSE and BSE quotes, financials, 326-ratio screener, FII/DII flows, options and filings.
