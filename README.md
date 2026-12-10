@@ -1402,6 +1402,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Formhaus Cloud](https://formhaus.dev) `https://api.formhaus.dev/mcp/account`
   [![Formhaus Cloud MCP connector](https://glama.ai/mcp/connectors/dev.formhaus.api/formhaus-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/dev.formhaus.api/formhaus-cloud)
   🔐 - Publish forms from JSON definitions, read submissions and manage form settings and webhooks.
+- [FormHaven](https://formhaven.net) `https://formhaven.net/mcp`
+  [![FormHaven MCP connector](https://glama.ai/mcp/connectors/net.formhaven/form-haven/badges/score.svg)](https://glama.ai/mcp/connectors/net.formhaven/form-haven)
+  🔐 - EU-hosted form backend: create forms, read submissions, configure spam filtering, alerts, and GDPR privacy text.
 - [FrontMCP Docs](https://frontmcp.dev/learn/docs-for-your-agent) `https://mcp.frontmcp.dev`
   [![FrontMCP Docs MCP connector](https://glama.ai/mcp/connectors/dev.frontmcp.mcp/frontmcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.frontmcp.mcp/frontmcp)
   🔓 - Search and read FrontMCP's documentation, pinned to the FrontMCP version a project uses.
