@@ -4973,7 +4973,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Drive a GetSales workspace: tables, people, companies, enrichment, workflows, inbox, tasks, signals.
 - [HeyAlgo](https://heyalgo.ai) `https://app.heyalgo.ai/api/mcp`
   [![HeyAlgo MCP connector](https://glama.ai/mcp/connectors/ai.heyalgo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.heyalgo/mcp)
-  🔐 - AI outbound sales agent with 68 tools for dated buying signals, cold email, LinkedIn outreach, and approval gates.
+  🔐 - AI outbound sales agent with 130+ tools for dated buying signals, cold email, LinkedIn outreach, and approval gates.
 - [Leadbase](https://www.leadbase.io) `https://www.leadbase.io/api/mcp`
   [![Leadbase MCP connector](https://glama.ai/mcp/connectors/io.leadbase/leadbase/badges/score.svg)](https://glama.ai/mcp/connectors/io.leadbase/leadbase)
   🔐 - Find qualified B2B leads, research DACH companies and enrich contacts with sources in editable sheets.
