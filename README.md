@@ -4026,6 +4026,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Loomaly](https://loomaly.com) `https://loomaly.com/mcp`
   [![Loomaly MCP connector](https://glama.ai/mcp/connectors/com.loomaly/loomaly/badges/score.svg)](https://glama.ai/mcp/connectors/com.loomaly/loomaly)
   🔐 - SEO audit of every page: a ranked fix list, a fix prompt for your framework, and a re-check once the fix is live.
+- [Lusto](https://lusto.app/docs/mcp) `https://lusto.app/mcp`
+  [![Lusto MCP connector](https://glama.ai/mcp/connectors/app.lusto/app-store-screenshots/badges/score.svg)](https://glama.ai/mcp/connectors/app.lusto/app-store-screenshots)
+  🔐 - Turns raw app screenshots into finished App Store and Google Play screenshot sets for iPhone, iPad and Android.
 - [Mador](https://mador.ai) `https://mador.ai/api/mcp`
   [![Mador MCP connector](https://glama.ai/mcp/connectors/ai.mador/mador/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mador/mador)
   🔐 - Read-only access to a Mador account: how often AI assistants name a business, and who else they name.
