@@ -5597,6 +5597,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zhiyike](https://zhiyike.cn) `https://zhiyike.cn/mcp`
   [![Zhiyike MCP connector](https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike/badges/score.svg)](https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike)
   🔓 - AI news cards with official publish dates and sources; browse and search recent AI releases.
+- [ZONE RU](https://zoneru.ru/mcp/) `https://zoneru.ru/api/mcp.php`
+  [![ZONE RU MCP connector](https://glama.ai/mcp/connectors/ru.zoneru/httpsgithubcomaddxz342-jpgzoneru-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ru.zoneru/httpsgithubcomaddxz342-jpgzoneru-mcp)
+  🔓 - Query 643k+ Russian business websites, 1.18M+ web tech stack profiles (CMS, ASN hosting, MX/SPF/DMARC, analytics, CRM, 152-FZ signals), and 60.9k+ FNS open legal-entity financial profiles (60 req/day free, no key required).
 
 ### 🔒 <a name="security"></a>Security
 
