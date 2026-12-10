@@ -6434,6 +6434,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vedar](https://vedarai.ru/mcp) `https://vedarai.ru/api/mcp`
   [![Vedar MCP connector](https://glama.ai/mcp/connectors/ru.vedarai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ru.vedarai/mcp)
   🔓 - Kamchatka travel: live tours and availability, safety alerts, weather, stays and trip plans.
+- [Via Nostalgia](https://vianostalgia.com/connect/) `https://adventures.vianostalgia.com/mcp`
+  [![Via Nostalgia MCP connector](https://glama.ai/mcp/connectors/com.vianostalgia/adventures/badges/score.svg)](https://glama.ai/mcp/connectors/com.vianostalgia/adventures)
+  🔓 - Heritage Places, walking Adventures, long trails, lakes and trip plans in 164 countries, free for everyone.
 - [ViaFrei](https://viafrei.de) `https://mcp.viafrei.de/mcp`
   [![ViaFrei MCP connector](https://glama.ai/mcp/connectors/de.viafrei.mcp/via-frei/badges/score.svg)](https://glama.ai/mcp/connectors/de.viafrei.mcp/via-frei)
   🔓 - Germany's open mobility data: Autobahn traffic, DB trains, local transit, fuel, EV charging, parking and DWD warnings.
