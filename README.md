@@ -1306,6 +1306,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Cherry Notes MCP connector](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes/badges/score.svg)](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes)
   🔐 - Capture features, ideas and tasks on your phone; your AI coding agent picks them up and ships them.
 - [Cloudflare Docs](https://developers.cloudflare.com) `https://docs.mcp.cloudflare.com/mcp`
+- [Codecast](https://codecast.sh) `https://codecast.sh/mcp`
+  [![Codecast MCP connector](https://glama.ai/mcp/connectors/sh.codecast/codecast/badges/score.svg)](https://glama.ai/mcp/connectors/sh.codecast/codecast)
+  🔐 - Read your codecast docs, tasks, plans, published pages and coding agent sessions. Read only.
 - [CodeRifts](https://coderifts.com) `https://app.coderifts.com/mcp`
   [![CodeRifts MCP connector](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance)
   🔓 - Only a granted change can proceed: preflight a contract change, verify a receipt, or read a past decision.
