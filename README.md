@@ -5238,6 +5238,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [cityon.pl](https://cityon.pl/mcp) `https://cityon.pl/mcp`
   [![cityon.pl MCP connector](https://glama.ai/mcp/connectors/pl.cityon/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/pl.cityon/mcp)
   🔓 - Polish local businesses, opening hours, real estate listings and transaction prices from cityon.pl.
+- [ClearStream Real-Time Web Data](https://badisimo99.github.io/clearstream-mcp/) `https://mcp.apify.com/?tools=clearstream/youtube-transcript-chapters-mcp,clearstream/linkedin-jobs-realtime-api,clearstream/google-ads-transparency-api,clearstream/linkedin-company-scraper-api,clearstream/youtube-channel-search-api,clearstream/sitemap-llms-markdown-crawler-api,clearstream/shopify-store-products-intel-api,clearstream/sec-edgar-filings-rag-api,clearstream/ats-tech-jobs-boards-api,clearstream/seo-technical-audit-ai-api`
+  [![ClearStream Real-Time Web Data MCP connector](https://glama.ai/mcp/connectors/io.github.badisimo99/clearstream-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.badisimo99/clearstream-mcp)
+  🔐 - 10 live pure-HTTP (256 MB, zero-login) Apify data APIs: YouTube transcripts/RAG, LinkedIn jobs & companies, Google Ads, Sitemap/llms.txt crawler, Shopify intel, SEC EDGAR/Form 4, 6-in-1 ATS jobs, and Technical SEO/GEO audit.
 - [cnpj.ia.br](https://cnpj.ia.br/docs/mcp?utm_source=github&utm_medium=awesome-list) `https://mcp.cnpj.ia.br`
   [![cnpj.ia.br MCP connector](https://glama.ai/mcp/connectors/br.ia.cnpj/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/br.ia.cnpj/mcp)
   🔐 - Brazilian company data (CNPJ) from Receita Federal: lookup, filtered search, phones, e-mails and partners (masked CPF).
