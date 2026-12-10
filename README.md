@@ -2371,6 +2371,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CalcBright](https://calcbright.com/developers) `https://calcbright.com/mcp`
   [![CalcBright MCP connector](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright)
   🔓 - 100+ calculators: mortgage, take-home pay, sales tax/VAT, BMI, dates, units, live currency and gold prices.
+- [Can My Agent Trade?](https://canmyagenttrade.com) `https://canmyagenttrade.com/mcp`
+  [![Can My Agent Trade? MCP connector](https://glama.ai/mcp/connectors/com.canmyagenttrade/can-my-agent-trade/badges/score.svg)](https://glama.ai/mcp/connectors/com.canmyagenttrade/can-my-agent-trade)
+  🔓 - Check whether Claude, ChatGPT, Codex, Cursor and other agents can trade on 51 brokers, crypto exchanges, wallets and prediction markets by country and integration level (0–5), with verified/reported evidence, guardrails and official setup docs. No sign-in.
 - [Candor Finance](https://candor.money) `https://api.candor.money/mcp`
   [![Candor Finance MCP connector](https://glama.ai/mcp/connectors/money.candor/candor-finance/badges/score.svg)](https://glama.ai/mcp/connectors/money.candor/candor-finance)
   🔐 - Personal-finance workspace: connected accounts, spending, budgets, goals and investments.
