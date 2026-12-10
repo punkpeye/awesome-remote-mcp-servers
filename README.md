@@ -6500,6 +6500,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BCD](https://bcd.snack-wrap.com) `https://bcd.snack-wrap.com/mcp`
   [![BCD MCP connector](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd/badges/score.svg)](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd)
   🔐 - Use your own Mac, Windows or Linux computer from ChatGPT or Claude: files, shell commands and documents.
+- [bookameet.ing](https://bookameet.ing) `https://bookameet.ing/mcp`
+  [![bookameet.ing MCP connector](https://glama.ai/mcp/connectors/ing.bookameet/booking/badges/score.svg)](https://glama.ai/mcp/connectors/ing.bookameet/booking)
+  🔓 - Read open times on booking links, book meetings and answer group polls on Google Calendar.
 - [Bramvia](https://bramvia.net/mcp-server) `https://bramvia.net/mcp`
   [![Bramvia MCP connector](https://glama.ai/mcp/connectors/net.bramvia/bramvia/badges/score.svg)](https://glama.ai/mcp/connectors/net.bramvia/bramvia)
   🔓 - Business Central knowledge, NAV lifecycle dates, ERP migration estimates and compliance deadlines.
