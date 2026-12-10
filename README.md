@@ -5690,6 +5690,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Front Sentinel](https://frontsentinel.com/mcp) `https://frontsentinel.com/mcp`
   [![Front Sentinel MCP connector](https://glama.ai/mcp/connectors/com.frontsentinel/domain-security/badges/score.svg)](https://glama.ai/mcp/connectors/com.frontsentinel/domain-security)
   🔓 - Read-only dApp and website domain checks: registrar and registry locks, DNSSEC, CAA, SRI, SEAL DNS & Registrar controls.
+- [Hackbait](https://hackbait.com/developers?utm_source=awesome_remote_mcp&utm_medium=directory&utm_campaign=mcp-listing) `https://hackbait.com/mcp`
+  [![Hackbait MCP connector](https://glama.ai/mcp/connectors/com.hackbait/website-checks/badges/score.svg)](https://glama.ai/mcp/connectors/com.hackbait/website-checks)
+  🔐 - Checks how a website looks to attackers from outside; returns a grade, plain-words issues and fix steps.
 - [HallucC](https://aihcc.cloud) `https://aihcc.cloud/mcp`
   [![HallucC MCP connector](https://glama.ai/mcp/connectors/io.github.fredyee/hallucc/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fredyee/hallucc)
   🔓 - Claim-by-claim AI hallucination detection with sources, agent trajectory verification, and prompt-injection guard.
