@@ -2753,6 +2753,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OptimistFi](https://optimistfi.com/mcp) `https://mcp.optimistfi.com/mcp`
   [![OptimistFi MCP connector](https://glama.ai/mcp/connectors/com.optimistfi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.optimistfi/mcp)
   🔓 - Perpetual futures on 40 venues, 21 prop firms' rules and prices, and SEC-sourced theses on 6,100+ US stocks.
+- [Optionly](https://www.optionly.com/agents) `https://www.optionly.com/mcp`
+  [![Optionly MCP connector](https://glama.ai/mcp/connectors/io.github.ethboi/optionly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ethboi/optionly)
+  🔓 - Derive options data: trader PnL leaderboards, wallet positions, smart money, big trades, option chains, trade ideas.
 - [OptionsAhoy](https://optionsahoy.com/for-agents) `https://optionsahoy.com/mcp`
   [![OptionsAhoy MCP connector](https://glama.ai/mcp/connectors/io.github.AlvisoOculus/optionsahoy-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AlvisoOculus/optionsahoy-mcp)
   🔓 - US equity-comp tax math: ISO/AMT exercise plans, RSU and NSO sell-or-hold, QSBS, hedges, cash-goal sell plans.
