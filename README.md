@@ -3350,6 +3350,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [remoty.work](https://remoty.work/how-it-works/#mcp) `https://remoty.work/mcp`
+  [![remoty.work Remote Jobs MCP connector](https://glama.ai/mcp/connectors/work.remoty/remote-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/work.remoty/remote-jobs)
+  🔓 - Search live remote jobs filtered to the ones a person can take from their country, and match them to a profile.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
