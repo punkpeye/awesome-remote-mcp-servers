@@ -4645,6 +4645,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vidova](https://vidova.ai) `https://mcp.vidova.ai/mcp`
   [![Vidova MCP connector](https://glama.ai/mcp/connectors/ai.vidova/vidova/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vidova/vidova)
   🔐 - Edit videos on a real timeline, generate clips, music and voice, track faces and render finished cuts.
+- [Voicefinder](https://voicefinder.io/en/mcp) `https://api.voicefinder.io/mcp`
+  [![Voicefinder MCP connector](https://glama.ai/mcp/connectors/io.voicefinder/voicefinder/badges/score.svg)](https://glama.ai/mcp/connectors/io.voicefinder/voicefinder)
+  🔐 - Text to speech with 800+ realistic voices in 55+ languages, emotion tags, sound effects and music in one mix.
 - [Words into Music](https://wordsintomusic.com/mcp/) `https://mcp.wordsintomusic.com/mcp`
   [![Words into Music MCP connector](https://glama.ai/mcp/connectors/com.wordsintomusic.mcp/words-into-music/badges/score.svg)](https://glama.ai/mcp/connectors/com.wordsintomusic.mcp/words-into-music)
   🔐 - Generate songs from prompts or lyrics, check credits, and access your private song library.
