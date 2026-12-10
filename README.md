@@ -2293,9 +2293,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
-- [JPVerify](https://www.jpverify.com) `https://api.jpverify.com/mcp`
-  [![JPVerify MCP connector](https://glama.ai/mcp/connectors/com.jpverify/jpverify/badges/score.svg)](https://glama.ai/mcp/connectors/com.jpverify/jpverify)
-  🔓 - Verify Japanese companies, invoice T-numbers and addresses on official registries; pay per call (x402 or API key).
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -2622,6 +2619,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jornalo](https://jornalo.com/en/mcp) `https://jornalo.com/api/mcp`
   [![Jornalo MCP connector](https://glama.ai/mcp/connectors/com.jornalo/journal/badges/score.svg)](https://glama.ai/mcp/connectors/com.jornalo/journal)
   🔐 - Futures trading journal: performance, setups, prop-firm drawdown risk, trade tagging and chart screenshots.
+- [JPVerify](https://www.jpverify.com) `https://api.jpverify.com/mcp`
+  [![JPVerify MCP connector](https://glama.ai/mcp/connectors/com.jpverify/jpverify/badges/score.svg)](https://glama.ai/mcp/connectors/com.jpverify/jpverify)
+  🔓 - Verify Japanese companies, invoice T-numbers and addresses on official registries; pay per call (x402 or API key).
 - [Kabuken](https://kabuken.intellics.ai) `https://kabuken.intellics.ai/mcp`
   [![Kabuken MCP connector](https://glama.ai/mcp/connectors/io.github.Intellics-ai/kabuken/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Intellics-ai/kabuken)
   🔐 - Japanese listed-company financials, segments and shareholders from EDINET filings, each figure with its source filing.
