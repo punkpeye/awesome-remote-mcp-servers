@@ -4830,6 +4830,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🏠 <a name="real-estate"></a>Real Estate
 
+- [ADUCheck](https://aducheck.com/ai) `https://aducheck.com/mcp`
+  [![ADUCheck MCP connector](https://glama.ai/mcp/connectors/com.aducheck/aducheck/badges/score.svg)](https://glama.ai/mcp/connectors/com.aducheck/aducheck)
+  🔓 - ADU checks for any address in Los Angeles, Orange or San Diego County: zoning, what fits, fire zone, plans. Sourced.
 - [AskRentAI](https://askrentai.com) `https://api.askrentai.com/mcp`
   [![AskRentAI MCP connector](https://glama.ai/mcp/connectors/com.askrentai/askrentai/badges/score.svg)](https://glama.ai/mcp/connectors/com.askrentai/askrentai)
   🔐 - Read-only live Rent Manager portfolio data: NOI, rent roll, delinquency, leasing, work orders, and financial reports.
