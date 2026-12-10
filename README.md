@@ -2631,6 +2631,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kema Invoice](https://invoice.kema-studio.com) `https://mcp.kema-studio.com/api/mcp`
   [![Kema Invoice MCP connector](https://glama.ai/mcp/connectors/com.kema-studio/invoice/badges/score.svg)](https://glama.ai/mcp/connectors/com.kema-studio/invoice)
   🔐 - Compliant French e-invoicing for freelancers: create, issue, certify and track invoices, quotes and deposits.
+- [KK Capital A-Share Review](https://keiicapital.cn) `https://keiicapital.cn/mcp/sse`
+  [![KK Capital A-Share Review MCP connector](https://glama.ai/mcp/connectors/io.github.fod3/kk-stock-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fod3/kk-stock-mcp)
+  🔓 - China A-share limit-up review facts: daily seal rate, consecutive-limit ladder, theme lifecycle, full per-stock limit-up history since 2021-10.
+
 - [Knoww](https://knoww.app) `https://mcp.knoww.app/mcp`
   [![Knoww MCP connector](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww/badges/score.svg)](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww)
   🔐 - Read-only Polymarket search, market details, order books, price history, and interactive market cards.
