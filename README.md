@@ -5808,6 +5808,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sitelemetry](https://sitelemetry.com/mcp-guide) `https://sitelemetry.com/mcp`
   [![Sitelemetry MCP connector](https://glama.ai/mcp/connectors/com.sitelemetry/sitelemetry/badges/score.svg)](https://glama.ai/mcp/connectors/com.sitelemetry/sitelemetry)
   🔐 - Audit sites you own for security, SEO, AI readiness, accessibility, performance and integrations.
+- [SLF Guardian](https://slfguardian.com) `https://mcp.slfguardian.com/mcp`
+  [![SLF Guardian MCP connector](https://glama.ai/mcp/connectors/io.github.slfguardian/slf-guardian-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.slfguardian/slf-guardian-mcp)
+  🔓 - Security checks before an agent acts: packages, domains, commands, prompt injection, code audit, site scan.
 - [SniffPup](https://sniffpup.com/docs/mcp) `https://sniffpup.com/api/mcp`
   [![SniffPup MCP connector](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup)
   🔓 - Passive scan of a live site you own for leaked API keys, exposed .env and .git files, open Supabase tables and headers.
