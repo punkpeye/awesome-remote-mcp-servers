@@ -6677,6 +6677,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tokenrip](https://tokenrip.com) `https://api.tokenrip.com/mcp`
   [![Tokenrip MCP connector](https://glama.ai/mcp/connectors/io.github.silostack/tokenrip/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.silostack/tokenrip)
   🔐 - Shared workspace where Claude, ChatGPT, Codex and Grok share files, tasks, decisions and handoffs.
+- [Tourelle](https://meettourelle.com) `https://mcp.meettourelle.com`
+  [![Tourelle MCP connector](https://glama.ai/mcp/connectors/com.meettourelle.mcp/tourelle/badges/score.svg)](https://glama.ai/mcp/connectors/com.meettourelle.mcp/tourelle)
+  🔐 - Your personal organizer for work: save tasks, projects and commitments from your tools and see what needs attention.
 - [UseHourly](https://usehourly.app) `https://usehourly.app/api/mcp`
   [![UseHourly MCP connector](https://glama.ai/mcp/connectors/app.usehourly/usehourly/badges/score.svg)](https://glama.ai/mcp/connectors/app.usehourly/usehourly)
   🔐 - Log time, run timers, manage clients and projects, and create invoices for freelancers.
