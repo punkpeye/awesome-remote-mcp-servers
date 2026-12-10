@@ -2113,6 +2113,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Elecz](https://elecz.com) `https://elecz.com/mcp`
   [![Elecz MCP connector](https://glama.ai/mcp/connectors/com.elecz/elecz/badges/score.svg)](https://glama.ai/mcp/connectors/com.elecz/elecz)
   🔓 - Real-time electricity prices, cheapest hours and contract comparison across 40+ countries and 100+ market zones.
+- [EnergyAI](https://energyaisolution.com/agents) `https://api.energyaisolution.com/mcp`
+  [![EnergyAI MCP connector](https://glama.ai/mcp/connectors/com.energyaisolution/energyai/badges/score.svg)](https://glama.ai/mcp/connectors/com.energyaisolution/energyai)
+  🔓 - Home energy decisions: solar, battery and heat-pump incentives by ZIP, production estimates, installer quote checks.
 - [FindEnergyRates](https://findenergyrates.com) `https://findenergyrates.com/mcp`
   [![FindEnergyRates MCP connector](https://glama.ai/mcp/connectors/com.findenergyrates/electricity-rates/badges/score.svg)](https://glama.ai/mcp/connectors/com.findenergyrates/electricity-rates)
   🔐 - Live US retail electricity plans and price-to-compare rates by utility or ZIP; free key by email.
