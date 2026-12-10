@@ -2496,6 +2496,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fast GST Refund](https://fastgstrefund.com/for-agents/) `https://fastgstrefund.com/mcp`
   [![Fast GST Refund MCP connector](https://glama.ai/mcp/connectors/com.fastgstrefund/fast-gst-refund/badges/score.svg)](https://glama.ai/mcp/connectors/com.fastgstrefund/fast-gst-refund)
   🔓 - Indian GST refund guidance, validation and Statement 3/Annexure B JSON; free checks, optional OAuth for downloads.
+- [Feel the Block](https://feeltheblock.cc/mcp) `https://feeltheblock.cc/mcp/oauth`
+  [![Feel the Block MCP connector](https://glama.ai/mcp/connectors/cc.feeltheblock/ton/badges/score.svg)](https://glama.ai/mcp/connectors/cc.feeltheblock/ton)
+  🔓 - TON on-chain analytics: large transfers, wallet biographies, transfer patterns and USDT flows.
 - [Fi-Plan](https://www.fi-plan.in) `https://www.fi-plan.in/mcp`
   [![Fi-Plan MCP connector](https://glama.ai/mcp/connectors/in.fi-plan/fi-plan/badges/score.svg)](https://glama.ai/mcp/connectors/in.fi-plan/fi-plan)
   🔓 - Financial simulator for Indian salaries: loans, taxes, SIPs, and 50-year FIRE plans.
