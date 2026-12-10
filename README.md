@@ -745,6 +745,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FARPY](https://farpy.com) `https://api.farpy.com/mcp`
   [![FARPY MCP connector](https://glama.ai/mcp/connectors/com.farpy.api/farpy/badges/score.svg)](https://glama.ai/mcp/connectors/com.farpy.api/farpy)
   🔐 - Run verified Blender GPU workloads, track jobs, retrieve artifacts, and inspect execution receipts.
+- [Firmkit](https://firmkit.cc) `https://firmkit.cc/mcp?ref=punkpeye`
+  [![Firmkit MCP connector](https://glama.ai/mcp/connectors/cc.firmkit/firmkit/badges/score.svg)](https://glama.ai/mcp/connectors/cc.firmkit/firmkit)
+  🔐 - Hosts a company's website and apps, own domain, email, Stripe payments, analytics and Git repos.
 - [Fiskmas](https://fiskmas.dev) `https://mcp.fiskmas.dev/mcp`
   [![Fiskmas MCP connector](https://glama.ai/mcp/connectors/dev.fiskmas/fiskmas/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fiskmas/fiskmas)
   🔓 - Create, deploy and monitor Docker apps on live HTTPS URLs.
