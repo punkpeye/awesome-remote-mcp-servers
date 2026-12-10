@@ -1775,6 +1775,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [apMZoomAI](https://www.apmzoom.com) `https://www.apmzoom.com/mcp`
   [![apMZoomAI MCP connector](https://glama.ai/mcp/connectors/com.apmzoom.www/dongdaemun/badges/score.svg)](https://glama.ai/mcp/connectors/com.apmzoom.www/dongdaemun)
   🔓 - Search Dongdaemun (Seoul) wholesale fashion items, new arrivals and stalls by building and floor.
+- [Arakhne](https://www.arakhne.in/agents) `https://mcp.arakhne.in/mcp`
+  [![Arakhne MCP connector](https://glama.ai/mcp/connectors/in.arakhne/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/in.arakhne/mcp)
+  🔓 - Design and order custom printed tees, hoodies, mugs and gifts in India: names in any script, your own pictures.
 - [Artemis pour pharmacies](https://sydera.ai/artemis) `https://artemis.sydera.ai/mcp`
   [![Artemis pour pharmacies MCP connector](https://glama.ai/mcp/connectors/ai.sydera/artemis/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sydera/artemis)
   🔐 - Read-only access to a French pharmacy's own sales, stock and margins, by product and month. No patient data.
