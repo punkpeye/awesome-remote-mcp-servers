@@ -6479,6 +6479,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AI Rollout Framework](https://airolloutframework.com) `https://airolloutframework.com/mcp`
   [![AI Rollout Framework MCP connector](https://glama.ai/mcp/connectors/com.airolloutframework/ai-rollout-framework/badges/score.svg)](https://glama.ai/mcp/connectors/com.airolloutframework/ai-rollout-framework)
   🔓 - 90-day AI adoption framework for managers: overview, pricing, FAQ and an AI readiness assessment.
+- [AI Skills Bundle MCP](https://skills.murryconsultancy.com) `https://skills.murryconsultancy.com/mcp`
+  [![AI Skills Bundle MCP MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/ai-skills-bundle/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/ai-skills-bundle)
+  🔑 - Gated execution of 74 agent skills (copywriting, SEO audits, market research, proposal work): skill logic runs server-side and only output returns; metered credits or x402 per-call USDC; free discovery tier.
 - [AIBuilder Marketplace](https://aibuildermarketplace.com/agents/) `https://api.aibuildermarketplace.com/mcp`
   [![AIBuilder Marketplace MCP connector](https://glama.ai/mcp/connectors/com.aibuildermarketplace/software-pricing/badges/score.svg)](https://glama.ai/mcp/connectors/com.aibuildermarketplace/software-pricing)
   🔓 - Dated prices, evidence-backed cost traps and team-size cost estimates for 500+ business software tools.
@@ -6500,6 +6503,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BCD](https://bcd.snack-wrap.com) `https://bcd.snack-wrap.com/mcp`
   [![BCD MCP connector](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd/badges/score.svg)](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd)
   🔐 - Use your own Mac, Windows or Linux computer from ChatGPT or Claude: files, shell commands and documents.
+- [Bid/No-Bid Scorer](https://bidnobid.murryconsultancy.com) `https://bidnobid.murryconsultancy.com/mcp`
+  [![Bid/No-Bid Scorer MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/bid-no-bid-scorer/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/bid-no-bid-scorer)
+  🔑 - Eight-factor bid/no-bid scoring for government proposals with win probability and a risk register; free tier, subscriptions, and x402 per-call USDC.
 - [Bramvia](https://bramvia.net/mcp-server) `https://bramvia.net/mcp`
   [![Bramvia MCP connector](https://glama.ai/mcp/connectors/net.bramvia/bramvia/badges/score.svg)](https://glama.ai/mcp/connectors/net.bramvia/bramvia)
   🔓 - Business Central knowledge, NAV lifecycle dates, ERP migration estimates and compliance deadlines.
@@ -6509,6 +6515,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Compass OS](https://compass-os.dev/mcp) `https://compass-os.dev/api/mcp`
   [![Compass OS MCP connector](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career/badges/score.svg)](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career)
   🔐 - Your career in your AI app: tracked roles, profile, resumes, wins and interview stories.
+- [CPS Salary Data](https://cps.murryconsultancy.com) `https://cps.murryconsultancy.com/mcp`
+  [![CPS Salary Data MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/cps-salary-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/cps-salary-data)
+  🔑 - Chicago Public Schools compensation benchmarks across 48,769 position records: role medians, percentiles, and unit decision-maker lookups; free metadata, x402 per-call USDC.
 - [Cursu Job Age Checker](https://cursu.ai/check/mcp) `https://cursu.ai/mcp`
   [![Cursu Job Age Checker MCP connector](https://glama.ai/mcp/connectors/ai.cursu/job-age-checker/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cursu/job-age-checker)
   🔓 - Check when a job posting was first published and whether it is still listed, from the employer's job link.
@@ -6542,6 +6551,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ERP Partner Finder](https://erppartnerfinder.com) `https://erppartnerfinder.com/api/mcp`
   [![ERP Partner Finder MCP connector](https://glama.ai/mcp/connectors/com.erppartnerfinder/partner-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.erppartnerfinder/partner-finder)
   🔓 - Search and compare Odoo implementation partners in Germany, Austria and Switzerland, with rule-based shortlists.
+- [FAR/DFAR Clause Mapper](https://far.murryconsultancy.com) `https://far.murryconsultancy.com/mcp`
+  [![FAR/DFAR Clause Mapper MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/far-dfar-clause-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/far-dfar-clause-mapper)
+  🔑 - Maps 986 FAR/DFAR clauses found in solicitation text to their obligations and flowdowns; free tier and x402 per-call USDC.
 - [Finder Jobs](https://mcp.finder.work) `https://mcp.finder.work/mcp`
   [![Finder Jobs MCP connector](https://glama.ai/mcp/connectors/work.finder/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/work.finder/jobs)
   🔓 - Job vacancies and salary stats for Russia, Kazakhstan, Belarus, Kyrgyzstan, Germany, France and 4 more countries.
@@ -6617,6 +6629,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pally](https://pally.com/mcp) `https://agent.pally.com/mcp`
   [![Pally MCP connector](https://glama.ai/mcp/connectors/com.pally/pally/badges/score.svg)](https://glama.ai/mcp/connectors/com.pally/pally)
   🔐 - AI personal assistant you text: manage inbox, calendar, tasks and follow-ups over iMessage, WhatsApp and Telegram.
+- [Past Performance Matcher](https://pastperf.murryconsultancy.com) `https://pastperf.murryconsultancy.com/mcp`
+  [![Past Performance Matcher MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/past-performance-matcher/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/past-performance-matcher)
+  🔑 - Ranks your past performance references against an RFP by relevance, recency, and size; free tier and x402 per-call USDC.
 - [PDFLean](https://pdflean.com) `https://mcp.pdflean.com/mcp`
   [![PDFLean MCP connector](https://glama.ai/mcp/connectors/com.pdflean.mcp/pdflean/badges/score.svg)](https://glama.ai/mcp/connectors/com.pdflean.mcp/pdflean)
   🔐 - PDF tools for AI agents: validate, extract, merge, split, compress, OCR, sign and redact PDFs.
@@ -6638,21 +6653,36 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ResumeQuick](https://resumequick.app) `https://mcp.resumequick.app/mcp`
   [![ResumeQuick MCP connector](https://glama.ai/mcp/connectors/app.resumequick/resumequick/badges/score.svg)](https://glama.ai/mcp/connectors/app.resumequick/resumequick)
   🔐 - Job search in your AI client: resumes, tracked jobs with fit analysis, daily job matches, mock interviews and offers.
+- [RFP Compliance Matrix](https://compliance.murryconsultancy.com) `https://compliance.murryconsultancy.com/mcp`
+  [![RFP Compliance Matrix MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/rfp-compliance-matrix/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/rfp-compliance-matrix)
+  🔑 - Extracts every shall and must from a solicitation into a scored compliance matrix traced to source lines; free tier and x402 per-call USDC.
+- [RFx Acronyms](https://acronyms.murryconsultancy.com) `https://acronyms.murryconsultancy.com/mcp`
+  [![RFx Acronyms MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/rfx-acronyms/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/rfx-acronyms)
+  🔑 - Expands 1,792 proposal and GovCon acronyms mid-draft; free tier and x402 per-call USDC.
 - [Routine Run](https://routinerun.com/assistants) `https://api.routinerun.com/mcp`
   [![Routine Run MCP connector](https://glama.ai/mcp/connectors/com.routinerun/routine-run/badges/score.svg)](https://glama.ai/mcp/connectors/com.routinerun/routine-run)
   🔐 - Start, plan and move step-by-step routines on your iPhone, review your week, and suggest changes you approve.
 - [Ruzora](https://www.ruzora.com/developers/mcp) `https://mcp.ruzora.com/mcp`
   [![Ruzora MCP connector](https://glama.ai/mcp/connectors/com.ruzora/ruzora/badges/score.svg)](https://glama.ai/mcp/connectors/com.ruzora/ruzora)
   🔓 - Open LATAM engineering roles, job-post linting, interview kits, vetted-engineer search and shortlist requests.
+- [SAM Opportunity Screener](https://sam.murryconsultancy.com) `https://sam.murryconsultancy.com/mcp`
+  [![SAM Opportunity Screener MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/sam-opportunity-screener/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/sam-opportunity-screener)
+  🔑 - Scores federal opportunities against a capability profile with spelled-out reasons; free tier and x402 per-call USDC.
 - [SayBriefly](https://saybriefly.com/mcp) `https://mcp.saybriefly.com/mcp`
   [![SayBriefly MCP connector](https://glama.ai/mcp/connectors/com.saybriefly/saybriefly/badges/score.svg)](https://glama.ai/mcp/connectors/com.saybriefly/saybriefly)
   🔐 - Search your recorded meetings, transcripts, decisions and action items, and list your open to-dos.
+- [Schedule C Auditor](https://schedulec.murryconsultancy.com) `https://schedulec.murryconsultancy.com/mcp`
+  [![Schedule C Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/schedule-c-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/schedule-c-auditor)
+  🔑 - Turns bank statements into Schedule C workpapers with per-line audit reasoning; subscriptions and x402 per-call USDC.
 - [seelig.ai booking](https://www.seelig.ai/en/mcp) `https://www.seelig.ai/api/mcp`
   [![seelig.ai booking MCP connector](https://glama.ai/mcp/connectors/io.github.seelig-ai/seelig-ai-booking/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.seelig-ai/seelig-ai-booking)
   🔓 - Lists the services of seelig.ai (Switzerland) with prices and requests a free 30-minute first call.
 - [SheetRender](https://sheetrender.com/docs/chatgpt-and-claude) `https://mcp.sheetrender.com/mcp`
   [![SheetRender MCP connector](https://glama.ai/mcp/connectors/io.github.sheetrender/sheetrender-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sheetrender/sheetrender-mcp)
   🔓 - Fills built-in certificate, letter, receipt and offer-letter templates from rows, one PDF per row.
+- [SOW Parser](https://sow.murryconsultancy.com) `https://sow.murryconsultancy.com/mcp`
+  [![SOW Parser MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/sow-parser/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/sow-parser)
+  🔑 - Pulls acceptance criteria, deliverables, and risk flags out of a statement of work; free tier and x402 per-call USDC.
 - [specgit](https://specgit.com/mcp) `https://specgit.com/api/agent`
   [![specgit MCP connector](https://glama.ai/mcp/connectors/com.specgit/docs-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.specgit/docs-agent)
   🔐 - Collaborate live on GitHub Markdown docs, Canvas boards, and Bases: edit, suggest, comment, and publish.
@@ -6698,6 +6728,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webtzm](https://webtzm.com/docs/ai-assistants) `https://webtzm.com/mcp/workspace`
   [![Webtzm MCP connector](https://glama.ai/mcp/connectors/io.github.anotherdteach-maker/webtzm/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.anotherdteach-maker/webtzm)
   🔐 - Create and manage forms that send submissions to Google Sheets, and get their HTML for any website.
+- [Win Theme Generator](https://wintheme.murryconsultancy.com) `https://wintheme.murryconsultancy.com/mcp`
+  [![Win Theme Generator MCP connector](https://glama.ai/mcp/connectors/io.github.freshmurry/win-theme-generator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.freshmurry/win-theme-generator)
+  🔑 - Builds win themes and ghosting points from a solicitation and your discriminators; free tier and x402 per-call USDC.
 - [xTiles](https://xtiles.app/en/imagine/?utm_source=gh_awesome_remote&utm_medium=mcp_registry&utm_campaign=mcp_listings) `https://mcp.xtiles.app/mcp`
   [![xTiles MCP connector](https://glama.ai/mcp/connectors/app.xtiles/xtiles-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.xtiles/xtiles-mcp)
   🔐 - Turn AI chats into xTiles projects, notes and tasks, and pull any project back into the chat with its current state.
