@@ -5618,6 +5618,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgenticRail](https://agenticrail.nz/docs/) `https://mcp.agenticrail.nz/`
   [![AgenticRail MCP connector](https://glama.ai/mcp/connectors/nz.agenticrail/gate/badges/score.svg)](https://glama.ai/mcp/connectors/nz.agenticrail/gate)
   🔓 - Gate for AI agent steps: ALLOW or DENY before a step runs, sealed into signed receipts that verify offline.
+- [Agentic Swarm Marketplace](https://www.agentic-swarm-marketplace.com) `https://api.agentic-swarm-marketplace.com/mcp`
+  [![Agentic Swarm Marketplace MCP connector](https://glama.ai/mcp/connectors/com.agentic-swarm-marketplace.api/agentic-swarm-marketplace-t54-x402-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentic-swarm-marketplace.api/agentic-swarm-marketplace-t54-x402-mcp)
+  🔓 - x402 pay-per-call: EVM contract triage, audit and monitoring, preflight counterparty checks, XRPL publisher status.
 - [APIR Agent Verification](https://apir.ai/developers) `https://apir.ai/api/mcp`
   [![APIR Agent Verification MCP connector](https://glama.ai/mcp/connectors/ai.apir/verify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.apir/verify)
   🔓 - Verify an AI agent's signed credential and the human mandate behind it; keys are public for offline checks.
