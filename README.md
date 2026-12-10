@@ -1151,6 +1151,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TalaLevel](https://talalevel.com) `https://app.talalevel.com/mcp`
   [![TalaLevel MCP connector](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level/badges/score.svg)](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level)
   🔐 - Search leads, read their calls, texts and emails, add notes and tasks, and draft or send follow-ups you confirm.
+- [Vanthal](https://vanthal.com/docs/mcp) `https://vanthal.com/api/mcp`
+  [![Vanthal MCP connector](https://glama.ai/mcp/connectors/com.vanthal/vanthal/badges/score.svg)](https://glama.ai/mcp/connectors/com.vanthal/vanthal)
+  🔐 - Small business management for Latin America: sales, cash register, stock, collections, appointments and team tasks.
 - [Workspace369](https://workspace369.com) `https://mcp.workspace369.com/mcp`
   [![Workspace369 MCP connector](https://glama.ai/mcp/connectors/com.workspace369/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.workspace369/mcp)
   🔐 - Manage clients, proposals, e-sign contracts, invoices, projects, calendar and time tracking for client-work businesses.
