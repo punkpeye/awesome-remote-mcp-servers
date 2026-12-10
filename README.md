@@ -2637,6 +2637,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Konverter Pro](https://konverter-pro.de) `https://konverter-pro.de/api/v1/mcp`
   [![Konverter Pro MCP connector](https://glama.ai/mcp/connectors/de.konverter-pro/konverter-pro/badges/score.svg)](https://glama.ai/mcp/connectors/de.konverter-pro/konverter-pro)
   🔓 - German bank statements and PayPal, SumUp or Stripe reports to verified DATEV, Lexware or MT940 files; pay per job.
+- [KovaTools Studio](https://kovatoolsstudio.com/developers) `https://kovatoolsstudio.com/api/mcp`
+  🔓 - Stateless zero-retention remote MCP server (v12.0.0) with 12 deterministic finance, EU VAT/EN 16931, Japan T-number, contract, WCAG, and 14-pack statutory compliance tools.
 - [Kristo Intelligence](https://kristo-intelligence-api.onrender.com) `https://kristo-intelligence-api.onrender.com/mcp`
   🔓 - DeFi trading signals and market intelligence on Base; x402 pay-per-call in USDC.
 - [Kultranz](https://kultranz.com/pages/api-docs/) `https://api.kultranz.com/mcp`
