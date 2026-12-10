@@ -6506,6 +6506,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
+- [Clarity Voice Planner](https://www.withclarity.online/connect) `https://www.withclarity.online/mcp`
+  [![Clarity Voice Planner MCP connector](https://glama.ai/mcp/connectors/online.withclarity/clarity-voice-planner/badges/score.svg)](https://glama.ai/mcp/connectors/online.withclarity/clarity-voice-planner)
+  🔐 - Your iPhone to-do list from ChatGPT or Claude: see the week, add tasks with a day or time, move and check them off.
 - [Compass OS](https://compass-os.dev/mcp) `https://compass-os.dev/api/mcp`
   [![Compass OS MCP connector](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career/badges/score.svg)](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career)
   🔐 - Your career in your AI app: tracked roles, profile, resumes, wins and interview stories.
