@@ -2149,6 +2149,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [thirdtrail](https://thirdtrail.life/docs/mcp/) `https://thirdtrail.life/mcp`
   [![thirdtrail MCP connector](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail)
   🔓 - Elevation-corrected sunrise, sunset, twilight, moon, solar irradiance, prayer and tide times; paid key to call tools.
+- [Wattlas](https://wattlas.io/mcp/) `https://app.wattlas.io/mcp`
+  [![Wattlas MCP connector](https://glama.ai/mcp/connectors/io.wattlas/wattlas/badges/score.svg)](https://glama.ai/mcp/connectors/io.wattlas/wattlas)
+  🔓 - Research US data center projects, local moratoriums, metro power markets, jobs, and government filings.
 
 ### 📂 <a name="file-storage"></a>File Storage
 
