@@ -6323,7 +6323,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - UK and US government travel advice by country, plus live FAA delays and weather for US airports.
 - [TripStow](https://tripstow.com/features/ai-assistants) `https://tripstow.com/mcp`
   [![TripStow MCP connector](https://glama.ai/mcp/connectors/com.tripstow/tripstow/badges/score.svg)](https://glama.ai/mcp/connectors/com.tripstow/tripstow)
-  🔐 - Your own trips, flights, countries visited and travel stats from TripStow, read only. Works with ChatGPT, Claude, Gemini and Perplexity.
+  🔐 - Read-only access to your own trips, flights, countries visited and flying stats from forwarded bookings.
 - [TripWays](https://tripways.com/mcp/) `https://mcp.tripways.com/mcp`
   [![TripWays MCP connector](https://glama.ai/mcp/connectors/com.tripways/tours/badges/score.svg)](https://glama.ai/mcp/connectors/com.tripways/tours)
   🔓 - Tours, day trips and activities in 120 countries: live dates, seats and group prices, with TripWays checkout links.
