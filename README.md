@@ -4226,6 +4226,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![SyncSignature Email Signatures MCP connector](https://glama.ai/mcp/connectors/com.syncsignature/email-signatures/badges/score.svg)](https://glama.ai/mcp/connectors/com.syncsignature/email-signatures)
   🔐 - Manage team email signatures: teammates, groups, templates, banner campaigns and click analytics.
 
+- [Terlihat.com](https://terlihat.com/en/ai-info) `https://terlihat.com/mcp`
+  [![Terlihat.com MCP connector](https://glama.ai/mcp/connectors/com.terlihat/terlihat-com/badges/score.svg)](https://glama.ai/mcp/connectors/com.terlihat/terlihat-com)
+  🔓 - Free read-only AI search & AEO audits: check crawler access, sitemaps, JSON-LD, and Domain Rating.
+
 - [The Profound Agency](https://theprofound.agency/mcp/) `https://theprofound.agency/api/mcp/`
   [![The Profound Agency MCP connector](https://glama.ai/mcp/connectors/agency.theprofound/the-profound-agency/badges/score.svg)](https://glama.ai/mcp/connectors/agency.theprofound/the-profound-agency)
   🔓 - Search, price, and order press placements across 1,600+ publications; free AI-visibility audits.
