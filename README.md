@@ -4708,6 +4708,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pink Agentic AI Payments](https://pinkwallet.com/agentic/) `https://agentic-sandbox.pinkwallet.com/mcp`
   [![Pink Agentic AI Payments MCP connector](https://glama.ai/mcp/connectors/com.pinkwallet/agentic-payments-sandbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.pinkwallet/agentic-payments-sandbox)
   🔐 - Approval layer for AI agent payments: per-agent budgets and rules allow, ask a human, or block; test-money sandbox.
+- [Pocketsflow](https://www.pocketsflow.com/mcp) `https://www.pocketsflow.com/mcp`
+  [![Pocketsflow MCP connector](https://glama.ai/mcp/connectors/io.github.Pocketsflow/pocketsflow-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Pocketsflow/pocketsflow-mcp)
+  🔐 - Run a Pocketsflow business from your AI: products, orders, checkout links and customer email.
 - [send21](https://send21.io) `https://send21.io/mcp`
   [![send21 MCP connector](https://glama.ai/mcp/connectors/io.github.send21io/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.send21io/mcp)
   🔓 - Prepares non-custodial payment drafts and pay links; payer signs in their own wallet.
