@@ -5975,6 +5975,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Publora](https://publora.com) `https://mcp.publora.com/mcp`
   [![Publora MCP connector](https://glama.ai/mcp/connectors/com.publora/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.publora/mcp-server)
   🔐 - Draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Bluesky and more.
+- [PulsePost](https://nindzia.com/ai-agents) `https://nindzia.com/mcp`
+  [![PulsePost MCP connector](https://glama.ai/mcp/connectors/com.nindzia/pulsepost/badges/score.svg)](https://glama.ai/mcp/connectors/com.nindzia/pulsepost)
+  🔐 - Hosted social scheduler: list channels, read network rules, draft, schedule or publish, and manage the queue.
 - [QPost](https://qpost.dev) `https://qpost.dev/mcp`
   [![QPost MCP connector](https://glama.ai/mcp/connectors/io.github.arslan2012/qpost-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arslan2012/qpost-mcp)
   🔓 - Publish and schedule videos and images on TikTok, Instagram and YouTube, with post stats; tools need an API key.
