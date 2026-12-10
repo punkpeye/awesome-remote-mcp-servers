@@ -3896,6 +3896,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![hrva.cc MCP connector](https://glama.ai/mcp/connectors/cc.hrva/url-shortener/badges/score.svg)](https://glama.ai/mcp/connectors/cc.hrva/url-shortener)
   🔐 - Create and list short links and read their click statistics, with safety checks on every link.
 
+- [HTF Agentic Trending Now Region Review](https://apify.com/apifmcpfactory/trending-now-region-review) `https://mcp.apify.com?tools=apifmcpfactory/trending-now-region-review`
+  [![HTF Agentic Trending Now Region Review MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/trending-now-region-review/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/trending-now-region-review)
+  🔐 - Review current Google Trends topics by country and compare matching titles across regions.
 - [InsightfulPipe](https://insightfulpipe.com) `https://main.insightfulmcp.com/`
   [![InsightfulPipe MCP connector](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe/badges/score.svg)](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe)
   🔐 - Google Ads, Meta Ads, GA4, LinkedIn, TikTok and 45 more marketing platforms, with each action switched per account.
