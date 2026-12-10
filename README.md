@@ -3472,6 +3472,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Imashime](https://imashime.waitlab.workers.dev/en?ref=github) `https://imashime.waitlab.workers.dev/mcp`
   [![Imashime MCP connector](https://glama.ai/mcp/connectors/dev.workers.waitlab.imashime/imashime/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.waitlab.imashime/imashime)
   🔓 - Search notes on AI mistakes in everyday work, each with a better way to ask next time; optionally send yours privately.
+- [Jungbub Lecture Search](https://jungbubnara.onrender.com/ai.html) `https://jungbub-agent-api.onrender.com/mcp`
+  [![Jungbub Lecture Search MCP connector](https://glama.ai/mcp/connectors/io.github.worldtree3700/jungbub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.worldtree3700/jungbub)
+  🔓 - Korean life-wisdom lectures (Jungbub): Q&A, search, glossary, full transcripts with citations; pay per call via x402.
 - [Kika](https://getkika.app/mcp) `https://api.getkika.app/mcp`
   [![Kika MCP connector](https://glama.ai/mcp/connectors/io.github.usekika/kika/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usekika/kika)
   🔐 - Shared memory for a client engagement: decisions, blockers, promises and what was already tried.
