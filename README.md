@@ -3341,6 +3341,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vlada Health](https://www.vladahealth.com/data-access) `https://mcp-secure.vladahealth.com/mcp`
   [![Vlada Health MCP connector](https://glama.ai/mcp/connectors/io.github.btenner84/vlada/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.btenner84/vlada)
   🔐 - US healthcare data: hospital and payer prices, Medicare Advantage, Medicaid, providers and drugs, each with its source.
+- [Workouter](https://workouter.co/docs/mcp) `https://workouter.co/api/mcp`
+  [![Workouter MCP connector](https://glama.ai/mcp/connectors/co.workouter/workouter/badges/score.svg)](https://glama.ai/mcp/connectors/co.workouter/workouter)
+  🔐 - Build structured workouts and training plans with AI and send them to Apple Watch.
 
 ### 💼 <a name="jobs--careers"></a>Jobs & Careers
 
