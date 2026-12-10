@@ -2404,6 +2404,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Conduit EDGAR](https://router.pipavia.com) `https://conduit-filings-fundamentals.nrupalakolkar.workers.dev/mcp`
   [![Conduit EDGAR MCP connector](https://glama.ai/mcp/connectors/org.aimlds/edgar/badges/score.svg)](https://glama.ai/mcp/connectors/org.aimlds/edgar)
   🔐 - SEC EDGAR filings and fundamentals for agents under governed, receipted access; analysis only, never financial advisory.
+- [Contas da Lia](https://contasdalia.com.br/api/) `https://lia.contasdalia.com.br/mcp`
+  [![Contas da Lia MCP connector](https://glama.ai/mcp/connectors/br.com.contasdalia/calculos/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.contasdalia/calculos)
+  🔓 - Brazilian payroll and tax calculations (net salary, INSS, IRRF, severance, CBS 2027) with official 2026 tables.
 - [CortexCloud](https://api.cortexcloud.org) `https://api.cortexcloud.org/mcp`
   [![CortexCloud MCP connector](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud)
   🔓 - Pay-per-call on-chain data: token balances, NFTs, tx history, wallet intel, token risk, whale alerts.
