@@ -1258,6 +1258,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AISkills402](https://aiskills402.com) `https://mcp.aiskills402.com/mcp`
   [![AISkills402 MCP connector](https://glama.ai/mcp/connectors/com.aiskills402/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aiskills402/mcp)
   🔓 - Search tested agent skill files (SKILL.md) and read their cards for free; buy a file once with x402 in USDC on Base.
+- [Antigravity Resets](https://antigravityreset.online/) `https://antigravityreset.online/mcp`
+  [![Antigravity Resets MCP connector](https://glama.ai/mcp/connectors/online.antigravityreset/antigravity-resets/badges/score.svg)](https://glama.ai/mcp/connectors/online.antigravityreset/antigravity-resets)
+  🔓 - Read-only tracker for verified Google Antigravity quota resets, dated X history, cadence stats, and limit rules.
 - [API Change Feed](https://changefeed.dev) `https://changefeed.dev/mcp`
   [![API Change Feed MCP connector](https://glama.ai/mcp/connectors/dev.changefeed/api-change-feed/badges/score.svg)](https://glama.ai/mcp/connectors/dev.changefeed/api-change-feed)
   🔓 - Breaking changes, deprecations and security fixes for 38 APIs and SDKs; pay per call in USDC on Base via x402.
