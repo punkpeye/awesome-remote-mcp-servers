@@ -1342,6 +1342,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Public discovery; authenticated tools evaluate/read/export. $10/1,000 completed records. EU27/UK/US pilot; no execution.
 - [DeepWiki](https://deepwiki.com) `https://mcp.deepwiki.com/mcp`
   🔓 - Ask questions about any public GitHub repository's generated wiki.
+- [Developer Docs & llms.txt Context Fetcher](https://apify.com/drixxpik/docs-to-llm-mcp) `https://mcp.apify.com/?tools=drixxpik/docs-to-llm-mcp`
+  [![Developer Docs & llms.txt Context Fetcher MCP connector](https://glama.ai/mcp/connectors/io.github.drix93/docs-to-llm-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drix93/docs-to-llm-mcp)
+  🔐 - Clean token-counted Markdown docs, /llms.txt discovery, and sitemap keyword search for AI coding agents.
 - [DevKit quick-tools](https://devkit.bigfloppy.net) `https://devkit.bigfloppy.net/mcp`
   [![DevKit quick-tools MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.devkit/devkit/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.devkit/devkit)
   🔓 - Free base64, hash, slug, UUID, timestamp and URL-encoding tools with a JSON API; no signup, 60 req/min per IP.
@@ -1539,6 +1542,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OneStore](https://www.onestore.so/en/mcp) `https://www.onestore.so/api/mcp`
   [![OneStore MCP connector](https://glama.ai/mcp/connectors/so.onestore/onestore/badges/score.svg)](https://glama.ai/mcp/connectors/so.onestore/onestore)
   🔐 - Manage App Store and Google Play listings, screenshots, builds, releases and reviews; store writes are approval-gated.
+- [OpenAPI, Swagger & API Contract Extractor](https://apify.com/drixxpik/api-schema-mcp) `https://mcp.apify.com/?tools=drixxpik/api-schema-mcp`
+  [![OpenAPI, Swagger & API Contract Extractor MCP connector](https://glama.ai/mcp/connectors/io.github.drix93/api-schema-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drix93/api-schema-mcp)
+  🔐 - Discover OpenAPI and Swagger specs, search endpoints, and extract $ref-resolved contracts with curl snippets.
 - [OpenRouter](https://openrouter.ai) `https://mcp.openrouter.ai/mcp`
   [![OpenRouter MCP connector](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router/badges/score.svg)](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router)
   🔐 - Look up OpenRouter model metadata and pricing, and run completions.
@@ -1729,6 +1735,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webhook Toolkit](https://webhook-toolkit.com) `https://webhook-toolkit.com/mcp`
   [![Webhook Toolkit MCP connector](https://glama.ai/mcp/connectors/io.github.THE-KIPDEV/webhook-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.THE-KIPDEV/webhook-toolkit)
   🔓 - Capture, read and replay webhook deliveries, and sign or verify webhook signatures.
+- [Website Speed, SEO & WCAG/AODA Auditor](https://apify.com/drixxpik/web-audit-mcp) `https://mcp.apify.com/?tools=drixxpik/web-audit-mcp`
+  [![Website Speed, SEO & WCAG/AODA Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.drix93/web-audit-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drix93/web-audit-mcp)
+  🔐 - Sub-second HTTP speed, technical SEO, and WCAG 2.1/2.2 accessibility audits with prioritized fixes.
 - [Webskan](https://webskan.com/developers/) `https://webskan.com/mcp`
   [![Webskan MCP connector](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan)
   🔓 - Audit a live website (Lighthouse, SEO, accessibility, security headers, broken links) and re-check what was fixed.
@@ -4139,6 +4148,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RoboDebut](https://robodebut.com) `https://robodebut.com/api/mcp`
   [![RoboDebut MCP connector](https://glama.ai/mcp/connectors/com.robodebut/submissions/badges/score.svg)](https://glama.ai/mcp/connectors/com.robodebut/submissions)
   🔓 - Submit projects for manual review; homepage badge and private email required; built by LinkBunny's founder.
+- [Robots.txt, Sitemap & Redirect SEO Auditor](https://apify.com/drixxpik/robots-sitemap-seo-mcp) `https://mcp.apify.com/?tools=drixxpik/robots-sitemap-seo-mcp`
+  [![Robots.txt, Sitemap & Redirect SEO Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.drix93/robots-sitemap-seo-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drix93/robots-sitemap-seo-mcp)
+  🔐 - Inspect robots.txt AI crawler rules, trace HTTP redirect chains with canonical checks, and audit XML sitemaps.
+- [RSS, Atom, JSON Feed & Release Notes Extractor](https://apify.com/drixxpik/changelog-rss-mcp) `https://mcp.apify.com/?tools=drixxpik/changelog-rss-mcp`
+  [![RSS, Atom, JSON Feed & Release Notes Extractor MCP connector](https://glama.ai/mcp/connectors/io.github.drix93/changelog-rss-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drix93/changelog-rss-mcp)
+  🔐 - Normalize RSS, Atom & JSON Feed entries, discover site feeds, and fetch GitHub Releases with semver tags and breaking-change detection.
 - [Rumoro](https://rumoro.dev/) `https://mcp.rumoro.dev/mcp`
   [![Rumoro MCP connector](https://glama.ai/mcp/connectors/dev.rumoro/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.rumoro/mcp)
   🔓 - Track brand, competitor and topic mentions across 16 sources, scored for relevance and intent; tools need sign-in.
@@ -5699,6 +5714,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HefestoAI](https://hefestoai.narapallc.com) `https://hefestoai.narapallc.com/api/mcp-protocol`
   [![HefestoAI MCP connector](https://glama.ai/mcp/connectors/io.github.artvepa80/hefestoai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.artvepa80/hefestoai)
   🔓 - Checks code an agent wrote for secrets, injection risks and declared-vs-real dependency drift before merge.
+- [HTTP Security Headers, CSP & TLS Auditor](https://apify.com/drixxpik/security-headers-mcp) `https://mcp.apify.com/?tools=drixxpik/security-headers-mcp`
+  [![HTTP Security Headers, CSP & TLS Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.drix93/security-headers-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drix93/security-headers-mcp)
+  🔐 - Audit HSTS, CSP, CORS, Set-Cookie flags, TLS certificate expiry, and SPF/DMARC DNS records with A+ to F grades.
 - [InjectScan](https://api.youraitools.co/injectscan/) `https://api.youraitools.co/injectscan/mcp`
   [![InjectScan MCP connector](https://glama.ai/mcp/connectors/co.youraitools/injectscan/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/injectscan)
   🔓 - Scores text, web pages and MCP tool definitions for prompt injection; 30 free calls/day, then x402 USDC.
