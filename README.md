@@ -1542,6 +1542,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OpenRouter](https://openrouter.ai) `https://mcp.openrouter.ai/mcp`
   [![OpenRouter MCP connector](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router/badges/score.svg)](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router)
   🔐 - Look up OpenRouter model metadata and pricing, and run completions.
+- [Orrevan](https://orrevan.com/docs) `https://orrevan.com/api/mcp`
+  [![Orrevan MCP connector](https://glama.ai/mcp/connectors/com.orrevan/orrevan/badges/score.svg)](https://glama.ai/mcp/connectors/com.orrevan/orrevan)
+  🔓 - Lists Orrevan's uncensored AI models and prices, plus site info and llms.txt, read-only.
 - [OtaKit](https://otakit.app) `https://console.otakit.app/mcp`
   [![OtaKit MCP connector](https://glama.ai/mcp/connectors/io.github.OtaKit/otakit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.OtaKit/otakit)
   🔐 - Ship over-the-air updates for Capacitor apps: publish releases with approval, control rollouts, read health, revert.
