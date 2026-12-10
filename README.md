@@ -1742,6 +1742,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
 
+- [YORIAI](https://yoriai-ai.com/services) `https://yoriai-ai.com/mcp`
+  [![YORIAI MCP connector](https://glama.ai/mcp/connectors/com.yoriai-ai/yoriai/badges/score.svg)](https://glama.ai/mcp/connectors/com.yoriai-ai/yoriai)
+  🔓 - Measures how many independent judgements a panel of AI judges holds and which judges to keep, with signed receipts.
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
   🔓 - Verifiable work layer for AI: 153 tools, cross-AI handover, and an AER-1 receipt for every job.
