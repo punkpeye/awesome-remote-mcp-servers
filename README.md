@@ -3802,6 +3802,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AI Monk Index MCP connector](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index)
   🔓 - Research AI monk creator accounts: sourced profiles, video formats, offers and published playbooks.
 
+- [Amplevo](https://amplevo.com/developers/mcp) `https://app.amplevo.com/api/mcp`
+  [![Amplevo MCP connector](https://glama.ai/mcp/connectors/com.amplevo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.amplevo/mcp)
+  🔐 - Find the pages ChatGPT, Perplexity, Gemini and Claude cite for a buyer question, book a brand mention on them, and track AI visibility weekly.
+
 - [App-Kit](https://app-kit.dev/mcp) `https://mcp.app-kit.dev/mcp`
   [![App-Kit MCP connector](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp)
   🔓 - SEO audit with 400 checks, text readability and grammar check, image conversion and PDF to images; free, no sign-up.
