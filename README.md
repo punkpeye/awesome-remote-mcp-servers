@@ -6590,6 +6590,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MagicInterview](https://magicinterview.app) `https://magicinterview.app/mcp`
   [![MagicInterview MCP connector](https://glama.ai/mcp/connectors/io.github.samihalawa/magicinterview/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.samihalawa/magicinterview)
   🔐 - Live AI suggestions for interviews, client calls, and meetings, with reusable context and conversation management.
+- [Marci](https://getmarci.ai) `https://mcp.getmarci.ai/mcp`
+  [![Marci MCP connector](https://glama.ai/mcp/connectors/ai.getmarci.mcp/marci/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getmarci.mcp/marci)
+  🔐 - Read, update, and open your personal and shared mobile apps with per-app permissions.
 - [MeetNotes](https://getmeetnotes.com/mcp/) `https://getmeetnotes.com/mcp`
   [![MeetNotes MCP connector](https://glama.ai/mcp/connectors/com.getmeetnotes/meetnotes/badges/score.svg)](https://glama.ai/mcp/connectors/com.getmeetnotes/meetnotes)
   🔐 - Search, read and export meeting transcripts, minutes and action items, and import audio for transcription.
