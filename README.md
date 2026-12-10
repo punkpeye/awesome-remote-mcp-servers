@@ -3666,6 +3666,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DutyKit](https://dutykit.dev) `https://dutykit.dev/mcp`
   [![DutyKit MCP connector](https://glama.ai/mcp/connectors/io.github.renschrder-stack/dutykit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.renschrder-stack/dutykit)
   🔓 - EU business duties for DE, LU and EU: legal obligations with sources, plus pre-checks for invoices and marketing.
+- [Estreat NDPA](https://estreat.ng/) `https://mcp.estreat.ng/mcp`
+  [![Estreat NDPA MCP connector](https://glama.ai/mcp/connectors/ng.estreat/ndpa-reference/badges/score.svg)](https://glama.ai/mcp/connectors/ng.estreat/ndpa-reference)
+  🔓 - Read-only Nigeria NDPA 2023 and GAID 2025 reference: 72-hour WAT breach clock, CAR checklists and data subject rights.
 - [fynk](https://fynk.com/en/integrations/mcp-server/) `https://app.fynk.com/mcp`
   [![fynk MCP connector](https://glama.ai/mcp/connectors/com.fynk.app/fynk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fynk.app/fynk-mcp)
   🔐 - Manage contracts end to end: find and analyze them, draft or upload new ones, add signatories and send for e-signature.
