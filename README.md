@@ -4327,6 +4327,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [is it DNS?](https://isitdns.net) `https://isitdns.net/mcp`
   [![is it DNS? MCP connector](https://glama.ai/mcp/connectors/net.isitdns/isitdns/badges/score.svg)](https://glama.ai/mcp/connectors/net.isitdns/isitdns)
   🔓 - Dig any public resolver, audit or sweep a domain, walk a delegation, read the live resolver board; no key.
+- [Libra Logs](https://libra.exla.ai/mcp-server-for-logs) `https://libra.exla.ai/logs/api/mcp`
+  [![Libra Logs MCP connector](https://glama.ai/mcp/connectors/io.github.exla-ai/libra-logs-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.exla-ai/libra-logs-mcp)
+  🔑 - Query customer-grouped OpenTelemetry, CloudWatch, Heroku, and Supabase production logs and cited failure lines with a read-only key.
 - [Lowdown](https://lowdown-proxy.vercel.app) `https://lowdown-proxy.vercel.app/mcp`
   [![Lowdown MCP connector](https://glama.ai/mcp/connectors/io.github.PetShopBros/lowdown-proxy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PetShopBros/lowdown-proxy)
   🔓 - Dated facts about public MCP servers: daily connectivity checks, tool definition changes, Registry and package status.
