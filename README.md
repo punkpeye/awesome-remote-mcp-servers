@@ -6646,7 +6646,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Open LATAM engineering roles, job-post linting, interview kits, vetted-engineer search and shortlist requests.
 - [Saybooked](https://saybooked.com/docs/mcp) `https://saybooked.com/mcp`
   [![Saybooked MCP connector](https://glama.ai/mcp/connectors/com.saybooked/booking/badges/score.svg)](https://glama.ai/mcp/connectors/com.saybooked/booking)
-  🔐 - Book into clients' Google or Outlook calendars for AI receptionists; each booking is read back before confirming.
+  🔓 - Book clients' Google or Outlook calendars for AI receptionists, read back before confirming; OAuth or key for calls.
 - [SayBriefly](https://saybriefly.com/mcp) `https://mcp.saybriefly.com/mcp`
   [![SayBriefly MCP connector](https://glama.ai/mcp/connectors/com.saybriefly/saybriefly/badges/score.svg)](https://glama.ai/mcp/connectors/com.saybriefly/saybriefly)
   🔐 - Search your recorded meetings, transcripts, decisions and action items, and list your open to-dos.
