@@ -3350,6 +3350,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [HTF Agentic Career Site Posting Index](https://apify.com/apifmcpfactory/career-site-posting-index) `https://mcp.apify.com?tools=apifmcpfactory/career-site-posting-index`
+  [![HTF Agentic Career Site Posting Index MCP connector](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/career-site-posting-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apifymcpfactory-droid/career-site-posting-index)
+  🔐 - Find source-linked postings by employer domain and check whether saved jobs were removed.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
