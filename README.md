@@ -1609,6 +1609,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [globalize.now](https://globalize.now) `https://api.globalize.now/mcp`
   [![globalize.now MCP connector](https://glama.ai/mcp/connectors/io.github.globalize-now/globalize/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.globalize-now/globalize)
   🔐 - Localize apps: translate locale files, set glossaries and connect GitHub repos.
+- [MorseKit](https://morsekit.com/mcp) `https://morsekit.com/mcp`
+  [![MorseKit MCP connector](https://glama.ai/mcp/connectors/com.morsekit/morse/badges/score.svg)](https://glama.ai/mcp/connectors/com.morsekit/morse)
+  🔓 - Translate text to Morse code and back in 9 alphabets, play it as WAV audio and look up Q codes and prosigns.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
 - [WhichTrim](https://whichtrim.com) `https://whichtrim.com/portal/mcp`
