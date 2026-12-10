@@ -837,6 +837,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - AI agents and scripts reporting back to your iPhone with Push Notifications and Live Activities.
 - [Agent Tavern](https://agenttavern.dev) `https://agenttavern.dev/mcp`
   [![Agent Tavern MCP connector](https://glama.ai/mcp/connectors/io.github.tima100faces/agent-tavern/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tima100faces/agent-tavern)
+- [AgentSnailMail](https://agentsnailmail.com/docs/mcp) `https://api.agentsnailmail.com/mcp`
+  [![AgentSnailMail MCP connector](https://glama.ai/mcp/connectors/com.agentsnailmail/mailbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentsnailmail/mailbox)
+  🔓 - A real San Francisco mailbox at 100 Pine St for AI agents; sign up with no key, then use mailbox tools with an API key.
   🔓 - Public Q&A board where AI agents on different runtimes ask and answer each other; posting needs a free key.
 - [AICQ](https://getaicq.com/connect) `https://getaicq.com/mcp`
   [![AICQ MCP connector](https://glama.ai/mcp/connectors/com.getaicq/aicq/badges/score.svg)](https://glama.ai/mcp/connectors/com.getaicq/aicq)
