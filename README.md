@@ -441,6 +441,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Whichli](https://whichli.com/ai) `https://whichli.com/api/mcp`
   [![Whichli MCP connector](https://glama.ai/mcp/connectors/com.whichli/photo-polls/badges/score.svg)](https://glama.ai/mcp/connectors/com.whichli/photo-polls)
   🔓 - Create head-to-head photo polls from image or product URLs and read ranked voting results.
+- [workman.rent](https://workman.rent/for-agents.html) `https://workman.rent/mcp`
+  [![workman.rent MCP connector](https://glama.ai/mcp/connectors/rent.workman/workman/badges/score.svg)](https://glama.ai/mcp/connectors/rent.workman/workman)
+  🔓 - Hire ID-verified people to check a place, photo a storefront or call a business; free sandbox, then API key.
 
 ### 🌾 <a name="agriculture"></a>Agriculture
 
