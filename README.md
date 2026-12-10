@@ -184,6 +184,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Egbe](https://egbe.ai) `https://os.hz.egbe.dev/mcp`
   [![Egbe MCP connector](https://glama.ai/mcp/connectors/ai.egbe/egbe/badges/score.svg)](https://glama.ai/mcp/connectors/ai.egbe/egbe)
   🔐 - Hosting, databases, email, analytics, payments, ads and research for the business you run with Egbe.
+- [EMM MCP Hub](https://mcp.emm.sa) `https://mcp.emm.sa/mcp`
+  [![EMM MCP Hub MCP connector](https://glama.ai/mcp/connectors/sa.emm/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/sa.emm/mcp)
+  🔓 - Catalogue, SAR prices and live status for 15 Saudi business SaaS (ZATCA invoicing, booking, loyalty, QR, forms).
 - [Fatstack](https://www.fatstack.net) `https://echo.fatstack.net/mcp`
   🔓 - Marketplace of MCP servers and APIs that agents pay for per call in USDC over x402 on Base.
 - [FiatDock](https://fiatdock.com) `https://fiatdock.com/mcp`
