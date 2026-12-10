@@ -5765,6 +5765,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Phishunt](https://phishunt.io) `https://mcp.phishunt.io/`
   [![Phishunt MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/phishunt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/phishunt)
   🔓 - Public phishing-domain feed: check a domain, search detections by brand, and pivot on campaigns and certs.
+- [Post-Quantum Verified](https://postquantumverified.com/) `https://postquantumverified.com/mcp`
+  [![Post-Quantum Verified MCP connector](https://glama.ai/mcp/connectors/com.postquantumverified/post-quantum-verified/badges/score.svg)](https://glama.ai/mcp/connectors/com.postquantumverified/post-quantum-verified)
+  🔓 - Check one website’s TLS key exchange, look up dated vendor claims, and read post-quantum migration guides.
 - [Preflight](https://preflight.allthepossibles.com) `https://preflight.allthepossibles.com/mcp`
   [![Preflight MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/preflight/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/preflight)
   🔓 - Scans an MCP server for security gaps before your agent connects.
