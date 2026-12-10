@@ -1485,6 +1485,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Launch Ready](https://uselaunchready.com) `https://uselaunchready.com/api/mcp`
   [![Launch Ready MCP connector](https://glama.ai/mcp/connectors/io.github.ochodigits/launch-ready/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ochodigits/launch-ready)
   🔐 - Deterministic pre-launch website QA: scan a URL, get a readiness score and launch blockers with evidence.
+- [Levykit CI Cost Check](https://gha-cost-checker.yuramelesh.workers.dev) `https://gha-cost-checker.yuramelesh.workers.dev/mcp`
+  [![Levykit CI Cost Check MCP connector](https://glama.ai/mcp/connectors/io.github.levykit/ci-cost-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.levykit/ci-cost-check)
+  🔓 - Checks GitHub Actions workflow YAML for CI cost risks and returns paste-ready fixes.
 - [Loadster](https://loadster.com/manual/ai-agents/) `https://api.loadster.com/mcp`
   [![Loadster MCP connector](https://glama.ai/mcp/connectors/com.loadster/loadster-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.loadster/loadster-mcp)
   🔐 - Run load tests and synthetic monitors, including Playwright scripts, and analyze results.
