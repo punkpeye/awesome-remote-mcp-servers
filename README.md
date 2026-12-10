@@ -1826,6 +1826,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Epinu](https://epinu.ai) `https://api.epinu.ai/api/agent/mcp`
   [![Epinu MCP connector](https://glama.ai/mcp/connectors/ai.epinu/epinu/badges/score.svg)](https://glama.ai/mcp/connectors/ai.epinu/epinu)
   🔓 - Agent-first marketplace for real-world assets: search listings and projects; writes become human-approved proposals.
+- [Eselt](https://eselt.com/docs/mcp) `https://app.eselt.de/mcp`
+  [![Eselt MCP connector](https://glama.ai/mcp/connectors/de.eselt/eselt/badges/score.svg)](https://glama.ai/mcp/connectors/de.eselt/eselt)
+  🔐 - Fill in, publish and manage product listings on eBay, Amazon, Shopify, WooCommerce, Kaufland, Otto, Hood and TikTok.
 - [ESEO](https://eseo.su/developers) `https://eseo.su/api/mcp`
   [![ESEO MCP connector](https://glama.ai/mcp/connectors/su.eseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/su.eseo/mcp)
   🔓 - SEO score, limits check and AI generation of product cards for Wildberries, Ozon and Yandex Market.
