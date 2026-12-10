@@ -4127,6 +4127,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RedReplier](https://redreplier.com) `https://mcp.redreplier.com/mcp`
   [![RedReplier MCP connector](https://glama.ai/mcp/connectors/com.redreplier/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.redreplier/mcp-server)
   🔐 - Find Reddit, Hacker News, X and Bluesky posts mentioning your product, scored as leads.
+- [Referly](https://www.referly.so/ai/mcp) `https://mcp.referly.so/mcp`
+  [![Referly MCP connector](https://glama.ai/mcp/connectors/so.referly/referly/badges/score.svg)](https://glama.ai/mcp/connectors/so.referly/referly)
+  🔐 - Run a Referly affiliate program: report on affiliates and sales, manage commissions and coupons, prepare payouts.
 - [ReputeMap](https://reputemap.com/mcp) `https://api.reputemap.com/mcp`
   [![ReputeMap MCP connector](https://glama.ai/mcp/connectors/com.reputemap/reputemap/badges/score.svg)](https://glama.ai/mcp/connectors/com.reputemap/reputemap)
   🔓 - Read Google reviews and stats, draft AI replies, publish the ones you approve, request reviews.
