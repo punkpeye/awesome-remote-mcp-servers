@@ -2657,6 +2657,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [legible-check](https://github.com/EzeAlfaro/legible-check-mcp) `https://legible-check.ezealfa.workers.dev/mcp`
   [![legible-check MCP connector](https://glama.ai/mcp/connectors/io.github.EzeAlfaro/legible-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.EzeAlfaro/legible-check)
   🔓 - DeFi verdicts, token risk, EVM data, web-to-Markdown and AI tools; free API key or x402 USDC.
+- [LevelPDF](https://levelpdf.com/en/stateless-einvoice-rest-api) `https://levelpdf.com/mcp`
+  [![LevelPDF MCP connector](https://glama.ai/mcp/connectors/io.github.francis-lhj1994/levelpdf-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.francis-lhj1994/levelpdf-mcp)
+  🔓 - Validate, auto-fix and convert EU EN 16931 e-invoices (XRechnung, Factur-X PDF/A-3b, Peppol, KSeF) and Stripe JSON.
 - [LimitGuard](https://limitguard.ai) `https://api.limitguard.ai/mcp`
   [![LimitGuard MCP connector](https://glama.ai/mcp/connectors/ai.limitguard.api/trust-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/ai.limitguard.api/trust-intelligence)
   🔓 - Verify Dutch and Belgian companies (KVK, KBO), EU VAT, sanctions and PEPs, with a risk score; key or x402.
