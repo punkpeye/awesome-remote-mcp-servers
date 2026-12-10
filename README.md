@@ -4591,6 +4591,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shortform Kit](https://shortformkit.com/mcp-server/) `https://shortformkit.com/mcp`
   [![Shortform Kit MCP connector](https://glama.ai/mcp/connectors/io.github.diegobruegger-prog/shortformkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.diegobruegger-prog/shortformkit)
   🔓 - Transcribe and read public Reels, TikToks and Shorts, plus sourced creator data: upload specs and loudness targets.
+- [SimpleListen](https://simplelisten.com/) `https://simplelisten.com/mcp`
+  [![SimpleListen MCP connector](https://glama.ai/mcp/connectors/com.simplelisten/simple-listen/badges/score.svg)](https://glama.ai/mcp/connectors/com.simplelisten/simple-listen)
+  🔐 - Turn articles, notes, and AI answers into narrated episodes in a private podcast feed.
+
 - [snapWONDERS Vaultify](https://snapwonders.com/developers) `https://snapwonders.com/mcp`
   [![snapWONDERS Vaultify MCP connector](https://glama.ai/mcp/connectors/com.snapwonders/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.snapwonders/mcp)
   🔓 - Forensic photo and video analysis, hidden-file steganography and media format conversion.
