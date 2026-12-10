@@ -4956,6 +4956,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Small Business Intelligence](https://brickandmortar.dev/connect/) `https://brickandmortar.dev/mcp`
   [![Small Business Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence)
   🔓 - Free Twin Cities public records, parcels, sales, permits and licences, joined and queryable, plus research frameworks.
+- [Storey Range](https://storeyrange.com/ai-agents.html) `https://storeyrange.com/mcp`
+  [![Storey Range MCP connector](https://glama.ai/mcp/connectors/com.storeyrange/singapore-property/badges/score.svg)](https://glama.ai/mcp/connectors/com.storeyrange/singapore-property)
+  🔓 - Singapore HDB and condo prices, rents, asking-price checks and new launches from public sales records.
 - [Tenantback](https://tenantback.com) `https://tenantback.com/mcp`
   [![Tenantback MCP connector](https://glama.ai/mcp/connectors/com.tenantback/cam-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.tenantback/cam-audit)
   🔓 - Audits a landlord's CAM reconciliation against the commercial lease; cites the clause behind each overcharge.
