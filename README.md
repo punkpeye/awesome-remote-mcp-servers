@@ -3779,7 +3779,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [AfterLaunch](https://afterlaunch.io) `https://afterlaunch.io/api/mcp`
   [![AfterLaunch MCP connector](https://glama.ai/mcp/connectors/io.afterlaunch/agentic-growth-marketing/badges/score.svg)](https://glama.ai/mcp/connectors/io.afterlaunch/agentic-growth-marketing)
-  🔓 - AI answer visibility, SEO and a ranked backlog of growth moves; tools need an account.
+  🔓 - Always on Growth Agent connecting AI visibility, SEO, GitHub, PostHog, Stripe, socials, communities, and rivals into ranked Growth Moves.
 - [Agent C](https://www.theagentc.io/mcp) `https://api.theagentc.io/mcp`
   [![Agent C MCP connector](https://glama.ai/mcp/connectors/io.theagentc/app-store-screenshots/badges/score.svg)](https://glama.ai/mcp/connectors/io.theagentc/app-store-screenshots)
   🔓 - AI-designed App Store screenshot sets, uploaded to App Store Connect; tools require an Agent C API key.
