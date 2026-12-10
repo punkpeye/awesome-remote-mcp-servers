@@ -4145,6 +4145,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Robots.txt, Sitemap & Redirect SEO Auditor](https://apify.com/drixxpik/robots-sitemap-seo-mcp) `https://mcp.apify.com/?tools=drixxpik/robots-sitemap-seo-mcp`
   [![Robots.txt, Sitemap & Redirect SEO Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.drix93/robots-sitemap-seo-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drix93/robots-sitemap-seo-mcp)
   🔐 - Inspect robots.txt AI crawler rules, trace HTTP redirect chains with canonical checks, and audit XML sitemaps.
+- [RSS, Atom, JSON Feed & Release Notes Extractor](https://apify.com/drixxpik/changelog-rss-mcp) `https://mcp.apify.com/?tools=drixxpik/changelog-rss-mcp`
+  [![RSS, Atom, JSON Feed & Release Notes Extractor MCP connector](https://glama.ai/mcp/connectors/io.github.drix93/changelog-rss-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drix93/changelog-rss-mcp)
+  🔐 - Normalize RSS, Atom & JSON Feed entries, discover site feeds, and fetch GitHub Releases with semver tags and breaking-change detection.
 - [Rumoro](https://rumoro.dev/) `https://mcp.rumoro.dev/mcp`
   [![Rumoro MCP connector](https://glama.ai/mcp/connectors/dev.rumoro/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.rumoro/mcp)
   🔓 - Track brand, competitor and topic mentions across 16 sources, scored for relevance and intent; tools need sign-in.
