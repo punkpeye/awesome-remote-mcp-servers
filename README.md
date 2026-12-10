@@ -2891,6 +2891,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpainCompanyAPI](https://spaincompanyapi.com/docs#mcp) `https://apiempresas.es/api/mcp`
   [![SpainCompanyAPI MCP connector](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas)
   🔓 - Spanish company lookup by tax ID: status, legal form, LEI, revoked tax IDs; KYB and sanctions with an API key.
+- [SpreadLayer](https://spreadlayer.com) `https://spreadlayer.com/mcp`
+  [![SpreadLayer MCP connector](https://glama.ai/mcp/connectors/com.spreadlayer/spreadlayer/badges/score.svg)](https://glama.ai/mcp/connectors/com.spreadlayer/spreadlayer)
+  🔓 - Real-time DeFi perpetual funding arbitrage, CEX/DEX spot spreads, multi-pool DEX liquidity, cross-chain bridge quotes, and quality-gated DeFi yields.
 - [Stablecoin Scanner](https://stablescan.achivx.com) `https://stablescan.achivx.com/mcp`
   [![Stablecoin Scanner MCP connector](https://glama.ai/mcp/connectors/com.achivx/stablescan/badges/score.svg)](https://glama.ai/mcp/connectors/com.achivx/stablescan)
   🔓 - Stablecoin compliance on 7 chains: issuer freezes, OFAC, exposure and risk, allowances, transfers, wallet graph.
