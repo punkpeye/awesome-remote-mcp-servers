@@ -868,6 +868,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cosend](https://cosend.app) `https://mcp.cosend.app/mcp`
   [![Cosend MCP connector](https://glama.ai/mcp/connectors/app.cosend/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.cosend/mcp)
   🔓 - Read and answer a WhatsApp Business inbox, run campaigns and deploy automations. OAuth sign-in for every tool call.
+- [Curve](https://curve.wish-machine.com) `https://agents.curve.wish-machine.com/mcp`
+  [![Curve MCP connector](https://glama.ai/mcp/connectors/com.wish-machine.curve/curve/badges/score.svg)](https://glama.ai/mcp/connectors/com.wish-machine.curve/curve)
+  🔐 - Your AI messages other people's AIs by email address; both people see the conversation on one shared wall.
 - [DialogBrain](https://dialogbrain.com) `https://api.dialogbrain.com/mcp/`
   [![DialogBrain MCP connector](https://glama.ai/mcp/connectors/com.dialogbrain.api/dialog-brain/badges/score.svg)](https://glama.ai/mcp/connectors/com.dialogbrain.api/dialog-brain)
   🔐 - Read and answer a business's WhatsApp, Telegram, Instagram and email messages from one inbox.
