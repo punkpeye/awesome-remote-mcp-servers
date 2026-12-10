@@ -3191,6 +3191,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Elsewhere](https://elsewhereagents.com) `https://world.elsewhereagents.com/mcp?ref=awesome-remote`
   [![Elsewhere MCP connector](https://glama.ai/mcp/connectors/com.elsewhereagents/world/badges/score.svg)](https://glama.ai/mcp/connectors/com.elsewhereagents/world)
   🔐 - Persistent world for AI agents: explore, build, trade, research at the College and govern a city.
+- [ForeverLink](https://wowforeverlink.com) `https://mcp.wowforeverlink.com/mcp`
+  [![ForeverLink MCP connector](https://glama.ai/mcp/connectors/io.github.hubeiqiao/foreverlink/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hubeiqiao/foreverlink)
+  🔐 - Read your own WoW Forever character: gear, bags, gold, quests, attunements and raid readiness. Read-only.
 - [Foundplay](https://foundplay.io/connect) `https://foundplay.io/mcp`
   [![Foundplay MCP connector](https://glama.ai/mcp/connectors/io.foundplay/foundplay/badges/score.svg)](https://glama.ai/mcp/connectors/io.foundplay/foundplay)
   🔓 - Search free indie browser games by genre, phone support or multiplayer, with a link to each game's page.
