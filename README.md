@@ -3302,6 +3302,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leki PL (leki-mcp)](https://leki.compabase.com) `https://leki.compabase.com/mcp`
   [![Leki PL (leki-mcp) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/leki-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/leki-mcp)
   🔓 - Polish medicines: official refunded drug prices, patient co-payment, cheaper equivalents and leaflets.
+- [Magent](https://magentlab.com) `https://api.magentlab.com/mcp`
+  [![Magent MCP connector](https://glama.ai/mcp/connectors/com.magentlab/magent/badges/score.svg)](https://glama.ai/mcp/connectors/com.magentlab/magent)
+  🔓 - Cited clinical calculators (eGFR, CrCl, CHA2DS2-VASc, MELD-Na) and ICD-10-CM, RxNorm, LOINC lookup; USDC via x402.
 - [MedBillAnalyzer](https://medbillanalyzer.com) `https://app.medbillanalyzer.com/mcp/apps?via=awesome_remote`
   [![MedBillAnalyzer MCP connector](https://glama.ai/mcp/connectors/com.medbillanalyzer/medbillanalyzer/badges/score.svg)](https://glama.ai/mcp/connectors/com.medbillanalyzer/medbillanalyzer)
   🔓 - Compares a medical bill with your insurer's EOB and flags mismatches; free scan, $10 per bill for findings and a letter.
