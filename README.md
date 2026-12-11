@@ -652,6 +652,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![APEX MCP connector](https://glama.ai/mcp/connectors/xyz.apexfaucet/apex-x1/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.apexfaucet/apex-x1)
   🔓 - Render a URL, or up to 25 pages of a site, to clean text in headless Chrome; $1 per call via x402.
 
+- [Apex Flow Web Scraper](https://webscraper.apexflowlabs.com) `https://webscraper.apexflowlabs.com/v1/mcp`
+  [![Apex Flow Web Scraper MCP connector](https://glama.ai/mcp/connectors/io.github.Apexflowlabsllc/apex-flow-web-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Apexflowlabsllc/apex-flow-web-scraper)
+  🔑 - Firecrawl-compatible scrape to Markdown, crawl, map, search and change tracking; 1,000 free credits.
+
 - [Bowmark](https://bowmark.ai) `https://api.bowmark.ai/mcp`
   [![Bowmark MCP connector](https://glama.ai/mcp/connectors/ai.bowmark/bowmark/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bowmark/bowmark)
   🔓 - Typed functions an agent calls to search, price-check and book on live websites, no browser needed.
