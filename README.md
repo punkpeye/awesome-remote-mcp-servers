@@ -3026,6 +3026,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [W System EU Business Data](https://wsystem.dev/eu-business-data-mcp-server) `https://api.wsystem.dev/mcp/`
   [![W System EU Business Data MCP connector](https://glama.ai/mcp/connectors/io.github.zifengw/eu-business-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zifengw/eu-business-data-mcp)
   🔓 - EU VAT (VIES), EORI, company registers, EU/UN/OFAC/UK sanctions, KYB and e-invoice checks; 20 free calls/day.
+- [WageHourEngine](https://wagehourengine.com) `https://api.wagehourengine.com/mcp`
+  [![WageHourEngine MCP connector](https://glama.ai/mcp/connectors/com.onrender.wage-hour-compliance-sandbox/wage-hour-engine-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.onrender.wage-hour-compliance-sandbox/wage-hour-engine-mcp)
+  🔓 - Zero-PII US pre-payroll wage, overtime, and break-penalty compliance for CA, CO, MN, NY, WA, and 50-state floors.
 - [Web3Juice](https://web3juice.com/mcp) `https://web3juice.com/api/mcp`
   [![Web3Juice MCP connector](https://glama.ai/mcp/connectors/com.web3juice/web3juice/badges/score.svg)](https://glama.ai/mcp/connectors/com.web3juice/web3juice)
   🔓 - DeFi yield data for ~17,000 pools: base vs reward APY, 90-day history and side-by-side pool comparisons.
