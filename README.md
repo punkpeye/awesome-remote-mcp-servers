@@ -1796,6 +1796,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BirkinBagStock](https://birkinbagstock.com) `https://birkinbagstock.com/mcp`
   [![BirkinBagStock MCP connector](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp)
   🔓 - Independent Hermès resale index: inventory, market prices, auction calendar and results.
+- [Boran Compliance](https://www.szboran.cn/en/tools/mcp/) `https://www.szboran.cn/mcp`
+  [![Boran Compliance MCP connector](https://glama.ai/mcp/connectors/io.github.szboran-consulting/boran-compliance-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.szboran-consulting/boran-compliance-mcp)
+  🔓 - EU VIES VAT, EU/UK EORI, France ADEME EPR, UK CDS/PVA, 2027 EU Battery Passport, and GPSR compliance tools.
 - [Cambridge China Bridge](https://camchinabridge.co.uk) `https://camchinabridge.co.uk/mcp`
   [![Cambridge China Bridge MCP connector](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing)
   🔓 - UK import duty, landed cost, anti-dumping and UK compliance checks for goods from China, plus CNY and freight planning.
