@@ -6374,6 +6374,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Orizn Visa API](https://visa.orizn.app/integrations/mcp) `https://visa.orizn.app/mcp`
   [![Orizn Visa API MCP connector](https://glama.ai/mcp/connectors/io.github.MattJeff/orizn-visa-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MattJeff/orizn-visa-mcp)
   🔓 - Visa rules for 49,750 passport-destination pairs, official sources; 2 tools keyless, X-API-Key for the rest.
+- [Points & Stays](https://pointsandstays.com/data/) `https://pointsandstays-mcp.team-f86.workers.dev/mcp`
+  [![Points & Stays MCP connector](https://glama.ai/mcp/connectors/com.pointsandstays/travel-fine-print/badges/score.svg)](https://glama.ai/mcp/connectors/com.pointsandstays/travel-fine-print)
+  🔓 - Verified travel fine print: live points transfer bonuses, Dec 31 expiring credits, Mexico/Caribbean tourist taxes & all-inclusive true-cost math.
 - [Portmans Motor Lodge](https://www.portmans.co.nz/) `https://portmans-mcp.portmanshastings.workers.dev/mcp`
   [![Portmans Motor Lodge MCP connector](https://glama.ai/mcp/connectors/io.github.briandoylenz/portmans-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.briandoylenz/portmans-mcp)
   🔓 - Hotel availability, public BAR rates, and a direct booking link for Portmans Motor Lodge in Hastings, New Zealand.
