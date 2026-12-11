@@ -6617,6 +6617,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pally](https://pally.com/mcp) `https://agent.pally.com/mcp`
   [![Pally MCP connector](https://glama.ai/mcp/connectors/com.pally/pally/badges/score.svg)](https://glama.ai/mcp/connectors/com.pally/pally)
   🔐 - AI personal assistant you text: manage inbox, calendar, tasks and follow-ups over iMessage, WhatsApp and Telegram.
+- [PDF Prefill](https://pdfprefill.com/connect) `https://pdfprefill.com/mcp`
+  [![PDF Prefill MCP connector](https://glama.ai/mcp/connectors/com.pdfprefill/pdf-prefill/badges/score.svg)](https://glama.ai/mcp/connectors/com.pdfprefill/pdf-prefill)
+  🔓 - Fill hosted IRS, USCIS and state forms or any fillable PDF from rows or a spreadsheet; 10 free rows a form a day.
 - [PDFLean](https://pdflean.com) `https://mcp.pdflean.com/mcp`
   [![PDFLean MCP connector](https://glama.ai/mcp/connectors/com.pdflean.mcp/pdflean/badges/score.svg)](https://glama.ai/mcp/connectors/com.pdflean.mcp/pdflean)
   🔐 - PDF tools for AI agents: validate, extract, merge, split, compress, OCR, sign and redact PDFs.
