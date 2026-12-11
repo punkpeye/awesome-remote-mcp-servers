@@ -1883,6 +1883,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Modulit Pro AV Finder](https://www.modulit.eu/mcp-guide/) `https://www.modulit.eu/mcp`
   [![Modulit Pro AV Finder MCP connector](https://glama.ai/mcp/connectors/eu.modulit/pro-av-finder/badges/score.svg)](https://glama.ai/mcp/connectors/eu.modulit/pro-av-finder)
   🔓 - Search Modulit EU and PL pro AV equipment and guides, calculate cable runs and configure AV hardware.
+- [MORYUNA](https://mcp.moryuna.com) `https://mcp.moryuna.com/mcp`
+  [![MORYUNA MCP connector](https://glama.ai/mcp/connectors/com.moryuna.mcp/jewelry-designer/badges/score.svg)](https://glama.ai/mcp/connectors/com.moryuna.mcp/jewelry-designer)
+  🔓 - Design natural-stone bead bracelets and necklaces, with Morse or engraved names, and get a link that opens them in 3D.
 - [MostExpensiveWatches](https://mostexpensivewatches.net) `https://mostexpensivewatches.net/mcp`
   [![MostExpensiveWatches MCP connector](https://glama.ai/mcp/connectors/net.mostexpensivewatches/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.mostexpensivewatches/mcp)
   🔓 - Search luxury-watch listings, reference data, sourced auction records, market estimates and upcoming auctions.
