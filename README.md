@@ -1973,6 +1973,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tiana & Co. Seller Compliance](https://www.tiana-co.com/for-ai) `https://www.tiana-co.com/api/mcp`
   [![Tiana & Co. Seller Compliance MCP connector](https://glama.ai/mcp/connectors/io.github.1294962213sh/tiana-co-free-checks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.1294962213sh/tiana-co-free-checks)
   🔓 - Which certificate (CPC, GCC, FCC, FDA), what marketplaces ask, supplier blacklists, customs holds.
+- [TLProject Intel](https://tlprojectlab.xyz/tools/) `https://mcp.tlprojectlab.xyz/mcp`
+  [![TLProject Intel MCP connector](https://glama.ai/mcp/connectors/io.github.AzureSkyProject/tlproject-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AzureSkyProject/tlproject-intel-mcp)
+  🔓 - Inspect Shopify/WooCommerce stores, SEO & 92+ tech stacks, Chrome extensions, and 20-point GMC compliance.
 - [Undercart](https://undercart.co/docs/mcp) `https://undercart.co/api/mcp`
   [![Undercart MCP connector](https://glama.ai/mcp/connectors/co.undercart/undercart/badges/score.svg)](https://glama.ai/mcp/connectors/co.undercart/undercart)
   🔐 - Research Shopify brands: revenue estimates, installed apps, live ads and captured marketing emails.
