@@ -3989,6 +3989,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![iMario MCP connector](https://glama.ai/mcp/connectors/ai.imario/imario/badges/score.svg)](https://glama.ai/mcp/connectors/ai.imario/imario)
   🔐 - Ask synthetic audiences built from real people how they react to copy, pages, prices and images.
 
+- [InboxFound](https://inboxfound.com) `https://inboxfound.com/api/mcp`
+  [![InboxFound MCP connector](https://glama.ai/mcp/connectors/com.inboxfound/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.inboxfound/mcp)
+  🔐 - Find and verify B2B work emails live against mail hosts with catch-all matching and pay-per-verified-result billing.
+
 - [IndustryLens](https://industry-lens.com) `https://api.industry-lens.com/mcp/public`
   [![IndustryLens MCP connector](https://glama.ai/mcp/connectors/com.industry-lens/mcp-public/badges/score.svg)](https://glama.ai/mcp/connectors/com.industry-lens/mcp-public)
   🔓 - Competitive intelligence on B2B SaaS markets: competitor profiles, strategic moves, pricing changes and reports.
