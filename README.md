@@ -700,7 +700,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [TabGecko](https://tabgecko.com) `https://tabgecko.com/mcp`
   [![TabGecko Remote MCP connector](https://glama.ai/mcp/connectors/com.tabgecko/tab-gecko-remote-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tabgecko/tab-gecko-remote-mcp)
-  🔑 - Dual-engine Chromium and Firefox anti-detect browser with 364 MCP tools, DevTools, and RPA workflows.
+  🔓 - Dual-engine Chromium and Firefox anti-detect browser with 364 MCP tools, DevTools, and RPA; tools need a key.
 
 - [ViewportWitness](https://qa.honeygate.app) `https://qa.honeygate.app/mcp`
   [![ViewportWitness MCP connector](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness)
