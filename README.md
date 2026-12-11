@@ -698,6 +698,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![SnapRender MCP connector](https://glama.ai/mcp/connectors/com.snap-render.app/snap-render/badges/score.svg)](https://glama.ai/mcp/connectors/com.snap-render.app/snap-render)
   🔐 - Capture screenshots and PDFs, read pages as Markdown, run 50-URL batches, and schedule captures with change alerts.
 
+- [TabGecko](https://tabgecko.com) `https://tabgecko.com/mcp`
+  [![TabGecko Remote MCP connector](https://glama.ai/mcp/connectors/com.tabgecko/tab-gecko-remote-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tabgecko/tab-gecko-remote-mcp)
+  🔑 - Dual-engine Chromium and Firefox anti-detect browser with 364 MCP tools, DevTools, and RPA workflows.
+
 - [ViewportWitness](https://qa.honeygate.app) `https://qa.honeygate.app/mcp`
   [![ViewportWitness MCP connector](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness)
   🔓 - Paid browser QA across three viewports: screenshots, accessibility checks and baseline diffs.
