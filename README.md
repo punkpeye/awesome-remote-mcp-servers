@@ -6794,6 +6794,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Muslim Prayer Reminder MCP](https://tareq7.github.io/muslim-prayer-mcp/) `https://muslim-prayer-mcp.najetareqz.workers.dev/mcp`
   [![Muslim Prayer Reminder MCP connector](https://glama.ai/mcp/connectors/io.github.tareq7/muslim-prayer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tareq7/muslim-prayer-mcp)
   🔓 - Computes Muslim prayer times by location and regional method, with daily timetables and next-prayer countdowns.
+- [MuslimSalat Prayer Times](https://mcp.muslimsalat.com/docs) `https://mcp.muslimsalat.com`
+  [![MuslimSalat Prayer Times MCP connector](https://glama.ai/mcp/connectors/com.muslimsalat/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.muslimsalat/mcp)
+  🔓 - Prayer times from local mosque timetables, next prayer, Qibla, Ramadan, Hijri date and calendar feeds with alarms.
 - [Natal Compass](https://natalcompass.com/connect) `https://natalcompass.com/mcp`
   [![Natal Compass MCP connector](https://glama.ai/mcp/connectors/com.natalcompass/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.natalcompass/connector)
   🔓 - Birth charts, transits, moon phase, retrogrades, synastry and solar returns.
