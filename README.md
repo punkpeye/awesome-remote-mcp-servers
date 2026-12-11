@@ -5467,6 +5467,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Realask](https://realask.net) `https://realask.net/mcp`
   [![Realask MCP connector](https://glama.ai/mcp/connectors/io.github.danelas/realask/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danelas/realask)
   🔓 - Verify stock, prices and availability at US local businesses by phone, with evidence.
+- [Realtime Fetch](https://realtimefetch.com) `https://api.realtimefetch.com/mcp`
+  [![Realtime Fetch MCP connector](https://glama.ai/mcp/connectors/io.github.madchops1/realtime/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.madchops1/realtime)
+  🔐 - Reads any public web page live as clean markdown and, with its browser extension, the pages you are signed in to.
 - [Recall Kitchen](https://recallkitchen.com/docs) `https://app.recallkitchen.com/mcp`
   [![Recall Kitchen MCP connector](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen/badges/score.svg)](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen)
   🔓 - Search US and Canadian government recall notices by keyword, UPC, product name, make and model, or photo.
