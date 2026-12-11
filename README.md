@@ -5745,6 +5745,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Malinois](https://malinois.app) `https://malinois.app/mcp`
   [![Malinois MCP connector](https://glama.ai/mcp/connectors/app.malinois/scan/badges/score.svg)](https://glama.ai/mcp/connectors/app.malinois/scan)
   🔓 - Passive leak check for a live app you own: open Supabase/Firebase data, keys in JS, exposed .env/.git.
+- [MCP Rule Feed](https://stillosdigitalholdings.com/rulefeed) `https://stillosdigitalholdings.com/rulefeed/mcp`
+  🔓 - Signed detection rules for MCP bug classes a taint scanner cannot model: prompt injection through tool descriptions, tool poisoning, rug pulls, bind-all-interfaces exposure. Free tier names every rule; a match is a CANDIDATE, never a proven reachable path.
 - [MCP Drift Observatory](https://github.com/mikerawsonnz/mcp-drift-observatory#readme) `https://drift.getvda.ai/mcp`
   [![MCP Drift Observatory MCP connector](https://glama.ai/mcp/connectors/ai.getvda/integration-agent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getvda/integration-agent)
   🔓 - Tells you if a public MCP server's declared tools changed since you approved it, from a daily crawl.
