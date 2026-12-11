@@ -4839,6 +4839,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [baseray](https://baseray.ai/docs/mcp) `https://api.baseray.ai/mcp`
   [![baseray MCP connector](https://glama.ai/mcp/connectors/ai.baseray/baseray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.baseray/baseray)
   🔐 - Building data: address, use, size, height, age, roof, solar panels and registered businesses.
+- [BatchData](https://batchdata.io/mcp-server) `https://mcp.batchdata.com`
+  [![BatchData MCP connector](https://glama.ai/mcp/connectors/io.github.batchdataco/batchdata-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.batchdataco/batchdata-mcp-server)
+  🔐 - U.S. property data, comps, owner skip tracing, phone and address verification.
 - [bluerate](https://www.bluerate.ai/developers) `https://api.bluerate.ai/mcp`
   [![bluerate MCP connector](https://glama.ai/mcp/connectors/ai.bluerate/loan-officers/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bluerate/loan-officers)
   🔓 - Find licensed US mortgage loan officers by state, city, ZIP, loan type or language, with NMLS IDs.
