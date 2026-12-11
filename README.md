@@ -3907,6 +3907,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
+- [Mida](https://www.mida.so/mcp) `https://mcp.mida.so/mcp`
+  [![Mida MCP connector](https://glama.ai/mcp/connectors/so.mida/ab-testing/badges/score.svg)](https://glama.ai/mcp/connectors/so.mida/ab-testing)
+  🔐 - A/B tests and personalization on your own site: build, preview, launch, read results and conclude.
+
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
