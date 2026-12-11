@@ -2029,6 +2029,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Calculator for Grading](https://calculatorforgrading.com/ai-assistants/) `https://calculatorforgrading.com/mcp`
   [![Calculator for Grading MCP connector](https://glama.ai/mcp/connectors/com.calculatorforgrading/calculatorforgrading/badges/score.svg)](https://glama.ai/mcp/connectors/com.calculatorforgrading/calculatorforgrading)
   🔓 - Grade from questions wrong, score needed on a final, weighted grade, GPA, SAT/ACT/MCAT practice scores; read-only.
+- [Coddy](https://coddy.tech/mcp) `https://mcp.coddy.tech/mcp`
+  [![Coddy MCP connector](https://glama.ai/mcp/connectors/tech.coddy/coddy/badges/score.svg)](https://glama.ai/mcp/connectors/tech.coddy/coddy)
+  🔐 - Learn to code in your AI assistant: interactive Coddy lessons where you write, run and grade code.
 - [DesarrolloMCP](https://desarrollomcp.com/servidor-mcp) `https://desarrollomcp.com/mcp`
   [![DesarrolloMCP MCP connector](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp)
   🔓 - Spanish-language MCP course: search and read lessons and articles; optional OAuth sign-in for your progress.
