@@ -1305,6 +1305,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cherry Notes](https://cherrynotes.app) `https://api.cherrynotes.app/mcp`
   [![Cherry Notes MCP connector](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes/badges/score.svg)](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes)
   🔐 - Capture features, ideas and tasks on your phone; your AI coding agent picks them up and ships them.
+- [CircuitRecall](https://circuitrecall.com) `https://mcp.circuitrecall.com/mcp`
+  [![CircuitRecall MCP connector](https://glama.ai/mcp/connectors/com.circuitrecall/circuitrecall/badges/score.svg)](https://glama.ai/mcp/connectors/com.circuitrecall/circuitrecall)
+  🔓 - Design circuit boards from ready-made blocks, with SPICE simulation, ERC/DRC checks and KiCad and fab file export.
 - [Cloudflare Docs](https://developers.cloudflare.com) `https://docs.mcp.cloudflare.com/mcp`
 - [CodeRifts](https://coderifts.com) `https://app.coderifts.com/mcp`
   [![CodeRifts MCP connector](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance)
