@@ -3603,6 +3603,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vilix AI](https://vilix.ai) `https://api.vilix.ai/mcp`
   [![Vilix AI MCP connector](https://glama.ai/mcp/connectors/ai.vilix.api/vilix-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vilix.api/vilix-ai)
   🔐 - Persistent AI memory shared across tools and devices.
+- [Vowise](https://www.vowise.com/mcp/) `https://www.vowise.com/api/v1/agent/mcp?profile=brain`
+  [![Vowise MCP connector](https://glama.ai/mcp/connectors/io.github.vowise/vowise-agent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.vowise/vowise-agent)
+  🔐 - Personal voice journals, Favorites, active Matters, learned memory, and confirmed decision principles via OAuth 2.1 (16 core tools plus on-demand access to all 116).
 - [What Led To](https://whatledto.com) `https://whatledto.com/mcp`
   [![What Led To MCP connector](https://glama.ai/mcp/connectors/com.whatledto/what-led-to/badges/score.svg)](https://glama.ai/mcp/connectors/com.whatledto/what-led-to)
   🔓 - Source-backed timelines of tech, economy and gaming events, with the quote behind each entry.
