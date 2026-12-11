@@ -1524,6 +1524,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NoMac](https://nomac.app) `https://mcp.nomac.app/mcp`
   [![NoMac MCP connector](https://glama.ai/mcp/connectors/app.nomac/nomac/badges/score.svg)](https://glama.ai/mcp/connectors/app.nomac/nomac)
   🔐 - Real cloud Macs with Xcode: start one, run commands, build and test iOS apps, ship to TestFlight.
+- [Ochre](https://ochreui.dev/docs/ai) `https://ochreui.dev/mcp`
+  [![Ochre MCP connector](https://glama.ai/mcp/connectors/io.github.ochreui/ochre/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ochreui/ochre)
+  🔓 - Search free Angular components for AI products, read their API and check the code your agent wrote.
 - [Offline Protocol](https://www.offlineprotocol.com/docs/tools/overview) `https://mcp.offlineprotocol.com/public/mcp`
   [![Offline Protocol MCP connector](https://glama.ai/mcp/connectors/com.offlineprotocol/hosted/badges/score.svg)](https://glama.ai/mcp/connectors/com.offlineprotocol/hosted)
   🔓 - Find Offline Protocol SDK packages, integration guides and workflows for apps that keep working without the internet.
