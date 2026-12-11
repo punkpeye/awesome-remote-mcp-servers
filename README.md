@@ -3865,6 +3865,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![CitedBy MCP connector](https://glama.ai/mcp/connectors/eu.citedby/citedby/badges/score.svg)](https://glama.ai/mcp/connectors/eu.citedby/citedby)
   🔓 - Check a page, AI-crawler access in robots.txt, llms.txt and a domain's backlinks; read-only, no account.
 
+- [CiteHuman](https://app.citehuman.com/mcp) `https://app.citehuman.com/api/mcp`
+  [![CiteHuman MCP connector](https://glama.ai/mcp/connectors/com.citehuman/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.citehuman/mcp)
+  🔐 - Check if AI names your local business, audit your site, draft HIPAA/Bar-safe replies and confirm fixes.
+
 - [CiteLadder](https://citeladder.com) `https://api.citeladder.com/mcp`
   [![CiteLadder MCP connector](https://glama.ai/mcp/connectors/com.citeladder/citeladder/badges/score.svg)](https://glama.ai/mcp/connectors/com.citeladder/citeladder)
   🔐 - Track how ChatGPT, Gemini and Claude answer buyer questions, which brands they name and sources cited.
