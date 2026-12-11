@@ -504,6 +504,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Illos](https://illos.dev) `https://illos.dev/mcp`
   [![Illos MCP connector](https://glama.ai/mcp/connectors/dev.illos/illos/badges/score.svg)](https://glama.ai/mcp/connectors/dev.illos/illos)
   🔓 - Find animated SVG illustrations by topic in four themes, light and dark, and get the SVG or install steps.
+- [islam.museum](https://islam.museum) `https://api.islam.museum/v1/graph/mcp` 🔓 - Query the islam.museum knowledge graph of Islamic history (people, places, events, works and passages, in seven languages). Free and open data (CC0), no API key required.
 - [ImgVX AI](https://imgvx.com/mcp-server/) `https://imgvx.com/mcp`
   [![ImgVX AI MCP connector](https://glama.ai/mcp/connectors/com.imgvx/imgvx-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.imgvx/imgvx-ai)
   🔓 - Find the right free in-browser image tool for a job (background removal, upscaling, compression) in 40 languages.
