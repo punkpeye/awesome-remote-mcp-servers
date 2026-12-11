@@ -4549,6 +4549,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PodcastsToText](https://podcaststotext.com) `https://podcaststotext.com/api/mcp`
   [![PodcastsToText MCP connector](https://glama.ai/mcp/connectors/com.podcaststotext/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.podcaststotext/mcp)
   🔐 - Transcribe Spotify, Apple Podcasts, YouTube and TikTok links, then make show notes, chapters and translations.
+- [Popcorn](https://www.popcorn.co/docs/mcp) `https://studio.popcorn.co/mcp`
+  [![Popcorn MCP connector](https://glama.ai/mcp/connectors/co.popcorn/studio/badges/score.svg)](https://glama.ai/mcp/connectors/co.popcorn/studio)
+  🔐 - Runs a brand's video channels: an AI showrunner plans, scripts, produces, edits and shares finished videos.
 - [PopNow](https://popnow.ai/mcp) `https://api.popnow.ai/mcp`
   [![PopNow MCP connector](https://glama.ai/mcp/connectors/io.github.popnow-ai/popnow-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.popnow-ai/popnow-mcp)
   🔐 - Generate images, videos, music and speech, apply video effects and upscale, with a credit quote before each run.
