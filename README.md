@@ -5273,6 +5273,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Desearch](https://desearch.ai) `https://mcp.desearch.ai/mcp`
   [![Desearch MCP connector](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch)
   🔓 - AI search, X search and web search for AI agents; tool discovery is open, search calls need a Desearch API key.
+- [Digital Business Portal](https://digitalbusinessportal.com/help) `https://digitalbusinessportal.com/mcp`
+  [![Digital Business Portal MCP connector](https://glama.ai/mcp/connectors/com.digitalbusinessportal/contractor-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.digitalbusinessportal/contractor-tools)
+  🔓 - Contractor license snapshot (CA C-10/C-20/C-36, TX, FL, WA; not a live check), email and phone checks, web page reader.
 - [Diogenes Neural Search](https://diogenesgateway.com/#neural-search-engine) `https://diogenesgateway.com/mcp/neural-search-engine`
   [![Diogenes Neural Search MCP connector](https://glama.ai/mcp/connectors/com.diogenesgateway/diogenes-neural-search-engine-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.diogenesgateway/diogenes-neural-search-engine-mcp)
   🔓 - Hybrid sparse-dense neural search, cross-encoder re-ranking, and semantic retrieval over streamable HTTP.
@@ -5282,12 +5285,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EffectHub](https://effecthub.net) `https://effecthub.net/api/mcp`
   [![EffectHub MCP connector](https://glama.ai/mcp/connectors/net.effecthub/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/net.effecthub/catalog)
   🔓 - Search, compare and find alternatives among 3,000+ AI tools, with pricing, liveness and Effect and Trust scores.
+- [EU Tender Radar (TED)](https://digitalbusinessportal.com/eu-tenders) `https://digitalbusinessportal.com/mcp/eu-tenders`
+  [![EU Tender Radar (TED) MCP connector](https://glama.ai/mcp/connectors/com.digitalbusinessportal/eu-procurement/badges/score.svg)](https://glama.ai/mcp/connectors/com.digitalbusinessportal/eu-procurement)
+  🔓 - Search open EU public tenders and EU contracts awarded after a single bid, from TED; up to 25 rows per call.
 - [EveryInfra](https://everyinfra.com/en) `https://api.everyinfra.com/mcp`
   [![EveryInfra MCP connector](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra)
   🔓 - Structured data from 90 platforms, incl. RedNote, Douyin, TikTok and Amazon, plus web search; API key for tool calls.
 - [Exa](https://exa.ai) `https://mcp.exa.ai/mcp`
   [![Exa MCP connector](https://glama.ai/mcp/connectors/ai.exa/exa/badges/score.svg)](https://glama.ai/mcp/connectors/ai.exa/exa)
   🔓 - Neural web search that returns full page contents.
+- [FDA Device and Drug Shortage Data](https://digitalbusinessportal.com/fda-audit) `https://digitalbusinessportal.com/mcp/fda`
+  [![FDA Device and Drug Shortage Data MCP connector](https://glama.ai/mcp/connectors/com.digitalbusinessportal/fda-regulatory/badges/score.svg)](https://glama.ai/mcp/connectors/com.digitalbusinessportal/fda-regulatory)
+  🔓 - openFDA 510(k), device registrations, recalls, adverse events, UDI and drug shortages; free preview rows.
 - [file2markdown](https://www.file2markdown.ai) `https://mcp.file2markdown.ai/mcp`
   [![file2markdown MCP connector](https://glama.ai/mcp/connectors/ai.file2markdown/file2markdown/badges/score.svg)](https://glama.ai/mcp/connectors/ai.file2markdown/file2markdown)
   🔓 - Convert PDFs, Office files and web pages to clean Markdown by URL or base64; 5 free a day, Pro key for more.
@@ -5300,6 +5309,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [flconsole](https://flconsole.com/mcp) `https://mcp.lite.flconsole.com/mcp`
   [![flconsole MCP connector](https://glama.ai/mcp/connectors/com.flconsole/upwork-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.flconsole/upwork-jobs)
   🔐 - New Upwork jobs from the last 30 minutes by saved feeds or filters, plus feed setup; free, Telegram sign-in.
+- [FMCSA Carrier Authority and Insurance Check](https://digitalbusinessportal.com/help/verify-and-vet) `https://digitalbusinessportal.com/mcp/fmcsa`
+  [![FMCSA Carrier Authority and Insurance Check MCP connector](https://glama.ai/mcp/connectors/com.digitalbusinessportal/fmcsa-carrier-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.digitalbusinessportal/fmcsa-carrier-check)
+  🔓 - US trucking carrier authority, insurance filings and flags by USDOT or MC number; free summary, full answer $0.50.
 - [Forever In Our Hearts](https://foreverinourhearts.co/mcp) `https://mcp.foreverinourhearts.co/mcp`
   [![Forever In Our Hearts MCP connector](https://glama.ai/mcp/connectors/co.foreverinourhearts/memorials/badges/score.svg)](https://glama.ai/mcp/connectors/co.foreverinourhearts/memorials)
   🔓 - Search public online memorials, funeral notices and partner funeral homes, with links to each page.
@@ -5564,6 +5576,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [URLpipe](https://urlpipe.dev/mcp-server) `https://urlpipe.dev/mcp`
   [![URLpipe MCP connector](https://glama.ai/mcp/connectors/dev.urlpipe/urlpipe/badges/score.svg)](https://glama.ai/mcp/connectors/dev.urlpipe/urlpipe)
   🔓 - Read any page after its JavaScript runs: Markdown, screenshots, metadata and Lighthouse. Tool calls need a free API key.
+- [USAC Funding Data](https://digitalbusinessportal.com/usac-audit) `https://digitalbusinessportal.com/mcp/usac`
+  [![USAC Funding Data MCP connector](https://glama.ai/mcp/connectors/com.digitalbusinessportal/usac-funding/badges/score.svg)](https://glama.ai/mcp/connectors/com.digitalbusinessportal/usac-funding)
+  🔓 - E-Rate, Rural Health Care and Lifeline records from USAC Open Data; free sample rows, more with a key.
 - [UX Jobs](https://mcp.uxjobs.io) `https://mcp.uxjobs.io/mcp`
   [![UX Jobs MCP connector](https://glama.ai/mcp/connectors/io.uxjobs/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/io.uxjobs/jobs)
   🔓 - Search 4,000+ live UX, product design and research jobs, with hiring-market and salary snapshots.
