@@ -1408,6 +1408,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GitDiagram](https://gitdiagram.com) `https://gitdiagram.com/mcp`
   [![GitDiagram MCP connector](https://glama.ai/mcp/connectors/com.gitdiagram/gitdiagram/badges/score.svg)](https://glama.ai/mcp/connectors/com.gitdiagram/gitdiagram)
   🔓 - Architecture diagrams, explanations and Mermaid source for any public GitHub repository.
+- [GitShine](https://gitshine.com) `https://gitshine.com/mcp`
+  [![GitShine MCP connector](https://glama.ai/mcp/connectors/com.gitshine/gitshine/badges/score.svg)](https://glama.ai/mcp/connectors/com.gitshine/gitshine)
+  🔓 - GitHub stats, Wrapped and profile comparisons for any user, plus README card lines for profiles and projects.
 - [Gluo](https://gluo.dev) `https://gluo.dev/mcp`
   [![Gluo MCP connector](https://glama.ai/mcp/connectors/dev.gluo/gluo/badges/score.svg)](https://glama.ai/mcp/connectors/dev.gluo/gluo)
   🔓 - Free agent tools: click through apps in a real browser, extract web pages, check sites, domains and dependencies.
