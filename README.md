@@ -6705,6 +6705,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webtzm](https://webtzm.com/docs/ai-assistants) `https://webtzm.com/mcp/workspace`
   [![Webtzm MCP connector](https://glama.ai/mcp/connectors/io.github.anotherdteach-maker/webtzm/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.anotherdteach-maker/webtzm)
   🔐 - Create and manage forms that send submissions to Google Sheets, and get their HTML for any website.
+- [WorkNext](https://worknext.tech) `https://worknext.tech/mcp`
+  [![WorkNext MCP connector](https://glama.ai/mcp/connectors/tech.worknext/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/tech.worknext/mcp-server)
+  🔐 - What to work on next from Gmail, Slack and Google Calendar, plus replies, meetings and Google Docs you approve.
 - [xTiles](https://xtiles.app/en/imagine/?utm_source=gh_awesome_remote&utm_medium=mcp_registry&utm_campaign=mcp_listings) `https://mcp.xtiles.app/mcp`
   [![xTiles MCP connector](https://glama.ai/mcp/connectors/app.xtiles/xtiles-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.xtiles/xtiles-mcp)
   🔐 - Turn AI chats into xTiles projects, notes and tasks, and pull any project back into the chat with its current state.
