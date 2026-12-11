@@ -2481,6 +2481,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![emissaoja MCP connector](https://glama.ai/mcp/connectors/br.com.emissaoja/nfse/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.emissaoja/nfse)
   🔓 - Issue, track and cancel Brazilian service invoices (NFS-e) via Emissor Nacional, no certificate; OAuth to issue.
 
+- [eqdoc](https://eqdoc.com/mcp) `https://mcp.eqdoc.com/mcp`
+  [![eqdoc MCP connector](https://glama.ai/mcp/connectors/io.github.eqdoc/stock-market-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eqdoc/stock-market-mcp)
+  🔐 - Indian stocks (NSE, BSE): filed financials, exchange filings with PDF links, shareholding, screens and indicators.
 - [EveryCalc](https://everycalc.xyz) `https://everycalc.xyz/mcp`
   [![EveryCalc MCP connector](https://glama.ai/mcp/connectors/xyz.everycalc/every-calc/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.everycalc/every-calc)
   🔓 - 69 free finance, military, school and everyday calculators as MCP tools, each result linking its web calculator.
