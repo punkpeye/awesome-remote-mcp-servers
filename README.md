@@ -5209,6 +5209,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BeaconMFG](https://beacon-mfg.pages.dev) `https://beacon-mfg.pages.dev/mcp`
   [![BeaconMFG MCP connector](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp)
   🔓 - Search 210k+ Chinese suppliers and service firms by name, city or GB/T 4754 industry; keyless.
+- [ObserverFlow SAM Board](https://bidmatrixhq.com) `https://mcp.observerflow.com/v1/mcp`
+  [![ObserverFlow SAM Board MCP connector](https://glama.ai/mcp/connectors/com.observerflow/sam-oard/badges/score.svg)](https://glama.ai/mcp/connectors/com.observerflow/sam-board
+  🔓 - Live SAM.gov bid board for agents: freshness free, search and matrices per call.
 - [BOIM](https://boim.io) `https://boim.io/api/mcp`
   [![BOIM MCP connector](https://glama.ai/mcp/connectors/io.boim/vendors/badges/score.svg)](https://glama.ai/mcp/connectors/io.boim/vendors)
   🔓 - Find Korean businesses by region and industry, public-procurement vendors and live public bids.
