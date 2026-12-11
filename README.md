@@ -4256,6 +4256,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VNCNT Labs SEO & Search Data](https://vncntlabs.com) `https://mcp.apify.com/?tools=vncntlabs/keyword-search-volume,vncntlabs/keyword-ideas,vncntlabs/domain-seo-data,vncntlabs/google-trends-search-volume,vncntlabs/ai-search-visibility-tracker,vncntlabs/google-maps-rank-tracker,vncntlabs/google-ads-transparency,vncntlabs/google-news-scraper`
   [![VNCNT Labs SEO & Search Data MCP connector](https://glama.ai/mcp/connectors/io.github.PravinrajV/vncntlabs-seo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PravinrajV/vncntlabs-seo)
   🔐 - Keyword volume and ideas, domain SEO, Trends volume, AI visibility, Maps geo-grid rank, Google ads and news.
+- [VYG](https://www.vyg.ai) `https://api.vyg.app/mcp`
+  [![VYG MCP connector](https://glama.ai/mcp/connectors/ai.vyg/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vyg/mcp)
+  🔐 - Connect websites and APIs to a customer data warehouse, attribution, Meta CAPI, email, SMS, flows, and human agents.
 - [Wall Marketing](https://www.wall.marketing/developers) `https://www.wall.marketing/mcp`
   [![Wall Marketing MCP connector](https://glama.ai/mcp/connectors/marketing.wall/platform/badges/score.svg)](https://glama.ai/mcp/connectors/marketing.wall/platform)
   🔐 - Book ad screens in bars, cafés and hostels with proof of display, or earn commission signing venues up as an ambassador.
