@@ -2131,6 +2131,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GridHub](https://grid-hub.app/developers) `https://api.grid-hub.app/mcp`
   [![GridHub MCP connector](https://glama.ai/mcp/connectors/io.github.jalcodev/gridhub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jalcodev/gridhub)
   🔓 - Electricity prices and demand for 25 US, EU, GB and AU grid zones; free samples, then key or x402.
+- [Kilowatt e Banane](https://www.kilowattebanane.it/mcp) `https://www.kilowattebanane.it/api/mcp`
+  [![Kilowatt e Banane MCP connector](https://glama.ai/mcp/connectors/it.kilowattebanane/kilowattebanane/badges/score.svg)](https://glama.ai/mcp/connectors/it.kilowattebanane/kilowattebanane)
+  🔓 - Italian day-ahead electricity prices, generation mix, cheapest offers by postcode and better-offer alerts.
 - [Korea Ocean Leisure](https://korea-ocean-mcp.picks-site.workers.dev/) `https://korea-ocean-mcp.picks-site.workers.dev/mcp`
   [![Korea Ocean Leisure MCP connector](https://glama.ai/mcp/connectors/io.github.sean-park-funda/korea-ocean-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sean-park-funda/korea-ocean-mcp)
   🔓 - Korean tide times for 42 stations plus fishing, mudflat, beach, surf and scuba forecasts.
