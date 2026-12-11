@@ -3627,7 +3627,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Original text of US federal and state law with official source links, current-through dates and stale flags.
 - [IPRwise](https://www.iprwise.com/ai) `https://www.iprwise.com/mcp`
   [![IPRwise MCP connector](https://glama.ai/mcp/connectors/com.iprwise/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.iprwise/mcp)
-  🔐 - Global IP rules across 191 jurisdictions with verbatim official quotes, statutory deadlines (12 offices), official and WIPO Madrid fees (13 offices), Nice 2027 checks, WIPO Madrid/Hague/PCT data, and 25,000+ IP attorneys.
+  🔐 - Global brand protection & IP rules across 191 jurisdictions with verbatim official quotes, statutory deadlines (12 offices), trademark filing costs & WIPO Madrid fees (13 offices), EPO OPS global patent search & INPADOC dossiers, Nice 2027 checks, WIPO Madrid/Hague/PCT data, and 25,000+ IP lawyers & attorneys.
 - [klaro.legal](https://klaro.legal/en-us/embed-widget) `https://klaro.legal/api/mcp`
   [![klaro.legal MCP connector](https://glama.ai/mcp/connectors/legal.klaro/document-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/legal.klaro/document-explainer)
   🔓 - Explains contracts, official letters and tax assessments clause by clause in plain language; not legal advice.
