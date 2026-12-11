@@ -6525,6 +6525,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
+- [Clipform](https://clipform.io/docs/api/mcp) `https://mcp.clipform.io`
+  [![Clipform MCP connector](https://glama.ai/mcp/connectors/io.github.Clipform/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Clipform/mcp-server)
+  🔓 - Build video, voice and text forms, quizzes and surveys, share the link and analyze the responses.
 - [Compass OS](https://compass-os.dev/mcp) `https://compass-os.dev/api/mcp`
   [![Compass OS MCP connector](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career/badges/score.svg)](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career)
   🔐 - Your career in your AI app: tracked roles, profile, resumes, wins and interview stories.
