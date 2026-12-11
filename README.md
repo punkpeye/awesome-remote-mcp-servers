@@ -3047,6 +3047,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WhereItGoes](https://whereitgoes.money/connect-ai) `https://api.whereitgoes.money/api/mcp`
   [![WhereItGoes MCP connector](https://glama.ai/mcp/connectors/money.whereitgoes/portfolio/badges/score.svg)](https://glama.ai/mcp/connectors/money.whereitgoes/portfolio)
   🔐 - Your own crypto portfolio across exchanges and wallets: holdings, history, FIFO P&L, fees and income. Read-only.
+- [x402 Agent Toolkit](https://x402-agent-toolkit.x402-edge-tools.workers.dev) `https://x402-agent-toolkit.x402-edge-tools.workers.dev/mcp`
+  [![x402 Agent Toolkit MCP connector](https://glama.ai/mcp/connectors/io.github.BreezeKitten/x402-agent-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.BreezeKitten/x402-agent-toolkit)
+  🔓 - Taiwan TWSE financials & AI supply chain, Hyperliquid/dYdX funding arb, Polymarket/Kalshi & MCP audit; x402 Base USDC.
 - [XFINLAB Intelligence](https://www.xfinlab.com/intelligence-api.html) `https://api.xfinlab.com/api/mcp`
   [![XFINLAB Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab)
    🔓 - Market events, FinBERT sentiment, technical analysis, and AI news intelligence feeds; tools need a free API key.
