@@ -1991,6 +1991,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VRAMGlass](https://vramglass.com/mcp) `https://mcp.vramglass.com/mcp`
   [![VRAMGlass MCP connector](https://glama.ai/mcp/connectors/com.vramglass/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vramglass/mcp)
   🔐 - GPU, AI workstation and DDR4/DDR5 asking prices on eBay, Xianyu and Amazon Japan, plus which local LLMs fit which GPU.
+- [Walmart MCP Server by Kompy](https://kompy.io/docs/mcp) `https://api.kompy.io/mcp`
+  [![Walmart MCP Server by Kompy MCP connector](https://glama.ai/mcp/connectors/io.kompy/walmart/badges/score.svg)](https://glama.ai/mcp/connectors/io.kompy/walmart)
+  🔐 - Live Walmart data: products, search, UPC lookup, reviews, seller offers and stock, price history and sales estimates.
 - [work-access-tools](https://work-access-platform.bfurrow26.workers.dev/?utm_source=punkpeye_awesome&utm_medium=directory&utm_campaign=reach_001) `https://work-access-platform.bfurrow26.workers.dev/mcp/c/punkpeye`
   [![work-access-tools MCP connector](https://glama.ai/mcp/connectors/dev.workers.bfurrow26.work-access-platform/work-access-tools/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.bfurrow26.work-access-platform/work-access-tools)
   🔓 - Verified product categorization for Shopify/Google taxonomies, package checks and locks; free tier, no signup.
