@@ -3745,6 +3745,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UK Legislation Changes](https://uk-legal-changes.pages.dev) `https://uk-legal-changes.pages.dev/mcp`
   [![UK Legislation Changes MCP connector](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes)
   🔓 - Point-in-time amendment history for 506 UK legislation provisions across employment, equality, consumer and company law.
+- [Verdacert](https://www.verdacert.com/integrations/agents) `https://www.verdacert.com/api/mcp`
+  [![Verdacert MCP connector](https://glama.ai/mcp/connectors/com.verdacert/verdacert/badges/score.svg)](https://glama.ai/mcp/connectors/com.verdacert/verdacert)
+  🔑 - Quote, order, track and verify certified translations for USCIS, courts and universities; free sandbox keys.
 - [Vespper](https://www.vespper.com/) `https://mcp.vespper.com/mcp`
   [![Vespper MCP connector](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp)
   🔐 - Reads .docx files as HTML and writes edits back as native Word tracked changes.
