@@ -498,6 +498,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Framevine](https://framevine.com/integrations) `https://mcp.framevine.com/mcp`
   [![Framevine MCP connector](https://glama.ai/mcp/connectors/com.framevine/framevine/badges/score.svg)](https://glama.ai/mcp/connectors/com.framevine/framevine)
   🔐 - Generate, extend and edit AI videos and images, then assemble them on a timeline.
+- [GetUrUI](https://geturui.com/mcp) `https://geturui.com/api/mcp`
+  [![GetUrUI MCP connector](https://glama.ai/mcp/connectors/com.geturui/geturui/badges/score.svg)](https://glama.ai/mcp/connectors/com.geturui/geturui)
+  🔓 - Plan UI pages and find, inspect and install animated React and shadcn components, blocks and templates.
 - [Gradients Studio](https://www.gradients.studio/mcp) `https://www.gradients.studio/mcp`
   [![Gradients Studio MCP connector](https://glama.ai/mcp/connectors/studio.gradients/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/studio.gradients/mcp)
   🔓 - Renders gradient backgrounds with real grain, pixel and dither finishes; free previews, a key only for sized exports.
