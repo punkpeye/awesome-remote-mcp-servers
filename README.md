@@ -4185,6 +4185,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SEO Expert: Digital Darts](https://www.digitaldarts.com.au/shopify-seo-expert-digital-darts-app/mcp) `https://seo.digitaldarts.com.au/mcp`
   [![SEO Expert: Digital Darts MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/seo-expert/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/seo-expert)
   🔐 - Audit a Shopify store's SEO and fix meta tags, alt text, structured data and broken links from chat.
+- [SEO Toolkit Europe](https://seotoolkit.eu/en/ai-assistants/) `https://seotoolkit.eu/mcp?src=mcp`
+  [![SEO Toolkit Europe MCP connector](https://glama.ai/mcp/connectors/eu.seotoolkit/seo-toolkit-europe/badges/score.svg)](https://glama.ai/mcp/connectors/eu.seotoolkit/seo-toolkit-europe)
+  🔓 - Referring domains of any site from Common Crawl, a live on-page SEO check, SEO tool plans with EU VAT and Polish audit costs.
 - [seodata.dev](https://www.seodata.dev/mcp) `https://mcp.seodata.dev/mcp`
   [![seodata.dev MCP connector](https://glama.ai/mcp/connectors/dev.seodata/keywords/badges/score.svg)](https://glama.ai/mcp/connectors/dev.seodata/keywords)
   🔓 - Google search volume, CPC, competition and similar keywords for 50+ countries.
