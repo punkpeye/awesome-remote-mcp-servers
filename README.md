@@ -704,6 +704,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
+- [CreateOS Sandbox](https://createos.sh/products/sandbox) `https://api-createos.nodeops.network/mcp`
+  [![CreateOS Sandbox MCP connector](https://glama.ai/mcp/connectors/sh.createos/sandbox/badges/score.svg)](https://glama.ai/mcp/connectors/sh.createos/sandbox)
+  🔓 - CreateOS Sandbox runs each workload in a Firecracker micro-VM with its own kernel. Connect sandboxes over a private network.
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
   [![Agentgates Compute MCP connector](https://glama.ai/mcp/connectors/ai.agentgates/compute/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentgates/compute)
   🔓 - Plans, live prices and quotes for confidential VMs (Intel TDX) rented by the hour in USDC over x402.
