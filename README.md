@@ -2909,6 +2909,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stocks On Chain](https://stocksonchain.io) `https://stocksonchain.io/mcp`
   [![Stocks On Chain MCP connector](https://glama.ai/mcp/connectors/io.stocksonchain/stocks-on-chain/badges/score.svg)](https://glama.ai/mcp/connectors/io.stocksonchain/stocks-on-chain)
   🔓 - Tokenized listed stocks by chain and issuer, with contract addresses and on-chain corporate actions.
+- [StockToast](https://stocktoast.com/for-ai) `https://stocktoast.com/mcp`
+  [![StockToast MCP connector](https://glama.ai/mcp/connectors/com.stocktoast/insiders/badges/score.svg)](https://glama.ai/mcp/connectors/com.stocktoast/insiders)
+  🔓 - Insider buys and sales, cluster buys, fund exits, 8-K news and Congress trades from free SEC filings.
 - [Stoxly](https://www.stoxlyonline.com/mcp) `https://www.stoxlyonline.com/api/mcp`
   [![Stoxly MCP connector](https://glama.ai/mcp/connectors/io.github.wizard-exe/stoxly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wizard-exe/stoxly)
   🔓 - Free stock and ETF fundamental analysis: 10-criteria score, verdict, and key metrics for any ticker.
