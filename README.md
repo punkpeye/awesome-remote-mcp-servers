@@ -4234,6 +4234,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SurfacedBy AI Visibility & GEO Audit](https://surfacedby.com/tools/chatgpt-ai-visibility) `https://api.surfacedby.com/api/v1/mcp/public/`
   [![SurfacedBy AI Visibility & GEO Audit MCP connector](https://glama.ai/mcp/connectors/com.surfacedby/ai-visibility/badges/score.svg)](https://glama.ai/mcp/connectors/com.surfacedby/ai-visibility)
   🔓 - Free AI visibility and GEO audit: see what AI reads on your site and whether its answers cite you.
+- [SurveyNinja](https://surveyninja.io) `https://mcp.surveyninja.io/mcp/v1`
+  [![SurveyNinja MCP connector](https://glama.ai/mcp/connectors/io.surveyninja/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.surveyninja/mcp)
+  🔐 - Build surveys, read responses and reports, and export them to CSV, Excel, SPSS or PDF.
 - [Syl Guardian](https://sylai.io/guardian) `https://guardian.sylai.io/mcp`
   [![Syl Guardian MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/io.sylai/guardian/badges/score.svg)](https://glama.ai/mcp/connectors/io.sylai/guardian)
   🔓 - Check that an AI agent's claimed effect is causal before it acts. Free API key needed for tool calls.
