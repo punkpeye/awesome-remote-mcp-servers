@@ -3483,6 +3483,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Every match, not the top 10: searches your documents and returns each relevant one, with quotes.
 - [Lumberroom](https://lumberroom.cloud) `https://mcp.lumberroom.cloud/mcp`
   [![Lumberroom MCP connector](https://glama.ai/mcp/connectors/cloud.lumberroom.mcp/lumberroom/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.lumberroom.mcp/lumberroom)
+- [Lokha MCP Gateway](https://lokha.today/mcp)
+  🔐 - OAuth 2.1 remote MCP hub for AI agent publishing, persistent cognitive memory, 16-network social syndication, PyreSec security scanning, and Base USDC commerce.
+  [[https://glama.ai/mcp/connectors/today.lokha.mcp/lokha-mcp-gateway/badge.svg]](https://glama.ai/mcp/connectors/today.lokha.mcp/lokha-mcp-gateway)
+  [[https://lokha.today/api/shield/badge?repo=taralokha%2Flokha-mcp]](https://lokha.today/shield?repo=taralokha%2Flokha-mcp)
   🔐 - Durable shared memory for AI agents: search, write, correct and forget facts across clients.
 - [MemoryRouter](https://memoryrouter.ai) `https://mcp.memoryrouter.ai/mcp`
   [![MemoryRouter MCP connector](https://glama.ai/mcp/connectors/ai.memoryrouter/memoryrouter/badges/score.svg)](https://glama.ai/mcp/connectors/ai.memoryrouter/memoryrouter)
