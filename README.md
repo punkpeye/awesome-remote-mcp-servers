@@ -2380,6 +2380,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CeylonCharts](https://www.ceyloncharts.com) `https://mcp.ceyloncharts.com/mcp`
   [![CeylonCharts MCP connector](https://glama.ai/mcp/connectors/com.ceyloncharts.mcp/ceylon-charts/badges/score.svg)](https://glama.ai/mcp/connectors/com.ceyloncharts.mcp/ceylon-charts)
   🔐 - Colombo Stock Exchange (CSE) market data — prices, fundamentals, technicals, screening, and macro indicators.
+- [CipherHouse Hyperliquid Funding & Base Stock Spread](https://apify.com/cipherhouse/hyperliquid-funding-and-stock-spread) `https://mcp.apify.com/?actors=cipherhouse/hyperliquid-funding-and-stock-spread`
+  [![CipherHouse Hyperliquid Funding & Base Stock Spread MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/cipher-house-hyperliquid-funding-and-base-stock-spread-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/cipher-house-hyperliquid-funding-and-base-stock-spread-monitor)
+  🔐 - Real-time Hyperliquid perpetual funding carry screener (235+ markets) and 24/7 Base B20 (ERC-8056) tokenized stock DEX-vs-Chainlink NAV depeg & slippage radar.
+- [CipherHouse Multichain Token Security Audit](https://apify.com/cipherhouse/multichain-token-security-audit) `https://mcp.apify.com/?actors=cipherhouse/multichain-token-security-audit`
+  [![CipherHouse Multichain Token Security Audit MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/cipher-house-multichain-token-security-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/cipher-house-multichain-token-security-auditor)
+  🔐 - Pre-trade token security audit across 7 EVM chains and Solana (SPL & Token-2022): honeypot checks, swap taxes, freeze/delegate authorities, and AMM slippage verdicts.
 - [Clear Tape](https://cleartape.ai/mcp) `https://app.cleartape.ai/mcp`
   [![Clear Tape MCP connector](https://glama.ai/mcp/connectors/ai.cleartape/clear-tape/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cleartape/clear-tape)
   🔓 - Exact trading calculators (position size, R:R, expectancy, ATR stop, Kelly), system rules, glossary and lesson search.
