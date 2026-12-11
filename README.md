@@ -5219,6 +5219,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BOIM](https://boim.io) `https://boim.io/api/mcp`
   [![BOIM MCP connector](https://glama.ai/mcp/connectors/io.boim/vendors/badges/score.svg)](https://glama.ai/mcp/connectors/io.boim/vendors)
   🔓 - Find Korean businesses by region and industry, public-procurement vendors and live public bids.
+- [Boundary Atlas](https://boundarymcp.com) `https://boundarymcp.com/mcp`
+  [![Boundary Atlas MCP connector](https://glama.ai/mcp/connectors/io.github.TaltonFiggins/boundary-atlas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TaltonFiggins/boundary-atlas)
+  🔓 - US and Canadian boundaries: districts, ZIPs, counties, precincts and council wards for any address, with GeoJSON.
 - [BOZOS](https://bozos.si) `https://bozos.si/api/mcp`
   [![BOZOS MCP connector](https://glama.ai/mcp/connectors/si.bozos/bozos/badges/score.svg)](https://glama.ai/mcp/connectors/si.bozos/bozos)
   🔓 - Read webpages and PDFs, check exact quotations, and review citation batches with passages, offsets, and hashes.
