@@ -6681,6 +6681,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Taskaid](https://taskaid.ai) `https://taskaid.ai/mcp`
   [![Taskaid MCP connector](https://glama.ai/mcp/connectors/ai.taskaid/taskaid/badges/score.svg)](https://glama.ai/mcp/connectors/ai.taskaid/taskaid)
   🔐 - Task management between you and your agents: read and update tasks that every connected assistant shares.
+- [Teammates.ai](https://teammates.ai/mcp) `https://api-hq.teammates.ai/mcp`
+  [![Teammates.ai MCP connector](https://glama.ai/mcp/connectors/ai.teammates/workforce/badges/score.svg)](https://glama.ai/mcp/connectors/ai.teammates/workforce)
+  🔐 - Build, staff, and autonomously run your business across support, voice, sales, and recruiting on one shared brain.
 - [Telegram Calendar](https://calendar-tg.app/mcp) `https://calendar-tg.app/mcp`
   [![Telegram Calendar MCP connector](https://glama.ai/mcp/connectors/app.calendar-tg/telegram-calendar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.calendar-tg/telegram-calendar-mcp)
   🔐 - Search, create, update and manage events across Google, Apple, CalDAV and Telegram.
