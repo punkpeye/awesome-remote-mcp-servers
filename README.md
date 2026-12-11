@@ -1897,6 +1897,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Oferoo.eu](https://oferoo.eu/agents) `https://oferoo.eu/mcp`
   [![Oferoo.eu MCP connector](https://glama.ai/mcp/connectors/eu.oferoo/supermarket-prices/badges/score.svg)](https://glama.ai/mcp/connectors/eu.oferoo/supermarket-prices)
   🔓 - Supermarket prices from 20+ European countries, matched by barcode, with source and daily proof; free trial key or x402.
+- [OkShef](https://okshef.com/en) `https://okshef.com/mcp`
+  [![OkShef MCP connector](https://glama.ai/mcp/connectors/com.okshef/okshef/badges/score.svg)](https://glama.ai/mcp/connectors/com.okshef/okshef)
+  🔐 - Nova Poshta waybills, Prom and Horoshop orders, Checkbox receipts and monobank statements for Ukrainian sellers.
 - [OneFindMe](https://onefindme.com) `https://onefindme.com/mcp`
   [![OneFindMe MCP connector](https://glama.ai/mcp/connectors/com.onefindme/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.onefindme/search)
   🔓 - Search AliExpress in any language and get listings with price, rating, orders and a link.
@@ -5549,6 +5552,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ToolSnap](https://mcp.toolsnap.app) `https://mcp.toolsnap.app/mcp`
   [![ToolSnap MCP connector](https://glama.ai/mcp/connectors/app.toolsnap/toolsnap-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.toolsnap/toolsnap-mcp)
   🔓 - Deterministic page-to-text, PDF, CSV/JSON, sitemap and feed extraction; 36 of 47 tools free, x402 for the rest.
+- [Torhy](https://torhy.com.ua/en) `https://torhy.com.ua/mcp`
+  [![Torhy MCP connector](https://glama.ai/mcp/connectors/ua.com.torhy/tenders/badges/score.svg)](https://glama.ai/mcp/connectors/ua.com.torhy/tenders)
+  🔐 - Search Ukrainian Prozorro and EU TED tenders, read tender documents, compare award prices and set alerts.
 - [Trends MCP](https://trendsmcp.ai) `https://api.trendsmcp.ai/mcp`
   [![Trends MCP connector](https://glama.ai/mcp/connectors/ai.trendsmcp/trends/badges/score.svg)](https://glama.ai/mcp/connectors/ai.trendsmcp/trends)
   🔓 - Live trend data from Google, TikTok, YouTube, Amazon, Reddit, and 20+ other sources.
