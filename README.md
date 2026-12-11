@@ -972,7 +972,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Runx MCP connector](https://glama.ai/mcp/connectors/ai.runx/runx/badges/score.svg)](https://glama.ai/mcp/connectors/ai.runx/runx)
   🔓 - Search the skill catalog and inspect a skill's manifest, authority, and install command.
 - [Rush](https://getrush.ai/docs/concepts/mcp-server/) `https://api.phoenix.so/mcp`
-  [![Rush MCP connector](https://glama.ai/mcp/connectors/ai.getrush/rush/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getrush/rush)
+  [![Rush MCP connector](https://glama.ai/mcp/connectors/so.phoenix/rush/badges/score.svg)](https://glama.ai/mcp/connectors/so.phoenix/rush)
   🔐 - Hand an agent a task in its own cloud sandbox and get back a PR, report or files with the trajectory.
 - [Sato Hub](https://satohub.ai/mcp) `https://satohub.ai/api/mcp`
   [![Sato Hub MCP connector](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents/badges/score.svg)](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents)
