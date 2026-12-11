@@ -3627,6 +3627,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Antevo Trademark](https://antevo.ch/trademark/) `https://trademark.antevo.ch/mcp`
   [![Antevo Trademark MCP connector](https://glama.ai/mcp/connectors/ch.antevo/trademark/badges/score.svg)](https://glama.ai/mcp/connectors/ch.antevo/trademark)
   🔓 - Checks a brand name across 50+ national and regional trademark registers, with each office's opposition deadline.
+- [Azoth](https://alchemy.consulting/ai-compliance-mapping) `https://mcp.alchemy.consulting/mcp`
+  [![Azoth MCP connector](https://glama.ai/mcp/connectors/io.github.PsiDai/azoth/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PsiDai/azoth)
+  🔓 - Maps the EU AI Act, NIST AI RMF, ISO/IEC 42001 and more to AI controls and audit evidence; not legal advice.
 - [BRANCO](https://droit.juan-branco.fr/installer) `https://droit.juan-branco.fr/api/mcp/oauth`
   [![BRANCO MCP connector](https://glama.ai/mcp/connectors/fr.juan-branco/branco/badges/score.svg)](https://glama.ai/mcp/connectors/fr.juan-branco/branco)
   🔐 - Search French legislation and case law, read legal sources, and verify citations with a BRANCO Research account.
