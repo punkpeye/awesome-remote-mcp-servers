@@ -1040,6 +1040,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Foliyo](https://foliyo.io) `https://foliyo.io/mcp`
   [![Foliyo MCP connector](https://glama.ai/mcp/connectors/io.foliyo/foliyo/badges/score.svg)](https://glama.ai/mcp/connectors/io.foliyo/foliyo)
   🔐 - Create, brand, publish and track client-ready reports, proposals and research pages.
+- [Ghost Writer](https://claudeghostwriter.com/?src=awesome-mcp) `https://claudeghostwriter.com/mcp?src=awesome-mcp`
+  [![Ghost Writer MCP connector](https://glama.ai/mcp/connectors/com.claudeghostwriter/ghost-writer/badges/score.svg)](https://glama.ai/mcp/connectors/com.claudeghostwriter/ghost-writer)
+  🔓 - Method and instructions for ghostwriting a novel, memoir or nonfiction book with its author, up to Amazon KDP.
 - [Ginta](https://ginta.app/website-builder-mcp/) `https://ginta.app/mcp`
   [![Ginta MCP connector](https://glama.ai/mcp/connectors/app.ginta/ginta/badges/score.svg)](https://glama.ai/mcp/connectors/app.ginta/ginta)
   🔐 - Build, publish and edit hosted websites with working forms, menus, bookings, blogs and an owner admin.
