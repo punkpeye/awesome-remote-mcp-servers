@@ -6266,6 +6266,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Doorfarer](https://doorfarer.com) `https://doorfarer.com/mcp`
   [![Doorfarer MCP connector](https://glama.ai/mcp/connectors/com.doorfarer/doorfarer/badges/score.svg)](https://glama.ai/mcp/connectors/com.doorfarer/doorfarer)
   🔓 - Door-to-door trip search: compares every reachable airport including the ground leg, with price calendars.
+- [DroneBundle Airspace](https://dronebundle.com/docs/api-reference/airspace/airspace-mcp-server) `https://api.dronebundle.com/v1/airspace/mcp`
+  [![DroneBundle Airspace MCP connector](https://glama.ai/mcp/connectors/com.dronebundle/airspace/badges/score.svg)](https://glama.ai/mcp/connectors/com.dronebundle/airspace)
+  🔓 - Can I fly a drone here? Checks controlled airspace, no-fly zones, TFRs, LAANC grids and airports for a place.
 - [EasyGroupFlights](https://easygroupflights.com/group-flights-mcp/) `https://mcp.easygroupflights.com/mcp`
   [![EasyGroupFlights MCP connector](https://glama.ai/mcp/connectors/com.easygroupflights/easygroupflights/badges/score.svg)](https://glama.ai/mcp/connectors/com.easygroupflights/easygroupflights)
   🔓 - Request group flight quotes for 10+ travellers from a human specialist desk; live fares for smaller parties.
