@@ -2565,6 +2565,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GROUNDTRUTH](https://groundtruths.xyz) `https://api.groundtruths.xyz/mcp`
   [![GROUNDTRUTH MCP connector](https://glama.ai/mcp/connectors/xyz.groundtruths/groundtruth/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.groundtruths/groundtruth)
   🔓 - Pump.fun and Robinhood Chain memecoin outcomes and creator records; 5 free calls a day, then x402.
+- [Helious](https://helious.io/developers/mcp-server/?utm_source=awesome-remote-mcp&utm_medium=listing) `https://api.helious.io/mcp`
+  [![Helious MCP connector](https://glama.ai/mcp/connectors/io.helious/market-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.helious/market-intelligence)
+  🔓 - US Treasury auctions, yields, scored economic releases, Fed odds and news; market prices need a free account.
 - [HesapNokta](https://www.hesapnokta.com) `https://www.hesapnokta.com/mcp`
   [![HesapNokta MCP connector](https://glama.ai/mcp/connectors/io.github.omercebeci/hesapnokta/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omercebeci/hesapnokta)
   🔓 - Turkish salary, severance, tax, rent, loan, exam and date calculators using current official rates.
