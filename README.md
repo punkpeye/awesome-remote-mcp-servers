@@ -4107,6 +4107,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Plainrouter Sandbox](https://plainrouter.com/docs/mcp/setup) `https://plainrouter.com/mcp/sandbox`
   [![Plainrouter Sandbox MCP connector](https://glama.ai/mcp/connectors/com.plainrouter/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.plainrouter/mcp)
   🔓 - Test Meta advertising account, signal-health, and performance tools with synthetic data.
+- [PortalBunny](https://portalbunny.com) `https://app.portalbunny.com/mcp`
+  [![PortalBunny MCP connector](https://glama.ai/mcp/connectors/com.portalbunny/creators/badges/score.svg)](https://glama.ai/mcp/connectors/com.portalbunny/creators)
+  🔓 - Find LinkedIn creators for sponsored B2B posts with prices and audience, or ask the PortalBunny team for creators not in the catalogue.
 - [Postbox Services Email Tools](https://postboxservices.com/mcp/) `https://mcp.postboxservices.com/mcp`
   [![Postbox Services MCP connector](https://glama.ai/mcp/connectors/com.postboxservices/postbox-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.postboxservices/postbox-tools)
   🔓 - Live email checks: 24 blacklists, spoofing/BEC grade, URL redirect tracing, full email spam tests, domain age and WHOIS.
