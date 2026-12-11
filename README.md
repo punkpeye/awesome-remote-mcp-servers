@@ -5473,6 +5473,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ReplyNodes](https://replynodes.com) `https://mcp.replynodes.com/mcp`
   [![ReplyNodes MCP connector](https://glama.ai/mcp/connectors/com.replynodes/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.replynodes/mcp)
   🔓 - Web search, extraction and public-data tools for agent research.
+- [SameDayDesk x402 Data Gateway](https://agents.samedaydesk.com/) `https://agents.samedaydesk.com/mcp`
+  [![SameDayDesk x402 Data Gateway MCP connector](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-data-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-data-gateway)
+  🔓 - Read, extract, and enrich public web data, priced per call in USDC.
 - [Sayod 111 Intelligence](https://sayod111.github.io/) `https://sayod111-mcp-gateway.sayodyalawi.workers.dev/mcp`
   [![Sayod 111 Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp)
   🔓 - Discover data tools for e-commerce stores, hiring signals, and financial advisers.
