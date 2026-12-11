@@ -1579,6 +1579,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Prompeteer](https://prompeteer.ai) `https://prompeteer.ai/mcp`
   [![Prompeteer MCP connector](https://glama.ai/mcp/connectors/ai.prompeteer/prompeteer/badges/score.svg)](https://glama.ai/mcp/connectors/ai.prompeteer/prompeteer)
   🔐 - Generates contextual prompts and agent skills for 140+ AI platforms, with a 16-dimension Prompt Score.
+- [ProofGate MCP](https://m1vj.github.io/agentic-proof-web/) `https://proofgate-mcp.bjmabansag22.workers.dev/mcp`
+  [![ProofGate MCP connector](https://glama.ai/mcp/connectors/io.github.M1Vj/proofgate-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.M1Vj/proofgate-mcp)
+  🔓 - Deterministic verification for AI agents: SSRF-guarded URL/link proofs, JSON Schema checks, source-grounded claim verification, and structured-output grading with SHA-256 receipts; free tier and pay-per-call via x402.
 - [Proxlai](https://proxlai.com) `https://proxlai.com/api/mcp`
   [![Proxlai MCP connector](https://glama.ai/mcp/connectors/com.proxlai/proxlai/badges/score.svg)](https://glama.ai/mcp/connectors/com.proxlai/proxlai)
   🔓 - Look up and compare verified, dated prices for 231 AI APIs in 38 markets, ranked in one unit per market.
