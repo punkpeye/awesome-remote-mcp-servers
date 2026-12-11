@@ -2197,9 +2197,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [990.tax](https://990.tax/mcp) `https://990.tax/mcp`
   [![990.tax MCP connector](https://glama.ai/mcp/connectors/tax.990/nonprofit-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/tax.990/nonprofit-lookup)
   🔓 - IRS records on US nonprofits: exempt status, revocations, Form 990 financials, due dates and statistics.
-- [AgentPay](https://edgerail.pages.dev/remote-mcp) `https://autonomous-edge-agent-economy.explorercosmic7.workers.dev/mcp`
+- [AgentPay](https://edgerail.pages.dev/mcp) `https://autonomous-edge-agent-economy.explorercosmic7.workers.dev/mcp`
   [![EdgeRail MCP MCP connector](https://glama.ai/mcp/connectors/dev.pages.edgerail/edgerailmcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.edgerail/edgerailmcp)
-  🔐 - Zero-fee, ~1ms edge settlement, atomic escrow, and spend-governance ledger for AI agents with 125 MCP tools.
+  🔓 - Zero-fee, ~1ms edge settlement, atomic escrow, and spend-governance ledger for AI agents with 125 MCP tools.
 
 
 - [Aave](https://aave.com) `https://mcp.aave.com`
