@@ -4288,6 +4288,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ConnectorReport](https://connectorreport.com/mcp) `https://connectorreport.com/api/mcp`
   [![ConnectorReport MCP connector](https://glama.ai/mcp/connectors/com.connectorreport/connectorreport/badges/score.svg)](https://glama.ai/mcp/connectors/com.connectorreport/connectorreport)
   🔓 - Dated, hands-on test results for remote MCP servers: pass rate, sign-in method, gotchas and fix recipes.
+- [CoreDash](https://www.coredash.app/core-web-vitals-mcp-server) `https://app.coredash.app/api/mcp`
+  [![CoreDash MCP connector](https://glama.ai/mcp/connectors/io.github.corewebvitals/coredash/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.corewebvitals/coredash)
+  🔐 - Core Web Vitals from real users: check any site in CrUX, add yours, find what to fix first.
 - [EventSend](https://eventsend.io) `https://eventsend.io/mcp`
   [![EventSend MCP connector](https://glama.ai/mcp/connectors/io.eventsend/eventsend/badges/score.svg)](https://glama.ai/mcp/connectors/io.eventsend/eventsend)
   🔐 - Query your product's event history, delivery health and plan usage, e.g. what failed in checkout today.
