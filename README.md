@@ -3431,6 +3431,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Eigma](https://eigma.app) `https://my.eigma.app/api/mcp`
   [![Eigma MCP connector](https://glama.ai/mcp/connectors/app.eigma.my/eigma/badges/score.svg)](https://glama.ai/mcp/connectors/app.eigma.my/eigma)
   🔐 - Files what you learn into a personal wiki and quizzes you before you forget it.
+- [Ekamula](https://ekamula.com/) `https://mcp.ekamula.com/mcp`
+  [![Ekamula MCP connector](https://glama.ai/mcp/connectors/com.ekamula.mcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.ekamula.mcp/mcp)
+  🔐 - Long-term memory for your AI: saves what matters as you work and recalls it in later chats.
 - [emem](https://emem.dev) `https://emem.dev/mcp`
   [![emem MCP connector](https://glama.ai/mcp/connectors/io.github.Vortx-AI/emem/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Vortx-AI/emem)
   🔓 - Elevation, vegetation, flood, fire and air-quality facts for any place, each with a signed receipt.
