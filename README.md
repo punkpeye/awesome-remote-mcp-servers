@@ -4371,6 +4371,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RunVouch](https://runvouch.com) `https://api.runvouch.com/mcp`
   [![RunVouch MCP connector](https://glama.ai/mcp/connectors/com.runvouch/runvouch/badges/score.svg)](https://glama.ai/mcp/connectors/com.runvouch/runvouch)
   🔓 - Find out why an unattended run stalled or failed and read tamper-evident proof; needs a free key.
+- [ScanTheLink](https://scanthelink.com/mcp-google-analytics-search-console) `https://scanthelink.com/api/mcp`
+  [![ScanTheLink MCP connector](https://glama.ai/mcp/connectors/com.scanthelink/website-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.scanthelink/website-intelligence)
+  🔐 - Unified read-only website intelligence MCP for Search Console, GA4, Bing, Cloudflare, Plausible, AI referrals, and site audits (instant Bearer API key after free sign-in).
 - [Sentry](https://sentry.io) `https://mcp.sentry.dev/mcp`
   [![Sentry MCP connector](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry)
   🔐 - Investigate Sentry issues, events, and releases, and run Seer root-cause analysis.
