@@ -3704,7 +3704,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - German lawyers' fees under the RVG, values in dispute and invoices, every amount from the ONYST fee engine.
 - [Oriancy Sovereign B2B & Compliance MCP](https://apify.com/oriancy) `https://mcp.apify.com/?actors=oriancy/sec-form-d-funding-signals-mcp,oriancy/eu-fr-public-tenders-mcp,oriancy/eu-fr-kyb-compliance-mcp,oriancy/global-eu-sanctions-screening-mcp,oriancy/fr-rge-btp-lead-enricher,oriancy/eu-taric-hs-duty-oracle`
   [![Oriancy Sovereign B2B & Compliance MCP connector](https://glama.ai/mcp/connectors/io.github.oriancy/oriancy-mcp-servers/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oriancy/oriancy-mcp-servers)
-  🔑 - Six sovereign pure-HTTP MCP servers for 6-list sanctions screening, EU/FR KYB, SEC Form D, BOAMP/TED, and TARIC.
+  🔐 - Six sovereign pure-HTTP MCP servers for 6-list sanctions screening, EU/FR KYB, SEC Form D, BOAMP/TED, and TARIC.
 - [Pakistan Case Law](https://pakistancaselaw.com) `https://pakistancaselaw.com/mcp`
   [![Pakistan Case Law MCP connector](https://glama.ai/mcp/connectors/com.pakistancaselaw/caselaw/badges/score.svg)](https://glama.ai/mcp/connectors/com.pakistancaselaw/caselaw)
   🔓 - 230,000+ Pakistani court judgments: search by issue, question, court, judge or citation; walk the citation graph.
