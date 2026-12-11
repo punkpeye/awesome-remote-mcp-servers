@@ -4856,7 +4856,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Comparable properties and price estimates for a home in Europe, by address, coordinates or Spanish cadastral reference.
 - [Cellect Data](https://www.cellect.ai/data) `https://www.cellect.ai/api/data/mcp`
   [![Cellect Data MCP connector](https://glama.ai/mcp/connectors/ai.cellect/data/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cellect/data)
-  🔓 - Free US real estate public records (6 states): property tax rates, rents, permits, zoning envelopes, and env screens.
+  🔓 - Free US real estate public records (18 states): property tax rates, rents, permits, zoning envelopes, and env screens.
 - [CoworkingView](https://coworkingview.com/en/mcp) `https://mcp.coworkingview.com/mcp`
   [![CoworkingView MCP connector](https://glama.ai/mcp/connectors/com.coworkingview/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.coworkingview/mcp)
   🔓 - Search coworking spaces and private offices in 62 cities, with published prices and market rates.
