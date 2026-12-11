@@ -3726,6 +3726,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Patlas](https://patlas.dev) `https://patlas.dev/mcp`
   [![Patlas MCP connector](https://glama.ai/mcp/connectors/dev.patlas/patlas/badges/score.svg)](https://glama.ai/mcp/connectors/dev.patlas/patlas)
   🔐 - Patent prior-art search over USPTO and EPO data, claim comparison, and codebase scans for patentable tech.
+- [People’s Court](https://peoplescourt.ai) `https://mcp.peoplescourt.ai/mcp`
+  [![People’s Court MCP connector](https://glama.ai/mcp/connectors/ai.peoplescourt/peoples-court/badges/score.svg)](https://glama.ai/mcp/connectors/ai.peoplescourt/peoples-court)
+  🔐 - Binding online arbitration: inspect cases, Rules, fee quotes and Records, and prepare filings for principal consent.
 - [Precleared](https://precleared.dev) `https://precleared.dev/mcp`
   [![Precleared MCP connector](https://glama.ai/mcp/connectors/dev.precleared/contact-check/badges/score.svg)](https://glama.ai/mcp/connectors/dev.precleared/contact-check)
   🔓 - Checks if a cold marketing email to one address is allowed under UK, US, Canadian, German or French law, with a receipt.
