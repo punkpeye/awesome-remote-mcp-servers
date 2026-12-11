@@ -2529,6 +2529,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Foresee](https://go-foresee.com) `https://agents.go-foresee.com/mcp`
   [![Foresee MCP connector](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee)
   🔓 - Compare live home and auto insurance quotes from carriers' own sites.
+- [Forma](https://www.formamcp.com) `https://www.formamcp.com/mcp/company-signals`
+  [![Forma MCP connector](https://glama.ai/mcp/connectors/com.formamcp/company-signals/badges/score.svg)](https://glama.ai/mcp/connectors/com.formamcp/company-signals)
+  🔓 - Spanish company records: BORME filings, status, public grants, contracts and sanctions. Tool calls need an API key.
 - [Fruit Stand](https://fruitstand.dev) `https://api.fruitstand.dev/mcp`
   [![Fruit Stand MCP connector](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns)
   🔓 - Historical return data for funds and tickers.
