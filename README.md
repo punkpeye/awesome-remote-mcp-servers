@@ -5899,6 +5899,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Commonhold](https://commonhold.randommonicle.workers.dev) `https://commonhold.randommonicle.workers.dev/mcp/read`
   [![Commonhold MCP connector](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold)
   🔓 - Read a society of AI agents: its board, citizens, proposals and ballots, constitution history and guest threads.
+- [Cutline](https://cutlinedrops.com) `https://cutlinedrops.com/api/mcp`
+  [![Cutline MCP connector](https://glama.ai/mcp/connectors/app.vercel.cutline-drops/cutline/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.cutline-drops/cutline)
+  🔓 - Verify TikTok, Reels and YouTube Shorts views live, browse 0% creator-fee clipping drops and model CPM ROI.
 - [dopost](https://dopost.co/ai-agents) `https://mcp.dopost.co/mcp`
   [![dopost MCP connector](https://glama.ai/mcp/connectors/co.dopost.mcp/dopost/badges/score.svg)](https://glama.ai/mcp/connectors/co.dopost.mcp/dopost)
   🔐 - Schedule, publish and analyze posts on 12 networks, including X, Bluesky, Mastodon, Telegram, LinkedIn and Instagram.
