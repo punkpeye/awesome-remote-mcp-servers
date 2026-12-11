@@ -3275,6 +3275,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AIm Workout Journal](https://aim-journal.com) `https://aim-journal.com/mcp`
   [![AIm Workout Journal MCP connector](https://glama.ai/mcp/connectors/com.aim-journal/aim/badges/score.svg)](https://glama.ai/mcp/connectors/com.aim-journal/aim)
   🔐 - Workout journal your assistant writes to: log and correct workouts, plan a program, see records and volume.
+- [Ask Phoenix APOE4.com](https://apoe4.com/ai) `https://thephoenix.community/mcp`
+  [![Ask Phoenix APOE4.com MCP connector](https://glama.ai/mcp/connectors/io.github.The-Phoenix-Community/ask-phoenix-apoe4/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.The-Phoenix-Community/ask-phoenix-apoe4)
+  🔓 - APOE4-specific lab targets, A-D graded evidence, carrier community data and Alzheimer's prevention trials.
 - [Bidwell Health](https://bidwellhealth.com/ai-connector) `https://tools.bidwellhealth.com/mcp`
   [![Bidwell Health MCP connector](https://glama.ai/mcp/connectors/com.bidwellhealth/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.bidwellhealth/connector)
   🔓 - Read-only information on Bidwell Health services, supported states, care limits, pricing, and visit guidance.
