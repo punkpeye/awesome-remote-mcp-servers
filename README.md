@@ -4708,6 +4708,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pink Agentic AI Payments](https://pinkwallet.com/agentic/) `https://agentic-sandbox.pinkwallet.com/mcp`
   [![Pink Agentic AI Payments MCP connector](https://glama.ai/mcp/connectors/com.pinkwallet/agentic-payments-sandbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.pinkwallet/agentic-payments-sandbox)
   🔐 - Approval layer for AI agent payments: per-agent budgets and rules allow, ask a human, or block; test-money sandbox.
+- [ReceiptProof x402](https://receipt.psyverse.fun) `https://receipt.psyverse.fun/mcp`
+  [![ReceiptProof x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/receiptproof-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/receiptproof-x402)
+  🔓 - Zero-key 5-chain EVM USDC/USDT transfer receipt verification, finality grading & anti-replay SHA-256 evidence via MCP or x402 Base USDC.
 - [send21](https://send21.io) `https://send21.io/mcp`
   [![send21 MCP connector](https://glama.ai/mcp/connectors/io.github.send21io/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.send21io/mcp)
   🔓 - Prepares non-custodial payment drafts and pay links; payer signs in their own wallet.
