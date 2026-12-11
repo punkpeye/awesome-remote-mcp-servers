@@ -779,9 +779,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nerdit](https://nerdit.ai/?utm_source=awesome-remote-mcp-servers) `https://mcp.nerdit.ai/mcp`
   [![Nerdit MCP connector](https://glama.ai/mcp/connectors/ai.nerdit/nerdit/badges/score.svg)](https://glama.ai/mcp/connectors/ai.nerdit/nerdit)
   🔐 - Deploy apps, databases and local AI models to your own machines, read logs, set variables and share apps.
-- [Panes](https://usepanes.com) `https://api.usepanes.com/mcp/agent`
+- [Panes](https://usepanes.com/docs/mcp) `https://api.usepanes.com/mcp/agent`
   [![Panes MCP connector](https://glama.ai/mcp/connectors/io.github.logancsack/panes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logancsack/panes)
-  🔓 - Persistent Windows VMs with Excel, Word, PowerPoint, PowerShell, and live desktop control for AI agents.
+  🔓 - Windows Server computers for agents with PowerShell, desktop Office, screenshots and input; account tools need a key.
 - [Pethost](https://pethost.dev) `https://mcp.pethost.dev/mcp`
   [![Pethost MCP connector](https://glama.ai/mcp/connectors/dev.pethost/pethost/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pethost/pethost)
   🔐 - Deploy Docker Compose projects, read their logs and HTTP traffic, and run commands in their containers.
