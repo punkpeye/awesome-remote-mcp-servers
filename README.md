@@ -4272,6 +4272,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zebu Data - Customer Reviews](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/google-maps-store-review-scraper,delicious_zebu/yelp-reviews-scraper,delicious_zebu/tripadvisor-review-collector,delicious_zebu/ebay-product-reviews-scraper-with-advanced-filters,delicious_zebu/naver-shopping-reviews-scraper,delicious_zebu/coupang-reviews-scraper`
   [![Zebu Data - Customer Reviews MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews)
   🔐 - Reviews from Google Maps, Yelp, TripAdvisor, eBay, Naver and Coupang, with ratings and dates.
+- [LucideSEO](https://lucideseo.com) `https://mcp.lucideseo.com`
+  [![LucideSEO MCP connector](https://glama.ai/mcp/connectors/com.lucideseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lucideseo/mcp)
+  🔐 - AI SEO and visibility platform that writes on-brand pages, drives signups from search and AI assistants, and finds SEO and AEO issues you can fix.
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
