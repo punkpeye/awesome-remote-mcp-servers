@@ -4529,7 +4529,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Phoenix Labs MCP connector](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs)
   🔐 - Restore old video and turn stills into clips with sound; you approve a spending limit, top-ups by card or USDC.
 - [Pinin](https://pinin.ai/developers) `https://pinin.ai/api/mcp`
-  [![Pinin MCP connector](https://glama.ai/mcp/connectors/io.github.UmbertoBiz/pinin/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.UmbertoBiz/pinin)
+  [![Pinin MCP connector](https://glama.ai/mcp/connectors/io.github.Pinin-ai/pinin/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Pinin-ai/pinin)
   🔑 - Restore, colorize and upscale old photographs; jobs poll to signed download URLs.
 - [Pixly](https://pixly.app) `https://pixly.app/api/mcp`
   [![Pixly MCP connector](https://glama.ai/mcp/connectors/app.pixly/pixly/badges/score.svg)](https://glama.ai/mcp/connectors/app.pixly/pixly)
