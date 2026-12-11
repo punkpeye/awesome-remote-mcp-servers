@@ -1939,6 +1939,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [reusefulshop](https://reusefulshop.com) `https://reusefulshop.com/mcp`
   [![reusefulshop MCP connector](https://glama.ai/mcp/connectors/io.github.Auricah1/reusefulshop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Auricah1/reusefulshop)
   🔓 - What used items sell for: price estimates, deal verdicts, history and real sold prices.
+- [Rewarx Studio](https://www.rewarx.com/lang/en/rewarx-mcp) `https://www.rewarx.com/mcp`
+  [![Rewarx Studio MCP connector](https://glama.ai/mcp/connectors/io.github.rewarxstudio/rewarx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rewarxstudio/rewarx)
+  🔐 - AI product photography, background removal, virtual model try-on, mockups, and ad posters for e-commerce catalogs.
 - [RivalSweeper Signals](https://www.rivalsweeper.com/solutions/signals-api) `https://mcp.rivalsweeper.com/mcp`
   [![RivalSweeper Signals MCP connector](https://glama.ai/mcp/connectors/com.rivalsweeper/signals/badges/score.svg)](https://glama.ai/mcp/connectors/com.rivalsweeper/signals)
   🔓 - 35 eCommerce competitor-intel tools: prices, promos, ads, AI visibility, hiring. In RivalSweeper plans or prepaid key.
