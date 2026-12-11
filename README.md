@@ -1763,6 +1763,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentXray](https://agentxray.ai) `https://agentxray.ai/api/mcp`
   [![AgentXray MCP connector](https://glama.ai/mcp/connectors/ai.agentxray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentxray/mcp)
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
+- [AIList](https://ai-list.app) `https://ai-list.app/mcp`
+  [![AIList MCP connector](https://glama.ai/mcp/connectors/io.github.eagami9/ailist/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eagami9/ailist)
+  🔑 - Shared shopping, task and packing lists for agents, with Israeli supermarket price comparison.
 - [ALLR](https://allr.io) `https://allr.io/mcp`
   [![ALLR MCP connector](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr)
   🔓 - Compare motorcycle gear by landed cost (item, shipping, duty, tax) in CA, US, EU, UK; price drops; sizing.
