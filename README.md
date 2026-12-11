@@ -5453,6 +5453,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PeopleSearch.im](https://peoplesearch.im/mcp) `https://peoplesearch.im/api/mcp`
   [![PeopleSearch.im MCP connector](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder/badges/score.svg)](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder)
   🔓 - Search people and companies in plain English and get verified work emails; tool calls sign in with OAuth or an API key.
+- [Plainprobe Actors](https://apify.com/plainprobe) `https://mcp.apify.com/?tools=plainprobe/company-enrichment-by-domain,plainprobe/company-registry-lookup,plainprobe/french-company-profile,plainprobe/company-hiring-signals,plainprobe/website-contact-finder,plainprobe/domain-tech-stack-intelligence,plainprobe/url-to-markdown,plainprobe/document-to-markdown,plainprobe/youtube-transcript-ai,plainprobe/website-seo-ai-readiness-audit,plainprobe/sitemap-url-extractor,plainprobe/bulk-url-status-checker,plainprobe/website-screenshot-monitor`
+  [![Plainprobe Actors MCP connector](https://glama.ai/mcp/connectors/io.github.Plainprobe/plainprobe-actors/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Plainprobe/plainprobe-actors)
+  🔐 - Company data from official registries, web pages and documents as Markdown, YouTube transcripts, SEO and link checks.
 - [Pollar News](https://mcp.pollar.news/) `https://mcp.pollar.news/mcp`
   [![Pollar News MCP connector](https://glama.ai/mcp/connectors/news.pollar/pollar-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.pollar/pollar-news)
   🔓 - Independent European news in four languages: search with sources, explainers with maps, briefs and live stories.
