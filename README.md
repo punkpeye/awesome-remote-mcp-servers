@@ -1340,6 +1340,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Decide Runtime](https://www.decide.fyi/mcp#connect-runtime) `https://mcp-live.decide.fyi/developer-prepaid/v1/mcp`
   [![Decide Runtime MCP connector](https://glama.ai/mcp/connectors/io.github.nodeblur/decide-runtime/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nodeblur/decide-runtime)
   🔓 - Public discovery; authenticated tools evaluate/read/export. $10/1,000 completed records. EU27/UK/US pilot; no execution.
+- [DeepSpace Docs](https://docs.deep.space) `https://docs.deep.space/mcp`
+  [![DeepSpace Docs MCP connector](https://glama.ai/mcp/connectors/space.deep/docs/badges/score.svg)](https://glama.ai/mcp/connectors/space.deep/docs)
+  🔓 - Search and read the DeepSpace SDK docs for building and deploying real-time apps.
 - [DeepWiki](https://deepwiki.com) `https://mcp.deepwiki.com/mcp`
   🔓 - Ask questions about any public GitHub repository's generated wiki.
 - [DevKit quick-tools](https://devkit.bigfloppy.net) `https://devkit.bigfloppy.net/mcp`
