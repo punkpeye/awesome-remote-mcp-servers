@@ -2855,6 +2855,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Signal Band](https://signalband.net/developers?utm_source=github&utm_medium=organic&utm_campaign=dir-punkpeye-remote) `https://signalband.net/mcp`
   [![Signal Band MCP connector](https://glama.ai/mcp/connectors/net.signalband/decision-engines/badges/score.svg)](https://glama.ai/mcp/connectors/net.signalband/decision-engines)
   🔓 - Evidence-weighted decision engines for venture and AI business cases: fund, pilot or stop, by published rules.
+- [Signal Brief](https://signal-brief-e8i.pages.dev/) `https://signal-brief-mcp.signal-brief-ctang.workers.dev/mcp`
+  [![Signal Brief MCP connector](https://glama.ai/mcp/connectors/io.github.ChengTang1205/signal-brief/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ChengTang1205/signal-brief)
+  🔓 - Bilingual (CN/EN) 116-source finance & AI news, 45 live quotes, global stock/ETF search and technical indicators.
 - [SignalForge AI SFConnect](https://www.signalforge-ai.com/sf-connect/) `https://api.signalforge-ai.com/mcp`
   [![SignalForge AI SFConnect MCP connector](https://glama.ai/mcp/connectors/com.signalforge-ai/sfconnect/badges/score.svg)](https://glama.ai/mcp/connectors/com.signalforge-ai/sfconnect)
   🔓 - TradingView to MT5 bridge: MT5 accounts, EA status, signal history and dry-run-first signal sending.
