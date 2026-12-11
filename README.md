@@ -2577,6 +2577,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hong Kong Insurance Connect](https://buyhongkonginsurance.com) `https://buyhongkonginsurance.com/mcp`
   [![Hong Kong Insurance Connect MCP connector](https://glama.ai/mcp/connectors/com.buyhongkonginsurance/neutral-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.buyhongkonginsurance/neutral-data)
   🔓 - Sourced Hong Kong insurance facts: fulfillment ratios, VHIS plans, savings and critical illness product data.
+- [HowMuchCouldIEarn](https://www.howmuchcouldiearn.com/en) `https://www.howmuchcouldiearn.com/api/mcp`
+  [![HowMuchCouldIEarn MCP connector](https://glama.ai/mcp/connectors/com.howmuchcouldiearn/historical-returns/badges/score.svg)](https://glama.ai/mcp/connectors/com.howmuchcouldiearn/historical-returns)
+  🔓 - Historical monthly-investing (DCA) results, asset rankings and yearly returns for Bitcoin, the S&P 500, gold and more.
 - [HowToRomania](https://howtoromania.io) `https://api.howtoromania.io/mcp`
   [![HowToRomania MCP connector](https://glama.ai/mcp/connectors/io.howtoromania/api/badges/score.svg)](https://glama.ai/mcp/connectors/io.howtoromania/api)
   🔓 - Romanian company lookup (ANAF/ONRC), financials, KYB risk, court cases, e-Factura and legislation; 100 free credits.
