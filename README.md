@@ -4255,6 +4255,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tracetify](https://tracetify.com/mcp) `https://tracetify.com/api/mcp`
   [![Tracetify MCP connector](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp)
   🔓 - Find competitors, trace how they grew from dated public sources, and see their ads; tools need an account.
+- [Trovance](https://trovance.ai/connect/) `https://app.trovance.ai/api/mcp/mcp`
+  [![Trovance MCP connector](https://glama.ai/mcp/connectors/ai.trovance.app/trovance/badges/score.svg)](https://glama.ai/mcp/connectors/ai.trovance.app/trovance)
+  🔐 - Track AI search visibility across 4 models, inspect citations, store brand facts, and draft voice-matched pages.
 - [twelvebit](https://twelvebit.app/mcp) `https://twelvebit.app/api/mcp`
   [![twelvebit MCP connector](https://glama.ai/mcp/connectors/app.twelvebit/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/app.twelvebit/analytics)
   🔐 - Web and revenue analytics: traffic, goals, funnels, visitor journeys and revenue by source.
