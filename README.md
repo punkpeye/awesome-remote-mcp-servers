@@ -3919,6 +3919,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
+- [PLZ-Einwohner](https://retail-data-insights.com/tools/postcode-population/) `https://retail-data-insights.de/mcp`
+  [![PLZ-Einwohner MCP connector](https://glama.ai/mcp/connectors/de.retail-data-insights/plz-einwohner-eu-27-population-per-postal-code/badges/score.svg)](https://glama.ai/mcp/connectors/de.retail-data-insights/plz-einwohner-eu-27-population-per-postal-code)
+  🔓 - Estimated population per postal code for all 27 EU countries from census grids, as single or batch lookup.
+
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
