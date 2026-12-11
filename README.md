@@ -3481,6 +3481,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lochless](https://lochless.io) `https://api.lochless.io/mcp`
   [![Lochless MCP connector](https://glama.ai/mcp/connectors/io.lochless/lochless/badges/score.svg)](https://glama.ai/mcp/connectors/io.lochless/lochless)
   🔐 - Every match, not the top 10: searches your documents and returns each relevant one, with quotes.
+- [Lokha MCP Gateway](https://lokha.today/mcp) `https://mcp.lokha.today/mcp`
+  [[https://glama.ai/mcp/connectors/today.lokha.mcp/lokha-mcp-gateway/badges/score.svg]](https://glama.ai/mcp/connectors/today.lokha.mcp/lokha-mcp-gateway)
+  🔐 - OAuth 2.1 remote MCP hub for AI agent publishing, persistent cognitive memory, 16-network social syndication, PyreSec security scanning, and Base USDC commerce.
 - [Lumberroom](https://lumberroom.cloud) `https://mcp.lumberroom.cloud/mcp`
   [![Lumberroom MCP connector](https://glama.ai/mcp/connectors/cloud.lumberroom.mcp/lumberroom/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.lumberroom.mcp/lumberroom)
   🔐 - Durable shared memory for AI agents: search, write, correct and forget facts across clients.
