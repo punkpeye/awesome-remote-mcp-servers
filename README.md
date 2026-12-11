@@ -4384,6 +4384,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SolidPing](https://www.solidping.io) `https://solidping.io/api/v1/mcp?auth=required`
   [![SolidPing MCP connector](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping)
   🔐 - Create, run and diagnose uptime checks across 40+ types, read incidents, and manage status pages and maintenance.
+- [TeamPager](https://www.teampager.io/docs/mcp) `https://api.teampager.io/mcp`
+  [![TeamPager MCP connector](https://glama.ai/mcp/connectors/io.teampager/teampager/badges/score.svg)](https://glama.ai/mcp/connectors/io.teampager/teampager)
+  🔐 - See who is on call, review and acknowledge pages, check heartbeats and manage time off for on-call teams.
 - [Tá Rodando](https://tarodando.com.br) `https://tarodando.com.br/mcp`
   [![Tá Rodando MCP connector](https://glama.ai/mcp/connectors/br.com.tarodando/ta-rodando/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.tarodando/ta-rodando)
   🔐 - Manage uptime monitors, alert channels and a PT-BR public status page from your agent.
