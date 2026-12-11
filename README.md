@@ -3014,6 +3014,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Valuein](https://valuein.biz) `https://mcp.valuein.biz/mcp`
   [![Valuein MCP connector](https://glama.ai/mcp/connectors/biz.valuein/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/biz.valuein/mcp)
   🔓 - Point-in-time SEC EDGAR fundamentals since 1993; every figure carries a fact_id traceable to its filing.
+- [Vanna](https://vannaapi.up.railway.app/about) `https://vannaapi.up.railway.app/mcp/`
+  [![Vanna MCP connector](https://glama.ai/mcp/connectors/app.railway.up.vannaapi/vanna/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.vannaapi/vanna)
+  🔓 - Black-Scholes pricing, Greeks (Δ, Γ, Θ, ν, ρ), implied volatility (Newton-Raphson), and multi-leg options strategy analysis.
 - [Vantage](https://vantagemcp.dev) `https://vantagemcp.dev/mcp`
   [![Vantage MCP connector](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage)
   🔐 - Ask questions about cloud cost and usage data.
