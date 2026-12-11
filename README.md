@@ -2645,7 +2645,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Spaced-repetition flashcards: create cards from notes, get quizzed by voice, and let FSRS schedule reviews.
 - [FlowState Hosted](https://flowstatemcp.com/hosted) `https://hosted.flowstatemcp.com/mcp`
   [![FlowState Hosted MCP connector](https://glama.ai/mcp/connectors/com.flowstatemcp.hosted/flow-state-hosted/badges/score.svg)](https://glama.ai/mcp/connectors/com.flowstatemcp.hosted/flow-state-hosted)
-  🔐 - Hosted shared project memory (decisions, to-dos, learnings) for AI apps. Encrypted at rest, backed up. Beta.
+  🔐 - Hosted memory for AI coding agents: projects, decisions, to-dos and a review queue. Encrypted at rest, backed up.
 - [FoxNose Knowledge](https://foxnose.net/docs/mcp) `https://mcp.foxnose.net/_mcp`
   [![FoxNose Knowledge MCP connector](https://glama.ai/mcp/connectors/net.foxnose/knowledge/badges/score.svg)](https://glama.ai/mcp/connectors/net.foxnose/knowledge)
   🔑 - Hybrid search over vectors, full text and structured filters, with auto-embeddings.
