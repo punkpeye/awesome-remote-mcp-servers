@@ -6749,6 +6749,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ForLab Geo API](https://forlab.io/en/projects/geo-api) `https://api.forlab.io/geo/mcp`
   [![ForLab Geo API MCP connector](https://glama.ai/mcp/connectors/io.forlab/geo/badges/score.svg)](https://glama.ai/mcp/connectors/io.forlab/geo)
   🔓 🔑 - Countries, admin units, boundaries, timezones, postal codes and phones; Türkiye's official mahalle list.
+- [GalleryQR](https://galleryqr.com) `https://galleryqr.com/mcp`
+  [![GalleryQR MCP connector](https://glama.ai/mcp/connectors/com.galleryqr/galleryqr/badges/score.svg)](https://glama.ai/mcp/connectors/com.galleryqr/galleryqr)
+  🔓 🔐 - Create event QR galleries, design cards, run photo walls, and search guest photos (public info + OAuth).
 - [GEOMETRY](https://geometry.app) `https://mcp.geometry.app/mcp`
   [![GEOMETRY MCP connector](https://glama.ai/mcp/connectors/app.geometry.mcp/geometry/badges/score.svg)](https://glama.ai/mcp/connectors/app.geometry.mcp/geometry)
   🔓 - Deterministic date/calendar JSON for AI agents (Gregorian 1900-2100).
@@ -6826,6 +6829,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vibe Manufacturing](https://vibe-manufacturing.com/agents) `https://vibe-manufacturing.com/api/mcp`
   [![Vibe Manufacturing MCP connector](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder)
   🔓 - Describe a hardware product, get a sourcing plan per part, matched manufacturers and quote requests.
+- [WeddingQR](https://weddingqr.app) `https://weddingqr.app/mcp`
+  [![WeddingQR MCP connector](https://glama.ai/mcp/connectors/app.weddingqr/weddingqr/badges/score.svg)](https://glama.ai/mcp/connectors/app.weddingqr/weddingqr)
+  🔓 🔐 - Create wedding QR galleries, design cards, run photo walls, and search guest photos (public info + OAuth).
 - [Zip1](https://zip1.io) `https://zip1.io/mcp`
   🔓 - Shorten URLs with custom or emoji slugs, optional password and click limits, and read their click analytics.
 - [Zodiacs](https://zodiacs.org/developers/ai/) `https://zodiacs.org/mcp`
