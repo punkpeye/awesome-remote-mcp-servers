@@ -4586,6 +4586,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ScreenWeaver](https://www.screenweaver.ai/mcp) `https://app.screenweaver.ai/api/mcp`
   [![ScreenWeaver MCP connector](https://glama.ai/mcp/connectors/ai.screenweaver/screenweaver/badges/score.svg)](https://glama.ai/mcp/connectors/ai.screenweaver/screenweaver)
   🔐 - Write and edit screenplays, import Final Draft or Fountain scripts and turn scenes or comic pages into storyboard shots.
+- [ScribeToAny](https://scribetoany.com/developers) `https://scribetoany.com/api/mcp`
+  [![ScribeToAny MCP connector](https://glama.ai/mcp/connectors/com.scribetoany/scribetoany/badges/score.svg)](https://glama.ai/mcp/connectors/com.scribetoany/scribetoany)
+  🔐 - Transcribe audio/video files and links into timestamped text, SRT or VTT subtitles in about 98 languages.
 - [Scribiz](https://scribiz.com/video-mcp) `https://scribiz.com/mcp`
   [![Scribiz MCP connector](https://glama.ai/mcp/connectors/com.scribiz/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.scribiz/mcp)
   🔓 - Video transcripts, scene-deduped on-screen OCR notes, summaries, chapters and cited moments from video links.
