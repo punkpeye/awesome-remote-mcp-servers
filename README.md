@@ -5932,6 +5932,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Inrō](https://www.inro.social/product/mcp) `https://api.inro.social/mcp`
   [![Inrō MCP for Instagram MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/social.inro.api/inro-mcp-for-instagram/badges/score.svg)](https://glama.ai/mcp/connectors/social.inro.api/inro-mcp-for-instagram)
   🔐 - Run Instagram DMs, comments, comment-to-DM automations, campaigns and analytics from your AI assistant.
+- [Klupt](https://api.klupt.io/docs/mcp) `https://api.klupt.io/mcp`
+  [![Klupt MCP connector](https://glama.ai/mcp/connectors/io.klupt/instagram/badges/score.svg)](https://glama.ai/mcp/connectors/io.klupt/instagram)
+  🔑 - Instagram followers and following in real newest-first order, plus profiles, posts, reels and stories.
 - [Klyf](https://klyf.ai) `https://klyf.ai/api/mcp`
   [![Klyf MCP connector](https://glama.ai/mcp/connectors/ai.klyf/klyf/badges/score.svg)](https://glama.ai/mcp/connectors/ai.klyf/klyf)
   🔐 - Read your YouTube analytics, audience and comments, and decide what to fix and what to make next.
