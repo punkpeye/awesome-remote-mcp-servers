@@ -6275,6 +6275,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [erphome.pl](https://erphome.pl/en/api-rezerwacji-apartamentow) `https://api.erphome.pl/v1/mcp`
   [![erphome.pl MCP connector](https://glama.ai/mcp/connectors/pl.erphome.api/erphomepl/badges/score.svg)](https://glama.ai/mcp/connectors/pl.erphome.api/erphomepl)
   🔐 - Read-only data for Polish short-term rental owners: reservations, availability, pricing and reviews.
+- [eSIM Mentor](https://esimmentor.com/ai/) `https://esimmentor.com/mcp`
+  [![eSIM Mentor MCP connector](https://glama.ai/mcp/connectors/com.esimmentor/esim-comparator/badges/score.svg)](https://glama.ai/mcp/connectors/com.esimmentor/esim-comparator)
+  🔓 - Compare travel eSIM plans from reviewed providers by price, with dated prices and multi-country trip planning.
 - [eSIMfly](https://esimfly.net/esim-api) `https://mcp.esimfly.net/mcp`
   [![eSIMfly MCP connector](https://glama.ai/mcp/connectors/io.github.eSimfly-Official/esimfly-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eSimfly-Official/esimfly-mcp)
   🔐 - Wholesale eSIM plans in 200+ countries for resellers: search, order, top up and diagnose eSIMs.
