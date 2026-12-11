@@ -5772,6 +5772,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SH Consulting Bulk DMARC Checker](https://www.sh.consulting/tools/bulk-dmarc) `https://www.sh.consulting/mcp`
   [![SH Consulting Bulk DMARC Checker MCP connector](https://glama.ai/mcp/connectors/consulting.sh/bulk-dmarc/badges/score.svg)](https://glama.ai/mcp/connectors/consulting.sh/bulk-dmarc)
   🔓 - Check DMARC and SPF for up to 25 domains at once: status, policy, issues and SPF lookup count.
+- [SH Consulting Dangling DNS Checker](https://www.sh.consulting/tools/dangling-dns-check) `https://www.sh.consulting/dangling-dns/mcp`
+  [![SH Consulting Dangling DNS Checker MCP connector](https://glama.ai/mcp/connectors/consulting.sh/dangling-dns/badges/score.svg)](https://glama.ai/mcp/connectors/consulting.sh/dangling-dns)
+  🔓 - Find DNS records that point to unregistered or expired domains (takeover risk) in MX, NS, SPF and DMARC.
 - [Site Passport](https://sitepassport.org) `https://sitepassport.org/.well-known/mcp.json`
   [![Site Passport MCP connector](https://glama.ai/mcp/connectors/org.sitepassport/check-wordpress-agent-readiness/badges/score.svg)](https://glama.ai/mcp/connectors/org.sitepassport/check-wordpress-agent-readiness)
   🔓 - Check whether AI agents can safely operate a WordPress site: llms.txt, robots.txt and schema.org.
