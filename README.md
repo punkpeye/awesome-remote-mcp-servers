@@ -5542,6 +5542,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [String Web Access](https://usestring.ai) `https://mcp.usestring.ai/v1/mcp`
   [![String Web Access MCP connector](https://glama.ai/mcp/connectors/ai.usestring/web-access/badges/score.svg)](https://glama.ai/mcp/connectors/ai.usestring/web-access)
   🔐 - Search the web, fetch any URL and map a site — clean Markdown, past anti-bot blocks.
+- [StructMint Media, Audio & PDF Automation MCP](https://stqnbapxao-source.github.io/structmint-b2b-automation-kit/) `https://structmint-mcp.denkiz-aurora-web.workers.dev/mcp`
+  [![StructMint Media, Audio & PDF Automation MCP connector](https://glama.ai/mcp/connectors/io.github.stqnbapxao-source/structmint-media-pdf-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.stqnbapxao-source/structmint-media-pdf-mcp)
+  🔓 - Zero-auth tool discovery; supply Apify token to run Whisper transcription, R2/S3/WebP media, PDF OCR/table diffs & CWV audits.
 - [StudiePoint AI](https://studiepoint.ai) `https://studiepoint.ai/api/mcp`
   [![StudiePoint AI MCP connector](https://glama.ai/mcp/connectors/ai.studiepoint/studie-point-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.studiepoint/studie-point-ai)
   🔓 - Search scholarships, convert African GPAs, check visas, match students, and estimate study costs.
