@@ -2574,6 +2574,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HOLD!](https://whohold.com/en) `https://whohold.com/mcp`
   [![HOLD! MCP connector](https://glama.ai/mcp/connectors/com.whohold/hold-korea-stock-ownership-and-insider-trades/badges/score.svg)](https://glama.ai/mcp/connectors/com.whohold/hold-korea-stock-ownership-and-insider-trades)
   🔓 - Who owns Korean listed stocks: 5%+ holders, insider trades, NPS moves and average cost, from DART filings.
+- [Hong Kong Corporate Search & KYB (86hc.com)](https://www.86hc.com/en/due-diligence) `https://www.86hc.com/mcp`
+  [![Hong Kong Corporate Search & KYB MCP connector](https://glama.ai/mcp/connectors/com.86hc/hongkong-company/badges/score.svg)](https://glama.ai/mcp/connectors/com.86hc/hongkong-company)
+  🔓 - Daily-updated Hong Kong Companies Registry (Cap. 622) & 8-digit BRN (Cap. 310) lookup across 3.94M+ entities, authentic ICRIS statutory filing dossier (`NAR1`/`NNC1`/`ND2A`) index inspection, 32 regulatory licence verification, and corporate bank onboarding pre-screening.
 - [Hong Kong Insurance Connect](https://buyhongkonginsurance.com) `https://buyhongkonginsurance.com/mcp`
   [![Hong Kong Insurance Connect MCP connector](https://glama.ai/mcp/connectors/com.buyhongkonginsurance/neutral-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.buyhongkonginsurance/neutral-data)
   🔓 - Sourced Hong Kong insurance facts: fulfillment ratios, VHIS plans, savings and critical illness product data.
