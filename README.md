@@ -3179,6 +3179,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Chessigma](https://www.chessigma.com/developers/mcp) `https://www.chessigma.com/api/mcp`
   [![Chessigma MCP connector](https://glama.ai/mcp/connectors/com.chessigma/chessigma/badges/score.svg)](https://glama.ai/mcp/connectors/com.chessigma/chessigma)
   🔓 - Chess opening guides, FEN and PGN checks, the daily puzzle, Elo estimates and Chess.com or Lichess game review links.
+- [CoopRank](https://cooprank.com/en/benchmarks) `https://cooprank.com/api/mcp`
+  [![CoopRank MCP connector](https://glama.ai/mcp/connectors/io.github.YANW-RGB/cooprank-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.YANW-RGB/cooprank-mcp)
+  🔓 - Read-only game server RAM formulas, verified TCP/UDP ports, 72+ game catalogs, and live hosting price comparisons.
 - [Creative Cult](https://creativecult.digital) `https://creativecult.digital/mcp`
   [![Creative Cult MCP connector](https://glama.ai/mcp/connectors/digital.creativecult/research/badges/score.svg)](https://glama.ai/mcp/connectors/digital.creativecult/research)
   🔓 - Player-review data on new video games: daily recommend share, findings, best-of lists and a release calendar.
