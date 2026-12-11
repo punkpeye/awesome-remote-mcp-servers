@@ -6284,6 +6284,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ExplorersMap Travel Log](https://explorersmap.net/mcp) `https://explorersmap.net/mcp`
   [![ExplorersMap Travel Log MCP connector](https://glama.ai/mcp/connectors/net.explorersmap/explorers-map-travel-log/badges/score.svg)](https://glama.ai/mcp/connectors/net.explorersmap/explorers-map-travel-log)
   🔓 - Travel log: mark countries, regions and places, build trips, read stats and rankings; tools need a key.
+- [EXSPEEDITE Freight & TMS AI](https://exspeedite.com/agentic-web-discovery) `https://exspeedite.com/mcp`
+  🔓 - 24 deterministic North America freight & TMS tools (FMCSA SAFER carrier lookup, ANSI X12 EDI 204/990/214/210/997/322 decoding, 58-jurisdiction U.S.–Canada IFTA & border gateways, Carrier Fraud Shield 0–100 scoring, USDA scale ticket rating, intermodal LFD demurrage). Built by Exspeedite LLC (since 2008).
 - [FindLocal Events](https://findlocal.community/mcp) `https://mcp.findlocal.community/mcp`
   [![FindLocal Events MCP connector](https://glama.ai/mcp/connectors/community.findlocal/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/community.findlocal/mcp)
   🔐 - Local events (gigs, comedy, trivia, readings, storytimes) and venues in US metros and London, by city or distance.
