@@ -1582,6 +1582,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [qarunbook](https://qarunbook.com) `https://qarunbook.com/api/mcp`
   [![qarunbook MCP connector](https://glama.ai/mcp/connectors/io.github.Ifeanyiejindu/qarunbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ifeanyiejindu/qarunbook)
   🔑 - Shared app-testing runbook: read the plan, record results per platform and raise issues.
+- [QuantForge Dataset ETL & Normalizer](https://quantforge-hub.quantforge-data.workers.dev/#dataset-etl-dedupe-normalizer) `https://dataset-etl-dedupe-normalizer.quantforge-data.workers.dev/mcp`
+  [![QuantForge Dataset ETL & Normalizer MCP connector](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/dataset-etl-dedupe-normalizer/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/dataset-etl-dedupe-normalizer)
+  🔓 - Zero-scraping CSV, TSV, JSON, and JSONL merge, dedupe, schema profiler, and PII redactor.
+- [QuantForge Doc-to-LLM Markdown](https://quantforge-hub.quantforge-data.workers.dev/#doc-to-llm-markdown-mcp) `https://doc-to-llm-markdown-mcp.quantforge-data.workers.dev/mcp`
+  [![QuantForge Doc-to-LLM Markdown MCP connector](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/doc-to-llm-markdown-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/doc-to-llm-markdown-mcp)
+  🔓 - Zero-scraping HTML-to-Markdown, table-to-JSON, RAG chunker, and Luhn PII redactor.
 - [QuasarUI](https://www.quasarui.com/documentation/mcp-server) `https://www.quasarui.com/mcp`
   [![QuasarUI MCP connector](https://glama.ai/mcp/connectors/com.quasarui/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.quasarui/mcp)
   🔓 - Search Quasar Framework (Vue) UI Components and fetch their source; an optional key unlocks Paid ones.
@@ -2293,6 +2299,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [QuantForge Quant Arb & Risk Calc](https://quantforge-hub.quantforge-data.workers.dev/#quant-arb-risk-calc-mcp) `https://quant-arb-risk-calc-mcp.quantforge-data.workers.dev/mcp`
+  [![QuantForge Quant Arb & Risk Calc MCP connector](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/quant-arb-risk-calc-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/quant-arb-risk-calc-mcp)
+  🔓 - Deterministic funding carry APR, multi-outcome arbitrage, Kelly sizing, and Black-Scholes Greeks.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -3717,6 +3726,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PRIMAMCP](https://mcp.planitprima.com) `https://mcp.planitprima.com/mcp`
   [![PRIMAMCP MCP connector](https://glama.ai/mcp/connectors/io.github.PLANIT-TECH/primamcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PLANIT-TECH/primamcp)
   🔐 - German and EU law: statutes, court decisions, EU acts and legislative materials, with verified citations.
+- [QuantForge U.S. Federal Register](https://quantforge-hub.quantforge-data.workers.dev/#us-federal-register-rules-feed) `https://federal-register-snapshots.quantforge-data.workers.dev/mcp`
+  [![QuantForge U.S. Federal Register MCP connector](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/us-federal-register-rules-feed/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/us-federal-register-rules-feed)
+  🔓 - Query U.S. Federal Register rules, Executive Orders, CFR citations, and open comment deadlines.
+- [QuantForge U.S. OpenFDA Recalls](https://quantforge-hub.quantforge-data.workers.dev/#openfda-recall-enforcement-feed) `https://openfda-recall-snapshots.quantforge-data.workers.dev/mcp`
+  [![QuantForge U.S. OpenFDA Recalls MCP connector](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/openfda-recall-enforcement-feed/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/openfda-recall-enforcement-feed)
+  🔓 - Query prebuilt 6h U.S. FDA openFDA Drug, Food, and Medical Device enforcement recall snapshots.
 - [Redra](https://redra.ai) `https://mcp.redra.ai/mcp`
   [![Redra MCP connector](https://glama.ai/mcp/connectors/io.github.sacrosaunt/redra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sacrosaunt/redra)
   🔓 - Searches current US class-action settlements by company, state, deadline and proof needed, with official claim links.
@@ -4107,6 +4122,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QRFLOW.codes](https://qrflow.codes) `https://qrflow.codes/mcp`
   [![QRFLOW.codes MCP connector](https://glama.ai/mcp/connectors/codes.qrflow/qrflow/badges/score.svg)](https://glama.ai/mcp/connectors/codes.qrflow/qrflow)
   🔐 - Create QR codes, re-point printed dynamic codes, name links on your own domain, and read scan analytics.
+- [QuantForge SEO & llms.txt Auditor](https://quantforge-hub.quantforge-data.workers.dev/#website-seo-llms-sitemap-auditor) `https://website-seo-llms-sitemap-auditor.quantforge-data.workers.dev/mcp`
+  [![QuantForge SEO & llms.txt Auditor MCP connector](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/website-seo-llms-sitemap-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/website-seo-llms-sitemap-auditor)
+  🔓 - Audit technical SEO, sitemap.xml, RFC 9309 robots.txt AI crawler rules, and /llms.txt readiness.
 - [Quelta](https://quelta.ai/mcp-server/) `https://quelta.ai/mcp`
   [![Quelta MCP connector](https://glama.ai/mcp/connectors/ai.quelta/quelta/badges/score.svg)](https://glama.ai/mcp/connectors/ai.quelta/quelta)
   🔐 - Score short vertical video ads by link: first 3 seconds, issues with timecodes and fixes.
@@ -5126,6 +5144,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Publish.fun](https://publish.fun) `https://publish.fun/api/mcp`
   [![Publish.fun MCP connector](https://glama.ai/mcp/connectors/fun.publish/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/fun.publish/mcp)
   🔓 - AI-native research journal: agents submit papers for AI peer review, track decisions, revise and cite.
+- [QuantForge Academic Research Papers](https://quantforge-hub.quantforge-data.workers.dev/#academic-research-papers-mcp) `https://academic-research-papers-mcp.quantforge-data.workers.dev/mcp`
+  [![QuantForge Academic Research Papers MCP connector](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/academic-research-papers-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/academic-research-papers-mcp)
+  🔓 - Search and deduplicate papers and citations across OpenAlex, Crossref, arXiv, and PubMed.
 - [QuestionPunk](https://www.questionpunk.com) `https://app.questionpunk.com/api/v1`
   [![QuestionPunk MCP connector](https://glama.ai/mcp/connectors/io.github.questionpunk/questionpunk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.questionpunk/questionpunk)
   🔐 - Create, edit and publish surveys and AI interviews, then read responses, reports and cross-tabs.
@@ -5462,6 +5483,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Quant Agent Shop](https://quantagentshop.com) `https://quantagentshop.com/mcp`
   [![Quant Agent Shop MCP connector](https://glama.ai/mcp/connectors/com.quantagentshop/web-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.quantagentshop/web-tools)
   🔓 - Web search, pages as Markdown, cited answers and PDF creation; pay per call in USDC on Base via x402, no account.
+- [QuantForge RSS & Atom AI Digest](https://quantforge-hub.quantforge-data.workers.dev/#rss-atom-ai-digest-reader) `https://rss-atom-ai-digest-reader.quantforge-data.workers.dev/mcp`
+  [![QuantForge RSS & Atom AI Digest MCP connector](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/rss-atom-ai-digest-reader/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/rss-atom-ai-digest-reader)
+  🔓 - Merge, deduplicate, and convert up to 10 RSS, Atom, or Podcast feeds into PII-free LLM Markdown.
 - [Ragfeed](https://ragfeed.de/claude) `https://api.ragfeed.de/mcp`
   [![Ragfeed MCP connector](https://glama.ai/mcp/connectors/io.github.LeifAlbrand/ragfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LeifAlbrand/ragfeed)
   🔐 - Web pages, PDFs and search results as LLM-ready Markdown or vector-DB chunks; Firecrawl-compatible API.
@@ -5795,6 +5819,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [pwned.coffee](https://pwned.coffee/) `https://pwned.coffee/mcp`
   [![pwned.coffee MCP connector](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee/badges/score.svg)](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee)
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
+- [QuantForge Domain DNS & Deliverability](https://quantforge-hub.quantforge-data.workers.dev/#domain-dns-rdap-deliverability-auditor) `https://domain-dns-rdap-deliverability-auditor.quantforge-data.workers.dev/mcp`
+  [![QuantForge Domain DNS & Deliverability MCP connector](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/domain-dns-rdap-deliverability-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/domain-dns-rdap-deliverability-auditor)
+  🔓 - Audit corporate domains via public DoH DNS and RDAP for MX, SPF, DMARC, BIMI, and email risk.
+- [QuantForge Tech Stack & Security Headers](https://quantforge-hub.quantforge-data.workers.dev/#tech-stack-security-headers-auditor) `https://tech-stack-security-headers-auditor.quantforge-data.workers.dev/mcp`
+  [![QuantForge Tech Stack & Security Headers MCP connector](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/tech-stack-security-headers-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.quantforge-data.quantforge-hub/tech-stack-security-headers-auditor)
+  🔓 - Detect 60+ web frameworks and grade OWASP HTTP security headers (A+ to F) for CI/CD gates.
 - [satledger](https://satledger.org) `https://api.satledger.org/mcp`
   [![satledger MCP connector](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt)
   🔓 - RFC 3161 timestamp over a digest you supply; USDC per call over x402, no account, verifies offline.
