@@ -1597,6 +1597,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RepoAlerts](https://repoalerts.com/mcp) `https://repoalerts.com/mcp`
   [![RepoAlerts MCP connector](https://glama.ai/mcp/connectors/com.repoalerts/repo-alerts/badges/score.svg)](https://glama.ai/mcp/connectors/com.repoalerts/repo-alerts)
   🔓 - Rising GitHub repos with fake stars filtered out: search, trending, repo pages and alternatives.
+- [RepoForAI](https://repoforai.com/developers) `https://repoforai.com/mcp`
+  [![RepoForAI MCP connector](https://glama.ai/mcp/connectors/com.repoforai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.repoforai/mcp)
+  🔓 - Live open-source AI GitHub trends, 0–100 health scores, SPDX license checks, repo comparisons, and .md briefings.
 - [Resume-effect reconciliation for checkpointed agent runs](https://textforagents.com/products/resume-effect-reconciliation/) `https://textforagents.com/products/resume-effect-reconciliation/mcp`
   [![Resume-effect reconciliation for checkpointed agent runs MCP connector](https://glama.ai/mcp/connectors/com.textforagents/resume-effect-reconciliation/badges/score.svg)](https://glama.ai/mcp/connectors/com.textforagents/resume-effect-reconciliation)
   🔑 - Signed resume verdicts that reconcile landed side effects before checkpointed agent runs resume.
