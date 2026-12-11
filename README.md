@@ -4401,6 +4401,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [3D2HOLO](https://www.3d2holo.com) `https://backend.3d2holo.com/mcp`
+  [![3D2HOLO MCP connector](https://glama.ai/mcp/connectors/com.3d2holo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.3d2holo/mcp)
+  🔓 - Generate AI-depth animated 3D hologram previews from photos, calculate lenticular print parameters & LPI pitch test charts, and get custom 3D photo print and poster quotes.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
