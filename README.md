@@ -5039,6 +5039,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [Two Bit](https://twobit.ai/mcp) `https://api.twobit.ai/mcp`
+  [![Two Bit MCP connector](https://glama.ai/mcp/connectors/ai.twobit/twobit/badges/score.svg)](https://glama.ai/mcp/connectors/ai.twobit/twobit)
+  🔑 - Search people and companies, get work emails and phone numbers, and fetch any profile live.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
