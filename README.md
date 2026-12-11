@@ -4744,6 +4744,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stripe](https://stripe.com) `https://mcp.stripe.com`
   [![Stripe MCP connector](https://glama.ai/mcp/connectors/com.stripe/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.stripe/mcp)
   🔐 - Manage Stripe customers, products, prices, invoices, and payments.
+- [Swipefast](https://swipefast.io/developers/mcp) `https://swipefast.io/api/mcp`
+  [![Swipefast MCP connector](https://glama.ai/mcp/connectors/io.github.mostmojo/swipefast/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mostmojo/swipefast)
+  🔐 - Build checkouts with order bumps and upsells as drafts and read sales; money changes wait for your approval.
 - [Teppi](https://teppi.xyz) `https://api.teppi.xyz/mcp`
   [![Teppi MCP connector](https://glama.ai/mcp/connectors/xyz.teppi/teppi/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.teppi/teppi)
   🔓 - Before paying an x402 endpoint or MCP server, read what paying it delivered: checked, signed, reproducible.
