@@ -4259,6 +4259,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Wall Marketing](https://www.wall.marketing/developers) `https://www.wall.marketing/mcp`
   [![Wall Marketing MCP connector](https://glama.ai/mcp/connectors/marketing.wall/platform/badges/score.svg)](https://glama.ai/mcp/connectors/marketing.wall/platform)
   🔐 - Book ad screens in bars, cafés and hostels with proof of display, or earn commission signing venues up as an ambassador.
+- [Watchfire by 1Alexander](https://1alexander.ai/watchfire) `https://1alexander.ai/watchfire/mcp`
+  [![Watchfire by 1Alexander MCP connector](https://glama.ai/mcp/connectors/ai.1alexander/ai-visibility-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/ai.1alexander/ai-visibility-tracker)
+  🔓 - Tracks whether ChatGPT, Gemini and Perplexity mention or cite your brand, with saved answers and cited URLs.
 - [WebAsk](https://webask.io/) `https://mcp.webask.io/mcp/v1`
   [![WebAsk MCP connector](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp)
   🔑 - Create surveys and quizzes, manage responses, and generate reports from AI assistants.
