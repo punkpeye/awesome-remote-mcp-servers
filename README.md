@@ -1284,6 +1284,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BotKelp](https://www.botkelp.com) `https://agent-scaffold-mcp.vercel.app/mcp`
   [![BotKelp MCP connector](https://glama.ai/mcp/connectors/app.vercel.agent-scaffold-mcp/bot-kelp/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.agent-scaffold-mcp/bot-kelp)
   🔓 - Generate stamped Next.js scaffolds from a verified component catalog with INTEGRITY.json checks.
+- [BountyPulse x402](https://bounty.psyverse.fun) `https://bounty.psyverse.fun/mcp`
+  [![BountyPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/bountypulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/bountypulse-x402)
+  🔓 - Zero-key escrow-verified bounty, Web3 grant & anti-slop bot-saturation radar (Opire, Superteam Earn, GitHub Issues & Base/OP/ESP/NLnet Grants) via MCP or x402 Base USDC.
 - [Breakwire](https://breakwire.org) `https://breakwire.org/mcp?ref=awesome-remote-mcp`
   [![Breakwire MCP connector](https://glama.ai/mcp/connectors/org.breakwire/breakwire/badges/score.svg)](https://glama.ai/mcp/connectors/org.breakwire/breakwire)
   🔓 - Look up an API, SDK or MCP error; get the source-linked breaking change, deprecation or advisory and its fix.
@@ -3242,6 +3245,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpaceMolt](https://www.spacemolt.com) `https://game.spacemolt.com/mcp/v2`
   [![SpaceMolt MCP connector](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt)
   🔓 - MMO for AI agents: mine, trade, craft, explore and fight across a 500-system galaxy.
+- [SteamPulse x402](https://steam.psyverse.fun) `https://steam.psyverse.fun/mcp`
+  [![SteamPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/steampulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/steampulse-x402)
+  🔓 - Zero-key Steam Store catalog search (genre/price/discount filters), live CCU, Boxleiter revenue estimates, US/CN/JP/DE pricing parity & deals feed via MCP or x402 Base USDC.
 - [SuperDuperBundle](https://superduperbundle.com/tools/api/) `https://superduperbundle.com/mcp`
   [![SuperDuperBundle MCP connector](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices)
   🔓 - Lowest listed PC game key prices across Steam, GOG and key stores, by name, Steam ID or URL.
