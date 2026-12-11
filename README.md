@@ -1956,6 +1956,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shortlist Price Index](https://shortlist-mcp.vercel.app) `https://shortlist-mcp.vercel.app/mcp`
   [![Shortlist Price Index MCP connector](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index)
   🔓 - Software entry prices and true 3-year cost for web hosting, SEO tools, cloud backup, antivirus and more.
+- [SI5 Global](https://global.si5.com.br/conectores) `https://global.si5.com.br/api/mcp`
+  [![SI5 Global MCP connector](https://glama.ai/mcp/connectors/io.github.dhoneshost/si5-global/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dhoneshost/si5-global)
+  🔑 - Look up products by GS1 barcode (GTIN/EAN) or name: brand, photo, category and Brazilian NCM/CEST tax codes.
 - [Sofala](https://sofala.market) `https://sofala.market/mcp`
   [![Sofala MCP connector](https://glama.ai/mcp/connectors/market.sofala/sofala/badges/score.svg)](https://glama.ai/mcp/connectors/market.sofala/sofala)
   🔐 - Marketplace for goods, collectibles, real estate and services: list from a photo, search, message, offer, close deals.
