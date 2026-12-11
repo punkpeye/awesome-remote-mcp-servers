@@ -4628,6 +4628,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [txtreel](https://txtreel.com) `https://txtreel.com/mcp`
   [![txtreel MCP connector](https://glama.ai/mcp/connectors/com.txtreel/txtreel/badges/score.svg)](https://glama.ai/mcp/connectors/com.txtreel/txtreel)
   🔓 - Render iMessage, WhatsApp, Instagram DM and Reddit thread videos (1080x1920 MP4) or screenshots from a script.
+- [Typeshoot](https://typeshoot.com) `https://typeshoot.com/mcp`
+  [![Typeshoot MCP connector](https://glama.ai/mcp/connectors/com.typeshoot/typeshoot/badges/score.svg)](https://glama.ai/mcp/connectors/com.typeshoot/typeshoot)
+  🔐 - Generate and edit images, video, voiceovers and music; captions, background removal and brand kits, paid in credits.
 - [uListen](https://ulisten.ai/connectors) `https://mcp.ulisten.ai/`
   [![uListen MCP connector](https://glama.ai/mcp/connectors/ai.ulisten/podcast-search/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ulisten/podcast-search)
   🔓 - Search podcast transcripts and summaries. Get the quote, who said it, and the minute.
