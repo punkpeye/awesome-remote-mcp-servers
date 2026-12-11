@@ -1912,6 +1912,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OpenShopGraph](https://openshopgraph.com) `https://api.openshopgraph.com/mcp`
   [![OpenShopGraph MCP connector](https://glama.ai/mcp/connectors/com.openshopgraph/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.openshopgraph/mcp)
   🔓 - Source-dated return, shipping and payment facts, trust signals and coupons for about 1,500 online shops.
+- [OptimalCentral](https://www.optimalcentral.com/help/mcp) `https://www.optimalcentral.com/mcp`
+  [![OptimalCentral MCP connector](https://glama.ai/mcp/connectors/io.github.Optimal2026/optimalcentral/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Optimal2026/optimalcentral)
+  🔐 - Read your own OptimalCentral Amazon listing audits, keyword rank history and search visibility scans; read-only.
 - [Origine Paris](https://origineparis.com) `https://mcp.origineparis.com/mcp`
   [![Origine Paris MCP connector](https://glama.ai/mcp/connectors/com.origineparis/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.origineparis/mcp)
   🔓 - Paris jewellery house catalogue: recycled 18k gold, lab-grown diamonds, collections and bespoke.
