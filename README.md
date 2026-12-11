@@ -4026,6 +4026,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Loomaly](https://loomaly.com) `https://loomaly.com/mcp`
   [![Loomaly MCP connector](https://glama.ai/mcp/connectors/com.loomaly/loomaly/badges/score.svg)](https://glama.ai/mcp/connectors/com.loomaly/loomaly)
   🔐 - SEO audit of every page: a ranked fix list, a fix prompt for your framework, and a re-check once the fix is live.
+- [LucideSEO](https://lucideseo.com) `https://mcp.lucideseo.com`
+  [![LucideSEO MCP connector](https://glama.ai/mcp/connectors/com.lucideseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lucideseo/mcp)
+  🔐 - AI SEO and visibility platform that writes on-brand pages, drives signups from search and AI assistants, and finds SEO and AEO issues you can fix.
 - [Mador](https://mador.ai) `https://mador.ai/api/mcp`
   [![Mador MCP connector](https://glama.ai/mcp/connectors/ai.mador/mador/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mador/mador)
   🔐 - Read-only access to a Mador account: how often AI assistants name a business, and who else they name.
@@ -4272,9 +4275,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zebu Data - Customer Reviews](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/google-maps-store-review-scraper,delicious_zebu/yelp-reviews-scraper,delicious_zebu/tripadvisor-review-collector,delicious_zebu/ebay-product-reviews-scraper-with-advanced-filters,delicious_zebu/naver-shopping-reviews-scraper,delicious_zebu/coupang-reviews-scraper`
   [![Zebu Data - Customer Reviews MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews)
   🔐 - Reviews from Google Maps, Yelp, TripAdvisor, eBay, Naver and Coupang, with ratings and dates.
-- [LucideSEO](https://lucideseo.com) `https://mcp.lucideseo.com`
-  [![LucideSEO MCP connector](https://glama.ai/mcp/connectors/com.lucideseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lucideseo/mcp)
-  🔐 - AI SEO and visibility platform that writes on-brand pages, drives signups from search and AI assistants, and finds SEO and AEO issues you can fix.
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
