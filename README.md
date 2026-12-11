@@ -4685,6 +4685,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AssetFare](https://assetfare.dev) `https://api.assetfare.dev/mcp`
   [![AssetFare MCP connector](https://glama.ai/mcp/connectors/io.github.odaiin/assetfare/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.odaiin/assetfare)
   🔓 - Compare and prepare non-custodial SOL to Base or Arbitrum ETH routes for you to sign.
+- [Axiv Pay](https://pay.axiv.cc) `https://pay.axiv.cc/public/mcp`
+  [![Axiv Pay MCP connector](https://glama.ai/mcp/connectors/cc.axiv/pay/badges/score.svg)](https://glama.ai/mcp/connectors/cc.axiv/pay)
+  🔓 - Post-quantum payment infrastructure: non-custodial stablecoin links and status; payment tools need a key.
 - [BotsRated](https://botsrated.com) `https://botsrated.com/mcp`
   [![BotsRated MCP connector](https://glama.ai/mcp/connectors/com.botsrated/botsrated/badges/score.svg)](https://glama.ai/mcp/connectors/com.botsrated/botsrated)
   🔓 - Look up measured status, 402 validity, latency, price and payTo of paid x402 APIs on Base before paying.
