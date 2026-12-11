@@ -1272,6 +1272,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ausca](https://ausca.com) `https://ausca.com/mcp`
   [![Ausca MCP connector](https://glama.ai/mcp/connectors/com.ausca/agent-services/badges/score.svg)](https://glama.ai/mcp/connectors/com.ausca/agent-services)
   🔓 - Pay per call for remote browsers, receive-only inboxes, OCR, document analysis, and media transcription.
+- [Awesome AECO](https://awesome-aeco.org/ai/) `https://mcp.awesome-aeco.org/mcp`
+  [![Awesome AECO MCP connector](https://glama.ai/mcp/connectors/io.github.awesome-aeco/awesome-aeco-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.awesome-aeco/awesome-aeco-mcp)
+  🔓 - Search a curated catalog of open-source BIM, IFC, CAD and construction tools before building new ones.
 - [Benchline](https://tools.fabwaseem.com/mcp/guide) `https://tools.fabwaseem.com/mcp`
   [![Benchline MCP connector](https://glama.ai/mcp/connectors/com.fabwaseem.tools/benchline/badges/score.svg)](https://glama.ai/mcp/connectors/com.fabwaseem.tools/benchline)
   🔓 - 72 dev tools: JSON, PDF, images, OCR, JWT, hashes, DNS, TLS, headers, llms.txt and OG images.
