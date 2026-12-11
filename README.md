@@ -2873,8 +2873,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Skavio USDC Payment Verification & Proof MCP](https://www.skavio.eu/x402/) `https://www.skavio.eu/mcp`
   [![Skavio MCP connector](https://glama.ai/mcp/connectors/eu.skavio/paid-micro-apis/badges/score.svg)](https://glama.ai/mcp/connectors/eu.skavio/paid-micro-apis)
   🔓 - Native USDC verification, exact payment matching and evidence PDFs; paid calls use Base USDC via x402.
-- [Slay Predict](https://www.slay.money/ai/polymarket-mcp) `https://www.slay.money/api/mcp`
-  [![Slay Predict MCP connector](https://glama.ai/mcp/connectors/money.slay/slay/badges/score.svg)](https://glama.ai/mcp/connectors/money.slay/slay)
+- [Slay Money](https://www.slay.money/ai/polymarket-mcp) `https://www.slay.money/api/mcp`
+  [![Slay Money MCP connector](https://glama.ai/mcp/connectors/money.slay/slay/badges/score.svg)](https://glama.ai/mcp/connectors/money.slay/slay)
   🔓 - Search, quote and trade Polymarket and Hyperliquid HIP-4 markets; $1,000 practice money.
 - [SmarterDividends](https://smarterdividends.com/dividend-mcp-server) `https://smarterdividends.com/mcp`
   [![SmarterDividends MCP connector](https://glama.ai/mcp/connectors/com.smarterdividends/dividends/badges/score.svg)](https://glama.ai/mcp/connectors/com.smarterdividends/dividends)
