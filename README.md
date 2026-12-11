@@ -5991,6 +5991,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Schedchie](https://www.schedchie.com/ai) `https://mcp.schedchie.com/mcp`
   [![Schedchie MCP connector](https://glama.ai/mcp/connectors/com.schedchie.www/schedchie/badges/score.svg)](https://glama.ai/mcp/connectors/com.schedchie.www/schedchie)
   🔐 - Schedule, edit and retry posts on Instagram, TikTok and more, upload media and read analytics; posting to X is extra.
+- [Scrollhound](https://scrollhound.com/?utm_source=awesome-remote-mcp&utm_medium=directory&utm_campaign=directory-awesome-remote-mcp) `https://api.scrollhound.com/mcp`
+  [![Scrollhound MCP connector](https://glama.ai/mcp/connectors/com.scrollhound/scrollhound/badges/score.svg)](https://glama.ai/mcp/connectors/com.scrollhound/scrollhound)
+  🔐 - Read-only social listening: Reddit threads, X posts, YouTube and TikTok transcripts and comments, each quote linked.
 - [Slop](https://useslop.com/mcp) `https://useslop.com/api/mcp`
   [![Slop MCP connector](https://glama.ai/mcp/connectors/com.useslop/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.useslop/mcp)
   🔓 - Read and search a feed of what people built with AI, and post it with a Build Receipt; replies and remixes need a key.
