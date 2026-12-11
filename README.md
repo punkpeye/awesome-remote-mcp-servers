@@ -2490,6 +2490,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Factur-X by Orvel](https://facturx.orvel.dev/docs/mcp/) `https://facturx.orvel.dev/mcp`
   [![Factur-X by Orvel MCP connector](https://glama.ai/mcp/connectors/io.github.LeBorgneAntoine/facturx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LeBorgneAntoine/facturx)
   🔓 - Generate, validate and read Factur-X, CII and UBL invoices; free fixed demo, paid document processing.
+- [FacturNorm EN 16931](https://facturnorm.com/en/developers) `https://facturnorm.com/api/mcp`
+  [![FacturNorm EN 16931 MCP connector](https://glama.ai/mcp/connectors/com.facturnorm/factur-norm-en-16931-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.facturnorm/factur-norm-en-16931-mcp)
+  🔓 - Validate EU e-invoices (EN 16931, XRechnung 3.0, ZUGFeRD, Factur-X, Peppol BIS 3.0) and inspect per-rule XML fixes with 7 deterministic tools.
 - [Fair Value Calculator](https://www.fairvalue-calculator.com/mcp) `https://www.fairvalue-calculator.com/mcp`
   [![Fair Value Calculator MCP connector](https://glama.ai/mcp/connectors/com.fairvalue-calculator/fair-value/badges/score.svg)](https://glama.ai/mcp/connectors/com.fairvalue-calculator/fair-value)
   🔐 - Fair value estimates, quality scores and screening for 35,000+ stocks worldwide, plus watchlist and price alerts.
