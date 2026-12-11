@@ -3813,6 +3813,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AppTrack Ninja MCP connector](https://glama.ai/mcp/connectors/ninja.apptrack.api/app-track-ninja/badges/score.svg)](https://glama.ai/mcp/connectors/ninja.apptrack.api/app-track-ninja)
   🔐 - App Store and Google Play data: apps, charts, keyword ranks, version history, ads and icon redesign effects.
 
+- [Asdivigitals Free SEO & AI Search Tools](https://www.asdivigitals.com/tools/how-our-tools-work#mcp) `https://www.asdivigitals.com/api/mcp`
+  [![Asdivigitals Free SEO & AI Search Tools MCP connector](https://glama.ai/mcp/connectors/com.asdivigitals/asdivigitals-free-seo-and-ai-search-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.asdivigitals/asdivigitals-free-seo-and-ai-search-tools)
+  🔓 - Free SEO and AI search checks: site readiness audit, AI visibility and citation checks, robots.txt AI crawler access, Google Business Profile audit and SEO ROI calculators.
+
 - [ask10ais](https://ask10ais.com) `https://ask10ais.com/api/mcp`
   [![ask10ais MCP connector](https://glama.ai/mcp/connectors/com.ask10ais/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.ask10ais/mcp)
   🔓 - Read-only rankings and mention rates showing how 12 AI models answer brand questions in Chinese and English.
