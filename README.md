@@ -5543,6 +5543,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [tgden](https://tgden.com) `https://tgden.com/api/mcp`
   [![tgden MCP connector](https://glama.ai/mcp/connectors/io.github.JustJuice55/telegram-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.JustJuice55/telegram-catalog)
   🔓 - Search Telegram's public catalog of channels, group chats and bots with live stats, categories and recent posts.
+- [The Future Studio Public MCP Server](https://thefuturestudio.online/developers/) `https://thefuturestudio.online/mcp`
+  [![The Future Studio MCP connector](https://glama.ai/mcp/connectors/online.thefuturestudio/public-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/online.thefuturestudio/public-mcp)
+  🔓 - Search The Future Studio's English and Spanish public pages and retrieve company facts.
 - [Tollkit](https://tollkit.dev) `https://api.tollkit.dev/mcp`
   [![Tollkit MCP connector](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract)
   🔓 - Web pages and PDFs read in a real browser, token checks, SEC and US data; x402 pay-per-call, 3 free calls a day.
