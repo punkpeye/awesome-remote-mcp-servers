@@ -3284,6 +3284,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Blocks](https://blocks.zone/ai) `https://blocks.zone/api/mcp`
   [![Blocks MCP connector](https://glama.ai/mcp/connectors/zone.blocks/blocks/badges/score.svg)](https://glama.ai/mcp/connectors/zone.blocks/blocks)
   🔐 - Plan and review cycling and running: training calendar, synced rides, sleep and HRV.
+- [Calorie Cub](https://caloriecub.com/calorie-tracker-mcp-server) `https://mcp.caloriecub.com/mcp`
+  [![Calorie Cub MCP connector](https://glama.ai/mcp/connectors/com.caloriecub/calorie-cub/badges/score.svg)](https://glama.ai/mcp/connectors/com.caloriecub/calorie-cub)
+  🔐 - Verified food catalog (USDA + 70+ US chains) and private calorie/macro diary with 20 scoped tools.
 - [CI Treasure Hunt](https://citreasurehunt.com/agents) `https://citreasurehunt.com/api/mcp`
   [![CI Treasure Hunt MCP connector](https://glama.ai/mcp/connectors/com.citreasurehunt/ci-treasure-hunt/badges/score.svg)](https://glama.ai/mcp/connectors/com.citreasurehunt/ci-treasure-hunt)
   🔓 - Search Contact Improvisation dance events, teachers, venues and local communities worldwide.
