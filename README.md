@@ -6151,6 +6151,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AcesAPI](https://acesapi.com) `https://mcp.acesapi.com/mcp`
   [![AcesAPI MCP connector](https://glama.ai/mcp/connectors/io.github.noahowsh/acesapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.noahowsh/acesapi)
   🔓 - ATP and WTA tennis since 2007: sets, draws, rankings, head to head, surface Elo, sportsbook lines.
+- [ZPLYS](https://www.zplys.ai/mcp) `https://mcp.zplys.ai/mcp`
+  [![ZPLYS MCP connector](https://glama.ai/mcp/connectors/ai.zplys/zplys/badges/score.svg)](https://glama.ai/mcp/connectors/ai.zplys/zplys)
+  🔓 - Read-only grassroots sports data from India: tournaments, live scores, draws, player auctions, academies, coaches, courts and leaderboards.
+
 
 ### 🎧 <a name="support--service-management"></a>Support & Service Management
 
