@@ -2401,6 +2401,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Company Check](https://api.foretak.dev) `https://api.foretak.dev/mcp`
   [![Company Check MCP connector](https://glama.ai/mcp/connectors/io.github.foretak/registry-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.foretak/registry-mcp)
   🔓 - Look up companies and filings in the UK, Norwegian and Swedish registers, plus UK charges and insolvencies.
+- [CompBond](https://compbond.com/open-data) `https://compbond.com/api/mcp`
+  [![CompBond MCP connector](https://glama.ai/mcp/connectors/com.compbond/us-wc-surety/badges/score.svg)](https://glama.ai/mcp/connectors/com.compbond/us-wc-surety)
+  🔓 - Read-only 50-state US workers' comp rates, surety bond limits, BLS wage/injury and statutory settlement caps.
 - [CompliAPI](https://compliapi.com) `https://api.compliapi.com/mcp`
   [![CompliAPI MCP connector](https://glama.ai/mcp/connectors/com.compliapi/screening/badges/score.svg)](https://glama.ai/mcp/connectors/com.compliapi/screening)
   🔓 - Screen crypto addresses, emails, websites, IDs and countries against OFAC, EU, UK and other sanctions lists.
