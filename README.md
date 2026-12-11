@@ -6554,6 +6554,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [formset](https://www.getformset.com) `https://mcp.getformset.com/mcp`
   [![formset MCP connector](https://glama.ai/mcp/connectors/com.getformset/formset/badges/score.svg)](https://glama.ai/mcp/connectors/com.getformset/formset)
   🔐 - Describe a form in chat and get a hosted, shareable form back; ask about the answers in the same conversation.
+- [Foundable](https://foundable.com) `https://mcp.foundable.com/api/mcp`
+  [![Foundable MCP connector](https://glama.ai/mcp/connectors/io.github.Autono-Labs/foundable/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Autono-Labs/foundable)
+  🔐 - Connect to Ted, your AI employee on Foundable, to run business tasks, view numbers, and review approvals.
 - [FoundRole](https://www.foundrole.com/ai-search-mcp) `https://www.foundrole.com/mcp`
   [![FoundRole MCP connector](https://glama.ai/mcp/connectors/io.github.foundrole/jobs-mcp-proxy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.foundrole/jobs-mcp-proxy)
   🔐 - Search jobs from company career pages, checked for ghost risk, pay vs market and visa sponsorship; track applications.
