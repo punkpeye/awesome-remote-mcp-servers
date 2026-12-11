@@ -6285,6 +6285,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Doorfarer](https://doorfarer.com) `https://doorfarer.com/mcp`
   [![Doorfarer MCP connector](https://glama.ai/mcp/connectors/com.doorfarer/doorfarer/badges/score.svg)](https://glama.ai/mcp/connectors/com.doorfarer/doorfarer)
   🔓 - Door-to-door trip search: compares every reachable airport including the ground leg, with price calendars.
+- [Driverless Record](https://driverlessrecord.com) `https://driverlessrecord.com/mcp`
+  [![Driverless Record MCP connector](https://glama.ai/mcp/connectors/com.driverlessrecord/record/badges/score.svg)](https://glama.ai/mcp/connectors/com.driverlessrecord/record)
+  🔓 - Dated record of self-driving services: who runs each, the technology, who rides, and launch promises kept or not.
 - [EasyGroupFlights](https://easygroupflights.com/group-flights-mcp/) `https://mcp.easygroupflights.com/mcp`
   [![EasyGroupFlights MCP connector](https://glama.ai/mcp/connectors/com.easygroupflights/easygroupflights/badges/score.svg)](https://glama.ai/mcp/connectors/com.easygroupflights/easygroupflights)
   🔓 - Request group flight quotes for 10+ travellers from a human specialist desk; live fares for smaller parties.
