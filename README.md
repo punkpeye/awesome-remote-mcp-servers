@@ -1745,6 +1745,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
   🔓 - Verifiable work layer for AI: 153 tools, cross-AI handover, and an AER-1 receipt for every job.
+- [ZeusAI Unicorn](https://zeusai.pro/install/mcp) `https://zeusai.pro/api/mcp`
+  [![ZeusAI Unicorn MCP connector](https://glama.ai/mcp/connectors/io.github.ruffy80/zeusai-unicorn-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ruffy80/zeusai-unicorn-mcp)
+  🔓 - Free 12-point website AI-readiness audit (/llms.txt, robots.txt, Schema, HSTS), World AI Index, and 27 live tools.
 
 ### 🛒 <a name="e-commerce"></a>E-Commerce
 
