@@ -5146,6 +5146,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Web Search API Eval](https://psinglap.github.io/websearch-api-eval/) `https://websearch-api-eval.psberkeleymba.workers.dev/mcp`
   [![Web Search API Eval MCP connector](https://glama.ai/mcp/connectors/io.github.psinglap/websearch-api-eval/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.psinglap/websearch-api-eval)
   🔓 - Benchmark results for web search APIs used by AI agents: You.com, Tavily, Exa and Parallel compared on 30 queries.
+- [YinJian](https://www.yinjiansci.com/about/) `https://www.yinjiansci.com/api/mcp`
+  [![YinJian Scholarly MCP connector](https://glama.ai/mcp/connectors/io.github.youngbin1983/yinjian-scholarly-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.youngbin1983/yinjian-scholarly-mcp)
+  🔓 - Verify scholarly references against CrossRef, OpenAlex, PubMed, and arXiv, check retractions, and query citations.
 - [Zero-Trust Physics](https://zerotrustphysics.com) `https://mcp.zerotrustphysics.com/mcp`
   [![Zero-Trust Physics MCP connector](https://glama.ai/mcp/connectors/com.zerotrustphysics/verifier/badges/score.svg)](https://glama.ai/mcp/connectors/com.zerotrustphysics/verifier)
   🔓 - Physics verifier for AI agents: models of real hardware, every answer with a cryptographic proof anyone can recompute.
