@@ -6057,6 +6057,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ViralDecoder](https://viraldecoder.online/claude) `https://viraldecoder.online/mcp`
   [![ViralDecoder MCP connector](https://glama.ai/mcp/connectors/online.viraldecoder/viraldecoder/badges/score.svg)](https://glama.ai/mcp/connectors/online.viraldecoder/viraldecoder)
   🔐 - Breaks down Instagram Reels, Shorts and TikToks: hook score, why it went viral, a script for yours.
+- [Viral Foundry](https://viralfoundry.ai/assistants/) `https://viralfoundry.ai/api/mcp`
+  [![Viral Foundry MCP connector](https://glama.ai/mcp/connectors/ai.viralfoundry/viral-foundry/badges/score.svg)](https://glama.ai/mcp/connectors/ai.viralfoundry/viral-foundry)
+  🔐 - Make, review, schedule and post videos, carousels and images to 11 networks, with analytics and comments.
 - [ViralRecast](https://viralrecast.com) `https://viralrecast.com/mcp`
   [![ViralRecast MCP connector](https://glama.ai/mcp/connectors/com.viralrecast/viralrecast/badges/score.svg)](https://glama.ai/mcp/connectors/com.viralrecast/viralrecast)
   🔐 - Read any social post by link with transcript, find what is trending in a niche and see competitors' ads.
