@@ -5042,9 +5042,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![ByteTrail MCP connector](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail/badges/score.svg)](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail)
   🔓 - New AI research papers, developer tool trends, AI news and startup funding rounds, each with filters.
 - [CC INDEX](https://chemicalcentury.com/ai/) `https://chemicalcentury.com/mcp`
--   [![CC INDEX MCP connector](https://glama.ai/mcp/connectors/com.chemicalcentury/cc-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.chemicalcentury/cc-index)
--     🔓 - Free 1–100 hazard scores for 660 chemicals with evidence sources, via API and MCP.
-- - [CiteMe](https://citeme.app/mcp) `https://citeme.app/api/mcp`
+  [![CC INDEX MCP connector](https://glama.ai/mcp/connectors/com.chemicalcentury/cc-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.chemicalcentury/cc-index)
+🔓 - Free 1–100 hazard scores for 660 chemicals with evidence sources, via API and MCP.
+- [CiteMe](https://citeme.app/mcp) `https://citeme.app/api/mcp`
   [![CiteMe MCP connector](https://glama.ai/mcp/connectors/app.citeme/citeme/badges/score.svg)](https://glama.ai/mcp/connectors/app.citeme/citeme)
   🔓 - Find scholarly sources, format citations in 60+ styles, and check a bibliography against real records.
 - [ComputeFinder](https://computefinder.net/) `https://computefinder.net/mcp`
