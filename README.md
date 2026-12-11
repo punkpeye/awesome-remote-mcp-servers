@@ -3254,6 +3254,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpaceMolt](https://www.spacemolt.com) `https://game.spacemolt.com/mcp/v2`
   [![SpaceMolt MCP connector](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt)
   🔓 - MMO for AI agents: mine, trade, craft, explore and fight across a 500-system galaxy.
+- [Star Atlas ecosystem node](https://sa-ecosystem-node-dashboard.vercel.app) `https://sa-ecosystem-node-dashboard.vercel.app/api/mcp`
+  [![Star Atlas ecosystem node MCP connector](https://glama.ai/mcp/connectors/io.github.PhoenixClaw01/sa-ecosystem-node/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PhoenixClaw01/sa-ecosystem-node)
+  🔓 - Read-only MCP for public Star Atlas game, DAO, and signed community data, with no sign-in or API key.
 - [SuperDuperBundle](https://superduperbundle.com/tools/api/) `https://superduperbundle.com/mcp`
   [![SuperDuperBundle MCP connector](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices)
   🔓 - Lowest listed PC game key prices across Steam, GOG and key stores, by name, Steam ID or URL.
