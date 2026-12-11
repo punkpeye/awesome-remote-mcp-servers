@@ -6633,6 +6633,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Poly-Glot AI Workspace](https://hmoses.github.io/dev-guide.html) `https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp`
   [![Poly-Glot AI Workspace MCP connector](https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace)
   🔓 - Multilingual prompt workspace with 1,000+ templates in 35 languages, Compare Mode, and BYOM.
+- [PULSE by DataDyne MCP](https://www.datadyne.dev/mcp/) `https://mcp.datadyne.dev/mcp`
+  [![PULSE by DataDyne MCP connector](https://glama.ai/mcp/connectors/io.github.datadynedev/pulse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.datadynedev/pulse-mcp)
+  🔐 - Auto repair shop KPIs, repair orders, customers and appointments from Tekmetric and Shop-Ware; read-only.
 - [QuillHub](https://quillhub.ai/en/help/mcp-claude-cursor) `https://mcp.quillhub.ai/mcp`
   [![QuillHub MCP connector](https://glama.ai/mcp/connectors/ai.quillhub/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.quillhub/mcp)
   🔐 - Search meeting transcripts, pull decisions and action items, and transcribe files and links.
