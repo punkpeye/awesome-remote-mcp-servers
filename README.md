@@ -4203,6 +4203,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Signal by StackEnhance](https://stackenhance.com/signal) `https://mcp.stackenhance.com/mcp`
   [![Signal by StackEnhance MCP connector](https://glama.ai/mcp/connectors/com.stackenhance/signal/badges/score.svg)](https://glama.ai/mcp/connectors/com.stackenhance/signal)
   🔓 - How often Nordic and German e-commerce brands send marketing email: send counts, dates and the most active senders.
+- [Skaler](https://skaler.app/mcp) `https://skaler.app/api/mcp`
+  [![Skaler MCP connector](https://glama.ai/mcp/connectors/app.skaler/skaler/badges/score.svg)](https://glama.ai/mcp/connectors/app.skaler/skaler)
+  🔐 - Meta ads creative analytics, competitor ad research and ad launching for Claude, ChatGPT and other MCP clients.
 - [Soundlink](https://www.getsoundlink.com/docs/mcp-server) `https://api.getsoundlink.com/mcp`
   [![Soundlink MCP connector](https://glama.ai/mcp/connectors/com.getsoundlink.api/soundlink-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.getsoundlink.api/soundlink-mcp-server)
   🔐 - Read-only Meta-to-Spotify attribution, cost per listener, campaign comparisons, and returning-listener analytics.
