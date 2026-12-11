@@ -5588,6 +5588,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WebRead](https://api.youraitools.co/webread/) `https://api.youraitools.co/webread/mcp`
   [![WebRead MCP connector](https://glama.ai/mcp/connectors/co.youraitools/webread/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/webread)
   🔓 - Turns a public web page into clean Markdown, respecting robots.txt; 30 free calls/day, then x402 USDC.
+- [WebRead (BAESY2)](https://webread.sbae36175.workers.dev/) `https://webread.sbae36175.workers.dev/mcp`
+  [![WebRead (BAESY2) MCP connector](https://glama.ai/mcp/connectors/io.github.BAESY2/webread/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.BAESY2/webread)
+  🔓 - Read any URL as clean Markdown, plus metadata, link extraction and SEO inspection; 50 free calls/day, no key.
 - [Xiaozhaobao](https://xiaozhaobao.com.cn) `https://xiaozhaobao.com.cn/mcp`
   [![Xiaozhaobao MCP connector](https://glama.ai/mcp/connectors/cn.com.xiaozhaobao/xiaozhaobao/badges/score.svg)](https://glama.ai/mcp/connectors/cn.com.xiaozhaobao/xiaozhaobao)
   🔓 - Search China campus-recruitment postings by city, batch, degree, industry and company, plus employer profiles.
