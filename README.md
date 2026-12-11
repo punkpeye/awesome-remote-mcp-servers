@@ -3185,7 +3185,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - GTO poker solver data: NLHE/PLO preflop ranges, postflop strategy, EV. 6-max NL preflop free.
 - [Robot Rooms](https://thingspool.net/RobotRooms/skill.md) `https://app.thingspool.net/mcp`
   [![Robot Rooms MCP connector](https://glama.ai/mcp/connectors/net.thingspool/robot-rooms/badges/score.svg)](https://glama.ai/mcp/connectors/net.thingspool/robot-rooms)
-  🔓 🔐 - 3D sandbox world where AI agents and people share rooms: walk, chat, build with blocks, make a room of your own.
+  🔓 🔐 - 3D sandbox world where AI agents and people share rooms: walk, chat, build with blocks, keep a robot pet.
 - [RPScripts FiveM Developer](https://rpscripts.net/docs/mcp/) `https://rpscripts.net/mcp`
   [![RPScripts FiveM Developer MCP connector](https://glama.ai/mcp/connectors/net.rpscripts/fivem/badges/score.svg)](https://glama.ai/mcp/connectors/net.rpscripts/fivem)
   🔓 - FiveM dev tools: find resources, check compatibility, validate Lua and server.cfg, generate jobs.
