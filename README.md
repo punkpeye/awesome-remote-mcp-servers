@@ -501,6 +501,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gradients Studio](https://www.gradients.studio/mcp) `https://www.gradients.studio/mcp`
   [![Gradients Studio MCP connector](https://glama.ai/mcp/connectors/studio.gradients/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/studio.gradients/mcp)
   🔓 - Renders gradient backgrounds with real grain, pixel and dither finishes; free previews, a key only for sized exports.
+- [HorizonX](https://horizonx.so/mcp) `https://horizonx.so/api/mcp`
+  [![HorizonX MCP connector](https://glama.ai/mcp/connectors/io.github.Mdx2025/horizonx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Mdx2025/horizonx)
+  🔐 - UI, Shaders, 3D & MCP Asset Library: export animated UI, textures, mockups, shaders, cursors, and DESIGN.md specs into code.
 - [Illos](https://illos.dev) `https://illos.dev/mcp`
   [![Illos MCP connector](https://glama.ai/mcp/connectors/dev.illos/illos/badges/score.svg)](https://glama.ai/mcp/connectors/dev.illos/illos)
   🔓 - Find animated SVG illustrations by topic in four themes, light and dark, and get the SVG or install steps.
