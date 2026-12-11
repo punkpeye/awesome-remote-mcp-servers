@@ -6751,7 +6751,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 🔑 - Countries, admin units, boundaries, timezones, postal codes and phones; Türkiye's official mahalle list.
 - [GalleryQR](https://galleryqr.com) `https://galleryqr.com/mcp`
   [![GalleryQR MCP connector](https://glama.ai/mcp/connectors/com.galleryqr/galleryqr/badges/score.svg)](https://glama.ai/mcp/connectors/com.galleryqr/galleryqr)
-  🔐 - Create event QR galleries, design cards, run photo walls, and search guest photos.
+  🔓 🔐 - Create event QR galleries, design cards, run photo walls, and search guest photos (public info + OAuth).
 - [GEOMETRY](https://geometry.app) `https://mcp.geometry.app/mcp`
   [![GEOMETRY MCP connector](https://glama.ai/mcp/connectors/app.geometry.mcp/geometry/badges/score.svg)](https://glama.ai/mcp/connectors/app.geometry.mcp/geometry)
   🔓 - Deterministic date/calendar JSON for AI agents (Gregorian 1900-2100).
@@ -6831,7 +6831,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Describe a hardware product, get a sourcing plan per part, matched manufacturers and quote requests.
 - [WeddingQR](https://weddingqr.app) `https://weddingqr.app/mcp`
   [![WeddingQR MCP connector](https://glama.ai/mcp/connectors/app.weddingqr/weddingqr/badges/score.svg)](https://glama.ai/mcp/connectors/app.weddingqr/weddingqr)
-  🔐 - Create wedding QR galleries, design cards, run photo walls, and search guest photos.
+  🔓 🔐 - Create wedding QR galleries, design cards, run photo walls, and search guest photos (public info + OAuth).
 - [Zip1](https://zip1.io) `https://zip1.io/mcp`
   🔓 - Shorten URLs with custom or emoji slugs, optional password and click limits, and read their click analytics.
 - [Zodiacs](https://zodiacs.org/developers/ai/) `https://zodiacs.org/mcp`
