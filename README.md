@@ -3356,6 +3356,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Green Jobs HQ](https://greenjobshq.com/mcp) `https://mcp.greenjobshq.com`
+  [![Green Jobs HQ MCP connector](https://glama.ai/mcp/connectors/com.greenjobshq/green-jobs-hq/badges/score.svg)](https://glama.ai/mcp/connectors/com.greenjobshq/green-jobs-hq)
+  🔓 - Search live climate, renewable-energy, and sustainability jobs worldwide by sector, function, country, and salary.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
