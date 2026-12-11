@@ -2716,6 +2716,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Money Reactor](https://money-reactor.makar52nn2016.workers.dev/) `https://money-reactor.makar52nn2016.workers.dev/mcp`
   [![Money Reactor MCP connector](https://glama.ai/mcp/connectors/io.github.makar52nn-crypto/x402-money-reactor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.makar52nn-crypto/x402-money-reactor)
   🔓 - Pay-per-call x402 API on Base: token verdicts, research dossiers, crypto prices, weather, AI chat; USDC.
+- [MoneyChange](https://moneychange.es) `https://moneychange.es/mcp`
+  [![MoneyChange MCP connector](https://glama.ai/mcp/connectors/es.moneychange/money-change/badges/score.svg)](https://glama.ai/mcp/connectors/es.moneychange/money-change)
+  🔓 - Cash exchange rates for two offices in Torrevieja, ECB reference rates, a 333-banknote catalogue and 18 sourced indicators from INE, Eurostat, the ECB, Yahoo Finance and Open-Meteo.
 - [More AI](https://accounting.amore.cloud/en/fortnox-mcp/) `https://accounting.amore.cloud/mcp`
   [![More AI MCP connector](https://glama.ai/mcp/connectors/cloud.amore.accounting/fortnox/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.amore.accounting/fortnox)
   🔐 - Fortnox (Swedish accounting): read invoices, ledger, VAT and reports; changes only after the user approves.
