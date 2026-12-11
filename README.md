@@ -6284,6 +6284,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ExplorersMap Travel Log](https://explorersmap.net/mcp) `https://explorersmap.net/mcp`
   [![ExplorersMap Travel Log MCP connector](https://glama.ai/mcp/connectors/net.explorersmap/explorers-map-travel-log/badges/score.svg)](https://glama.ai/mcp/connectors/net.explorersmap/explorers-map-travel-log)
   🔓 - Travel log: mark countries, regions and places, build trips, read stats and rankings; tools need a key.
+- [factindex](https://factindex.org) `https://mcp.factindex.org`
+  [![factindex MCP connector](https://glama.ai/mcp/connectors/org.factindex/places/badges/score.svg)](https://glama.ai/mcp/connectors/org.factindex/places)
+  🔓 - What's open now in South Korea: opening hours for 1M+ restaurants, cafes, bars and shops near any point, at any time.
 - [FindLocal Events](https://findlocal.community/mcp) `https://mcp.findlocal.community/mcp`
   [![FindLocal Events MCP connector](https://glama.ai/mcp/connectors/community.findlocal/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/community.findlocal/mcp)
   🔐 - Local events (gigs, comedy, trivia, readings, storytimes) and venues in US metros and London, by city or distance.
