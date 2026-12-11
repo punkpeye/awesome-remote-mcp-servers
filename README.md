@@ -4537,6 +4537,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MomentClip](https://momentclip.com) `https://momentclip.com/mcp`
   [![MomentClip MCP connector](https://glama.ai/mcp/connectors/com.momentclip/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.momentclip/mcp)
   🔐 - Find moments in YouTube videos by what's said or shown, ask cited questions and export clips and transcripts.
+- [Movoa](https://movoa.ai/) `https://movoa-shot-studio.bd-pages.workers.dev/mcp`
+  🔓 - Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Plan multi-shot video storyboards, camera trajectories, and native audio cues over Streamable HTTP MCP without an API key.
 - [Mureka MCP Server by useapi.net](https://useapi.net/docs/api-mureka-v1/mcp) `https://api.useapi.net/v1/mureka/mcp`
   [![Mureka MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/mureka/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/mureka)
   🔐 - Mureka songs in your own voice, stems, sheet music and speech on your Mureka account. Not affiliated with Mureka.
