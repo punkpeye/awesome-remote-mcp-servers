@@ -4486,6 +4486,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [eroq](https://eroq.ai/mcp) `https://eroq.ai/mcp`
   [![eroq MCP connector](https://glama.ai/mcp/connectors/ai.eroq/eroq/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eroq/eroq)
   🔐 - Generate videos, images, voices and songs on Seedance, Kling, Veo and eroq's own uncensored engines.
+- [Everpop](https://everpop.app/agents) `https://everpop.app/api/mcp/mcp`
+  [![Everpop MCP connector](https://glama.ai/mcp/connectors/app.everpop/everpop/badges/score.svg)](https://glama.ai/mcp/connectors/app.everpop/everpop)
+  🔐 - Clip long videos and podcasts into captioned Shorts, verify Shorts engagement, and fetch 48h/7d YouTube receipts.
 - [Flow Music MCP Server by useapi.net](https://useapi.net/docs/api-flowmusic-v1/mcp) `https://api.useapi.net/v1/flowmusic/mcp`
   [![Flow Music MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/flowmusic/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/flowmusic)
   🔐 - Google Flow Music (Lyria 3.5) songs, covers, remixes and stems on your own account. Not affiliated with Google.
