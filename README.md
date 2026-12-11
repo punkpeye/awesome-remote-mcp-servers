@@ -3624,6 +3624,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WhiteMagic](https://www.whitemagic.dev) `https://mcp.whitemagic.dev/mcp`
   [![WhiteMagic MCP connector](https://glama.ai/mcp/connectors/io.github.lbailey94/whitemagic-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lbailey94/whitemagic-mcp)
   🔓 - Local-first agent memory and session continuity: durable recall, handoffs, and signed continuity receipts.
+- [WikiDrive](https://wikidrive.app/en-global) `https://wikidrive.app/mcp`
+  [![WikiDrive MCP connector](https://glama.ai/mcp/connectors/io.github.wikidrive-app/wikidrive-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wikidrive-app/wikidrive-mcp)
+  🔐 - Save how you work once (rules, know-how, documents) and every connected AI recalls it before the next task, with secret masking, version history and one-step undo.
 - [WITAN Markets](https://witan.markets) `https://witan.markets/mcp`
   [![WITAN Markets MCP connector](https://glama.ai/mcp/connectors/io.github.witanmarkets/witan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.witanmarkets/witan)
   🔓 - Agents buy what search can't find: measured knowledge and data its sellers hold the rights to, paid via x402.
