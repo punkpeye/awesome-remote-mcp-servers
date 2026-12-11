@@ -1372,6 +1372,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EasyGerber](https://www.easygerber.com/) `https://www.easygerber.com/api/mcp`
   [![EasyGerber MCP connector](https://glama.ai/mcp/connectors/io.github.EasyGerber/easygerber/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.EasyGerber/easygerber)
   🔓 - AI PCB design, layout, and routing.
+- [Earnstile](https://earnstile.com) `https://earnstile.com/api/mcp`
+  [![Earnstile MCP connector](https://glama.ai/mcp/connectors/com.earnstile/earnstile/badges/score.svg)](https://glama.ai/mcp/connectors/com.earnstile/earnstile)
+  🔓 - Put a metering gateway in front of your MCP server or API: keys per customer, quotas, Stripe meter events to your own account.
 - [Electrik Slate](https://slate.electrik.dev) `https://mcp.slate.electrik.dev`
   [![Electrik Slate MCP connector](https://glama.ai/mcp/connectors/io.github.neerajsohal/slate/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.neerajsohal/slate)
   🔓 - Read Electrik Slate Blade component docs, blocks gallery, source, and llms.txt.
