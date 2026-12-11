@@ -754,6 +754,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GPU Finder](https://gpufinder.dev/api) `https://gpufinder.dev/mcp`
   [![GPU Finder MCP connector](https://glama.ai/mcp/connectors/dev.gpufinder/gpufinder/badges/score.svg)](https://glama.ai/mcp/connectors/dev.gpufinder/gpufinder)
   🔓 - Live cloud GPU prices, observed stock and 12-month price history across 30+ providers, refreshed hourly.
+- [GPU Vista](https://gpuvista.com/developers) `https://api.gpuvista.com/mcp/gpuvista`
+  [![GPU Vista MCP connector](https://glama.ai/mcp/connectors/io.github.sourabhjagga/gpu-vista-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sourabhjagga/gpu-vista-mcp)
+  🔓 - Live cloud GPU prices and availability from 35+ providers by model, country and price.
 - [gpu.nz](https://gpu.nz/en/docs/mcp) `https://gpu.nz/mcp`
   [![gpu.nz MCP connector](https://glama.ai/mcp/connectors/nz.gpu/gpu-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/nz.gpu/gpu-cloud)
   🔓 - Find GPUs with live prices, estimate VRAM, rent, monitor and stop GPU servers; renting needs an API key.
