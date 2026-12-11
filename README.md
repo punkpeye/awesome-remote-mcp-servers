@@ -3774,6 +3774,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AdsTurbo MCP connector](https://glama.ai/mcp/connectors/io.github.AdsTurbo/adsturbo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AdsTurbo/adsturbo)
   🔓 - Clone a winning ad around your product, make AI-actor and product videos, and translate them with lip sync.
 
+- [AdSync MCP](https://getadsync.com) `https://mcp.getadsync.com/`
+  [![AdSync MCP connector](https://glama.ai/mcp/connectors/com.getadsync/adsync/badges/score.svg)](https://glama.ai/mcp/connectors/com.getadsync/adsync)
+  🔐 - Meta Ads, Google Ads, GA4 and Search Console: reports and changes, new campaigns created paused, every write logged.
+
 - [Advisors AI Service Navigator](https://advisorsai.ai) `https://advisorsai.ai/mcp`
   [![Advisors AI Service Navigator MCP connector](https://glama.ai/mcp/connectors/ai.advisorsai/service-navigator/badges/score.svg)](https://glama.ai/mcp/connectors/ai.advisorsai/service-navigator)
   🔓 - Read-only catalog of five services, a public-page check, and a request-link; nothing is charged.
