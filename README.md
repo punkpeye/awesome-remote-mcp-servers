@@ -5051,6 +5051,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [Tough Tongue AI](https://app.toughtongueai.com/docs/mcp/) `https://api.toughtongueai.com/api/public/mcp`
+  [![Tough Tongue AI MCP connector](https://glama.ai/mcp/connectors/com.toughtongueai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.toughtongueai/mcp)
+  🔐 - Build voice agents and roleplays, read session transcripts and scores, send agents into meetings and calls.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
