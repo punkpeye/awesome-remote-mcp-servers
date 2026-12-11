@@ -6330,6 +6330,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GC Airport Transfers](https://gc-airporttransfers.com.au/ai-agent-gateway/) `https://gc-airporttransfers.com/wp-json/atb-gateway/v1/mcp`
   [![GC Airport Transfers MCP connector](https://glama.ai/mcp/connectors/com.gc-airporttransfers/booking/badges/score.svg)](https://glama.ai/mcp/connectors/com.gc-airporttransfers/booking)
   🔓 - Private airport & cruise transfers: Gold Coast, Brisbane and Byron Bay (Queensland). Quotes + bookings.
+- [GetFreeCarCheck](https://getfreecarcheck.co.uk/developers) `https://api.getfreecarcheck.co.uk/mcp`
+  [![GetFreeCarCheck MCP connector](https://glama.ai/mcp/connectors/uk.co.getfreecarcheck/car-data/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.getfreecarcheck/car-data)
+  🔓 - UK car reliability, MOT faults, mileage, recalls, ULEZ and car tax from 100m+ DVSA MOT tests.
 - [Gingerguide](https://gingerguide.app) `https://gingerguide.app/mcp`
   [![Gingerguide City Catalog MCP connector](https://glama.ai/mcp/connectors/app.gingerguide/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/app.gingerguide/catalog)
   🔓 - Narrated audio-tour sights for 129 European cities, with coordinates and visit times.
