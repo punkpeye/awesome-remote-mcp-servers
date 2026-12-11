@@ -1820,9 +1820,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
-- [FOPilot](https://fopilot.com.ua/en) `https://fopilot.com.ua/mcp`
-  [![FOPilot MCP connector](https://glama.ai/mcp/connectors/ua.com.fopilot/fopilot/badges/score.svg)](https://glama.ai/mcp/connectors/ua.com.fopilot/fopilot)
-  🔐 - Nova Poshta waybills, Prom and Horoshop orders, Checkbox receipts and monobank statements for Ukrainian sellers.
 - [gaisho](https://gaisho.co) `https://mcp.gaisho.co/mcp`
   [![gaisho MCP connector](https://glama.ai/mcp/connectors/co.gaisho/gaisho/badges/score.svg)](https://glama.ai/mcp/connectors/co.gaisho/gaisho)
   🔐 - Shopping data for AI agents: product search, price ranges, price checks and seller vetting across US online stores.
@@ -1883,6 +1880,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Oferoo.eu](https://oferoo.eu/agents) `https://oferoo.eu/mcp`
   [![Oferoo.eu MCP connector](https://glama.ai/mcp/connectors/eu.oferoo/supermarket-prices/badges/score.svg)](https://glama.ai/mcp/connectors/eu.oferoo/supermarket-prices)
   🔓 - Supermarket prices from 20+ European countries, matched by barcode, with source and daily proof; free trial key or x402.
+- [OkShef](https://okshef.com/en) `https://okshef.com/mcp`
+  [![OkShef MCP connector](https://glama.ai/mcp/connectors/com.okshef/okshef/badges/score.svg)](https://glama.ai/mcp/connectors/com.okshef/okshef)
+  🔐 - Nova Poshta waybills, Prom and Horoshop orders, Checkbox receipts and monobank statements for Ukrainian sellers.
 - [OneFindMe](https://onefindme.com) `https://onefindme.com/mcp`
   [![OneFindMe MCP connector](https://glama.ai/mcp/connectors/com.onefindme/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.onefindme/search)
   🔓 - Search AliExpress in any language and get listings with price, rating, orders and a link.
