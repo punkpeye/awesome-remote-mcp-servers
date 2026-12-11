@@ -5557,7 +5557,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search ~2.5M live US jobs from 19,000+ employers' own career sites, with posted pay, apply links and still-open checks.
 - [Waypoint — First Revenue Atlas](https://listingimg.com/mcp-guide) `https://listingimg.com/mcp`
   [![Waypoint MCP connector](https://glama.ai/mcp/connectors/com.listingimg/waypoint-first-revenue-atlas/badges/score.svg)](https://glama.ai/mcp/connectors/com.listingimg/waypoint-first-revenue-atlas)
-  🔑 - Query 55 sourced software business-model and revenue breakdowns, every figure linked to its source.
+  🔓 - 55 sourced software revenue and business-model breakdowns; open discovery, tool calls need an API key.
 - [Web Data Toolkit](https://web-data-toolkit.vercel.app) `https://web-data-toolkit.vercel.app/mcp`
   [![Web Data Toolkit MCP connector](https://glama.ai/mcp/connectors/io.github.leekung125/web-data-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leekung125/web-data-toolkit)
   🔓 - YouTube transcripts, Google Trends, and Google Play and App Store reviews; use the free public demo key or your own.
