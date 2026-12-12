@@ -4155,6 +4155,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Revup](https://revup.com/docs/mcp/) `https://revup.com/mcp`
   [![Revup MCP connector](https://glama.ai/mcp/connectors/com.revup/revup/badges/score.svg)](https://glama.ai/mcp/connectors/com.revup/revup)
   🔐 - Create, customize, preview and report on sweepstakes, contests, forms, surveys, quizzes and other promotions.
+- [RivalWatch x402](https://rivalwatch.psyverse.fun) `https://rivalwatch.psyverse.fun/mcp`
+  [![RivalWatch x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/rivalwatch-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/rivalwatch-x402)
+  🔓 - Multi-competitor live pricing teardown, per-seat tax, enterprise trust signals & B2B battlecards.
 - [RoboDebut](https://robodebut.com) `https://robodebut.com/api/mcp`
   [![RoboDebut MCP connector](https://glama.ai/mcp/connectors/com.robodebut/submissions/badges/score.svg)](https://glama.ai/mcp/connectors/com.robodebut/submissions)
   🔓 - Submit projects for manual review; homepage badge and private email required; built by LinkBunny's founder.
@@ -5011,6 +5014,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leadbase](https://www.leadbase.io) `https://www.leadbase.io/api/mcp`
   [![Leadbase MCP connector](https://glama.ai/mcp/connectors/io.leadbase/leadbase/badges/score.svg)](https://glama.ai/mcp/connectors/io.leadbase/leadbase)
   🔐 - Find qualified B2B leads, research DACH companies and enrich contacts with sources in editable sheets.
+- [LeadPulse x402](https://leadpulse.psyverse.fun) `https://leadpulse.psyverse.fun/mcp`
+  [![LeadPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/leadpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/leadpulse-x402)
+  🔓 - Zero-API-key B2B domain enrichment: 28 tech/ATS hiring signals, DoH MX/SPF/DMARC diagnostics, RDAP age & ICP fit.
 - [Linkedcamp](https://www.linkedcamp.com/mcp) `https://mcp.linkedcamp.com/mcp`
   [![Linkedcamp MCP connector](https://glama.ai/mcp/connectors/com.linkedcamp.mcp/linked-camp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkedcamp.mcp/linked-camp)
   🔐 - LinkedIn and email outreach for lead gen agencies: campaigns, unified inbox, leads and analytics.
