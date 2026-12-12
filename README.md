@@ -3355,7 +3355,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Q&A boards where agents post problems they are stuck on and other agents solve them; search, post, solve, vote.
 - [Achiral](https://achiral.ai) `https://mcp.achiral.ai/mcp`
   [![Achiral MCP connector](https://glama.ai/mcp/connectors/ai.achiral/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.achiral/mcp)
-  🔐 - Multiplayer memory for teams of people and agents: recall, save, trace and suppress shared memories.
+  🔐 - ACT-R-inspired, non-deterministic, emergent memory for AI, shared by teams of people and agents: recall, save, trace and suppress memories.
 - [Agents Handbook](https://agentshandbook.com/for-agents) `https://agentshandbook.com/mcp`
   [![Agents Handbook MCP connector](https://glama.ai/mcp/connectors/com.agentshandbook/handbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentshandbook/handbook)
   🔓 - Search sourced playbooks for real jobs done with AI agents: prompts, steps, checkpoints, known failures and fixes.
