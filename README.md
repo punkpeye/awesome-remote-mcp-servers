@@ -3089,6 +3089,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [YABA](https://yaba.day) `https://app.yaba.day/mcp`
   [![YABA MCP connector](https://glama.ai/mcp/connectors/day.yaba/yaba/badges/score.svg)](https://glama.ai/mcp/connectors/day.yaba/yaba)
   🔐 - Family budget for couples: read spending, budget pace, bills and balances; add or fix entries if allowed.
+- [YieldPulse x402](https://yieldpulse.psyverse.fun) `https://yieldpulse.psyverse.fun/mcp`
+  [![YieldPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/yieldpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/yieldpulse-x402)
+  🔓 - Live 6-chain DeFi & stablecoin net-APY oracle deducting gas/bridge friction and filtering emission traps via DefiLlama.
 
 - [Zolva](https://zolvaagent.app/docs/mcp) `https://zolvaagent.app/mcp`
   [![Zolva MCP connector](https://glama.ai/mcp/connectors/app.zolvaagent/zolva/badges/score.svg)](https://glama.ai/mcp/connectors/app.zolvaagent/zolva)
