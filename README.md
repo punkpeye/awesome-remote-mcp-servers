@@ -1518,6 +1518,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NAIF Gravity](https://naifgravity.com/) `https://naifgravity.com/mcp`
   [![NAIF Gravity MCP connector](https://glama.ai/mcp/connectors/io.github.naief9961-tech/naif-fixgraph/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.naief9961-tech/naif-fixgraph)
   🔓 - Diagnose MCP, x402, API auth and webhook failures, then request bounded repair through the existing NAIF service.
+- [NameScope x402](https://namescope.psyverse.fun) `https://namescope.psyverse.fun/mcp`
+  [![NameScope x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/namescope-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/namescope-x402)
+  🔓 - 14-surface RDAP domain, npm/PyPI/crates.io/GitHub & Bluesky collision check.
 - [naxytra](https://naxytra.com/agents) `https://xytara-mcp-executor.onrender.com/mcp`
   [![naxytra MCP connector](https://glama.ai/mcp/connectors/com.naxytra/xytara-mcp-executor/badges/score.svg)](https://glama.ai/mcp/connectors/com.naxytra/xytara-mcp-executor)
   🔓 - Deterministic EVM/crypto, x402 and text tools (hashing, ABI, EIP-712, Merkle); pay per call in USDC on Base.
@@ -5827,6 +5830,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sitelemetry](https://sitelemetry.com/mcp-guide) `https://sitelemetry.com/mcp`
   [![Sitelemetry MCP connector](https://glama.ai/mcp/connectors/com.sitelemetry/sitelemetry/badges/score.svg)](https://glama.ai/mcp/connectors/com.sitelemetry/sitelemetry)
   🔐 - Audit sites you own for security, SEO, AI readiness, accessibility, performance and integrations.
+- [SkillGuard x402](https://skillguard.psyverse.fun) `https://skillguard.psyverse.fun/mcp`
+  [![SkillGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/skillguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/skillguard-x402)
+  🔓 - 12-rule SKILL.md, CLAUDE.md & .cursorrules prompt-injection & secret auditor.
 - [SniffPup](https://sniffpup.com/docs/mcp) `https://sniffpup.com/api/mcp`
   [![SniffPup MCP connector](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup)
   🔓 - Passive scan of a live site you own for leaked API keys, exposed .env and .git files, open Supabase tables and headers.
