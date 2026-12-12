@@ -1609,6 +1609,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Routebase](https://routebase.dev/mcp-server/) `https://mcp.routebase.dev`
   [![Routebase MCP connector](https://glama.ai/mcp/connectors/dev.routebase.mcp/routebase/badges/score.svg)](https://glama.ai/mcp/connectors/dev.routebase.mcp/routebase)
   🔐 - Design, mock, test, document and monitor your APIs from one living OpenAPI spec.
+- [RouterPulse x402](https://router.psyverse.fun) `https://router.psyverse.fun/mcp`
+  [![RouterPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/routerpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/routerpulse-x402)
+  🔓 - Simulate LLM price hikes, compile 3-tier OpenAI-compatible failover configs, and audit router keys.
 - [Runx](https://runx.ai) `https://api.runx.ai/mcp`
   [![Runx MCP connector](https://glama.ai/mcp/connectors/ai.runx/runx/badges/score.svg)](https://glama.ai/mcp/connectors/ai.runx/runx)
   🔓 - Search the skill catalog and inspect a skill's manifest, authority, and install command.
@@ -1651,6 +1654,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StoreFast](https://storefast.app/docs/mcp) `https://storefast.app/mcp`
   [![StoreFast MCP connector](https://glama.ai/mcp/connectors/io.github.LegendarySpy/storefast/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LegendarySpy/storefast)
   🔐 - Publish MSIX updates to the Microsoft Store, translate release notes, edit listings, and read downloads and reviews.
+- [StoreKit & ASC Config x402](https://asc.psyverse.fun) `https://asc.psyverse.fun/mcp`
+  [![StoreKit & ASC Config x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/asc-config-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/asc-config-x402)
+  🔓 - Validate App Store Connect IAP/subscriptions, compile Xcode .storekit v4 JSON, and generate Fastlane scripts.
 - [Supero](https://supero.dev) `https://api.supero.dev/mcp/v1/messages`
   [![Supero MCP connector](https://glama.ai/mcp/connectors/io.github.supero-platform/supero/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.supero-platform/supero)
  🔓 - Define schemas, CRUD, RBAC and one-call deploys for multi-tenant apps from an AI editor; tool calls need a key.
@@ -4307,6 +4313,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ConnectorReport](https://connectorreport.com/mcp) `https://connectorreport.com/api/mcp`
   [![ConnectorReport MCP connector](https://glama.ai/mcp/connectors/com.connectorreport/connectorreport/badges/score.svg)](https://glama.ai/mcp/connectors/com.connectorreport/connectorreport)
   🔓 - Dated, hands-on test results for remote MCP servers: pass rate, sign-in method, gotchas and fix recipes.
+- [ErrorPulse x402](https://error.psyverse.fun) `https://error.psyverse.fun/mcp`
+  [![ErrorPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/errorpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/errorpulse-x402)
+  🔓 - Lightweight 2KB browser/Node error collector with SHA-256 stack-trace fingerprinting and root-cause hints.
 - [EventSend](https://eventsend.io) `https://eventsend.io/mcp`
   [![EventSend MCP connector](https://glama.ai/mcp/connectors/io.eventsend/eventsend/badges/score.svg)](https://glama.ai/mcp/connectors/io.eventsend/eventsend)
   🔐 - Query your product's event history, delivery health and plan usage, e.g. what failed in checkout today.
@@ -4840,6 +4849,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TrackingTime](https://trackingtime.co) `https://mcp.trackingtime.co/mcp`
   [![TrackingTime MCP connector](https://glama.ai/mcp/connectors/io.github.TrackingTime/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TrackingTime/mcp-server)
   🔐 - Start and stop timers, log time and report on hours, projects, tasks and customers.
+- [TriagePulse x402](https://triage.psyverse.fun) `https://triage.psyverse.fun/mcp`
+  [![TriagePulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/triagepulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/triagepulse-x402)
+  🔓 - Zero-seat-tax user feedback and GitHub issue clustering with RICE prioritization and churn scoring.
 - [Weft](https://letsweft.com/?utm_source=awesome-remote-mcp&utm_medium=repo&utm_campaign=evergreen) `https://letsweft.com/api/mcp`
   [![Weft MCP connector](https://glama.ai/mcp/connectors/com.letsweft/weft/badges/score.svg)](https://glama.ai/mcp/connectors/com.letsweft/weft)
   🔐 - Scrumban board your AI drives: agents claim tasks with leases, report progress, and close them on artifacts.
