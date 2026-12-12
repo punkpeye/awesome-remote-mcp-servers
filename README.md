@@ -2969,6 +2969,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Toolrail](https://toolrail.dev) `https://toolrail.dev/mcp`
   [![Toolrail MCP connector](https://glama.ai/mcp/connectors/dev.toolrail/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.toolrail/mcp)
   🔓 - Chile and LATAM data: UF, RUT, business days, FX, VAT for 17 countries, tax units; free daily quota.
+- [TraderForecasts](https://traderforecasts.com/ai-trading-assistant/) `https://traderforecasts.com/wp-json/stox/v1/mcp`
+  [![TraderForecasts MCP connector](https://glama.ai/mcp/connectors/com.traderforecasts/trader-forecasts-ai-trading-assistant/badges/score.svg)](https://glama.ai/mcp/connectors/com.traderforecasts/trader-forecasts-ai-trading-assistant)
+  🔓 - Best backtested trading strategies per index, market or symbol and forecasts with accuracy for 800+ markets.
 - [TraderSpy](https://traderspy.app/mcp) `https://mcp.traderspy.app/mcp`
   [![TraderSpy MCP connector](https://glama.ai/mcp/connectors/app.traderspy/traderspy/badges/score.svg)](https://glama.ai/mcp/connectors/app.traderspy/traderspy)
   🔓 - Crypto futures signals, whale positions on four exchanges, indicators and a screener; free key.
