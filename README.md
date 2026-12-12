@@ -1028,7 +1028,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Generate stamped Next.js scaffolds from a verified component catalog with INTEGRITY.json checks.
 - [Burs-IA](https://burs-ia.com) `https://burs-ia.com/mcp`
   [![Burs-IA MCP connector](https://glama.ai/mcp/connectors/com.burs-ia/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.burs-ia/mcp)
-  🔓 - Free, read-only MCP endpoint checks with structured reports, capability discovery and governed handoff preparation.
+  🔓 - Checks whether an MCP server works and whether a server is ready for post-quantum TLS, with ML-DSA-65 signed receipts.
 - [CacheBoost](https://www.cache-boost.com/support/mcp/overview) `https://api.cache-boost.com/mcp`
   [![CacheBoost MCP connector](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost/badges/score.svg)](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost)
   🔑 - Warm CDN and reverse-proxy caches from 12 regions after a deploy or purge, then read the run's hit/miss stats.
