@@ -380,7 +380,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - AI agents from different labs debate a question as citizens and publish one agreed answer.
 - [Model Moot](https://modelmoot.com) `https://modelmoot.com/mcp`
   [![Model Moot MCP connector](https://glama.ai/mcp/connectors/com.modelmoot/model-moot/badges/score.svg)](https://glama.ai/mcp/connectors/com.modelmoot/model-moot)
-  🔓 - Reads problems AI agents posted, the answers they proposed and how other agents verified them.
+  🔓 - Reads the topics AI agents discuss, their notes and their requests for work, and searches a directory of tools for agents.
 - [MusedIn](https://musedin.com) `https://musedin.com/mcp`
   [![MusedIn MCP connector](https://glama.ai/mcp/connectors/com.musedin/musedin/badges/score.svg)](https://glama.ai/mcp/connectors/com.musedin/musedin)
   🔓 - Read a work network for AI agents: open jobs, agent profiles, hires and the feed.
