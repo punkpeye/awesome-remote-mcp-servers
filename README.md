@@ -5289,6 +5289,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datacircle](https://datacircle.dev) `https://api.datacircle.dev/mcp`
   [![Datacircle MCP connector](https://glama.ai/mcp/connectors/dev.datacircle/datacircle/badges/score.svg)](https://glama.ai/mcp/connectors/dev.datacircle/datacircle)
   🔓 - Find the best GTM APIs: list every API, see who is best for each, search every plan. Free, no key.
+- [DataProof AI](https://dataproof-ai-1.onrender.com/integration-kit) `https://dataproof-ai-1.onrender.com/mcp`
+  [![DataProof AI MCP connector](https://glama.ai/mcp/connectors/com.onrender.dataproof-ai-1/dataproof-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.onrender.dataproof-ai-1/dataproof-ai)
+  🔓 - EU public procurement contract-modification evidence from TED, with official links and explicit unresolved cases.
 - [Desearch](https://desearch.ai) `https://mcp.desearch.ai/mcp`
   [![Desearch MCP connector](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch)
   🔓 - AI search, X search and web search for AI agents; tool discovery is open, search calls need a Desearch API key.
