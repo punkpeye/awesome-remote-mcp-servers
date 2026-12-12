@@ -5619,6 +5619,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔒 <a name="security"></a>Security
 
+- [PromptGate x402](https://promptgate.psyverse.fun/) `https://promptgate.psyverse.fun/mcp`
+  [![PromptGate x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/promptgate-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/promptgate-x402)
+  🔓 - Indirect prompt injection firewall and HTML/Unicode tag sanitizer for GitHub issues, PRs, and Markdown.
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
