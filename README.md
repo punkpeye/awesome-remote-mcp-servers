@@ -2994,6 +2994,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Trust Check MCP connector](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check)
   🔓 - Safety check for a Base token or address before you trade or pay it; USDC per call via x402.
 - [UnitX](https://unitxfi.com) `https://unitxfi.com/mcp`
+  [![UnitX MCP connector](https://glama.ai/mcp/connectors/io.github.unitxfi/unitx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.unitxfi/unitx-mcp)
   🔓 - Non-custodial AI crypto trading & quant risk MCP server with 62 live Streamable HTTP tools: Hyperliquid 6D wallet loss audits & two-phase profit-ratchet liquidation shield, 15 bps real-friction strategy backtester, Polymarket CLOB V2 orderbooks & Kelly/Brier EV radar, Base B20 programmable US stocks, Phi-GDI tail-risk stress testing, and Sensum PIT verification.
 - [Unlock Pulse](https://billibo6.github.io/unlockpulse/ai.html) `https://unlockpulse-mcp.unlockpulse.workers.dev/mcp`
   [![Unlock Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse)
