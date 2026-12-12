@@ -6812,6 +6812,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RFQdecoder](https://rfqdecoder.com/api-mcp-ai-agents/) `https://rfqdecoder.com/api/mcp`
   [![RFQdecoder MCP connector](https://glama.ai/mcp/connectors/io.github.Mounirt879/rfqdecoder/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Mounirt879/rfqdecoder)
   🔓 - Should-cost of an industrial part from its PDF, DXF or STEP drawing, line by line, with assumptions and exclusions.
+- [Russia air-raid alerts (errata)](https://api.errata.page/docs/) `https://api.errata.page/mcp`
+  [![Russia air-raid alerts (errata) MCP connector](https://glama.ai/mcp/connectors/page.errata/russia-air-alerts/badges/score.svg)](https://glama.ai/mcp/connectors/page.errata/russia-air-alerts)
+  🔓 - Official air-raid alerts for Russian regions: live state, history, hours under alert and anomalies; no key.
 - [SerialHunt](https://bigballi.com/SerialHunt/connect) `https://bigballi.com/SerialHunt/mcp`
   [![SerialHunt MCP connector](https://glama.ai/mcp/connectors/com.bigballi/serialhunt/badges/score.svg)](https://glama.ai/mcp/connectors/com.bigballi/serialhunt)
   🔓 - US bill serial numbers: star note print runs from government figures and fancy serial patterns with exact odds.
