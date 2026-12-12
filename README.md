@@ -999,6 +999,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [volai](https://volai.cz/en) `https://volai.cz/mcp`
   [![volai MCP connector](https://glama.ai/mcp/connectors/cz.volai/volai/badges/score.svg)](https://glama.ai/mcp/connectors/cz.volai/volai)
   🔐 - Buy Czech and Slovak numbers, place calls, send SMS and run a voice agent; auth is an API key.
+- [WhatsQT WhatsApp MCP](https://whatsqt.com/whatsapp-mcp?utm_medium=directory&utm_campaign=mcp-listings-2026-12&utm_source=awesome-mcp) `https://whatsqt.com/mcp`
+  [![WhatsQT WhatsApp MCP connector](https://glama.ai/mcp/connectors/com.whatsqt/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.whatsqt/mcp)
+  🔐 - Hosted MCP for your own WhatsApp number: read chats, reply, draft campaigns the owner approves.
 - [Widely](https://widely-mobile.com/mcp) `https://mcp.widely-mobile.com/mcp`
   [![Widely MCP connector](https://glama.ai/mcp/connectors/com.widely-mobile/widely/badges/score.svg)](https://glama.ai/mcp/connectors/com.widely-mobile/widely)
   🔓 - Telecom operating layer for AI agents: numbers, calls, SMS, voicemail, transcripts, and AI receptionists.
