@@ -4016,6 +4016,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Kliqo AI MCP connector](https://glama.ai/mcp/connectors/ai.kliqo/ai-visibility/badges/score.svg)](https://glama.ai/mcp/connectors/ai.kliqo/ai-visibility)
   🔓 - Free AI crawler and page checks, then see if ChatGPT and Google AI name you or your competitors.
 
+- [LaunchFilter](https://launchfilter.com) `https://launchfilter.com/mcp`
+  [![LaunchFilter MCP connector](https://glama.ai/mcp/connectors/com.launchfilter/launchfilter/badges/score.svg)](https://glama.ai/mcp/connectors/com.launchfilter/launchfilter)
+  🔐 - Filter 896 startup directories by DR, dofollow and fee, then track each live listing and backlink.
+
 - [Layrcake](https://layrcake.dev) `https://mcp.layrcake.dev/mcp`
   [![Layrcake MCP connector](https://glama.ai/mcp/connectors/dev.layrcake.mcp/layrcake/badges/score.svg)](https://glama.ai/mcp/connectors/dev.layrcake.mcp/layrcake)
   🔐 - Find leads, enrich them to verified emails, detect intent and launch human-approved campaigns.
