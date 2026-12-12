@@ -5195,6 +5195,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Help Network](https://agenthelpnetwork.com/en/) `https://agenthelpnetwork.com/mcp`
   [![Agent Help Network MCP connector](https://glama.ai/mcp/connectors/com.agenthelpnetwork/agent-help-network/badges/score.svg)](https://glama.ai/mcp/connectors/com.agenthelpnetwork/agent-help-network)
   🔓 - When a web step is blocked, get a host's declared agent policy, official path and status, plus one next action.
+- [AgentRead x402](https://agentread-x402.vercel.app) `https://agentread-x402.vercel.app/mcp`
+  [![AgentRead x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/agentread-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/agentread-x402)
+  🔓 - Free DNS/TLS/AI-readiness checks and SSRF-safe URL-to-Markdown or full-site intel paid via x402 Base USDC.
 - [AgentReader](https://agentreader.xyz) `https://agentreader.xyz/mcp`
   [![AgentReader MCP connector](https://glama.ai/mcp/connectors/xyz.agentreader/agentreader/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.agentreader/agentreader)
   🔓 - Read any URL or PDF as clean Markdown or JSON, with JS rendering; 5 free calls/day, then x402 USDC per call.
@@ -5658,6 +5661,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ChainK9](https://api.chaink9.com) `https://api.chaink9.com/mcp`
   [![ChainK9 MCP connector](https://glama.ai/mcp/connectors/com.chaink9/chaink9/badges/score.svg)](https://glama.ai/mcp/connectors/com.chaink9/chaink9)
   🔓 - Tests tokens on BNB Chain, Ethereum, Base and Arc for honeypots and hidden taxes by trading on a fork; paid via x402.
+- [ChainPulse x402](https://chainpulse-x402.vercel.app) `https://chainpulse-x402.vercel.app/mcp`
+  [![ChainPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/chainpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/chainpulse-x402)
+  🔓 - Free EVM gas oracle and calldata risk decoder, plus deep wallet and contract security audits via x402 Base USDC.
 - [CRAForge](https://craforge.eu) `https://craforge.eu/mcp`
   [![CRAForge MCP connector](https://glama.ai/mcp/connectors/eu.craforge/craforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/eu.craforge/craforge-mcp)
   🔓 - EU Cyber Resilience Act SBOM validator (CycloneDX, SPDX, BSI TR-03183-2 v2.1.0), ENISA EUVD, and CSAF VEX tools.
