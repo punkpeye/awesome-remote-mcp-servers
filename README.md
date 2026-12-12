@@ -2625,6 +2625,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jithox E-Invoice](https://jithox.com/mcp/einvoice) `https://mcp.jithox.com/mcp`
   [![Jithox E-Invoice MCP connector](https://glama.ai/mcp/connectors/com.jithox/einvoice-readiness/badges/score.svg)](https://glama.ai/mcp/connectors/com.jithox/einvoice-readiness)
   🔓 - Read-only EU e-invoice checks: invoice structure, VAT format, VIES and Peppol lookup; tools need OAuth.
+- [Johal Insurance Brokers](https://johalinsurancebrokers.com/for-ai-agents) `https://johalinsurancebrokers.com/mcp`
+  [![Johal Insurance Brokers MCP connector](https://glama.ai/mcp/connectors/com.johalinsurancebrokers/commercial-insurance/badges/score.svg)](https://glama.ai/mcp/connectors/com.johalinsurancebrokers/commercial-insurance)
+  🔓 - Start US commercial and property insurance quote requests with partial details for licensed broker review; no automated pricing or binding.
 - [Jornalo](https://jornalo.com/en/mcp) `https://jornalo.com/api/mcp`
   [![Jornalo MCP connector](https://glama.ai/mcp/connectors/com.jornalo/journal/badges/score.svg)](https://glama.ai/mcp/connectors/com.jornalo/journal)
   🔐 - Futures trading journal: performance, setups, prop-firm drawdown risk, trade tagging and chart screenshots.
