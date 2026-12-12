@@ -5051,6 +5051,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [ZeroSDR](https://zerosdr.ai/developers/mcp) `https://mcp.zerosdr.ai/`
+  [![ZeroSDR MCP connector](https://glama.ai/mcp/connectors/ai.zerosdr/zerosdr/badges/score.svg)](https://glama.ai/mcp/connectors/ai.zerosdr/zerosdr)
+  🔐 - Research buyers and company signals, measure outbound offers, and prepare campaign drafts.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
