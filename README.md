@@ -4086,6 +4086,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nuqti](https://nuqti.com/mcp) `https://nuqti.com/api/public/mcp`
   [![Nuqti MCP connector](https://glama.ai/mcp/connectors/com.nuqti/nuqti-ahrefs-alternative-seo-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.nuqti/nuqti-ahrefs-alternative-seo-data)
   🔓 - SEO data: domain overview, backlinks, referring domains, link history, keyword ideas and on-page checks.
+- [OGForge API](https://apps.kzproduction.com/ogforge-studio/) `https://ogforge.kzproduction.com/mcp`
+  [![OGForge API MCP connector](https://glama.ai/mcp/connectors/com.kzproduction.ogforge/ogforge-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.kzproduction.ogforge/ogforge-api)
+  🔓 - Renders SVG and PNG Open Graph and social preview cards across 8 templates and 6 themes.
 - [OnPage.dev](https://onpage.dev/mcp) `https://onpage.dev/mcp`
   [![OnPage.dev MCP connector](https://glama.ai/mcp/connectors/dev.onpage/onpage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.onpage/onpage)
   🔓 - Free SEO and AI-visibility audits: scores, fixes, schema, robots.txt, redirects and 25-page site audits, no account.
