@@ -4296,6 +4296,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
+- [AuroraOval](https://auroraoval.com/docs) `https://auroraoval.com/mcp`
+  [![AuroraOval MCP connector](https://glama.ai/mcp/connectors/com.auroraoval/aurora-radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.auroraoval/aurora-radar)
+  🔓 - Live Northern Lights forecasts pairing NOAA solar-wind Bz, Kp and OVATION data with hourly local cloud cover.
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
   [![Baromio MCP connector](https://glama.ai/mcp/connectors/io.baromio/baromio/badges/score.svg)](https://glama.ai/mcp/connectors/io.baromio/baromio)
   🔐 - Read uptime, incidents, SSL, domain expiry and Core Web Vitals; create, edit and pause monitors on paid plans.
