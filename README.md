@@ -2368,6 +2368,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BrinkerAdvisor Rates](https://mcp.brinkeradvisor.com/support) `https://mcp.brinkeradvisor.com/mcp`
   [![BrinkerAdvisor Rates MCP connector](https://glama.ai/mcp/connectors/com.brinkeradvisor.mcp/brinker-advisor-rates/badges/score.svg)](https://glama.ai/mcp/connectors/com.brinkeradvisor.mcp/brinker-advisor-rates)
   🔓 - Compare CD, money-market and Treasury rates from public records and build illustrative ladders.
+- [BTB Finance](https://btb.finance) `https://mcp.btb.finance/`
+  [![BTB Finance MCP connector](https://glama.ai/mcp/connectors/io.github.btb-finance/defi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.btb-finance/defi)
+  🔓 - DeFi on 50+ chains and Solana: risk-graded pools, LP sims, wallets, yields, swaps; free or x402.
 - [Business Verify](https://mbiyepyh.gensparkclaw.com/docs) `https://mbiyepyh.gensparkclaw.com/mcp`
   [![Business Verify MCP connector](https://glama.ai/mcp/connectors/com.gensparkclaw.mbiyepyh/business-verify/badges/score.svg)](https://glama.ai/mcp/connectors/com.gensparkclaw.mbiyepyh/business-verify)
   🔑 - Check a US business's status, formation date and registered agent by name and state; $0.05 a call.
