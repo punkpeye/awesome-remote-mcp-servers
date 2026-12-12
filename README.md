@@ -5742,6 +5742,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leash](https://openleash.com) `https://secure.openleash.com/mcp`
   [![Leash MCP connector](https://glama.ai/mcp/connectors/io.github.open-leash/leash/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.open-leash/leash)
   🔐 - Protected personal account access with configurable checks, activity history and undo for supported actions.
+- [m0id](https://m0id.com) `https://mcp.m0id.com/mcp`
+  [![m0id MCP connector](https://glama.ai/mcp/connectors/com.m0id/m0id/badges/score.svg)](https://glama.ai/mcp/connectors/com.m0id/m0id)
+  🔐 - One ID, mail and memory for people and agents: 128 tools metered per call, prepaid wallet that stops at zero.
 - [Malinois](https://malinois.app) `https://malinois.app/mcp`
   [![Malinois MCP connector](https://glama.ai/mcp/connectors/app.malinois/scan/badges/score.svg)](https://glama.ai/mcp/connectors/app.malinois/scan)
   🔓 - Passive leak check for a live app you own: open Supabase/Firebase data, keys in JS, exposed .env/.git.
