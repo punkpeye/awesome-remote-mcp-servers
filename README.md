@@ -5857,6 +5857,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ZKStamp Proof-100](https://z-text.org/zkstamp-proof-100-shielded-proof-of-existence/) `https://proof.zketernity.app/mcp`
   [![ZKStamp Proof-100 MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100)
   🔓 - Shielded proof-of-existence timestamps on BitcoinZ via zk-SNARKs; stamping needs a free sign-up key.
+- [Parry Code Guardrail](https://parry.scopeledger.net) `https://parry.scopeledger.net/mcp`
+  🔓 - Deterministic AST code guardrail for Python, TypeScript, JavaScript, Rust, and Solidity. Approved ChatGPT MCP plugin catching OWASP API #1 IDOR, SQLi, hallucinated packages, truncation stubs, and logic traps.
   
 ### 📣 <a name="social-media"></a>Social Media
 
