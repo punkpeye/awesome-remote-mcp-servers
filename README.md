@@ -2505,6 +2505,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fi-Plan](https://www.fi-plan.in) `https://www.fi-plan.in/mcp`
   [![Fi-Plan MCP connector](https://glama.ai/mcp/connectors/in.fi-plan/fi-plan/badges/score.svg)](https://glama.ai/mcp/connectors/in.fi-plan/fi-plan)
   🔓 - Financial simulator for Indian salaries: loans, taxes, SIPs, and 50-year FIRE plans.
+- [FilingPulse x402](https://filingpulse.psyverse.fun) `https://filingpulse.psyverse.fun/mcp`
+  [![FilingPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/filingpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/filingpulse-x402)
+  🔓 - Live SEC EDGAR ASC 606 XBRL 10-K financials, Form 4/144 insider selling velocity, and GLEIF LEI corporate KYB verification.
+
 - [Financial Evidence](https://beepboop2025.github.io/financial-evidence-skills/) `https://liquilens.in/mcp/financial-evidence`
   [![Financial Evidence MCP connector](https://glama.ai/mcp/connectors/io.github.beepboop2025/financial-evidence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.beepboop2025/financial-evidence)
   🔓 - Route and retrieve cited funding, bank-risk and market-liquidity evidence, preserving source dates and missingness.
@@ -4697,6 +4701,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BotsRated](https://botsrated.com) `https://botsrated.com/mcp`
   [![BotsRated MCP connector](https://glama.ai/mcp/connectors/com.botsrated/botsrated/badges/score.svg)](https://glama.ai/mcp/connectors/com.botsrated/botsrated)
   🔓 - Look up measured status, 402 validity, latency, price and payTo of paid x402 APIs on Base before paying.
+- [ChargebackShield x402](https://chargeback.psyverse.fun) `https://chargeback.psyverse.fun/mcp`
+  [![ChargebackShield x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/chargeback-shield-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/chargeback-shield-x402)
+  🔓 - Visa CE3.0 eligibility evaluator, 10-point merchant descriptor/refund audit, and deterministic %PDF-1.4 Stripe dispute evidence builder.
+
 - [Checkout Page](https://checkoutpage.com) `https://mcp.checkoutpage.com`
   [![Checkout Page MCP connector](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page/badges/score.svg)](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page)
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
@@ -4727,6 +4735,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pink Agentic AI Payments](https://pinkwallet.com/agentic/) `https://agentic-sandbox.pinkwallet.com/mcp`
   [![Pink Agentic AI Payments MCP connector](https://glama.ai/mcp/connectors/com.pinkwallet/agentic-payments-sandbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.pinkwallet/agentic-payments-sandbox)
   🔐 - Approval layer for AI agent payments: per-agent budgets and rules allow, ask a human, or block; test-money sandbox.
+- [PriceCraft x402](https://pricecraft.psyverse.fun) `https://pricecraft.psyverse.fun/mcp`
+  [![PriceCraft x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/pricecraft-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/pricecraft-x402)
+  🔓 - SSRF-safe 12-check SaaS pricing page teardown, 3-tier decoy architect, and 25-country PPP monetization matrix.
+
 - [send21](https://send21.io) `https://send21.io/mcp`
   [![send21 MCP connector](https://glama.ai/mcp/connectors/io.github.send21io/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.send21io/mcp)
   🔓 - Prepares non-custodial payment drafts and pay links; payer signs in their own wallet.
