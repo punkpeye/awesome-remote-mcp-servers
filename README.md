@@ -632,6 +632,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Verdict](https://verdict.allthepossibles.com) `https://verdict.allthepossibles.com/mcp`
   [![Verdict MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/verdict/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/verdict)
   🔓 - Six design-review tools that run before a design ships.
+- [VibePPT](https://vibepptai.com/en/) `https://vibepptai.com/mcp`
+  [![VibePPT MCP connector](https://glama.ai/mcp/connectors/com.vibepptai/vibeppt/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibepptai/vibeppt)
+  🔓 - Turn notes into designed slide decks and export native, editable PowerPoint (PPTX), PNG and PDF; tools need a key.
 - [Vibesignet](https://vibesignet.com) `https://vibesignet.com/api/mcp`
   [![Vibesignet MCP connector](https://glama.ai/mcp/connectors/com.vibesignet/templates/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibesignet/templates)
   🔓 - Search website templates and components, and fetch their build prompts for AI coding agents; full prompts need a key.
