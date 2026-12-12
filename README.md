@@ -160,12 +160,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alba.design](https://alba.design) `https://alba.design/mcp`
   [![Alba.design MCP connector](https://glama.ai/mcp/connectors/design.alba/albadesign/badges/score.svg)](https://glama.ai/mcp/connectors/design.alba/albadesign)
   🔓 - Remote MCP server of the Alba.design builder: create a website or store draft, get features, pricing and doc search.
+- [ArxivPulse x402](https://arxiv.psyverse.fun) `https://arxiv.psyverse.fun/mcp`
+  [![ArxivPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/arxivpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/arxivpulse-x402)
+  🔓 - Zero-key ArXiv preprint search, BibTeX/RIS/APA/Obsidian citation compiler, token-budgeted RAG chunker & topic briefings via MCP or x402 Base USDC.
 - [code402](https://code402.dev) `https://mcp.code402.dev/mcp`
   [![code402 MCP connector](https://glama.ai/mcp/connectors/io.github.89rat/code402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.89rat/code402)
   🔓 - Storefront for x402 APIs: discover services, probe payment terms and list your own API.
 - [CodeTrendy](https://codetrendy.com/mcp) `https://codetrendy.com/api/mcp`
   [![CodeTrendy MCP connector](https://glama.ai/mcp/connectors/com.codetrendy/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.codetrendy/directory)
   🔓 - Search 650+ reviewed SaaS, AI and developer tools, find alternatives to a product and browse trending launches.
+- [ConsentPulse x402](https://consent.psyverse.fun) `https://consent.psyverse.fun/mcp`
+  [![ConsentPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/consentpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/consentpulse-x402)
+  🔓 - Zero-key website tracking pixel inventory, pre-consent cookie leak detector, CMP & Google Consent Mode v2 auditor via MCP or x402 Base USDC.
 - [CorpusIQ](https://www.corpusiq.io/mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-remote-mcp-servers) `https://mcp2.corpusiq.io/mcp`
   [![CorpusIQ MCP connector](https://glama.ai/mcp/connectors/io.corpusiq/multi-source-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.corpusiq/multi-source-mcp)
   🔓 - One MCP endpoint for 40+ business systems; tools list without a key, per-connector sign-in for cited answers.
