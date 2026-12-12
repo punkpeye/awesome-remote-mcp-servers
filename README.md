@@ -2595,6 +2595,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hunter Killer](https://hunterkiller.io/for-agents) `https://agents.hunterkiller.io/mcp`
   [![Hunter Killer MCP connector](https://glama.ai/mcp/connectors/io.hunterkiller.agents/hunter-killer/badges/score.svg)](https://glama.ai/mcp/connectors/io.hunterkiller.agents/hunter-killer)
   🔐 - Liquidation walls, snapshot age, evidence labels and a public record for crypto perpetual pairs.
+- [IncredibleFi](https://www.incrediblefi.com/llms.txt) `https://www.incrediblefi.com/mcp`
+  [![IncredibleFi MCP connector](https://glama.ai/mcp/connectors/com.incrediblefi/loan-marketplace/badges/score.svg)](https://glama.ai/mcp/connectors/com.incrediblefi/loan-marketplace)
+  🔓 - Read-only US personal loan data: 197 lenders, state rate-cap laws, payment math, and 3,144-county economy stats.
 - [Intangible Asset Valuation](https://intangible-valuation.simonmak.com) `https://intangible-valuation.simonmak.com/api/mcp`
   [![Intangible Asset Valuation MCP connector](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/intangible-valuation/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/intangible-valuation)
   🔓 - 124+ deterministic formulas for IP, relief from royalty, MPEEM, purchase price allocation and impairment.
