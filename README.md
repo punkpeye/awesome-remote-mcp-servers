@@ -160,6 +160,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alba.design](https://alba.design) `https://alba.design/mcp`
   [![Alba.design MCP connector](https://glama.ai/mcp/connectors/design.alba/albadesign/badges/score.svg)](https://glama.ai/mcp/connectors/design.alba/albadesign)
   🔓 - Remote MCP server of the Alba.design builder: create a website or store draft, get features, pricing and doc search.
+- [AlpineDataWorks Master Source Catalog](https://alpinedataworks.com/) `https://catalog.alpinedataworks.com/mcp`
+  [![AlpineDataWorks Master Source Catalog MCP connector](https://glama.ai/mcp/connectors/com.alpinedataworks/master-source-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.alpinedataworks/master-source-catalog)
+  🔓 - Search 100,000+ data APIs, open-data portals and MCP servers, with access rules, pricing and live-check status.
 - [code402](https://code402.dev) `https://mcp.code402.dev/mcp`
   [![code402 MCP connector](https://glama.ai/mcp/connectors/io.github.89rat/code402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.89rat/code402)
   🔓 - Storefront for x402 APIs: discover services, probe payment terms and list your own API.
@@ -2281,6 +2284,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AlphaYou Market Intelligence](https://alphayou.net/?utm_source=outreach&utm_medium=outreach&utm_campaign=research-resources-oct-2026&utm_content=awesome-remote-mcp) `https://alphayou.net/api/mcp/market`
   [![AlphaYou MCP connector](https://glama.ai/mcp/connectors/net.alphayou/market-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/net.alphayou/market-intelligence)
   🔓 - Read-only US stock filings, smart money and Hyperliquid wallet research with source links and dates.
+- [AlpineDataWorks Intelligence](https://alpinedataworks.com/) `https://api.alpinedataworks.com/mcp`
+  [![AlpineDataWorks Intelligence MCP connector](https://glama.ai/mcp/connectors/com.alpinedataworks/adw-intelligence-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.alpinedataworks/adw-intelligence-server)
+  🔓 🔐 - Ready-made scores on the US economy, housing, labor, energy, markets and county health, with history and sources.
 - [Altair](https://altairworld.com/mcp) `https://altairworld.com/mcp`
   [![Altair MCP connector](https://glama.ai/mcp/connectors/com.altairworld/site/badges/score.svg)](https://glama.ai/mcp/connectors/com.altairworld/site)
   🔓 - Full TradingAgents equity research reports by ticker (buy/hold/sell, bull/bear debate), free and read-only.
