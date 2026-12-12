@@ -1290,6 +1290,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CacheBoost](https://www.cache-boost.com/support/mcp/overview) `https://api.cache-boost.com/mcp`
   [![CacheBoost MCP connector](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost/badges/score.svg)](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost)
   🔑 - Warm CDN and reverse-proxy caches from 12 regions after a deploy or purge, then read the run's hit/miss stats.
+- [CanaryHook x402](https://canary.psyverse.fun) `https://canary.psyverse.fun/mcp`
+  [![CanaryHook x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/canaryhook-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/canaryhook-x402)
+  🔓 - Zero-param $0.001 Base USDC x402 settlement canary, timing-safe Stripe/GitHub/Slack/Svix webhook verifier & GitHub repo trust scanner.
 - [Capacitor MCP Server by Capawesome](https://capawesome.io/docs/ai/mcp/capacitor/) `https://capacitor-mcp.capawesome.io/mcp`
   [![Capacitor MCP connector](https://glama.ai/mcp/connectors/io.capawesome/capacitor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.capawesome/capacitor-mcp)
   🔓 - Unofficial: search the Capacitor docs for v6 and later, read pages, and list official and community plugins.
@@ -1325,6 +1328,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ComputeFirst](https://computefirst.net) `https://computefirst.net/mcp`
   [![ComputeFirst MCP connector](https://glama.ai/mcp/connectors/io.github.321zz321/computefirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.321zz321/computefirst)
   🔓 - Versioned deterministic tools for math, CSV and JSON, dates, text, hashing, identifiers and units; no key.
+- [ContextDiet x402](https://diet.psyverse.fun) `https://diet.psyverse.fun/mcp`
+  [![ContextDiet x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/contextdiet-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/contextdiet-x402)
+  🔓 - Zero-dependency JSON columnar hoister, 3-gram RAG/log deduplicator & SSRF-guarded HTML-to-Markdown/BM25 distiller cutting 60–90% token bloat.
 - [ContextStream](https://contextstream.io) `https://mcp.contextstream.io/mcp`
   [![ContextStream MCP connector](https://glama.ai/mcp/connectors/io.contextstream/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.contextstream/mcp)
   🔐 - Shared project context for Cursor, Claude Code, Codex, and Grok. Intelligence isn’t the bottleneck. Context is.
