@@ -788,6 +788,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Porkbun](https://porkbun.com/mcp) `https://mcp.porkbun.com/mcp`
   [![Porkbun MCP connector](https://glama.ai/mcp/connectors/com.porkbun/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.porkbun/mcp)
   🔐 - Manage domains, DNS, nameservers, DNSSEC, URL forwarding and static site deploys on your Porkbun account.
+- [Register.Domains](https://developers.register.domains/ai-agents) `https://public-mcp.register.domains/v1/mcp`
+  [![Register.Domains MCP connector](https://glama.ai/mcp/connectors/domains.register/domain-search/badges/score.svg)](https://glama.ai/mcp/connectors/domains.register/domain-search)
+  🔓 - Domain availability, name ideas, USD prices and country-domain rules: local presence, Trustee, documents.
 - [Render](https://render.com) `https://mcp.render.com/mcp`
   🔐 - Deploy and inspect Render services, databases, and logs.
 - [rentgpu.link](https://rentgpu.link/agents) `https://rentgpu.link/mcp`
