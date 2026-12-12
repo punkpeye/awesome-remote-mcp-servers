@@ -4613,6 +4613,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [snapWONDERS Vaultify](https://snapwonders.com/developers) `https://snapwonders.com/mcp`
   [![snapWONDERS Vaultify MCP connector](https://glama.ai/mcp/connectors/com.snapwonders/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.snapwonders/mcp)
   🔓 - Forensic photo and video analysis, hidden-file steganography and media format conversion.
+- [Songlinks](https://songlinks.io/mcp-server) `https://songlinks.io/mcp`
+  [![Songlinks MCP connector](https://glama.ai/mcp/connectors/io.songlinks/songlinks/badges/score.svg)](https://glama.ai/mcp/connectors/io.songlinks/songlinks)
+  🔓 - Find which real songwriter a name or IPI number belongs to, with a stable person ID and their registered works.
 - [Soundza](https://soundza.com/developers) `https://mcp.soundza.com/mcp/oauth`
   [![Soundza MCP connector](https://glama.ai/mcp/connectors/com.soundza/soundza/badges/score.svg)](https://glama.ai/mcp/connectors/com.soundza/soundza)
   🔐 - Search and download free sound effects, music and ambience, with rich metadata and previews.
