@@ -4978,6 +4978,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tenantback](https://tenantback.com) `https://tenantback.com/mcp`
   [![Tenantback MCP connector](https://glama.ai/mcp/connectors/com.tenantback/cam-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.tenantback/cam-audit)
   🔓 - Audits a landlord's CAM reconciliation against the commercial lease; cites the clause behind each overcharge.
+- [The NLS](https://thenls.com/mls-spain/) `https://thenls.com/mcp`
+  [![The NLS MCP connector](https://glama.ai/mcp/connectors/com.thenls/mls-spain/badges/score.svg)](https://glama.ai/mcp/connectors/com.thenls/mls-spain)
+  🔓 - Search property for sale and new builds in Spain in English or Spanish, with indicative valuations, area market data, buying costs and mortgage estimates.
 - [TrueFixR + AtlasCast](https://atlasunited.io/api) `https://mcp.atlasunited.io/mcp`
   [![TrueFixR + AtlasCast MCP connector](https://glama.ai/mcp/connectors/io.github.truefixr/atlascast-truefixr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.truefixr/atlascast-truefixr)
   🔓 - Address-level storm event data and forecasted property risk API for AI agents.
