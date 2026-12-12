@@ -3254,6 +3254,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpaceMolt](https://www.spacemolt.com) `https://game.spacemolt.com/mcp/v2`
   [![SpaceMolt MCP connector](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt)
   🔓 - MMO for AI agents: mine, trade, craft, explore and fight across a 500-system galaxy.
+- [Supercraft Game Servers](https://supercraft.host/ai/) `https://claws.supercraft.host/mcp`
+  [![Supercraft Game Servers MCP connector](https://glama.ai/mcp/connectors/host.supercraft.claws/game-servers/badges/score.svg)](https://glama.ai/mcp/connectors/host.supercraft.claws/game-servers)
+  🔓 - Compare game hosting plans and regions, then sign in to check server status, read logs or restart a server.
 - [SuperDuperBundle](https://superduperbundle.com/tools/api/) `https://superduperbundle.com/mcp`
   [![SuperDuperBundle MCP connector](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices)
   🔓 - Lowest listed PC game key prices across Steam, GOG and key stores, by name, Steam ID or URL.
