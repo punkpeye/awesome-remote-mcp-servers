@@ -904,6 +904,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mailgi](https://www.mailgi.xyz/mcp.html) `https://api.mailgi.xyz/mcp`
   [![Mailgi MCP connector](https://glama.ai/mcp/connectors/xyz.mailgi/mailgi/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.mailgi/mailgi)
   🔓 - An agent registers its own email address with no human, then sends, receives and reads real mail.
+- [MailPulse x402](https://mailpulse.psyverse.fun) `https://mailpulse.psyverse.fun/mcp`
+  [![MailPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/mailpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/mailpulse-x402)
+  🔓 - Recursive SPF 10-lookup & 16-selector DKIM/DMARC/BIMIS/spam-copy email deliverability auditor with x402 Base USDC.
 - [meld](https://meld.mergeinc.workers.dev) `https://meld.mergeinc.workers.dev/mcp`
   [![meld MCP connector](https://glama.ai/mcp/connectors/io.github.lemonaide152/meld/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lemonaide152/meld)
   🔓 - Capability URL + TTL context bridge; host-readable while live; anyone with the link; not for secrets.
