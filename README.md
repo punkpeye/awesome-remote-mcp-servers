@@ -1678,6 +1678,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TidyData Tools](https://developers.tidydata.workers.dev/) `https://tidydata-api.tidydata.workers.dev/mcp`
   [![TidyData Tools MCP connector](https://glama.ai/mcp/connectors/dev.workers.tidydata.tidydata-api/tidy-data-tools/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.tidydata.tidydata-api/tidy-data-tools)
   🔓 - Everyday data tools: public holidays, currency rates, time zones, airports, nutrition, QR codes, DNS and WHOIS.
+- [TokenMargin Radar](https://tokenmargin-radar.vercel.app/) `https://tokenmargin-radar.vercel.app/mcp`
+  [![TokenMargin Radar MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tokenmargin-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tokenmargin-radar)
+  🔓 - Compare 12 LLM API pricing rates, simulate prompt caching and batch discounts, and optimize multi-tier routing.
 - [ToolForte](https://toolforte.com/mcp) `https://toolforte.com/api/mcp`
   [![ToolForte MCP connector](https://glama.ai/mcp/connectors/io.github.Toinedotcom/toolforte/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Toinedotcom/toolforte)
   🔓 - IBAN/VAT/BSN checks, Dutch tax and dates, cron, regex, conversions and PDF or screenshot rendering.
@@ -5748,6 +5751,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MCP Drift Observatory](https://github.com/mikerawsonnz/mcp-drift-observatory#readme) `https://drift.getvda.ai/mcp`
   [![MCP Drift Observatory MCP connector](https://glama.ai/mcp/connectors/ai.getvda/integration-agent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getvda/integration-agent)
   🔓 - Tells you if a public MCP server's declared tools changed since you approved it, from a daily crawl.
+- [MCP Shield x402](https://mcp-shield-x402.vercel.app/) `https://mcp-shield-x402.vercel.app/mcp`
+  [![MCP Shield x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/mcp-shield-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/mcp-shield-x402)
+  🔓 - Audit remote MCP servers for hidden tool poisoning, zero-width Unicode injection, SSRF risks, and missing safety annotations.
 - [Mifori CertAgent](https://agent.mifori.com) `https://agent.mifori.com/mcp`
   [![Mifori CertAgent MCP connector](https://glama.ai/mcp/connectors/com.mifori.agent/mifori-cert-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.mifori.agent/mifori-cert-agent)
   🔓 - Live AI agent trust oracle: audit synthetic IQ, latency and JSON compliance via x402 or free telemetry tokens.
