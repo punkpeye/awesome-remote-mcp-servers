@@ -4012,6 +4012,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Jepto MCP connector](https://glama.ai/mcp/connectors/com.jepto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.jepto/mcp)
   🔐 - Query live Google Ads, GA4, Search Console, Meta Ads and Google Business Profile data, and manage KPIs and budgets.
 
+- [Keryx](https://keryxmarketing.com/mcp?utm_source=github&utm_medium=directory&utm_campaign=remote_mcp_2026&utm_content=awesome_remote_mcp) `https://app.keryxmarketing.com/mcp`
+  [![Keryx MCP connector](https://glama.ai/mcp/connectors/com.keryxmarketing/keryx/badges/score.svg)](https://glama.ai/mcp/connectors/com.keryxmarketing/keryx)
+  🔐 - Create and revise image, carousel, video and Search ads from a product link. Cannot launch or spend ad budget.
+
 - [Kliqo AI](https://kliqo.ai/docs/ai-apps) `https://kliqo.ai/mcp`
   [![Kliqo AI MCP connector](https://glama.ai/mcp/connectors/ai.kliqo/ai-visibility/badges/score.svg)](https://glama.ai/mcp/connectors/ai.kliqo/ai-visibility)
   🔓 - Free AI crawler and page checks, then see if ChatGPT and Google AI name you or your competitors.
