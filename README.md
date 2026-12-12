@@ -3365,6 +3365,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [WebResume](https://webresume.live/?ref=awesome-remote-mcp) `https://mcp.webresume.live/mcp`
+  [![WebResume MCP connector](https://glama.ai/mcp/connectors/live.webresume/webresume/badges/score.svg)](https://glama.ai/mcp/connectors/live.webresume/webresume)
+  🔐 - Write resumes and cover letters, publish an online CV and track job applications.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
