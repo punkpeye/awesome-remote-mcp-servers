@@ -5201,6 +5201,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agentready.ch](https://agentready.ch/en) `https://agentready.ch/api/mcp`
   [![agentready.ch MCP connector](https://glama.ai/mcp/connectors/ch.agentready/swiss-company-directory/badges/score.svg)](https://glama.ai/mcp/connectors/ch.agentready/swiss-company-directory)
   🔓 - Search Swiss companies by trade and town, read sourced profiles, and list a firm for free.
+- [AI Search & GEO Citation Auditor](https://ataflow-studio.pages.dev/docs/ai-search-geo-citation-auditor/mcp/) `https://anhtuananh--ai-search-geo-citation-auditor-mcp.apify.actor/mcp`
+  [![AI Search & GEO Citation Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.battuanvip-cmd/ai-search-geo-citation-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.battuanvip-cmd/ai-search-geo-citation-auditor)
+  🔑 - Audit any public URL for AI crawler access, llms.txt, JSON-LD schema, and GEO citation readiness.
 - [Ambolt](https://ambolt.dev) `https://api.ambolt.dev/mcp`
   [![Ambolt MCP connector](https://glama.ai/mcp/connectors/dev.ambolt/ambolt/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ambolt/ambolt)
   🔓 - Company registers, tenders, rates and on-chain facts, with source and date on every answer.
