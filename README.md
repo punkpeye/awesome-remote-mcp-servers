@@ -2484,6 +2484,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![emissaoja MCP connector](https://glama.ai/mcp/connectors/br.com.emissaoja/nfse/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.emissaoja/nfse)
   🔓 - Issue, track and cancel Brazilian service invoices (NFS-e) via Emissor Nacional, no certificate; OAuth to issue.
 
+- [EntityPulse x402](https://entity.psyverse.fun) `https://entity.psyverse.fun/mcp`
+  [![EntityPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/entitypulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/entitypulse-x402)
+  🔓 - Zero-key Brazil CNPJ verification, global GLEIF LEI lookup, OFAC/UN sanctions & crypto wallet screening, and vendor domain KYB via MCP or x402 Base USDC.
+
 - [EveryCalc](https://everycalc.xyz) `https://everycalc.xyz/mcp`
   [![EveryCalc MCP connector](https://glama.ai/mcp/connectors/xyz.everycalc/every-calc/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.everycalc/every-calc)
   🔓 - 69 free finance, military, school and everyday calculators as MCP tools, each result linking its web calculator.
