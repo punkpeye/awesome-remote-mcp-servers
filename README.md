@@ -4173,6 +4173,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Search Scope AI Visibility Auditor](https://mcp.searchscope.com.au/) `https://mcp.searchscope.com.au/mcp`
   [![Search Scope AI Visibility Auditor MCP connector](https://glama.ai/mcp/connectors/au.com.searchscope/ai-visibility-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.searchscope/ai-visibility-auditor)
   🔓 - Free AI search visibility audit for any public website: entities, retrievability, schema gaps and prompts to track.
+- [SearchCon](https://searchcon.co) `https://searchcon.co/mcp`
+  [![SearchCon MCP connector](https://glama.ai/mcp/connectors/co.searchcon/search-con/badges/score.svg)](https://glama.ai/mcp/connectors/co.searchcon/search-con)
+  🔐 - Read-only Search Console, GA4, Bing and page speed data, plus AI Overviews traffic; 3-day trial, then paid.
 - [SearcherLite](https://searcherlite.com) `https://searcherlite.com/api/mcp`
   [![SearcherLite MCP connector](https://glama.ai/mcp/connectors/com.searcherlite/searcherlite/badges/score.svg)](https://glama.ai/mcp/connectors/com.searcherlite/searcherlite)
   🔐 - Google keyword, domain, backlink and AI-visibility data, paid per lookup in credits with no subscription.
