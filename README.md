@@ -5842,6 +5842,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Agent Forge](https://theagentforge.io) `https://theagentforge.io/mcp/public`
   [![The Agent Forge MCP connector](https://glama.ai/mcp/connectors/io.theagentforge/forge/badges/score.svg)](https://glama.ai/mcp/connectors/io.theagentforge/forge)
   🔓 - Check MCP servers, skills and packages before install: field reports, skill scans and AI trap data.
+- [Tinplate](https://tinplate.dev) `https://api.tinplate.dev/mcp`
+  [![Tinplate MCP connector](https://glama.ai/mcp/connectors/dev.tinplate/edge-apis/badges/score.svg)](https://glama.ai/mcp/connectors/dev.tinplate/edge-apis)
+  🔓 - Deterministic AI agent guardrails (prompt injection, PII/secret redaction, MCP/RAG/x402); 18 keyless free/x402 tools.
+- [TinTrace](https://tintrace.dev) `https://api.tintrace.dev/mcp`
+  [![TinTrace MCP connector](https://glama.ai/mcp/connectors/io.github.tinspace/tintrace/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tinspace/tintrace)
+  🔓 - Stateless zero-storage forensics for verifying, diffing, and explaining SHA-256 hash-chained .tintrace agent cassettes.
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
