@@ -1571,6 +1571,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ply UI](https://ply-ui.com) `https://mcp.ply-ui.com/mcp`
   [![Ply UI MCP connector](https://glama.ai/mcp/connectors/io.github.ply-ui-ng/ply-ui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ply-ui-ng/ply-ui)
   🔓 - List, search and inspect copy-in Angular + Tailwind components for coding agents.
+- [PostcodeDog](https://postcode.dog/mcp/install) `https://postcode.dog/mcp`
+  [![PostcodeDog MCP connector](https://glama.ai/mcp/connectors/dog.postcode/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dog.postcode/mcp)
+  🔓 - Look up, search, validate, and parse postal codes across 82 countries using open datasets with no API key.
 - [PostLaunchKit Directory](https://postlaunchkit.com/directory/) `https://postlaunchkit.com/mcp`
   [![PostLaunchKit Directory MCP connector](https://glama.ai/mcp/connectors/com.postlaunchkit/post-launch-kit-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.postlaunchkit/post-launch-kit-directory)
   🔓 - Search a human-reviewed directory of free tools and projects, including AI agent tooling, or suggest a new one.
