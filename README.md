@@ -6228,6 +6228,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [Bitvoya](https://www.bitvoya.com/developers) `https://www.bitvoya.com/api/mcp`
+  [![Bitvoya MCP connector](https://glama.ai/mcp/connectors/com.bitvoya/bitvoya-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.bitvoya/bitvoya-mcp)
+  🔑 - Search 10,000+ curated luxury hotels, compare VIP perks & official SNP rates, and hand off to checkout.
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
   [![Travel Risk API MCP connector](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api)
   🔐 - Country risk scores, government travel advisories, disaster and conflict alerts, flight status and in-flight Wi-Fi.
