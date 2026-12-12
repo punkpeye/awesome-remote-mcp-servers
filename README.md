@@ -1229,6 +1229,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![agent-manager Docs MCP connector](https://glama.ai/mcp/connectors/io.github.YoanWai/agent-manager-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.YoanWai/agent-manager-docs)
   🔓 - Search and read the agent-manager docs, list its supported coding CLIs, and get the latest release.
 - [Agenterm](https://github.com/Heming9/agenterm/blob/main/docs/usage.md#connect-your-agent) `https://agenterm.net/mcp`
+- [money-agent-guard-api](https://money-agent-guard-api.cf-fc2.workers.dev) `https://money-agent-guard-api.cf-fc2.workers.dev`
+  🔓 - AI agent security firewall (prompt injection, SSRF & 13-class secret redactor) on Cloudflare Workers with x402 Base USDC & RapidAPI.
+- [money-doc-ops-api](https://money-doc-ops-api.cf-fc2.workers.dev) `https://money-doc-ops-api.cf-fc2.workers.dev`
+  🔓 - Deterministic PII/secret redactor, document diff & contract ops API on Cloudflare Workers with x402 Base USDC & RapidAPI.
   [![Agenterm MCP connector](https://glama.ai/mcp/connectors/net.agenterm/agenterm/badges/score.svg)](https://glama.ai/mcp/connectors/net.agenterm/agenterm)
   🔓 - Create remote terminal invitations, execute commands, and manage interactive sessions on authorized computers.
 - [Agentic Atlas](https://agentic-atlas.dev/) `https://agentic-atlas.dev/mcp/`
