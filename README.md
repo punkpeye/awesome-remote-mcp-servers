@@ -4634,6 +4634,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TubeText TikTok Transcripts](https://apify.com/tubetext/tiktok-transcript) `https://mcp.apify.com/?tools=fetch-actor-details,tubetext/tiktok-transcript,tubetext/video-breakdown-ai,tubetext/shot-by-shot-video-analysis`
   [![TubeText TikTok Transcripts MCP connector](https://glama.ai/mcp/connectors/io.github.LMSlay/tubetext-tiktok-transcripts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LMSlay/tubetext-tiktok-transcripts)
   🔐 - TikTok transcripts (captions or Whisper), quick AI breakdowns and shot-by-shot analysis of any video.
+- [TubeTranscript](https://tubetranscript.io/youtube-transcript-mcp?utm_source=awesome_remote_mcp&utm_medium=directory&utm_campaign=mcp_listing) `https://tubetranscript.io/api/mcp`
+  [![TubeTranscript MCP connector](https://glama.ai/mcp/connectors/io.tubetranscript/transcripts/badges/score.svg)](https://glama.ai/mcp/connectors/io.tubetranscript/transcripts)
+  🔐 - YouTube transcripts, even without captions, plus comments, channel videos, AI summaries, chapters and translations.
 - [txtreel](https://txtreel.com) `https://txtreel.com/mcp`
   [![txtreel MCP connector](https://glama.ai/mcp/connectors/com.txtreel/txtreel/badges/score.svg)](https://glama.ai/mcp/connectors/com.txtreel/txtreel)
   🔓 - Render iMessage, WhatsApp, Instagram DM and Reddit thread videos (1080x1920 MP4) or screenshots from a script.
