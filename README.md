@@ -4956,7 +4956,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
 - [OrigamiPop Rent Roll & T-12 API](https://origamipop.app/api/) `https://api.origamipop.app/mcp`
   [![OrigamiPop Rent Roll & T-12 API MCP connector](https://glama.ai/mcp/connectors/app.origamipop/rent-roll-api/badges/score.svg)](https://glama.ai/mcp/connectors/app.origamipop/rent-roll-api)
-  🔑 - Reads commercial rent rolls and T-12 statements (PDF, Excel, CSV) into JSON and cross-checks the two.
+  🔓 - Reads commercial rent rolls and T-12s (PDF, Excel, CSV) into JSON and cross-checks them; reads need an API key.
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
