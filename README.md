@@ -3098,6 +3098,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Zovo Price Tracker MCP connector](https://glama.ai/mcp/connectors/io.github.theluckystrike/price-tracker-drop-alert-watch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.theluckystrike/price-tracker-drop-alert-watch)
   🔓 - Track shop prices over time: snapshot pages, keep a watch list, and get alerts when a target price is hit.
 
+- [ZTCCloud AI Knowledge MCP](https://ztccloud.ai) `https://my.ztccloud.com.cn/mcp`
+  [![ZTCCloud AI Knowledge MCP connector](https://glama.ai/mcp/connectors/io.github.Oxforce/ztccloud-knowledge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Oxforce/ztccloud-knowledge-mcp)
+  🔐 - Enterprise digital finance knowledge base, authoritative books/whitepapers, saved government summaries, citation audits, and permission-scoped enterprise folders by ZTCCloud (OAuth 2.1 / Bearer Key).
+
 - [Cubicle](https://cubicle.algotrada.com) `https://cubicle.algotrada.com/deck/api/mcp`
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
