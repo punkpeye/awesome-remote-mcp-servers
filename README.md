@@ -4514,7 +4514,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Generate and edit videos from a prompt.
 - [JenVid](https://jenvid.com) `https://jenvid.com/mcp`
   [![JenVid MCP connector](https://glama.ai/mcp/connectors/com.jenvid/jen-vid/badges/score.svg)](https://glama.ai/mcp/connectors/com.jenvid/jen-vid)
-  🔑 - Generate AI images, videos and lip sync with Seedance, Kling and Wan; prepaid credits, exact price before generation.
+  🔓 - Generate AI images, videos and lip sync with Seedance, Kling and Wan; prepaid credits, exact price before generation.
 - [Kelpo](https://kelpo.app) `https://kelpo.app/api/mcp`
   [![Kelpo MCP connector](https://glama.ai/mcp/connectors/app.kelpo/kelpo/badges/score.svg)](https://glama.ai/mcp/connectors/app.kelpo/kelpo)
   🔐 - Create vertical UGC-style videos with AI actors or your own photo and voice, with automatic Shorts-style editing.
