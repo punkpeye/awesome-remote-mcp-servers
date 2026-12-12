@@ -6519,6 +6519,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BCD](https://bcd.snack-wrap.com) `https://bcd.snack-wrap.com/mcp`
   [![BCD MCP connector](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd/badges/score.svg)](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd)
   🔐 - Use your own Mac, Windows or Linux computer from ChatGPT or Claude: files, shell commands and documents.
+- [Brainy 48](https://48.brainy.ae/developers) `https://48.brainy.ae/mcp`
+  [![Brainy 48 MCP connector](https://glama.ai/mcp/connectors/ae.brainy/brainy-48/badges/score.svg)](https://glama.ai/mcp/connectors/ae.brainy/brainy-48)
+  🔓 - Catalogue of AI workflow automations, free 48-hour diagnosis requests and AI seat vs automation cost comparison.
 - [Bramvia](https://bramvia.net/mcp-server) `https://bramvia.net/mcp`
   [![Bramvia MCP connector](https://glama.ai/mcp/connectors/net.bramvia/bramvia/badges/score.svg)](https://glama.ai/mcp/connectors/net.bramvia/bramvia)
   🔓 - Business Central knowledge, NAV lifecycle dates, ERP migration estimates and compliance deadlines.
