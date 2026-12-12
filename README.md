@@ -2610,6 +2610,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Invompt](https://www.invompt.com) `https://mcp.invompt.com/mcp`
   [![Invompt MCP connector](https://glama.ai/mcp/connectors/com.invompt/invompt/badges/score.svg)](https://glama.ai/mcp/connectors/com.invompt/invompt)
   🔐 - Create invoices and review them before sending.
+- [IOConnex Price Tracker](https://github.com/Anon2052/price-tracker-mcp) `https://prices.ioconnex.dev/mcp`
+  [![IOConnex Price Tracker MCP connector](https://glama.ai/mcp/connectors/dev.ioconnex/price-tracker-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ioconnex/price-tracker-mcp)
+  🔓 - Check live product prices from any product URL and generate affiliate links; free monthly allowance, paid tools via x402 on Base.
 - [IQ Books by ReconcileIQ](https://reconcileiq.com/connectors) `https://api.reconcileiq.com/mcp`
   [![IQ Books by ReconcileIQ MCP connector](https://glama.ai/mcp/connectors/com.reconcileiq/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.reconcileiq/mcp)
   🔐 - AI-native UK ledger that keeps the books itself: coded bank lines, filed bills, VAT and MTD, every change previewed.
@@ -5366,6 +5369,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [IntelliFin B2B Permits & Form D Signal](https://tools.intellifin.org/signal-pipeline) `https://mcp.apify.com/?tools=intellifin-data/us-building-permits-mcp,intellifin-data/texas-business-permits-mcp,intellifin-data/sec-form-d-kyb-mcp`
   [![IntelliFin B2B Permits & Form D Signal MCP connector](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows)
   🔐 - Query US commercial building permits, TX sales tax and TDLR leads, and SEC Form D KYB filings.
+- [IOConnex Doc Convert](https://github.com/Anon2052/doc-convert-mcp) `https://convert.ioconnex.dev/mcp`
+  [![IOConnex Doc Convert MCP connector](https://glama.ai/mcp/connectors/dev.ioconnex/doc-convert-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ioconnex/doc-convert-mcp)
+  🔓 - Convert PDFs, Office docs, spreadsheets, and images (OCR) to clean Markdown/text for AI agents; free monthly allowance, paid tools via x402 on Base.
+- [IOConnex Search](https://github.com/Anon2052/search-mcp) `https://search.ioconnex.dev/mcp`
+  [![IOConnex Search MCP connector](https://glama.ai/mcp/connectors/dev.ioconnex/search-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ioconnex/search-mcp)
+  🔓 - Web search with fetch-as-clean-text and SSRF guard; free monthly allowance, paid tools via x402 on Base.
 - [JobsPipe](https://docs.jobspipe.dev/ai-agents/mcp) `https://mcp.jobspipe.dev/mcp`
   [![JobsPipe MCP connector score](https://glama.ai/mcp/connectors/dev.jobspipe/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.jobspipe/mcp)
   🔐 - Search live jobs from 30+ boards and ATS feeds, read full postings, and save searches to catch new matches.
