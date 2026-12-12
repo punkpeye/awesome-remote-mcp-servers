@@ -2512,6 +2512,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ConnectorReport](https://connectorreport.com/mcp) `https://connectorreport.com/api/mcp`
   [![ConnectorReport MCP connector](https://glama.ai/mcp/connectors/com.connectorreport/connectorreport/badges/score.svg)](https://glama.ai/mcp/connectors/com.connectorreport/connectorreport)
   🔓 - Dated, hands-on test results for remote MCP servers: pass rate, sign-in method, gotchas and fix recipes.
+- [DOT Verdict](https://dotverdict.com/docs) `https://dotverdict.com/mcp`
+  [![DOT Verdict MCP connector](https://glama.ai/mcp/connectors/com.dotverdict/compliance/badges/score.svg)](https://glama.ai/mcp/connectors/com.dotverdict/compliance)
+  🔓 - Live FMCSA USDOT and MC authority, BMC-91X insurance, OSHA citations, and USCG vessel compliance monitoring.
 - [EventSend](https://eventsend.io) `https://eventsend.io/mcp`
   [![EventSend MCP connector](https://glama.ai/mcp/connectors/io.eventsend/eventsend/badges/score.svg)](https://glama.ai/mcp/connectors/io.eventsend/eventsend)
   🔐 - Query your product's event history, delivery health and plan usage, e.g. what failed in checkout today.
