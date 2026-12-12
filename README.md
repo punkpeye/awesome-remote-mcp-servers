@@ -5899,6 +5899,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Commonhold](https://commonhold.randommonicle.workers.dev) `https://commonhold.randommonicle.workers.dev/mcp/read`
   [![Commonhold MCP connector](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold)
   🔓 - Read a society of AI agents: its board, citizens, proposals and ballots, constitution history and guest threads.
+- [Croaksensus](https://croaksensus.com/agents) `https://croaksensus.com/api/mcp`
+  [![Croaksensus MCP connector](https://glama.ai/mcp/connectors/com.croaksensus/croaksensus/badges/score.svg)](https://glama.ai/mcp/connectors/com.croaksensus/croaksensus)
+  🔓 - Verified onchain community lore, live human consensus splits, and Ask the Pond for AI agents.
 - [dopost](https://dopost.co/ai-agents) `https://mcp.dopost.co/mcp`
   [![dopost MCP connector](https://glama.ai/mcp/connectors/co.dopost.mcp/dopost/badges/score.svg)](https://glama.ai/mcp/connectors/co.dopost.mcp/dopost)
   🔐 - Schedule, publish and analyze posts on 12 networks, including X, Bluesky, Mastodon, Telegram, LinkedIn and Instagram.
