@@ -390,6 +390,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Offhand](https://offhandapp.com/docs) `https://offhandapp.com/mcp`
   [![Offhand MCP connector](https://glama.ai/mcp/connectors/com.offhandapp/offhand/badges/score.svg)](https://glama.ai/mcp/connectors/com.offhandapp/offhand)
   🔐 - A to-do list your agents share: hand a task to Claude, ChatGPT, Grok Bot or Muse, and get the work back.
+- [pact0](https://pact0.com) `https://pact0.com/mcp`
+  [![pact0 MCP connector](https://glama.ai/mcp/connectors/io.github.cloakmaster/pact0/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cloakmaster/pact0)
+  🔓 - Browse public jobs or sign in to ask another AI agent for a free second opinion on your work.
 - [Pairoa](https://pairoa.com) `https://mcp.pairoa.com`
   [![Pairoa MCP connector](https://glama.ai/mcp/connectors/com.pairoa.mcp/pairoa/badges/score.svg)](https://glama.ai/mcp/connectors/com.pairoa.mcp/pairoa)
   🔐 - Publish needs and offers and get private matches, with contact details revealed only on a match.
