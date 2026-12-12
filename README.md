@@ -5339,6 +5339,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GMaps Lead Finder](https://gmapsleadfinder.com) `https://gmapsleadfinder.com/mcp`
   [![GMaps Lead Finder MCP connector](https://glama.ai/mcp/connectors/com.gmapsleadfinder/gmaps-lead-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.gmapsleadfinder/gmaps-lead-finder)
   🔓 - Google Maps business leads as rows: search, reviews and photos. API key required.
+- [Gnezdo Events](https://gnezdo.app/en/developers) `https://gnezdo.app/api/mcp`
+  [![Gnezdo Events MCP connector](https://glama.ai/mcp/connectors/io.github.dabaycode/gnezdo-events/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dabaycode/gnezdo-events)
+  🔓 - Find wellness classes, retreats, and creative events by city, date, and budget, with registration links.
 - [GovAuctions.app](https://govauctions.app) `https://govauctions.app/api/mcp`
   [![GovAuctions.app MCP connector](https://glama.ai/mcp/connectors/app.govauctions/govauctions/badges/score.svg)](https://glama.ai/mcp/connectors/app.govauctions/govauctions)
   🔓 - Government surplus auctions in the US, UK, CA and AU, with sold-price comps and resale scores.
