@@ -2164,6 +2164,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Box](https://box.com) `https://mcp.box.com/`
   [![Box MCP connector](https://glama.ai/mcp/connectors/com.box.mcp/box/badges/score.svg)](https://glama.ai/mcp/connectors/com.box.mcp/box)
   🔐 - Search, read, and manage files stored in Box.
+- [Dazzi](https://dazziapp.com/guides/connect-ai/) `https://relay.dazziapp.com/mcp`
+  [![Dazzi MCP connector](https://glama.ai/mcp/connectors/io.github.Marker-Inc-Korea/autorag/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Marker-Inc-Korea/autorag)
+  🔐 - Search, read, and verify files on your own computer with cited passages, duplicate checks, and local PII masking.
 - [FileFleet](https://filefleet.io/ai-assistants/) `https://mcp.filefleet.io/mcp`
   [![FileFleet MCP connector](https://glama.ai/mcp/connectors/io.filefleet/filefleet/badges/score.svg)](https://glama.ai/mcp/connectors/io.filefleet/filefleet)
   🔓 - Passport, visa and exam upload rules with official sources, file checks, and links that fix files to fit.
