@@ -4489,6 +4489,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Flow Music MCP Server by useapi.net](https://useapi.net/docs/api-flowmusic-v1/mcp) `https://api.useapi.net/v1/flowmusic/mcp`
   [![Flow Music MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/flowmusic/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/flowmusic)
   🔐 - Google Flow Music (Lyria 3.5) songs, covers, remixes and stems on your own account. Not affiliated with Google.
+- [FormatJet](https://formatjet.com/docs/mcp) `https://mcp.formatjet.com/mcp`
+  [![FormatJet MCP connector](https://glama.ai/mcp/connectors/com.formatjet/formatjet/badges/score.svg)](https://glama.ai/mcp/connectors/com.formatjet/formatjet)
+  🔑 - Convert images, PDFs, Office files, audio and video, and turn documents into Markdown, with a free plan.
 - [FXI Studio](https://www.fxi.studio/mcp/info) `https://mcp.fxi.studio/mcp`
   [![FXI Studio MCP connector](https://glama.ai/mcp/connectors/io.github.fueledximagination/fxi-studio/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fueledximagination/fxi-studio)
   🔐 - Generate cinematic images and video clips and frame-chain shots into continuous motion, billed to your FXI credits.
