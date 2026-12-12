@@ -2725,6 +2725,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Money Reactor](https://money-reactor.makar52nn2016.workers.dev/) `https://money-reactor.makar52nn2016.workers.dev/mcp`
   [![Money Reactor MCP connector](https://glama.ai/mcp/connectors/io.github.makar52nn-crypto/x402-money-reactor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.makar52nn-crypto/x402-money-reactor)
   🔓 - Pay-per-call x402 API on Base: token verdicts, research dossiers, crypto prices, weather, AI chat; USDC.
+- [Moonlist Auto-Trade](https://ai.moonlist.app) `https://trade.moonlist.site/mcp`
+  [![Moonlist Auto-Trade MCP connector](https://glama.ai/mcp/connectors/io.github.yenmulla/moonlist-auto-trade/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yenmulla/moonlist-auto-trade)
+  🔐 - 24/7 non-custodial Base Mainnet spot trading rules, Vault balance tracking, and AI Auto-Pilot via 7 tools.
 - [More AI](https://accounting.amore.cloud/en/fortnox-mcp/) `https://accounting.amore.cloud/mcp`
   [![More AI MCP connector](https://glama.ai/mcp/connectors/cloud.amore.accounting/fortnox/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.amore.accounting/fortnox)
   🔐 - Fortnox (Swedish accounting): read invoices, ledger, VAT and reports; changes only after the user approves.
