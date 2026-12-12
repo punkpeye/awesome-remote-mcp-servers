@@ -1627,6 +1627,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [sinatra.dev](https://www.sinatra.dev) `https://api.sinatra.dev/v1/mcp`
   [![sinatra.dev MCP connector](https://glama.ai/mcp/connectors/dev.sinatra/sinatra/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sinatra/sinatra)
   🔐 - Hosted coding agent: start, follow, reply to and stop tasks that open GitHub pull requests.
+- [Site Access Check](https://siteaccesscheck.com/en) `https://siteaccesscheck.com/mcp`
+  [![Site Access Check MCP connector](https://glama.ai/mcp/connectors/com.siteaccesscheck/a11y-scan/badges/score.svg)](https://glama.ai/mcp/connectors/com.siteaccesscheck/a11y-scan)
+  🔓 - WCAG 2.2 accessibility scan of a public URL with axe-core in real Chrome: violated rules and severity.
 - [SkillAgent](https://skillagent.dev) `https://skillagent.dev/mcp`
   [![SkillAgent MCP connector](https://glama.ai/mcp/connectors/dev.skillagent/skills/badges/score.svg)](https://glama.ai/mcp/connectors/dev.skillagent/skills)
   🔓 - Search, rank and get install steps for AI agent skills, rules files and MCP servers indexed from GitHub.
@@ -2299,6 +2302,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [VAT Number API](https://vatnumberapi.com) `https://vatnumberapi.com/mcp`
+  [![VAT Number API MCP connector](https://glama.ai/mcp/connectors/com.vatnumberapi/vat/badges/score.svg)](https://glama.ai/mcp/connectors/com.vatnumberapi/vat)
+  🔓 - Validate EU, UK, NO, CH and AU VAT numbers: format, checksum and live VIES status with company name.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
