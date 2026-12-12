@@ -5156,6 +5156,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SNEWPapers](https://snewpapers.com/connect) `https://mcp.snewpapers.com/mcp`
   [![SNEWPapers MCP connector](https://glama.ai/mcp/connectors/com.snewpapers/research/badges/score.svg)](https://glama.ai/mcp/connectors/com.snewpapers/research)
   🔐 - Search and cite newspaper articles extracted from Library of Congress scans, 1736-1963; subscription required.
+- [U.S. Government Public Data](https://docs.us-public-data.org/hosted/) `https://mcp.us-public-data.org/mcp`
+  [![U.S. Government Public Data MCP connector](https://glama.ai/mcp/connectors/io.github.arvindrk/us-gov-public-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arvindrk/us-gov-public-data)
+  🔓 - Treasury, FRED, BLS, Census, Congress, SEC, FDA, CDC, EPA and 30+ more U.S. government data APIs in 350+ tools.
 - [Vuntum](https://vuntum.com) `https://vuntum.com/mcp`
   [![Vuntum MCP connector](https://glama.ai/mcp/connectors/com.vuntum/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vuntum/mcp)
   🔓 - Sourced, dated data on consumer robots and physical AI: specs, prices, evidence levels.
