@@ -765,6 +765,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Publish a live website from an agent in one tool call, expiring or permanent, with human review hooks.
 - [Heroku](https://heroku.com) `https://mcp.heroku.com/mcp`
   🔐 - Manage Heroku apps, dynos, add-ons, and logs.
+- [HVO](https://portal.nalyx.dev) `https://portal.nalyx.dev/api/tenant/mcp`
+  [![HVO MCP connector](https://glama.ai/mcp/connectors/io.github.devNalyx/hvo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.devNalyx/hvo)
+  🔑 - Deploy and operate apps from Git: list apps, read logs, traces and grouped errors, trigger builds and propose changes for people to approve.
 - [kad.dev](https://kad.dev) `https://kad.dev/mcp`
   [![kad.dev MCP connector](https://glama.ai/mcp/connectors/dev.kad/kaddev/badges/score.svg)](https://glama.ai/mcp/connectors/dev.kad/kaddev)
   🔐 - Deploy and run web apps from an agent: live URL per commit, managed Postgres, S3 storage, logs, rollback.
