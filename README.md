@@ -1735,6 +1735,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webskan](https://webskan.com/developers/) `https://webskan.com/mcp`
   [![Webskan MCP connector](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan)
   🔓 - Audit a live website (Lighthouse, SEO, accessibility, security headers, broken links) and re-check what was fixed.
+- [Agent Intel x402](https://api.valoire.studio) `https://api.valoire.studio/mcp`
+  [![Agent Intel x402 MCP connector](https://glama.ai/mcp/connectors/studio.valoire.api/agent-intel-x402/badges/score.svg)](https://glama.ai/mcp/connectors/studio.valoire.api/agent-intel-x402)
+  🔓 - Pay-per-call x402 intelligence tools (Base USDC): site & AI-readiness audits, HTML-to-Markdown, DNS/WHOIS/SPF/DMARC checks, GitHub repo intel, and Base token checks.
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
