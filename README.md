@@ -3866,6 +3866,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Caybl](https://caybl.ai) `https://api.caybl.ai/mcp`
   [![Caybl MCP connector](https://glama.ai/mcp/connectors/ai.caybl/caybl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.caybl/caybl)
   🔐 - Query GA4, Google Ads and Search Console: reports, funnels, search terms, keyword ideas and URL inspection.
+- [CertLocal](https://certlocal.co.uk/mcp) `https://certlocal.co.uk/api/mcp`
+  [![CertLocal MCP connector](https://glama.ai/mcp/connectors/uk.co.certlocal/cert-local/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.certlocal/cert-local)
+  🔓 - Check UK local business AI crawler access, validate or generate llms.txt, and view CertLocal AEO pricing tiers.
 - [ChimpanSEO](https://chimpanseo.app) `https://chimpanseo.app/api/mcp`
   [![ChimpanSEO MCP connector](https://glama.ai/mcp/connectors/app.chimpanseo/chimpanseo/badges/score.svg)](https://glama.ai/mcp/connectors/app.chimpanseo/chimpanseo)
   🔓 - Generate, schedule and publish GEO/AEO-optimized articles to WordPress; tools need an account.
