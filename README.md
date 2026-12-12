@@ -1485,6 +1485,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Launch Ready](https://uselaunchready.com) `https://uselaunchready.com/api/mcp`
   [![Launch Ready MCP connector](https://glama.ai/mcp/connectors/io.github.ochodigits/launch-ready/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ochodigits/launch-ready)
   🔐 - Deterministic pre-launch website QA: scan a URL, get a readiness score and launch blockers with evidence.
+
+- [LaunchAtlas x402](https://launchatlas.psyverse.fun) `https://launchatlas.psyverse.fun/mcp`
+  [![LaunchAtlas x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/launchatlas-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/launchatlas-x402)
+  🔓 - 36+ audited AI/SaaS/MCP launch directories with paid-trap filtering & 12-point SSRF-safe launch preflight.
 - [Loadster](https://loadster.com/manual/ai-agents/) `https://api.loadster.com/mcp`
   [![Loadster MCP connector](https://glama.ai/mcp/connectors/com.loadster/loadster-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.loadster/loadster-mcp)
   🔐 - Run load tests and synthetic monitors, including Playwright scripts, and analyze results.
@@ -2616,6 +2620,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ISO 20022 Navigator](https://www.isonavigator.io/iso20022/mcp) `https://mcp.isonavigator.io/iso20022`
   [![ISO 20022 Navigator MCP connector](https://glama.ai/mcp/connectors/io.github.kreativeManish/iso20022-navigator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kreativeManish/iso20022-navigator)
   🔓 - Look up ISO 20022 messages, bank transaction codes, legacy replacements like MT103, scheme use, and external code sets.
+
+- [InvoiceMint x402](https://invoicemint.psyverse.fun) `https://invoicemint.psyverse.fun/mcp`
+  [![InvoiceMint x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/invoicemint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/invoicemint-x402)
+  🔓 - Pure-Node deterministic A4 PDF 1.4 invoice generator (<5ms) & 28-country EU VAT/W-8BEN compliance oracle.
 - [IsraBase](https://israbase.com/developers) `https://israbase.com/mcp`
   [![IsraBase MCP connector](https://glama.ai/mcp/connectors/com.israbase/israbase/badges/score.svg)](https://glama.ai/mcp/connectors/com.israbase/israbase)
   🔓 - Israeli company, nonprofit and partnership registry from data.gov.il: search by name, number, city, year or type.
