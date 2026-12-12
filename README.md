@@ -6012,6 +6012,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SocialAPIs](https://socialapis.io) `https://mcp.socialapis.io/mcp`
   [![SocialAPIs MCP connector](https://glama.ai/mcp/connectors/io.github.SocialAPIsHub/social-media-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SocialAPIsHub/social-media-api)
   🔓 - Read public Facebook and Instagram pages, posts, groups, ads, Marketplace and reels; tool calls need a free API key.
+- [SocialBatchAPI](https://socialbatchapi.com) `https://socialbatchapi.com/mcp`
+  [![SocialBatchAPI MCP connector](https://glama.ai/mcp/connectors/com.socialbatchapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.socialbatchapi/mcp)
+  🔓 - Public posts, profiles, comments, search and transcripts from 11 platforms, including TikTok, Douyin and RedNote; tool calls need an API key or OAuth sign-in.
 - [SocialBu](https://socialbu.com/mcp-server) `https://socialbu.com/mcp`
   [![SocialBu MCP connector](https://glama.ai/mcp/connectors/io.github.usamaejaz/socialbu-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usamaejaz/socialbu-mcp)
   🔐 - Create, schedule, publish, and analyze social media content; manage accounts, teams, and automations.
