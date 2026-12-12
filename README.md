@@ -2541,6 +2541,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GasNow](https://gasnow.tools/mcp.html) `https://mcp.gasnow.tools/mcp`
   [![GasNow MCP connector](https://glama.ai/mcp/connectors/io.github.j0n777/gasnow/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.j0n777/gasnow)
   🔓 - Live gas prices, Bitcoin fees, USD cost to send USDT on 12 networks, exchange withdrawal fees.
+- [GasPulse x402](https://gaspulse.psyverse.fun) `https://gaspulse.psyverse.fun/mcp`
+  [![GasPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/gaspulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/gaspulse-x402)
+  🔓 - Base L2 & EVM EIP-1559 gas fee percentiles, 5-chain tx USD estimator & zero-key ERC-20 balance scanner via MCP or x402 Base USDC.
 - [Gemral Edge](https://www.gemral.com/edge) `https://mcp.gemral.com/mcp`
   [![Gemral Edge MCP connector](https://glama.ai/mcp/connectors/io.github.gemral-edge/gemral-edge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gemral-edge/gemral-edge)
   🔐 - Point-in-time US public records: federal contracts, congressional and insider trades, lobbying, tied to tickers.
@@ -2897,6 +2900,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SODAX](https://docs.sodax.com/builders-mcp) `https://builders.sodax.com/mcp`
   [![SODAX MCP connector](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp)
   🔓 - Live cross-network DeFi data: chains, tokens, swap quotes, money market rates, intent lookups and SDK docs.
+- [SolPulse x402](https://solpulse.psyverse.fun) `https://solpulse.psyverse.fun/mcp`
+  [![SolPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/solpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/solpulse-x402)
+  🔓 - Zero-key Solana mainnet priority-fee percentiles, Jito bundle tip floor, tx balance deltas & SPL mint rug audit via MCP or x402 Base USDC.
 - [Sorgera E-Invoicing](https://services.sorgera.com/docs/agents) `https://services.sorgera.com/api/mcp`
   [![Sorgera E-Invoicing MCP connector](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp)
   🔓 - Validate Peppol, PINT, ZUGFeRD, Factur-X and KSeF e-invoices (API key); free Peppol lookup and credit rates.
