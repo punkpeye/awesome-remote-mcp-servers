@@ -6228,6 +6228,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [Pyatitonka](https://pyatitonka.ru) `https://pyatitonka.ru/mcp`
+  [![Pyatitonka MCP connector](https://glama.ai/mcp/connectors/ru.pyatitonka/pyatitonka/badges/score.svg)](https://glama.ai/mcp/connectors/ru.pyatitonka/pyatitonka)
+  🔓 - Search 270+ commercial trucks in Russia (3.5t–12t) with RUB prices, specs, and leasing calculator.
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
   [![Travel Risk API MCP connector](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api)
   🔐 - Country risk scores, government travel advisories, disaster and conflict alerts, flight status and in-flight Wi-Fi.
