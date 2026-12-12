@@ -5393,6 +5393,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Loker Dollar Jobs](https://lokerdollar.com/en/developers) `https://mcp.lokerdollar.com/mcp`
   [![Loker Dollar Jobs MCP connector](https://glama.ai/mcp/connectors/com.lokerdollar/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.lokerdollar/jobs)
   🔓 - Search remote and Indonesia-friendly jobs and read job details, free with no sign-up.
+- [Loppee](https://loppee.com/developers) `https://loppee.com/mcp/discovery`
+  [![Loppee MCP connector](https://glama.ai/mcp/connectors/com.loppee/loppee/badges/score.svg)](https://glama.ai/mcp/connectors/com.loppee/loppee)
+  🔓 - Loppee is the hub where local businesses and their customers meet, with their AI agents.
 - [looot](https://looot.ai) `https://api.looot.ai/mcp`
   [![looot MCP connector](https://glama.ai/mcp/connectors/ai.looot/looot/badges/score.svg)](https://glama.ai/mcp/connectors/ai.looot/looot)
   🔐 - Search, price and run 2,500+ data endpoints from 90+ providers with one key and a prepaid balance.
