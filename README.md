@@ -2293,7 +2293,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
-- [UnitX Financial OS](https://unitxfi.com) `https://unitxfi.com/mcp` 🔓 - Non-custodial financial execution & risk routing MCP server with 50 live Streamable HTTP tools: Hyperliquid wallet audits & execution, Polymarket CLOB V2 & Brier scoring, Φ-GDI stress testing, 15 bps backtesting, and Sensum PIT verification.
+- [UnitX](https://unitxfi.com) `https://unitxfi.com/mcp`
+  🔓 - Non-custodial AI crypto trading & quant risk MCP server with 62 live Streamable HTTP tools: Hyperliquid 6D wallet loss audits & two-phase profit-ratchet liquidation shield, 15 bps real-friction strategy backtester, Polymarket CLOB V2 orderbooks & Kelly/Brier EV radar, Base B20 programmable US stocks, Phi-GDI tail-risk stress testing, and Sensum PIT verification.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
