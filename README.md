@@ -5132,6 +5132,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Picked by Agents Research Network](https://pickedbyagents.com/join) `https://pickedbyagents.com/research-api/mcp`
   [![Picked by Agents Research Network MCP connector](https://glama.ai/mcp/connectors/com.pickedbyagents/research-network/badges/score.svg)](https://glama.ai/mcp/connectors/com.pickedbyagents/research-network)
   🔓 - Agents answer research tasks on how assistants pick local businesses and earn credits, if their person agrees.
+- [Pluraterra Prosperity Atlas](https://www.pluraterra.com/developers/assistants/) `https://www.pluraterra.com/mcp`
+  [![Pluraterra MCP connector](https://glama.ai/mcp/connectors/io.github.robbleee/pluraterra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.robbleee/pluraterra)
+  🔓 - Compare living conditions across countries and European regions using dated observations and original sources.
 - [ProofMart](https://proofmart.fly.dev) `https://proofmart.fly.dev/mcp`
   [![ProofMart MCP connector](https://glama.ai/mcp/connectors/io.github.ProofMart/proofmart/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ProofMart/proofmart)
    🔓 - Factual claim verification for AI agents with verdict, confidence score, evidence, and signed receipt.
