@@ -5637,6 +5637,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgenticRail](https://agenticrail.nz/docs/) `https://mcp.agenticrail.nz/`
   [![AgenticRail MCP connector](https://glama.ai/mcp/connectors/nz.agenticrail/gate/badges/score.svg)](https://glama.ai/mcp/connectors/nz.agenticrail/gate)
   🔓 - Gate for AI agent steps: ALLOW or DENY before a step runs, sealed into signed receipts that verify offline.
+- [Airdrop Terverifikasi Safety Checks](https://airdropterverifikasi.com/api-cek-kontrak) `https://api.airdropterverifikasi.com/mcp`
+  [![Airdrop Terverifikasi Safety Checks MCP connector](https://glama.ai/mcp/connectors/com.airdropterverifikasi/api/badges/score.svg)](https://glama.ai/mcp/connectors/com.airdropterverifikasi/api)
+  🔓 - Pay-per-call BSC contract, token approval and phishing-link safety checks via x402 USDC on Base.
 - [APIR Agent Verification](https://apir.ai/developers) `https://apir.ai/api/mcp`
   [![APIR Agent Verification MCP connector](https://glama.ai/mcp/connectors/ai.apir/verify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.apir/verify)
   🔓 - Verify an AI agent's signed credential and the human mandate behind it; keys are public for offline checks.
