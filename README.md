@@ -2314,6 +2314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Autoview](https://autoview.com/) `https://api.autoview.com/mcp/`
   [![Autoview MCP connector](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp)
   🔓 - Trade across 22+ exchanges and brokers; dry-run by default, live trading on Kraken and Crypto.com.
+- [B2B x402 Intelligence Gateway](https://b2b-x402-gateway.lushha21.workers.dev/) `https://b2b-x402-gateway.lushha21.workers.dev/mcp`
+  [![B2B x402 Intelligence Gateway MCP connector](https://glama.ai/mcp/connectors/io.github.buibuibui9527/b2b-x402-mcp-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.buibuibui9527/b2b-x402-mcp-gateway)
+  🔓 - 84 zero-key B2B, DeFi, rug-pull, 10-language CVE, IMF macro, SEC EDGAR & Polymarket APIs via MCP & x402.
 - [BankRegReports](https://www.bankregreports.com/mcp/) `https://api.bankregreports.com/api/mcp/`
   [![BankRegReports MCP connector](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports/badges/score.svg)](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports)
   🔓 - US bank and credit union data from call reports, UBPR, FDIC, NCUA and SEC filings: profiles, peers and screens.
