@@ -1744,6 +1744,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool for Image Conversion](https://pagespool.com) `https://api.pagespool.com/mcp/imageconversion/`
+  [![Pagespool for Image Conversion MCP connector](https://glama.ai/mcp/connectors/com.pagespool/image-conversion/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/image-conversion)
+  🔓 - Image converter: HEIC to JPG, WebP to PNG, AVIF, TIFF and more, from a file or a link.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
