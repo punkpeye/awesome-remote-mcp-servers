@@ -6465,6 +6465,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [What's Up In](https://whatsupin.ai/agents/) `https://whatsupin.ai/mcp`
   [![What's Up In MCP connector](https://glama.ai/mcp/connectors/ai.whatsupin/events/badges/score.svg)](https://glama.ai/mcp/connectors/ai.whatsupin/events)
   🔓 - Upcoming local events in 14 US cities by date, topic, neighborhood or artist, each linked to its source.
+- [whentofly](https://whentofly.io) `https://whentofly.io/mcp?ch=awesome-remote`
+  [![whentofly MCP connector](https://glama.ai/mcp/connectors/io.github.dimabalony/whentofly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dimabalony/whentofly)
+  🔓 - Flexible-date flight search with fare estimates, price-level context and booking links.
 - [Your Next Tours](https://yournext.tours/ai-assistant-integration/) `https://api.yournext.tours/api/mcp/guide`
   [![Your Next Tours MCP connector](https://glama.ai/mcp/connectors/tours.yournext/guide/badges/score.svg)](https://glama.ai/mcp/connectors/tours.yournext/guide)
   🔐 - Tour guide workspace: turn a PDF or web page into a tour program, open trips, add guests and edit your site.
