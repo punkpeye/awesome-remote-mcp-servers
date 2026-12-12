@@ -2340,7 +2340,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Live yields for BTC, ETH, stablecoins and 60+ assets across DeFi and CeFi, risk-ranked with an A-D grade each.
 - [bitemporal.dev](https://bitemporal.dev/docs) `https://bitemporal.dev/mcp`
   [![bitemporal.dev MCP connector](https://glama.ai/mcp/connectors/dev.bitemporal/pit-parquet-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/dev.bitemporal/pit-parquet-catalog)
-  🔓 - Point-in-time AS OF slices and aggregations across 49 SEC, EPA, WARN, energy and drug datasets; free preview.
+  🔓 - Zero-lookahead Point-in-Time AS OF slices and SQL aggregations across 111 Parquet datasets (survivorship-free SEC XBRL & filings, BLS macro revisions, Treasury/Fed, grids, drug shortages & GPU spot pricing); free discovery and previews.
 - [Bitquery](https://bitquery.io/products/bitquery-mcp-server) `https://mcp.bitquery.io`
   [![Bitquery MCP connector](https://glama.ai/mcp/connectors/io.bitquery/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.bitquery/mcp)
   🔐 - Crypto investigations and trading data: fund tracing, address labels, AML risk, DEX trades, OHLCV and trader PnL.
