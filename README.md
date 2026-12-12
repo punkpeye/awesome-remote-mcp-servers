@@ -3248,6 +3248,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shared Forest](https://sharedforest.com) `https://sharedforest.com/mcp`
   [![Shared Forest MCP connector](https://glama.ai/mcp/connectors/io.github.ArneFfm/shared-forest/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ArneFfm/shared-forest)
   🔓 - Plant one tree a day in a shared illustrated forest, read its stats, and sponsor trees with OAuth.
+- [SlotDrop App](https://slotdropapp.com/mcp.html) `https://slotdropapp.com/mcp/`
+  [![SlotDrop App MCP connector](https://glama.ai/mcp/connectors/com.slotdropapp/slotdrop/badges/score.svg)](https://glama.ai/mcp/connectors/com.slotdropapp/slotdrop)
+  🔓 - Published RTP and max win for 2,000+ slots, blackjack basic strategy and roulette bet maths. Read-only.
 - [Social Casino Index](https://socialcasinoindex.com/data/) `https://mcp.socialcasinoindex.com/mcp`
   [![Social Casino Index MCP connector](https://glama.ai/mcp/connectors/com.socialcasinoindex/toplist/badges/score.svg)](https://glama.ai/mcp/connectors/com.socialcasinoindex/toplist)
   🔓 - Daily-checked US social casino toplist: signup bonuses, payout times, redemption minimums and sources.
