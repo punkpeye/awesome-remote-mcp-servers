@@ -3086,6 +3086,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [x402-agent-data](https://x402-agent.majighufron.workers.dev) `https://x402-agent.majighufron.workers.dev/mcp`
   [![x402-agent-data MCP connector](https://glama.ai/mcp/connectors/io.github.AjiGhufron9999/x402-agent-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AjiGhufron9999/x402-agent-data)
   🔓 - On-chain data: ERC-20 reports, contract DD, pool depth and wallet activity; USDC per call via x402.
+- [x402-seller](https://x402-seller-m8nx.onrender.com) `https://x402-seller-m8nx.onrender.com/mcp`
+  [![x402-seller MCP connector](https://glama.ai/mcp/connectors/io.github.wyattpalm2-eng/x402-seller/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wyattpalm2-eng/x402-seller)
+  🔓 - Rug check, honeypot check and an A-F token safety grade for EVM and Solana tokens; free daily demo, x402 API.
 - [YABA](https://yaba.day) `https://app.yaba.day/mcp`
   [![YABA MCP connector](https://glama.ai/mcp/connectors/day.yaba/yaba/badges/score.svg)](https://glama.ai/mcp/connectors/day.yaba/yaba)
   🔐 - Family budget for couples: read spending, budget pace, bills and balances; add or fix entries if allowed.
