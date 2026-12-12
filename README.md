@@ -1687,6 +1687,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Traffic Parrot](https://trafficparrot.com/ai/agent-trial.html) `https://mcp.trafficparrot.com/`
   [![Traffic Parrot MCP connector](https://glama.ai/mcp/connectors/com.trafficparrot/public/badges/score.svg)](https://glama.ai/mcp/connectors/com.trafficparrot/public)
   🔓 - Traffic Parrot simulates APIs and messaging. Request or withdraw a trial, read docs, send feedback.
+- [TrendMark](https://trendmark.app) `https://trendmark.app/api/mcp`
+  [![TrendMark MCP connector](https://glama.ai/mcp/connectors/app.trendmark/trendmark/badges/score.svg)](https://glama.ai/mcp/connectors/app.trendmark/trendmark)
+  🔐 - Daily usage data for AI coding tools and dev packages (npm, PyPI, Homebrew, OpenRouter), plus build ideas with evidence.
 - [TweakThis](https://tweakthis.io/docs/mcp) `https://tweakthis.io/mcp`
   [![TweakThis MCP connector](https://glama.ai/mcp/connectors/io.tweakthis/tweak-this/badges/score.svg)](https://glama.ai/mcp/connectors/io.tweakthis/tweak-this)
   🔐 - Read, claim and resolve UI feedback left on your website: the note, element selectors and a screenshot.
