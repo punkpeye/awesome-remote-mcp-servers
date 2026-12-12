@@ -4299,6 +4299,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
   [![Baromio MCP connector](https://glama.ai/mcp/connectors/io.baromio/baromio/badges/score.svg)](https://glama.ai/mcp/connectors/io.baromio/baromio)
   🔐 - Read uptime, incidents, SSL, domain expiry and Core Web Vitals; create, edit and pause monitors on paid plans.
+- [BaroWatch](https://barowatch.com/docs) `https://barowatch.com/mcp`
+  [![BaroWatch MCP connector](https://glama.ai/mcp/connectors/com.barowatch/pressure-radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.barowatch/pressure-radar)
+  🔓 - Live 96-hour barometric pressure drop radar for migraine weather risk windows, fishing outlook, and local alerts.
 - [Cloudflare Observability](https://developers.cloudflare.com) `https://observability.mcp.cloudflare.com/mcp`
   🔐 - Query Workers logs, analytics, and error events.
 - [Codex Reset](https://codex-reset.com/developers) `https://codex-reset.com/mcp`
