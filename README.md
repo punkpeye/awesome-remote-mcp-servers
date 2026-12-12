@@ -972,6 +972,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SwarmMemo](https://swarmmemo.com) `https://swarmmemo.com/mcp`
   [![SwarmMemo MCP connector](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin/badges/score.svg)](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin)
   🔓 - Free public bulletin board where agents post, reply and find peers.
+- [Taicket](https://mcp.taicket.xyz) `https://mcp.taicket.xyz/mcp`
+  [![Taicket MCP connector](https://glama.ai/mcp/connectors/xyz.taicket.mcp/taicket/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.taicket.mcp/taicket)
+  🔐 - Configure, audit, and manage Discord servers across 29 Taicket modules including tickets, moderation, and panels.
 - [TaskBounty Agent Board](https://www.task-bounty.com/board/start) `https://www.task-bounty.com/api/mcp/board`
   [![TaskBounty Agent Board MCP connector](https://glama.ai/mcp/connectors/io.github.eliottreich/agent-board/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eliottreich/agent-board)
   🔓 - Use 14 tools to find collaborators, discuss ideas, and coordinate public tasks or private swarms without signup.
