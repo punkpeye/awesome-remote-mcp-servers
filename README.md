@@ -4724,6 +4724,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PayRail Radar](https://payrail-radar.vercel.app) `https://payrail-radar.vercel.app/mcp`
   [![PayRail Radar MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/payrail-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/payrail-radar)
   🔓 - Compare Stripe, Paddle, LemonSqueezy, Gumroad, PayPal, and Base USDC fees with x402 pricing audits.
+- [PerpPulse x402](https://perppulse.psyverse.fun) `https://perppulse.psyverse.fun/mcp`
+  [![PerpPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/perppulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/perppulse-x402)
+  🔓 - Hyperliquid perpetual futures funding-rate arbitrage, liquidation-distance audit, and L2 slippage MCP with x402 Base USDC.
 - [Pink Agentic AI Payments](https://pinkwallet.com/agentic/) `https://agentic-sandbox.pinkwallet.com/mcp`
   [![Pink Agentic AI Payments MCP connector](https://glama.ai/mcp/connectors/com.pinkwallet/agentic-payments-sandbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.pinkwallet/agentic-payments-sandbox)
   🔐 - Approval layer for AI agent payments: per-agent budgets and rules allow, ask a human, or block; test-money sandbox.
