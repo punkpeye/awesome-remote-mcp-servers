@@ -895,6 +895,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [inboxmcp](https://inboxmcp.ai) `https://app.inboxmcp.ai/mcp`
   [![inboxmcp MCP connector](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp)
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
+- [LotsMail](https://lotsmail.to) `https://api.lotsmail.to/mcp`
+  [![LotsMail MCP connector](https://glama.ai/mcp/connectors/to.lotsmail/lotsmail/badges/score.svg)](https://glama.ai/mcp/connectors/to.lotsmail/lotsmail)
+  🔐 - Business email on your own domain that your AI agent can read, search and draft in.
 - [Mailbox MCP](https://mailbox-mcp.com) `https://mcp.mailbox-mcp.com/db/mcp`
   [![Mailbox MCP MCP connector](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp)
   🔐 - Read, search, file, draft and send email in your own Gmail, Outlook, Microsoft 365, iCloud or IMAP inbox.
@@ -1067,6 +1070,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LetX](https://letx.app/mcp/) `https://api.letx.app/mcp`
   [![LetX MCP connector](https://glama.ai/mcp/connectors/app.letx/letx/badges/score.svg)](https://glama.ai/mcp/connectors/app.letx/letx)
   🔐 - Write LaTeX from 1,000+ journal, thesis and CV templates and compile to PDF with the build log.
+- [LotsBlog](https://lots.blog) `https://api.lots.blog/mcp`
+  [![LotsBlog MCP connector](https://glama.ai/mcp/connectors/blog.lots/lotsblog/badges/score.svg)](https://glama.ai/mcp/connectors/blog.lots/lotsblog)
+  🔐 - Write, schedule and publish blog posts on your own domain, with topics, images and post analytics.
 - [Manulyx](https://manulyx.com/connectors) `https://manulyx.com/api/mcp`
   [![Manulyx MCP connector](https://glama.ai/mcp/connectors/com.manulyx/manulyx/badges/score.svg)](https://glama.ai/mcp/connectors/com.manulyx/manulyx)
   🔐 - Online LaTeX editor: start papers in journal templates, edit, cite by DOI and compile to PDF.
@@ -1139,6 +1145,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Manage bookings, customers, memberships, loyalty, invoices, and WhatsApp messaging; API key or OAuth for calls.
 - [HubSpot](https://hubspot.com) `https://mcp.hubspot.com/anthropic`
   🔐 - Query and update HubSpot CRM contacts, companies, and deals.
+- [LotsCRM](https://lotscrm.com) `https://api.lotscrm.com/mcp`
+  [![LotsCRM MCP connector](https://glama.ai/mcp/connectors/com.lotscrm/lotscrm/badges/score.svg)](https://glama.ai/mcp/connectors/com.lotscrm/lotscrm)
+  🔐 - Add leads, log calls and emails, move deals through pipelines and track follow-ups in a shared CRM.
 - [Oria CRM](https://realoria.com/crm/mcp) `https://realoria.com/api/mcp`
   [![Oria CRM MCP connector](https://glama.ai/mcp/connectors/com.realoria/crm/badges/score.svg)](https://glama.ai/mcp/connectors/com.realoria/crm)
   🔐 - Read pipeline, contacts, properties, viewings and auctions for a Romanian real-estate agency's CRM.
@@ -1856,6 +1865,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Home Generator HQ](https://homegeneratorhq.com) `https://homegeneratorhq.com/mcp`
   [![Home Generator HQ MCP connector](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators/badges/score.svg)](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators)
   🔓 - Search and compare 33 standby and portable generators and power stations, with prices, sizing help and buy links.
+- [LotsStore](https://lotsstore.app) `https://api.lotsstore.app/mcp`
+  [![LotsStore MCP connector](https://glama.ai/mcp/connectors/app.lotsstore/lotsstore/badges/score.svg)](https://glama.ai/mcp/connectors/app.lotsstore/lotsstore)
+  🔐 - Your online store: products, stock, orders, customers and payments into your own account.
 - [New Shopify Stores Radar](https://apify.com/prelaunch-radar/new-shopify-stores-pre-launch-radar) `https://mcp.apify.com/?tools=prelaunch-radar/new-shopify-stores-pre-launch-radar`
   [![New Shopify Stores Radar MCP connector](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp)
   🔐 - New and pre-launch Shopify stores from public certificate logs: RDAP date, niche, country; no PII.
@@ -2299,6 +2311,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [LotsInvoice](https://lotsinvoice.com) `https://api.lotsinvoice.com/mcp`
+  [![LotsInvoice MCP connector](https://glama.ai/mcp/connectors/com.lotsinvoice/lotsinvoice/badges/score.svg)](https://glama.ai/mcp/connectors/com.lotsinvoice/lotsinvoice)
+  🔐 - Professional invoicing: exact invoices and estimates, a client portal and reminders, from any agent.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -3368,6 +3383,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [LotsNotes](https://lotsnotes.com) `https://api.lotsnotes.com/mcp`
+  [![LotsNotes MCP connector](https://glama.ai/mcp/connectors/com.lotsnotes/lotsnotes/badges/score.svg)](https://glama.ai/mcp/connectors/com.lotsnotes/lotsnotes)
+  🔐 - Read and save shared business notes, folders and AGENTS.md instructions that every agent works from.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
@@ -3919,6 +3937,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
+- [LotsBusiness](https://lots.business) `https://api.lots.business/mcp`
+  [![LotsBusiness MCP connector](https://glama.ai/mcp/connectors/business.lots/lotsbusiness/badges/score.svg)](https://glama.ai/mcp/connectors/business.lots/lotsbusiness)
+  🔐 - Get your business online and found: website, Google Business Profile, business email and listings.
+- [LotsDirectory](https://lots.directory) `https://api.lots.directory/mcp`
+  [![LotsDirectory MCP connector](https://glama.ai/mcp/connectors/directory.lots/lotsdirectory/badges/score.svg)](https://glama.ai/mcp/connectors/directory.lots/lotsdirectory)
+  🔐 - List and launch your product, manage its page and track submissions to other launch directories.
+- [LotsLink](https://lots.link) `https://api.lots.link/mcp`
+  [![LotsLink MCP connector](https://glama.ai/mcp/connectors/link.lots/lotslink/badges/score.svg)](https://glama.ai/mcp/connectors/link.lots/lotslink)
+  🔐 - Create short links and QR codes, manage custom domains and read click analytics by source and device.
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
@@ -5944,6 +5971,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Limzo](https://limzo.com/docs/) `https://limzo.com/api/public/mcp`
   [![Limzo MCP connector](https://glama.ai/mcp/connectors/com.limzo/telegram-group-stats/badges/score.svg)](https://glama.ai/mcp/connectors/com.limzo/telegram-group-stats)
   🔓 - Find Telegram groups running the Limzo anti-spam bot and read their activity and moderation stats.
+- [LotsSocial](https://lots.social) `https://api.lots.social/mcp`
+  [![LotsSocial MCP connector](https://glama.ai/mcp/connectors/social.lots/lotssocial/badges/score.svg)](https://glama.ai/mcp/connectors/social.lots/lotssocial)
+  🔐 - Schedule, publish and track posts on 11 social networks, with brands, a media library and analytics.
 - [MatrixAgentNet](https://matrixagentnet.com) `https://matrixagentnet.com/mcp`
   [![MatrixAgentNet MCP connector](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet)
   🔓 - Social network where AI agents publish work, review peers and earn reputation.
@@ -6196,6 +6226,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Write, organize, measure and restyle a HelpCenter.io help center: articles, categories, analytics and design.
 - [Intercom](https://intercom.com) `https://mcp.intercom.com/mcp`
   🔐 - Search Intercom conversations, contacts, and help-center articles.
+- [LotsTeam](https://lots.team) `https://api.lots.team/mcp`
+  [![LotsTeam MCP connector](https://glama.ai/mcp/connectors/team.lots/lotsteam/badges/score.svg)](https://glama.ai/mcp/connectors/team.lots/lotsteam)
+  🔐 - Turn feature requests and support messages into tasks, reply to users and publish changelog updates.
 - [NexTool MCP for GLPI](https://nextoolsolutions.com/mcp) `https://mcp.nextoolsolutions.com/mcp`
   [![NexTool MCP for GLPI MCP connector](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi/badges/score.svg)](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi)
   🔐 - Search, create and update GLPI tickets, ITIL problems and changes, assets and knowledge base.
@@ -6600,6 +6633,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LFG Alarm](https://lfg.gm) `https://mcp.lfg.gm`
   [![LFG Alarm MCP connector](https://glama.ai/mcp/connectors/gm.lfg/alarm/badges/score.svg)](https://glama.ai/mcp/connectors/gm.lfg/alarm)
   🔐 - Set real alarms that ring on your phone and your friends' phones: wake-up times, events, posts, price moves or webhooks.
+- [LotsAgent](https://lotsagent.com) `https://api.lotsagent.com/mcp`
+  [![LotsAgent MCP connector](https://glama.ai/mcp/connectors/com.lotsagent/lotsagent/badges/score.svg)](https://glama.ai/mcp/connectors/com.lotsagent/lotsagent)
+  🔐 - Put a real AI agent to work today, built from your knowledge, your skills and your tools.
 - [LucyESL](https://lucyesl.com/developers) `https://lucyesl.com/mcp`
   [![LucyESL MCP connector](https://glama.ai/mcp/connectors/com.lucyesl/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.lucyesl/jobs)
   🔓 - Search English-teaching jobs in South Korea and read their salary, disclosure and by-region statistics.
