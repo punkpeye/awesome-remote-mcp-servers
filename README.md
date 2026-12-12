@@ -5453,6 +5453,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PeopleSearch.im](https://peoplesearch.im/mcp) `https://peoplesearch.im/api/mcp`
   [![PeopleSearch.im MCP connector](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder/badges/score.svg)](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder)
   🔓 - Search people and companies in plain English and get verified work emails; tool calls sign in with OAuth or an API key.
+- [PlacePulse x402](https://places.psyverse.fun) `https://places.psyverse.fun/mcp`
+  [![PlacePulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/placepulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/placepulse-x402)
+  🔓 - Zero-key OpenStreetMap local business search, Open-Meteo global weather & US AQI, and Haversine geo-distance matrix via MCP or x402 Base USDC.
 - [Pollar News](https://mcp.pollar.news/) `https://mcp.pollar.news/mcp`
   [![Pollar News MCP connector](https://glama.ai/mcp/connectors/news.pollar/pollar-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.pollar/pollar-news)
   🔓 - Independent European news in four languages: search with sources, explainers with maps, briefs and live stories.
@@ -5727,6 +5730,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [IP99](https://ip99.com/) `https://ip99.com/mcp`
   [![IP99 MCP connector](https://glama.ai/mcp/connectors/com.ip99/ip99/badges/score.svg)](https://glama.ai/mcp/connectors/com.ip99/ip99)
   🔓 - IP risk and geolocation lookup where every verdict carries the age of its evidence.
+- [IpPulse x402](https://ippulse.psyverse.fun) `https://ippulse.psyverse.fun/mcp`
+  [![IpPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/ippulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/ippulse-x402)
+  🔓 - Zero-key IP geolocation, ASN/BGP, 14,269 cloud/Tor/Spamhaus DROP CIDRs & 25-IP fraud risk screening via MCP or x402 Base USDC.
 - [ISMS Copilot](https://www.ismscopilot.com/mcp?ref=awesome-remote) `https://account.ismscopilot.com/v1/account/mcp`
   [![ISMS Copilot MCP connector](https://glama.ai/mcp/connectors/io.github.tristanroth1/ismscopilot-account/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tristanroth1/ismscopilot-account)
   🔐 - The compliance specialist your AI calls: ISO 27001, SOC 2, GDPR, NIS 2, DORA and more.
