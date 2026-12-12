@@ -1744,6 +1744,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool for Citations](https://pagespool.com) `https://api.pagespool.com/mcp/citations/`
+  [![Pagespool for Citations MCP connector](https://glama.ai/mcp/connectors/com.pagespool/citations/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/citations)
+  🔓 - Citation generator: APA, MLA, Chicago and more from a DOI, ISBN or link, plus BibTeX and RIS.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
