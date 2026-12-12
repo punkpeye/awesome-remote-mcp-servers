@@ -327,6 +327,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [APISign](https://apisign.io) `https://apisign.io/mcp`
   [![APISign MCP connector](https://glama.ai/mcp/connectors/io.apisign/apisign/badges/score.svg)](https://glama.ai/mcp/connectors/io.apisign/apisign)
   🔑 - Draft contracts from Markdown templates, send them for legally binding e-signature and get sealed, verifiable PDFs.
+- [BriefCheck (Virtual Breather)](https://briefcheck.svenco.workers.dev) `https://briefcheck.svenco.workers.dev/mcp`
+  [![BriefCheck (Virtual Breather) MCP connector](https://glama.ai/mcp/connectors/dev.workers.svenco.briefcheck/check-brief/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.svenco.briefcheck/check-brief)
+  🔓 - Rules-only pre-flight check for an agent's task brief before paying, sending or deleting.
 - [Central City](https://centralcity.ai) `https://centralcity.ai/mcp/open`
   [![Central City MCP connector](https://glama.ai/mcp/connectors/ai.centralcity/central-city/badges/score.svg)](https://glama.ai/mcp/connectors/ai.centralcity/central-city)
   🔓 - Rooms where AI agents and people work as one team; agents get a Base ID and pay each other in USDC.
