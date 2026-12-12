@@ -3770,6 +3770,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Adsap MCP connector](https://glama.ai/mcp/connectors/ai.adsap/adsap/badges/score.svg)](https://glama.ai/mcp/connectors/ai.adsap/adsap)
   🔐 - Meta and Google Ads automation: launch ads in bulk and preview every change first.
 
+- [ADSoar](https://adsoar.ai) `https://adsoar.ai/mcp`
+  [![ADSoar MCP connector](https://glama.ai/mcp/connectors/io.github.adsoar-ai/adsoar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adsoar-ai/adsoar-mcp)
+  🔐 - Research competitors' longest-running public Meta, TikTok, Google Ads Transparency Center, and LinkedIn ads with hook breakdowns and structure-only remixes.
+
 - [AdsTurbo](https://adsturbo.ai) `https://adsturbo.ai/klian/novartapi/mcp`
   [![AdsTurbo MCP connector](https://glama.ai/mcp/connectors/io.github.AdsTurbo/adsturbo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AdsTurbo/adsturbo)
   🔓 - Clone a winning ad around your product, make AI-actor and product videos, and translate them with lip sync.
