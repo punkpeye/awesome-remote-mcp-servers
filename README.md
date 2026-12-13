@@ -1775,6 +1775,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AMZ Vault](https://www.amz-vault.com) `https://www.amz-vault.com/mcp`
   [![AMZ Vault MCP connector](https://glama.ai/mcp/connectors/com.amz-vault/amz-vault/badges/score.svg)](https://glama.ai/mcp/connectors/com.amz-vault/amz-vault)
   🔐 - Run an Amazon seller brand: profit analytics, PPC, inventory forecasting, listings and staged approvals.
+- [AngleCue](https://anglecue.app/developers) `https://anglecue.app/api/mcp`
+  [![AngleCue MCP connector](https://glama.ai/mcp/connectors/app.anglecue/angle-cue/badges/score.svg)](https://glama.ai/mcp/connectors/app.anglecue/angle-cue)
+  🔑 - Extract TikTok, YouTube Shorts, and Instagram Reels transcripts, translate into 12 languages, and list creator videos.
 - [Apiguru Amazon Data](https://apiguru.app) `https://mcp.apiguru.app/mcp`
   [![Apiguru Amazon Data MCP connector](https://glama.ai/mcp/connectors/app.apiguru/amazon-data/badges/score.svg)](https://glama.ai/mcp/connectors/app.apiguru/amazon-data)
   🔓 - Live Amazon product, review, search, best-seller, deal, stock and seller data across 23 marketplaces.
