@@ -1396,6 +1396,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Firedrill](https://firedrill.run/agents) `https://mcp.firedrill.run/mcp`
   [![Firedrill MCP connector](https://glama.ai/mcp/connectors/io.github.firedrill-tools/firedrill/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.firedrill-tools/firedrill)
   🔐 - Prepare AI agent simulations, scenarios and synthetic tools, and inspect saved outcomes and evidence. Free to use.
+- [Finatic Developer MCP](https://finatic.dev/docs/build-with-ai) `https://api.finatic.dev/mcp/developer`
+  [![Finatic Developer MCP connector](https://glama.ai/mcp/connectors/dev.finatic/developer/badges/score.svg)](https://glama.ai/mcp/connectors/dev.finatic/developer)
+  🔓 - Search Finatic brokerage API docs, API reference, webhook events, and broker order schemas and capabilities.
 - [Fixlight](https://fixlight.fernwaylabs.com/) `https://fixlight.fernwaylabs.com/mcp`
   [![Fixlight MCP connector](https://glama.ai/mcp/connectors/io.github.fernwaylabs/fixlight/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fernwaylabs/fixlight)
   🔓 - Checks a public web page for accessibility problems and explains each one in plain English.
