@@ -2668,7 +2668,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Build, version and audit structured financial models from your agent, and export them to Excel.
 - [LeaseProof](https://leaseproof.pages.dev) `https://leaseproof.pages.dev/mcp`
   [![LeaseProof MCP connector](https://glama.ai/mcp/connectors/dev.pages.leaseproof/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.leaseproof/mcp)
-  🔐 - Lease accounting for FRS 102, IFRS 16 and ASC 842: classification, schedules, journals and Excel workpapers.
+  🔓 - Lease accounting for FRS 102, IFRS 16 and ASC 842: classification, schedules, journals and Excel workpapers.
 - [Ledgorithm](https://ledgorithm.com) `https://ledgorithm.com/api/mcp`
   [![Ledgorithm MCP connector](https://glama.ai/mcp/connectors/com.ledgorithm/ledgorithm/badges/score.svg)](https://glama.ai/mcp/connectors/com.ledgorithm/ledgorithm)
   🔐 - Double-entry accounting for small businesses and landlords: categorize bank lines, invoices, bills, and reports.
