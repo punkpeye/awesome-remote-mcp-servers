@@ -1711,6 +1711,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UXMachine](https://uxmachine.app/en/agents?via=awesome) `https://uxmachine.app/mcp`
   [![UXMachine MCP connector](https://glama.ai/mcp/connectors/io.github.qtorb/uxmachine/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qtorb/uxmachine)
   🔐 - Measures your site in a real browser and returns verifiable observations, with evidence and limits.
+- [Verify Live State](https://creatordeskai.com/repair-loop/) `https://creatordeskai.com/mcp`
+  [![Verify Live State MCP connector](https://glama.ai/mcp/connectors/io.github.creatordeskai-prog/verify-live-state/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.creatordeskai-prog/verify-live-state)
+  🔓 - Verify a live deployment or public HTTPS response against explicit checks and get a signed receipt.
 - [Vibe Shipped](https://vibeshipped.io/agents) `https://vibeshipped.io/api/mcp`
   [![Vibe Shipped MCP connector](https://glama.ai/mcp/connectors/io.github.sorindecu/vibeshipped/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sorindecu/vibeshipped)
   🔓 - Search sourced, dated facts on AI coding tools, agent harnesses and real apps built with them.
