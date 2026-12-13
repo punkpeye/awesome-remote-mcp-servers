@@ -1582,6 +1582,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Prahari AI](https://swarnimthakre.netlify.app/) `https://prahari-ai-zkxe.onrender.com/mcp`
   [![Prahari AI MCP connector](https://glama.ai/mcp/connectors/io.github.swarnimT/prahari-ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.swarnimT/prahari-ai)
   🔓 - Analyzes Python AST call-graph blast radius and generates NVIDIA NIM pytest suites for PRs.
+- [Prompeteer](https://prompeteer.ai) `https://prompeteer.ai/mcp`
+  [![Prompeteer MCP connector](https://glama.ai/mcp/connectors/ai.prompeteer/prompeteer/badges/score.svg)](https://glama.ai/mcp/connectors/ai.prompeteer/prompeteer)
+  🔐 - Generates contextual prompts and agent skills for 140+ AI platforms, with a 16-dimension Prompt Score.
 - [Proxlai](https://proxlai.com) `https://proxlai.com/api/mcp`
   [![Proxlai MCP connector](https://glama.ai/mcp/connectors/com.proxlai/proxlai/badges/score.svg)](https://glama.ai/mcp/connectors/com.proxlai/proxlai)
   🔓 - Look up and compare verified, dated prices for 231 AI APIs in 38 markets, ranked in one unit per market.
