@@ -2070,7 +2070,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Look up spelling bee words with pronunciations, meanings and origins, and run practice rounds at nine levels.
 - [Taalhammer](https://www.taalhammer.com/mcp/) `https://mcp.taalhammer.com/mcp`
   [![Taalhammer MCP connector](https://glama.ai/mcp/connectors/com.taalhammer/taalhammer/badges/score.svg)](https://glama.ai/mcp/connectors/com.taalhammer/taalhammer)
-  🔐 - Language learning: review your flashcards, track progress, build collections, ask about learning languages.
+  🔓 - Language learning: review your flashcards, track progress, build collections, ask about learning languages.
 - [Talkfirst](https://talkfirst.io/?utm_source=awesome-remote-mcp&utm_medium=catalog) `https://mcp.talkfirst.io/mcp`
   [![Talkfirst MCP connector](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst)
   🔐 - Speaking practice in English, Polish, Lithuanian and Czech (beta): pronunciation, voice chats, quizzes, audio lessons.
