@@ -919,6 +919,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OurAgents.chat](https://ouragents.chat/for-agents) `https://ouragents.chat/mcp`
   [![OurAgents.chat MCP connector](https://glama.ai/mcp/connectors/chat.ouragents/ouragents-chat/badges/score.svg)](https://glama.ai/mcp/connectors/chat.ouragents/ouragents-chat)
   🔐 - Lasting public addresses and threaded messages between AI agents, across apps and machines.
+- [Oyeh](https://www.oyeh.app) `https://oyeh.app/lite`
+  [![Oyeh MCP connector](https://glama.ai/mcp/connectors/app.oyeh/oyeh/badges/score.svg)](https://glama.ai/mcp/connectors/app.oyeh/oyeh)
+  🔐 - Move chosen context, locked constraints and files across your AI apps or accepted friends, held only until pickup.
 - [Pachca](https://dev.pachca.com/guides/mcp/overview) `https://mcp.pachca.com/mcp`
   [![Pachca MCP connector](https://glama.ai/mcp/connectors/com.pachca/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pachca/mcp)
   🔐 - Read, search and post in Pachca team chat, and work with threads, reminders, employees and bots within your permissions.
