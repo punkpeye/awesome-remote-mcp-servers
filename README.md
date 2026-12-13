@@ -660,6 +660,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Browser Forest MCP connector](https://glama.ai/mcp/connectors/com.browserforest/browser-forest/badges/score.svg)](https://glama.ai/mcp/connectors/com.browserforest/browser-forest)
   🔑 - Undetectable cloud browser sessions; navigate, extract, click, and solve captchas on blocked sites.
 
+- [cdpfleet](https://cdpfleet.com/docs/mcp) `https://cdpfleet.com/mcp`
+  [![cdpfleet MCP connector](https://glama.ai/mcp/connectors/io.github.cdpfleet/browser/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cdpfleet/browser)
+  🔐 - Drive real cloud browsers, screenshot pages, compare them across countries and check links, errors and SEO.
+
 - [Cloudflare Browser Rendering](https://developers.cloudflare.com/browser-rendering/) `https://browser.mcp.cloudflare.com/mcp`
   🔐 - Render pages, capture screenshots, and scrape HTML from a URL.
 
