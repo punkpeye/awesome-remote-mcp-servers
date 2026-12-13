@@ -5195,6 +5195,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔎 <a name="search--data-extraction"></a>Search & Data Extraction
 
+- [reader-extract](https://reader-extract.navy-teacher.workers.dev/) `https://reader-extract.navy-teacher.workers.dev/mcp`
+  🔓 - Any URL to clean Markdown, HTML tables to rows, RSS/Atom to JSON and JSON-LD/OpenGraph metadata; stateful change detection with page history and 6-hourly scheduled watching; x402 pay-per-call in USDC on Base.
 - [1cent](https://1cent.maxzoa.ru) `https://1cent.maxzoa.ru/mcp`
   [![1cent MCP connector](https://glama.ai/mcp/connectors/ru.maxzoa/1cent/badges/score.svg)](https://glama.ai/mcp/connectors/ru.maxzoa/1cent)
   🔓 - Extract web content and metadata, map site resources and detect page changes; x402 pay-per-call.
