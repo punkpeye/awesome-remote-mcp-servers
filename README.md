@@ -1369,6 +1369,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dockyard](https://dockyard.kim1.ovh) `https://dockyard.kim1.ovh/mcp`
   [![Dockyard MCP connector](https://glama.ai/mcp/connectors/ovh.kim1.dockyard/dockyard-mcp-server-for-the-app-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ovh.kim1.dockyard/dockyard-mcp-server-for-the-app-catalog)
   🔓 - Search 790+ one-click Docker/Portainer app templates and prepare a local Docker or Portainer deploy plan.
+- [Domain Tech Stack, WHOIS/RDAP & DNS Enricher](https://apify.com/drixxpik/domain-intel-mcp) `https://mcp.apify.com/?tools=drixxpik/domain-intel-mcp`
+  [![Domain Tech Stack, WHOIS/RDAP & DNS Enricher MCP connector](https://glama.ai/mcp/connectors/io.github.drix93/domain-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drix93/domain-intel-mcp)
+  🔐 - Enrich domains with 45+ web tech signatures, MX/SPF email providers, CDN/DNS, and RDAP WHOIS registration age.
 - [Dynamic Document API](https://dynamicdocumentapi.com/docs/mcp) `https://mcp.dynamicdocumentapi.com/mcp`
   [![Dynamic Document API MCP connector](https://glama.ai/mcp/connectors/com.dynamicdocumentapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dynamicdocumentapi/mcp)
   🔐 - Render PDFs and images from templates, HTML or Markdown, and create validated XRechnung and ZUGFeRD e-invoices.
@@ -1568,6 +1571,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PDFOven](https://pdfoven.com) `https://pdfoven.com/mcp`
   [![PDFOven MCP connector](https://glama.ai/mcp/connectors/com.pdfoven/pdfoven/badges/score.svg)](https://glama.ai/mcp/connectors/com.pdfoven/pdfoven)
   🔓 - Render PDFs and PNG images from HTML, Markdown, URLs or Handlebars templates; tools need a free key (100 renders/mo).
+- [PDF to Clean Markdown, Outline & Search](https://apify.com/drixxpik/pdf-markdown-mcp) `https://mcp.apify.com/?tools=drixxpik/pdf-markdown-mcp`
+  [![PDF to Clean Markdown, Outline & Search MCP connector](https://glama.ai/mcp/connectors/io.github.drix93/pdf-markdown-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drix93/pdf-markdown-mcp)
+  🔐 - Convert public PDFs into clean, token-counted Markdown with heading inference, TOC outline, and ranked page search.
 - [Perq](https://perq.sh/agents) `https://perq.sh/mcp`
   [![Perq MCP connector](https://glama.ai/mcp/connectors/sh.perq/perq/badges/score.svg)](https://glama.ai/mcp/connectors/sh.perq/perq)
   🔓 - Find verified free AI credits, free tiers and startup programs, each with a source link and last-verified date.
