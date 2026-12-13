@@ -3734,7 +3734,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - 230,000+ Pakistani court judgments: search by issue, question, court, judge or citation; walk the citation graph.
 - [Pasal.id](https://pasal.id/hubungkan) `https://mcp.pasal.id/mcp`
   [![Pasal.id MCP connector](https://glama.ai/mcp/connectors/io.github.Aturio/pasal-id-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Aturio/pasal-id-mcp)
-  🔐 - Search 100,000+ Indonesian laws and Constitutional Court (MK) rulings with verified Pasal citations and force status.
+  🔐 - Search 200,000+ Indonesian laws and Constitutional Court (MK) rulings with verified Pasal citations and force status.
 - [Patent by Ouroboros](https://ouroborosapps.com/docs/patent) `https://patent-mcp.vercel.app/mcp`
   [![Patent by Ouroboros MCP connector](https://glama.ai/mcp/connectors/io.github.LAHutchins91/patent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LAHutchins91/patent)
   🔓 - US patent search and prior art lookup that returns only records the patent office returned; not legal advice.
