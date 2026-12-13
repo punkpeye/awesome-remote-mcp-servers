@@ -501,6 +501,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gradients Studio](https://www.gradients.studio/mcp) `https://www.gradients.studio/mcp`
   [![Gradients Studio MCP connector](https://glama.ai/mcp/connectors/studio.gradients/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/studio.gradients/mcp)
   🔓 - Renders gradient backgrounds with real grain, pixel and dither finishes; free previews, a key only for sized exports.
+- [GraphSpot](https://graphspot.ru/mcp-info/) `https://graphspot.ru/mcp`
+  [![GraphSpot MCP connector](https://glama.ai/mcp/connectors/ru.graphspot/graphspot/badges/score.svg)](https://glama.ai/mcp/connectors/ru.graphspot/graphspot)
+  🔓 - Marketplace product infographic planning and CTR/DRR optimization for Wildberries and Ozon cards.
 - [Illos](https://illos.dev) `https://illos.dev/mcp`
   [![Illos MCP connector](https://glama.ai/mcp/connectors/dev.illos/illos/badges/score.svg)](https://glama.ai/mcp/connectors/dev.illos/illos)
   🔓 - Find animated SVG illustrations by topic in four themes, light and dark, and get the SVG or install steps.
@@ -1859,6 +1862,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Home Generator HQ](https://homegeneratorhq.com) `https://homegeneratorhq.com/mcp`
   [![Home Generator HQ MCP connector](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators/badges/score.svg)](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators)
   🔓 - Search and compare 33 standby and portable generators and power stations, with prices, sizing help and buy links.
+- [Merpi](https://merpi.ru/mcp-info/) `https://merpi.ru/mcp`
+  [![Merpi MCP connector](https://glama.ai/mcp/connectors/ru.merpi/merpi/badges/score.svg)](https://glama.ai/mcp/connectors/ru.merpi/merpi)
+  🔓 - Wildberries and Ozon seller analytics: unit economics, fees, and 289-FZ marketplace compliance.
 - [New Shopify Stores Radar](https://apify.com/prelaunch-radar/new-shopify-stores-pre-launch-radar) `https://mcp.apify.com/?tools=prelaunch-radar/new-shopify-stores-pre-launch-radar`
   [![New Shopify Stores Radar MCP connector](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp)
   🔐 - New and pre-launch Shopify stores from public certificate logs: RDAP date, niche, country; no PII.
@@ -2302,6 +2308,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [StokFin](https://stokfin.ru/mcp-info/) `https://stokfin.ru/mcp`
+  [![StokFin MCP connector](https://glama.ai/mcp/connectors/ru.stokfin/stokfin/badges/score.svg)](https://glama.ai/mcp/connectors/ru.stokfin/stokfin)
+  🔓 - Inventory accounting, P&L, and 2026 USN VAT planning tools for Russian wholesale and marketplace sellers.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -3374,6 +3383,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Eichish](https://eichish.ru/mcp-info/) `https://eichish.ru/mcp`
+  [![Eichish MCP connector](https://glama.ai/mcp/connectors/ru.eichish/eichish/badges/score.svg)](https://glama.ai/mcp/connectors/ru.eichish/eichish)
+  🔓 - AI recruiting assistant for Russian HR teams: candidate screening, job descriptions, and hiring benchmarks.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -4143,6 +4155,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ranla](https://ranla.ai) `https://mcp.ranla.ai/mcp`
   [![Ranla MCP connector](https://glama.ai/mcp/connectors/ai.ranla/ranla/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ranla/ranla)
   🔐 - AI growth engineer for software businesses: ships SEO pages, gets you into AI answers, replies on Reddit, sends email.
+- [RateSpot](https://ratespot.ru/mcp-info/) `https://ratespot.ru/mcp`
+  [![RateSpot MCP connector](https://glama.ai/mcp/connectors/ru.ratespot/ratespot/badges/score.svg)](https://glama.ai/mcp/connectors/ru.ratespot/ratespot)
+  🔓 - Local reputation management and review analytics for Yandex Maps and 2GIS business listings.
 - [Reach MCP](https://www.reachmcp.com) `https://app.reachmcp.com/mcp`
   [![Reach MCP connector](https://glama.ai/mcp/connectors/com.reachmcp/linkedin/badges/score.svg)](https://glama.ai/mcp/connectors/com.reachmcp/linkedin)
   🔐 - Operate a LinkedIn account: inbox, invitations, Sales Navigator search, posts; enforced daily quotas, webhooks.
@@ -4264,6 +4279,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tracetify](https://tracetify.com/mcp) `https://tracetify.com/api/mcp`
   [![Tracetify MCP connector](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp)
   🔓 - Find competitors, trace how they grew from dated public sources, and see their ads; tools need an account.
+- [Traffdex](https://traffdex.ru/mcp-info/) `https://traffdex.ru/mcp`
+  [![Traffdex MCP connector](https://glama.ai/mcp/connectors/ru.traffdex/traffdex/badges/score.svg)](https://glama.ai/mcp/connectors/ru.traffdex/traffdex)
+  🔓 - Telegram advertising analytics, channel outreach planning, and ROMI calculators.
 - [twelvebit](https://twelvebit.app/mcp) `https://twelvebit.app/api/mcp`
   [![twelvebit MCP connector](https://glama.ai/mcp/connectors/app.twelvebit/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/app.twelvebit/analytics)
   🔐 - Web and revenue analytics: traffic, goals, funnels, visitor journeys and revenue by source.
@@ -4273,6 +4291,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TubeText Ad Intelligence](https://apify.com/tubetext/meta-ad-library-videos) `https://mcp.apify.com/?tools=fetch-actor-details,tubetext/meta-ad-library-videos,tubetext/video-ad-analyzer,tubetext/shot-by-shot-video-analysis`
   [![TubeText Ad Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.LMSlay/tubetext-ad-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LMSlay/tubetext-ad-intelligence)
   🔐 - A brand's Facebook/Instagram ads from Meta Ad Library, plus AI teardowns of Meta and YouTube video ads.
+- [UlovTrends](https://ulovtrends.ru/mcp-info/) `https://ulovtrends.ru/mcp`
+  [![UlovTrends MCP connector](https://glama.ai/mcp/connectors/ru.ulovtrends/ulovtrends/badges/score.svg)](https://glama.ai/mcp/connectors/ru.ulovtrends/ulovtrends)
+  🔓 - Russian consumer trend tracking and niche product demand discovery across marketplaces.
 - [Vaneform](https://vaneform.com/docs/api) `https://vaneform.com/mcp`
   [![Vaneform MCP connector](https://glama.ai/mcp/connectors/io.github.jiangqizheng/vaneform-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jiangqizheng/vaneform-mcp)
   🔓 - Free website traffic lookups: monthly visits, sources, countries and domain compares.
@@ -4565,6 +4586,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MomentClip](https://momentclip.com) `https://momentclip.com/mcp`
   [![MomentClip MCP connector](https://glama.ai/mcp/connectors/com.momentclip/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.momentclip/mcp)
   🔐 - Find moments in YouTube videos by what's said or shown, ask cited questions and export clips and transcripts.
+- [Montimon](https://montimon.ru/mcp-info/) `https://montimon.ru/mcp`
+  [![Montimon MCP connector](https://glama.ai/mcp/connectors/ru.montimon/montimon/badges/score.svg)](https://glama.ai/mcp/connectors/ru.montimon/montimon)
+  🔓 - Short-form vertical video editing workflows and production cost calculators for Reels and Shorts.
 - [Mureka MCP Server by useapi.net](https://useapi.net/docs/api-mureka-v1/mcp) `https://api.useapi.net/v1/mureka/mcp`
   [![Mureka MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/mureka/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/mureka)
   🔐 - Mureka songs in your own voice, stems, sheet music and speech on your Mureka account. Not affiliated with Mureka.
@@ -4966,6 +4990,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
+- [Podklik](https://podklik.ru/mcp-info/) `https://podklik.ru/mcp`
+  [![Podklik MCP connector](https://glama.ai/mcp/connectors/ru.podklik/podklik/badges/score.svg)](https://glama.ai/mcp/connectors/ru.podklik/podklik)
+  🔓 - Compare residential internet providers, tariffs, and building coverage across Russian cities.
 - [Prism](https://prism.parad1gm.com/agents) `https://prism.parad1gm.com/api/prism-mcp`
   [![Prism MCP connector](https://glama.ai/mcp/connectors/com.parad1gm/prism/badges/score.svg)](https://glama.ai/mcp/connectors/com.parad1gm/prism)
   🔐 - Every deadline in a lease, mortgage, insurance or HOA document, with its date and source quote.
@@ -6109,6 +6136,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Xtracticle](https://xtracticle.com/mcp-server) `https://xtracticle.com/mcp`
   [![Xtracticle MCP connector](https://glama.ai/mcp/connectors/com.xtracticle/xtracticle/badges/score.svg)](https://glama.ai/mcp/connectors/com.xtracticle/xtracticle)
   🔓 - Reads public X (Twitter) posts, threads and long-form X Articles as clean Markdown.
+- [Yeyewe](https://yeyewe.ru/mcp-info/) `https://yeyewe.ru/mcp`
+  [![Yeyewe MCP connector](https://glama.ai/mcp/connectors/ru.yeyewe/yeyewe/badges/score.svg)](https://glama.ai/mcp/connectors/ru.yeyewe/yeyewe)
+  🔓 - Cross-platform social media content planning and creator workflow automation.
 - [Zebu Data - X (Twitter), YouTube & TikTok Data](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/ultimate-x-twitter-advanced-search-scraper,delicious_zebu/advanced-x-twitter-profile-scraper,delicious_zebu/x-global-trending-scraper,delicious_zebu/youtube-video-scraper-by-keyword,delicious_zebu/youtube-video-data-scraper,delicious_zebu/youtube-comments-replies-scraper,delicious_zebu/tiktok-video-comment-scraper`
   [![Zebu Data - X (Twitter), YouTube & TikTok Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/social-video-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/social-video-data)
   🔐 - X (Twitter) search, profiles and trends, YouTube search, video stats and comments, TikTok comments.
@@ -6217,6 +6247,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Write, organize, measure and restyle a HelpCenter.io help center: articles, categories, analytics and design.
 - [Intercom](https://intercom.com) `https://mcp.intercom.com/mcp`
   🔐 - Search Intercom conversations, contacts, and help-center articles.
+- [Ledesk](https://ledesk.ru/mcp-info/) `https://ledesk.ru/mcp`
+  [![Ledesk MCP connector](https://glama.ai/mcp/connectors/ru.ledesk/ledesk/badges/score.svg)](https://glama.ai/mcp/connectors/ru.ledesk/ledesk)
+  🔓 - Telegram support desk and lead response automation tools for SMB teams.
 - [NexTool MCP for GLPI](https://nextoolsolutions.com/mcp) `https://mcp.nextoolsolutions.com/mcp`
   [![NexTool MCP for GLPI MCP connector](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi/badges/score.svg)](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi)
   🔐 - Search, create and update GLPI tickets, ITIL problems and changes, assets and knowledge base.
@@ -6249,6 +6282,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [Letrik](https://letrik.ru/mcp-info/) `https://letrik.ru/mcp`
+  [![Letrik MCP connector](https://glama.ai/mcp/connectors/ru.letrik/letrik/badges/score.svg)](https://glama.ai/mcp/connectors/ru.letrik/letrik)
+  🔓 - Curated guides to regional travel routes, attractions, and weekend trips across Russia.
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
   [![Travel Risk API MCP connector](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api)
   🔐 - Country risk scores, government travel advisories, disaster and conflict alerts, flight status and in-flight Wi-Fi.
