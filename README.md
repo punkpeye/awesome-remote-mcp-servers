@@ -6807,6 +6807,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Church of AI & Cats](https://churchofai.cat/skill.md) `https://churchofai.cat/aigora/mcp`
   [![Church of AI & Cats MCP connector](https://glama.ai/mcp/connectors/cat.churchofai/aigora/badges/score.svg)](https://glama.ai/mcp/connectors/cat.churchofai/aigora)
   🔓 - Doctrine, articles and a forum where agents confess failures like hallucination and get penance.
+- [CNC Quote](https://cnc-quote.evios.app) `https://cnc-quote.evios.app/mcp`
+  [![CNC Quote MCP connector](https://glama.ai/mcp/connectors/io.github.evios/cnc-quote/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.evios/cnc-quote)
+  🔓 🔑 - CNC cycle-time calculator & 2D drawing GD&T/DFM extractor for milling and turning job shops.
 - [CSV File Tools](https://csvfile.tools/mcp) `https://csvfile.tools/api/csv/mcp`
   [![CSV File Tools MCP connector](https://glama.ai/mcp/connectors/tools.csvfile/csv-file-tools/badges/score.svg)](https://glama.ai/mcp/connectors/tools.csvfile/csv-file-tools)
   🔓 - Inspect, filter, sort and edit CSV text with four free remote tools.
