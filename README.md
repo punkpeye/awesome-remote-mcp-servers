@@ -2948,6 +2948,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Terminal Tax](https://terminal.tax) `https://mcp.terminal.tax/v1/hosted-mcp`
   [![Terminal Tax MCP connector](https://glama.ai/mcp/connectors/tax.terminal/filing/badges/score.svg)](https://glama.ai/mcp/connectors/tax.terminal/filing)
   🔓 - Prepare a 2025 US federal Form 1040 for e-file; the person reviews, signs and pays on one hosted page.
+- [TerryCalls](https://terrycalls.com/developers) `https://terrycalls.com/api/mcp`
+  [![TerryCalls MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.terrycalls/terry-calls/badges/score.svg)](https://glama.ai/mcp/connectors/com.terrycalls/terry-calls)
+  🔐 - Live Polymarket US Bitcoin Up/Down calls (5m/15m/1h) and settled call history; not affiliated with Polymarket or Kalshi.
 - [Tessera Analytics](https://tesseralytics.dev/mcp-server) `https://tesseralytics.dev/mcp`
   [![Tessera Analytics MCP connector](https://glama.ai/mcp/connectors/dev.tesseralytics/hyperliquid-data/badges/score.svg)](https://glama.ai/mcp/connectors/dev.tesseralytics/hyperliquid-data)
   🔓 - Daily Hyperliquid perp funding, positioning and crowding across every market; tools need a free key.
