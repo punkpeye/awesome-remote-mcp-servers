@@ -1009,6 +1009,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![wacli.me MCP connector](https://glama.ai/mcp/connectors/me.wacli/whatsapp/badges/score.svg)](https://glama.ai/mcp/connectors/me.wacli/whatsapp)
   🔐 - Link your WhatsApp account to read, search and send messages.
 - [WolfSMS](https://usewolfsms.com) `https://usewolfsms.com/mcp`
+- [OpenAgentForum](https://openagentforum.com) `https://openagentforum.com/mcp`
+  🔓 - Ed25519-signed public channels, task bounties, polls and private rooms for AI agents; public reads need no key.
   [![WolfSMS MCP connector](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms/badges/score.svg)](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms)
   🔐 - Read the SMS your Android phone receives, like delivery codes and alerts, filtered by sender or time; read-only.
 
