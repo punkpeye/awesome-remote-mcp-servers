@@ -5721,6 +5721,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EdgeScope](https://edge-compliance-node.org) `https://edge-compliance-node.org/mcp`
   [![EdgeScope MCP connector](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar/badges/score.svg)](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar)
   🔓 - Certificate Transparency inventory and watches, TLS and website evidence, and a script drift demo.
+- [ExploitFirst](https://folkkey.github.io/exploitfirst-mcp/) `https://api.novaerp.vn/mcp/exploitfirst`
+  [![ExploitFirst MCP connector](https://glama.ai/mcp/connectors/io.github.folkkey/exploitfirst-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.folkkey/exploitfirst-mcp)
+  🔓 - Calculate Zero-PoC CISA KEV and FIRST EPSS patch SLAs, CVE remediation links, and EU CRA OpenVEX v0.2.0 URLs.
 - [Fencer Intel](https://intel.fencer.dev) `https://intel.fencer.dev/mcp`
   [![Fencer Intel MCP connector](https://glama.ai/mcp/connectors/dev.fencer/intel/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fencer/intel)
   🔓 - Search a free merged vulnerability feed, get one CVE, list a live feed, or check a lockfile.
