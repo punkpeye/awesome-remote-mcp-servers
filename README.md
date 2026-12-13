@@ -1515,6 +1515,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Model Tested](https://modeltested.com/mcp/) `https://modeltested.com/mcp`
   [![Model Tested MCP connector](https://glama.ai/mcp/connectors/com.modeltested/llm-benchmarks/badges/score.svg)](https://glama.ai/mcp/connectors/com.modeltested/llm-benchmarks)
   🔓 - Independent test scores for open-weight LLMs: find the best model for your GPU or Mac, compare models.
+- [money-doc-ops-api](https://money-doc-ops-api.cf-fc2.workers.dev) `https://money-doc-ops-api.cf-fc2.workers.dev/mcp`
+  🔓 - PII/secret redaction, quoted email thread cleaning, and structured invoice/receipt JSON extraction.
 - [mumo](https://mumo.chat) `https://mumo.chat/api/mcp`
   [![mumo MCP connector](https://glama.ai/mcp/connectors/chat.mumo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/chat.mumo/mcp)
   🔓 - Ask Claude, GPT, Grok and more, then see where their answers agree and where they challenge each other.
@@ -5775,6 +5777,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Moderation API](https://moderationapi.com) `https://mcp.moderationapi.com/mcp`
   [![Moderation API MCP connector](https://glama.ai/mcp/connectors/com.moderationapi.mcp/moderation-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.moderationapi.mcp/moderation-api)
   🔐 - Content moderation and trust & safety: triage review queues, check authors, tune policies and report.
+- [money-agent-guard-api](https://money-agent-guard-api.cf-fc2.workers.dev) `https://money-agent-guard-api.cf-fc2.workers.dev/mcp`
+  🔓 - AI agent security firewall for prompt injection detection, SSRF URL guarding, and secret redaction.
 - [Movahedi Privacy](https://movahedi.ca/mcp) `https://movahedi.ca/mcp`
   [![Movahedi Privacy API MCP server](https://glama.ai/mcp/connectors/ca.movahedi/movahedi-privacy-api/badges/score.svg)](https://glama.ai/mcp/connectors/ca.movahedi/movahedi-privacy-api)
   🔓 - Canadian privacy compliance: enforcement actions, glossary and Law 25 checks.
