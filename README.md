@@ -3046,8 +3046,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
 - [Unhidea Research](https://unhidea.com/en/mcp) `https://mcp.unhidea.com/mcp`
-  [![Unhidea Wall Street Research MCP connector](https://glama.ai/mcp/connectors/io.github.lijiumixin/unhidea-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lijiumixin/unhidea-research-mcp)
-  🔐 - Wall Street sell-side equity research across 11 languages: 14 tools for report search, cross-bank company packs, sourced ratings/target-price history, counter-evidence retrieval, and point-in-time replay (OAuth 2.0 + Bearer key).
+  [![Unhidea Research MCP connector](https://glama.ai/mcp/connectors/io.github.lijiumixin/unhidea-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lijiumixin/unhidea-research-mcp)
+  🔐 - Institutional equity research and market intelligence across 11 languages: 11 read-only tools and 8 workflow prompts covering broker commentary search, cross-bank company dossiers, ratings/target-price history, US earnings/macro calendar, Congress trades, and options-stress / Fed regime indicators (OAuth 2.0 + Bearer key).
 
 ### 🍽️ <a name="food--dining"></a>Food & Dining
 
