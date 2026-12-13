@@ -3702,6 +3702,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GroundRules](https://law.agentlookups.ai) `https://law.agentlookups.ai/mcp`
   [![GroundRules MCP connector](https://glama.ai/mcp/connectors/ai.agentlookups/groundrules/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentlookups/groundrules)
   🔓 - Original text of US federal and state law with official source links, current-through dates and stale flags.
+- [InciShield](https://folkkey.github.io/incishield-mcp/) `https://api.novaerp.vn/mcp/incishield`
+  [![InciShield MCP connector](https://glama.ai/mcp/connectors/io.github.folkkey/incishield-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.folkkey/incishield-mcp)
+  🔓 - Evaluate EU 2023/1545 cosmetic 82-allergen leave-on and rinse-off thresholds, essential oils, and INCI labels.
 - [klaro.legal](https://klaro.legal/en-us/embed-widget) `https://klaro.legal/api/mcp`
   [![klaro.legal MCP connector](https://glama.ai/mcp/connectors/legal.klaro/document-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/legal.klaro/document-explainer)
   🔓 - Explains contracts, official letters and tax assessments clause by clause in plain language; not legal advice.
