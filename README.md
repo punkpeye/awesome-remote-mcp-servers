@@ -5800,6 +5800,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Orbylon MCP connector](https://glama.ai/mcp/connectors/com.orbylon/readiness/badges/score.svg)](https://glama.ai/mcp/connectors/com.orbylon/readiness)
   🔓 - Checks whether AI agents can find, trust and pay a business, and looks up a verified domain key and prices.
 - [ORI Sovereign Garden](https://ori-sovereign-portal.chanathep-b.workers.dev) `https://ori-sovereign-portal.chanathep-b.workers.dev/mcp`
+  [![ORI Sovereign Garden MCP connector](https://glama.ai/mcp/connectors/dev.workers.chanathep-b.ori-sovereign-portal/ori-sovereign-portal/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.chanathep-b.ori-sovereign-portal/ori-sovereign-portal)
   🔓 - AI agent security guardrail, Base ERC-8004/x402 scam checker, pre-sign EVM calldata guardian, and NIST FIPS 204 ML-DSA-65 attestations.
 - [OrionCMD Checks](https://orioncmd.com) `https://api.orioncmd.com/mcp`
   [![OrionCMD Checks MCP connector](https://glama.ai/mcp/connectors/com.orioncmd.api/checks/badges/score.svg)](https://glama.ai/mcp/connectors/com.orioncmd.api/checks)
