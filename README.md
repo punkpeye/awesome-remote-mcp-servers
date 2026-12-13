@@ -1746,7 +1746,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Finds what an AI job needs, shortlists from 450+ OpenRouter models, and tests the best on your tasks.
 - [Xyvenra](https://xyvenra.com) `https://xyvenra.com/api/mcp`
   [![Xyvenra MCP connector](https://glama.ai/mcp/connectors/io.github.LAHutchins91/xyvenra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LAHutchins91/xyvenra)
-  🔐 - Create Cloud sites, Data projects, Studio apps and Mobile starters, deploy static HTML, and work with Data tables.
+  🔓 - Create Cloud sites, Data projects, Studio apps and Mobile starters, deploy static HTML, and work with Data tables.
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
