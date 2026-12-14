@@ -5069,6 +5069,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [Truelist](https://truelist.io/ai-agents) `https://api.truelist.io/mcp`
+  [![Truelist MCP connector](https://glama.ai/mcp/connectors/io.truelist/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.truelist/mcp)
+  🔐 - Find work emails and check email deliverability, single or in bulk, with your Truelist account.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
