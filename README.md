@@ -5299,6 +5299,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Diogenes Web Scraping MCP connector](https://glama.ai/mcp/connectors/com.diogenesgateway/diogenes-web-scraping-engine-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.diogenesgateway/diogenes-web-scraping-engine-mcp)
   🔓 - Production web scraping and extraction engine with markdown conversion, DOM pruning, and anti-bot mitigation.
 - [DomainSense](https://domainsense.org) `https://domainsense.org/mcp`
+  [![DomainSense MCP connector](https://glama.ai/mcp/connectors/org.domainsense/domainsense/badges/score.svg)](https://glama.ai/mcp/connectors/org.domainsense/domainsense)
   🔓 - Live IANA RDAP/DNS lookups, 1,435+ TLD Atlas, DNIB market data, and Stripe domain acquisition checkout.
 - [EffectHub](https://effecthub.net) `https://effecthub.net/api/mcp`
   [![EffectHub MCP connector](https://glama.ai/mcp/connectors/net.effecthub/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/net.effecthub/catalog)
