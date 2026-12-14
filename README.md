@@ -4139,7 +4139,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Score short vertical video ads by link: first 3 seconds, issues with timecodes and fixes.
 - [Rankhog](https://rankhog.com/reddit-mcp) `https://api.rankhog.com/mcp`
   [![Rankhog MCP connector](https://glama.ai/mcp/connectors/com.rankhog.api/rankhog-reddit-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.rankhog.api/rankhog-reddit-mcp)
-  🔑 - Find Reddit threads where your product fits, draft replies in each subreddit's style, and warm up Reddit accounts.
+  🔐 - Find Reddit threads where your product fits, draft replies in each subreddit's style, and warm up Reddit accounts.
 - [Ranklogs](https://ranklogs.com/mcp) `https://mcp.ranklogs.com/mcp`
   [![Ranklogs MCP connector](https://glama.ai/mcp/connectors/com.ranklogs/ranklogs/badges/score.svg)](https://glama.ai/mcp/connectors/com.ranklogs/ranklogs)
   🔐 - Rank tracking, site audits, backlinks, keyword research and AI search visibility for your sites, in plain English.
