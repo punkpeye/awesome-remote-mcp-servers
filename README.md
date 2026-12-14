@@ -1969,7 +1969,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Which certificate (CPC, GCC, FCC, FDA), what marketplaces ask, supplier blacklists, customs holds.
 - [TinTin](https://tintin-x.com/mcp?utm_source=awesome-remote-mcp-servers) `https://api.tintin-x.com/api/mcp`
   [![TinTin MCP connector](https://glama.ai/mcp/connectors/com.tintin-x/tryon/badges/score.svg)](https://glama.ai/mcp/connectors/com.tintin-x/tryon)
-  🔓 - Fashion seller photo tools: audit a Shopify store's listing photos, seasonal guides and on-model try-on previews.
+  🔓 - Product video ads from a product photo or page link (Drama ad and UGC-style formats, vertical mp4 with audio), plus Shopify listing photo audits and on-model try-on previews.
 - [Undercart](https://undercart.co/docs/mcp) `https://undercart.co/api/mcp`
   [![Undercart MCP connector](https://glama.ai/mcp/connectors/co.undercart/undercart/badges/score.svg)](https://glama.ai/mcp/connectors/co.undercart/undercart)
   🔐 - Research Shopify brands: revenue estimates, installed apps, live ads and captured marketing emails.
