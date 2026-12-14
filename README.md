@@ -3896,7 +3896,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![FoxForm MCP connector](https://glama.ai/mcp/connectors/app.foxform.mcp/fox-form/badges/score.svg)](https://glama.ai/mcp/connectors/app.foxform.mcp/fox-form)
   🔓 - Build scored forms, quizzes and calculators, publish them, and read responses with per-screen analytics.
 - [GatherHQ](https://synthetic.gatherhq.com/docs/reports-mcp) `https://mcp.gatherhq.com/mcp`
-  [![GatherHQ MCP connector](https://glama.ai/mcp/connectors/com.gatherhq.synthetic/research-reports/badges/score.svg)](https://glama.ai/mcp/connectors/com.gatherhq.synthetic/research-reports)
+  [![GatherHQ MCP connector](https://glama.ai/mcp/connectors/com.gatherhq.mcp/gatherhq/badges/score.svg)](https://glama.ai/mcp/connectors/com.gatherhq.mcp/gatherhq)
   🔓 - Turn a business question into a customer research report from simulated interviews.
 - [GEO Audit](https://geo-al6bxcngia-ue.a.run.app) `https://geo-al6bxcngia-ue.a.run.app/mcp`
   [![GEO Audit MCP connector](https://glama.ai/mcp/connectors/app.run.a.geo-al6bxcngia-ue/geo-audit/badges/score.svg)](https://glama.ai/mcp/connectors/app.run.a.geo-al6bxcngia-ue/geo-audit)
