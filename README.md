@@ -1859,6 +1859,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Home Generator HQ](https://homegeneratorhq.com) `https://homegeneratorhq.com/mcp`
   [![Home Generator HQ MCP connector](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators/badges/score.svg)](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators)
   🔓 - Search and compare 33 standby and portable generators and power stations, with prices, sizing help and buy links.
+- [Krelve 1688 Sourcing](https://apify.com/krelve/1688-sourcing-image-search-mcp) `https://krelve--1688-sourcing-image-search-mcp.apify.actor/mcp`
+  [![Krelve 1688 Sourcing MCP connector](https://glama.ai/mcp/connectors/io.github.iKrelve/1688-sourcing-image-search-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.iKrelve/1688-sourcing-image-search-mcp)
+  🔑 - Search 1688 Chinese wholesale factories by keyword or product photo and extract SKU price tiers and FBA specs.
+- [Krelve Amazon FBA Intel](https://apify.com/krelve/amazon-fba-product-intel-mcp) `https://krelve--amazon-fba-product-intel-mcp.apify.actor/mcp`
+  [![Krelve Amazon FBA Intel MCP connector](https://glama.ai/mcp/connectors/io.github.iKrelve/amazon-fba-product-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.iKrelve/amazon-fba-product-intel-mcp)
+  🔑 - Extract Amazon search, BSR ranks, monthly sales badges, and decoded AI review sentiment aspects across 10 stores.
 - [New Shopify Stores Radar](https://apify.com/prelaunch-radar/new-shopify-stores-pre-launch-radar) `https://mcp.apify.com/?tools=prelaunch-radar/new-shopify-stores-pre-launch-radar`
   [![New Shopify Stores Radar MCP connector](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp)
   🔐 - New and pre-launch Shopify stores from public certificate logs: RDAP date, niche, country; no PII.
@@ -3378,6 +3384,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
 
+- [Krelve 5-ATS Career Jobs](https://apify.com/krelve/ats-career-jobs-mcp) `https://krelve--ats-career-jobs-mcp.apify.actor/mcp`
+  [![Krelve 5-ATS Career Jobs MCP connector](https://glama.ai/mcp/connectors/io.github.iKrelve/ats-career-jobs-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.iKrelve/ats-career-jobs-mcp)
+  🔑 - Query live jobs and normalized salary bands across Greenhouse, Lever, Ashby, SmartRecruiters, and Workable.
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
