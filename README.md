@@ -1078,7 +1078,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Build and edit a hand-made link-in-bio page: add links, pick a look, publish it at posy.page.
 - [Prosel 1](https://prosel.dev/mcp) `https://api.prosel.dev/mcp`
   [![Prosel 1 MCP connector](https://glama.ai/mcp/connectors/dev.prosel/prosel-1/badges/score.svg)](https://glama.ai/mcp/connectors/dev.prosel/prosel-1)
-  🔑 - Writing-only AI model and 2-stage Deep Rewrite for human emails, Slack replies, and posts with Zero Data Retention.
+  🔓 - Writing-only AI model and 2-stage Deep Rewrite for human emails, Slack replies, and posts with Zero Data Retention.
 
 - [Sanity](https://sanity.io) `https://mcp.sanity.io/mcp`
   [![Sanity MCP connector](https://glama.ai/mcp/connectors/io.sanity.www/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.sanity.www/mcp)
