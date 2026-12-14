@@ -312,6 +312,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WebArm24](https://webarm24.online) `https://webarm24.online/mcp`
   [![WebArm24 MCP connector](https://glama.ai/mcp/connectors/online.webarm24/webarm24/badges/score.svg)](https://glama.ai/mcp/connectors/online.webarm24/webarm24)
   🔓 - AI automation platform (n8n/Zapier alternative): build, schedule and run workflows from your agent; tools need a key.
+- [x402 Finder](https://x402-finder-production.up.railway.app/) `https://x402-finder-production.up.railway.app/mcp`
+  [![x402 Finder MCP connector](https://glama.ai/mcp/connectors/app.railway.up.x402-finder-production/x402-finder/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.x402-finder-production/x402-finder)
+  🔓 - Find the x402 API to call for a task and check its payee before paying; flags look-alike pay-to addresses.
 - [Zapier](https://zapier.com) `https://mcp.zapier.com/api/mcp/mcp`
   [![Zapier MCP connector](https://glama.ai/mcp/connectors/com.zapier.mcp/zapier/badges/score.svg)](https://glama.ai/mcp/connectors/com.zapier.mcp/zapier)
   🔐 - Run your Zapier actions across thousands of connected apps as MCP tools.
@@ -1225,6 +1228,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Aeon](https://www.aeon.fun/connect) `https://www.aeon.fun/connect/mcp`
   [![Aeon MCP connector](https://glama.ai/mcp/connectors/fun.aeon/aeon/badges/score.svg)](https://glama.ai/mcp/connectors/fun.aeon/aeon)
   🔐 - Run and manage your Aeon autonomous agent on GitHub Actions: skills, runs, memory, strategy and settings.
+- [Agent Deps](https://agent-deps-production.up.railway.app/) `https://agent-deps-production.up.railway.app/mcp`
+  [![Agent Deps MCP connector](https://glama.ai/mcp/connectors/app.railway.up.agent-deps-production/agent-deps/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.agent-deps-production/agent-deps)
+  🔓 - Check npm, PyPI and crates packages before install: exists, malicious, known vulnerabilities, typosquats.
 - [Agent Stack Directory](https://agentstackdirectory.com) `https://agentstackdirectory.com/mcp`
   [![Agent Stack Directory MCP connector](https://glama.ai/mcp/connectors/com.agentstackdirectory/agent-stack-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentstackdirectory/agent-stack-directory)
   🔓 - Search, inspect and compare infrastructure tools for AI agents: browsers, sandboxes, memory, search APIs and more.
@@ -2302,6 +2308,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Base On-chain Data](https://base-onchain-production.up.railway.app/) `https://base-onchain-production.up.railway.app/mcp`
+  [![Base On-chain Data MCP connector](https://glama.ai/mcp/connectors/app.railway.up.base-onchain-production/base-onchain-data/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.base-onchain-production/base-onchain-data)
+  🔓 - Honeypot and rug checks for Base tokens, plus swap quotes, prices, wallets and transfers; pay per call in USDC.
+- [US Tax & Payroll Figures](https://cfo-intel-production.up.railway.app/) `https://cfo-intel-production.up.railway.app/mcp`
+  [![US Tax & Payroll Figures MCP connector](https://glama.ai/mcp/connectors/app.railway.up.cfo-intel-production/cfo-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.cfo-intel-production/cfo-intelligence)
+  🔓 - 2026 IRS and payroll tax figures, deposit due dates, SOFR, Treasury and FX rates, each with its source.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -3377,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Jobs API](https://agent-job-postings-production.up.railway.app/) `https://agent-job-postings-production.up.railway.app/mcp`
+  [![Jobs API MCP connector](https://glama.ai/mcp/connectors/app.railway.up.agent-job-postings-production/agent-job-postings/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.agent-job-postings-production/agent-job-postings)
+  🔓 - Company job listings and full postings with salary ranges from Greenhouse, Lever, Ashby and Workday.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -4322,6 +4337,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EventSend](https://eventsend.io) `https://eventsend.io/mcp`
   [![EventSend MCP connector](https://glama.ai/mcp/connectors/io.eventsend/eventsend/badges/score.svg)](https://glama.ai/mcp/connectors/io.eventsend/eventsend)
   🔐 - Query your product's event history, delivery health and plan usage, e.g. what failed in checkout today.
+- [Missfeed](https://missfeed-production.up.railway.app/) `https://missfeed-production.up.railway.app/mcp`
+  [![Missfeed MCP connector](https://glama.ai/mcp/connectors/app.railway.up.missfeed-production/missfeed/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.missfeed-production/missfeed)
+  🔓 - Confirmed x402 payment-handshake failures across about 1,000 paid APIs, so agents skip the broken ones.
 - [OpenUptime](https://openuptime.app/docs/mcp) `https://openuptime.app/api/mcp`
   [![OpenUptime MCP connector](https://glama.ai/mcp/connectors/app.openuptime/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.openuptime/mcp)
   🔐 - Manage uptime monitors, incidents and public status pages.
@@ -5363,6 +5381,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GovContractScout](https://scout.govbidportals.com) `https://scout.govbidportals.com/mcp`
   [![GovContractScout MCP connector](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout/badges/score.svg)](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout)
   🔐 - Search US state & local government contracts, NAICS codes, and AI match scoring via OAuth 2.1.
+- [Government Construction Bids](https://construction-opportunity-search-production.up.railway.app/) `https://construction-opportunity-search-production.up.railway.app/mcp`
+  [![Government Construction Bids MCP connector](https://glama.ai/mcp/connectors/app.railway.up.construction-opportunity-search-production/construction-opportunity-search/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.construction-opportunity-search-production/construction-opportunity-search)
+  🔓 - Open SAM.gov construction bids and RFPs, federal contract awards and big-city building permits.
 - [Headcount Labs](https://headcountlabs.com/mcp/) `https://api.headcountlabs.com/mcp/public`
   [![Headcount Labs MCP connector](https://glama.ai/mcp/connectors/com.headcountlabs/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.headcountlabs/jobs)
   🔓 - Search and count 8 million+ open jobs from employer career sites, with published pay and a link to each posting.
@@ -6558,6 +6579,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Bramvia](https://bramvia.net/mcp-server) `https://bramvia.net/mcp`
   [![Bramvia MCP connector](https://glama.ai/mcp/connectors/net.bramvia/bramvia/badges/score.svg)](https://glama.ai/mcp/connectors/net.bramvia/bramvia)
   🔓 - Business Central knowledge, NAV lifecycle dates, ERP migration estimates and compliance deadlines.
+- [Business-day Math](https://api-production-1aeed3da.up.railway.app/) `https://api-production-1aeed3da.up.railway.app/mcp`
+  [![Business-day Math MCP connector](https://glama.ai/mcp/connectors/app.railway.up.api-production-1aeed3da/workday-utility-api/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.api-production-1aeed3da/workday-utility-api)
+  🔓 - US business days, holidays and due dates, plus IBAN, VIN, VAT, ISIN and LEI checks; 5 free calls a day.
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
