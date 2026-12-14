@@ -3380,6 +3380,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [Teleion Org Brain](https://app.teleionlabs.com/grokbot) `https://app.teleionlabs.com/mcp/v1`
+  [![Teleion Org Brain MCP connector](https://glama.ai/mcp/connectors/com.teleionlabs.app/teleion-org-brain/badges/score.svg)](https://glama.ai/mcp/connectors/com.teleionlabs.app/teleion-org-brain)
+  🔐 - Revision-locked private company rulebook with deterministic HOLD verdicts on unapproved drafts, expired promos, or missing policies.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
