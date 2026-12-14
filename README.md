@@ -704,6 +704,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
+- [77eggs](https://77eggs.com/agents) `https://77eggs.com/mcp`
+  [![77eggs MCP connector](https://glama.ai/mcp/connectors/com.77eggs/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.77eggs/mcp)
+  🔐 - Pre-launch cloud, AI, and SaaS cost and pricing modeling with 40-digit unit-checked math, MIT packs, and a 1¢ solver.
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
   [![Agentgates Compute MCP connector](https://glama.ai/mcp/connectors/ai.agentgates/compute/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentgates/compute)
   🔓 - Plans, live prices and quotes for confidential VMs (Intel TDX) rented by the hour in USDC over x402.
