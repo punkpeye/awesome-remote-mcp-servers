@@ -3750,6 +3750,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RegAI Legal MCP](https://regai.tw/mcp) `https://mcp.regai.tw/mcp`
   [![RegAI Legal MCP connector](https://glama.ai/mcp/connectors/tw.regai/legal/badges/score.svg)](https://glama.ai/mcp/connectors/tw.regai/legal)
   🔐 - Taiwan law and court decisions: statutes, articles by number, apex-court and Grand Chamber rulings; read-only.
+- [Regesto EU Procurement & Court Appraisals](https://github.com/conorreid/eu-procurement-workflows-mcp) `https://mcp.apify.com/?actors=conorreid/eu-document-extractor,conorreid/eu-public-tenders-ted-scraper,conorreid/italian-bankruptcy-auctions-scraper`
+  🔑 - Search live EU/EEA/Switzerland public tenders (TED Europa v3 across 32 jurisdictions) and extract 24 quote-verified, page-cited structured fields from multi-page tender dossiers and Italian judicial auction court appraisals (*perizie CTU*) with multilingual OCR.
 - [Thai Legal](https://legaltech.in.th) `https://mcp.legaltech.in.th/mcp`
   [![Thai Legal MCP connector](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal/badges/score.svg)](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal)
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
