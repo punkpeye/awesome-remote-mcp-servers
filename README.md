@@ -6294,6 +6294,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Auto.dev](https://www.auto.dev/agents) `https://mcp.auto.dev/mcp`
   [![Auto.dev MCP connector](https://glama.ai/mcp/connectors/dev.auto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.auto/mcp)
   🔐 - Decode VINs, search US dealer listings, and look up specs, OEM build data, recalls, payments and taxes.
+- [Bijack Loadboard](https://bijack.ir/mcp/) `https://mcp.bijack.ir/mcp`
+  [![Bijack Loadboard MCP connector](https://glama.ai/mcp/connectors/ir.bijack/loadboard/badges/score.svg)](https://glama.ai/mcp/connectors/ir.bijack/loadboard)
+  🔓 - Search active public road freight loads and loadboard halls in Iran.
 - [busik.ch](https://busik.ch) `https://busik.ch/api/mcp`
   [![busik.ch MCP connector](https://glama.ai/mcp/connectors/ch.busik/fahrten/badges/score.svg)](https://glama.ai/mcp/connectors/ch.busik/fahrten)
   🔓 - Minibus trips between Ukraine, Germany and Switzerland: search departures, prices, seats and booking links.
