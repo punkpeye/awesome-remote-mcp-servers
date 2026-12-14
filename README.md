@@ -895,6 +895,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [inboxmcp](https://inboxmcp.ai) `https://app.inboxmcp.ai/mcp`
   [![inboxmcp MCP connector](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp)
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
+- [InboxSetup Email DNS Checker](https://inboxsetup.org) `https://inboxsetup.org/mcp`
+  [![InboxSetup Email DNS Checker MCP connector](https://glama.ai/mcp/connectors/org.inboxsetup/email-dns-checker/badges/score.svg)](https://glama.ai/mcp/connectors/org.inboxsetup/email-dns-checker)
+  🔓 - Checks SPF, DKIM, DMARC, MX and BIMI for a domain with a score and ordered fixes, and explains SMTP bounce codes.
 - [Mailbox MCP](https://mailbox-mcp.com) `https://mcp.mailbox-mcp.com/db/mcp`
   [![Mailbox MCP MCP connector](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp)
   🔐 - Read, search, file, draft and send email in your own Gmail, Outlook, Microsoft 365, iCloud or IMAP inbox.
