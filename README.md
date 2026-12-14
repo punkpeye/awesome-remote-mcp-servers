@@ -2395,6 +2395,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cleave for Agents](https://cleave.fi/docs/agents) `https://api.cleave.fi/mcp`
   [![Cleave for Agents MCP connector](https://glama.ai/mcp/connectors/fi.cleave/swap/badges/score.svg)](https://glama.ai/mcp/connectors/fi.cleave/swap)
   🔓 - Plans split token swaps, cross-chain swaps and gas top-ups on 6 EVM chains as unsigned calls.
+- [CLOB Radar](https://clobradar.com) `https://api.clobradar.com/mcp`
+  [![CLOB Radar MCP connector](https://glama.ai/mcp/connectors/com.clobradar/clobradar/badges/score.svg)](https://glama.ai/mcp/connectors/com.clobradar/clobradar)
+  🔓 - Polymarket CLOB LP Q-scores, +216 bps Kalshi arb, Weather 2.0 METAR & GPU oracle with free tools and USDC via x402.
 - [Coldpine](https://coldpine.io/developers) `https://coldpine.io/api/mcp`
   [![Coldpine MCP connector](https://glama.ai/mcp/connectors/io.coldpine/congress-disclosures/badges/score.svg)](https://glama.ai/mcp/connectors/io.coldpine/congress-disclosures)
   🔓 - US congressional stock trades parsed from House and Senate STOCK Act filings: members, stocks, filings and filing lag.
