@@ -965,7 +965,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Find real people to talk to live on video: who is live, who listens about a topic, prices and site answers.
 - [Spaces](https://www.spacesos.com/mcp) `https://api.spacesos.com/mcp`
   [![Spaces MCP connector](https://glama.ai/mcp/connectors/com.spacesos/spaces/badges/score.svg)](https://glama.ai/mcp/connectors/com.spacesos/spaces)
-  🔐 - Read and answer Instagram, WhatsApp, LinkedIn, Messenger and Telegram chats, paced inside each platform's limits.
+  🔐 - Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and recommended daily and hourly limits.
 - [Subo](https://subo.gg/blog/connect-discord-community-to-ai-agent/) `https://api.subo.ai/mcp`
   [![Subo MCP connector](https://glama.ai/mcp/connectors/gg.subo/survey-bot/badges/score.svg)](https://glama.ai/mcp/connectors/gg.subo/survey-bot)
   🔐 - Build, launch and analyze surveys, polls, forms and quizzes in a Discord community, and reward members with XP.
