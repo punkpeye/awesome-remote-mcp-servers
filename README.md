@@ -2193,6 +2193,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ### 💰 <a name="finance"></a>Finance
 
 - [BaseGuard x402 Token Risk & AI Oracle](https://baseguard.xyz/llms.txt) `https://baseguard.xyz/mcp`
+  [![BaseGuard x402 Token Risk & AI Oracle MCP connector](https://glama.ai/mcp/connectors/xyz.baseguard/x402-token-risk-oracle/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.baseguard/x402-token-risk-oracle)
   🔓 - 46 pay-per-call Base & Solana x402 v2 APIs ($0.001–$0.02 USDC, no API key): token/SPL honeypot audits, tx drainer firewall, Base & Solana JSON-RPC, Solana new-pairs alpha, multi-LLM chat, AI image generation & NLP utilities with Ed25519 attestations.
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
