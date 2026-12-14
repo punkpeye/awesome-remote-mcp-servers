@@ -5962,6 +5962,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Inrō](https://www.inro.social/product/mcp) `https://api.inro.social/mcp`
   [![Inrō MCP for Instagram MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/social.inro.api/inro-mcp-for-instagram/badges/score.svg)](https://glama.ai/mcp/connectors/social.inro.api/inro-mcp-for-instagram)
   🔐 - Run Instagram DMs, comments, comment-to-DM automations, campaigns and analytics from your AI assistant.
+- [InsightSocial](https://www.insightsocial.app/mcp) `https://api.insightsocial.app/mcp`
+  [![InsightSocial MCP connector](https://glama.ai/mcp/connectors/app.insightsocial/insightsocial/badges/score.svg)](https://glama.ai/mcp/connectors/app.insightsocial/insightsocial)
+  🔐 - Public data from 106 platforms (TikTok, LinkedIn, X, YouTube, Reddit, Amazon, Google Maps and more): profiles, posts, comments, transcripts, reviews and search, priced per call.
 - [Klyf](https://klyf.ai) `https://klyf.ai/api/mcp`
   [![Klyf MCP connector](https://glama.ai/mcp/connectors/ai.klyf/klyf/badges/score.svg)](https://glama.ai/mcp/connectors/ai.klyf/klyf)
   🔐 - Read your YouTube analytics, audience and comments, and decide what to fix and what to make next.
