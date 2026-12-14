@@ -1738,6 +1738,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webskan](https://webskan.com/developers/) `https://webskan.com/mcp`
   [![Webskan MCP connector](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan)
   🔓 - Audit a live website (Lighthouse, SEO, accessibility, security headers, broken links) and re-check what was fixed.
+- [WhenReset (T Salon)](https://www.tsalon.tech/en/mcp/) `https://www.tsalon.tech/api/reset/mcp/`
+  [![WhenReset (T Salon) MCP connector](https://glama.ai/mcp/connectors/tech.tsalon/when-reset-t-salon/badges/score.svg)](https://glama.ai/mcp/connectors/tech.tsalon/when-reset-t-salon)
+  🔓 - Real-time AI coding quota reset radar and 5-hour rolling window data for Codex, Claude, Grok and Gemini.
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
