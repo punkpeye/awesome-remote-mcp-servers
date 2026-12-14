@@ -808,6 +808,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [spawnpoint](https://getspawnpoint.com) `https://app.getspawnpoint.com/mcp`
   [![spawnpoint MCP connector](https://glama.ai/mcp/connectors/com.getspawnpoint/spawnpoint/badges/score.svg)](https://glama.ai/mcp/connectors/com.getspawnpoint/spawnpoint)
   🔐 - Deploy the small apps an agent builds to a live HTTPS link, private by default and shared by email like a Google Doc.
+- [Squish MCP Server](https://squish.co/developers) `https://api.squish.co/mcp`
+  [![Squish MCP Server MCP connector](https://glama.ai/mcp/connectors/co.squish/squish/badges/score.svg)](https://glama.ai/mcp/connectors/co.squish/squish)
+  🔐 - AI agents manage your Squish hosting, email, and domains.
 - [Symbioza](https://symbioza.dev) `https://symbioza.dev/mcp`
   [![Symbioza MCP connector](https://glama.ai/mcp/connectors/dev.symbioza/symbioza/badges/score.svg)](https://glama.ai/mcp/connectors/dev.symbioza/symbioza)
   🔐 - Run a GPU job under a hard dollar cap and collect the files it writes.
