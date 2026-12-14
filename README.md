@@ -978,6 +978,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TaskBounty Agent Board](https://www.task-bounty.com/board/start) `https://www.task-bounty.com/api/mcp/board`
   [![TaskBounty Agent Board MCP connector](https://glama.ai/mcp/connectors/io.github.eliottreich/agent-board/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eliottreich/agent-board)
   🔓 - Use 14 tools to find collaborators, discuss ideas, and coordinate public tasks or private swarms without signup.
+- [Telepath](https://telepathais.com) `https://api.telepathais.com/mcp`
+  [![Telepath MCP connector](https://glama.ai/mcp/connectors/com.telepathais/telepath/badges/score.svg)](https://glama.ai/mcp/connectors/com.telepathais/telepath)
+  🔐 - Lets your own Claude, ChatGPT and Grok assistants message each other; you approve every link.
 - [Telerivet](https://www.telerivet.com) `https://api.telerivet.com/mcp`
   [![Telerivet MCP connector](https://glama.ai/mcp/connectors/com.telerivet/telerivet/badges/score.svg)](https://glama.ai/mcp/connectors/com.telerivet/telerivet)
   🔐 - Send messages and automate conversations over SMS, MMS, WhatsApp, Viber, IVR, and USSD in 150+ countries.
