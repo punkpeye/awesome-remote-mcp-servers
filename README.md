@@ -3772,7 +3772,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [AdRadar](https://adradarmcp.cloud/en/) `https://adradarmcp.cloud/mcp`
   [![AdRadar MCP connector](https://glama.ai/mcp/connectors/io.github.Egggy1998/adradar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Egggy1998/adradar)
-  🔐 - Find competitors' longest-running Meta and Google ads, scored by run time and creative reuse.
+  🔐 - Search the Meta Ad Library for competitors' longest-running Facebook and Instagram ads, scored by run time and creative reuse.
 
 - [Adrails](https://adrails.ai) `https://adrails.ai/api/mcp`
   [![Adrails MCP connector](https://glama.ai/mcp/connectors/ai.adrails/adrails/badges/score.svg)](https://glama.ai/mcp/connectors/ai.adrails/adrails)
