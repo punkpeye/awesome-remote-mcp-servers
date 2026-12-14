@@ -874,6 +874,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Emitd](https://emitd.com) `https://mcp.emitd.com/mcp`
   [![Emitd MCP connector](https://glama.ai/mcp/connectors/com.emitd/emitd/badges/score.svg)](https://glama.ai/mcp/connectors/com.emitd/emitd)
   🔓 - Transactional email, message activity, templates, contacts, automations, and inbound mail for AI agents.
+- [EnvoiSMS](https://envoisms.ma) `https://api.envoisms.ma/v1/mcp`
+  [![EnvoiSMS MCP connector](https://glama.ai/mcp/connectors/ma.envoisms/envoisms/badges/score.svg)](https://glama.ai/mcp/connectors/ma.envoisms/envoisms)
+  🔓 - Send SMS and WhatsApp messages and OTP codes in Morocco (+212) and worldwide; sending needs an API key.
 - [ErzyCall](https://app.erzycall.com/docs/mcp) `https://app.erzycall.com/api/mcp`
   [![ErzyCall MCP connector](https://glama.ai/mcp/connectors/com.erzycall.app/erzy-call/badges/score.svg)](https://glama.ai/mcp/connectors/com.erzycall.app/erzy-call)
   🔐 - Make and take real phone calls.
