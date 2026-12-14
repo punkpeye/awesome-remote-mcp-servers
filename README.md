@@ -1932,7 +1932,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Shop fashion: break an outfit photo into items, get in-stock looks for an occasion and check out.
 - [Pricemend](https://pricemend.com/mcp) `https://pricemend.com/mcp`
   [![Pricemend MCP connector](https://glama.ai/mcp/connectors/io.github.omarelmenoufy/pricemend/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omarelmenoufy/pricemend)
-  🔓 - Return policies that turn into action for 747 retailers in 20 countries: per-item deadlines from receipts, price-adjustment and return claims, card statement matching, dispute window checks and merchant return-risk grades.
+  🔓 - Post-purchase infrastructure (24 tools, 747 retailers, 20 countries): pre-checkout SKU guardrails, UCP/ACP actions, Visa CE 3.0 dispute bundles, receipt HTML claims, warranty underwriting, and EU/UK checkout disclosures.
 - [ProductGuru](https://myproduct.guru/developers) `https://myproduct.guru/mcp`
   [![ProductGuru MCP connector](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup)
   🔓 - Look up a product by EAN or UPC barcode: name, brand, category, specs and official government recall notices.
