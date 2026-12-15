@@ -5777,7 +5777,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Passive leak check for a live app you own: open Supabase/Firebase data, keys in JS, exposed .env/.git.
 - [Mario Radar](https://marioradar.com) `https://marioradar.com/mcp`
   [![Mario Radar MCP connector](https://glama.ai/mcp/connectors/com.marioradar/mario-radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.marioradar/mario-radar)
-  🔑 - Breach and vulnerability alerts for the services and packages a project uses, with the fix to apply.
+  🔓 - Breach and vulnerability alerts for the services and packages a project uses. Tools need a free API key.
 - [MCP Drift Observatory](https://github.com/mikerawsonnz/mcp-drift-observatory#readme) `https://drift.getvda.ai/mcp`
   [![MCP Drift Observatory MCP connector](https://glama.ai/mcp/connectors/ai.getvda/integration-agent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getvda/integration-agent)
   🔓 - Tells you if a public MCP server's declared tools changed since you approved it, from a daily crawl.
