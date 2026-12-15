@@ -950,10 +950,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Email, WhatsApp and Telegram for agents: send, campaigns, automations, contacts, agent inboxes.
 - [SentriSend Email Gateway](https://sentrisend.com/agents) `https://sentrisend.com/mcp/gateway`
   [![SentriSend Email Gateway MCP connector](https://glama.ai/mcp/connectors/com.sentrisend/email-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/com.sentrisend/email-gateway)
-  🔐 - Check a recipient address, then send a single email. Signed receipts record provider acceptance, not delivery.
+  🔓 - Check a recipient address, then send a single email (SentriSend key needed to run tools). Signed receipts record provider acceptance, not delivery.
 - [SentriSend Email Validation](https://sentrisend.com/agents) `https://sentrisend.com/mcp`
   [![SentriSend Email Validation MCP connector](https://glama.ai/mcp/connectors/com.sentrisend/validation/badges/score.svg)](https://glama.ai/mcp/connectors/com.sentrisend/validation)
-  🔐 - Check email addresses before sending: syntax, domain, DNS/MX and disposable-address signals. Does not send email.
+  🔓 - Check email addresses before sending: syntax, domain, DNS/MX and disposable-address signals (SentriSend key needed to run tools). Does not send email.
 - [Sessy](https://sessy.do/docs/mcp) `https://api.sessy.do/mcp`
   [![Sessy MCP connector](https://glama.ai/mcp/connectors/io.github.marckohlbrugge/sessy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.marckohlbrugge/sessy)
   🔐 - Read-only Amazon SES observability: search events, inspect bounces and complaints, and pull delivery stats.
