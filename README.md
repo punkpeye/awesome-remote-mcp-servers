@@ -2835,6 +2835,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   
   [![Regime MCP connector](https://glama.ai/mcp/connectors/xyz.regimetoken/regime/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.regimetoken/regime)
   🔓 - Checks crypto trading claims on real price history: leverage liquidations, drawdown, DCA, stop-loss, seasonality.
+- [Rejstřík AI](https://rejstrik.ai/developers/mcp) `https://rejstrik.ai/mcp`
+  [![Rejstřík AI MCP connector](https://glama.ai/mcp/connectors/ai.rejstrik/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.rejstrik/mcp)
+  🔓 - Look up Czech companies by name or IČO with source evidence, relationships and changes; OAuth for full access.
 - [ReportGem 报告驿站](https://www.reportgem.com/mcp.html) `https://www.reportgem.com/mcp`
   [![ReportGem MCP connector](https://glama.ai/mcp/connectors/com.reportgem/report-gem-global-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.reportgem/report-gem-global-research)
   🔓 - Search 16M+ global investment bank reports, filings, earnings-call notes and charts; read cited source passages.
