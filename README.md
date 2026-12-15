@@ -1369,6 +1369,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dockyard](https://dockyard.kim1.ovh) `https://dockyard.kim1.ovh/mcp`
   [![Dockyard MCP connector](https://glama.ai/mcp/connectors/ovh.kim1.dockyard/dockyard-mcp-server-for-the-app-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ovh.kim1.dockyard/dockyard-mcp-server-for-the-app-catalog)
   🔓 - Search 790+ one-click Docker/Portainer app templates and prepare a local Docker or Portainer deploy plan.
+- [doDomain](https://dodomain.io) `https://app.dodomain.io/api/mcp`
+  [![doDomain MCP connector](https://glama.ai/mcp/connectors/io.dodomain/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.dodomain/mcp)
+  🔐 - Connect customer domains to your SaaS: detect the DNS provider, write and verify the records, and check connection status.
 - [Dynamic Document API](https://dynamicdocumentapi.com/docs/mcp) `https://mcp.dynamicdocumentapi.com/mcp`
   [![Dynamic Document API MCP connector](https://glama.ai/mcp/connectors/com.dynamicdocumentapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dynamicdocumentapi/mcp)
   🔐 - Render PDFs and images from templates, HTML or Markdown, and create validated XRechnung and ZUGFeRD e-invoices.
@@ -2080,6 +2083,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Szkoły PL (szkoly-mcp)](https://szkoly.compabase.com) `https://szkoly.compabase.com/mcp`
   [![Szkoły PL (szkoly-mcp) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/szkoly-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/szkoly-mcp)
   🔓 - Polish schools and kindergartens from the official register, with per-school exam and matura results vs averages.
+- [uNotes](https://unotes.net) `https://unotes.net/api/mcp`
+  [![uNotes MCP connector](https://glama.ai/mcp/connectors/net.unotes/unotes/badges/score.svg)](https://glama.ai/mcp/connectors/net.unotes/unotes)
+  🔐 - Search university notes, past exams and assignments by course and school, and build study guides from them.
 - [Was ist MCP?](https://was-ist-mcp.ch) `https://mcp.was-ist-mcp.ch/mcp`
   [![Was ist MCP? MCP connector](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server/badges/score.svg)](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server)
   🔓 - German-language MCP explainer for non-technical readers: search and read was-ist-mcp.ch. Optional OAuth login.
