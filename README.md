@@ -1713,7 +1713,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Measures your site in a real browser and returns verifiable observations, with evidence and limits.
 - [UXRover](https://uxrover.com) `https://uxrover.com/v1/mcp`
   [![UXRover MCP connector](https://glama.ai/mcp/connectors/com.uxrover/uxrover/badges/score.svg)](https://glama.ai/mcp/connectors/com.uxrover/uxrover)
-  🔑 - Have your AI walk a site like a new customer and check each page against cited UX and US/EU consumer-law rules.
+  🔓 - Have your AI walk a site like a new customer and check each page against cited UX and US/EU consumer-law rules.
 - [Vibe Shipped](https://vibeshipped.io/agents) `https://vibeshipped.io/api/mcp`
   [![Vibe Shipped MCP connector](https://glama.ai/mcp/connectors/io.github.sorindecu/vibeshipped/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sorindecu/vibeshipped)
   🔓 - Search sourced, dated facts on AI coding tools, agent harnesses and real apps built with them.
