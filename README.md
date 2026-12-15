@@ -5034,7 +5034,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
 - [Whimbrel](https://whimbrelresearch.com) `https://data.whimbrelresearch.com`
   [![Whimbrel MCP connector](https://glama.ai/mcp/connectors/com.whimbrelresearch/whimbrel-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.whimbrelresearch/whimbrel-research)
-  🔐 - Find and rank US medical device companies for firms that sell to them, with sources and Contacts at each.
+  🔐 - Medtech research tool that finds the US device companies most likely to hire your firm, with sources and Contacts at each.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
