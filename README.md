@@ -437,7 +437,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Your agents work from what you decided, and why.
 - [Velopact](https://velopact.com/developers) `https://velopact.com/mcp`
   [![Velopact MCP connector](https://glama.ai/mcp/connectors/com.velopact/velopact-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.velopact/velopact-mcp)
-  🔓 - Create zero-login deal rooms, proposals, e-signing links, SHA-256 proofs, contract diffs, and edge short links.
+  🔓 - Browser AES-256-GCM e-signatures, 86 MCP tools (or 3-tool Verifiable Code Mode at `https://velopact.com/mcp/code`, 916 tokens = 97.2% reduction), and 30 Ed25519 compliance/security RaaS packs.
 - [Verifi](https://verifi.cloud) `https://verifi.cloud/mcp`
   [![Verifi MCP connector](https://glama.ai/mcp/connectors/cloud.verifi/human-verification/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.verifi/human-verification)
   🔓 - Send a claim to a real human who accepts, rejects or corrects it; paid per request via x402 on Base.
