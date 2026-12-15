@@ -5993,7 +5993,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔑 - Publish and schedule posts across social networks.
 - [OneFeedAPI](https://onefeedapi.com/mcp/) `https://onefeedapi.com/mcp`
   [![OneFeedAPI MCP connector](https://glama.ai/mcp/connectors/io.github.onefeedapi/onefeedapi-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.onefeedapi/onefeedapi-mcp)
-  🔑 - Search posts, comments and creator profiles across Xiaohongshu, Douyin, WeChat and X with per-request price limits.
+  🔓 - Browse the social data catalog without a key. Live searches of Xiaohongshu, Douyin, WeChat and X require a OneFeedAPI key and are billed per request.
 - [OwlStat](https://owlstat.io/instagram-mcp/) `https://mcp.owlstat.io/mcp`
   [![OwlStat MCP connector](https://glama.ai/mcp/connectors/io.owlstat/owlstat/badges/score.svg)](https://glama.ai/mcp/connectors/io.owlstat/owlstat)
   🔐 - Instagram and TikTok analytics across many accounts: reach, views, saves, shares, competitors and reports.
