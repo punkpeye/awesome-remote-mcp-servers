@@ -5956,7 +5956,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HurricaneSync](https://hurricanesync.com/docs) `https://api.hurricanesync.com/mcp`
   [![HurricaneSync MCP connector](https://glama.ai/mcp/connectors/com.hurricanesync/hurricanesync/badges/score.svg)](https://glama.ai/mcp/connectors/com.hurricanesync/hurricanesync)
   🔐 - Plan and draft social posts with AI; every post waits for a person to approve it.
-- [<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/fc2fb5d2-6345-4509-8bfa-e5315e7fff10" />](https://hypefox.app/?ref=awesome-remote-mcp) `https://mcp.hypefox.app/mcp`
+- [HypeFox](https://hypefox.app/?ref=awesome-remote-mcp) `https://mcp.hypefox.app/mcp`
   [![HypeFox MCP connector](https://glama.ai/mcp/connectors/app.hypefox/hypefox/badges/score.svg)](https://glama.ai/mcp/connectors/app.hypefox/hypefox)
   🔐 - Makes and posts Shorts, Reels and TikToks on autopilot, with or without your face, and drafts comment replies.
 - [Ignix](https://ignix.social) `https://ignix.social/api/mcp`
