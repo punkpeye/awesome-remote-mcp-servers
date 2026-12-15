@@ -563,6 +563,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PaletteGet](https://paletteget.com/) `https://paletteget-mcp.y7206062.workers.dev/mcp`
   [![PaletteGet MCP connector](https://glama.ai/mcp/connectors/io.github.yang7206/paletteget/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yang7206/paletteget)
   🔓 - Curated app, web and mini program palettes with measured WCAG contrast and CSS variables.
+- [papergarden](https://papergarden.ai) `https://papergarden.ai/mcp`
+  [![papergarden MCP connector](https://glama.ai/mcp/connectors/ai.papergarden/papergarden/badges/score.svg)](https://glama.ai/mcp/connectors/ai.papergarden/papergarden)
+  🔐 - Make personalized illustrated books with people painted from your photos, and order them as printed hardcovers.
 - [PartForge](https://www.partforge.ai) `https://www.partforge.ai/mcp`
   [![PartForge MCP connector](https://glama.ai/mcp/connectors/ai.partforge/partforge/badges/score.svg)](https://glama.ai/mcp/connectors/ai.partforge/partforge)
   🔐 - Create and edit parametric 3D-printable parts as code, render previews, and publish them to a public library.
