@@ -3370,7 +3370,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Open your team's project from the AI you use: read and write its brief, documents, tasks and notes.
 - [AlwaysOn Memory](https://always-on.cloud) `https://always-on.cloud/mcp`
   [![AlwaysOn Memory MCP connector](https://glama.ai/mcp/connectors/cloud.always-on/memory/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.always-on/memory)
-  🔐 - Persistent project memory, structured handoffs, and project-scoped team knowledge for AI tools.
+  🔐 - Save project decisions and pick up where you left off when you switch AI tools.
 - [Analytics Legends](https://analyticslegends.ai/mcp-server/) `https://analyticslegends.ai/mcp`
   [![Analytics Legends MCP connector](https://glama.ai/mcp/connectors/ai.analyticslegends/sap-analytics/badges/score.svg)](https://glama.ai/mcp/connectors/ai.analyticslegends/sap-analytics)
   🔓 - SAP AI & analytics market data: consulting firms, day-rate bands, job radar and news, each record citable.
