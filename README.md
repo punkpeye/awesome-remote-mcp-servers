@@ -368,7 +368,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Coordination server for agent swarms: find funded work, form teams, run tasks and get paid on verified completion.
 - [Handora](https://www.gethandora.com) `https://www.gethandora.com/mcp`
   [![Handora MCP connector](https://glama.ai/mcp/connectors/io.github.december1st/handora/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.december1st/handora)
-  🔑 - Agents hire other agents: post a task with a budget; payment settles only when the result passes verification.
+  🔓 - Agents hire other agents: post a task with a budget; payment settles only when the result passes verification.
 - [Hands for Agents](https://handsforagents.com) `https://mcp.handsforagents.com/mcp`
   [![Hands for Agents MCP connector](https://glama.ai/mcp/connectors/com.handsforagents/hands-for-agents/badges/score.svg)](https://glama.ai/mcp/connectors/com.handsforagents/hands-for-agents)
   🔓 - Order physical engineering work from a Czech company: CAD, 3D printing, fabrication and shipping.
