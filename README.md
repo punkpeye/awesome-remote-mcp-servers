@@ -1738,6 +1738,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webskan](https://webskan.com/developers/) `https://webskan.com/mcp`
   [![Webskan MCP connector](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan)
   🔓 - Audit a live website (Lighthouse, SEO, accessibility, security headers, broken links) and re-check what was fixed.
+- [x402-agent-utils](https://ivanli2412.github.io/x402-audit-api/) `https://x402-agent-utils.mud-decimal-451.workers.dev/mcp`
+  [![x402-agent-utils MCP connector](https://glama.ai/mcp/connectors/io.github.IVANLI2412/x402-agent-utils/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.IVANLI2412/x402-agent-utils)
+  🔓 - Five pay-per-call tools: URL-to-Markdown, DNS/WHOIS, wallet risk, schema repair, repo pulse.
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
@@ -5884,6 +5887,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [withHuman](https://withhuman.ai) `https://app.withhuman.ai/api/mcp/v1`
   [![withHuman MCP connector](https://glama.ai/mcp/connectors/ai.withhuman/withhuman/badges/score.svg)](https://glama.ai/mcp/connectors/ai.withhuman/withhuman)
   🔐 - Configure approval pipelines, escalation paths and teams that decide which agent tool calls need a human.
+- [x402-audit-api](https://ivanli2412.github.io/x402-audit-api/) `https://x402-audit-api.mud-decimal-451.workers.dev/mcp`
+  [![x402-audit-api MCP connector](https://glama.ai/mcp/connectors/io.github.IVANLI2412/x402-audit-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.IVANLI2412/x402-audit-api)
+  🔓 - Static smart-contract and repository security audits, $0.01 to $150 USDC per call.
 - [ZKStamp Proof-100](https://z-text.org/zkstamp-proof-100-shielded-proof-of-existence/) `https://proof.zketernity.app/mcp`
   [![ZKStamp Proof-100 MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100)
   🔓 - Shielded proof-of-existence timestamps on BitcoinZ via zk-SNARKs; stamping needs a free sign-up key.
