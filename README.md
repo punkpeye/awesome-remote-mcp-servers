@@ -5633,7 +5633,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search China campus-recruitment postings by city, batch, degree, industry and company, plus employer profiles.
 - [ZapToll](https://zaptoll.com) `https://zaptoll.com/mcp`
   [![ZapToll MCP connector](https://glama.ai/mcp/connectors/com.zaptoll/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.zaptoll/mcp)
-  🔑 - Prepaid pay-per-call web page reading, live crypto prices and SEC filings for agents; free starter credits.
+  🔓 - Pay-per-call web page reading, crypto prices and SEC filings; tools list is open, calls need a free API key.
 - [Zebu Data - Local Business Leads](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/google-maps-data-scraper,delicious_zebu/yellowpages-usa-business-lead-scraper,delicious_zebu/yellowpages-ca-business-data-scraper,delicious_zebu/yellowpages-australia-lead-generator,delicious_zebu/yelp-advanced-business-scraper-pay-per-result,delicious_zebu/contact-info-scraper,delicious_zebu/contact-info-scraper-pay-per-result`
   [![Zebu Data - Local Business Leads MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/local-business-leads/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/local-business-leads)
   🔐 - Find local businesses on Google Maps, Yellow Pages and Yelp, then pull emails and phones from their websites.
