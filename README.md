@@ -6560,7 +6560,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Business Central knowledge, NAV lifecycle dates, ERP migration estimates and compliance deadlines.
 - [BusyBlocks](https://busyblocks.app) `https://busyblocks.app/mcp`
   [![BusyBlocks MCP connector](https://glama.ai/mcp/connectors/app.busyblocks/busyblocks/badges/score.svg)](https://glama.ai/mcp/connectors/app.busyblocks/busyblocks)
-  🔐 - Busy time across multiple Google accounts: list calendars and events, and propose or apply event changes behind an approval queue.
+  🔑 - Busy time across multiple Google accounts: list calendars and events, and propose or apply event changes behind an approval queue.
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
