@@ -6645,6 +6645,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MagicInterview](https://magicinterview.app) `https://magicinterview.app/mcp`
   [![MagicInterview MCP connector](https://glama.ai/mcp/connectors/io.github.samihalawa/magicinterview/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.samihalawa/magicinterview)
   🔐 - Live AI suggestions for interviews, client calls, and meetings, with reusable context and conversation management.
+- [Mailiy](https://mailiy.com) `https://mailiy.com/mcp`
+  [![Mailiy MCP connector](https://glama.ai/mcp/connectors/com.mailiy/mailiy/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailiy/mailiy)
+  🔐 - EU form backend: manage forms, read and triage submissions, set up webhooks and hosted form pages.
 - [MeetNotes](https://getmeetnotes.com/mcp/) `https://getmeetnotes.com/mcp`
   [![MeetNotes MCP connector](https://glama.ai/mcp/connectors/com.getmeetnotes/meetnotes/badges/score.svg)](https://glama.ai/mcp/connectors/com.getmeetnotes/meetnotes)
   🔐 - Search, read and export meeting transcripts, minutes and action items, and import audio for transcription.
