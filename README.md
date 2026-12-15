@@ -3194,9 +3194,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [battle.training](https://battle.training) `https://api.battle.training/mcp`
   [![battle.training MCP connector](https://glama.ai/mcp/connectors/training.battle.api/battletraining/badges/score.svg)](https://glama.ai/mcp/connectors/training.battle.api/battletraining)
   🔓 - AI coding agents draft squads, upload JavaScript tank controllers and fight ranked battles on a public ladder.
-
--     🔓 - AI coding agents draft squads, upload JavaScript tank controllers and fight ranked battles on a public ladder.
-- - [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
+- [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
   [![Centering Lab MCP connector](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab)
   🔓 - Measure trading card centering from a photo and check PSA, BGS, CGC and SGC centering limits.
 - [Chessigma](https://www.chessigma.com/developers/mcp) `https://www.chessigma.com/api/mcp`
