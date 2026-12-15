@@ -492,6 +492,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Director's Lookbook](https://directorslookbook.app) `https://lookbook-mcp.riverroadlabs.workers.dev/mcp`
   [![Director's Lookbook MCP connector](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook)
   🔓 - 670+ named visual and music styles: deal a look for a feeling, get paste-ready image, video and Suno prompts.
+- [Doubao Image](https://tu.xfeixie.com) `https://tu.xfeixie.com/mcp`
+  [![Doubao Image MCP connector](https://glama.ai/mcp/connectors/io.github.lingxiao10/doubao-image-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lingxiao10/doubao-image-mcp)
+  🔓 🔑 - Generate and edit images with ByteDance Doubao Seedream 5.0 Pro; 3 free images without a key, then API key.
 - [Figma](https://figma.com) `https://mcp.figma.com/mcp`
   [![Figma MCP connector](https://glama.ai/mcp/connectors/com.figma.mcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.figma.mcp/mcp)
   🔐 - Read Figma files and turn frames and components into code.
