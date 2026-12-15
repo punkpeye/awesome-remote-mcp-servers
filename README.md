@@ -768,6 +768,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [kad.dev](https://kad.dev) `https://kad.dev/mcp`
   [![kad.dev MCP connector](https://glama.ai/mcp/connectors/dev.kad/kaddev/badges/score.svg)](https://glama.ai/mcp/connectors/dev.kad/kaddev)
   🔐 - Deploy and run web apps from an agent: live URL per commit, managed Postgres, S3 storage, logs, rollback.
+- [Kituwa](https://kituwa.com/) `https://mcp.kituwa.com/mcp`
+  🔐 - One account for Drive, Office documents, media download/transcription-by-subtitles, mail, contacts, CRM, invoices, TTS, rendering, QR and one-click self-hosted apps; chain tools server-side by URL and Drive file ID. Free-account OAuth sign-in; unauthenticated onboarding tools and a guided demo chain included.
 - [Lium](https://docs.lium.io/developers/mcp) `https://docs.lium.io/mcp`
   [![Lium MCP connector](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs)
   🔓 - Search and read the docs of Lium, a GPU rental marketplace: rent GPU pods by the second via CLI, SDK or REST API.
