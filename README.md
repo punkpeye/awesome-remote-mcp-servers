@@ -1378,9 +1378,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dockyard](https://dockyard.kim1.ovh) `https://dockyard.kim1.ovh/mcp`
   [![Dockyard MCP connector](https://glama.ai/mcp/connectors/ovh.kim1.dockyard/dockyard-mcp-server-for-the-app-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ovh.kim1.dockyard/dockyard-mcp-server-for-the-app-catalog)
   🔓 - Search 790+ one-click Docker/Portainer app templates and prepare a local Docker or Portainer deploy plan.
-- [doDomain](https://dodomain.io) `https://app.dodomain.io/api/mcp`
-  [![doDomain MCP connector](https://glama.ai/mcp/connectors/io.dodomain/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.dodomain/mcp)
-  🔐 - Connect customers' custom domains to a SaaS product with guided DNS setup, verification and SSL certificates.
 - [Dynamic Document API](https://dynamicdocumentapi.com/docs/mcp) `https://mcp.dynamicdocumentapi.com/mcp`
   [![Dynamic Document API MCP connector](https://glama.ai/mcp/connectors/com.dynamicdocumentapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dynamicdocumentapi/mcp)
   🔐 - Render PDFs and images from templates, HTML or Markdown, and create validated XRechnung and ZUGFeRD e-invoices.
@@ -3404,9 +3401,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
-- [uNotes](https://unotes.net) `https://unotes.net/api/mcp`
-  [![uNotes MCP connector](https://glama.ai/mcp/connectors/net.unotes/unotes/badges/score.svg)](https://glama.ai/mcp/connectors/net.unotes/unotes)
-  🔐 - Search university course materials such as past exams and lecture notes, plus your flashcards and quizzes.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
