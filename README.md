@@ -1509,6 +1509,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MiniTools](https://minitools.bigfloppy.net) `https://minitools.bigfloppy.net/mcp`
   [![MiniTools MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.minitools/minitools/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.minitools/minitools)
   🔓 - Six tiny devtools (slugs, timestamps, case, hash, base64, UUID) over GET endpoints and MCP; no key needed.
+- [ModelPulse x402](https://modelpulse.psyverse.fun) `https://modelpulse.psyverse.fun/mcp`
+  [![ModelPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/modelpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/modelpulse-x402)
+  🔓 - Zero-API-key HuggingFace safetensors/pickle & license audit, 1x-8x GPU VRAM sizer & OpenRouter break-even oracle via MCP or x402 Base USDC.
 - [Model Tested](https://modeltested.com/mcp/) `https://modeltested.com/mcp`
   [![Model Tested MCP connector](https://glama.ai/mcp/connectors/com.modeltested/llm-benchmarks/badges/score.svg)](https://glama.ai/mcp/connectors/com.modeltested/llm-benchmarks)
   🔓 - Independent test scores for open-weight LLMs: find the best model for your GPU or Mac, compare models.
