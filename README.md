@@ -1642,6 +1642,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SMSPVA Documentation](https://smspva.com/) `https://mcp.smspva.com/docs`
   [![SMSPVA Documentation MCP connector](https://glama.ai/mcp/connectors/com.smspva.mcp/smspva-documentation/badges/score.svg)](https://glama.ai/mcp/connectors/com.smspva.mcp/smspva-documentation)
   🔓 - Search SMSPVA API guides and code examples for Activation V2, Rental and Private Email in English, Spanish and Chinese.
+- [SnapVisor](https://snapvisor.io) `https://mcp.snapvisor.io/`
+  [![SnapVisor MCP connector](https://glama.ai/mcp/connectors/io.snapvisor/snapvisor/badges/score.svg)](https://glama.ai/mcp/connectors/io.snapvisor/snapvisor)
+  🔐 - Review visual regression builds, approve or reject screenshot changes, and manage projects.
 - [Software Sausage](https://softwaresausage.com/mcp) `https://softwaresausage.com/api/mcp`
   [![Software Sausage MCP connector](https://glama.ai/mcp/connectors/io.github.pinkpwningclub/recipes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pinkpwningclub/recipes)
   🔓 - Search independent software and read-only agent workflows with roles, checks and safety boundaries.
