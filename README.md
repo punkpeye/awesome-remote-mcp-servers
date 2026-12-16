@@ -257,7 +257,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Find professional data services and tools, check what they cover, call them and audit usage.
 - [Radar Agent Tools](https://radarbg.com/static/reports/radar-mcp/index.html) `https://radarbg.com/mcp`
   [![Radar Agent Tools MCP connector](https://glama.ai/mcp/connectors/com.radarbg/radar-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.radarbg/radar-tools)
-  🔑 - 1,100+ pay-per-call tools for EU VAT, KYB, IBAN, DeFi and cyber data; 5 free calls/day.
+  🔓 - 1,100+ pay-per-call tools for EU VAT, KYB, IBAN, DeFi and cyber data; anonymous initialize/tools/list, 5 free calls/day per IP, optional API key.
 - [Rokha](https://rokha.ai) `https://rokha.ai/mcp/jsonrpc`
   [![Rokha MCP connector](https://glama.ai/mcp/connectors/ai.rokha/rokha/badges/score.svg)](https://glama.ai/mcp/connectors/ai.rokha/rokha)
   🔓 - Search a registry of agent skills and MCP servers, run them for real with traces, and hire proven agents for USDC.
