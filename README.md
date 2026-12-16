@@ -527,6 +527,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MagicScreenshots](https://www.magicscreenshots.com/agents) `https://www.magicscreenshots.com/api/mcp`
   [![MagicScreenshots MCP connector](https://glama.ai/mcp/connectors/io.github.Humanleap/magicscreenshots-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Humanleap/magicscreenshots-mcp)
   🔓 - Search App Store screenshots and preview references; generation and Pro tools require a user key.
+- [Magnt](https://magnt.app/image-api/mcp) `https://magnt.app/mcp`
+  [![Magnt MCP connector](https://glama.ai/mcp/connectors/app.magnt/magnt/badges/score.svg)](https://glama.ai/mcp/connectors/app.magnt/magnt)
+  🔐 - Generate and edit realistic images from a prompt; returns the image and a 24-hour download link.
 - [MiroMiro](https://miromiro.app/api/mcp) `https://miromiro.app/mcp`
   [![MiroMiro MCP connector](https://glama.ai/mcp/connectors/app.miromiro/miromiro/badges/score.svg)](https://glama.ai/mcp/connectors/app.miromiro/miromiro)
   🔐 - Rebuild any website section as Elementor, Shopify Liquid or Tailwind/React code, plus brand tokens and assets.
