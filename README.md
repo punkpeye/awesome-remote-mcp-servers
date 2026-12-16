@@ -896,6 +896,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![inboxmcp MCP connector](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp)
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
 - [InternationalCall.co](https://internationalcall.co/docs/api) `https://internationalcall.co/api/mcp`
+  [![InternationalCall.co MCP connector](https://glama.ai/mcp/connectors/co.internationalcall/dialing/badges/score.svg)](https://glama.ai/mcp/connectors/co.internationalcall/dialing)
   🔓 - International dialing rules, live per-minute browser calling rates across 167+ countries, verified overseas bank/airline/government numbers, toll-free reachability checks, and carrier roaming cost comparisons.
 - [Mailbox MCP](https://mailbox-mcp.com) `https://mcp.mailbox-mcp.com/db/mcp`
   [![Mailbox MCP MCP connector](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp)
