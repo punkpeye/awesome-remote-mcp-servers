@@ -2652,6 +2652,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Konverter Pro](https://konverter-pro.de) `https://konverter-pro.de/api/v1/mcp`
   [![Konverter Pro MCP connector](https://glama.ai/mcp/connectors/de.konverter-pro/konverter-pro/badges/score.svg)](https://glama.ai/mcp/connectors/de.konverter-pro/konverter-pro)
   🔓 - German bank statements and PayPal, SumUp or Stripe reports to verified DATEV, Lexware or MT940 files; pay per job.
+- [Korea Corporate Filings & Export Intelligence](https://apify.com/hardy_ogress_apk/kr-quant-intel-mcp) `https://hardy-ogress-apk--kr-quant-intel-mcp.apify.actor/mcp`
+  [![Korea Corporate Filings & Export Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.soskimdw/kr-quant-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.soskimdw/kr-quant-intel-mcp)
+  🔑 - Normalized English Korean OpenDART IFRS financials, filings, and Korea Customs HS export stats (`USD/kg`).
 - [Kristo Intelligence](https://kristo-intelligence-api.onrender.com) `https://kristo-intelligence-api.onrender.com/mcp`
   🔓 - DeFi trading signals and market intelligence on Base; x402 pay-per-call in USDC.
 - [Kultranz](https://kultranz.com/pages/api-docs/) `https://api.kultranz.com/mcp`
