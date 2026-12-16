@@ -3340,7 +3340,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
 - [YouxAI](https://youxai.app/docs/assistant) `https://mcp.youxai.app/account`
   [![YouxAI MCP connector](https://glama.ai/mcp/connectors/app.youxai.mcp/youx-ai/badges/score.svg)](https://glama.ai/mcp/connectors/app.youxai.mcp/youx-ai)
-  🔓 - Search new jobs from employer career sites and look up USCIS H-1B approvals for 51,000+ employers.
+  🔓 - Search new jobs from employer career sites and look up USCIS H-1B approvals for 93,462 employers.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
