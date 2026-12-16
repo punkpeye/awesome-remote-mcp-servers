@@ -459,6 +459,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎨 <a name="art--design"></a>Art & Design
 
+- [OpenTreasure](https://opentreasureai.com/) `https://opentreasureai.com/mcp`
+  🔓 - Read-only remote MCP catalog for OpenTreasure's multi-model AI video (Seedance 2.0/2.5, HappyWan 45s, Wan 3.0, MAGI-2, MiniMax H3 Max) and image studio (Nano Banana 3/2, GPT Image 2.5): live model specs, upfront credit estimation, pricing, and tool search.
+
 - [All SVG Icons](https://allsvgicons.com/mcp/) `https://i.allsvgicons.com/mcp`
   [![All SVG Icons MCP connector](https://glama.ai/mcp/connectors/com.allsvgicons/icons/badges/score.svg)](https://glama.ai/mcp/connectors/com.allsvgicons/icons)
   🔐 - Search and fetch SVG icons and brand logos from 200+ open-source icon sets as ready-to-use SVG markup.
