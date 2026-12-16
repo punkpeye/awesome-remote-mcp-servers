@@ -5681,11 +5681,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - One-call domain audit: MX receiving, SPF/DMARC/DKIM spoofing protection, disposable-address risk.
 - [AuthiChain](https://authichain.com/x402) `https://authichain.com/mcp`
   [![AuthiChain MCP connector](https://glama.ai/mcp/connectors/com.authichain/authichain/badges/score.svg)](https://glama.ai/mcp/connectors/com.authichain/authichain)
-  🔓 - Create free decoy links, check status with private status keys, and get planting guidance for detection only.
-- [BORG Sentinel Console](https://borgsecurityapi.com/canary) `https://movtyfrqpkkkvmzewitw.supabase.co/functions/v1/mcp`
-  [![BORG Sentinel Console MCP connector](https://glama.ai/mcp/connectors/io.github.wave-nerd/borg-sentinel-console/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wave-nerd/borg-sentinel-console)
   🔓 - Free tools for signed-record verify and EU DPP readiness; paid seal verify is $0.05 USDC on Base via x402.
-  - [BORG Sentinel Console](https://borgsecurityapi.com/canary) `https://movtyfrqpkkkvmzewitw.supabase.co/functions/v1/mcp`
+- [BORG Sentinel Console](https://borgsecurityapi.com/canary) `https://movtyfrqpkkkvmzewitw.supabase.co/functions/v1/mcp`
   [![BORG Sentinel Console MCP connector](https://glama.ai/mcp/connectors/io.github.wave-nerd/borg-sentinel-console/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wave-nerd/borg-sentinel-console)
   🔓 - Create free decoy links, check status with private status keys, and get planting guidance for detection only.
 - [CertScore.ai MCP Light](https://certscore.ai/mcp/light) `https://mcp.certscore.ai/mcp/light`
