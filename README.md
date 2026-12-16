@@ -2921,9 +2921,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StartupPerks](https://startupperks.co/mcp-server) `https://startupperks.co/mcp`
   [![StartupPerks MCP connector](https://glama.ai/mcp/connectors/co.startupperks/startup-perks/badges/score.svg)](https://glama.ai/mcp/connectors/co.startupperks/startup-perks)
   🔓 - Rank the startup credits, perks and deals a company qualifies for across 1,000+ programs, each with sourced terms.
-- [Stax Labs](https://staxlabs.org/) `https://stax-mcp.staxvest.workers.dev/research`
+- [Stax Labs](https://stax-mcp.staxvest.workers.dev/guide/) `https://stax-mcp.staxvest.workers.dev/research`
   [![Stax Labs MCP connector](https://glama.ai/mcp/connectors/org.staxlabs/stax-research/badges/score.svg)](https://glama.ai/mcp/connectors/org.staxlabs/stax-research)
-  🔑 - Screen stocks by date and backtest portfolio rules with trading costs and simulated trades.
+  🔓 - Discover tools without signing in, then use a Stax API key to screen stocks and backtest portfolio rules.
 - [Stock Bloc](https://stockbloc.ai.studio) `https://stockbloc.ai.studio/api/mcp/rpc`
   [![Stock Bloc MCP connector](https://glama.ai/mcp/connectors/studio.ai.stockbloc/stock-bloc/badges/score.svg)](https://glama.ai/mcp/connectors/studio.ai.stockbloc/stock-bloc)
   🔓 - Financial market data, SEC/13F intelligence, and quant scores via MCP; $0.01–$0.35/call in USDC on Base via x402 v2.
