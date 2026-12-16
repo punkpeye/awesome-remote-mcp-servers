@@ -2305,9 +2305,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
-- [Klamingo](https://api.klamingo.dev) `https://api.klamingo.dev/mcp`
-  [![Klamingo MCP connector](https://glama.ai/mcp/connectors/dev.klamingo.api/klamingo/badges/score.svg)](https://glama.ai/mcp/connectors/dev.klamingo.api/klamingo)
-  🔑 - Dual-time U.S. macro, Treasury TGA, Fed FOMC, EIA energy, CFTC COT, and SEC 8-K events with SHA-256 provenance.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -2649,6 +2646,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kema Invoice](https://invoice.kema-studio.com) `https://mcp.kema-studio.com/api/mcp`
   [![Kema Invoice MCP connector](https://glama.ai/mcp/connectors/com.kema-studio/invoice/badges/score.svg)](https://glama.ai/mcp/connectors/com.kema-studio/invoice)
   🔐 - Compliant French e-invoicing for freelancers: create, issue, certify and track invoices, quotes and deposits.
+- [Klamingo](https://api.klamingo.dev) `https://api.klamingo.dev/mcp`
+  [![Klamingo MCP connector](https://glama.ai/mcp/connectors/dev.klamingo.api/klamingo/badges/score.svg)](https://glama.ai/mcp/connectors/dev.klamingo.api/klamingo)
+  🔑 - Dual-time U.S. macro, Treasury TGA, Fed FOMC, EIA energy, CFTC COT, and SEC 8-K events with SHA-256 provenance.
 - [Knoww](https://knoww.app) `https://mcp.knoww.app/mcp`
   [![Knoww MCP connector](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww/badges/score.svg)](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww)
   🔐 - Read-only Polymarket search, market details, order books, price history, and interactive market cards.
