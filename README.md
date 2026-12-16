@@ -6890,6 +6890,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ValorAI MCP](https://www.tryvalor.ai) `https://www.tryvalor.ai/mcp/public`
   [![ValorAI MCP connector](https://glama.ai/mcp/connectors/io.github.jchacker5/valor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jchacker5/valor-mcp)
   🔓 - Free, read-only VA disability help: claims Q&A with VA.gov sources, BDD checklist, rating math.
+- [Ved Prakash](https://ved.biplov.dev) `https://ved.biplov.dev/mcp/public`
+  [![Ved Prakash MCP connector](https://glama.ai/mcp/connectors/dev.biplov.ved/vedic-astrology/badges/score.svg)](https://glama.ai/mcp/connectors/dev.biplov.ved/vedic-astrology)
+  🔓 - Vedic panchanga, Nepali calendar, festivals, eclipses and birth charts computed with the Swiss Ephemeris.
 - [Vibe Manufacturing](https://vibe-manufacturing.com/agents) `https://vibe-manufacturing.com/api/mcp`
   [![Vibe Manufacturing MCP connector](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder)
   🔓 - Describe a hardware product, get a sourcing plan per part, matched manufacturers and quote requests.
