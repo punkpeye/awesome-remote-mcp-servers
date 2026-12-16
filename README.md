@@ -471,6 +471,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [betterimage.io](https://betterimage.io/mcp) `https://betterimage.io/mcp`
   [![betterimage.io MCP connector](https://glama.ai/mcp/connectors/io.betterimage/betterimage/badges/score.svg)](https://glama.ai/mcp/connectors/io.betterimage/betterimage)
   🔓 - Social cards and OG images from designed templates or any page URL, plus link-preview checks.
+- [BrowserMoon](https://www.browsermoon.com/mcp) `https://www.browsermoon.com/api/mcp`
+  [![BrowserMoon MCP connector](https://glama.ai/mcp/connectors/com.browsermoon/browser-moon/badges/score.svg)](https://glama.ai/mcp/connectors/com.browsermoon/browser-moon)
+  🔓 - Search 900+ Apple- and Stripe-style website and mobile UI templates, extract live DESIGN.md tokens from any URL, and run 31-rule UX audits and 2026 SaaS benchmarks.
 - [Canva](https://canva.com) `https://mcp.canva.com/mcp`
   [![Canva MCP connector](https://glama.ai/mcp/connectors/com.canva.mcp/canva/badges/score.svg)](https://glama.ai/mcp/connectors/com.canva.mcp/canva)
   🔐 - Create, edit, and export Canva designs.
