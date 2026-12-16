@@ -5649,6 +5649,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
+- [9in](https://9in.io/docs/build-with-ai) `https://app.9in.io/mcp`
+  [![9in MCP connector](https://glama.ai/mcp/connectors/io.9in/9in/badges/score.svg)](https://glama.ai/mcp/connectors/io.9in/9in)
+  🔐 - Create hosted-login tenants for apps and MCP servers, and propose sign-in changes for you to confirm.
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
