@@ -26,6 +26,7 @@ A remote MCP server is an MCP server someone else operates for you. Instead of i
 |  | Local server | Remote server |
 | --- | --- | --- |
 | Distribution | npm, PyPI, Docker, a binary | a URL |
+| FeedMCP | Social Media & Ads | `https://api.feedmcp.com/mcp` | OAuth2.1 | [FeedMCP](https://feedmcp.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=FeedMCP&connectorUrl=https%3A%2F%2Fapi.feedmcp.com%2Fmcp) |
 | Transport | stdio | Streamable HTTP (or legacy SSE) |
 | Runs on | your machine | the provider's infrastructure |
 | Auth | env vars, config files | OAuth, or an API key |
