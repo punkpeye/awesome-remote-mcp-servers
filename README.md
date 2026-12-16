@@ -4420,6 +4420,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Upstream](https://upstream-api.pages.dev) `https://upstream.toolweather.workers.dev/mcp`
   [![Upstream MCP connector](https://glama.ai/mcp/connectors/io.github.toolweather/upstream/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.toolweather/upstream)
   🔓 - Live status, incidents and model deprecations for ~40 AI and developer APIs, plus a daily digest.
+- [Uptimely](https://getuptimely.com) `https://app.getuptimely.com/api/mcp`
+  [![Uptimely MCP connector](https://glama.ai/mcp/connectors/com.getuptimely/uptimely/badges/score.svg)](https://glama.ai/mcp/connectors/com.getuptimely/uptimely)
+  🔐 - Manage uptime monitors, incidents and status pages, and read check results.
 - [Uptimepage](https://uptimepage.dev/mcp-server) `https://mcp.uptimepage.dev/mcp`
   [![Uptimepage MCP connector](https://glama.ai/mcp/connectors/dev.uptimepage/uptimepage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.uptimepage/uptimepage)
   🔓 - Read monitors and incidents, run checks, create monitors and status pages, post incident updates. Calls need OAuth.
