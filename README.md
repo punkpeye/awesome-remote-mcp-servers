@@ -1369,6 +1369,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dockyard](https://dockyard.kim1.ovh) `https://dockyard.kim1.ovh/mcp`
   [![Dockyard MCP connector](https://glama.ai/mcp/connectors/ovh.kim1.dockyard/dockyard-mcp-server-for-the-app-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ovh.kim1.dockyard/dockyard-mcp-server-for-the-app-catalog)
   🔓 - Search 790+ one-click Docker/Portainer app templates and prepare a local Docker or Portainer deploy plan.
+- [doDomain](https://dodomain.io) `https://app.dodomain.io/api/mcp`
+  [![doDomain MCP connector](https://glama.ai/mcp/connectors/io.dodomain/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.dodomain/mcp)
+  🔐 - Connect customer domains to your SaaS: detect the DNS provider, write and verify the records, and check connection status.
 - [Dynamic Document API](https://dynamicdocumentapi.com/docs/mcp) `https://mcp.dynamicdocumentapi.com/mcp`
   [![Dynamic Document API MCP connector](https://glama.ai/mcp/connectors/com.dynamicdocumentapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dynamicdocumentapi/mcp)
   🔐 - Render PDFs and images from templates, HTML or Markdown, and create validated XRechnung and ZUGFeRD e-invoices.
