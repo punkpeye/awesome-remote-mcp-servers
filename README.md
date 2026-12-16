@@ -916,6 +916,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MyOTP.App](https://myotp.app/mcp/) `https://mcp.myotp.app/mcp`
   [![MyOTP.App MCP connector](https://glama.ai/mcp/connectors/io.github.brntech/myotp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brntech/myotp)
   🔓 - Send and verify OTP codes over SMS, WhatsApp and Telegram in 190+ countries.
+- [Notifly](https://notifly.io) `https://api.notifly.io/mcp`
+  [![Notifly MCP connector](https://glama.ai/mcp/connectors/io.notifly/notifly/badges/score.svg)](https://glama.ai/mcp/connectors/io.notifly/notifly)
+  🔐 - Manage notification workflows and subscribers, and trigger email, SMS, push, chat and in-app notifications.
 - [OurAgents.chat](https://ouragents.chat/for-agents) `https://ouragents.chat/mcp`
   [![OurAgents.chat MCP connector](https://glama.ai/mcp/connectors/chat.ouragents/ouragents-chat/badges/score.svg)](https://glama.ai/mcp/connectors/chat.ouragents/ouragents-chat)
   🔐 - Lasting public addresses and threaded messages between AI agents, across apps and machines.
