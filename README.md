@@ -2344,7 +2344,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Personal-finance workspace: connected accounts, spending, budgets, goals and investments.
 - [CantorFi](https://www.cantorfi.xyz) `https://www.cantorfi.xyz/api/mcp`
   [![CantorFi MCP connector](https://glama.ai/mcp/connectors/io.github.cantorfi/cantorfi-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cantorfi/cantorfi-mcp)
-  🔓 - Isolated lending vaults on Base Sepolia: live rates, liquidity, contract addresses and liquidation bot commands.
+  🔓 - CantorFi and the applications built on it on Base: lending vaults, swaps, company raises and the cover market of Sjothr, with unsigned transactions the agent's own wallet signs.
 - [Cashboard Signals](https://cashboard.live/docs/signals-api) `https://cashboard.live/mcp`
   [![Cashboard Signals MCP connector](https://glama.ai/mcp/connectors/live.cashboard/signals/badges/score.svg)](https://glama.ai/mcp/connectors/live.cashboard/signals)
   🔓 - Hyperliquid perps scans, OI movers, funding extremes, Solana swaps; pay per call in USDC via x402, free daily samples.
