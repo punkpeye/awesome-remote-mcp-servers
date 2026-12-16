@@ -948,6 +948,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sending](https://sending.dev) `https://sending.dev/api/mcp`
   [![Sending MCP connector](https://glama.ai/mcp/connectors/dev.sending/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sending/mcp)
   🔐 - Email, WhatsApp and Telegram for agents: send, campaigns, automations, contacts, agent inboxes.
+- [Sendly](https://sendly.now) `https://app.sendly.now/api/mcp`
+  [![Sendly MCP connector](https://glama.ai/mcp/connectors/now.sendly/sendly/badges/score.svg)](https://glama.ai/mcp/connectors/now.sendly/sendly)
+  🔐 - Send transactional email, run campaigns, and manage contacts, lists and segments.
 - [Sessy](https://sessy.do/docs/mcp) `https://api.sessy.do/mcp`
   [![Sessy MCP connector](https://glama.ai/mcp/connectors/io.github.marckohlbrugge/sessy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.marckohlbrugge/sessy)
   🔐 - Read-only Amazon SES observability: search events, inspect bounces and complaints, and pull delivery stats.
