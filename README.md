@@ -2675,6 +2675,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [legible-check](https://github.com/EzeAlfaro/legible-check-mcp) `https://legible-check.ezealfa.workers.dev/mcp`
   [![legible-check MCP connector](https://glama.ai/mcp/connectors/io.github.EzeAlfaro/legible-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.EzeAlfaro/legible-check)
   🔓 - DeFi verdicts, token risk, EVM data, web-to-Markdown and AI tools; free API key or x402 USDC.
+- [Liminal](https://docs.liminal.cash/mcp/what-it-is/) `https://api.liminal.cash/mcp`
+  [![Liminal MCP connector](https://glama.ai/mcp/connectors/com.becomeliminal/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.becomeliminal/mcp)
+  🔐 - Check balances and transactions, and send, save, convert or invest money after approval in the Liminal app.
 - [LimitGuard](https://limitguard.ai) `https://api.limitguard.ai/mcp`
   [![LimitGuard MCP connector](https://glama.ai/mcp/connectors/ai.limitguard.api/trust-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/ai.limitguard.api/trust-intelligence)
   🔓 - Verify Dutch and Belgian companies (KVK, KBO), EU VAT, sanctions and PEPs, with a risk score; key or x402.
