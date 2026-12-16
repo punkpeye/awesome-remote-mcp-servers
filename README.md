@@ -1585,6 +1585,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Proxlai](https://proxlai.com) `https://proxlai.com/api/mcp`
   [![Proxlai MCP connector](https://glama.ai/mcp/connectors/com.proxlai/proxlai/badges/score.svg)](https://glama.ai/mcp/connectors/com.proxlai/proxlai)
   🔓 - Look up and compare verified, dated prices for 231 AI APIs in 38 markets, ranked in one unit per market.
+- [Pubfly](https://pubfly.io) `https://app.pubfly.io/api/mcp`
+  [![Pubfly MCP connector](https://glama.ai/mcp/connectors/now.publify/publify/badges/score.svg)](https://glama.ai/mcp/connectors/now.publify/publify)
+  🔐 - App Store, Google Play and Microsoft Store releases: status, listings, TestFlight and App Review watch.
 - [qarunbook](https://qarunbook.com) `https://qarunbook.com/api/mcp`
   [![qarunbook MCP connector](https://glama.ai/mcp/connectors/io.github.Ifeanyiejindu/qarunbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ifeanyiejindu/qarunbook)
   🔑 - Shared app-testing runbook: read the plan, record results per platform and raise issues.
