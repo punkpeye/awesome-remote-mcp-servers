@@ -1,4 +1,4 @@
-# Awesome Remote MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+<img width="1517" height="766" alt="image" src="https://github.com/user-attachments/assets/fac402fa-6ca9-45d4-9d66-d72632245463" /># Awesome Remote MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [![Discord](https://img.shields.io/discord/1312302100125843476?logo=discord&label=discord)](https://glama.ai/mcp/discord)
 [![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/mcp?style=flat&logo=reddit&label=subreddit)](https://www.reddit.com/r/mcp/)
@@ -2440,6 +2440,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DFX Intelligence](https://dfxintel.com/agents) `https://exchange-production-9123.up.railway.app/mcp/core?c=dir-awremote`
   [![DFX Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.Capital-W-Holdings/us-property-parcel-real-estate-debt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Capital-W-Holdings/us-property-parcel-real-estate-debt)
   🔓 - Private credit for agents: BDC lenders, borrowers, marks, spreads and maturities, cited to SEC filings.
+- [DHI-AI: Malaysian Public Company Announcements](https://my-mcp.dhi-ai.com/account/docs) `https://my-mcp.dhi-ai.com/mcp`
+  [![DHI-AI: Malaysian Public Company Announcements MCP connector](https://glama.ai/mcp/connectors/com.dhi-ai/malaysia-announcements/badges/score.svg)](https://glama.ai/mcp/connectors/com.dhi-ai/malaysia-announcements)
+  🔐 - Bursa Malaysia listed companies: announcements, disclosures, PN17 status, audit opinions and director changes.
 - [DokladBot](https://dokladbot.cz/funkce/ai-asistent) `https://dokladbot.cz/api/mcp`
   [![DokladBot MCP connector](https://glama.ai/mcp/connectors/cz.dokladbot/dokladbot/badges/score.svg)](https://glama.ai/mcp/connectors/cz.dokladbot/dokladbot)
   🔐 - Czech accounting for freelancers: invoices, VAT summaries, tax deadlines, bank transactions and data box envelopes.
