@@ -2286,7 +2286,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
 - [BaseGuard402](https://x402.baseguard402.xyz) `https://x402.baseguard402.xyz/mcp`
   [![BaseGuard402 MCP connector](https://glama.ai/mcp/connectors/xyz.baseguard402.x402/baseguard402/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.baseguard402.x402/baseguard402)
-  🔓 - 14 Base Mainnet x402 v2 USDC APIs ($0.01-$0.08, no API keys) + free live trial (`free_trial_preview`): live EU-VAT/KYB, domain/TLS phishing intel, PDF/Web-to-Markdown, Base ERC-20 honeypot audit, wallet reputation & NFT alpha.
+  🔓 - 15 Base Mainnet x402 v2 USDC APIs ($0.002-$0.01, no API keys) + free live trial (`free_trial_preview`): live EU-VAT/KYB, domain/TLS phishing intel, PDF/Web-to-Markdown, Base ERC-20 honeypot audit, wallet reputation & NFT alpha.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
