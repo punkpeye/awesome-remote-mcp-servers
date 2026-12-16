@@ -76,6 +76,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 * 🤝 - [Agreements & Coordination](#agreements--coordination)
 * 🌾 - [Agriculture](#agriculture)
 * 🎨 - [Art & Design](#art--design)
+* 📚 - [Books](#books)
 * 🌐 - [Browser Automation](#browser-automation)
 * ☁️ - [Cloud Platforms](#cloud-platforms)
 * 💬 - [Communication](#communication)
@@ -642,6 +643,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![WikiBrand MCP connector](https://glama.ai/mcp/connectors/org.wikibrand/wikibrand/badges/score.svg)](https://glama.ai/mcp/connectors/org.wikibrand/wikibrand)
   🔓 - Logo, colors, typefaces, tone of voice and CSS theme of any brand, read from its own website.
   
+### 📚 <a name="books"></a>Books
+
+- [Siftivo Books](https://siftivo.com/developers) `https://api.siftivo.com/mcp`
+  [![Siftivo Books MCP connector](https://glama.ai/mcp/connectors/com.siftivo/siftivo/badges/score.svg)](https://glama.ai/mcp/connectors/com.siftivo/siftivo)
+  🔓 - Find books by title or mood, series in order and picks; a linked reader adds shelves, taste, reviews and journal.
+
 ### 🌐 <a name="browser-automation"></a>Browser Automation
 
 - [Allscreenshots](https://allscreenshots.com) `https://mcp.allscreenshots.com/mcp/v1`
