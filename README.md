@@ -4170,6 +4170,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SaveYourClicks Google Analytics 4](https://saveyourclicks.com/mcp/google-analytics/) `https://saveyourclicks.com/mcp/ga4?via=awesome-remote`
   [![SaveYourClicks Google Analytics 4 MCP connector](https://glama.ai/mcp/connectors/com.saveyourclicks/google-analytics/badges/score.svg)](https://glama.ai/mcp/connectors/com.saveyourclicks/google-analytics)
   🔐 - Google Analytics 4 reports, funnels, cohorts and real-time data, plus a free ChatGPT visibility check.
+- [SaveYourClicks Google Analytics 4 (full access)](https://saveyourclicks.com/mcp/google-analytics/) `https://saveyourclicks.com/mcp/ga4-full?via=awesome-remote`
+  [![SaveYourClicks Google Analytics 4 (full access) MCP connector](https://glama.ai/mcp/connectors/com.saveyourclicks/google-analytics-full/badges/score.svg)](https://glama.ai/mcp/connectors/com.saveyourclicks/google-analytics-full)
+  🔐 - Google Analytics 4 with writes you confirm: key events, custom dimensions and data streams, plus all GA4 reports.
 - [SaveYourClicks Google Search Console](https://saveyourclicks.com/mcp/google-search-console/) `https://saveyourclicks.com/mcp/gsc?via=awesome-remote`
   [![SaveYourClicks Google Search Console MCP connector](https://glama.ai/mcp/connectors/com.saveyourclicks/google-search-console/badges/score.svg)](https://glama.ai/mcp/connectors/com.saveyourclicks/google-search-console)
   🔐 - Read-only Google Search Console: performance, URL Inspection, AI Overviews data and a free ChatGPT visibility check.
