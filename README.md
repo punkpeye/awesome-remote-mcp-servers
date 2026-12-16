@@ -5575,6 +5575,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Surface](https://nova-otter-delta-cloud.grok.me) `https://nova-otter-delta-cloud.grok.me/mcp`
   [![Surface MCP connector](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface/badges/score.svg)](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface)
   🔓 - preflight_url tool that unwraps short links and tells agents whether to fetch or skip a URL.
+- [T2 Industries](https://t2ind.com/ai) `https://api.t2ind.com/mcp`
+  [![T2 Industries MCP connector](https://glama.ai/mcp/connectors/com.t2ind/t2/badges/score.svg)](https://glama.ai/mcp/connectors/com.t2ind/t2)
+  🔐 🔑 - Web change feeds, domain profiles, AI-crawler block checks and lookalike domains from T2's own crawl, plus fresh search.
 - [TANDIU](https://www.tandiu.cn) `https://www.tandiu.cn/mcp`
   [![TANDIU MCP connector](https://glama.ai/mcp/connectors/cn.tandiu/data/badges/score.svg)](https://glama.ai/mcp/connectors/cn.tandiu/data)
   🔓 - Daily AI infrastructure data for agents: LLM API prices, GPU rental, self-hosting costs, cloud agents and AI funding.
