@@ -5110,7 +5110,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Builds and checks structural FE models (beams, frames, trusses, plates, Eurocode 3) that solve in your browser.
 - [HypePaper](https://hypepaper.app/docs/mcp?utm_source=awesome-remote-mcp&utm_medium=community&utm_campaign=awesome-remote-mcp-2612) `https://api.hypepaper.app/api/v1/mcp`
   [![HypePaper MCP connector](https://glama.ai/mcp/connectors/app.hypepaper/hypepaper/badges/score.svg)](https://glama.ai/mcp/connectors/app.hypepaper/hypepaper)
-  🔑 - Knowledge graphs of ML research subfields: SOTA by benchmark, newest papers, code, and cited answers.
+  🔓 - Knowledge graphs of ML research subfields: SOTA by benchmark, newest papers, code, and cited answers.
 - [Ithy Research Library](https://ithy.com/connect) `https://ithy.com/mcp`
   [![Ithy Research Library MCP connector](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library/badges/score.svg)](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library)
   🔓 - Search and read public AI-assisted articles with source links and original/revision dates; no login or generation.
