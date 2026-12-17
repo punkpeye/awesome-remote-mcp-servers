@@ -5560,6 +5560,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sourcey](https://sourcey.com) `https://mcp.sourcey.com/mcp`
   [![Sourcey MCP connector](https://glama.ai/mcp/connectors/com.sourcey/sourcey/badges/score.svg)](https://glama.ai/mcp/connectors/com.sourcey/sourcey)
   🔓 - Search and compare startup credits and offers, inspect their evidence, and read Agent Readiness grades.
+- [SpecCapture](https://speccapture.com) `https://api.speccapture.com/mcp`
+  [![SpecCapture MCP connector](https://glama.ai/mcp/connectors/com.speccapture/speccapture/badges/score.svg)](https://glama.ai/mcp/connectors/com.speccapture/speccapture)
+  🔑 - Read engineering drawings into title block, parts list, revision and notes values, each boxed for checking.
 - [StatOrigin](https://statorigin.org) `https://statorigin.org/mcp`
   [![StatOrigin MCP connector](https://glama.ai/mcp/connectors/org.statorigin/statorigin/badges/score.svg)](https://glama.ai/mcp/connectors/org.statorigin/statorigin)
   🔓 - Verified industry statistics: search indicators, fetch values with publisher, report and source quote.
