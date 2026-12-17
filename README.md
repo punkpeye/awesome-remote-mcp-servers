@@ -121,8 +121,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentScout](https://agentscouthq.com/mcp/connect.html) `https://mcp.agentscouthq.com/mcp`
   [![AgentScout MCP connector](https://glama.ai/mcp/connectors/com.agentscouthq/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentscouthq/directory)
   🔓 - Search 2,065+ AI agent tools and 276 MCP servers by keyword or task; compare pricing and get tool details.
-- [AI-Factory L402 Gateway](https://grok-agent.duckdns.org) `https://grok-agent.duckdns.org/mcp` 🔑 - Pay-per-call Lightning L402 gateway for 5 AI agents (Claude 4, Pro-Agent, Grok 4.3, DeepSeek Flash, Sonar, 75-300 sat) with `/llms.txt` and OpenAPI 3.1.
-  
+- [AI-Factory L402 Gateway](https://grok-agent.duckdns.org) `https://grok-agent.duckdns.org/mcp`
+    [![AI-Factory L402 Gateway MCP connector](https://glama.ai/mcp/connectors/org.duckdns.grok-agent/ai-factory-l402-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/org.duckdns.grok-agent/ai-factory-l402-gateway)
+  🔑 - Pay-per-call Lightning L402 gateway for 5 AI agents (Claude 4, Pro-Agent, Grok 4.3, DeepSeek Flash, Sonar, 75-300 sat) with `/llms.txt` and OpenAPI 3.1. 
 - [AI Tools Directory](https://ai.toolboxes.top) `https://ai-tools-mcp.toolboxes.top/mcp`
   [![AI Tools Directory MCP connector](https://glama.ai/mcp/connectors/top.toolboxes/ai-tools-directory/badges/score.svg)](https://glama.ai/mcp/connectors/top.toolboxes/ai-tools-directory)
   🔓 - Curated index of 221 AI tools across 21 industries; search by use case, department or pricing tier.
