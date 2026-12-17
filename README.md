@@ -2864,6 +2864,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sector Pulse](https://sector-pulse.app) `https://sector-pulse.app/api/mcp`
   [![Sector Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse)
   🔓 - US sector rotation: 30 sector baskets ranked each session, with a daily record; history needs a key.
+- [Seiche](https://seiche.info) `https://api.seiche.info/mcp`
+  [![Seiche MCP connector](https://glama.ai/mcp/connectors/io.github.beepboop2025/seiche/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.beepboop2025/seiche)
+  🔓 - 8 free AGPL tools for source-dated USD funding and money-market evidence: SOFR/EFFR, repo, ON RRP, FX rates.
 - [Sentio Connect](https://connect.sentio.xyz) `https://connect.sentio.xyz/v1/mcp`
   [![Sentio Connect MCP connector](https://glama.ai/mcp/connectors/xyz.sentio/connect/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.sentio/connect)
   🔐 - Wallet balances, token prices, portfolio value, DeFi positions and holding history across EVM chains and Sui.
