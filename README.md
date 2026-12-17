@@ -5849,6 +5849,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [pwned.coffee](https://pwned.coffee/) `https://pwned.coffee/mcp`
   [![pwned.coffee MCP connector](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee/badges/score.svg)](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee)
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
+- [RugBuster](https://rugbuster.io/mcp/) `https://mcp.rugbuster.io/mcp`
+  [![RugBuster MCP connector](https://glama.ai/mcp/connectors/io.rugbuster.mcp/rug-buster/badges/score.svg)](https://glama.ai/mcp/connectors/io.rugbuster.mcp/rug-buster)
+  🔓 - Check a Solana token for rug-pull signs: creator exits, launch snipers and creator history.
 - [satledger](https://satledger.org) `https://api.satledger.org/mcp`
   [![satledger MCP connector](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt)
   🔓 - RFC 3161 timestamp over a digest you supply; USDC per call over x402, no account, verifies offline.
