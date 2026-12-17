@@ -4715,6 +4715,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Checkout Page](https://checkoutpage.com) `https://mcp.checkoutpage.com`
   [![Checkout Page MCP connector](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page/badges/score.svg)](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page)
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
+- [DARWIN Income MCP](https://darwin-omega-wealth-swarm-grj8.onrender.com) `https://darwin-omega-wealth-swarm-grj8.onrender.com/income/mcp`
+  [![DARWIN Income MCP connector](https://glama.ai/mcp/connectors/io.github.ryder777777/darwin-income-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ryder777777/darwin-income-mcp)
+  🔓 - Pay-per-call x402 MCP: scam and drainer fingerprint scans, EVM risk digests, bug-bounty scope intel and API-shape digests; USDC on Base.
 - [Dodo Payments](https://dodopayments.com) `https://mcp.dodopayments.com/mcp`
   🔐 - Manage Dodo Payments products, subscriptions, and payouts.
 - [I Am Wallet](https://proof.zketernity.app/agent/llms.txt) `https://proof.zketernity.app/agent/mcp`
