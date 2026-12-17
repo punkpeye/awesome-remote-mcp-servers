@@ -3019,7 +3019,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Token unlock calendar for the next 60 days, rated by size vs circulating supply, with past-unlock price history.
 - [UpInvoice](https://upinvoice.eu/developers/mcp) `https://upinvoice.eu/mcp`
   [![UpInvoice MCP connector](https://glama.ai/mcp/connectors/io.github.upinvoice/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.upinvoice/mcp)
-  🔑 - Extract supplier invoices and orders (PDF, scan, photo) to JSON: lines, VAT and totals checked against the document.
+  🔓 🔑 - Extract supplier invoices and orders (PDF, scan, photo) to JSON: lines, VAT and totals checked against the document.
 - [USDi](https://www.usdicoin.com/) `https://usdi-mcp.onrender.com/mcp`
   [![USDi MCP connector](https://glama.ai/mcp/connectors/io.github.MikeAshtonEILLC/usdi-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MikeAshtonEILLC/usdi-mcp-server)
   🔓 - CPI-indexed cryptocurrency: live exchange rate, contract/pool addresses, and mint/redeem mechanics.
