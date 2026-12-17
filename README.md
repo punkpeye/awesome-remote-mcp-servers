@@ -1593,7 +1593,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search Quasar Framework (Vue) UI Components and fetch their source; an optional key unlocks Paid ones.
 - [quiet-terminal](https://elmatador27.github.io/) `https://cizmqkevlvu3rollneid5f2pia.srv.us/mcp`
   [![quiet-terminal MCP connector](https://glama.ai/mcp/connectors/io.github.elmatador27/quiet-terminal/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.elmatador27/quiet-terminal)
-  🔐 - Agent-ops compatibility checks for MCP clients and model toolchains.
+  🔓 - Agent-ops compatibility checks for MCP clients and model toolchains.
 - [Razi Tools](https://www.razi.pro/developer) `https://www.razi.pro/api/mcp`
   [![Razi Tools MCP connector](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools)
   🔓 - File and text tools: merge, split and compress PDFs, OCR, image compression, QR codes and JWTs.
