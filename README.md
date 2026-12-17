@@ -4715,6 +4715,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Checkout Page](https://checkoutpage.com) `https://mcp.checkoutpage.com`
   [![Checkout Page MCP connector](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page/badges/score.svg)](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page)
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
+- [Cripay](https://cripay.app) `https://api.cripay.app/mcp`
+  [![Cripay MCP connector](https://glama.ai/mcp/connectors/app.cripay/cripay/badges/score.svg)](https://glama.ai/mcp/connectors/app.cripay/cripay)
+  🔑 - USDT, USDC and BTC payments straight to the merchant's wallet: create payments and links, simulate, read webhooks.
 - [Dodo Payments](https://dodopayments.com) `https://mcp.dodopayments.com/mcp`
   🔐 - Manage Dodo Payments products, subscriptions, and payouts.
 - [I Am Wallet](https://proof.zketernity.app/agent/llms.txt) `https://proof.zketernity.app/agent/mcp`
