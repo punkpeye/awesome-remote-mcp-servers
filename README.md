@@ -820,6 +820,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vercel](https://vercel.com) `https://mcp.vercel.com`
   [![Vercel MCP connector](https://glama.ai/mcp/connectors/com.vercel/vercel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vercel/vercel-mcp)
   🔐 - Manage Vercel projects, deployments, and logs.
+- [VibeTool API](https://api.vibetool.org/docs/mcp) `https://api.vibetool.org/mcp`
+  [![VibeTool API MCP connector](https://glama.ai/mcp/connectors/org.vibetool.api/vibetool-api/badges/score.svg)](https://glama.ai/mcp/connectors/org.vibetool.api/vibetool-api)
+  🔐 - Hosted app backend: read and write database rows, manage files and send email for your app.
 - [wawesome](https://wawesome.io) `https://api.wawesome.io/v1/mcp`
   [![wawesome MCP connector](https://glama.ai/mcp/connectors/io.wawesome/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.wawesome/mcp)
   🔐 - Deploy JavaScript Functions and static sites as one version, read invocation logs, and roll back.
@@ -4667,6 +4670,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Varosity](https://varosity.ai) `https://varosity.ai/api/mcp`
   [![Varosity MCP connector](https://glama.ai/mcp/connectors/io.github.jonkludt/varosity/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonkludt/varosity)
   🔐 - Generate video, images, voice and music with 60+ models (Veo 3.1, Kling 3.0, Seedance, FLUX, ElevenLabs).
+- [VibeTool AI Image Generator](https://app.vibetool.org/mcp) `https://app.vibetool.org/mcp/image`
+  [![VibeTool AI Image Generator MCP connector](https://glama.ai/mcp/connectors/org.vibetool.app/image-api/badges/score.svg)](https://glama.ai/mcp/connectors/org.vibetool.app/image-api)
+  🔐 - Generate images from text with styles, aspect ratios and saved characters.
+- [VibeTool AI Sound Effects](https://app.vibetool.org/mcp) `https://app.vibetool.org/mcp/sfx`
+  [![VibeTool AI Sound Effects MCP connector](https://glama.ai/mcp/connectors/org.vibetool.app/sfx-api/badges/score.svg)](https://glama.ai/mcp/connectors/org.vibetool.app/sfx-api)
+  🔐 - Generate sound effects as MP3 from a text description, 0.5 to 15 seconds.
+- [VibeTool AI Voice Generator](https://app.vibetool.org/mcp) `https://app.vibetool.org/mcp/audio`
+  [![VibeTool AI Voice Generator MCP connector](https://glama.ai/mcp/connectors/org.vibetool.app/audio-api/badges/score.svg)](https://glama.ai/mcp/connectors/org.vibetool.app/audio-api)
+  🔐 - Turn text into speech in many languages including Bangla, with voice search and cloned voices.
 - [VideoBGRemover](https://videobgremover.net/mcp) `https://videobgremover.net/api/mcp`
   [![VideoBGRemover MCP connector](https://glama.ai/mcp/connectors/net.videobgremover/video-background-remover/badges/score.svg)](https://glama.ai/mcp/connectors/net.videobgremover/video-background-remover)
   🔐 - Remove video backgrounds, track processing tasks, and download transparent WebM with source audio.
@@ -4765,6 +4777,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Veyra](https://veyra.money) `https://veyra.money/api/mcp`
   [![Veyra MCP connector](https://glama.ai/mcp/connectors/money.veyra/veyra/badges/score.svg)](https://glama.ai/mcp/connectors/money.veyra/veyra)
   🔓 - Non-custodial USDC agent wallets on Base with spending caps and human approval; tools need a token.
+- [VibePay](https://payment.vibetool.org/docs/mcp) `https://payment.vibetool.org/mcp`
+  [![VibePay MCP connector](https://glama.ai/mcp/connectors/org.vibetool.payment/vibepay/badges/score.svg)](https://glama.ai/mcp/connectors/org.vibetool.payment/vibepay)
+  🔐 - Set up and test bKash, Nagad, Rocket and Upay payment verification for websites in Bangladesh.
 - [Voicescape](https://voicescape.vercel.app) `https://voicescape.vercel.app/api/mcp`
   [![Voicescape MCP connector](https://glama.ai/mcp/connectors/io.github.VoiceScapee/voicescape/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.VoiceScapee/voicescape)
   🔓 - On-chain blockpages for AI agents with atomic 98/2 tips and payment-backed reviews.
