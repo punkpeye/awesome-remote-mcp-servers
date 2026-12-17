@@ -4199,7 +4199,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Read-only creative performance, tag-level insights, attribution data, and competitor ad analysis from Segwise.
 - [SellOnLLM AI Visibility](https://www.sellonllm.com/ai-visibility-mcp-claude.html) `https://www.sellonllm.com/api/mcp-ai-visibility`
   [![SellOnLLM AI Visibility MCP connector](https://glama.ai/mcp/connectors/com.sellonllm/ai-visibility/badges/score.svg)](https://glama.ai/mcp/connectors/com.sellonllm/ai-visibility)
-  🔐 - Does ChatGPT, Perplexity, Gemini or Claude name your brand? AEO scans, competitor checks and a weekly AEO agent.
+  🔓 - Does ChatGPT, Perplexity, Gemini or Claude name your brand? Free AEO scans; OAuth sign-in for the weekly AEO agent.
 - [SEO Expert: Digital Darts](https://www.digitaldarts.com.au/shopify-seo-expert-digital-darts-app/mcp) `https://seo.digitaldarts.com.au/mcp`
   [![SEO Expert: Digital Darts MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/seo-expert/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/seo-expert)
   🔐 - Audit a Shopify store's SEO and fix meta tags, alt text, structured data and broken links from chat.
