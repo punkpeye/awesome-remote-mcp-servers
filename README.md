@@ -2419,6 +2419,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CortexCloud](https://api.cortexcloud.org) `https://api.cortexcloud.org/mcp`
   [![CortexCloud MCP connector](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud)
   🔓 - Pay-per-call on-chain data: token balances, NFTs, tx history, wallet intel, token risk, whale alerts.
+- [Crypto DCA Calculator](https://cryptodcacalc.com/methodology/) `https://crypto-dca-mcp.kraiw.workers.dev/mcp`
+  [![Crypto DCA Calculator MCP connector](https://glama.ai/mcp/connectors/io.github.kraiwen23/crypto-dca/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kraiwen23/crypto-dca)
+  🔓 - Backtest crypto dollar-cost averaging on real weekly prices since 2017: ROI, average cost, lump-sum comparison.
 - [CryptoKeyhole](https://cryptokeyhole.com/mcp/) `https://cryptokeyhole.com/api/v1/mcp`
   [![CryptoKeyhole MCP connector](https://glama.ai/mcp/connectors/com.cryptokeyhole/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/com.cryptokeyhole/analytics)
   🔓 - On-chain and market metrics for Bitcoin, Ethereum and more from its own nodes, as exact values with provenance.
