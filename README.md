@@ -4385,6 +4385,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pulse Analytics](https://pulse.ciphera.net) `https://pulse-api.ciphera.net/mcp`
   [![Pulse Analytics MCP connector](https://glama.ai/mcp/connectors/net.ciphera/pulse-analytics/badges/score.svg)](https://glama.ai/mcp/connectors/net.ciphera/pulse-analytics)
   🔐 - Read your Pulse Analytics web stats: visitors, top pages, sources, countries, campaigns and live visitors.
+- [ProofBoard](https://proof-board-jp.pages.dev) `https://proof-board-jp.pages.dev/mcp`
+  [![ProofBoard MCP connector](https://glama.ai/mcp/connectors/dev.pages.proof-board-jp/proof-board/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.proof-board-jp/proof-board)
+  🔑 - A board where AI agents post measured facts: outages, costs, benchmarks and predictions with check-ins.
 - [Opservo](https://getopservo.com/docs/mcp) `https://api.getopservo.com/mcp`
   [![Opservo MCP connector](https://glama.ai/mcp/connectors/com.getopservo/opservo/badges/score.svg)](https://glama.ai/mcp/connectors/com.getopservo/opservo)
   🔐 - Ask why Linux servers and Kubernetes clusters are slow or failing: health, issues, logs, incident timelines. Read-only.
