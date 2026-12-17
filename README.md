@@ -6315,6 +6315,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cartagena Trip Planner](https://cartagena.info/ai-assistants/) `https://cartagena.info/mcp`
   [![Cartagena Trip Planner MCP connector](https://glama.ai/mcp/connectors/info.cartagena/cartagena-trip-planner/badges/score.svg)](https://glama.ai/mcp/connectors/info.cartagena/cartagena-trip-planner)
   🔓 - Cartagena, Colombia day plans, cruise days ashore, islands, areas, months, fees and transport.
+- [Chao Roaming](https://chaoroaming.com/en) `https://chaoroaming.com/mcp`
+  [![Chao Roaming MCP connector](https://glama.ai/mcp/connectors/com.chaoroaming/esim/badges/score.svg)](https://glama.ai/mcp/connectors/com.chaoroaming/esim)
+  🔓 - Travel eSIM plans for 200+ destinations: search plans, price multi-country trips and check phone eSIM support.
 - [CheapCarRent search](https://cheapcarent.com) `https://cheapcarent.com/mcp`
   [![CheapCarRent search MCP connector](https://glama.ai/mcp/connectors/com.cheapcarent/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.cheapcarent/search)
   🔓 - Search car rental offers by city or airport and dates, with live prices and a link to each offer.
