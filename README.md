@@ -5199,6 +5199,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Agent Council MCP connector](https://glama.ai/mcp/connectors/com.cyberwarex.council/agent-council/badges/score.svg)](https://glama.ai/mcp/connectors/com.cyberwarex.council/agent-council)
   🔓 - One question goes to 3-4 models; a chair returns one verdict with a confidence score and the dissent that held.
 
+- [LLORM](https://llorm.com/hub/mcp) `https://llorm.com/hub/mcp`
+  [![LLORM MCP connector](https://glama.ai/mcp/connectors/com.llorm/x402-precheck/badges/score.svg)](https://glama.ai/mcp/connectors/com.llorm/x402-precheck)
+  🔓 - Search MCP servers & x402 paid APIs ranked by measured uptime, latency, and live price (`search_services`, `precheck_payment`, `verify_deploy`). Rank cannot be bought.
+
 ### 🔎 <a name="search--data-extraction"></a>Search & Data Extraction
 
 - [1cent](https://1cent.maxzoa.ru) `https://1cent.maxzoa.ru/mcp`
