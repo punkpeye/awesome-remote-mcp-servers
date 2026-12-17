@@ -5801,7 +5801,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Domain intelligence: compromised domain and IP checks, TLD stats, Top 1M ranks, new domains, registrars and DNS.
 - [nophi.sh](https://nophi.sh/en/ai-agents) `https://app.nophi.sh/mcp`
   [![nophi.sh MCP connector](https://glama.ai/mcp/connectors/sh.nophi/nophish/badges/score.svg)](https://glama.ai/mcp/connectors/sh.nophi/nophish)
-  🔐 - Run phishing simulations, read results and security scores, assign training, and check email domains and headers.
+  🔓🔐 - Run phishing simulations, read results and security scores, assign training, and check email domains and headers.
 - [NPMScan](https://npmscan.com/mcp) `https://npmscan.com/api/mcp`
   [![NPMScan MCP connector](https://glama.ai/mcp/connectors/com.npmscan/npmscan/badges/score.svg)](https://glama.ai/mcp/connectors/com.npmscan/npmscan)
   🔓 - Checks npm packages for known vulnerabilities, malware, typosquats, risky install scripts and maintainer takeovers.
