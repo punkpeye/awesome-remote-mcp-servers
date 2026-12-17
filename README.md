@@ -1755,6 +1755,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ### 🛒 <a name="e-commerce"></a>E-Commerce
 
 - [Tailerd](https://www.tailerd.se) `https://benjaminspol--tailerd-stitch-core-web.us-east.modal.run/mcp`
+  [![Tailerd MCP connector](https://glama.ai/mcp/connectors/io.github.Benjaminspol/tailerd/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Benjaminspol/tailerd)
   🔓 - Fashion & second-hand market intelligence: verified resale pricing in SEK, true sizing & wool shrinkage checks, cross-platform search (Vinted, Plick, Sellpy), haggle offers and store inventory.
 - [3Descu](https://quote.3descu.com/) `https://zzamnvhadwibvafqcfpd.supabase.co/functions/v1/mcp`
   [![3Descu MCP connector](https://glama.ai/mcp/connectors/io.github.cadi27tech/3descu-quote/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cadi27tech/3descu-quote)
