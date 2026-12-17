@@ -501,6 +501,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gradients Studio](https://www.gradients.studio/mcp) `https://www.gradients.studio/mcp`
   [![Gradients Studio MCP connector](https://glama.ai/mcp/connectors/studio.gradients/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/studio.gradients/mcp)
   🔓 - Renders gradient backgrounds with real grain, pixel and dither finishes; free previews, a key only for sized exports.
+- [Headshot Photo Check](https://profilfoto-ki.de) `https://mcp.profilfoto-ki.de/mcp`
+  [![Headshot Photo Check MCP connector](https://glama.ai/mcp/connectors/de.profilfoto-ki/headshot-check/badges/score.svg)](https://glama.ai/mcp/connectors/de.profilfoto-ki/headshot-check)
+  🔓 - Technical checks and crop recommendations for professional profile and application photos.
 - [Illos](https://illos.dev) `https://illos.dev/mcp`
   [![Illos MCP connector](https://glama.ai/mcp/connectors/dev.illos/illos/badges/score.svg)](https://glama.ai/mcp/connectors/dev.illos/illos)
   🔓 - Find animated SVG illustrations by topic in four themes, light and dark, and get the SVG or install steps.
@@ -3878,6 +3881,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Camberstack](https://camberstack.io) `https://camberstack.io/mcp`
   [![Camberstack MCP connector](https://glama.ai/mcp/connectors/io.camberstack/google-ads/badges/score.svg)](https://glama.ai/mcp/connectors/io.camberstack/google-ads)
   🔐 - Google Ads: checks conversion tracking, finds wasted spend, and applies only the changes you approve, with undo.
+- [Car Listing Check](https://aicarvideo.com) `https://mcp.aicarvideo.com/mcp`
+  [![Car Listing Check MCP connector](https://glama.ai/mcp/connectors/com.aicarvideo/car-listing-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.aicarvideo/car-listing-check)
+  🔓 - Score vehicle listing titles, descriptions and photo completeness for DE/US/UK markets.
 - [Caybl](https://caybl.ai) `https://api.caybl.ai/mcp`
   [![Caybl MCP connector](https://glama.ai/mcp/connectors/ai.caybl/caybl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.caybl/caybl)
   🔐 - Query GA4, Google Ads and Search Console: reports, funnels, search terms, keyword ideas and URL inspection.
