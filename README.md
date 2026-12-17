@@ -765,6 +765,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Publish a live website from an agent in one tool call, expiring or permanent, with human review hooks.
 - [Heroku](https://heroku.com) `https://mcp.heroku.com/mcp`
   🔐 - Manage Heroku apps, dynos, add-ons, and logs.
+- [iRender](https://irendering.net/mcp-render-farm/) `https://mcp.irendering.net/mcp`
+  [![iRender MCP connector](https://glama.ai/mcp/connectors/net.irendering/gpu-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/net.irendering/gpu-cloud)
+  🔐 - MCP render farm: let AI agents boot, connect to and shut down your own multi-GPU iRender servers.
 - [kad.dev](https://kad.dev) `https://kad.dev/mcp`
   [![kad.dev MCP connector](https://glama.ai/mcp/connectors/dev.kad/kaddev/badges/score.svg)](https://glama.ai/mcp/connectors/dev.kad/kaddev)
   🔐 - Deploy and run web apps from an agent: live URL per commit, managed Postgres, S3 storage, logs, rollback.
