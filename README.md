@@ -856,7 +856,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Busymail](https://busymail.app) `https://busymail.app/mcp`
   [![Busymail MCP connector](https://glama.ai/mcp/connectors/app.busymail/busymail/badges/score.svg)](https://glama.ai/mcp/connectors/app.busymail/busymail)
   🔑 - Read, search, archive and draft across any IMAP mailbox; the token cannot send and approval needs a signed-in user.
-- [BreakPass](https://breakpass.ai) `https://mcp.breakpass.ai/mcp`
+- [BreakPass](https://breakpass.ai/?utm_source=github-awesome-remote&utm_medium=github&utm_campaign=listing) `https://mcp.breakpass.ai/mcp`
   [![BreakPass MCP connector](https://glama.ai/mcp/connectors/ai.breakpass/whatsapp-sms-call-alerts/badges/score.svg)](https://glama.ai/mcp/connectors/ai.breakpass/whatsapp-sms-call-alerts)
   🔐 - Lets AI agents reach you by WhatsApp, SMS or phone call when they need a quick yes or something is time-critical.
 - [Call Me](https://callmemcp.com) `https://callmemcp.com/mcp`
