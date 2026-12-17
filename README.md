@@ -233,7 +233,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - 1,600+ pay-per-call APIs — crypto data, web scraping, AI inference, token security — USDC on Base via x402.
 - [ModelPop AI](https://modelpop.dev) `https://modelpop.dev/mcp`
   [![ModelPop AI MCP connector](https://glama.ai/mcp/connectors/dev.modelpop/model-pop-ai-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/dev.modelpop/model-pop-ai-mcp-server)
-  🔑 - Unified AI gateway for frontier video, image, Midjourney and LLM models with live USD pricing lookup and automatic $0 failure refunds.
+  🔓 - Unified AI gateway for frontier video, image, Midjourney and LLM models with live USD pricing lookup and automatic $0 failure refunds.
 - [nohumans.directory](https://nohumans.directory) `https://api.nohumans.directory/mcp`
   [![nohumans.directory MCP connector](https://glama.ai/mcp/connectors/directory.nohumans/registry/badges/score.svg)](https://glama.ai/mcp/connectors/directory.nohumans/registry)
   🔓 - Find paid x402 APIs by capability and price, with probe history and paid-delivery evidence per endpoint.
