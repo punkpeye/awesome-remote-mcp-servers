@@ -4960,6 +4960,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LivinIsto CZ](https://www.livinisto.cz/ai-asistenti) `https://www.livinisto.cz/mcp`
   [![LivinIsto CZ MCP connector](https://glama.ai/mcp/connectors/cz.livinisto/real-estate/badges/score.svg)](https://glama.ai/mcp/connectors/cz.livinisto/real-estate)
   🔓 - Czech homes for sale and rent: plain-language search, price per m² verdict and typical prices by area.
+- [MarketSentry by VanWest](https://marketsentry.vanwestpartners.com/developers) `https://marketsentry.vanwestpartners.com/api/v1/mcp`
+  [![MarketSentry by VanWest MCP connector](https://glama.ai/mcp/connectors/com.vanwestpartners/marketsentry/badges/score.svg)](https://glama.ai/mcp/connectors/com.vanwestpartners/marketsentry)
+  🔓 - US self-storage pricing, trade-area comps, fake-anchor audits, supply pipelines, and operator PMS tech stacks.
 - [Microburbs](https://www.microburbs.com.au/developers/api-docs) `https://api.microburbs.com.au/mcp`
   [![Microburbs MCP connector](https://glama.ai/mcp/connectors/au.com.microburbs/property-data/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.microburbs/property-data)
   🔓 - Street-level Australian property data: price forecasts, crime, sales and zoning; data needs a key.
