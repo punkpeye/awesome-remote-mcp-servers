@@ -5277,7 +5277,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search 170,000+ open US healthcare jobs at 258 hospitals and health systems, with the pay each one posts.
 - [Citrel Reader](https://reader.citrel.ai) `https://reader.citrel.ai/mcp`
   [![Citrel Reader MCP connector](https://glama.ai/mcp/connectors/io.github.guptaprakhariitr/web-to-markdown-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.guptaprakhariitr/web-to-markdown-mcp)
-  🔐 - Read a public web page, PDF or JavaScript app by URL as clean Markdown; walls return a reason. Free trial, then credits.
+  🔓 🔐 - Read a public web page, PDF or JavaScript app by URL as clean Markdown; walls return a reason. Free reads daily, then credits.
 - [cityon.pl](https://cityon.pl/mcp) `https://cityon.pl/mcp`
   [![cityon.pl MCP connector](https://glama.ai/mcp/connectors/pl.cityon/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/pl.cityon/mcp)
   🔓 - Polish local businesses, opening hours, real estate listings and transaction prices from cityon.pl.
