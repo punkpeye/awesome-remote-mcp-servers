@@ -1269,6 +1269,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search official Apple developer docs and WWDC transcripts with RAG and Jev ranking.
 - [Astro Docs](https://astro.build) `https://mcp.docs.astro.build/mcp`
   🔓 - Search the Astro documentation.
+- [Atlantic](https://getatlantic.ai) `https://api.getatlantic.ai/mcp`
+  [![Atlantic MCP connector](https://glama.ai/mcp/connectors/ai.getatlantic.api/atlantic/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getatlantic.api/atlantic)
+  🔐 - Investigates bug and support tickets, writes patches, runs browser QA on video and opens GitHub pull requests.
 - [Atlantic Agentic Labs](https://docs.atlanticagenticlabs.com/mcp/public/) `https://ask.atlanticagenticlabs.com/mcp`
   [![Atlantic Agentic Labs MCP connector](https://glama.ai/mcp/connectors/com.atlanticagenticlabs/ask/badges/score.svg)](https://glama.ai/mcp/connectors/com.atlanticagenticlabs/ask)
   🔓 - Searches and reads LightHouse™ documentation and Atlantic's published items, with quoted passages and links.
