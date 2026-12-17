@@ -2398,6 +2398,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cleave for Agents](https://cleave.fi/docs/agents) `https://api.cleave.fi/mcp`
   [![Cleave for Agents MCP connector](https://glama.ai/mcp/connectors/fi.cleave/swap/badges/score.svg)](https://glama.ai/mcp/connectors/fi.cleave/swap)
   🔓 - Plans split token swaps, cross-chain swaps and gas top-ups on 6 EVM chains as unsigned calls.
+- [Coil](https://coil.trade/agents) `https://mcp.coil.trade/mcp`
+  [![Coil MCP connector](https://glama.ai/mcp/connectors/trade.coil/stock-market-scanner/badges/score.svg)](https://glama.ai/mcp/connectors/trade.coil/stock-market-scanner)
+  🔓 - US stock market regime gate, sector rotation, scored leaders and entry windows, plus a BTC/ETH trend read.
 - [Coldpine](https://coldpine.io/developers) `https://coldpine.io/api/mcp`
   [![Coldpine MCP connector](https://glama.ai/mcp/connectors/io.coldpine/congress-disclosures/badges/score.svg)](https://glama.ai/mcp/connectors/io.coldpine/congress-disclosures)
   🔓 - US congressional stock trades parsed from House and Senate STOCK Act filings: members, stocks, filings and filing lag.
