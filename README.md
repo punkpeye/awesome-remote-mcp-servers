@@ -6102,7 +6102,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - 6-dimension dating profile and lead photo rubrics, profile readiness scoring, and service status diagnostics.
 - [Trawler](https://trawler-api.pages.dev) `https://trawler-api.pages.dev/mcp`
   [![Trawler MCP connector](https://glama.ai/mcp/connectors/dev.pages.trawler-api/trawler/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.trawler-api/trawler)
-  🔑 - Search and read 14 live social, dev, and research feeds (Reddit, X, HN, GitHub, arXiv, Bluesky) plus focused URL fetch.
+  🔓 - Search 14 live social, dev, and research feeds plus focused URL fetch; tool calls require a free API key.
 - [TubeGrade](https://www.tubegrade.com/mcp/) `https://api.tubegrade.com/mcp`
   [![TubeGrade MCP connector](https://glama.ai/mcp/connectors/com.tubegrade/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tubegrade/mcp)
   🔐 - YouTube research: channel and video stats, transcripts, outlier videos, viral title formats and competitor tracking.
