@@ -811,6 +811,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Symbioza](https://symbioza.dev) `https://symbioza.dev/mcp`
   [![Symbioza MCP connector](https://glama.ai/mcp/connectors/dev.symbioza/symbioza/badges/score.svg)](https://glama.ai/mcp/connectors/dev.symbioza/symbioza)
   🔐 - Run a GPU job under a hard dollar cap and collect the files it writes.
+- [TestMu Embody](https://www.testmuai.com/marketplace/embody/) `https://embody-mcp.lambdatest.com/mcp`
+  [![TestMu Embody MCP connector](https://glama.ai/mcp/connectors/com.testmuai/embody/badges/score.svg)](https://glama.ai/mcp/connectors/com.testmuai/embody)
+  🔐 - Lease real iPhones and Android phones, Android emulators, iOS Simulators, Macs and Linux desktops for agents to drive.
 - [TrustyCap](https://trustycap.com) `https://mcp.trustycap.com/mcp`
   [![TrustyCap MCP connector](https://glama.ai/mcp/connectors/com.trustycap/trustycap/badges/score.svg)](https://glama.ai/mcp/connectors/com.trustycap/trustycap)
   🔓 - Add production storage, data, jobs, webhooks, email and secrets to an app, and meter the usage.
