@@ -700,7 +700,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [ViewportWitness](https://qa.honeygate.app) `https://qa.honeygate.app/mcp`
   [![ViewportWitness MCP connector](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness)
-  🔓 - Paid browser QA across three viewports: screenshots, accessibility checks and baseline diffs.
+  🔓 - Paid website QA, assertions, visual comparisons, Markdown extraction and passive security checks via x402.
 
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
