@@ -6337,7 +6337,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Visa rules for any passport, Schengen 90/180 day counts, and itinerary links a traveller saves for free.
 - [NXTL eSIM](https://nxtlsim.com/mcp/) `https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp`
   [![NXTL eSIM MCP connector](https://glama.ai/mcp/connectors/com.nxtlsim/esim/badges/score.svg)](https://glama.ai/mcp/connectors/com.nxtlsim/esim)
-  🔐 - Travel eSIM data rates for 180+ countries, trip data estimates, eSIM device checks, and your NXTL balance and usage.
+  🔓 - Travel eSIM data rates for 180+ countries, trip data estimates, eSIM device checks, and your NXTL balance and usage.
 - [OctoTrip](https://octotrip.app) `https://mcp.octotrip.app/rental-cars/mcp`
   [![OctoTrip MCP connector](https://glama.ai/mcp/connectors/app.octotrip/rental-cars/badges/score.svg)](https://glama.ai/mcp/connectors/app.octotrip/rental-cars)
   🔓 - Search and compare rental cars with real-time pricing across providers worldwide.
