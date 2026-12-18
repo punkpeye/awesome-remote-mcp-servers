@@ -710,6 +710,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentsPodium Hosting](https://hosting.defispace.com/docs/mcp.html) `https://mcp.agentspodium.com/mcp`
   [![AgentsPodium Hosting MCP connector](https://glama.ai/mcp/connectors/com.agentspodium/hosting/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentspodium/hosting)
   🔓 - Create, pay for and manage hosted AI agent pods (Hermes, OpenClaw, n8n); account tools need a key.
+- [aidrop.it](https://aidrop.it) `https://aidrop.it/mcp`
+  [![aidrop.it MCP connector](https://glama.ai/mcp/connectors/it.aidrop/aidrop/badges/score.svg)](https://glama.ai/mcp/connectors/it.aidrop/aidrop)
+  🔐 - Deploy and run apps from a coding agent: build repositories, read logs, add domains and managed PostgreSQL.
 - [AiVikings.ai](https://aivikings.ai/docs/mcp/) `https://mcp.aivikings.ai/mcp`
   [![AiVikings.ai MCP connector](https://glama.ai/mcp/connectors/ai.aivikings/registrar/badges/score.svg)](https://glama.ai/mcp/connectors/ai.aivikings/registrar)
   🔓 - Check, register, renew and transfer domains and manage DNS; account tools need OAuth sign-in.
