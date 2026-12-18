@@ -1772,6 +1772,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentXray](https://agentxray.ai) `https://agentxray.ai/api/mcp`
   [![AgentXray MCP connector](https://glama.ai/mcp/connectors/ai.agentxray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentxray/mcp)
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
+- [AI-Search (/llms.txt, JSON-LD) SEO Auditor & E-Commerce CSV MCP](https://radar-day-gia.radardaygia.workers.dev/) `https://radar-day-gia.radardaygia.workers.dev/mcp`
+  [![AI-Search (/llms.txt, JSON-LD) SEO Auditor & E-Commerce CSV MCP connector](https://glama.ai/mcp/connectors/io.github.thanvantuan/vn-seller-nd117-xml-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thanvantuan/vn-seller-nd117-xml-mcp)
+  🔓 - 10-point AI-Search (/llms.txt, JSON-LD, robots.txt) storefront SEO auditor, marketplace settlement CSV margin reconciler, and e-invoice XML parser.
 - [ALLR](https://allr.io) `https://allr.io/mcp`
   [![ALLR MCP connector](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr)
   🔓 - Compare motorcycle gear by landed cost (item, shipping, duty, tax) in CA, US, EU, UK; price drops; sizing.
