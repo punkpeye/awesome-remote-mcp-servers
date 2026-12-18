@@ -3834,7 +3834,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [AIGapChecker](https://aigapchecker.com/mcp) `https://aigapchecker.com/mcp`
   [![AIGapChecker MCP connector](https://glama.ai/mcp/connectors/io.github.aigapchecker-ai/aigapchecker-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aigapchecker-ai/aigapchecker-mcp)
-  🔑 - AI search visibility and citation gap checker: inspect ChatGPT Web Search, Perplexity, and Google AI Overviews citation gaps and trigger metered live rechecks.
+  🔐 - AI search visibility and citation gap checker: inspect ChatGPT Web Search, Perplexity, and Google AI Overviews citation gaps and trigger metered live rechecks.
 
 - [App-Kit](https://app-kit.dev/mcp) `https://mcp.app-kit.dev/mcp`
   [![App-Kit MCP connector](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp)
