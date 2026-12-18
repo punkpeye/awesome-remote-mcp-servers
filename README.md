@@ -3970,6 +3970,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![FactsForAI MCP connector](https://glama.ai/mcp/connectors/com.factsforai/facts-for-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.factsforai/facts-for-ai)
   🔓 - Check if AI agents can read a local business website (robots.txt AI crawlers, LocalBusiness JSON-LD, hours, booking) and generate fixes.
 
+- [Fenn.sh](https://fenn.sh/mcp) `https://api.fenn.sh/mcp`
+  [![Fenn.sh MCP connector](https://glama.ai/mcp/connectors/sh.fenn/fenn/badges/score.svg)](https://glama.ai/mcp/connectors/sh.fenn/fenn)
+  🔑 - Audit how AI answer engines see your site and get suggested fixes and fix prompts; site changes need human approval.
+
 - [Formgong](https://formgong.com) `https://formgong.com/mcp`
   [![Formgong MCP connector](https://glama.ai/mcp/connectors/com.formgong/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.formgong/mcp)
   🔓 - Create contact forms and get HTML/React/Next.js snippets; discovery is open, every tool call needs a sign-in.
