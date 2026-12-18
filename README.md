@@ -2025,7 +2025,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Manage shipments, shipping labels, orders, invoices, and partner operations with a Zineps account.
 - [Zinn Hub](https://zinnhub.com/mcp/) `https://zinnhub.com/mcp`
   [![Zinn Hub MCP connector](https://glama.ai/mcp/connectors/com.zinnhub/zinnhub/badges/score.svg)](https://glama.ai/mcp/connectors/com.zinnhub/zinnhub)
-  🔐 - Hire freelancers, buy SEO and tech services, domains and websites, and manage orders.
+  🔓 - Search freelancers, SEO and tech services, domains and websites; sign in with OAuth to buy and manage orders.
 
 ### 🎓 <a name="education"></a>Education
 
