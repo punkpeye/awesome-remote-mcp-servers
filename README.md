@@ -3060,7 +3060,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [KeyRank](https://www.key-rank.com/docs/mcp) `https://api.key-rank.com/mcp`
   [![KeyRank MCP connector](https://glama.ai/mcp/connectors/com.key-rank/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.key-rank/mcp)
-  🔑 - Read your stored Google rank history: positions, ranking URLs, SERPs, AI Overview citations and notes.
+  🔐 - Your stored Google rankings in Claude and other clients: positions, SERPs, AI Overview citations.
 
 - [Layrcake](https://layrcake.dev) `https://mcp.layrcake.dev/mcp`
   [![Layrcake MCP connector](https://glama.ai/mcp/connectors/dev.layrcake.mcp/layrcake/badges/score.svg)](https://glama.ai/mcp/connectors/dev.layrcake.mcp/layrcake)
