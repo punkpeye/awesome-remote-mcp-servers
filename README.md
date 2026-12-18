@@ -5667,6 +5667,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgenticRail](https://agenticrail.nz/docs/) `https://mcp.agenticrail.nz/`
   [![AgenticRail MCP connector](https://glama.ai/mcp/connectors/nz.agenticrail/gate/badges/score.svg)](https://glama.ai/mcp/connectors/nz.agenticrail/gate)
   🔓 - Gate for AI agent steps: ALLOW or DENY before a step runs, sealed into signed receipts that verify offline.
+- [AgentRoot](https://agentroot.dev) `https://identity.agentroot.dev/mcp`
+  [![AgentRoot MCP connector](https://glama.ai/mcp/connectors/io.github.agentrootdev/agentroot-identity/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.agentrootdev/agentroot-identity)
+  🔓 - Register and verify AI agent identities and reputation; AgentRoot pay-per-call infrastructure on Base mainnet via x402.
 - [APIR Agent Verification](https://apir.ai/developers) `https://apir.ai/api/mcp`
   [![APIR Agent Verification MCP connector](https://glama.ai/mcp/connectors/ai.apir/verify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.apir/verify)
   🔓 - Verify an AI agent's signed credential and the human mandate behind it; keys are public for offline checks.
