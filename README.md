@@ -4990,6 +4990,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Small Business Intelligence](https://brickandmortar.dev/connect/) `https://brickandmortar.dev/mcp`
   [![Small Business Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence)
   🔓 - Free Twin Cities public records, parcels, sales, permits and licences, joined and queryable, plus research frameworks.
+- [StorageMarketData](https://storagemarketdata.com) `https://storagemarketdata.com/api/v1/mcp`
+  [![StorageMarketData MCP connector](https://glama.ai/mcp/connectors/com.storagemarketdata/storagemarketdata/badges/score.svg)](https://glama.ai/mcp/connectors/com.storagemarketdata/storagemarketdata)
+  🔓 - Daily US self-storage pricing, trade-area comps, fake-anchor audits, supply pipelines, and operator tech stacks.
 - [Tenantback](https://tenantback.com) `https://tenantback.com/mcp`
   [![Tenantback MCP connector](https://glama.ai/mcp/connectors/com.tenantback/cam-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.tenantback/cam-audit)
   🔓 - Audits a landlord's CAM reconciliation against the commercial lease; cites the clause behind each overcharge.
