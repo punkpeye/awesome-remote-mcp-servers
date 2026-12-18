@@ -6440,7 +6440,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Buy and manage one global eSIM for 193 countries, billed per megabyte in USDT or USDC, no KYC.
 - [RouteAnyDay](https://routeanyday.com) `https://routeanyday.com/mcp`
   [![RouteAnyDay MCP connector](https://glama.ai/mcp/connectors/com.routeanyday/travel/badges/score.svg)](https://glama.ai/mcp/connectors/com.routeanyday/travel)
-  🔓 - Search real-time worldwide flights, hotels, Airbnb stays, and local tours with interactive MCP App UI and direct booking links.
+  🔓 - Search millions of live worldwide flights, hotels, Airbnb stays, local tours, and prepaid travel eSIM plans (200+ countries) with interactive MCP App & ChatGPT Skybridge UI and direct booking links.
 - [Rozkład PKP/PKS (rozklad-mcp)](https://rozklad.compabase.com) `https://rozklad.compabase.com/mcp`
   [![Rozkład PKP/PKS (rozklad-mcp) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/rozklad-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/rozklad-mcp)
   🔓 - Polish trains, PKS buses and city transit: journeys with changes, departures, live delays and fares.
