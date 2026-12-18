@@ -507,6 +507,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ImgVX AI](https://imgvx.com/mcp-server/) `https://imgvx.com/mcp`
   [![ImgVX AI MCP connector](https://glama.ai/mcp/connectors/com.imgvx/imgvx-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.imgvx/imgvx-ai)
   🔓 - Find the right free in-browser image tool for a job (background removal, upscaling, compression) in 40 languages.
+- [InflowLayer](https://inflowlayer.com) `https://api.inflowlayer.com/mcp`
+  [![InflowLayer MCP connector](https://glama.ai/mcp/connectors/com.inflowlayer/inflowlayer/badges/score.svg)](https://glama.ai/mcp/connectors/com.inflowlayer/inflowlayer)
+  🔐 - Design editor for Instagram carousels, social posts and slides that your AI assistant builds with your brand.
 - [InkRoom](https://inkroom.ai/en/solutions/mcp-server) `https://mcp.inkroom.ai`
   [![InkRoom MCP connector](https://glama.ai/mcp/connectors/io.github.InkRoomAI/inkroom/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.InkRoomAI/inkroom)
   🔓 - Public model prices and prompt search; image generation and editing require your own InkRoom account and MCP Token.
