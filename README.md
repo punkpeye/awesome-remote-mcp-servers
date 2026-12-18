@@ -2761,7 +2761,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Private- and public-market financial research data.
 - [OHLC.io](https://ohlc.io) `https://api.ohlc.io/mcp`
   [![OHLC.io MCP connector](https://glama.ai/mcp/connectors/io.ohlc/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.ohlc/mcp)
-  🔑 - US stock market data API with OHLCV bars, delayed quotes, fundamentals, SEC filings, and flat files.
+  🔐 - US stock market data API with OHLCV bars, delayed quotes, fundamentals, SEC filings, and flat files.
 - [Open Economics](https://open-economics-data.knbf982hkn.chatgpt.site/en/mcp) `https://open-economics-data.knbf982hkn.chatgpt.site/api/mcp`
   [![Open Economics MCP connector](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics)
   🔓 - Find and query official Brazilian economic data with provenance.
