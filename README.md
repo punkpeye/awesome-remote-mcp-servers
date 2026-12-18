@@ -6145,6 +6145,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Coach MCP](https://www.iamcoach.ai/mcp) `https://mcp.iamcoach.ai`
   [![Coach MCP connector](https://glama.ai/mcp/connectors/ai.iamcoach.mcp/coach-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.iamcoach.mcp/coach-mcp)
   🔐 - Read your endurance training data, recovery metrics and plan, and move workouts or log injuries from your assistant.
+- [DiveLab Planner](https://divelab.app/mcp/) `https://api.divelab.app/mcp/planner`
+  [![DiveLab Planner MCP connector](https://glama.ai/mcp/connectors/app.divelab/planner/badges/score.svg)](https://glama.ai/mcp/connectors/app.divelab/planner)
+  🔓 - Scuba decompression plans, best mixes, gas checks and top-ups from a Bühlmann ZH-L16C engine with gradient factors.
 - [FootballGPT](https://footballgpt.co/chatgpt) `https://footballgpt.co/api/mcp/stream`
   [![FootballGPT MCP connector](https://glama.ai/mcp/connectors/co.footballgpt/footballgpt/badges/score.svg)](https://glama.ai/mcp/connectors/co.footballgpt/footballgpt)
   🔐 - Football coaching advice, session plans and animated practices, using your FootballGPT coaching profile.
