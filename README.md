@@ -4182,6 +4182,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Say It Again](https://sayitagain.ai/docs/api) `https://app.sayitagain.ai/mcp`
   [![Say It Again MCP connector](https://glama.ai/mcp/connectors/ai.sayitagain/sayitagain/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sayitagain/sayitagain)
   🔐 - Read a store's product page, write 3 scripts and make an AI UGC video with a generated presenter.
+- [Scanley](https://meetscanley.com/coding-agents) `https://meetscanley.com/mcp`
+  [![Scanley MCP connector](https://glama.ai/mcp/connectors/com.meetscanley/scanley/badges/score.svg)](https://glama.ai/mcp/connectors/com.meetscanley/scanley)
+  🔐 - Review AI search visibility, inspect website fixes and plan CRM follow-ups using Marketing Brain notes.
 - [Scribe Mail](https://www.scribe-mail.com/mcp) `https://mcp.scribe-mail.com/mcp`
   [![Scribe Mail MCP connector](https://glama.ai/mcp/connectors/com.scribe-mail/scribe/badges/score.svg)](https://glama.ai/mcp/connectors/com.scribe-mail/scribe)
   🔐 - Manage company email signatures: author and publish templates, assign teammates, run banner campaigns, read analytics.
