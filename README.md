@@ -682,6 +682,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Monito MCP connector](https://glama.ai/mcp/connectors/dev.monito/monito/badges/score.svg)](https://glama.ai/mcp/connectors/dev.monito/monito)
   🔐 - Tests a web app in a real browser from plain English; returns pass, fail or cannot verify with screenshots and logs.
 
+- [Moordeck](https://moordeck.com) `https://moordeck.com/mcp`
+  [![Moordeck MCP connector](https://glama.ai/mcp/connectors/com.moordeck/moordeck/badges/score.svg)](https://glama.ai/mcp/connectors/com.moordeck/moordeck)
+  🔓 - Inspect proxy IP purity, check AI region readiness, query releases, estimate plans, and browse Zero-CDP Local API docs.
+
 - [pilotfish](https://pilotfish.gai.ventures) `https://pilotfish-be.gai.ventures/mcp`
   [![pilotfish MCP connector](https://glama.ai/mcp/connectors/io.github.gAI-ventures/pilotfish-managed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gAI-ventures/pilotfish-managed)
   🔐 - Run whole web tasks in a cloud browser signed in with your saved logins; returns answers, files and replays.
