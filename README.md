@@ -3726,9 +3726,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LawfulWeb](https://lawfulweb.com) `https://lawfulweb.com/mcp`
   [![LawfulWeb MCP connector](https://glama.ai/mcp/connectors/com.lawfulweb/lawfulweb/badges/score.svg)](https://glama.ai/mcp/connectors/com.lawfulweb/lawfulweb)
   🔓 - Checks EU website compliance: cookies after Reject, privacy, imprint, EAA, with dated evidence.
-
-
-
 - [MachineWitness](https://machinewitness.eu/api) `https://machinewitness.eu/mcp`
   [![MachineWitness MCP connector](https://glama.ai/mcp/connectors/eu.machinewitness/archive/badges/score.svg)](https://glama.ai/mcp/connectors/eu.machinewitness/archive)
   🔓 - EU archive of robots.txt, ai.txt and AI opt-outs: check if a domain is observed, order time-stamped captures.
