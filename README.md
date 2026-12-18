@@ -4352,6 +4352,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Grafana](https://grafana.com) `https://mcp.grafana.com/mcp`
   [![Grafana MCP connector](https://glama.ai/mcp/connectors/io.github.grafana/mcp-grafana/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.grafana/mcp-grafana)
   🔐 - Query Grafana dashboards, datasources, and alerts.
+- [GroundTruth OSINT](https://groundtruthosint.com) `https://groundtruthosint.com/api/v1/mcp`
+  [![GroundTruth OSINT MCP connector](https://glama.ai/mcp/connectors/com.groundtruthosint/groundtruth-osint/badges/score.svg)](https://glama.ai/mcp/connectors/com.groundtruthosint/groundtruth-osint)
+  🔑 - Live global events clustered from 399 sources with corroboration counts; free API key by request.
 - [Hoot Lens](https://hootlens.com) `https://mcp.hootlens.com/mcp`
   [![Hoot Lens MCP connector](https://glama.ai/mcp/connectors/com.hootlens/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.hootlens/mcp)
   🔐 - Session replay and click heatmaps for agents: timed visit narratives, repeated or dead clicks, errors and change impact.
