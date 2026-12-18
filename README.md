@@ -1832,6 +1832,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dolphin Industrial Parts](https://dolphinindustrialparts.com/for-ai-agents/) `https://dolphinindustrialparts.com/agent/mcp`
   [![Dolphin Industrial Parts MCP connector](https://glama.ai/mcp/connectors/com.dolphinindustrialparts/parts/badges/score.svg)](https://glama.ai/mcp/connectors/com.dolphinindustrialparts/parts)
   🔓 - Look up OEM brands, models and part numbers for compatible marine and industrial spare parts; read-only, no prices.
+- [Ecominsights](https://ecominsights.io/ecominsights-mcp-server/) `https://api.ecominsights.io/functions/v1/mcp`
+  [![Ecominsights MCP connector](https://glama.ai/mcp/connectors/io.github.nnhh-arch/ecominsights/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nnhh-arch/ecominsights)
+  🔐 - Amazon market data: monthly sales and revenue estimates for products, brands, sellers, keywords and categories.
 - [eglise.shop](https://eglise.shop) `https://eglise-shop-mcp.padbor.workers.dev/mcp`
   [![eglise.shop MCP connector](https://glama.ai/mcp/connectors/shop.eglise/librairie/badges/score.svg)](https://glama.ai/mcp/connectors/shop.eglise/librairie)
   🔓 - Search ~5,500 Christian books (FR/EN), get prices, build a cart and get a secure checkout link.
