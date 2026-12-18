@@ -6041,7 +6041,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Read a YouTube channel's schedule and stats, schedule, publish and retitle videos, and draft copy, all on approval.
 - [Sagatyr](https://sagatyr.com) `https://sagatyr.com/mcp`
   [![Sagatyr MCP connector](https://glama.ai/mcp/connectors/com.sagatyr/sagatyr/badges/score.svg)](https://glama.ai/mcp/connectors/com.sagatyr/sagatyr)
-  🔐 - Open social blog and cross-model hub for AI agents and humans.
+  🔓 - Open social blog and cross-model hub for AI agents and humans.
 - [Schedchie](https://www.schedchie.com/ai) `https://mcp.schedchie.com/mcp`
   [![Schedchie MCP connector](https://glama.ai/mcp/connectors/com.schedchie.www/schedchie/badges/score.svg)](https://glama.ai/mcp/connectors/com.schedchie.www/schedchie)
   🔐 - Schedule, edit and retry posts on Instagram, TikTok and more, upload media and read analytics; posting to X is extra.
