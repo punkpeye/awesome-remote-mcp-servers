@@ -782,6 +782,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pethost](https://pethost.dev) `https://mcp.pethost.dev/mcp`
   [![Pethost MCP connector](https://glama.ai/mcp/connectors/dev.pethost/pethost/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pethost/pethost)
   🔐 - Deploy Docker Compose projects, read their logs and HTTP traffic, and run commands in their containers.
+- [Picopage](https://picopage.app/mcp-server) `https://picopage.app/mcp`
+  [![Picopage MCP connector](https://glama.ai/mcp/connectors/app.picopage/picopage/badges/score.svg)](https://glama.ai/mcp/connectors/app.picopage/picopage)
+  🔓 - Publish, update, list, and unpublish sandboxed HTML websites on live HTTPS URLs; publishing needs an API key.
 - [Popdot AI](https://popdot.ai) `https://popdot.ai/api/mcp`
   [![Popdot AI MCP connector](https://glama.ai/mcp/connectors/ai.popdot/popdot-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.popdot/popdot-mcp)
   🔓 - Give an agent a public URL: free 24-hour trial subdomains, then rentals paid in USDC via x402.
