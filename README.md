@@ -2380,6 +2380,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Buzzberg](https://buzzberg.ai/mcp) `https://mcp.buzzberg.ai/mcp`
   [![Buzzberg MCP connector](https://glama.ai/mcp/connectors/ai.buzzberg/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.buzzberg/mcp)
   🔐 - Trade ideas, author track records and sentiment from X, YouTube, Reddit and Substack, plus earnings calls and 13F.
+- [BWiz ONE](https://one.bwiz.se) `https://one.bwiz.se/mcp`
+  [![BWiz ONE MCP connector](https://glama.ai/mcp/connectors/se.bwiz/one/badges/score.svg)](https://glama.ai/mcp/connectors/se.bwiz/one)
+  🔑 - Swedish small-business system: bookkeeping, invoicing, payroll, projects/time tracking and CRM for AI agents.
 - [CalcBright](https://calcbright.com/developers) `https://calcbright.com/mcp`
   [![CalcBright MCP connector](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright)
   🔓 - 100+ calculators: mortgage, take-home pay, sales tax/VAT, BMI, dates, units, live currency and gold prices.
