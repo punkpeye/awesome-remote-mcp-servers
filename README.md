@@ -632,6 +632,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Verdict](https://verdict.allthepossibles.com) `https://verdict.allthepossibles.com/mcp`
   [![Verdict MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/verdict/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/verdict)
   🔓 - Six design-review tools that run before a design ships.
+- [VerxCAD](https://verxcad.com/en/) `https://verxcad.com/engine/v1/mcp`
+  [![VerxCAD MCP connector](https://glama.ai/mcp/connectors/com.verxcad/verxcad/badges/score.svg)](https://glama.ai/mcp/connectors/com.verxcad/verxcad)
+  🔐 - Draw floor plans and 2D CAD drawings checked by a CAD engine, and export them as DWG, DXF, PDF or SVG.
 - [Vibesignet](https://vibesignet.com) `https://vibesignet.com/api/mcp`
   [![Vibesignet MCP connector](https://glama.ai/mcp/connectors/com.vibesignet/templates/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibesignet/templates)
   🔓 - Search website templates and components, and fetch their build prompts for AI coding agents; full prompts need a key.
