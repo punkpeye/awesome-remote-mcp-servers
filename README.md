@@ -26,7 +26,6 @@ A remote MCP server is an MCP server someone else operates for you. Instead of i
 |  | Local server | Remote server |
 | --- | --- | --- |
 | Distribution | npm, PyPI, Docker, a binary | a URL |
-| FeedMCP | Social Media & Ads | `https://api.feedmcp.com/mcp` | OAuth2.1 | [FeedMCP](https://feedmcp.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=FeedMCP&connectorUrl=https%3A%2F%2Fapi.feedmcp.com%2Fmcp) |
 | Transport | stdio | Streamable HTTP (or legacy SSE) |
 | Runs on | your machine | the provider's infrastructure |
 | Auth | env vars, config files | OAuth, or an API key |
@@ -5948,6 +5947,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Echoly](https://echoly.2cstudio.app/docs/mcp) `https://echoly.2cstudio.app/mcp`
   [![Echoly MCP connector](https://glama.ai/mcp/connectors/io.github.2cstudiodev-web/echoly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.2cstudiodev-web/echoly)
   🔐 - Draft and schedule posts to X, Telegram channels, Bluesky, Mastodon and Discord, with human approval.
+- [FeedMCP](https://feedmcp.com) `https://api.feedmcp.com/mcp`
+  [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
+  🔓 - Read public posts, comments, video transcripts, creator metrics and 4 ad libraries across 21 platforms; discovery tools need no key, data calls use OAuth 2.1 or an API key.
 - [flayr](https://flayr.social/docs/ai-assistants?utm_source=awesome-remote-mcp&utm_medium=directory&utm_campaign=listings-1029) `https://flayr.social/api/mcp`
   [![flayr MCP connector](https://glama.ai/mcp/connectors/social.flayr/flayr/badges/score.svg)](https://glama.ai/mcp/connectors/social.flayr/flayr)
   🔓 - Draft, schedule and publish posts to 13 social platforms and read analytics; tool calls use OAuth or an API key.
