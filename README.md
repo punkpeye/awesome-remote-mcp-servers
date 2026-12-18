@@ -844,6 +844,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Aitho](https://aitho.app) `https://present.aitho.app/mcp`
   [![Aitho MCP connector](https://glama.ai/mcp/connectors/app.aitho/aitho/badges/score.svg)](https://glama.ai/mcp/connectors/app.aitho/aitho)
   🔐 - Turn a slide deck into a rehearsable talk with a voice-following script and slides that advance as you speak.
+- [Alrighty](https://alrighty.me/docs/mcp) `https://mcp.alrighty.me`
+  [![Alrighty MCP connector](https://glama.ai/mcp/connectors/me.alrighty/mail/badges/score.svg)](https://glama.ai/mcp/connectors/me.alrighty/mail)
+  🔐 - Read, search, draft and organize mail in Gmail, Outlook and iCloud; nothing sends until you click Send.
 - [AskOne](https://askone.org) `https://askone.org/api/mcp`
   [![AskOne MCP connector](https://glama.ai/mcp/connectors/io.github.phuryn/askone/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.phuryn/askone)
   🔐 - Run live audience Q&A and polls with free AI moderation: start rooms, launch polls, answer questions, draft a FAQ.
