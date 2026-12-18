@@ -1752,6 +1752,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
   🔓 - Verifiable work layer for AI: 153 tools, cross-AI handover, and an AER-1 receipt for every job.
 
+- [Zumpo Docs](https://docs.zumpo.io/documentation-mcp) `https://docs.zumpo.io/api/mcp`
+  [![Zumpo Docs MCP connector](https://glama.ai/mcp/connectors/io.zumpo/zumpo-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.zumpo/zumpo-docs)
+  🔓 - Search public Zumpo integration guides and look up API parameters and response schemas.
+
 ### 🛒 <a name="e-commerce"></a>E-Commerce
 
 - [3Descu](https://quote.3descu.com/) `https://zzamnvhadwibvafqcfpd.supabase.co/functions/v1/mcp`
@@ -4306,6 +4310,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zebu Data - Customer Reviews](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/google-maps-store-review-scraper,delicious_zebu/yelp-reviews-scraper,delicious_zebu/tripadvisor-review-collector,delicious_zebu/ebay-product-reviews-scraper-with-advanced-filters,delicious_zebu/naver-shopping-reviews-scraper,delicious_zebu/coupang-reviews-scraper`
   [![Zebu Data - Customer Reviews MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews)
   🔐 - Reviews from Google Maps, Yelp, TripAdvisor, eBay, Naver and Coupang, with ratings and dates.
+
+- [Zumpo](https://zumpo.io/mcp) `https://api.zumpo.io/mcp`
+  [![Zumpo MCP connector](https://glama.ai/mcp/connectors/io.zumpo/zumpo/badges/score.svg)](https://glama.ai/mcp/connectors/io.zumpo/zumpo)
+  🔐 - Review scheduled social posts, draft new posts and approve changes in a Zumpo workspace.
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
