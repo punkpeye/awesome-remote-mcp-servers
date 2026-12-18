@@ -6012,7 +6012,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Post Bridge](https://www.post-bridge.com/mcp) `https://www.post-bridge.com/api/mcp/mcp`
   [![Post Bridge MCP connector](https://glama.ai/mcp/connectors/io.github.jackfriks/post-bridge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jackfriks/post-bridge)
   🔐 - Publish, schedule and analyze posts across ten platforms, from Instagram and TikTok to LinkedIn and Bluesky.
-- [Posteady](https://www.posteady.com) `https://www.posteady.com/api/mcp`
+- [Posteady](https://www.posteady.com/docs/en/mcp/others) `https://www.posteady.com/api/mcp`
   [![Posteady MCP connector](https://glama.ai/mcp/connectors/com.posteady/posteady/badges/score.svg)](https://glama.ai/mcp/connectors/com.posteady/posteady)
   🔐 - Schedule, publish and analyze posts on Threads, Instagram, X, LinkedIn, TikTok, YouTube and Facebook.
 - [PostLake](https://postlake.dev) `https://api.postlake.dev/mcp`
