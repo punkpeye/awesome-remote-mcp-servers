@@ -4834,7 +4834,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Vacation rental software: find a host's own booking site, check availability, verify the host-signed stay offer.
 - [Ignav Flights](https://ignav.com/docs/mcp) `https://ignav.com/mcp`
   [![Ignav Flights MCP connector](https://glama.ai/mcp/connectors/io.github.gusgordon/ignav-flights/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gusgordon/ignav-flights)
-  🔓 🔐 - Live flight search, airport lookup and booking links; tool calls require OAuth or an API key.
+  🔓 - Public initialization, then OAuth or an API key for all tools (airports, fares, dates and booking links).
 - [Jet Tracker](https://jettracker.com.br/desenvolvedores) `https://jettracker.com.br/api/mcp`
   [![Jet Tracker MCP connector](https://glama.ai/mcp/connectors/br.com.jettracker/jet-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.jettracker/jet-tracker)
   🔐 - Brazilian business aviation: each aircraft's real owner, flights, base and maintenance signals.
