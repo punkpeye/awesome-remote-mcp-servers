@@ -4492,6 +4492,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CWI Discovery Engine](https://github.com/CumulativeWebInc/cwi-learn) `https://cwi-machine-data.hp-ace.workers.dev/mcp`
   [![CWI Discovery Engine MCP connector](https://glama.ai/mcp/connectors/io.github.CumulativeWebInc/cwi-discovery-engine/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CumulativeWebInc/cwi-discovery-engine)
   🔓 - Machine-readable catalog of the Cumulative Web Inc label: track search, sync briefs, live Radio 365, playlist pitching.
+- [DataRelay YouTube data](https://datarelay.tools/integrations/#api-mcp) `https://mcp.apify.com?tools=datarelay/youtube-transcript-api,datarelay/youtube-comments-scraper,datarelay/youtube-channel-scraper,datarelay/youtube-search-scraper,datarelay/youtube-video-details,datarelay/youtube-shorts-scraper`
+  [![DataRelay YouTube data MCP connector](https://glama.ai/mcp/connectors/io.github.datarelay-tools/youtube/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.datarelay-tools/youtube)
+  🔐 - YouTube transcripts, comments, channels, search results, video details and Shorts as structured data.
 - [Dora](https://doravideo.com) `https://doravideo.com/mcp`
   [![Dora MCP connector](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp)
   🔐 - Generate finished AI videos and images from a prompt or a photo.
@@ -5020,6 +5023,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datamagnet](https://www.datamagnet.co/mcp/) `https://mcp.datamagnet.co/mcp`
   [![Datamagnet MCP connector](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet/badges/score.svg)](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet)
   🔐 - Live LinkedIn people, company and post data, ICP search and job-change signals for sales and recruiting agents.
+- [DataRelay company data](https://datarelay.tools/integrations/#api-mcp) `https://mcp.apify.com?tools=datarelay/uk-companies-scraper,datarelay/eu-company-registries,datarelay/us-business-entity-search,datarelay/eu-vat-validator,datarelay/email-validator,datarelay/phone-validator,datarelay/domain-checker,datarelay/contact-info-scraper,datarelay/tech-stack-detector`
+  [![DataRelay company data MCP connector](https://glama.ai/mcp/connectors/io.github.datarelay-tools/company-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.datarelay-tools/company-data)
+  🔐 - Company registries in the UK, EU and US, VAT, e-mail and phone validation, domain checks, contacts and tech stack.
 - [EximAgent](https://eximagent.ai) `https://mcp.eximagent.ai/mcp`
   [![EximAgent MCP connector](https://glama.ai/mcp/connectors/ai.eximagent/eximagent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eximagent/eximagent)
   🔐 - AI agent team for export-import: find buyers and write outreach, analyze trade data, check HS codes, tariffs and OFAC.
@@ -5310,6 +5316,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datacircle](https://datacircle.dev) `https://api.datacircle.dev/mcp`
   [![Datacircle MCP connector](https://glama.ai/mcp/connectors/dev.datacircle/datacircle/badges/score.svg)](https://glama.ai/mcp/connectors/dev.datacircle/datacircle)
   🔓 - Find the best GTM APIs: list every API, see who is best for each, search every plan. Free, no key.
+- [DataRelay Google data](https://datarelay.tools/integrations/#api-mcp) `https://mcp.apify.com?tools=datarelay/google-maps-api,datarelay/google-maps-rank-tracker,datarelay/google-trends-api,datarelay/google-trending-now,datarelay/google-news-api,datarelay/google-autocomplete-scraper,datarelay/google-play-scraper,datarelay/google-ads-transparency-scraper`
+  [![DataRelay Google data MCP connector](https://glama.ai/mcp/connectors/io.github.datarelay-tools/google-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.datarelay-tools/google-data)
+  🔐 - Google Maps places and rankings, Google Trends, News, autocomplete, Play Store apps and Ads Transparency.
+- [DataRelay web to LLM](https://datarelay.tools/integrations/#api-mcp) `https://mcp.apify.com?tools=datarelay/website-markdown-crawler,datarelay/article-extractor,datarelay/pdf-text-extractor,datarelay/media-transcriber,datarelay/sitemap-extractor,datarelay/academic-papers-scraper,datarelay/wayback-machine-scraper`
+  [![DataRelay web to LLM MCP connector](https://glama.ai/mcp/connectors/io.github.datarelay-tools/web-to-llm/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.datarelay-tools/web-to-llm)
+  🔐 - Websites, articles, PDFs and audio to clean Markdown and text for LLMs and RAG; sitemaps and Wayback snapshots.
 - [Desearch](https://desearch.ai) `https://mcp.desearch.ai/mcp`
   [![Desearch MCP connector](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch)
   🔓 - AI search, X search and web search for AI agents; tool discovery is open, search calls need a Desearch API key.
