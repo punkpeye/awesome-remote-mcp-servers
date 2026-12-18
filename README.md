@@ -3379,7 +3379,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
 - [Rolepeach](https://rolepeach.com) `https://rolepeach.com/mcp`
   [![Rolepeach MCP connector](https://glama.ai/mcp/connectors/com.rolepeach/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.rolepeach/jobs)
-  🔓 - Find US jobs and internships, compare posted pay, and plan cover letters and interview answers from a posting.
+  🔓 🔐 - Search US jobs and internships, compare posted pay, and have Peach write each application from your résumé.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
