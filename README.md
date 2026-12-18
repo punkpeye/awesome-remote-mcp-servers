@@ -2170,6 +2170,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Box](https://box.com) `https://mcp.box.com/`
   [![Box MCP connector](https://glama.ai/mcp/connectors/com.box.mcp/box/badges/score.svg)](https://glama.ai/mcp/connectors/com.box.mcp/box)
   🔐 - Search, read, and manage files stored in Box.
+- [Dimo Cloud Storage](https://dimosoftwares.ir/storage/connect/) `https://dimosoftwares.ir/storage/mcp`
+  [![Dimo Cloud Storage MCP connector](https://glama.ai/mcp/connectors/ir.dimosoftwares/storage/badges/score.svg)](https://glama.ai/mcp/connectors/ir.dimosoftwares/storage)
+  🔐 - List, search, read, upload, organize folders, manage 30-day trash, and share files in Dimo Cloud Storage.
 - [FileFleet](https://filefleet.io/ai-assistants/) `https://mcp.filefleet.io/mcp`
   [![FileFleet MCP connector](https://glama.ai/mcp/connectors/io.filefleet/filefleet/badges/score.svg)](https://glama.ai/mcp/connectors/io.filefleet/filefleet)
   🔓 - Passport, visa and exam upload rules with official sources, file checks, and links that fix files to fit.
@@ -4492,6 +4495,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CWI Discovery Engine](https://github.com/CumulativeWebInc/cwi-learn) `https://cwi-machine-data.hp-ace.workers.dev/mcp`
   [![CWI Discovery Engine MCP connector](https://glama.ai/mcp/connectors/io.github.CumulativeWebInc/cwi-discovery-engine/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CumulativeWebInc/cwi-discovery-engine)
   🔓 - Machine-readable catalog of the Cumulative Web Inc label: track search, sync briefs, live Radio 365, playlist pitching.
+- [Dimo Imagine](https://dimosoftwares.ir/imagine/connect/) `https://dimosoftwares.ir/imagine/mcp`
+  [![Dimo Imagine MCP connector](https://glama.ai/mcp/connectors/ir.dimosoftwares/imagine/badges/score.svg)](https://glama.ai/mcp/connectors/ir.dimosoftwares/imagine)
+  🔐 - Generate AI images, videos (Seedance, Veo, Kling), Persian and multilingual TTS, and music via Dimo Imagine.
 - [Dora](https://doravideo.com) `https://doravideo.com/mcp`
   [![Dora MCP connector](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp)
   🔐 - Generate finished AI videos and images from a prompt or a photo.
