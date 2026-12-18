@@ -814,6 +814,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TrustyCap](https://trustycap.com) `https://mcp.trustycap.com/mcp`
   [![TrustyCap MCP connector](https://glama.ai/mcp/connectors/com.trustycap/trustycap/badges/score.svg)](https://glama.ai/mcp/connectors/com.trustycap/trustycap)
   🔓 - Add production storage, data, jobs, webhooks, email and secrets to an app, and meter the usage.
+- [tten](https://tten.net/en/mcp) `https://mcp.tten.net/mcp`
+  [![tten MCP connector](https://glama.ai/mcp/connectors/net.tten/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.tten/mcp)
+  🔐 - Manage tten virtual data centers in Istanbul and Ankara: VMs, firewall, NAT, VPN, snapshots and billing.
 - [Utplava](https://utplava.dev/mcp/) `https://app.utplava.dev/api/mcp`
   [![Utplava MCP connector](https://glama.ai/mcp/connectors/dev.utplava.app/utplava/badges/score.svg)](https://glama.ai/mcp/connectors/dev.utplava.app/utplava)
   🔐 - Deploy GitHub repos built with AI tools: put apps online, check status, read logs and set environment variables.
