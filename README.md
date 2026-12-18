@@ -6699,7 +6699,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ResumeQuick](https://resumequick.app) `https://mcp.resumequick.app/mcp`
   [![ResumeQuick MCP connector](https://glama.ai/mcp/connectors/app.resumequick/resumequick/badges/score.svg)](https://glama.ai/mcp/connectors/app.resumequick/resumequick)
   🔐 - Job search in your AI client: resumes, tracked jobs with fit analysis, daily job matches, mock interviews and offers.
-- [RhinoBid](https://bid.rhinotenders.com/integrations) `https://dxzl6dbn97.execute-api.eu-west-1.amazonaws.com/v1/mcp`
+- [RhinoBid](https://bid.rhinotenders.com/integrations) `https://mcp.rhinotenders.com/bid`
   [![RhinoBid MCP connector](https://glama.ai/mcp/connectors/com.rhinotenders/rhinobid-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.rhinotenders/rhinobid-mcp)
   🔑 - Manage public tender bid workspaces, compliance vaults, BOAMP/TED search, DUME XML, and bid team orchestration.
 - [RhinoTenders Sourcing](https://sourcing.rhinotenders.com/integration) `https://mcp.rhinotenders.com/sourcing`
