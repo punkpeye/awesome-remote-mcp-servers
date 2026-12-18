@@ -2013,6 +2013,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zack billiger](https://zack-billiger.com/en/) `https://mcp.zack-billiger.com/mcp`
   [![Zack billiger MCP connector](https://glama.ai/mcp/connectors/com.zack-billiger/zack-billiger/badges/score.svg)](https://glama.ai/mcp/connectors/com.zack-billiger/zack-billiger)
   🔓 - Search AliExpress in natural language and compare products by price, rating, variants and pictures.
+- [Vietnam E-Invoice XML & E-Commerce ND 117 Settlement MCP](https://thanvantuan.github.io/cong-cu-chu-shop-2026/gop-hoa-don-dien-tu-xml-sang-excel.html) `https://radar-day-gia.radardaygia.workers.dev/mcp`
+  [![Vietnam E-Invoice XML & E-Commerce ND 117 Settlement MCP connector](https://glama.ai/mcp/connectors/io.github.thanvantuan/vn-seller-nd117-xml-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thanvantuan/vn-seller-nd117-xml-mcp)
+  🔓 - Audit Technical SEO, /llms.txt, Vietnam e-invoice XMLs, and Shopee/TikTok ND 117 settlement CSVs.
 - [Zebu Data - Amazon & eBay Product Data](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/amazon-product-data-scraper,delicious_zebu/amazon-product-details-scraper,delicious_zebu/ebay-product-listing-scraper,delicious_zebu/ebay-product-details-scraper,delicious_zebu/ebay-product-reviews-scraper-with-advanced-filters`
   [![Zebu Data - Amazon & eBay Product Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/ecommerce-product-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/ecommerce-product-data)
   🔐 - Amazon and eBay search results, product details, prices, variants and seller reviews.
