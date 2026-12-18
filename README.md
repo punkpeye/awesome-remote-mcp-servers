@@ -3380,6 +3380,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [MENA Data Report](https://app.menadatareport.com/docs#mcp) `https://app.menadatareport.com/mcp`
+  [![MENA Data Report MCP connector](https://glama.ai/mcp/connectors/com.menadatareport.app/mena-data-report/badges/score.svg)](https://glama.ai/mcp/connectors/com.menadatareport.app/mena-data-report)
+  🔐 - MENA job and used-car listings collected on request, government pay scales and Qatar property sales.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
