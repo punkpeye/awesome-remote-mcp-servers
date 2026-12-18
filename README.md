@@ -483,6 +483,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Delve to Life](https://delvetolife.com/ai/) `https://mcp.delvetolife.com/mcp`
   [![Delve to Life MCP connector](https://glama.ai/mcp/connectors/com.delvetolife.mcp/delve-to-life/badges/score.svg)](https://glama.ai/mcp/connectors/com.delvetolife.mcp/delve-to-life)
   🔓 - Dress codes explained, outfit formulas by occasion and weather, and clothing colour combinations.
+- [DEPIX plugin](https://depix.ai) `https://depix-public-mcp-64662912017.us-east1.run.app/mcp`
+  [![DEPIX plugin MCP connector](https://glama.ai/mcp/connectors/ai.depix/plugin/badges/score.svg)](https://glama.ai/mcp/connectors/ai.depix/plugin)
+  🔐 - Concept sketches, production renders, films and 3D models for vehicle, product, architecture and fashion design.
 - [Design Check](https://designcheck.allthepossibles.com) `https://designcheck.allthepossibles.com/mcp`
   [![Design Check MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/designcheck/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/designcheck)
   🔓 - Tells you whether a page reads as AI-generated and why, from the rendered page.
