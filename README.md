@@ -5072,6 +5072,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [Village](https://docs.village.ai/api-reference/mcp) `https://mcp.village.ai/mcp`
+  [![Village MCP connector](https://glama.ai/mcp/connectors/ai.village/village/badges/score.svg)](https://glama.ai/mcp/connectors/ai.village/village)
+  🔐 - Warm intro paths to anyone through your network, plus people and company search, enrichment and work emails.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
