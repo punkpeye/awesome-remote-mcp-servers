@@ -2137,6 +2137,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GridHub](https://grid-hub.app/developers) `https://api.grid-hub.app/mcp`
   [![GridHub MCP connector](https://glama.ai/mcp/connectors/io.github.jalcodev/gridhub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jalcodev/gridhub)
   🔓 - Electricity prices and demand for 25 US, EU, GB and AU grid zones; free samples, then key or x402.
+- [HazardPulse x402](https://hazard.psyverse.fun) `https://hazard.psyverse.fun/mcp`
+  [![HazardPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/hazardpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/hazardpulse-x402)
+  🔓 - Zero-API-key live USGS earthquakes, NASA EONET natural disasters, and NOAA/NWS severe weather alert scoring via Base USDC x402 & MCP.
 - [Korea Ocean Leisure](https://korea-ocean-mcp.picks-site.workers.dev/) `https://korea-ocean-mcp.picks-site.workers.dev/mcp`
   [![Korea Ocean Leisure MCP connector](https://glama.ai/mcp/connectors/io.github.sean-park-funda/korea-ocean-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sean-park-funda/korea-ocean-mcp)
   🔓 - Korean tide times for 42 stations plus fishing, mudflat, beach, surf and scuba forecasts.
