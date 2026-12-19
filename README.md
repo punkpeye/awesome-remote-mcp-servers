@@ -1591,6 +1591,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QuasarUI](https://www.quasarui.com/documentation/mcp-server) `https://www.quasarui.com/mcp`
   [![QuasarUI MCP connector](https://glama.ai/mcp/connectors/com.quasarui/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.quasarui/mcp)
   🔓 - Search Quasar Framework (Vue) UI Components and fetch their source; an optional key unlocks Paid ones.
+- [r4ai](https://r4ai.io/en/mcp) `https://r4ai.io/api/mcp`
+  [![r4ai MCP connector](https://glama.ai/mcp/connectors/io.r4ai/r4ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.r4ai/r4ai)
+  🔑 - Lets coding agents notify your phone when a task is done or needs you, and list your r4ai devices and plan.
 - [Razi Tools](https://www.razi.pro/developer) `https://www.razi.pro/api/mcp`
   [![Razi Tools MCP connector](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools)
   🔓 - File and text tools: merge, split and compress PDFs, OCR, image compression, QR codes and JWTs.
