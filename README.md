@@ -1293,6 +1293,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CacheBoost](https://www.cache-boost.com/support/mcp/overview) `https://api.cache-boost.com/mcp`
   [![CacheBoost MCP connector](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost/badges/score.svg)](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost)
   🔑 - Warm CDN and reverse-proxy caches from 12 regions after a deploy or purge, then read the run's hit/miss stats.
+- [Caliper Hub](https://caliper-hub.caliper-io.workers.dev/docs) `https://caliper-hub.caliper-io.workers.dev/mcp`
+  [![Caliper Hub MCP connector](https://glama.ai/mcp/connectors/io.github.caliper-io/caliper-hub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.caliper-io/caliper-hub)
+  🔓 - 34 read-only x402 pay-per-call utility endpoints (web-to-Markdown, EVM gas/ABI, RDAP/DNS/email-auth, SEC EDGAR, DeFi, OSV CVE, VAT/LEI) priced in USDC.
 - [Capacitor MCP Server by Capawesome](https://capawesome.io/docs/ai/mcp/capacitor/) `https://capacitor-mcp.capawesome.io/mcp`
   [![Capacitor MCP connector](https://glama.ai/mcp/connectors/io.capawesome/capacitor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.capawesome/capacitor-mcp)
   🔓 - Unofficial: search the Capacitor docs for v6 and later, read pages, and list official and community plugins.
