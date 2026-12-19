@@ -2538,6 +2538,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fruit Stand](https://fruitstand.dev) `https://api.fruitstand.dev/mcp`
   [![Fruit Stand MCP connector](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns)
   🔓 - Historical return data for funds and tickers.
+- [Fund Tax Check](https://fundtaxcheck.com/mcp-guide) `https://fundtaxcheck.com/mcp`
+  [![Fund Tax Check MCP connector](https://glama.ai/mcp/connectors/com.fundtaxcheck/fund-tax-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.fundtaxcheck/fund-tax-check)
+  🔓 - Deterministic US mutual fund and ETF state tax lookup across 3,227 verified funds from 16 issuers (USGO %, CA/NY/CT 50% test, 50-state muni splits, Form 1116, AMT %).
 - [FXMacroData](https://fxmacrodata.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-remote-mcp-servers&utm_content=readme) `https://mcp.fxmacrodata.com`
   [![FXMacroData MCP connector](https://glama.ai/mcp/connectors/io.github.fxmacrodata/fxmacrodata/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fxmacrodata/fxmacrodata)
   🔓 - Official macro releases and calendars: public USD data, with an optional API key for broader coverage.
