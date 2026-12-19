@@ -459,6 +459,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎨 <a name="art--design"></a>Art & Design
 
+- [AdBanana](https://adbanana.co/developers) `https://api.adbanana.co/v1/mcp`
+  [![AdBanana MCP connector](https://glama.ai/mcp/connectors/co.adbanana/adbanana/badges/score.svg)](https://glama.ai/mcp/connectors/co.adbanana/adbanana)
+  🔐 - On-model fashion photoshoots, ads, marketplace resizes and product films made from your own product photos.
 - [All SVG Icons](https://allsvgicons.com/mcp/) `https://i.allsvgicons.com/mcp`
   [![All SVG Icons MCP connector](https://glama.ai/mcp/connectors/com.allsvgicons/icons/badges/score.svg)](https://glama.ai/mcp/connectors/com.allsvgicons/icons)
   🔐 - Search and fetch SVG icons and brand logos from 200+ open-source icon sets as ready-to-use SVG markup.
