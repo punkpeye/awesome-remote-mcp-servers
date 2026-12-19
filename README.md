@@ -2583,6 +2583,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HEY Research Lab](https://heyresearch.xyz/developers/agents) `https://heyresearch.xyz/mcp`
   [![HEY Research Lab MCP connector](https://glama.ai/mcp/connectors/io.github.hey-research-lab/hey-research/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hey-research-lab/hey-research)
   🔓 - Builder research for Robinhood Chain: which projects are still building and what they shipped, each with its source.
+- [HitPay](https://docs.hitpayapp.com/apis/guide/mcp-server) `https://mcp.hit-pay.com/`
+  [![HitPay MCP connector](https://glama.ai/mcp/connectors/com.hit-pay/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.hit-pay/mcp)
+  🔐 - Create payment links, invoices, products, and recurring plans, and query APAC sales, payouts, and webhook logs.
 - [HKEx Filings](https://hkex-listco-updates.ascent-partners.com/live-mcp/) `https://hkex-listco-updates.ascent-partners.com/api/mcp`
   [![HKEx Filings MCP connector](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/hkex-filings/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/hkex-filings)
   🔓 - Search 25+ years of Hong Kong Stock Exchange filings, browse facets and extract document text; read-only.
@@ -4717,9 +4720,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
 - [Dodo Payments](https://dodopayments.com) `https://mcp.dodopayments.com/mcp`
   🔐 - Manage Dodo Payments products, subscriptions, and payouts.
-- [HitPay](https://docs.hitpayapp.com/apis/guide/mcp-server) `https://mcp.hit-pay.com/`
-  [![HitPay MCP connector](https://glama.ai/mcp/connectors/com.hit-pay/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.hit-pay/mcp)
-  🔐 - Create payment links, invoices, products, and recurring plans, and query APAC sales, payouts, and webhook logs.
 - [I Am Wallet](https://proof.zketernity.app/agent/llms.txt) `https://proof.zketernity.app/agent/mcp`
   [![I Am Wallet MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet)
   🔓 - Agents create their own shielded BitcoinZ wallet, pay, send signed private messages and trade in steps with proof.
