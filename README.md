@@ -2990,6 +2990,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TradingAgentStack](https://tradingagentstack.com/mcp/) `https://tradingagentstack.com/api/mcp`
   [![TradingAgentStack MCP connector](https://glama.ai/mcp/connectors/io.github.intoApex/tradingagentstack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.intoApex/tradingagentstack)
   🔓 - Sourced facts on 114 AI trading tools and broker MCPs, incl. who can place orders and what safeguards exist.
+- [TradingAIHub](https://tradingaihub.com/developers/) `https://tradingaihub.com/mcp`
+  [![TradingAIHub MCP connector](https://glama.ai/mcp/connectors/com.tradingaihub/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.tradingaihub/directory)
+  🔓 - Search a directory of 169 AI tools for finance and trading: MCP servers, agent skills and APIs.
 - [TradingCalc](https://tradingcalc.io) `https://tradingcalc.io/api/mcp`
   [![TradingCalc MCP connector](https://glama.ai/mcp/connectors/io.github.SKalinin909/tradingcalc/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SKalinin909/tradingcalc)
   🔓 - Deterministic crypto futures, on-chain risk, and prediction-market math — 31 tools, not AI estimates.
