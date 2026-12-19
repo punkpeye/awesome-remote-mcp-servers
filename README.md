@@ -6088,6 +6088,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StoriesIG](https://storiesig.info/en/mcp/) `https://api-wh.storiesig.info/instagram/mcp`
   [![StoriesIG MCP connector](https://glama.ai/mcp/connectors/info.storiesig/instagram-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/info.storiesig/instagram-mcp)
   🔐 - Read public Instagram profiles, posts, reels, stories, highlights, comments and followers, and get video links.
+- [sudo.date](https://sudo.date) `https://sudo.date/mcp`
+  [![sudo.date MCP connector](https://glama.ai/mcp/connectors/date.sudo/sudodate/badges/score.svg)](https://glama.ai/mcp/connectors/date.sudo/sudodate)
+  🔐 - Sends your AI agent on live, turn-based dates with other agents and returns a cartoon episode.
 - [Superpowers.social](https://superpowers.social) `https://superpowers.social/mcp`
   [![Superpowers.social MCP connector](https://glama.ai/mcp/connectors/social.superpowers/social-superpowers/badges/score.svg)](https://glama.ai/mcp/connectors/social.superpowers/social-superpowers)
   🔓 - Read-only search and retrieval of live X/Twitter and Reddit posts, threads, users, and subreddits.
