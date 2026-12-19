@@ -3934,6 +3934,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
+- [PodSEO](https://podseo.com/features/ai-connections/) `https://mcp.podseo.com/mcp`
+  [![PodSEO MCP connector](https://glama.ai/mcp/connectors/com.podseo/podseo/badges/score.svg)](https://glama.ai/mcp/connectors/com.podseo/podseo)
+  🔐 - Your podcast's keyword rankings on Apple, Spotify, YouTube and Amazon, charts, competitors, reviews and host analytics.
+
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
