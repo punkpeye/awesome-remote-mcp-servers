@@ -895,6 +895,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [inboxmcp](https://inboxmcp.ai) `https://app.inboxmcp.ai/mcp`
   [![inboxmcp MCP connector](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp)
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
+- [InkCardHQ](https://inkcardhq.com) `https://inkcardhq.com/mcp`
+  [![InkCardHQ MCP connector](https://glama.ai/mcp/connectors/com.inkcardhq/ink-card/badges/score.svg)](https://glama.ai/mcp/connectors/com.inkcardhq/ink-card)
+  🔐 - Mail real pen-written greeting and thank-you cards on heavy cotton cardstock with optional physical gift cards.
 - [Mailbox MCP](https://mailbox-mcp.com) `https://mcp.mailbox-mcp.com/db/mcp`
   [![Mailbox MCP MCP connector](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp)
   🔐 - Read, search, file, draft and send email in your own Gmail, Outlook, Microsoft 365, iCloud or IMAP inbox.
@@ -948,6 +951,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sending](https://sending.dev) `https://sending.dev/api/mcp`
   [![Sending MCP connector](https://glama.ai/mcp/connectors/dev.sending/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sending/mcp)
   🔐 - Email, WhatsApp and Telegram for agents: send, campaigns, automations, contacts, agent inboxes.
+- [SendRealInk](https://sendrealink.com) `https://sendrealink.com/mcp`
+  [![SendRealInk MCP connector](https://glama.ai/mcp/connectors/com.sendrealink/send-real-ink/badges/score.svg)](https://glama.ai/mcp/connectors/com.sendrealink/send-real-ink)
+  🔐 - Compose and mail physical handwritten letters on heavy archival stationery with real pen ink and postage stamps.
 - [Sessy](https://sessy.do/docs/mcp) `https://api.sessy.do/mcp`
   [![Sessy MCP connector](https://glama.ai/mcp/connectors/io.github.marckohlbrugge/sessy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.marckohlbrugge/sessy)
   🔐 - Read-only Amazon SES observability: search events, inspect bounces and complaints, and pull delivery stats.
@@ -996,6 +1002,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Unitpost](https://www.unitpost.com/ai/mcp) `https://mcp.unitpost.com/mcp`
   [![Unitpost MCP connector](https://glama.ai/mcp/connectors/com.unitpost/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.unitpost/mcp)
   🔐 - Send transactional email, campaigns and SMS; manage contacts, templates, domains, webhooks and inbound email.
+- [USPSProof](https://uspsproof.com) `https://uspsproof.com/mcp`
+  [![USPSProof MCP connector](https://glama.ai/mcp/connectors/com.uspsproof/usps-proof/badges/score.svg)](https://glama.ai/mcp/connectors/com.uspsproof/usps-proof)
+  🔐 - Format, preview, and dispatch physical USPS First-Class and Certified Mail with Return Receipt directly from chat.
 - [voicehook](https://voicehook.ai/?utm_source=awesome-remote-mcp&utm_campaign=d13-remote-list) `https://voicehook.ai/mcp`
   [![voicehook MCP connector](https://glama.ai/mcp/connectors/io.github.voicehook-ai/voicehook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.voicehook-ai/voicehook)
   🔓 - Talk with your agents: a voice call in the browser that your agent can start or join.
@@ -1082,6 +1091,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Share Artifacts](https://shareartifacts.dev) `https://shareartifacts.dev/api/mcp`
   [![Share Artifacts MCP connector](https://glama.ai/mcp/connectors/io.github.arunai30/share-artifacts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arunai30/share-artifacts)
   🔐 - Publish and update static HTML reports, presentations, and explainers with controlled sharing.
+- [ShareMyReport](https://sharemyreport.com) `https://sharemyreport.com/mcp`
+  [![ShareMyReport MCP connector](https://glama.ai/mcp/connectors/com.sharemyreport/share-my-report/badges/score.svg)](https://glama.ai/mcp/connectors/com.sharemyreport/share-my-report)
+  🔐 - Publish HTML reports, proposals, and styled Markdown documents to hosted URLs with password and view tracking.
 - [sitectrl](https://sitectrl.ai/mcp) `https://mcp.sitectrl.ai/mcp`
   [![sitectrl MCP connector](https://glama.ai/mcp/connectors/ai.sitectrl/sitectrl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sitectrl/sitectrl)
   🔓 - Describe a site and get it live with SSL, forms and analytics; OAuth to edit and manage it.
@@ -1594,6 +1606,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Razi Tools](https://www.razi.pro/developer) `https://www.razi.pro/api/mcp`
   [![Razi Tools MCP connector](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools)
   🔓 - File and text tools: merge, split and compress PDFs, OCR, image compression, QR codes and JWTs.
+- [RealUserQA](https://realuserqa.com) `https://realuserqa.com/mcp`
+  [![RealUserQA MCP connector](https://glama.ai/mcp/connectors/com.realuserqa/real-user-qa/badges/score.svg)](https://glama.ai/mcp/connectors/com.realuserqa/real-user-qa)
+  🔐 - Dispatch human QA testers on real devices to test signup or checkout flows and return prioritized bug videos.
 - [RelayDesk](https://getrelaydesk.space) `https://relay-desk-mjq6.vercel.app/mcp`
   [![RelayDesk MCP connector](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk)
   🔐 - Operate explicitly paired computers, servers and VMs: files, commands, logs and troubleshooting.
@@ -1844,6 +1859,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
+- [FloristDrop](https://floristdrop.com) `https://floristdrop.com/mcp`
+  [![FloristDrop MCP connector](https://glama.ai/mcp/connectors/com.floristdrop/florist-drop/badges/score.svg)](https://glama.ai/mcp/connectors/com.floristdrop/florist-drop)
+  🔐 - Send fresh hand-arranged bouquets and plants via same-day local florist delivery across US zip codes.
 - [gaisho](https://gaisho.co) `https://mcp.gaisho.co/mcp`
   [![gaisho MCP connector](https://glama.ai/mcp/connectors/co.gaisho/gaisho/badges/score.svg)](https://glama.ai/mcp/connectors/co.gaisho/gaisho)
   🔐 - Shopping data for AI agents: product search, price ranges, price checks and seller vetting across US online stores.
@@ -1942,6 +1960,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PoloPan Fashion MCP](https://polopan.com) `https://mcp-server.polopan.com/mcp`
   [![PoloPan Fashion MCP connector](https://glama.ai/mcp/connectors/com.polopan.mcp-server/mcp-fashion/badges/score.svg)](https://glama.ai/mcp/connectors/com.polopan.mcp-server/mcp-fashion)
   🔓 - Shop fashion: break an outfit photo into items, get in-stock looks for an occasion and check out.
+- [PrintDropHQ](https://printdrophq.com) `https://printdrophq.com/mcp`
+  [![PrintDropHQ MCP connector](https://glama.ai/mcp/connectors/com.printdrophq/print-drop/badges/score.svg)](https://glama.ai/mcp/connectors/com.printdrophq/print-drop)
+  🔐 - Run 300 DPI preflight checks and print and ship menus, flyers, posters, stickers, business cards, and booklets.
 - [ProductGuru](https://myproduct.guru/developers) `https://myproduct.guru/mcp`
   [![ProductGuru MCP connector](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup)
   🔓 - Look up a product by EAN or UPC barcode: name, brand, category, specs and official government recall notices.
@@ -3380,6 +3401,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [OverseasSalary](https://overseassalary.com) `https://overseassalary.com/mcp`
+  [![OverseasSalary MCP connector](https://glama.ai/mcp/connectors/com.overseassalary/overseas-salary/badges/score.svg)](https://glama.ai/mcp/connectors/com.overseassalary/overseas-salary)
+  🔐 - Compare global offshore salary benchmarks across regions and roles and estimate hiring savings.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -3934,6 +3958,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
+- [PostEscrow](https://postescrow.com) `https://postescrow.com/mcp`
+  [![PostEscrow MCP connector](https://glama.ai/mcp/connectors/com.postescrow/post-escrow/badges/score.svg)](https://glama.ai/mcp/connectors/com.postescrow/post-escrow)
+  🔐 - Commission direct-publisher editorial guest posts with live HTTP verification and 12-month escrow protection.
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
@@ -4234,6 +4261,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [stillindexed](https://stillindexed.com/mcp) `https://api.stillindexed.com/mcp`
   [![stillindexed MCP connector](https://glama.ai/mcp/connectors/com.stillindexed/seo-checkers/badges/score.svg)](https://glama.ai/mcp/connectors/com.stillindexed/seo-checkers)
   🔓 - Indexability, robots.txt, sitemap, TLS, domain-expiry and AI-crawler checks for any URL; no account.
+- [SubmitMyDir](https://submitmydir.com) `https://submitmydir.com/mcp`
+  [![SubmitMyDir MCP connector](https://glama.ai/mcp/connectors/com.submitmydir/submit-my-dir/badges/score.svg)](https://glama.ai/mcp/connectors/com.submitmydir/submit-my-dir)
+  🔐 - Launch products across 50+ startup, SaaS, AI, and MCP directories with human-verified submission tracking.
 - [SubmitMyStartup](https://submitmystartup.com/) `https://submitmystartup.com/mcp`
   [![SubmitMyStartup MCP connector](https://glama.ai/mcp/connectors/com.submitmystartup/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.submitmystartup/mcp)
   🔓 - Searches a free list of startup directories and launch sites with real submission results.
@@ -4411,6 +4441,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SolidPing](https://www.solidping.io) `https://solidping.io/api/v1/mcp?auth=required`
   [![SolidPing MCP connector](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping)
   🔐 - Create, run and diagnose uptime checks across 40+ types, read incidents, and manage status pages and maintenance.
+- [StayedLive](https://stayedlive.com) `https://stayedlive.com/mcp`
+  [![StayedLive MCP connector](https://glama.ai/mcp/connectors/com.stayedlive/stayed-live/badges/score.svg)](https://glama.ai/mcp/connectors/com.stayedlive/stayed-live)
+  🔐 - Monitor websites, competitor offers, restocks, and backlinks 24/7 with SHA-256 snapshot history and instant diffs.
 - [Tá Rodando](https://tarodando.com.br) `https://tarodando.com.br/mcp`
   [![Tá Rodando MCP connector](https://glama.ai/mcp/connectors/br.com.tarodando/ta-rodando/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.tarodando/ta-rodando)
   🔐 - Manage uptime monitors, alert channels and a PT-BR public status page from your agent.
@@ -5029,6 +5062,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GetSales](https://getsales.io/blog/outreach-mcp-server/) `https://mcp2.getsales.io/mcp/public`
   [![GetSales MCP connector](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp)
   🔐 - Drive a GetSales workspace: tables, people, companies, enrichment, workflows, inbox, tasks, signals.
+- [HumanSecretShop](https://humansecretshop.com) `https://humansecretshop.com/mcp`
+  [![HumanSecretShop MCP connector](https://glama.ai/mcp/connectors/com.humansecretshop/human-secret-shop/badges/score.svg)](https://glama.ai/mcp/connectors/com.humansecretshop/human-secret-shop)
+  🔐 - Dispatch human mystery shoppers to audit competitor sales funnels, demos, pricing tiers, and onboarding flows.
 - [Leadbase](https://www.leadbase.io) `https://www.leadbase.io/api/mcp`
   [![Leadbase MCP connector](https://glama.ai/mcp/connectors/io.leadbase/leadbase/badges/score.svg)](https://glama.ai/mcp/connectors/io.leadbase/leadbase)
   🔐 - Find qualified B2B leads, research DACH companies and enrich contacts with sources in editable sheets.
@@ -6233,6 +6269,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HelpCenter.io](https://helpcenter.io/integrations/mcp) `https://mcp.helpcenter.io`
   [![HelpCenter.io MCP connector](https://glama.ai/mcp/connectors/io.helpcenter/authoring/badges/score.svg)](https://glama.ai/mcp/connectors/io.helpcenter/authoring)
   🔐 - Write, organize, measure and restyle a HelpCenter.io help center: articles, categories, analytics and design.
+- [HumanCancel](https://humancancel.com) `https://humancancel.com/mcp`
+  [![HumanCancel MCP connector](https://glama.ai/mcp/connectors/com.humancancel/human-cancel/badges/score.svg)](https://glama.ai/mcp/connectors/com.humancancel/human-cancel)
+  🔐 - Have human advocates sit on hold to cancel recurring subscriptions and negotiate lower bills with confirmation.
 - [Intercom](https://intercom.com) `https://mcp.intercom.com/mcp`
   🔐 - Search Intercom conversations, contacts, and help-center articles.
 - [NexTool MCP for GLPI](https://nextoolsolutions.com/mcp) `https://mcp.nextoolsolutions.com/mcp`
@@ -6564,6 +6603,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BCD](https://bcd.snack-wrap.com) `https://bcd.snack-wrap.com/mcp`
   [![BCD MCP connector](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd/badges/score.svg)](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd)
   🔐 - Use your own Mac, Windows or Linux computer from ChatGPT or Claude: files, shell commands and documents.
+- [BookWithHuman](https://bookwithhuman.com) `https://bookwithhuman.com/mcp`
+  [![BookWithHuman MCP connector](https://glama.ai/mcp/connectors/com.bookwithhuman/book-with-human/badges/score.svg)](https://glama.ai/mcp/connectors/com.bookwithhuman/book-with-human)
+  🔐 - Delegate phone-only appointment booking for doctors, dentists, mechanics, and restaurants to human specialists.
 - [Bramvia](https://bramvia.net/mcp-server) `https://bramvia.net/mcp`
   [![Bramvia MCP connector](https://glama.ai/mcp/connectors/net.bramvia/bramvia/badges/score.svg)](https://glama.ai/mcp/connectors/net.bramvia/bramvia)
   🔓 - Business Central knowledge, NAV lifecycle dates, ERP migration estimates and compliance deadlines.
@@ -6624,6 +6666,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FynePDF](https://fynepdf.com/developers/docs/mcp) `https://api.fynepdf.com/mcp`
   [![FynePDF MCP connector](https://glama.ai/mcp/connectors/com.fynepdf/fynepdf/badges/score.svg)](https://glama.ai/mcp/connectors/com.fynepdf/fynepdf)
   🔓 - Compress, merge, split, convert, OCR, redact, sign and create PDFs, and ask cited questions; tools need a sign-in.
+- [GetRealQuotes](https://getrealquotes.com) `https://getrealquotes.com/mcp`
+  [![GetRealQuotes MCP connector](https://glama.ai/mcp/connectors/com.getrealquotes/get-real-quotes/badges/score.svg)](https://glama.ai/mcp/connectors/com.getrealquotes/get-real-quotes)
+  🔐 - Have human operators phone and email local vendors, contractors, and movers to return three itemized quotes.
 - [hedwigAI](https://mcp.hedwigai.com) `https://mcp.hedwigai.com`
   [![hedwigAI MCP connector](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai/badges/score.svg)](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai)
   🔐 - Workbooks that research themselves: buyer lists, weekly reports and KPI trackers, every claim cited and kept current.
@@ -6690,6 +6735,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Poly-Glot AI Workspace](https://hmoses.github.io/dev-guide.html) `https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp`
   [![Poly-Glot AI Workspace MCP connector](https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace)
   🔓 - Multilingual prompt workspace with 1,000+ templates in 35 languages, Compare Mode, and BYOM.
+- [PortalFiler](https://portalfiler.com) `https://portalfiler.com/mcp`
+  [![PortalFiler MCP connector](https://glama.ai/mcp/connectors/com.portalfiler/file-it/badges/score.svg)](https://glama.ai/mcp/connectors/com.portalfiler/file-it)
+  🔐 - Submit legacy web forms, business licenses, FOIA requests, DMCA takedowns, and municipal portals with proof.
 - [QuillHub](https://quillhub.ai/en/help/mcp-claude-cursor) `https://mcp.quillhub.ai/mcp`
   [![QuillHub MCP connector](https://glama.ai/mcp/connectors/ai.quillhub/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.quillhub/mcp)
   🔐 - Search meeting transcripts, pull decisions and action items, and transcribe files and links.
