@@ -686,6 +686,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![pilotfish MCP connector](https://glama.ai/mcp/connectors/io.github.gAI-ventures/pilotfish-managed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gAI-ventures/pilotfish-managed)
   🔐 - Run whole web tasks in a cloud browser signed in with your saved logins; returns answers, files and replays.
 
+- [SchemaPulse x402](https://schemapulse.psyverse.fun) `https://schemapulse.psyverse.fun/mcp`
+  [![SchemaPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/schemapulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/schemapulse-x402)
+  🔓 - SSRF-safe HTML-to-JSON schema, JSON-LD & HTML table extractor + scraper codegen; free inspect + $0.01 x402.
 - [screenshot.com.ar](https://screenshot.com.ar) `https://screenshot.com.ar/mcp`
   [![screenshot.com.ar MCP connector](https://glama.ai/mcp/connectors/ar.com.screenshot/screenshot/badges/score.svg)](https://glama.ai/mcp/connectors/ar.com.screenshot/screenshot)
   🔐 - Read any public page as clean markdown or capture it as an image in real Chrome; free tier, plans in ARS.
@@ -724,6 +727,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Simulate cloud infrastructure and estimate cost, latency and resilience across AWS, GCP, Azure, OCI and DigitalOcean.
 - [Cloudflare Bindings](https://developers.cloudflare.com/agents/model-context-protocol/) `https://bindings.mcp.cloudflare.com/mcp`
   🔐 - Build on Workers KV, R2, D1, and other Cloudflare bindings.
+- [CloudPulse x402](https://cloudpulse.psyverse.fun) `https://cloudpulse.psyverse.fun/mcp`
+  [![CloudPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/cloudpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/cloudpulse-x402)
+  🔓 - 10-provider cloud egress & AWS NAT tax auditor + H100/A100 GPU arbitrage oracle; free simulate + $0.01 x402.
 - [Control Plane](https://docs.controlplane.com/ai/mcp) `https://mcp.cpln.io/mcp`
   [![Control Plane MCP connector](https://glama.ai/mcp/connectors/io.cpln/control-plane/badges/score.svg)](https://glama.ai/mcp/connectors/io.cpln/control-plane)
   🔐 - Deploy and operate apps, databases, secrets, domains, and logs on Control Plane across AWS, GCP, and Azure.
