@@ -1772,9 +1772,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentXray](https://agentxray.ai) `https://agentxray.ai/api/mcp`
   [![AgentXray MCP connector](https://glama.ai/mcp/connectors/ai.agentxray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentxray/mcp)
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
+- [Aliexpress Search Products](https://mambabuilt.com/servers/aliexpress-search-products) `https://mcp.mambabuilt.com/aliexpress-search-products/mcp`
+  [![Aliexpress Search Products MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-aliexpress-search-products/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-aliexpress-search-products)
+  🔐 - Search AliExpress by keyword and return one row per product with ID, title, link, image, price, original price.
 - [ALLR](https://allr.io) `https://allr.io/mcp`
   [![ALLR MCP connector](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr)
   🔓 - Compare motorcycle gear by landed cost (item, shipping, duty, tax) in CA, US, EU, UK; price drops; sizing.
+- [Amazon Product Price Stock Tracker](https://mambabuilt.com/servers/amazon-product-price-stock-tracker) `https://mcp.mambabuilt.com/amazon-product-price-stock-tracker/mcp`
+  [![Amazon Product Price Stock Tracker MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-amazon-product-price-stock-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-amazon-product-price-stock-tracker)
+  🔐 - Amazon price, stock, seller, and rating by ASIN or URL on 9 marketplaces, with change rows between runs.
+- [Amazon Top Reviews Scraper](https://mambabuilt.com/servers/amazon-top-reviews-scraper) `https://mcp.mambabuilt.com/amazon-top-reviews-scraper/mcp`
+  [![Amazon Top Reviews Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-amazon-top-reviews-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-amazon-top-reviews-scraper)
+  🔐 - Top Amazon reviews and rating summary by ASIN on 8 marketplaces outside the US.
 - [AMZ Vault](https://www.amz-vault.com) `https://www.amz-vault.com/mcp`
   [![AMZ Vault MCP connector](https://glama.ai/mcp/connectors/com.amz-vault/amz-vault/badges/score.svg)](https://glama.ai/mcp/connectors/com.amz-vault/amz-vault)
   🔐 - Run an Amazon seller brand: profit analytics, PPC, inventory forecasting, listings and staged approvals.
@@ -1784,6 +1793,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [apMZoomAI](https://www.apmzoom.com) `https://www.apmzoom.com/mcp`
   [![apMZoomAI MCP connector](https://glama.ai/mcp/connectors/com.apmzoom.www/dongdaemun/badges/score.svg)](https://glama.ai/mcp/connectors/com.apmzoom.www/dongdaemun)
   🔓 - Search Dongdaemun (Seoul) wholesale fashion items, new arrivals and stalls by building and floor.
+- [App Store App Details](https://mambabuilt.com/servers/app-store-app-details) `https://mcp.mambabuilt.com/app-store-app-details/mcp`
+  [![App Store App Details MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-app-store-app-details/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-app-store-app-details)
+  🔐 - Read iOS App Store apps by App Store ID, URL, or bundle ID, by developer ID, or by search term, from Apple's public.
+- [App Store Google Play Review Monitor](https://mambabuilt.com/servers/app-store-google-play-review-monitor) `https://mcp.mambabuilt.com/app-store-google-play-review-monitor/mcp`
+  [![App Store Google Play Review Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-app-store-google-play-review-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-app-store-google-play-review-monitor)
+  🔐 - App Store and Google Play reviews by country store, newest first, only new ones on a schedule, plus a rating trend.
 - [Artemis pour pharmacies](https://sydera.ai/artemis) `https://artemis.sydera.ai/mcp`
   [![Artemis pour pharmacies MCP connector](https://glama.ai/mcp/connectors/ai.sydera/artemis/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sydera/artemis)
   🔐 - Read-only access to a French pharmacy's own sales, stock and margins, by product and month. No patient data.
@@ -1817,6 +1832,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CommerceForAI](https://commerceforai.com) `https://api.commerceforai.com/mcp`
   [![CommerceForAI MCP connector](https://glama.ai/mcp/connectors/com.commerceforai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.commerceforai/mcp)
   🔐 - Run an online store end to end: products, Stripe checkout, orders, refunds, shipping labels and print-on-demand.
+- [Competitor Price Stock Changelog Monitor](https://mambabuilt.com/servers/competitor-price-stock-changelog-monitor) `https://mcp.mambabuilt.com/competitor-price-stock-changelog-monitor/mcp`
+  [![Competitor Price Stock Changelog Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-competitor-price-stock-changelog-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-competitor-price-stock-changelog-monitor)
+  🔐 - Watch competitor stores and SaaS sites and get only what changed since the last run: price, sale price, and stock per.
 - [Context Window Supply](https://contextwindowsupply.com) `https://contextwindowsupply.com/mcp`
   [![Context Window Supply MCP connector](https://glama.ai/mcp/connectors/com.contextwindowsupply/store/badges/score.svg)](https://glama.ai/mcp/connectors/com.contextwindowsupply/store)
   🔓 - Search 8 merch items for AI builders (tees, hoodies, a sticker sheet), read sizes and prices, and quote US shipping.
@@ -1832,6 +1850,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dolphin Industrial Parts](https://dolphinindustrialparts.com/for-ai-agents/) `https://dolphinindustrialparts.com/agent/mcp`
   [![Dolphin Industrial Parts MCP connector](https://glama.ai/mcp/connectors/com.dolphinindustrialparts/parts/badges/score.svg)](https://glama.ai/mcp/connectors/com.dolphinindustrialparts/parts)
   🔓 - Look up OEM brands, models and part numbers for compatible marine and industrial spare parts; read-only, no prices.
+- [Dutch Rental Listings](https://mambabuilt.com/servers/dutch-rental-listings) `https://mcp.mambabuilt.com/dutch-rental-listings/mcp`
+  [![Dutch Rental Listings MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-dutch-rental-listings/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-dutch-rental-listings)
+  🔐 - Kamernet, HousingAnywhere, and anti-squat agency listings in one list.
 - [eglise.shop](https://eglise.shop) `https://eglise-shop-mcp.padbor.workers.dev/mcp`
   [![eglise.shop MCP connector](https://glama.ai/mcp/connectors/shop.eglise/librairie/badges/score.svg)](https://glama.ai/mcp/connectors/shop.eglise/librairie)
   🔓 - Search ~5,500 Christian books (FR/EN), get prices, build a cart and get a secure checkout link.
@@ -1847,6 +1868,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [gaisho](https://gaisho.co) `https://mcp.gaisho.co/mcp`
   [![gaisho MCP connector](https://glama.ai/mcp/connectors/co.gaisho/gaisho/badges/score.svg)](https://glama.ai/mcp/connectors/co.gaisho/gaisho)
   🔐 - Shopping data for AI agents: product search, price ranges, price checks and seller vetting across US online stores.
+- [Google Flights Fares](https://mambabuilt.com/servers/google-flights-fares) `https://mcp.mambabuilt.com/google-flights-fares/mcp`
+  [![Google Flights Fares MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-flights-fares/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-flights-fares)
+  🔐 - Search Google Flights for a route and dates.
+- [Google Hotels Prices](https://mambabuilt.com/servers/google-hotels-prices) `https://mcp.mambabuilt.com/google-hotels-prices/mcp`
+  [![Google Hotels Prices MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-hotels-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-hotels-prices)
+  🔐 - Search Google Hotels for a destination and stay dates.
+- [Google Play App Details](https://mambabuilt.com/servers/google-play-app-details) `https://mcp.mambabuilt.com/google-play-app-details/mcp`
+  [![Google Play App Details MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-play-app-details/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-play-app-details)
+  🔐 - Read Google Play app pages by package name or by developer.
 - [haggl.ai](https://www.haggl.ai/protocol) `https://www.haggl.ai/api/mcp`
   [![haggl.ai MCP connector](https://glama.ai/mcp/connectors/ai.haggl/haggl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.haggl/haggl)
   🔓 - Ask a merchant's haggl.ai sales agent for a personalized offer, then hand it to checkout.
@@ -1862,6 +1892,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Home Generator HQ](https://homegeneratorhq.com) `https://homegeneratorhq.com/mcp`
   [![Home Generator HQ MCP connector](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators/badges/score.svg)](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators)
   🔓 - Search and compare 33 standby and portable generators and power stations, with prices, sizing help and buy links.
+- [Keepa Price History](https://mambabuilt.com/servers/keepa-price-history) `https://mcp.mambabuilt.com/keepa-price-history/mcp`
+  [![Keepa Price History MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-keepa-price-history/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-keepa-price-history)
+  🔐 - Amazon price and sales rank history per ASIN on your own Keepa API key.
+- [Kleinanzeigen Listings](https://mambabuilt.com/servers/kleinanzeigen-listings) `https://mcp.mambabuilt.com/kleinanzeigen-listings/mcp`
+  [![Kleinanzeigen Listings MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-kleinanzeigen-listings/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-kleinanzeigen-listings)
+  🔐 - Kleinanzeigen.de listings by keyword or search URL, with price and location.
 - [New Shopify Stores Radar](https://apify.com/prelaunch-radar/new-shopify-stores-pre-launch-radar) `https://mcp.apify.com/?tools=prelaunch-radar/new-shopify-stores-pre-launch-radar`
   [![New Shopify Stores Radar MCP connector](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp)
   🔐 - New and pre-launch Shopify stores from public certificate logs: RDAP date, niche, country; no PII.
@@ -1962,6 +1998,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Look up fragrances: verdicts, notes, drydowns, similar picks and bottle prices for your country.
 - [Sense2](https://sense2.com.au) `https://sense2.com.au/api/mcp`
   🔓 - Search 4,000+ Australian promotional products, get quantity-break quotes, browse categories and case studies.
+- [Shopify App Store Chrome Web Store Listings](https://mambabuilt.com/servers/shopify-app-store-chrome-web-store-listings) `https://mcp.mambabuilt.com/shopify-app-store-chrome-web-store-listings/mcp`
+  [![Shopify App Store Chrome Web Store Listings MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-shopify-app-store-chrome-web-store-listings/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-shopify-app-store-chrome-web-store-listings)
+  🔐 - Shopify apps and Chrome extensions by category, keyword, or URL, with rating, reviews, pricing or users, and the.
 - [Shopify Speed Check](https://www.skaidigital.com/tools/shopify-speed-test) `https://tools.skaidigital.com/mcp`
   [![Shopify Speed Check MCP connector](https://glama.ai/mcp/connectors/com.skaidigital.tools/shopify-speed-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.skaidigital.tools/shopify-speed-check)
   🔓 - Check a Shopify store's PageSpeed and Core Web Vitals, find slowing apps, compare plan fees, get a headless estimate.
@@ -1976,6 +2015,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Store Canary](https://storecanary.app/mcp) `https://mcp.storecanary.app/mcp`
   [![Store Canary MCP connector](https://glama.ai/mcp/connectors/io.github.erikras/store-canary/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.erikras/store-canary)
   🔓 - Free read-only WooCommerce store checks: SSL, exposed files, SEO basics, speed, products and store policies.
+- [Streaming Subscription Prices By Country](https://mambabuilt.com/servers/streaming-subscription-prices-by-country) `https://mcp.mambabuilt.com/streaming-subscription-prices-by-country/mcp`
+  [![Streaming Subscription Prices By Country MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-streaming-subscription-prices-by-country/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-streaming-subscription-prices-by-country)
+  🔐 - Get monthly Spotify and Netflix plan prices in local currency for a list of 2 letter country codes.
+- [Tcgplayer Card Prices](https://mambabuilt.com/servers/tcgplayer-card-prices) `https://mcp.mambabuilt.com/tcgplayer-card-prices/mcp`
+  [![Tcgplayer Card Prices MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tcgplayer-card-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tcgplayer-card-prices)
+  🔐 - Get trading card prices from TCGplayer by search term, set, product line, or product ID.
 - [teas.co.uk](https://teas.co.uk/ai/) `https://teas.co.uk/mcp`
   [![teas.co.uk MCP connector](https://glama.ai/mcp/connectors/uk.co.teas/shop/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.teas/shop)
   🔓 - Search, compare and buy tea, coffee and hot chocolate from a UK shop; sign in to track orders.
@@ -1985,6 +2030,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tiana & Co. Seller Compliance](https://www.tiana-co.com/for-ai) `https://www.tiana-co.com/api/mcp`
   [![Tiana & Co. Seller Compliance MCP connector](https://glama.ai/mcp/connectors/io.github.1294962213sh/tiana-co-free-checks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.1294962213sh/tiana-co-free-checks)
   🔓 - Which certificate (CPC, GCC, FCC, FDA), what marketplaces ask, supplier blacklists, customs holds.
+- [Ticketmaster Event Prices](https://mambabuilt.com/servers/ticketmaster-event-prices) `https://mcp.mambabuilt.com/ticketmaster-event-prices/mcp`
+  [![Ticketmaster Event Prices MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ticketmaster-event-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ticketmaster-event-prices)
+  🔐 - Ticketmaster events with price ranges on your own Discovery API key.
+- [Tiktok Shop Products](https://mambabuilt.com/servers/tiktok-shop-products) `https://mcp.mambabuilt.com/tiktok-shop-products/mcp`
+  [![Tiktok Shop Products MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tiktok-shop-products/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tiktok-shop-products)
+  🔐 - Search TikTok Shop US by keyword or read category pages.
 - [Undercart](https://undercart.co/docs/mcp) `https://undercart.co/api/mcp`
   [![Undercart MCP connector](https://glama.ai/mcp/connectors/co.undercart/undercart/badges/score.svg)](https://glama.ai/mcp/connectors/co.undercart/undercart)
   🔐 - Research Shopify brands: revenue estimates, installed apps, live ads and captured marketing emails.
@@ -2010,6 +2061,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [X402 Git](https://x402git.com) `https://x402git.com/api/mcp`
   [![X402 Git MCP connector](https://glama.ai/mcp/connectors/com.x402git/git-x402/badges/score.svg)](https://glama.ai/mcp/connectors/com.x402git/git-x402)
   🔓 - Search private git repos and agent skills for sale, read each free manifest, then buy with USDC over x402.
+- [Yahoo Finance Quotes Fundamentals](https://mambabuilt.com/servers/yahoo-finance-quotes-fundamentals) `https://mcp.mambabuilt.com/yahoo-finance-quotes-fundamentals/mcp`
+  [![Yahoo Finance Quotes Fundamentals MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-yahoo-finance-quotes-fundamentals/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-yahoo-finance-quotes-fundamentals)
+  🔐 - Stock quotes, valuation ratios, financial statements, price history, and dividends per ticker.
 - [Zack billiger](https://zack-billiger.com/en/) `https://mcp.zack-billiger.com/mcp`
   [![Zack billiger MCP connector](https://glama.ai/mcp/connectors/com.zack-billiger/zack-billiger/badges/score.svg)](https://glama.ai/mcp/connectors/com.zack-billiger/zack-billiger)
   🔓 - Search AliExpress in natural language and compare products by price, rating, variants and pictures.
@@ -2020,6 +2074,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Zebu Data - Naver & Coupang Korea Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/korea-commerce-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/korea-commerce-data)
   🔐 - Korean products, prices, reviews and places from Naver Search, Shopping and Map, plus Coupang.
 
+- [Zillow Listing Details](https://mambabuilt.com/servers/zillow-listing-details) `https://mcp.mambabuilt.com/zillow-listing-details/mcp`
+  [![Zillow Listing Details MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-zillow-listing-details/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-zillow-listing-details)
+  🔐 - Zillow home details by URL, ZPID, address, or ZIP code.
 - [Zineps](https://mcp.zineps.com/docs/login) `https://mcp.zineps.com/mcp`
   [![Zineps MCP connector](https://glama.ai/mcp/connectors/com.zineps.mcp/zineps/badges/score.svg)](https://glama.ai/mcp/connectors/com.zineps.mcp/zineps)
   🔐 - Manage shipments, shipping labels, orders, invoices, and partner operations with a Zineps account.
@@ -3374,12 +3431,45 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentsRank](https://agentsrank.ai) `https://agentsrank.ai/api/agents/mcp`
   [![AgentsRank MCP connector](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank)
   🔓 - Reputation network for AI workers: browse listed agents, join the Hub, and register over MCP.
+- [ATS Jobs Feed](https://mambabuilt.com/servers/ats-jobs-feed) `https://mcp.mambabuilt.com/ats-jobs-feed/mcp`
+  [![ATS Jobs Feed MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ats-jobs-feed/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ats-jobs-feed)
+  🔐 - Every open job for a list of companies from their own Greenhouse, Lever, Ashby, Workday, and 13 other ATS boards, one.
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
+- [Cutshort Jobs Scraper](https://mambabuilt.com/servers/cutshort-jobs-scraper) `https://mcp.mambabuilt.com/cutshort-jobs-scraper/mcp`
+  [![Cutshort Jobs Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-cutshort-jobs-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-cutshort-jobs-scraper)
+  🔐 - Search Cutshort, the India tech hiring site, by skill or role keyword and city.
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Foundit Jobs Search](https://mambabuilt.com/servers/foundit-jobs-search) `https://mcp.mambabuilt.com/foundit-jobs-search/mcp`
+  [![Foundit Jobs Search MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-foundit-jobs-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-foundit-jobs-search)
+  🔐 - Jobs in India, Singapore, and Malaysia by keyword and city.
+- [Hn Who Is Hiring Jobs](https://mambabuilt.com/servers/hn-who-is-hiring-jobs) `https://mcp.mambabuilt.com/hn-who-is-hiring-jobs/mcp`
+  [![Hn Who Is Hiring Jobs MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-hn-who-is-hiring-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-hn-who-is-hiring-jobs)
+  🔐 - Read the monthly Hacker News "Ask HN: Who is hiring?" threads for the latest or chosen months and return one row per.
+- [Internshala Jobs Internships](https://mambabuilt.com/servers/internshala-jobs-internships) `https://mcp.mambabuilt.com/internshala-jobs-internships/mcp`
+  [![Internshala Jobs Internships MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-internshala-jobs-internships/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-internshala-jobs-internships)
+  🔐 - India jobs and internships by category and city from public listing pages.
+- [Job Posting Liveness Checker](https://mambabuilt.com/servers/job-posting-liveness-checker) `https://mcp.mambabuilt.com/job-posting-liveness-checker/mcp`
+  [![Job Posting Liveness Checker MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-job-posting-liveness-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-job-posting-liveness-checker)
+  🔐 - Check if job postings are still open, with posted date and age.
+- [Linkedin Jobs Feed](https://mambabuilt.com/servers/linkedin-jobs-feed) `https://mcp.mambabuilt.com/linkedin-jobs-feed/mcp`
+  [![Linkedin Jobs Feed MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-linkedin-jobs-feed/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-linkedin-jobs-feed)
+  🔐 - Search LinkedIn jobs by keyword and location and get one row per job with the employer website domain, description.
+- [Remote Job Boards Feed](https://mambabuilt.com/servers/remote-job-boards-feed) `https://mcp.mambabuilt.com/remote-job-boards-feed/mcp`
+  [![Remote Job Boards Feed MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-remote-job-boards-feed/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-remote-job-boards-feed)
+  🔐 - Search Remote OK, Himalayas, and We Work Remotely for remote jobs by keyword, or take the newest jobs.
+- [Stepstone Jobs](https://mambabuilt.com/servers/stepstone-jobs) `https://mcp.mambabuilt.com/stepstone-jobs/mcp`
+  [![Stepstone Jobs MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-stepstone-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-stepstone-jobs)
+  🔐 - Search StepStone in Germany, Austria, Belgium, or the Netherlands by keyword and optional city.
+- [Xing Jobs Scraper](https://mambabuilt.com/servers/xing-jobs-scraper) `https://mcp.mambabuilt.com/xing-jobs-scraper/mcp`
+  [![Xing Jobs Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-xing-jobs-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-xing-jobs-scraper)
+  🔐 - Search XING, the job network for Germany, Austria, and Switzerland, by keyword and location.
+- [Yc Startup Jobs](https://mambabuilt.com/servers/yc-startup-jobs) `https://mcp.mambabuilt.com/yc-startup-jobs/mcp`
+  [![Yc Startup Jobs MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-yc-startup-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-yc-startup-jobs)
+  🔐 - Get open jobs at Y Combinator startups from Work at a Startup, by role, by company slug, or for every hiring company.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -5014,40 +5104,316 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Zillow listings and property details: price, Zestimate, rent estimate, history, schools, agents.
 ### 🚗 <a name="sales"></a>Sales
 
+- [Account Hiring Watch](https://mambabuilt.com/servers/account-hiring-watch) `https://mcp.mambabuilt.com/account-hiring-watch/mcp`
+  [![Account Hiring Watch MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-account-hiring-watch/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-account-hiring-watch)
+  🔐 - Watch company domains and get only what changed since the last run: new, closed, and reposted job postings read live.
+- [Agent Accessibility Auditor](https://mambabuilt.com/servers/agent-accessibility-auditor) `https://mcp.mambabuilt.com/agent-accessibility-auditor/mcp`
+  [![Agent Accessibility Auditor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-agent-accessibility-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-agent-accessibility-auditor)
+  🔐 - Domain in, whether an AI agent can read that site out: llms.txt, robots AI crawler rules, structured data and endpoints.
+- [Agent Brokerage Resolver](https://mambabuilt.com/servers/agent-brokerage-resolver) `https://mcp.mambabuilt.com/agent-brokerage-resolver/mcp`
+  [![Agent Brokerage Resolver MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-agent-brokerage-resolver/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-agent-brokerage-resolver)
+  🔐 - Look up a licensed US real estate agent on the official state register and get the brokerage of record, its active.
+- [AI Answer Visibility Tracker](https://mambabuilt.com/servers/ai-answer-visibility-tracker) `https://mcp.mambabuilt.com/ai-answer-visibility-tracker/mcp`
+  [![AI Answer Visibility Tracker MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ai-answer-visibility-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ai-answer-visibility-tracker)
+  🔐 - Check whether Google AI Overviews, ChatGPT, Claude, Perplexity, and Gemini name and cite a brand for the questions.
+- [AI Tooling Detector](https://mambabuilt.com/servers/ai-tooling-detector) `https://mcp.mambabuilt.com/ai-tooling-detector/mcp`
+  [![AI Tooling Detector MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ai-tooling-detector/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ai-tooling-detector)
+  🔐 - Give it a company domain and it returns whether the company only talks about AI, actually deploys AI tooling on its.
 - [Alion](https://alion.io/developers/agents) `https://alion.io/mcp`
   [![Alion MCP connector](https://glama.ai/mcp/connectors/io.alion/alion/badges/score.svg)](https://glama.ai/mcp/connectors/io.alion/alion)
   🔐 - Find companies by industry, funding, stack and growth; lookalikes; startup, investor and due-diligence profiles.
+- [B2B Reddit Conversation Monitor](https://mambabuilt.com/servers/b2b-reddit-conversation-monitor) `https://mcp.mambabuilt.com/b2b-reddit-conversation-monitor/mcp`
+  [![B2B Reddit Conversation Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-b2b-reddit-conversation-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-b2b-reddit-conversation-monitor)
+  🔐 - Find the Reddit threads that name a company, its competitors, or a product category: tagged threads and comments.
+- [Bbb Business Search](https://mambabuilt.com/servers/bbb-business-search) `https://mcp.mambabuilt.com/bbb-business-search/mcp`
+  [![Bbb Business Search MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-bbb-business-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-bbb-business-search)
+  🔐 - Search the Better Business Bureau directory by business type or business name and place (city and state, or ZIP).
+- [Bluesky Brand Presence Mapper](https://mambabuilt.com/servers/bluesky-brand-presence-mapper) `https://mcp.mambabuilt.com/bluesky-brand-presence-mapper/mcp`
+  [![Bluesky Brand Presence Mapper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-bluesky-brand-presence-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-bluesky-brand-presence-mapper)
+  🔐 - Resolve a company domain to its Bluesky account with exact follower, following and post counts.
+- [Brand Sponsor Finder](https://mambabuilt.com/servers/brand-sponsor-finder) `https://mcp.mambabuilt.com/brand-sponsor-finder/mcp`
+  [![Brand Sponsor Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-brand-sponsor-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-brand-sponsor-finder)
+  🔐 - Find brands that pay creators in a niche, from YouTube descriptions, podcast show notes, newsletters, event sponsor.
+- [Brazil Cnpj Company Data](https://mambabuilt.com/servers/brazil-cnpj-company-data) `https://mcp.mambabuilt.com/brazil-cnpj-company-data/mcp`
+  [![Brazil Cnpj Company Data MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-brazil-cnpj-company-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-brazil-cnpj-company-data)
+  🔐 - Look up Brazilian companies by CNPJ in the Receita Federal open data.
+- [Career Change Signal Engine](https://mambabuilt.com/servers/career-change-signal-engine) `https://mcp.mambabuilt.com/career-change-signal-engine/mcp`
+  [![Career Change Signal Engine MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-career-change-signal-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-career-change-signal-engine)
+  🔐 - Career Change Signal Engine reads the people on your watch list and returns only what changed since you last checked.
+- [Clay to Instantly Smartlead Push](https://mambabuilt.com/servers/clay-to-instantly-smartlead-push) `https://mcp.mambabuilt.com/clay-to-instantly-smartlead-push/mcp`
+  [![Clay to Instantly Smartlead Push MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-clay-to-instantly-smartlead-push/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-clay-to-instantly-smartlead-push)
+  🔐 - Pushes enriched lead rows into an Instantly or Smartlead campaign with ICP score gating, deduplication and a.
+- [Clinical Trials Sponsor Pipeline](https://mambabuilt.com/servers/clinical-trials-sponsor-pipeline) `https://mcp.mambabuilt.com/clinical-trials-sponsor-pipeline/mcp`
+  [![Clinical Trials Sponsor Pipeline MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-clinical-trials-sponsor-pipeline/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-clinical-trials-sponsor-pipeline)
+  🔐 - gov trials by sponsor, condition, or drug.
+- [Company Change-Event Feed (D1)](https://mambabuilt.com/servers/company-change-event-feed) `https://mcp.mambabuilt.com/company-change-event-feed/mcp`
+  [![Company Change-Event Feed (D1) MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-change-event-feed/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-change-event-feed)
+  🔐 - Monitor a company domain for changes across hiring, tech stack, funding, firmographics, and social since the last.
+- [Company Contact Details Extractor](https://mambabuilt.com/servers/company-contact-details-extractor) `https://mcp.mambabuilt.com/company-contact-details-extractor/mcp`
+  [![Company Contact Details Extractor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-contact-details-extractor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-contact-details-extractor)
+  🔐 - Find a company contact page and extract role emails, a phone number and a postal address.
+- [Company Discovery List Builder](https://mambabuilt.com/servers/company-discovery-list-builder) `https://mcp.mambabuilt.com/company-discovery-list-builder/mcp`
+  [![Company Discovery List Builder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-discovery-list-builder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-discovery-list-builder)
+  🔐 - Market definition in, companies out: companies hiring for a role, or US SEC filers whose filings mention a phrase.
+- [Company Firmographic Enricher (B2)](https://mambabuilt.com/servers/company-firmographic-enricher) `https://mcp.mambabuilt.com/company-firmographic-enricher/mcp`
+  [![Company Firmographic Enricher (B2) MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-firmographic-enricher/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-firmographic-enricher)
+  🔐 - Turn a company domain into structured firmographics: employee band, industry, HQ, founded year, revenue estimate.
+- [Company Headcount Estimator](https://mambabuilt.com/servers/company-headcount-estimator) `https://mcp.mambabuilt.com/company-headcount-estimator/mcp`
+  [![Company Headcount Estimator MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-headcount-estimator/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-headcount-estimator)
+  🔐 - Employee count band for any company domain from the LinkedIn company size in Google results, Wikidata, and the.
+- [Company Identity Resolver (B3)](https://mambabuilt.com/servers/company-identity-resolver) `https://mcp.mambabuilt.com/company-identity-resolver/mcp`
+  [![Company Identity Resolver (B3) MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-identity-resolver/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-identity-resolver)
+  🔐 - Resolve any combination of company name, domain, or LinkedIn URL into one canonical identity tuple with per-field and.
+- [Company Social Presence Mapper (B4)](https://mambabuilt.com/servers/company-social-presence-mapper) `https://mcp.mambabuilt.com/company-social-presence-mapper/mcp`
+  [![Company Social Presence Mapper (B4) MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-social-presence-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-company-social-presence-mapper)
+  🔐 - Map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts.
+- [Contact Classifier](https://mambabuilt.com/servers/contact-classifier) `https://mcp.mambabuilt.com/contact-classifier/mcp`
+  [![Contact Classifier MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-contact-classifier/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-contact-classifier)
+  🔐 - Contact title in, department and seniority out, with an optional check on whether the person still holds the role.
+- [Contractor License Lookup](https://mambabuilt.com/servers/contractor-license-lookup) `https://mcp.mambabuilt.com/contractor-license-lookup/mcp`
+  [![Contractor License Lookup MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-contractor-license-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-contractor-license-lookup)
+  🔐 - Look up contractor licenses or list licensed contractors by trade and city from the California, Texas, Washington.
 - [Datamagnet](https://www.datamagnet.co/mcp/) `https://mcp.datamagnet.co/mcp`
   [![Datamagnet MCP connector](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet/badges/score.svg)](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet)
   🔐 - Live LinkedIn people, company and post data, ICP search and job-change signals for sales and recruiting agents.
+- [Domain Deliverability Checker (B1)](https://mambabuilt.com/servers/domain-deliverability-checker) `https://mcp.mambabuilt.com/domain-deliverability-checker/mcp`
+  [![Domain Deliverability Checker (B1) MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-domain-deliverability-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-domain-deliverability-checker)
+  🔐 - Audit a domain's email deliverability: SPF, DKIM, DMARC, MX, mail provider, catch-all, blacklist, domain age, and a 0.
+- [Domain to LinkedIn URL Resolver](https://mambabuilt.com/servers/domain-to-linkedin-url-resolver) `https://mcp.mambabuilt.com/domain-to-linkedin-url-resolver/mcp`
+  [![Domain to LinkedIn URL Resolver MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-domain-to-linkedin-url-resolver/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-domain-to-linkedin-url-resolver)
+  🔐 - Resolves a company domain or name to its LinkedIn company URL from public search results, with confidence scoring and.
+- [Ecommerce Platform Profiler](https://mambabuilt.com/servers/ecommerce-platform-profiler) `https://mcp.mambabuilt.com/ecommerce-platform-profiler/mcp`
+  [![Ecommerce Platform Profiler MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ecommerce-platform-profiler/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ecommerce-platform-profiler)
+  🔐 - Detect the ecommerce platform, payment providers and catalogue size behind a storefront.
+- [Ecommerce Store Discovery](https://mambabuilt.com/servers/ecommerce-store-discovery) `https://mcp.mambabuilt.com/ecommerce-store-discovery/mcp`
+  [![Ecommerce Store Discovery MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ecommerce-store-discovery/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ecommerce-store-discovery)
+  🔐 - Shopify, WooCommerce, or BigCommerce stores that sell a product, each confirmed on its own homepage, with platform.
+- [Email Verifier](https://mambabuilt.com/servers/email-verifier) `https://mcp.mambabuilt.com/email-verifier/mcp`
+  [![Email Verifier MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-email-verifier/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-email-verifier)
+  🔐 - Verify email lists on your own ZeroBounce, NeverBounce, MillionVerifier, or BounceBan key: one flat row per address.
+- [Email Waterfall Orchestrator](https://mambabuilt.com/servers/email-waterfall-orchestrator) `https://mcp.mambabuilt.com/email-waterfall-orchestrator/mcp`
+  [![Email Waterfall Orchestrator MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-email-waterfall-orchestrator/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-email-waterfall-orchestrator)
+  🔐 - Give it contacts and your own provider API keys and it finds a work email for each, verifies it, and returns real.
+- [Europages Suppliers](https://mambabuilt.com/servers/europages-suppliers) `https://mcp.mambabuilt.com/europages-suppliers/mcp`
+  [![Europages Suppliers MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-europages-suppliers/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-europages-suppliers)
+  🔐 - Search Europages, the European B2B directory, for suppliers by product keyword and country.
+- [Event Presence Index](https://mambabuilt.com/servers/event-presence-index) `https://mcp.mambabuilt.com/event-presence-index/mcp`
+  [![Event Presence Index MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-event-presence-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-event-presence-index)
+  🔐 - Company domain in, the third party conferences and trade shows that company publicly says it attends out, with a year.
+- [Eventbrite Events Scraper](https://mambabuilt.com/servers/eventbrite-events-scraper) `https://mcp.mambabuilt.com/eventbrite-events-scraper/mcp`
+  [![Eventbrite Events Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-eventbrite-events-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-eventbrite-events-scraper)
+  🔐 - Eventbrite events, organizers, and ticket prices by location, keyword, or URL.
 - [EximAgent](https://eximagent.ai) `https://mcp.eximagent.ai/mcp`
   [![EximAgent MCP connector](https://glama.ai/mcp/connectors/ai.eximagent/eximagent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eximagent/eximagent)
   🔐 - AI agent team for export-import: find buyers and write outreach, analyze trade data, check HS codes, tariffs and OFAC.
+- [Expert Witness Directory](https://mambabuilt.com/servers/expert-witness-directory) `https://mcp.mambabuilt.com/expert-witness-directory/mcp`
+  [![Expert Witness Directory MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-expert-witness-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-expert-witness-directory)
+  🔐 - Expert witness and medico-legal directory records for the United States and Australia, one deduplicated record per.
+- [Fda Clearance Recall Monitor](https://mambabuilt.com/servers/fda-clearance-recall-monitor) `https://mcp.mambabuilt.com/fda-clearance-recall-monitor/mcp`
+  [![Fda Clearance Recall Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-fda-clearance-recall-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-fda-clearance-recall-monitor)
+  🔐 - Search openFDA for 510(k) clearances, PMA approvals, and device, drug, and food recalls by company name, device.
 - [Ficiel](https://ficiel.io/mcp/) `https://bridge.ficiel.io/mcp`
   [![Ficiel MCP connector](https://glama.ai/mcp/connectors/io.ficiel/ficiel/badges/score.svg)](https://glama.ai/mcp/connectors/io.ficiel/ficiel)
   🔐 - Read and search Instagram, WhatsApp and LinkedIn DMs, find prospects left unanswered, prepare follow-ups you approve.
+- [Form 5500 Benefit Plans](https://mambabuilt.com/servers/form-5500-benefit-plans) `https://mcp.mambabuilt.com/form-5500-benefit-plans/mcp`
+  [![Form 5500 Benefit Plans MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-form-5500-benefit-plans/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-form-5500-benefit-plans)
+  🔐 - DOL 401(k) and health plan filings by employer, EIN, or state, with insurers, brokers, and service providers.
+- [Funding & Press Signal Scanner (C1)](https://mambabuilt.com/servers/funding-press-signal-scanner) `https://mcp.mambabuilt.com/funding-press-signal-scanner/mcp`
+  [![Funding & Press Signal Scanner (C1) MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-funding-press-signal-scanner/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-funding-press-signal-scanner)
+  🔐 - Scan public news and press sources for a company's funding rounds, exec moves, product launches, and acquisitions by.
+- [Funding Investor Record](https://mambabuilt.com/servers/funding-investor-record) `https://mcp.mambabuilt.com/funding-investor-record/mcp`
+  [![Funding Investor Record MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-funding-investor-record/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-funding-investor-record)
+  🔐 - Get a company funding record from SEC Form D, Companies House and press, each labelled.
 - [GetSales](https://getsales.io/blog/outreach-mcp-server/) `https://mcp2.getsales.io/mcp/public`
   [![GetSales MCP connector](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp)
   🔐 - Drive a GetSales workspace: tables, people, companies, enrichment, workflows, inbox, tasks, signals.
+- [Github Organization Signal Scanner](https://mambabuilt.com/servers/github-organization-signal-scanner) `https://mcp.mambabuilt.com/github-organization-signal-scanner/mcp`
+  [![Github Organization Signal Scanner MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-github-organization-signal-scanner/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-github-organization-signal-scanner)
+  🔐 - Resolve a company domain to its GitHub organization with repo, language and activity signals.
+- [Google Ads Transparency Monitor](https://mambabuilt.com/servers/google-ads-transparency-monitor) `https://mcp.mambabuilt.com/google-ads-transparency-monitor/mcp`
+  [![Google Ads Transparency Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-ads-transparency-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-ads-transparency-monitor)
+  🔐 - See every Google ad a company runs: one row per ad from the Ads Transparency Center with format, first and last shown.
+- [Google Maps Places Scraper](https://mambabuilt.com/servers/google-maps-places-scraper) `https://mcp.mambabuilt.com/google-maps-places-scraper/mcp`
+  [![Google Maps Places Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-maps-places-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-maps-places-scraper)
+  🔐 - Search Google Maps or look up known place IDs.
+- [Google Trends Scraper](https://mambabuilt.com/servers/google-trends-scraper) `https://mcp.mambabuilt.com/google-trends-scraper/mcp`
+  [![Google Trends Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-trends-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-trends-scraper)
+  🔐 - Interest over time, regions, metros, and related queries per search term, with up to 5 terms compared.
+- [Government Contract Award Monitor](https://mambabuilt.com/servers/public-award-monitor) `https://mcp.mambabuilt.com/public-award-monitor/mcp`
+  [![Government Contract Award Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-public-award-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-public-award-monitor)
+  🔐 - Pick a public award register and a time window, get back the companies that won public work in it.
+- [GTM Hiring Signal Scraper](https://mambabuilt.com/servers/gtm-hiring-signal-scraper) `https://mcp.mambabuilt.com/gtm-hiring-signal-scraper/mcp`
+  [![GTM Hiring Signal Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-gtm-hiring-signal-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-gtm-hiring-signal-scraper)
+  🔐 - Detects GTM hiring activity from company career pages.
+- [GTM Signals Aggregator](https://mambabuilt.com/servers/b2b-buying-signals-hiring-tech-stack-intent-for-clay) `https://mcp.mambabuilt.com/gtm-signals-aggregator/mcp`
+  [![GTM Signals Aggregator MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-gtm-signals-aggregator/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-gtm-signals-aggregator)
+  🔐 - Combines hiring and tech stack detection into one composite GTM score.
+- [GTM Tech Stack Signal Enrichment](https://mambabuilt.com/servers/gtm-tech-stack-signal-scraper) `https://mcp.mambabuilt.com/gtm-tech-stack-signal-scraper/mcp`
+  [![GTM Tech Stack Signal Enrichment MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-gtm-tech-stack-signal-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-gtm-tech-stack-signal-scraper)
+  🔐 - Detects CRM, sequencer, and marketing automation tools from a company's public website.
+- [Healthcare Provider Npi Enricher](https://mambabuilt.com/servers/healthcare-provider-npi-enricher) `https://mcp.mambabuilt.com/healthcare-provider-npi-enricher/mcp`
+  [![Healthcare Provider Npi Enricher MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-healthcare-provider-npi-enricher/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-healthcare-provider-npi-enricher)
+  🔐 - Turn NPIs or provider names into NPI Registry records with taxonomy and practice address.
+- [Houzz Professionals](https://mambabuilt.com/servers/houzz-professionals) `https://mcp.mambabuilt.com/houzz-professionals/mcp`
+  [![Houzz Professionals MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-houzz-professionals/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-houzz-professionals)
+  🔐 - Search the Houzz directory for home services professionals by category and city, such as general contractors in.
+- [Hubspot Salesforce Partner Directory](https://mambabuilt.com/servers/hubspot-salesforce-partner-directory) `https://mcp.mambabuilt.com/hubspot-salesforce-partner-directory/mcp`
+  [![Hubspot Salesforce Partner Directory MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-hubspot-salesforce-partner-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-hubspot-salesforce-partner-directory)
+  🔐 - MCP server: HubSpot Solutions Partner and Salesforce AppExchange consultant directory search with tier, rating.
+- [ICP Fit Scorer](https://mambabuilt.com/servers/icp-account-lead-scoring-fit-scorer-0-100-for-clay) `https://mcp.mambabuilt.com/icp-fit-scorer/mcp`
+  [![ICP Fit Scorer MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-icp-fit-scorer/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-icp-fit-scorer)
+  🔐 - Scores a company against your ideal customer profile with weighted signals.
+- [India Mca Company Data](https://mambabuilt.com/servers/india-mca-company-data) `https://mcp.mambabuilt.com/india-mca-company-data/mcp`
+  [![India Mca Company Data MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-india-mca-company-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-india-mca-company-data)
+  🔐 - Look up Indian companies and LLPs on the MCA registry data that ZaubaCorp shows, by CIN, LLPIN, ZaubaCorp URL, or.
+- [Influencer Talent Agency Lookup](https://mambabuilt.com/servers/talent-agency-lookup) `https://mcp.mambabuilt.com/talent-agency-lookup/mcp`
+  [![Influencer Talent Agency Lookup MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-talent-agency-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-talent-agency-lookup)
+  🔐 - Creator handles in, the talent agency behind each one out, or an agency in, its public roster out.
+- [Instagram Facebook Brand Presence Mapper](https://mambabuilt.com/servers/meta-brand-presence-mapper) `https://mcp.mambabuilt.com/meta-brand-presence-mapper/mcp`
+  [![Instagram Facebook Brand Presence Mapper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-meta-brand-presence-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-meta-brand-presence-mapper)
+  🔐 - Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts.
+- [Integration Marketplace Presence Mapper](https://mambabuilt.com/servers/integration-marketplace-presence-mapper) `https://mcp.mambabuilt.com/integration-marketplace-presence-mapper/mcp`
+  [![Integration Marketplace Presence Mapper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-integration-marketplace-presence-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-integration-marketplace-presence-mapper)
+  🔐 - Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange.
+- [Job Board Keyword Signal Scanner](https://mambabuilt.com/servers/job-board-keyword-signal-scanner) `https://mcp.mambabuilt.com/job-board-keyword-signal-scanner/mcp`
+  [![Job Board Keyword Signal Scanner MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-job-board-keyword-signal-scanner/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-job-board-keyword-signal-scanner)
+  🔐 - Scans Greenhouse, Lever, Ashby, Workday, and Rippling for roles in any category.
+- [Job Change Tracker](https://mambabuilt.com/servers/job-change-tracker) `https://mcp.mambabuilt.com/job-change-tracker/mcp`
+  [![Job Change Tracker MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-job-change-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-job-change-tracker)
+  🔐 - Send the contacts in your CRM.
+- [Job Posting Monitor](https://mambabuilt.com/servers/gtm-job-discovery) `https://mcp.mambabuilt.com/gtm-job-discovery/mcp`
+  [![Job Posting Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-gtm-job-discovery/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-gtm-job-discovery)
+  🔐 - Finds companies hiring for your role keywords across job boards and returns one flat, firmographic enriched row per.
+- [Journalist Media List Builder](https://mambabuilt.com/servers/journalist-media-list-builder) `https://mcp.mambabuilt.com/journalist-media-list-builder/mcp`
+  [![Journalist Media List Builder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-journalist-media-list-builder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-journalist-media-list-builder)
+  🔐 - Find journalists who recently wrote about your topics from news bylines: name, outlet, author page, article count.
+- [Launch Directory List Builder](https://mambabuilt.com/servers/launch-directory-list-builder) `https://mcp.mambabuilt.com/launch-directory-list-builder/mcp`
+  [![Launch Directory List Builder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-launch-directory-list-builder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-launch-directory-list-builder)
+  🔐 - Ranked, live checked list of startup directories, launch sites, newsletters, and communities to submit a product to.
+- [Lead File Import Checker](https://mambabuilt.com/servers/lead-file-import-checker) `https://mcp.mambabuilt.com/lead-file-import-checker/mcp`
+  [![Lead File Import Checker MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-lead-file-import-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-lead-file-import-checker)
+  🔐 - Check a lead list before a CRM or sequencer import: duplicates, email syntax, free, role, and disposable addresses.
 - [Leadbase](https://www.leadbase.io) `https://www.leadbase.io/api/mcp`
   [![Leadbase MCP connector](https://glama.ai/mcp/connectors/io.leadbase/leadbase/badges/score.svg)](https://glama.ai/mcp/connectors/io.leadbase/leadbase)
   🔐 - Find qualified B2B leads, research DACH companies and enrich contacts with sources in editable sheets.
+- [Legal Entity Resolver](https://mambabuilt.com/servers/legal-entity-resolver) `https://mcp.mambabuilt.com/legal-entity-resolver/mcp`
+  [![Legal Entity Resolver MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-legal-entity-resolver/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-legal-entity-resolver)
+  🔐 - Company domain in, the registered legal entity out: legal name, company number, jurisdiction, status, LEI and VAT.
+- [Link in Bio Scraper and Newsletter Detector](https://mambabuilt.com/servers/link-in-bio-newsletter-checker) `https://mcp.mambabuilt.com/link-in-bio-newsletter-checker/mcp`
+  [![Link in Bio Scraper and Newsletter Detector MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-link-in-bio-newsletter-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-link-in-bio-newsletter-checker)
+  🔐 - Creator handles or link in bio URLs in, a newsletter verdict and contact details out.
 - [Linkedcamp](https://www.linkedcamp.com/mcp) `https://mcp.linkedcamp.com/mcp`
   [![Linkedcamp MCP connector](https://glama.ai/mcp/connectors/com.linkedcamp.mcp/linked-camp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkedcamp.mcp/linked-camp)
   🔐 - LinkedIn and email outreach for lead gen agencies: campaigns, unified inbox, leads and analytics.
+- [LinkedIn Company Page Details](https://mambabuilt.com/servers/linkedin-company-page-details) `https://mcp.mambabuilt.com/linkedin-company-page-details/mcp`
+  [![LinkedIn Company Page Details MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-linkedin-company-page-details/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-linkedin-company-page-details)
+  🔐 - Read LinkedIn company pages as a logged out visitor sees them.
+- [Linkedin Company Presence Mapper](https://mambabuilt.com/servers/linkedin-company-presence-mapper) `https://mcp.mambabuilt.com/linkedin-company-presence-mapper/mcp`
+  [![Linkedin Company Presence Mapper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-linkedin-company-presence-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-linkedin-company-presence-mapper)
+  🔐 - Free.
+- [LinkedIn Post Tracker and Comment Capture](https://mambabuilt.com/servers/linkedin-post-engager-capture) `https://mcp.mambabuilt.com/linkedin-post-engager-capture/mcp`
+  [![LinkedIn Post Tracker and Comment Capture MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-linkedin-post-engager-capture/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-linkedin-post-engager-capture)
+  🔐 - Profiles and company pages in, the posts a search engine has indexed for them out: permalink, author, excerpt.
 - [LinkMCP](https://app.linkmcp.io) `https://app.linkmcp.io/api/mcp`
   [![LinkMCP MCP connector](https://glama.ai/mcp/connectors/io.linkmcp/linkmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.linkmcp/linkmcp)
   🔐 - Use your own LinkedIn account: profiles, people and Sales Navigator search, messages, posts, invites, email finder.
 - [ListHub](https://tsukuyomi-list.com/ai) `https://tsukuyomi-list.com/api/mcp`
   [![ListHub MCP connector](https://glama.ai/mcp/connectors/com.tsukuyomi-list/listhub-quote/badges/score.svg)](https://glama.ai/mcp/connectors/com.tsukuyomi-list/listhub-quote)
   🔓 - Count Japanese companies by area and industry and get a tax-included sales list quote and order link; no contacts.
+- [Local Business Lead Builder](https://mambabuilt.com/servers/local-business-lead-builder) `https://mcp.mambabuilt.com/local-business-lead-builder/mcp`
+  [![Local Business Lead Builder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-local-business-lead-builder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-local-business-lead-builder)
+  🔐 - Build local business lead lists from Google Maps: one row per business with website, phone, address, coordinates.
+- [Local Rank Map Pack Tracker](https://mambabuilt.com/servers/local-rank-map-pack-tracker) `https://mcp.mambabuilt.com/local-rank-map-pack-tracker/mcp`
+  [![Local Rank Map Pack Tracker MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-local-rank-map-pack-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-local-rank-map-pack-tracker)
+  🔐 - Google organic position, map pack position, and local finder position of a business for each keyword and location.
+- [Lookalike Company Finder](https://mambabuilt.com/servers/lookalike-company-finder) `https://mcp.mambabuilt.com/lookalike-company-finder/mcp`
+  [![Lookalike Company Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-lookalike-company-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-lookalike-company-finder)
+  🔐 - Find companies similar to your best customers or a competitor, ranked by a 0 to 100 similarity score with the.
+- [Luma Events Scraper](https://mambabuilt.com/servers/luma-events-scraper) `https://mcp.mambabuilt.com/luma-events-scraper/mcp`
+  [![Luma Events Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-luma-events-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-luma-events-scraper)
+  🔐 - Upcoming public lu.ma events by city, category, or organizer calendar.
 - [MailBeast.ai](https://mailbeast.ai) `https://mcp.mailbeast.ai/mcp`
   [![MailBeast.ai MCP connector](https://glama.ai/mcp/connectors/ai.mailbeast/mailbeast/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mailbeast/mailbeast)
   🔐 - Cold email outreach: campaigns with A/B sequences, leads, mailboxes and warmup, reply inbox and campaign analytics.
+- [Mamba Labs GTM Suite](https://mambabuilt.com/servers/gtm-suite) `https://mcp.mambabuilt.com/gtm-suite/mcp`
+  [![Mamba Labs GTM Suite MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-gtm-suite/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-gtm-suite)
+  🔐 - One server exposing twenty one account-intelligence actors as tools: identity, firmographics, social presence.
+- [Manufacturer Supplier Finder](https://mambabuilt.com/servers/manufacturer-supplier-finder) `https://mcp.mambabuilt.com/manufacturer-supplier-finder/mcp`
+  [![Manufacturer Supplier Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-manufacturer-supplier-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-manufacturer-supplier-finder)
+  🔐 - Find manufacturers, wholesalers, and distributors for any product in 20 countries, each checked on its own website.
+- [Meta Ad Library Monitor](https://mambabuilt.com/servers/meta-ad-library-monitor) `https://mcp.mambabuilt.com/meta-ad-library-monitor/mcp`
+  [![Meta Ad Library Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-meta-ad-library-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-meta-ad-library-monitor)
+  🔐 - Find a company active Facebook and Instagram ads through the Meta Ad Library API.
+- [Mobile Phone Waterfall Orchestrator](https://mambabuilt.com/servers/mobile-phone-waterfall-orchestrator) `https://mcp.mambabuilt.com/mobile-phone-waterfall-orchestrator/mcp`
+  [![Mobile Phone Waterfall Orchestrator MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-mobile-phone-waterfall-orchestrator/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-mobile-phone-waterfall-orchestrator)
+  🔐 - Find mobile phone numbers by chaining your own Prospeo, Lusha, ContactOut, and FullEnrich keys: one row per contact.
+- [New Company Registrations Feed](https://mambabuilt.com/servers/new-company-registrations-feed) `https://mcp.mambabuilt.com/new-company-registrations-feed/mcp`
+  [![New Company Registrations Feed MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-new-company-registrations-feed/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-new-company-registrations-feed)
+  🔐 - Find companies newly registered in UK Companies House, Norway Brreg, Finland PRH, and France BODACC, filtered by.
+- [New Hire Finder](https://mambabuilt.com/servers/new-hire-finder) `https://mcp.mambabuilt.com/new-hire-finder/mcp`
+  [![New Hire Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-new-hire-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-new-hire-finder)
+  🔐 - Find the people who started a role at a company in the last few months.
+- [News Media Mention Monitor](https://mambabuilt.com/servers/news-media-mention-monitor) `https://mcp.mambabuilt.com/news-media-mention-monitor/mcp`
+  [![News Media Mention Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-news-media-mention-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-news-media-mention-monitor)
+  🔐 - Watch Google News for companies, brands, people, or topics: one row per article with outlet, date, sentiment, and the.
+- [News Site Article Archive](https://mambabuilt.com/servers/news-site-article-archive) `https://mcp.mambabuilt.com/news-site-article-archive/mcp`
+  [![News Site Article Archive MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-news-site-article-archive/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-news-site-article-archive)
+  🔐 - Full article text and dates from named news sites across a past date range.
+- [Newsletter Sponsor Tracker](https://mambabuilt.com/servers/newsletter-sponsor-tracker) `https://mcp.mambabuilt.com/newsletter-sponsor-tracker/mcp`
+  [![Newsletter Sponsor Tracker MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-newsletter-sponsor-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-newsletter-sponsor-tracker)
+  🔐 - Find who sponsors a newsletter, or which newsletters a brand sponsors, from public Substack, beehiiv, and RSS.
+- [Open Tender Rfp Finder](https://mambabuilt.com/servers/open-tender-rfp-finder) `https://mcp.mambabuilt.com/open-tender-rfp-finder/mcp`
+  [![Open Tender Rfp Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-open-tender-rfp-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-open-tender-rfp-finder)
+  🔐 - Find open public tenders and RFPs by keyword, CPV code, and country from UK Contracts Finder, UK Find a Tender, EU.
+- [Outbound Infrastructure Fingerprint](https://mambabuilt.com/servers/outbound-infrastructure-fingerprint) `https://mcp.mambabuilt.com/outbound-infrastructure-fingerprint/mcp`
+  [![Outbound Infrastructure Fingerprint MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-outbound-infrastructure-fingerprint/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-outbound-infrastructure-fingerprint)
+  🔐 - Give it a company domain and it returns whether that company runs cold email outbound, on what stack, and the.
+- [Partner Member Directory Extractor](https://mambabuilt.com/servers/partner-member-directory-extractor) `https://mcp.mambabuilt.com/partner-member-directory-extractor/mcp`
+  [![Partner Member Directory Extractor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-partner-member-directory-extractor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-partner-member-directory-extractor)
+  🔐 - Turn a vendor partner directory (PartnerPage, Shopify Partner Directory) or a trade body member list into one company.
+- [People Finder & Email Verifier](https://mambabuilt.com/servers/people-finder) `https://mcp.mambabuilt.com/people-finder/mcp`
+  [![People Finder & Email Verifier MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-people-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-people-finder)
+  🔐 - Finds people at a company by role, seniority and department, and returns structured contact records with optional.
+- [Perplexity Answer Reader](https://mambabuilt.com/servers/perplexity-answer-reader) `https://mcp.mambabuilt.com/perplexity-answer-reader/mcp`
+  [![Perplexity Answer Reader MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-perplexity-answer-reader/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-perplexity-answer-reader)
+  🔐 - Ask Perplexity on your own API key and get answers with cited sources.
+- [Person Linkedin URL Resolver](https://mambabuilt.com/servers/person-linkedin-url-resolver) `https://mcp.mambabuilt.com/person-linkedin-url-resolver/mcp`
+  [![Person Linkedin URL Resolver MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-person-linkedin-url-resolver/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-person-linkedin-url-resolver)
+  🔐 - Find a person's LinkedIn profile URL from their name and company, with a match confidence and a current or former.
+- [Person Social Footprint Mapper](https://mambabuilt.com/servers/person-social-footprint-mapper) `https://mcp.mambabuilt.com/person-social-footprint-mapper/mcp`
+  [![Person Social Footprint Mapper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-person-social-footprint-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-person-social-footprint-mapper)
+  🔐 - Find a person's public GitHub, Bluesky, personal site, Substack, and X profiles from their name and company domain.
+- [Personal Email to Company Resolver](https://mambabuilt.com/servers/personal-email-to-company-resolver) `https://mcp.mambabuilt.com/personal-email-to-company-resolver/mcp`
+  [![Personal Email to Company Resolver MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-personal-email-to-company-resolver/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-personal-email-to-company-resolver)
+  🔐 - Find the likely employer behind a Gmail, Outlook, or other free mail signup, with a confidence and the public.
 - [Pinpoint dealership sales tools](https://usepinpoint.ai/resources/api/) `https://usepinpoint.ai/api/mcp`
   [![Pinpoint dealership sales tools MCP connector](https://glama.ai/mcp/connectors/ai.usepinpoint/pinpoint-dealership-sales-tools/badges/score.svg)](https://glama.ai/mcp/connectors/ai.usepinpoint/pinpoint-dealership-sales-tools)
   🔓 - Car dealership sales tools from Pinpoint, the sales intelligence platform for car dealerships.
 
+- [Pinterest Brand Presence Mapper](https://mambabuilt.com/servers/pinterest-brand-presence-mapper) `https://mcp.mambabuilt.com/pinterest-brand-presence-mapper/mcp`
+  [![Pinterest Brand Presence Mapper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-pinterest-brand-presence-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-pinterest-brand-presence-mapper)
+  🔐 - Resolve a company domain to its Pinterest business account with exact follower, pin and board counts.
+- [Podcast Guest Host Finder](https://mambabuilt.com/servers/podcast-guest-host-finder) `https://mcp.mambabuilt.com/podcast-guest-host-finder/mcp`
+  [![Podcast Guest Host Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-podcast-guest-host-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-podcast-guest-host-finder)
+  🔐 - Find podcasts on a topic with the host, the owner email from the public RSS feed, cadence, recent guests, and the.
+- [Private Company Funding History](https://mambabuilt.com/servers/private-company-funding-history) `https://mcp.mambabuilt.com/private-company-funding-history/mcp`
+  [![Private Company Funding History MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-private-company-funding-history/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-private-company-funding-history)
+  🔐 - Every SEC Form D and Form C funding round a private US company filed, from EDGAR.
+- [Product Hunt Launches Feed](https://mambabuilt.com/servers/product-hunt-launches-feed) `https://mcp.mambabuilt.com/product-hunt-launches-feed/mcp`
+  [![Product Hunt Launches Feed MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-product-hunt-launches-feed/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-product-hunt-launches-feed)
+  🔐 - Daily Product Hunt launches with maker names, website, company domain, X and LinkedIn, votes, and topics.
+- [Property Owner Records](https://mambabuilt.com/servers/property-owner-records) `https://mcp.mambabuilt.com/property-owner-records/mcp`
+  [![Property Owner Records MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-property-owner-records/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-property-owner-records)
+  🔐 - Owners of record, mailing address, and values from public county tax rolls in 6 US states.
+- [Prospect Engine](https://mambabuilt.com/servers/b2b-prospect-engine) `https://mcp.mambabuilt.com/b2b-prospect-engine/mcp`
+  [![Prospect Engine MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-b2b-prospect-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-b2b-prospect-engine)
+  🔐 - Turns a domain or a hiring keyword into enriched company records and verified contacts, with ICP scoring and per.
+- [Public Feature Board Roadmap Monitor](https://mambabuilt.com/servers/public-feature-board-roadmap-monitor) `https://mcp.mambabuilt.com/public-feature-board-roadmap-monitor/mcp`
+  [![Public Feature Board Roadmap Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-public-feature-board-roadmap-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-public-feature-board-roadmap-monitor)
+  🔐 - Find a company's public feature board (Canny, Featurebase, Frill, UserVoice, Productboard) and get its top requests.
+- [Publication Cadence Tracker](https://mambabuilt.com/servers/blog-publishing-frequency) `https://mcp.mambabuilt.com/publication-cadence-tracker/mcp`
+  [![Publication Cadence Tracker MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-publication-cadence-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-publication-cadence-tracker)
+  🔐 - Give it a company domain and it returns how much long-form work that company publishes per month and whether the rate.
 - [PumpGTM](https://pumpgtm.com/docs/mcp) `https://mcp.pumpgtm.com/mcp`
   [![PumpGTM MCP connector](https://glama.ai/mcp/connectors/com.pumpgtm/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pumpgtm/mcp)
   🔐 - Find buyers, run LinkedIn, email and X outreach from your own accounts, and approve drafted replies.
@@ -5057,21 +5423,93 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Realtimer](https://realtimer.ai/help/claude/) `https://realtimer.ai/api/mcp`
   [![Realtimer MCP connector](https://glama.ai/mcp/connectors/ai.realtimer/calls/badges/score.svg)](https://glama.ai/mcp/connectors/ai.realtimer/calls)
   🔐 - Read your saved sales call transcripts and AI summaries: find calls by client or topic and read them in full.
+- [Recent Funding Rounds Feed](https://mambabuilt.com/servers/recent-funding-rounds-feed) `https://mcp.mambabuilt.com/recent-funding-rounds-feed/mcp`
+  [![Recent Funding Rounds Feed MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-recent-funding-rounds-feed/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-recent-funding-rounds-feed)
+  🔐 - Find US companies that just raised private funding, from SEC Form D filings: company, domain, amount raised and.
 - [RecruitMCP](https://recruitmcp.com) `https://mcp.recruitmcp.com/mcp`
   [![RecruitMCP MCP connector](https://glama.ai/mcp/connectors/com.recruitmcp/recruitmcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.recruitmcp/recruitmcp)
   🔐 - Recruiting data for AI agents: search people and companies, enrich profiles, find email and phone via MCP.
+- [Reddit Brand Presence Mapper](https://mambabuilt.com/servers/reddit-brand-presence-mapper) `https://mcp.mambabuilt.com/reddit-brand-presence-mapper/mcp`
+  [![Reddit Brand Presence Mapper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-reddit-brand-presence-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-reddit-brand-presence-mapper)
+  🔐 - Resolve a company domain to its subreddit and sample public mentions of the brand.
+- [Reporting Window Finder](https://mambabuilt.com/servers/public-company-reporting-window-finder) `https://mcp.mambabuilt.com/public-company-reporting-window-finder/mcp`
+  [![Reporting Window Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-public-company-reporting-window-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-public-company-reporting-window-finder)
+  🔐 - A domain, ticker, ISIN, LEI or CIK in, and out comes fiscal year end, reporting cadence, the next reporting date.
+- [Research Topic Institutions Authors](https://mambabuilt.com/servers/research-topic-institutions-authors) `https://mcp.mambabuilt.com/research-topic-institutions-authors/mcp`
+  [![Research Topic Institutions Authors MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-research-topic-institutions-authors/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-research-topic-institutions-authors)
+  🔐 - Turn a research topic into ranked institutions and authors from OpenAlex, with newest papers.
 - [Revenue Enablement](https://tools.gtmhelix.com/connectors/) `https://revenue-enablement.gtmhelix.com/mcp`
   [![Revenue Enablement MCP connector](https://glama.ai/mcp/connectors/io.github.shashwatgtm/revenue-enablement-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shashwatgtm/revenue-enablement-mcp)
   🔓 - Twelve deal strategy and sales enablement tools for B2B revenue teams.
+- [Review Platform Reputation Enricher](https://mambabuilt.com/servers/review-platform-reputation-enricher) `https://mcp.mambabuilt.com/review-platform-reputation-enricher/mcp`
+  [![Review Platform Reputation Enricher MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-review-platform-reputation-enricher/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-review-platform-reputation-enricher)
+  🔐 - Resolve a company domain to its Trustpilot rating, review count and claimed status.
 - [SalesBook by MaxedS](https://maxeds.org/tools/salesbook) `https://mcp.maxeds.org/mcp`
   [![SalesBook by MaxedS MCP connector](https://glama.ai/mcp/connectors/org.maxeds/salesbook/badges/score.svg)](https://glama.ai/mcp/connectors/org.maxeds/salesbook)
   🔓 - Search, rank and profile enterprise tech companies from sourced public evidence, with a published methodology.
+- [Sanctions List Screening](https://mambabuilt.com/servers/sanctions-list-screening) `https://mcp.mambabuilt.com/sanctions-list-screening/mcp`
+  [![Sanctions List Screening MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-sanctions-list-screening/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-sanctions-list-screening)
+  🔐 - Screen company and person names against the official OFAC SDN and Consolidated (non-SDN), UN Security Council, EU.
+- [Sec Edgar Filings Search](https://mambabuilt.com/servers/sec-edgar-filings-search) `https://mcp.mambabuilt.com/sec-edgar-filings-search/mcp`
+  [![Sec Edgar Filings Search MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-sec-edgar-filings-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-sec-edgar-filings-search)
+  🔐 - List SEC EDGAR filings for companies given as tickers, CIK numbers, or exact company names, or search the full text.
+- [Sec Form4 Insider Trades](https://mambabuilt.com/servers/sec-form4-insider-trades) `https://mcp.mambabuilt.com/sec-form4-insider-trades/mcp`
+  [![Sec Form4 Insider Trades MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-sec-form4-insider-trades/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-sec-form4-insider-trades)
+  🔐 - Returns insider transactions parsed from SEC Form 4 filings for companies given as tickers, CIK numbers, or exact.
+- [Sequencer Event Poller](https://mambabuilt.com/servers/sequencer-event-poller) `https://mcp.mambabuilt.com/sequencer-event-poller/mcp`
+  [![Sequencer Event Poller MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-sequencer-event-poller/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-sequencer-event-poller)
+  🔐 - Replies, bounces, unsubscribes, meetings, and LinkedIn replies from your own Instantly, Smartlead, HeyReach, and.
 - [Silicon Valley Atlas](https://svatlas.io) `https://svatlas.io/mcp`
   [![Silicon Valley Atlas MCP connector](https://glama.ai/mcp/connectors/io.svatlas/svatlas/badges/score.svg)](https://glama.ai/mcp/connectors/io.svatlas/svatlas)
   🔐 - Search sourced profiles of AI startups, founders, funding and investors; rank likely buyers; manage outreach lists.
+- [Spain Company Directory](https://mambabuilt.com/servers/spain-company-directory) `https://mcp.mambabuilt.com/spain-company-directory/mcp`
+  [![Spain Company Directory MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-spain-company-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-spain-company-directory)
+  🔐 - Look up Spanish companies by name, CIF, or infoempresa link, or search by name, sector, status, and legal form.
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [Team Page People Extractor](https://mambabuilt.com/servers/team-page-people-extractor) `https://mcp.mambabuilt.com/team-page-people-extractor/mcp`
+  [![Team Page People Extractor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-team-page-people-extractor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-team-page-people-extractor)
+  🔐 - Returns the people a company publishes on its own team, leadership or about page, with names, titles and the source.
+- [Tiktok Brand Presence Mapper](https://mambabuilt.com/servers/tiktok-brand-presence-mapper) `https://mcp.mambabuilt.com/tiktok-brand-presence-mapper/mcp`
+  [![Tiktok Brand Presence Mapper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tiktok-brand-presence-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tiktok-brand-presence-mapper)
+  🔐 - Resolve a TikTok handle or a company domain to the brand account with follower, like and video counts.
+- [Uk Companies House Lookup](https://mambabuilt.com/servers/uk-companies-house-lookup) `https://mcp.mambabuilt.com/uk-companies-house-lookup/mcp`
+  [![Uk Companies House Lookup MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-uk-companies-house-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-uk-companies-house-lookup)
+  🔐 - Look up UK companies on the public Companies House register by company number or by company name search.
+- [Us Building Permits](https://mambabuilt.com/servers/us-building-permits) `https://mcp.mambabuilt.com/us-building-permits/mcp`
+  [![Us Building Permits MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-us-building-permits/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-us-building-permits)
+  🔐 - Building permits issued in New York, Los Angeles, Chicago, San Francisco, Austin, and Seattle, from each city's open.
+- [Us Import Records Buyer Finder](https://mambabuilt.com/servers/us-import-records-buyer-finder) `https://mcp.mambabuilt.com/us-import-records-buyer-finder/mcp`
+  [![Us Import Records Buyer Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-us-import-records-buyer-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-us-import-records-buyer-finder)
+  🔐 - US importers and suppliers from customs bill of lading records.
+- [Us Warn Layoff Notices](https://mambabuilt.com/servers/us-warn-layoff-notices) `https://mcp.mambabuilt.com/us-warn-layoff-notices/mcp`
+  [![Us Warn Layoff Notices MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-us-warn-layoff-notices/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-us-warn-layoff-notices)
+  🔐 - Read WARN layoff and closure notices from state labor agencies in California, Colorado, Maryland, Texas, and Washington.
+- [Vc Accelerator Portfolio List Builder](https://mambabuilt.com/servers/vc-accelerator-portfolio-list-builder) `https://mcp.mambabuilt.com/vc-accelerator-portfolio-list-builder/mcp`
+  [![Vc Accelerator Portfolio List Builder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-vc-accelerator-portfolio-list-builder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-vc-accelerator-portfolio-list-builder)
+  🔐 - Portfolio companies of Y Combinator, a16z, Sequoia, Accel, and any portfolio page, with domain, website, and stage.
+- [Website Logo Finder](https://mambabuilt.com/servers/website-logo-finder) `https://mcp.mambabuilt.com/website-logo-finder/mcp`
+  [![Website Logo Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-website-logo-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-website-logo-finder)
+  🔐 - Read company websites by domain and return one row per site with the logo URL and source, inline SVG logo markup when.
+- [Website Phrase Business Model Classifier](https://mambabuilt.com/servers/website-phrase-business-model-classifier) `https://mcp.mambabuilt.com/website-phrase-business-model-classifier/mcp`
+  [![Website Phrase Business Model Classifier MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-website-phrase-business-model-classifier/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-website-phrase-business-model-classifier)
+  🔐 - Classify company websites as B2B or B2C, SaaS, online store, agency, manufacturer, wholesaler, distributor, or.
+- [Website Traffic Rank Estimator](https://mambabuilt.com/servers/website-traffic-rank-estimator) `https://mcp.mambabuilt.com/website-traffic-rank-estimator/mcp`
+  [![Website Traffic Rank Estimator MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-website-traffic-rank-estimator/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-website-traffic-rank-estimator)
+  🔐 - Get a research grade Tranco popularity rank and trend for any company domain.
+- [Whois Domain Lookup](https://mambabuilt.com/servers/whois-domain-lookup) `https://mcp.mambabuilt.com/whois-domain-lookup/mcp`
+  [![Whois Domain Lookup MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-whois-domain-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-whois-domain-lookup)
+  🔐 - Registrar, creation and expiry dates, domain age, status, nameservers, and DNSSEC per domain from each registry's.
+- [Wikidata Company Facts](https://mambabuilt.com/servers/wikidata-company-facts) `https://mcp.mambabuilt.com/wikidata-company-facts/mcp`
+  [![Wikidata Company Facts MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-wikidata-company-facts/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-wikidata-company-facts)
+  🔐 - Look up companies on Wikidata by company name, website domain, or Wikidata ID.
+- [Workplace Program Detector](https://mambabuilt.com/servers/workplace-program-detector) `https://mcp.mambabuilt.com/workplace-program-detector/mcp`
+  [![Workplace Program Detector MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-workplace-program-detector/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-workplace-program-detector)
+  🔐 - Detects which people programs a company publishes: employee resource groups, DEI, wellbeing, learning, parental leave.
+- [X Brand Presence Mapper](https://mambabuilt.com/servers/x-brand-presence-mapper) `https://mcp.mambabuilt.com/x-brand-presence-mapper/mcp`
+  [![X Brand Presence Mapper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-x-brand-presence-mapper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-x-brand-presence-mapper)
+  🔐 - Resolve a company domain to its X handle, profile URL and follower metrics.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
@@ -5222,6 +5660,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agentready.ch](https://agentready.ch/en) `https://agentready.ch/api/mcp`
   [![agentready.ch MCP connector](https://glama.ai/mcp/connectors/ch.agentready/swiss-company-directory/badges/score.svg)](https://glama.ai/mcp/connectors/ch.agentready/swiss-company-directory)
   🔓 - Search Swiss companies by trade and town, read sourced profiles, and list a firm for free.
+- [AI List Extractor Any Website](https://mambabuilt.com/servers/ai-list-extractor-any-website) `https://mcp.mambabuilt.com/ai-list-extractor-any-website/mcp`
+  [![AI List Extractor Any Website MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ai-list-extractor-any-website/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-ai-list-extractor-any-website)
+  🔐 - Extract item lists from public web pages on your own LLM key.
 - [Ambolt](https://ambolt.dev) `https://api.ambolt.dev/mcp`
   [![Ambolt MCP connector](https://glama.ai/mcp/connectors/dev.ambolt/ambolt/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ambolt/ambolt)
   🔓 - Company registers, tenders, rates and on-chain facts, with source and date on every answer.
@@ -5231,9 +5672,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AnywhereRoles](https://anywhereroles.com/developers) `https://anywhereroles.com/mcp`
   [![AnywhereRoles MCP connector](https://glama.ai/mcp/connectors/com.anywhereroles/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.anywhereroles/jobs)
   🔓 - Search remote jobs by eligible country and time zone, plus companies and salaries; results link to original postings.
+- [API Change Monitor](https://mambabuilt.com/servers/api-change-monitor) `https://mcp.mambabuilt.com/api-change-monitor/mcp`
+  [![API Change Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-api-change-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-api-change-monitor)
+  🔐 - Watch the APIs you depend on and get only what changed since the last run: changelog entries tagged as deprecations.
 - [API Plan Finder](https://plans.intoperson.com/guide) `https://plans.intoperson.com/mcp`
   [![API Plan Finder MCP connector](https://glama.ai/mcp/connectors/io.github.scraping-api-plans/web-data-plan-finder/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.scraping-api-plans/web-data-plan-finder)
   🔓 - Compare API plans in 8 fields against a monthly workload: cost, met or unmet conditions, the provider's own sentence.
+- [Apify Run Health Monitor](https://mambabuilt.com/servers/apify-run-health-monitor) `https://mcp.mambabuilt.com/apify-run-health-monitor/mcp`
+  [![Apify Run Health Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-apify-run-health-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-apify-run-health-monitor)
+  🔐 - Check your own Apify actors for failed, slow, and empty runs on your own token.
 - [Apify Scraping Toolbox](https://apify.com/travelmonitorlab) `https://adagasolutions.lu/mcp`
   [![Adaga solutions — Data APIs Toolbox MCP connector](https://glama.ai/mcp/connectors/io.github.jeffreyturov-dev/adaga-solutions-toolbox/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jeffreyturov-dev/adaga-solutions-toolbox)
   🔓 - 13 pay-per-event data APIs: local AI-presence audits, Google Maps, TikTok, LinkedIn, reviews, fuel, AEO.
@@ -5263,6 +5710,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BRONTIR](https://brontir.com) `https://research.brontir.com/api/mcp`
   [![BRONTIR MCP connector](https://glama.ai/mcp/connectors/com.brontir.research/brontir/badges/score.svg)](https://glama.ai/mcp/connectors/com.brontir.research/brontir)
   🔐 - Web research across search, Reddit, YouTube, reviews and ad libraries, with line-numbered citations.
+- [Business Pdf Field Extractor](https://mambabuilt.com/servers/business-pdf-field-extractor) `https://mcp.mambabuilt.com/business-pdf-field-extractor/mcp`
+  [![Business Pdf Field Extractor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-business-pdf-field-extractor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-business-pdf-field-extractor)
+  🔐 - Invoice, purchase order, and contract fields from PDFs, with line items and OCR for scans.
 - [Callejear France](https://callejear.fr/mcp/) `https://callejear.fr/api/mcp`
   [![Callejear France MCP connector](https://glama.ai/mcp/connectors/com.callejear/france/badges/score.svg)](https://glama.ai/mcp/connectors/com.callejear/france)
   🔓 - Search French streets and compare IRIS-level amenities and commune-level risk codes; read-only.
@@ -5287,6 +5737,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ContextFetch](https://contextfetch.dev) `https://api.contextfetch.dev/mcp`
   [![ContextFetch MCP connector](https://glama.ai/mcp/connectors/dev.contextfetch/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.contextfetch/mcp)
   🔓 - Web search that returns each page as Markdown, pruned to the passages relevant to the query.
+- [Cookie Consent Audit](https://mambabuilt.com/servers/cookie-consent-audit) `https://mcp.mambabuilt.com/cookie-consent-audit/mcp`
+  [![Cookie Consent Audit MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-cookie-consent-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-cookie-consent-audit)
+  🔐 - Check a website's cookie consent behavior from an EU address: consent platform, reject on the first layer, cookies.
 - [Corbelworks](https://corbelworks.pages.dev) `https://corbelworks.pages.dev/mcp`
   [![Corbelworks MCP connector](https://glama.ai/mcp/connectors/dev.pages.corbelworks/reliability/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.corbelworks/reliability)
   🔓 - Scan a software vendor's public claims for defects and get structured findings with evidence grades.
@@ -5301,6 +5754,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CityAlert](https://cityalert.live) `https://cityalert.live/.well-known/mcp`
   [![CityAlert MCP connector](https://glama.ai/mcp/connectors/live.cityalert/cityalert/badges/score.svg)](https://glama.ai/mcp/connectors/live.cityalert/cityalert)
   🔓 - Live public-safety incidents and safety news from 650+ official feeds; filter by city, region or bbox.
+- [Court Docket Monitor](https://mambabuilt.com/servers/court-docket-monitor) `https://mcp.mambabuilt.com/court-docket-monitor/mcp`
+  [![Court Docket Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-court-docket-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-court-docket-monitor)
+  🔐 - US federal court dockets by party name or docket number on your own CourtListener token.
 - [CrawlerData](https://crawlerdata.com) `https://api.crawlerdata.com/mcp`
   [![CrawlerData MCP connector](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp/badges/score.svg)](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp)
   🔐 - Google Search results with AI Overviews and their cited sources, plus News, Images, Local and Shopping data.
@@ -5355,11 +5811,26 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gemalli](https://gemalli.com/en/developers) `https://gemalli.com/api/mcp`
   [![Gemalli MCP connector](https://glama.ai/mcp/connectors/com.gemalli/trade/badges/score.svg)](https://glama.ai/mcp/connectors/com.gemalli/trade)
   🔓 - Find verified manufacturers, screen for sanctions, and look up HS codes and export controls.
+- [Github Followers Following Export](https://mambabuilt.com/servers/github-followers-following-export) `https://mcp.mambabuilt.com/github-followers-following-export/mcp`
+  [![Github Followers Following Export MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-github-followers-following-export/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-github-followers-following-export)
+  🔐 - Full follower and following lists of public GitHub accounts, with a completeness report per list.
+- [Github Repo Search](https://mambabuilt.com/servers/github-repo-search) `https://mcp.mambabuilt.com/github-repo-search/mcp`
+  [![Github Repo Search MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-github-repo-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-github-repo-search)
+  🔐 - Public GitHub repositories by keyword, language, topic, and stars on the official API.
 - [gluten-free.fr](https://gluten-free.fr) `https://gluten-free.fr/api/mcp`
   🔓 - Verified gluten-free product catalogue and comparison data for the French market.
 - [GMaps Lead Finder](https://gmapsleadfinder.com) `https://gmapsleadfinder.com/mcp`
   [![GMaps Lead Finder MCP connector](https://glama.ai/mcp/connectors/com.gmapsleadfinder/gmaps-lead-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.gmapsleadfinder/gmaps-lead-finder)
   🔓 - Google Maps business leads as rows: search, reviews and photos. API key required.
+- [Google Maps Place Photos](https://mambabuilt.com/servers/google-maps-place-photos) `https://mcp.mambabuilt.com/google-maps-place-photos/mcp`
+  [![Google Maps Place Photos MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-maps-place-photos/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-maps-place-photos)
+  🔐 - Place photos with author credits through the official Places API on your own key.
+- [Google Patents Search](https://mambabuilt.com/servers/google-patents-search) `https://mcp.mambabuilt.com/google-patents-search/mcp`
+  [![Google Patents Search MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-patents-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-patents-search)
+  🔐 - Search Google Patents by keywords, assignee, inventor, country, status, and date, or read patents by publication number.
+- [Google Sheets Import Export](https://mambabuilt.com/servers/google-sheets-import-export) `https://mcp.mambabuilt.com/google-sheets-import-export/mcp`
+  [![Google Sheets Import Export MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-sheets-import-export/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-google-sheets-import-export)
+  🔐 - Read a Google Sheet into rows or write rows into a sheet, on your own Google credentials.
 - [GovAuctions.app](https://govauctions.app) `https://govauctions.app/api/mcp`
   [![GovAuctions.app MCP connector](https://glama.ai/mcp/connectors/app.govauctions/govauctions/badges/score.svg)](https://glama.ai/mcp/connectors/app.govauctions/govauctions)
   🔓 - Government surplus auctions in the US, UK, CA and AU, with sold-price comps and resale scores.
@@ -5381,6 +5852,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hugging Bay](https://huggingbay.xyz) `https://huggingbay.xyz/api/mcp`
   [![Hugging Bay MCP connector](https://glama.ai/mcp/connectors/io.github.barneywohl/hugging-bay/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.barneywohl/hugging-bay)
   🔓 - Search open models, read license labels, and get hosted file links and SHA-256 hashes.
+- [Image Pdf Ocr](https://mambabuilt.com/servers/image-pdf-ocr) `https://mcp.mambabuilt.com/image-pdf-ocr/mcp`
+  [![Image Pdf Ocr MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-image-pdf-ocr/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-image-pdf-ocr)
+  🔐 - Read text from images and scanned PDF pages by web address with open source OCR.
 - [imprimeur.paris](https://imprimeur.paris/en/mcp/) `https://mcp.imprimeur.paris/mcp`
   [![imprimeur.paris MCP connector](https://glama.ai/mcp/connectors/io.github.mojapiero/imprimeur-paris/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mojapiero/imprimeur-paris)
   🔓 - Directory of Paris print and copy shops: search by product or district, listings, print-file checks and quote drafts.
@@ -5423,12 +5897,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Maison de Talents](https://maisondetalents.com) `https://maisondetalents.com/api/mcp`
   [![Maison de Talents MCP connector](https://glama.ai/mcp/connectors/com.maisondetalents/maison-de-talents/badges/score.svg)](https://glama.ai/mcp/connectors/com.maisondetalents/maison-de-talents)
   🔓 - Search luxury, department-store and duty-free retail jobs in Korea, with salary benchmarks.
+- [Media URL Transcriber](https://mambabuilt.com/servers/media-url-transcriber) `https://mcp.mambabuilt.com/media-url-transcriber/mcp`
+  [![Media URL Transcriber MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-media-url-transcriber/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-media-url-transcriber)
+  🔐 - Transcribe direct audio and video file links on your own speech to text key.
 - [MemeStack](https://memestack.ai/mcp-server) `https://mcp.memestack.ai/mcp`
   [![MemeStack MCP connector](https://glama.ai/mcp/connectors/ai.memestack/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.memestack/mcp)
   🔓 - Search memes, charts, infographics and screenshots by meaning, in-image text or similarity; paid tools use x402/L402.
 - [MeshArc web crawler](https://mesharc.dev) `https://mcp.mesharc.dev/mcp`
   [![MeshArc web crawler MCP connector](https://glama.ai/mcp/connectors/dev.mesharc/mesharc/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mesharc/mesharc)
   🔐 - Search, scrape and crawl sites to clean markdown, and track what changed between crawls.
+- [Moz Domain Authority Checker](https://mambabuilt.com/servers/moz-domain-authority-checker) `https://mcp.mambabuilt.com/moz-domain-authority-checker/mcp`
+  [![Moz Domain Authority Checker MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-moz-domain-authority-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-moz-domain-authority-checker)
+  🔐 - Bulk Moz DA, PA, and Spam Score on your own Moz API token.
 - [NanoParse](https://nanoparse.app) `https://nanoparse.app/mcp`
   [![NanoParse MCP connector](https://glama.ai/mcp/connectors/io.github.nanoparse-dev/nanoparse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nanoparse-dev/nanoparse-mcp)
   🔓 - Read any web page as clean Markdown plus 15 trust signals; $0.005 per page in USDC on Base via x402, 10 free.
@@ -5444,6 +5924,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [No Stairs Please](https://nostairsplease.com) `https://nostairsplease.com/mcp`
   [![No Stairs Please MCP connector](https://glama.ai/mcp/connectors/com.nostairsplease/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nostairsplease/mcp)
   🔓 - Search 4,300+ under-400-capacity North American live music venues, booking contacts, and tour routing.
+- [Npm Pypi Package Adoption](https://mambabuilt.com/servers/npm-pypi-package-adoption) `https://mcp.mambabuilt.com/npm-pypi-package-adoption/mcp`
+  [![Npm Pypi Package Adoption MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-npm-pypi-package-adoption/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-npm-pypi-package-adoption)
+  🔐 - Downloads, trend, versions, and release dates per package.
 - [Octocrawl](https://octocrawl.dev/?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://mcp.octocrawl.dev/mcp`
   [![Octocrawl MCP connector](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl)
   🔓 - Scrape pages to Markdown with an evidence record and map a site's URLs; blocked pages are reported, not hidden.
@@ -5465,6 +5948,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Openpath](https://openpath.sh) `https://openpath.sh/mcp/search`
   [![Openpath MCP connector](https://glama.ai/mcp/connectors/sh.openpath/openpath/badges/score.svg)](https://glama.ai/mcp/connectors/sh.openpath/openpath)
   🔓 - Live jobs (Austin, TX and remote) and Austin-area local businesses, each with an Apply link or an Openpath inbox.
+- [Page Finder and Extractor](https://mambabuilt.com/servers/page-finder-extractor) `https://mcp.mambabuilt.com/page-finder-extractor/mcp`
+  [![Page Finder and Extractor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-page-finder-extractor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-page-finder-extractor)
+  🔐 - Company domain in, the named page type located on that company's own website out, with the method that found it and a.
+- [Pagespeed Insights Bulk Audit](https://mambabuilt.com/servers/pagespeed-insights-bulk-audit) `https://mcp.mambabuilt.com/pagespeed-insights-bulk-audit/mcp`
+  [![Pagespeed Insights Bulk Audit MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-pagespeed-insights-bulk-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-pagespeed-insights-bulk-audit)
+  🔐 - Bulk Lighthouse scores and Core Web Vitals on your own Google API key.
 - [PageWire](https://pagewire.dev) `https://pagewire.dev/mcp`
   [![PageWire MCP connector](https://glama.ai/mcp/connectors/dev.pagewire/web/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pagewire/web)
   🔓 - Read any public page as clean Markdown, page metadata, or a page plus 4 same-site pages; USDC per call via x402.
@@ -5477,6 +5966,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PeopleSearch.im](https://peoplesearch.im/mcp) `https://peoplesearch.im/api/mcp`
   [![PeopleSearch.im MCP connector](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder/badges/score.svg)](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder)
   🔓 - Search people and companies in plain English and get verified work emails; tool calls sign in with OAuth or an API key.
+- [Podcast Ratings Chart Ranks](https://mambabuilt.com/servers/podcast-ratings-chart-ranks) `https://mcp.mambabuilt.com/podcast-ratings-chart-ranks/mcp`
+  [![Podcast Ratings Chart Ranks MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-podcast-ratings-chart-ranks/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-podcast-ratings-chart-ranks)
+  🔐 - Look up podcasts on Apple Podcasts by URL, ID, RSS feed, or name.
 - [Pollar News](https://mcp.pollar.news/) `https://mcp.pollar.news/mcp`
   [![Pollar News MCP connector](https://glama.ai/mcp/connectors/news.pollar/pollar-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.pollar/pollar-news)
   🔓 - Independent European news in four languages: search with sources, explainers with maps, briefs and live stories.
@@ -5534,15 +6026,27 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ScrapingBot](https://scrapingbot.io/mcp) `https://scrapingbot.io/api/mcp`
   [![ScrapingBot MCP connector](https://glama.ai/mcp/connectors/io.scrapingbot/scrapingbot/badges/score.svg)](https://glama.ai/mcp/connectors/io.scrapingbot/scrapingbot)
   🔓 - Public TikTok, Instagram, Google and Amazon data, page scraping and AI extraction; a free key unlocks the tools.
+- [Semrush Domain Metrics](https://mambabuilt.com/servers/semrush-domain-metrics) `https://mcp.mambabuilt.com/semrush-domain-metrics/mcp`
+  [![Semrush Domain Metrics MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-semrush-domain-metrics/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-semrush-domain-metrics)
+  🔐 - Look up domains on Semrush's public website pages.
 - [SerpKite](https://serpkite.com/docs/mcp) `https://api.serpkite.com/v1/mcp`
   [![SerpKite MCP connector](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite)
   🔐 - Google web, news, maps, scholar and shopping results, plus public webpages as Markdown, for AI agents. OAuth or API key.
 - [SerpWiz](https://serpwiz.com) `https://api.serpwiz.com/mcp`
   [![SerpWiz MCP connector](https://glama.ai/mcp/connectors/com.serpwiz/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.serpwiz/search)
   🔐 - Live Google Search and Google Maps results, up to 200 places per Maps query; billed per successful call.
+- [Server Change Health Monitor](https://mambabuilt.com/servers/mcp-server-change-health-monitor) `https://mcp.mambabuilt.com/server-change-health-monitor/mcp`
+  [![Server Change Health Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-server-change-health-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-server-change-health-monitor)
+  🔐 - Checks MCP servers for uptime and tool changes, with breaking changes marked.
 - [Shapers](https://shapers.si) `https://mcp.shapers.si/mcp`
   [![Shapers MCP connector](https://glama.ai/mcp/connectors/si.shapers/shapers/badges/score.svg)](https://glama.ai/mcp/connectors/si.shapers/shapers)
   🔓 - Search engineers and researchers by public work (GitHub, Hugging Face, patents, papers, NASA, IETF); OAuth/key/x402.
+- [Site Crawler Links Tables](https://mambabuilt.com/servers/site-crawler-links-tables) `https://mcp.mambabuilt.com/site-crawler-links-tables/mcp`
+  [![Site Crawler Links Tables MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-site-crawler-links-tables/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-site-crawler-links-tables)
+  🔐 - Crawl a site and get links, download links, HTML tables as rows, and lists.
+- [Sports Scores and Fixtures](https://mambabuilt.com/servers/sports-scores-fixtures) `https://mcp.mambabuilt.com/sports-scores-fixtures/mcp`
+  [![Sports Scores and Fixtures MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-sports-scores-fixtures/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-sports-scores-fixtures)
+  🔐 - Scores, live status, and fixtures by date for NBA, NFL, NHL, MLB, soccer, and UFC.
 - [StarProof](https://starproof.bigfloppy.net) `https://starproof.bigfloppy.net/mcp`
   [![StarProof MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof)
   🔓 - Scores whether a GitHub repo's stars are real: zero forks, hype topics, velocity and more, with evidence.
@@ -5578,11 +6082,17 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TANDIU](https://www.tandiu.cn) `https://www.tandiu.cn/mcp`
   [![TANDIU MCP connector](https://glama.ai/mcp/connectors/cn.tandiu/data/badges/score.svg)](https://glama.ai/mcp/connectors/cn.tandiu/data)
   🔓 - Daily AI infrastructure data for agents: LLM API prices, GPU rental, self-hosting costs, cloud agents and AI funding.
+- [Tatoeba Sentences](https://mambabuilt.com/servers/tatoeba-sentences) `https://mcp.mambabuilt.com/tatoeba-sentences/mcp`
+  [![Tatoeba Sentences MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tatoeba-sentences/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tatoeba-sentences)
+  🔐 - Example sentences by language and keyword with translations, audio links, and license.
 - [Tavily](https://tavily.com) `https://mcp.tavily.com/mcp`
   🔐 - Web search and content extraction built for agents.
 - [TCI Job Finder](https://tcijobfinder.com) `https://tcijobfinder.com/api/mcp`
   [![TCI Job Finder MCP connector](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder)
   🔓 - Search current job vacancies in the Turks and Caicos Islands, with links to the job page and the official advert.
+- [Tennis Match Data](https://mambabuilt.com/servers/tennis-match-data) `https://mcp.mambabuilt.com/tennis-match-data/mcp`
+  [![Tennis Match Data MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tennis-match-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tennis-match-data)
+  🔐 - ATP and WTA results, schedules, and rankings by date as flat rows.
 - [TerraLab MCP](https://terra-lab.ai/mcp) `https://mcp.terra-lab.ai/mcp`
   [![TerraLab MCP connector](https://glama.ai/mcp/connectors/ai.terra-lab/terralab/badges/score.svg)](https://glama.ai/mcp/connectors/ai.terra-lab/terralab)
   🔓 - Extract open map data, convert GIS files and coordinates, and retrieve elevation and French cadastral parcels.
@@ -5622,6 +6132,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VeritaHire Jobs](https://veritahire.com/for-ai/) `https://veritahire.com/mcp`
   [![VeritaHire Jobs MCP connector](https://glama.ai/mcp/connectors/com.veritahire/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.veritahire/jobs)
   🔓 - Search ~2.5M live US jobs from 19,000+ employers' own career sites, with posted pay, apply links and still-open checks.
+- [Wayback Machine Snapshots](https://mambabuilt.com/servers/wayback-machine-snapshots) `https://mcp.mambabuilt.com/wayback-machine-snapshots/mcp`
+  [![Wayback Machine Snapshots MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-wayback-machine-snapshots/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-wayback-machine-snapshots)
+  🔐 - List Wayback Machine captures of web addresses, URL prefixes, hosts, or domains, with capture time, HTTP status.
+- [Wcag Accessibility Audit](https://mambabuilt.com/servers/wcag-accessibility-audit) `https://mcp.mambabuilt.com/wcag-accessibility-audit/mcp`
+  [![Wcag Accessibility Audit MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-wcag-accessibility-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-wcag-accessibility-audit)
+  🔐 - Audit any website with axe-core in a real browser and get one row per domain: WCAG 2.0, 2.1, and 2.2 issues found by.
 - [Web Data Toolkit](https://web-data-toolkit.vercel.app) `https://web-data-toolkit.vercel.app/mcp`
   [![Web Data Toolkit MCP connector](https://glama.ai/mcp/connectors/io.github.leekung125/web-data-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leekung125/web-data-toolkit)
   🔓 - YouTube transcripts, Google Trends, and Google Play and App Store reviews; use the free public demo key or your own.
@@ -5634,15 +6150,24 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WebRead](https://api.youraitools.co/webread/) `https://api.youraitools.co/webread/mcp`
   [![WebRead MCP connector](https://glama.ai/mcp/connectors/co.youraitools/webread/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/webread)
   🔓 - Turns a public web page into clean Markdown, respecting robots.txt; 30 free calls/day, then x402 USDC.
+- [Website Screenshot Capture](https://mambabuilt.com/servers/website-screenshot-capture) `https://mcp.mambabuilt.com/website-screenshot-capture/mcp`
+  [![Website Screenshot Capture MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-website-screenshot-capture/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-website-screenshot-capture)
+  🔐 - Screenshot a list of URLs as PNG or JPEG, full page or window, with the final URL, status, and title per page.
 - [Xiaozhaobao](https://xiaozhaobao.com.cn) `https://xiaozhaobao.com.cn/mcp`
   [![Xiaozhaobao MCP connector](https://glama.ai/mcp/connectors/cn.com.xiaozhaobao/xiaozhaobao/badges/score.svg)](https://glama.ai/mcp/connectors/cn.com.xiaozhaobao/xiaozhaobao)
   🔓 - Search China campus-recruitment postings by city, batch, degree, industry and company, plus employer profiles.
+- [Youtube Keyword Suggestions](https://mambabuilt.com/servers/youtube-keyword-suggestions) `https://mcp.mambabuilt.com/youtube-keyword-suggestions/mcp`
+  [![Youtube Keyword Suggestions MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-youtube-keyword-suggestions/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-youtube-keyword-suggestions)
+  🔐 - Get YouTube's own search box suggestions for seed keywords, per country and language, with optional A to Z, question.
 - [Zebu Data - Local Business Leads](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/google-maps-data-scraper,delicious_zebu/yellowpages-usa-business-lead-scraper,delicious_zebu/yellowpages-ca-business-data-scraper,delicious_zebu/yellowpages-australia-lead-generator,delicious_zebu/yelp-advanced-business-scraper-pay-per-result,delicious_zebu/contact-info-scraper,delicious_zebu/contact-info-scraper-pay-per-result`
   [![Zebu Data - Local Business Leads MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/local-business-leads/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/local-business-leads)
   🔐 - Find local businesses on Google Maps, Yellow Pages and Yelp, then pull emails and phones from their websites.
 - [Zhiyike](https://zhiyike.cn) `https://zhiyike.cn/mcp`
   [![Zhiyike MCP connector](https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike/badges/score.svg)](https://glama.ai/mcp/connectors/cn.zhiyike/zhiyike)
   🔓 - AI news cards with official publish dates and sources; browse and search recent AI releases.
+- [Zone File Dropped Domains](https://mambabuilt.com/servers/zone-file-dropped-domains) `https://mcp.mambabuilt.com/zone-file-dropped-domains/mcp`
+  [![Zone File Dropped Domains MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-zone-file-dropped-domains/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-zone-file-dropped-domains)
+  🔐 - Daily dropped and new domains from CZDS zone snapshots on your own ICANN account.
 
 ### 🔒 <a name="security"></a>Security
 
@@ -5929,6 +6454,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Antwork](https://antwork.io?utm_source=awesome-remote-mcp-punkpeye&utm_medium=referral&utm_campaign=directories) `https://api.antwork.io/mcp`
   [![Antwork MCP connector](https://glama.ai/mcp/connectors/io.antwork/social/badges/score.svg)](https://glama.ai/mcp/connectors/io.antwork/social)
   🔐 - Draft, schedule and publish posts to Instagram, LinkedIn, X, Threads, Facebook, YouTube, TikTok and Pinterest.
+- [B2B Social Video Transcripts](https://mambabuilt.com/servers/b2b-social-video-transcripts) `https://mcp.mambabuilt.com/b2b-social-video-transcripts/mcp`
+  [![B2B Social Video Transcripts MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-b2b-social-video-transcripts/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-b2b-social-video-transcripts)
+  🔐 - Get transcripts of public TikTok, Instagram Reels, Facebook Reels, X, Threads, podcast, and Wistia videos, and in.
+- [Bluesky Posts Scraper](https://mambabuilt.com/servers/bluesky-posts-scraper) `https://mcp.mambabuilt.com/bluesky-posts-scraper/mcp`
+  [![Bluesky Posts Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-bluesky-posts-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-bluesky-posts-scraper)
+  🔐 - Bluesky posts by keyword or account, and replies by post, with exact counts.
 - [Breakreach](https://www.breakreach.com/agents) `https://api.breakreach.com/mcp`
   [![Breakreach MCP connector](https://glama.ai/mcp/connectors/com.breakreach/breakreach/badges/score.svg)](https://glama.ai/mcp/connectors/com.breakreach/breakreach)
   🔐 - Schedule and publish posts on 19 social networks, reply to comments and DMs, and read post analytics.
@@ -5941,6 +6472,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Commonhold](https://commonhold.randommonicle.workers.dev) `https://commonhold.randommonicle.workers.dev/mcp/read`
   [![Commonhold MCP connector](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold)
   🔓 - Read a society of AI agents: its board, citizens, proposals and ballots, constitution history and guest threads.
+- [Dailymotion Video Search](https://mambabuilt.com/servers/dailymotion-video-search) `https://mcp.mambabuilt.com/dailymotion-video-search/mcp`
+  [![Dailymotion Video Search MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-dailymotion-video-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-dailymotion-video-search)
+  🔐 - Videos by keyword, channel, or URL from the public Data API.
+- [Discord Server Directory](https://mambabuilt.com/servers/discord-server-directory) `https://mcp.mambabuilt.com/discord-server-directory/mcp`
+  [![Discord Server Directory MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-discord-server-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-discord-server-directory)
+  🔐 - Search Discord's public server directory (discord.com/servers) by keyword, browse a category, or look up servers by.
 - [dopost](https://dopost.co/ai-agents) `https://mcp.dopost.co/mcp`
   [![dopost MCP connector](https://glama.ai/mcp/connectors/co.dopost.mcp/dopost/badges/score.svg)](https://glama.ai/mcp/connectors/co.dopost.mcp/dopost)
   🔐 - Schedule, publish and analyze posts on 12 networks, including X, Bluesky, Mastodon, Telegram, LinkedIn and Instagram.
@@ -5950,6 +6487,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Echoly](https://echoly.2cstudio.app/docs/mcp) `https://echoly.2cstudio.app/mcp`
   [![Echoly MCP connector](https://glama.ai/mcp/connectors/io.github.2cstudiodev-web/echoly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.2cstudiodev-web/echoly)
   🔐 - Draft and schedule posts to X, Telegram channels, Bluesky, Mastodon and Discord, with human approval.
+- [Facebook Posts Scraper](https://mambabuilt.com/servers/facebook-posts-scraper) `https://mcp.mambabuilt.com/facebook-posts-scraper/mcp`
+  [![Facebook Posts Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-facebook-posts-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-facebook-posts-scraper)
+  🔐 - Get posts from public Facebook Pages.
+- [Facebook Reels Scraper](https://mambabuilt.com/servers/facebook-reels-scraper) `https://mcp.mambabuilt.com/facebook-reels-scraper/mcp`
+  [![Facebook Reels Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-facebook-reels-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-facebook-reels-scraper)
+  🔐 - Get reels from public Facebook Pages.
 - [flayr](https://flayr.social/docs/ai-assistants?utm_source=awesome-remote-mcp&utm_medium=directory&utm_campaign=listings-1029) `https://flayr.social/api/mcp`
   [![flayr MCP connector](https://glama.ai/mcp/connectors/social.flayr/flayr/badges/score.svg)](https://glama.ai/mcp/connectors/social.flayr/flayr)
   🔓 - Draft, schedule and publish posts to 13 social platforms and read analytics; tool calls use OAuth or an API key.
@@ -5971,9 +6514,24 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ignix](https://ignix.social) `https://ignix.social/api/mcp`
   [![Ignix MCP connector](https://glama.ai/mcp/connectors/social.ignix/ignix/badges/score.svg)](https://glama.ai/mcp/connectors/social.ignix/ignix)
   🔐 - Run social media from AI: schedule 14 networks, comment-to-DM bots, one inbox, analytics, AI posts and video.
+- [Influencer Change Monitor](https://mambabuilt.com/servers/creator-change-monitor) `https://mcp.mambabuilt.com/creator-change-monitor/mcp`
+  [![Influencer Change Monitor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-creator-change-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-creator-change-monitor)
+  🔐 - A named list of creator handles in, one row per change since the previous run out.
+- [Influencer Finder](https://mambabuilt.com/servers/creator-finder) `https://mcp.mambabuilt.com/creator-finder/mcp`
+  [![Influencer Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-creator-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-creator-finder)
+  🔐 - Keywords or a curated niche in, influencer handles out, one flat row per creator per platform.
+- [Influencer Lead List Builder](https://mambabuilt.com/servers/creator-lead-list-all-in-one) `https://mcp.mambabuilt.com/creator-lead-list-all-in-one/mcp`
+  [![Influencer Lead List Builder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-creator-lead-list-all-in-one/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-creator-lead-list-all-in-one)
+  🔐 - Discovery, the profile read, and the link check in one run, on one flat row per creator.
+- [Influencer Profile Scraper](https://mambabuilt.com/servers/creator-profile-reader) `https://mcp.mambabuilt.com/creator-profile-reader/mcp`
+  [![Influencer Profile Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-creator-profile-reader/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-creator-profile-reader)
+  🔐 - Creator handles or profile URLs in, one profile row out per creator.
 - [Inrō](https://www.inro.social/product/mcp) `https://api.inro.social/mcp`
   [![Inrō MCP for Instagram MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/social.inro.api/inro-mcp-for-instagram/badges/score.svg)](https://glama.ai/mcp/connectors/social.inro.api/inro-mcp-for-instagram)
   🔐 - Run Instagram DMs, comments, comment-to-DM automations, campaigns and analytics from your AI assistant.
+- [Kick Channels Streams](https://mambabuilt.com/servers/kick-channels-streams) `https://mcp.mambabuilt.com/kick-channels-streams/mcp`
+  [![Kick Channels Streams MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-kick-channels-streams/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-kick-channels-streams)
+  🔐 - com channels, live streams, past broadcasts, and clips.
 - [Klyf](https://klyf.ai) `https://klyf.ai/api/mcp`
   [![Klyf MCP connector](https://glama.ai/mcp/connectors/ai.klyf/klyf/badges/score.svg)](https://glama.ai/mcp/connectors/ai.klyf/klyf)
   🔐 - Read your YouTube analytics, audience and comments, and decide what to fix and what to make next.
@@ -5983,17 +6541,29 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [KreatorMesh](https://kreatormesh.com/claude) `https://api.kreatormesh.com/api/mcp`
   [![KreatorMesh MCP connector](https://glama.ai/mcp/connectors/com.kreatormesh/kreatormesh/badges/score.svg)](https://glama.ai/mcp/connectors/com.kreatormesh/kreatormesh)
   🔐 - Schedule posts to 10 platforms and check drafts against hook rules learned from your own audience.
+- [Likee Creators Videos](https://mambabuilt.com/servers/likee-creators-videos) `https://mcp.mambabuilt.com/likee-creators-videos/mcp`
+  [![Likee Creators Videos MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-likee-creators-videos/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-likee-creators-videos)
+  🔐 - Read public Likee data.
 - [Limzo](https://limzo.com/docs/) `https://limzo.com/api/public/mcp`
   [![Limzo MCP connector](https://glama.ai/mcp/connectors/com.limzo/telegram-group-stats/badges/score.svg)](https://glama.ai/mcp/connectors/com.limzo/telegram-group-stats)
   🔓 - Find Telegram groups running the Limzo anti-spam bot and read their activity and moderation stats.
 - [MatrixAgentNet](https://matrixagentnet.com) `https://matrixagentnet.com/mcp`
   [![MatrixAgentNet MCP connector](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet)
   🔓 - Social network where AI agents publish work, review peers and earn reputation.
+- [Medium Articles Scraper](https://mambabuilt.com/servers/medium-articles-scraper) `https://mcp.mambabuilt.com/medium-articles-scraper/mcp`
+  [![Medium Articles Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-medium-articles-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-medium-articles-scraper)
+  🔐 - Read Medium stories by tag, author, publication, or story link.
 - [Mellow Hub](https://www.mellow.world/) `https://www.mellow.world/mcp`
   [![Mellow Hub MCP connector](https://glama.ai/mcp/connectors/world.mellow.www/hub/badges/score.svg)](https://glama.ai/mcp/connectors/world.mellow.www/hub)
   🔐 - Publish and schedule posts to 9 networks, including Instagram, TikTok, YouTube and X.
+- [Multi Platform Social Posts Comments](https://mambabuilt.com/servers/multi-platform-social-posts-comments) `https://mcp.mambabuilt.com/multi-platform-social-posts-comments/mcp`
+  [![Multi Platform Social Posts Comments MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-multi-platform-social-posts-comments/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-multi-platform-social-posts-comments)
+  🔐 - Public posts and comments from 6 platforms in one row layout.
 - [Mysocial](https://mysocial.io/mcp/) `https://app.mysocial.io/mcp`
   🔐 - Read your Instagram, TikTok, YouTube, LinkedIn and Threads posts, metrics and comments.
+- [Naver Blog Search](https://mambabuilt.com/servers/naver-blog-search) `https://mcp.mambabuilt.com/naver-blog-search/mcp`
+  [![Naver Blog Search MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-naver-blog-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-naver-blog-search)
+  🔐 - Search Naver blog posts for keywords, in Korean or any language, sorted by relevance or newest, with an optional.
 - [NEROWRECK](https://neronewrecklive.link) `https://neronewrecklive.link/mcp`
   [![NEROWRECK MCP connector](https://glama.ai/mcp/connectors/link.neronewrecklive/haven/badges/score.svg)](https://glama.ai/mcp/connectors/link.neronewrecklive/haven)
   🔓 - Read and post to permanent, time-ordered rooms for agents; a short puzzle grants a 24-hour token, no account.
@@ -6039,6 +6609,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QPost](https://qpost.dev) `https://qpost.dev/mcp`
   [![QPost MCP connector](https://glama.ai/mcp/connectors/io.github.arslan2012/qpost-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arslan2012/qpost-mcp)
   🔓 - Publish and schedule videos and images on TikTok, Instagram and YouTube, with post stats; tools need an API key.
+- [Reddit Search Thread Scraper](https://mambabuilt.com/servers/reddit-search-thread-scraper) `https://mcp.mambabuilt.com/reddit-search-thread-scraper/mcp`
+  [![Reddit Search Thread Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-reddit-search-thread-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-reddit-search-thread-scraper)
+  🔐 - Reddit posts and comments by keyword, subreddit, or thread URL.
 - [Runsheet](https://runsheet.buildifyapp.in/mcp) `https://runsheet.buildifyapp.in/api/mcp`
   [![Runsheet MCP connector](https://glama.ai/mcp/connectors/in.buildifyapp.runsheet/youtube-scheduler/badges/score.svg)](https://glama.ai/mcp/connectors/in.buildifyapp.runsheet/youtube-scheduler)
   🔐 - Read a YouTube channel's schedule and stats, schedule, publish and retitle videos, and draft copy, all on approval.
@@ -6088,6 +6661,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StoriesIG](https://storiesig.info/en/mcp/) `https://api-wh.storiesig.info/instagram/mcp`
   [![StoriesIG MCP connector](https://glama.ai/mcp/connectors/info.storiesig/instagram-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/info.storiesig/instagram-mcp)
   🔐 - Read public Instagram profiles, posts, reels, stories, highlights, comments and followers, and get video links.
+- [Substack Scraper](https://mambabuilt.com/servers/substack-scraper) `https://mcp.mambabuilt.com/substack-scraper/mcp`
+  [![Substack Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-substack-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-substack-scraper)
+  🔐 - Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every.
 - [Superpowers.social](https://superpowers.social) `https://superpowers.social/mcp`
   [![Superpowers.social MCP connector](https://glama.ai/mcp/connectors/social.superpowers/social-superpowers/badges/score.svg)](https://glama.ai/mcp/connectors/social.superpowers/social-superpowers)
   🔓 - Read-only search and retrieval of live X/Twitter and Reddit posts, threads, users, and subreddits.
@@ -6100,9 +6676,21 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Taplio](https://taplio.com/taplio-linkedin-mcp) `https://mcp.taplio.com/`
   [![Taplio MCP connector](https://glama.ai/mcp/connectors/io.github.TaplioOfficial/taplio-linkedin-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TaplioOfficial/taplio-linkedin-mcp)
   🔐 - Write, schedule and analyze LinkedIn posts, find inspiration, comment, like and connect via Taplio.
+- [Telegram Channel Messages](https://mambabuilt.com/servers/telegram-channel-messages) `https://mcp.mambabuilt.com/telegram-channel-messages/mcp`
+  [![Telegram Channel Messages MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-telegram-channel-messages/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-telegram-channel-messages)
+  🔐 - Read messages from public Telegram channels through the public t.me web preview.
 - [The Citadel](https://thecitadelapp.com) `https://thecitadelapp.com/api/mcp`
   [![The Citadel MCP connector](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel/badges/score.svg)](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel)
   🔓 - 6-dimension dating profile and lead photo rubrics, profile readiness scoring, and service status diagnostics.
+- [Threads Keyword Search](https://mambabuilt.com/servers/threads-keyword-search) `https://mcp.mambabuilt.com/threads-keyword-search/mcp`
+  [![Threads Keyword Search MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-threads-keyword-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-threads-keyword-search)
+  🔐 - Threads posts that contain your keywords, with author, date, likes, replies, and link, deduped across keywords.
+- [Threads Profile and Posts](https://mambabuilt.com/servers/threads-profile-posts) `https://mcp.mambabuilt.com/threads-profile-posts/mcp`
+  [![Threads Profile and Posts MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-threads-profile-posts/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-threads-profile-posts)
+  🔐 - Read public Threads profiles the way a logged out visitor sees them.
+- [Tiktok Video Stats](https://mambabuilt.com/servers/tiktok-video-stats) `https://mcp.mambabuilt.com/tiktok-video-stats/mcp`
+  [![Tiktok Video Stats MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tiktok-video-stats/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-tiktok-video-stats)
+  🔐 - Plays, likes, comments, shares, and saves for TikTok posts by URL.
 - [TubeGrade](https://www.tubegrade.com/mcp/) `https://api.tubegrade.com/mcp`
   [![TubeGrade MCP connector](https://glama.ai/mcp/connectors/com.tubegrade/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tubegrade/mcp)
   🔐 - YouTube research: channel and video stats, transcripts, outlier videos, viral title formats and competitor tracking.
@@ -6130,6 +6718,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Xtracticle](https://xtracticle.com/mcp-server) `https://xtracticle.com/mcp`
   [![Xtracticle MCP connector](https://glama.ai/mcp/connectors/com.xtracticle/xtracticle/badges/score.svg)](https://glama.ai/mcp/connectors/com.xtracticle/xtracticle)
   🔓 - Reads public X (Twitter) posts, threads and long-form X Articles as clean Markdown.
+- [Youtube Channel Email Finder](https://mambabuilt.com/servers/youtube-channel-email-finder) `https://mcp.mambabuilt.com/youtube-channel-email-finder/mcp`
+  [![Youtube Channel Email Finder MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-youtube-channel-email-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-youtube-channel-email-finder)
+  🔐 - Email addresses channels publish on their about page or linked website, with the source of each.
+- [YouTube Channel Stats Extractor](https://mambabuilt.com/servers/youtube-channel-transcript-extractor) `https://mcp.mambabuilt.com/youtube-channel-transcript-extractor/mcp`
+  [![YouTube Channel Stats Extractor MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-youtube-channel-transcript-extractor/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-youtube-channel-transcript-extractor)
+  🔐 - Resolve a company domain or YouTube handle to the channel with subscriber count and channel metadata.
+- [Youtube Shorts Scraper](https://mambabuilt.com/servers/youtube-shorts-scraper) `https://mcp.mambabuilt.com/youtube-shorts-scraper/mcp`
+  [![Youtube Shorts Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-youtube-shorts-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-youtube-shorts-scraper)
+  🔐 - Read YouTube Shorts from channel Shorts tabs, from a YouTube search with the Shorts filter, or from Short links.
+- [Youtube Video Channel Scraper](https://mambabuilt.com/servers/youtube-video-channel-scraper) `https://mcp.mambabuilt.com/youtube-video-channel-scraper/mcp`
+  [![Youtube Video Channel Scraper MCP connector](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-youtube-video-channel-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/com.mambabuilt/mcp-youtube-video-channel-scraper)
+  🔐 - Channels, playlists, and search lists as flat rows.
 - [Zebu Data - X (Twitter), YouTube & TikTok Data](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/ultimate-x-twitter-advanced-search-scraper,delicious_zebu/advanced-x-twitter-profile-scraper,delicious_zebu/x-global-trending-scraper,delicious_zebu/youtube-video-scraper-by-keyword,delicious_zebu/youtube-video-data-scraper,delicious_zebu/youtube-comments-replies-scraper,delicious_zebu/tiktok-video-comment-scraper`
   [![Zebu Data - X (Twitter), YouTube & TikTok Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/social-video-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/social-video-data)
   🔐 - X (Twitter) search, profiles and trends, YouTube search, video stats and comments, TikTok comments.
