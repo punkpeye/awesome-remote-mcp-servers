@@ -4417,6 +4417,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Toolweather](https://toolweather.pages.dev) `https://toolweather.toolweather.workers.dev/mcp`
   [![Toolweather MCP connector](https://glama.ai/mcp/connectors/io.github.toolweather/toolweather/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.toolweather/toolweather)
   🔓 - Checks if an MCP server or tool is safe to call now and suggests alternatives. Calls need a free API key.
+- [Turba Digital](https://turba.digital/docs/mcp) `https://turba.digital/mcp`
+  [![Turba Digital MCP connector](https://glama.ai/mcp/connectors/digital.turba/turba/badges/score.svg)](https://glama.ai/mcp/connectors/digital.turba/turba)
+  🔐 - Read web analytics reports, goals, funnels and user flow; set up sites, goals and team members.
 - [Upstream](https://upstream-api.pages.dev) `https://upstream.toolweather.workers.dev/mcp`
   [![Upstream MCP connector](https://glama.ai/mcp/connectors/io.github.toolweather/upstream/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.toolweather/upstream)
   🔓 - Live status, incidents and model deprecations for ~40 AI and developer APIs, plus a daily digest.
