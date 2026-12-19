@@ -1345,6 +1345,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Public discovery; authenticated tools evaluate/read/export. $10/1,000 completed records. EU27/UK/US pilot; no execution.
 - [DeepWiki](https://deepwiki.com) `https://mcp.deepwiki.com/mcp`
   🔓 - Ask questions about any public GitHub repository's generated wiki.
+- [Deframer](https://deframer.co) `https://deframer.co/mcp`
+  [![Deframer MCP connector](https://glama.ai/mcp/connectors/co.deframer/deframer/badges/score.svg)](https://glama.ai/mcp/connectors/co.deframer/deframer)
+  🔐 - Convert a Framer site you own into a Next.js, Astro or static HTML project and preview it beside the original.
 - [DevKit quick-tools](https://devkit.bigfloppy.net) `https://devkit.bigfloppy.net/mcp`
   [![DevKit quick-tools MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.devkit/devkit/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.devkit/devkit)
   🔓 - Free base64, hash, slug, UUID, timestamp and URL-encoding tools with a JSON API; no signup, 60 req/min per IP.
