@@ -4817,6 +4817,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kaiku](https://kaiku.tech/en/docs/mcp) `https://mcp.kaiku.tech/mcp`
   [![Kaiku MCP connector](https://glama.ai/mcp/connectors/tech.kaiku.mcp/kaiku/badges/score.svg)](https://glama.ai/mcp/connectors/tech.kaiku.mcp/kaiku)
   🔓 - Issue tracker with a wiki for people and AI agents: search, file and update issues, comment, read and write pages.
+- [Klio](https://klio.dev) `https://klio.dev/api/mcp`
+  [![Klio MCP connector](https://glama.ai/mcp/connectors/dev.klio/klio/badges/score.svg)](https://glama.ai/mcp/connectors/dev.klio/klio)
+  🔐 - Plan features as stories with acceptance criteria that coding agents claim, check off with proof and hand back.
 - [Laraue Boards](https://boards.laraue.com) `https://boards.laraue.com/boards-mcp/mcp`
   [![Laraue Boards MCP connector](https://glama.ai/mcp/connectors/com.laraue/boards/badges/score.svg)](https://glama.ai/mcp/connectors/com.laraue/boards)
   🔑 - List, view, create, edit, and move issues in your Laraue Boards organization.
