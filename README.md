@@ -3732,6 +3732,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ONYST RVG](https://onyst.legal/mcp/en) `https://api.onyst.legal/mcp`
   [![ONYST RVG MCP connector](https://glama.ai/mcp/connectors/legal.onyst/rvg/badges/score.svg)](https://glama.ai/mcp/connectors/legal.onyst/rvg)
   🔐 - German lawyers' fees under the RVG, values in dispute and invoices, every amount from the ONYST fee engine.
+- [Open Indiana Law](https://openindianalaw.org/) `https://mcp.openindianalaw.org/mcp`
+  [![Open Indiana Law MCP connector](https://glama.ai/mcp/connectors/org.openindianalaw/indiana-code/badges/score.svg)](https://glama.ai/mcp/connectors/org.openindianalaw/indiana-code)
+  🔓 - Indiana Code 2009–2026 with as-of-date lookups, Administrative Code, 135,782 appellate opinions, and local court rules.
 - [Pakistan Case Law](https://pakistancaselaw.com) `https://pakistancaselaw.com/mcp`
   [![Pakistan Case Law MCP connector](https://glama.ai/mcp/connectors/com.pakistancaselaw/caselaw/badges/score.svg)](https://glama.ai/mcp/connectors/com.pakistancaselaw/caselaw)
   🔓 - 230,000+ Pakistani court judgments: search by issue, question, court, judge or citation; walk the citation graph.
