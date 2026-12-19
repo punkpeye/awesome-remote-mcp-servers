@@ -5546,6 +5546,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StarProof](https://starproof.bigfloppy.net) `https://starproof.bigfloppy.net/mcp`
   [![StarProof MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof)
   🔓 - Scores whether a GitHub repo's stars are real: zero forks, hype topics, velocity and more, with evidence.
+- [SignalGrid](https://signalgrid-api.vercel.app) `https://signalgrid-api.vercel.app/api/mcp`
+  [![SignalGrid MCP connector](https://glama.ai/mcp/connectors/io.github.ErikBahena/signalgrid-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ErikBahena/signalgrid-mcp)
+  🔓 - Extract live 7-ATS jobs and hiring signals, LLM Markdown with contacts/tech stack, and DNS email deliverability.
 - [Simplescraper](https://simplescraper.io) `https://mcp.simplescraper.io/mcp`
   🔐 - Scrape websites and run saved extraction recipes.
 - [Singapore Proxy](https://singaporemobileproxy.com/client/mcp) `https://mcp.singaporemobileproxy.com/mcp`
