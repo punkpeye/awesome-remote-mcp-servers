@@ -4507,6 +4507,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FXI Studio](https://www.fxi.studio/mcp/info) `https://mcp.fxi.studio/mcp`
   [![FXI Studio MCP connector](https://glama.ai/mcp/connectors/io.github.fueledximagination/fxi-studio/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fueledximagination/fxi-studio)
   🔐 - Generate cinematic images and video clips and frame-chain shots into continuous motion, billed to your FXI credits.
+- [GhostViral](https://ghostviralai.com/docs/mcp) `https://ghostviralai.com/mcp`
+  [![GhostViral MCP connector](https://glama.ai/mcp/connectors/com.ghostviralai/ghostviral/badges/score.svg)](https://glama.ai/mcp/connectors/com.ghostviralai/ghostviral)
+  🔐 - Make faceless videos end to end: script, licensed stock footage, AI voice, word-synced captions and MP4.
 - [Google Flow Agent MCP Server by useapi.net](https://useapi.net/docs/api-google-flow-v1/mcp) `https://api.useapi.net/v1/google-flow/mcp`
   [![Google Flow Agent MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/google-flow/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/google-flow)
   🔐 - Chat with Google Flow Agent: it plans and makes images and videos on your Google AI subscription. Not Google-affiliated.
