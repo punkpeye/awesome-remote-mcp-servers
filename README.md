@@ -1205,6 +1205,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [chartlink](https://chartlink.app) `https://chartlink.app/mcp`
   [![chartlink MCP connector](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink)
   🔓 - Charts and tables with live-updating embed links, drafted from one message; tools need a key.
+- [GISMap Online](https://mcp.gismap.online/) `https://mcp.gismap.online/mcp`
+  [![GISMap Online MCP connector](https://glama.ai/mcp/connectors/io.github.geolibrerian/gismap-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.geolibrerian/gismap-mcp)
+  🔓 - Create, style, validate and share interactive GIS maps and charts using AI agents.
 - [ngx-json-render UI](https://ngx-json-render.vercel.app) `https://ngx-json-render.vercel.app/mcp`
   [![ngx-json-render UI MCP connector](https://glama.ai/mcp/connectors/io.github.shteynu/ngx-json-render-ui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shteynu/ngx-json-render-ui)
   🔓 - Renders dashboards, forms and tables as Angular Material components inline in the chat (MCP App).
