@@ -2014,7 +2014,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Romanian company data from official registers: status, VAT, financial statements, new registrations, BNR rates.
 - [Arche](https://arche.fi) `https://api.arche.fi/mcp`
   [![Arche MCP connector](https://glama.ai/mcp/connectors/fi.arche/arche/badges/score.svg)](https://glama.ai/mcp/connectors/fi.arche/arche)
-  🔐 - SEC EDGAR statements cited to each filing. 10 large companies need no key; a free account covers 25.
+  🔓 - SEC EDGAR statements cited to each filing. 10 large companies need no key; a free account covers 25.
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
