@@ -1393,9 +1393,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FernTool](https://www.ferntool.com/api) `https://www.ferntool.com/mcp`
   [![FernTool IP Lookup MCP connector](https://glama.ai/mcp/connectors/com.ferntool/ip/badges/score.svg)](https://glama.ai/mcp/connectors/com.ferntool/ip)
   🔓 - IP lookup and validation with ASN, geo and VPN/Tor flags, plus WHOIS, DNS, reverse DNS and subnet tools.
-- [Firedrill](https://firedrill.run/agents) `https://mcp.firedrill.run/mcp`
+- [Firedrill](https://firedrill.run) `https://mcp.firedrill.run`
   [![Firedrill MCP connector](https://glama.ai/mcp/connectors/io.github.firedrill-tools/firedrill/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.firedrill-tools/firedrill)
-  🔐 - Prepare AI agent simulations, scenarios and synthetic tools, and inspect saved outcomes and evidence. Free to use.
+  🔐 - Test web apps with AI users who use them in real browsers and report what happened, with evidence and next steps.
 - [Fixlight](https://fixlight.fernwaylabs.com/) `https://fixlight.fernwaylabs.com/mcp`
   [![Fixlight MCP connector](https://glama.ai/mcp/connectors/io.github.fernwaylabs/fixlight/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fernwaylabs/fixlight)
   🔓 - Checks a public web page for accessibility problems and explains each one in plain English.
