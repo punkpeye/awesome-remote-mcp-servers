@@ -2380,6 +2380,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Buzzberg](https://buzzberg.ai/mcp) `https://mcp.buzzberg.ai/mcp`
   [![Buzzberg MCP connector](https://glama.ai/mcp/connectors/ai.buzzberg/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.buzzberg/mcp)
   🔐 - Trade ideas, author track records and sentiment from X, YouTube, Reddit and Substack, plus earnings calls and 13F.
+- [BridgePulse x402](https://bridgepulse.psyverse.fun) `https://bridgepulse.psyverse.fun/mcp`
+  [![BridgePulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/bridgepulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/bridgepulse-x402)
+  🔓 - Zero-key cross-chain bridge quote & calldata aggregator (Relay, deBridge DLN, LI.FI), 477-coin depeg radar & yield break-even oracle via MCP or x402 Base USDC.
 - [CalcBright](https://calcbright.com/developers) `https://calcbright.com/mcp`
   [![CalcBright MCP connector](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright)
   🔓 - 100+ calculators: mortgage, take-home pay, sales tax/VAT, BMI, dates, units, live currency and gold prices.
