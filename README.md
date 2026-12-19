@@ -4978,6 +4978,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Propely Singapore Property](https://propely.sg) `https://mcp.propely.sg/`
   [![Propely Singapore Property MCP connector](https://glama.ai/mcp/connectors/sg.propely/singapore-property/badges/score.svg)](https://glama.ai/mcp/connectors/sg.propely/singapore-property)
   🔓 - Singapore stamp duty (BSD, ABSD, SSD), TDSR, loan tenure and net proceeds calculators, from Propely.
+- [Property Insights](https://propertyinsights.co.uk/docs/mcp) `https://mcp.propertyinsights.co.uk/mcp`
+  [![Property Insights MCP connector](https://glama.ai/mcp/connectors/uk.co.propertyinsights.mcp/property-data/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.propertyinsights.mcp/property-data)
+  🔐 - UK property data: valuations, sold prices, EPC, council tax, planning, flood risk and Land Registry titles.
 - [RealtyCrawl](https://realtycrawl.dev) `https://realtycrawl.dev/mcp`
   [![RealtyCrawl MCP connector](https://glama.ai/mcp/connectors/dev.realtycrawl/realty-crawl/badges/score.svg)](https://glama.ai/mcp/connectors/dev.realtycrawl/realty-crawl)
   🔓 - Discover real estate capabilities and source-linked observations; data calls require an API key and credits.
