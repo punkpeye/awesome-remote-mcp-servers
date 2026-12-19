@@ -638,6 +638,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Whimsical](https://whimsical.com/mcp) `https://mcp.whimsical.com/mcp`
   [![Whimsical MCP connector](https://glama.ai/mcp/connectors/com.whimsical/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.whimsical/mcp)
   🔐 - Turn prompts into editable flowcharts, mind maps, sequence diagrams and wireframes, and search your Whimsical workspace.
+- [Wiki](https://wiki.dev) `https://wiki.dev/mcp`
+  [![Wiki MCP connector](https://glama.ai/mcp/connectors/dev.wiki/wiki/badges/score.svg)](https://glama.ai/mcp/connectors/dev.wiki/wiki)
+  🔐 - Draft and update user flows, share them by link, and read and resolve teammates' comments and suggested changes.
 - [WikiBrand](https://wikibrand.org) `https://wikibrand.org/api/mcp`
   [![WikiBrand MCP connector](https://glama.ai/mcp/connectors/org.wikibrand/wikibrand/badges/score.svg)](https://glama.ai/mcp/connectors/org.wikibrand/wikibrand)
   🔓 - Logo, colors, typefaces, tone of voice and CSS theme of any brand, read from its own website.
