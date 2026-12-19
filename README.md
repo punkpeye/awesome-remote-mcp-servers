@@ -3820,6 +3820,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![agentbuilt MCP connector](https://glama.ai/mcp/connectors/dev.agentbuilt/agentbuilt/badges/score.svg)](https://glama.ai/mcp/connectors/dev.agentbuilt/agentbuilt)
   🔓 - Free AI-readiness audit of any URL: AI crawler rules, JS-free text, JSON-LD, llms.txt and concrete fixes.
 
+- [AgentCeres](https://agentceres.com/mcp) `https://agentceres.com/api/mcp`
+  [![AgentCeres MCP connector](https://glama.ai/mcp/connectors/com.agentceres/agentceres/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentceres/agentceres)
+  🔐 - Build and publish website pages, draft social posts, check SEO and GEO, and propose changes in connected ad accounts.
+
 - [AgenticWebScore](https://agenticwebscore.com) `https://agenticwebscore.com/mcp`
   [![AgenticWebScore MCP connector](https://glama.ai/mcp/connectors/com.agenticwebscore/scan/badges/score.svg)](https://glama.ai/mcp/connectors/com.agenticwebscore/scan)
   🔓 - Scan a public website for AI agent readiness: 60 checks, a score, and the evidence for each.
