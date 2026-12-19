@@ -5900,6 +5900,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![ZKStamp Proof-100 MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100)
   🔓 - Shielded proof-of-existence timestamps on BitcoinZ via zk-SNARKs; stamping needs a free sign-up key.
   
+- [ToolShield Audit](https://app.toolshield-audit.workers.dev/) `https://app.toolshield-audit.workers.dev/mcp`
+  [![ToolShield Audit MCP connector](https://glama.ai/mcp/connectors/io.github.lazarus426666/toolshield-audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lazarus426666/toolshield-audit)
+  🔓 - Deterministic MCP security scanner: tool poisoning, injection, SSRF and schema checks with JSON, Markdown and SARIF 2.1.0 output; stdio + remote HTTP.
+
 ### 📣 <a name="social-media"></a>Social Media
 
 - [0bull](https://0bull.net) `https://0bull.net/mcp`
