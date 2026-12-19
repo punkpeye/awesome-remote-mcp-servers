@@ -1886,6 +1886,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Meu Ecommerce](https://dev.meuecommerce.com.br/docs/mcp) `https://app.meuecommerce.com.br/mcp`
   [![Meu Ecommerce MCP connector](https://glama.ai/mcp/connectors/io.github.meuecommerce/meuecommerce-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.meuecommerce/meuecommerce-mcp)
   🔐 - Brazil's Correios for merchants: shipping quotes (frete), parcel tracking (rastreio) and labels (etiqueta).
+- [Miu Compare](https://kuraberu.miu1201.com/) `https://kuraberu.miu1201.com/mcp`
+  [![Miu Compare MCP connector](https://glama.ai/mcp/connectors/io.github.miu-assistant/miu-compare-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.miu-assistant/miu-compare-mcp)
+  🔓 - Compare 350 Japanese home appliances and gadgets by specs and JPY prices, each with a checked date and source; includes a buy-timing verdict from price history.
 - [Modulit Pro AV Finder](https://www.modulit.eu/mcp-guide/) `https://www.modulit.eu/mcp`
   [![Modulit Pro AV Finder MCP connector](https://glama.ai/mcp/connectors/eu.modulit/pro-av-finder/badges/score.svg)](https://glama.ai/mcp/connectors/eu.modulit/pro-av-finder)
   🔓 - Search Modulit EU and PL pro AV equipment and guides, calculate cable runs and configure AV hardware.
