@@ -5072,6 +5072,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [traxy](https://traxy.ai) `https://api.traxy.ai/api/v1/mcp`
+  [![traxy MCP connector](https://glama.ai/mcp/connectors/ai.traxy.api/traxy/badges/score.svg)](https://glama.ai/mcp/connectors/ai.traxy.api/traxy)
+  🔐 - AI GTM engine for B2B teams to find ideal customer profile leads and prepare approved LinkedIn and email outbound.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
