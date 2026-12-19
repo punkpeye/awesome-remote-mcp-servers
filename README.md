@@ -2998,7 +2998,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Market screeners, technical analysis, backtests and charts for crypto, stocks and FX; tool calls need an API key.
 - [Trencher's Toolkit](https://trencherstoolkit.com/agents) `https://trencherstoolkit.com/api/mcp`
   [![Trencher's Toolkit MCP connector](https://glama.ai/mcp/connectors/com.trencherstoolkit/ttk/badges/score.svg)](https://glama.ai/mcp/connectors/com.trencherstoolkit/ttk)
-  🔑 - Solana token, dev history, bundle, and flag receipts built for agents.
+  🔓 - Solana token, dev history, bundle, and flag receipts built for agents; tool calls need an API key.
 - [TRON USDT Risk Checker](https://usdt.chikocorp.com/mcp-server) `https://usdt.chikocorp.com/mcp`
   [![TRON USDT Risk Checker MCP connector](https://glama.ai/mcp/connectors/io.github.chico10117/tron-usdt-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.chico10117/tron-usdt-mcp)
   🔓 - Tether USDT blacklist check for TRON addresses (free), plus OFAC screening and AML reports via x402 or API key.
