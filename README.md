@@ -5516,6 +5516,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ReplyNodes](https://replynodes.com) `https://mcp.replynodes.com/mcp`
   [![ReplyNodes MCP connector](https://glama.ai/mcp/connectors/com.replynodes/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.replynodes/mcp)
   🔓 - Web search, extraction and public-data tools for agent research.
+- [Research Agent by Nova (CIVAI)](https://nova.civai.co/agent/research-agent) `https://nova.civai.co/mcp/agents/research-agent`
+  [![Research Agent by Nova (CIVAI) MCP connector](https://glama.ai/mcp/connectors/co.civai.nova/research-agent/badges/score.svg)](https://glama.ai/mcp/connectors/co.civai.nova/research-agent)
+  🔓 - Multi-step web research on a question, turned into a written report with sources.
 - [Sayod 111 Intelligence](https://sayod111.github.io/) `https://sayod111-mcp-gateway.sayodyalawi.workers.dev/mcp`
   [![Sayod 111 Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp)
   🔓 - Discover data tools for e-commerce stores, hiring signals, and financial advisers.
