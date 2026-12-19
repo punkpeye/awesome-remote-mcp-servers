@@ -5144,6 +5144,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Papers by Ouroboros](https://ouroborosapps.com/docs/papers) `https://papers-mcp.vercel.app/mcp`
   [![Papers by Ouroboros MCP connector](https://glama.ai/mcp/connectors/io.github.LAHutchins91/papers/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LAHutchins91/papers)
   🔓 - Research paper search with citations from OpenAlex, Semantic Scholar, PubMed, Crossref and arXiv.
+- [PartSpec](https://partspec.dev) `https://mcp.partspec.dev/mcp`
+  [![PartSpec MCP connector](https://glama.ai/mcp/connectors/dev.partspec/partspec/badges/score.svg)](https://glama.ai/mcp/connectors/dev.partspec/partspec)
+  🔓 - Search 12,262+ verified STEP CAD parts and 68 parametric generators with datums, mounting holes, and SPDX licenses.
 - [PartsPlan](https://partsplanai.com/en) `https://worker.partsplanai.com/mcp`
   [![PartsPlan MCP connector](https://glama.ai/mcp/connectors/io.github.bboinzg-dev/partsplan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bboinzg-dev/partsplan)
   🔐 - Manufacturer datasheet pages, tables, graphs and drawings for AI circuit design, cited by page.
