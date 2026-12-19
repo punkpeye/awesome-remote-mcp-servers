@@ -1476,6 +1476,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Keelen](https://keelen.ai/mcp-server/) `https://keelen.ai/mcp`
   [![Keelen MCP connector](https://glama.ai/mcp/connectors/io.github.jamie7893/keelen/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jamie7893/keelen)
   🔓 - Steer GitHub coding from chat: requests, roadmaps and PR review. Tokenless signup; bearer key for workspace tools.
+- [KerfProof](https://kerfproof.com) `https://kerfproof.com/mcp`
+  [![KerfProof MCP connector](https://glama.ai/mcp/connectors/com.kerfproof/kerfproof/badges/score.svg)](https://glama.ai/mcp/connectors/com.kerfproof/kerfproof)
+  🔓 - Repairs and verifies DXF, SVG, PDF and STEP drawings into cut-ready DXF R12 for laser and waterjet.
 - [Klarhimmel UI](https://ui.klarhimmel.com/get-started/mcp) `https://ui.klarhimmel.com/mcp`
   [![Klarhimmel UI MCP connector](https://glama.ai/mcp/connectors/com.klarhimmel.ui/klarhimmel-ui/badges/score.svg)](https://glama.ai/mcp/connectors/com.klarhimmel.ui/klarhimmel-ui)
   🔓 - Search 300+ shadcn-compatible blocks, templates and components and get each one's install command.
