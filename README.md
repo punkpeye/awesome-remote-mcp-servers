@@ -3926,6 +3926,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![hrva.cc MCP connector](https://glama.ai/mcp/connectors/cc.hrva/url-shortener/badges/score.svg)](https://glama.ai/mcp/connectors/cc.hrva/url-shortener)
   🔐 - Create and list short links and read their click statistics, with safety checks on every link.
 
+- [Hypesonic](https://www.hypesonic.com) `https://www.hypesonic.com/mcp`
+  [![Hypesonic MCP connector](https://glama.ai/mcp/connectors/com.hypesonic/hypesonic/badges/score.svg)](https://glama.ai/mcp/connectors/com.hypesonic/hypesonic)
+  🔐 - Make ads with image, video and voice models, then publish to Meta, TV and 13 social networks.
+
 - [InsightfulPipe](https://insightfulpipe.com) `https://main.insightfulmcp.com/`
   [![InsightfulPipe MCP connector](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe/badges/score.svg)](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe)
   🔐 - Google Ads, Meta Ads, GA4, LinkedIn, TikTok and 45 more marketing platforms, with each action switched per account.
