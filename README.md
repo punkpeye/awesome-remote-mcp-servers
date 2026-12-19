@@ -3380,6 +3380,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [zapit](https://zapit.work/en/agents) `https://zapit.work/mcp`
+  [![zapit MCP connector](https://glama.ai/mcp/connectors/io.github.eugene-kyrychenko/zapit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eugene-kyrychenko/zapit)
+  🔐 - Ukrainian IT job market: open vacancies, salary medians and in-demand skills, with links to the postings.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
