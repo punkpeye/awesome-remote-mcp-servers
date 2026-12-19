@@ -2966,6 +2966,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The White Report](https://thewhitereport.com/agents) `https://thewhitereport.com/mcp.php`
   [![The White Report MCP connector](https://glama.ai/mcp/connectors/io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC/white-report/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC/white-report)
   🔓 - Crypto & AI news archive: latest stories, search, full text, market ticker, and dated calls graded publicly.
+- [Three Brothers Signals](https://mcp.threebrotherssignals.com/) `https://mcp.threebrotherssignals.com/mcp`
+  [![Three Brothers Signals MCP connector](https://glama.ai/mcp/connectors/io.github.JSsim1986/three-brothers-signals/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.JSsim1986/three-brothers-signals)
+  🔐 🔑 - Read-only BTC V6/V10/S3 signals (entry, stop, direction) your agent executes itself; not financial advice.
 - [Tickerz](https://tickerz.com/connect) `https://tickerz.com/mcp`
   [![Tickerz MCP connector](https://glama.ai/mcp/connectors/com.tickerz/tickerz/badges/score.svg)](https://glama.ai/mcp/connectors/com.tickerz/tickerz)
   🔓 - Daily indexes of memecoin launches, Kalshi and Polymarket volume and x402 payments, on-chain in Bitcoin.
