@@ -4987,6 +4987,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RenovationRoute](https://renovationroute.com/contractors/federal-opportunities) `https://mcp.renovationroute.com/mcp`
   [![RenovationRoute MCP connector](https://glama.ai/mcp/connectors/com.renovationroute/federal-opportunities/badges/score.svg)](https://glama.ai/mcp/connectors/com.renovationroute/federal-opportunities)
   🔓 - Search open US federal construction bids from SAM.gov by state, NAICS code or keyword; no login needed.
+- [Repit](https://repit.org/mcp/) `https://repit.org/wp-json/repit/v1/connect`
+  [![Repit MCP connector](https://glama.ai/mcp/connectors/org.repit/market-data/badges/score.svg)](https://glama.ai/mcp/connectors/org.repit/market-data)
+  🔐 - US housing data for any ZIP, city or county: rents, values, cap rates, vacancy, trends and landlord laws.
 - [Small Business Intelligence](https://brickandmortar.dev/connect/) `https://brickandmortar.dev/mcp`
   [![Small Business Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence)
   🔓 - Free Twin Cities public records, parcels, sales, permits and licences, joined and queryable, plus research frameworks.
