@@ -2894,6 +2894,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SmarterDividends](https://smarterdividends.com/dividend-mcp-server) `https://smarterdividends.com/mcp`
   [![SmarterDividends MCP connector](https://glama.ai/mcp/connectors/com.smarterdividends/dividends/badges/score.svg)](https://glama.ai/mcp/connectors/com.smarterdividends/dividends)
   🔓 - Dividend history, ex-dividend calendar, yields, raises and cuts for U.S. stocks and ETFs.
+- [SMB Listings](https://smblistings.ai/docs) `https://smblistings.ai/api/mcp`
+  [![SMB Listings MCP connector](https://glama.ai/mcp/connectors/ai.smblistings/smblistings/badges/score.svg)](https://glama.ai/mcp/connectors/ai.smblistings/smblistings)
+  🔐 - US businesses for sale with asking price, revenue, cash flow, comps, SBA loan data and price-cut history.
 - [SNACS](https://snacs.trade/api) `https://mcp.snacs.trade`
   [![SNACS MCP connector](https://glama.ai/mcp/connectors/trade.snacs.mcp/snacstrade/badges/score.svg)](https://glama.ai/mcp/connectors/trade.snacs.mcp/snacstrade)
   🔐 - Point-in-time SEC filings, dilution forensics, market data and fundamentals for US equities.
