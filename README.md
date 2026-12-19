@@ -6513,6 +6513,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [What's Up In](https://whatsupin.ai/agents/) `https://whatsupin.ai/mcp`
   [![What's Up In MCP connector](https://glama.ai/mcp/connectors/ai.whatsupin/events/badges/score.svg)](https://glama.ai/mcp/connectors/ai.whatsupin/events)
   🔓 - Upcoming local events in 14 US cities by date, topic, neighborhood or artist, each linked to its source.
+- [Yippigo](https://yippigo.com/ai-assistants) `https://yippigo.com/mcp`
+  [![Yippigo MCP connector](https://glama.ai/mcp/connectors/com.yippigo/yippigo/badges/score.svg)](https://glama.ai/mcp/connectors/com.yippigo/yippigo)
+  🔓 - Group road travel in India: indicative bus and tempo traveller fares, routes, vehicle sizing, verified operators.
 - [Your Next Tours](https://yournext.tours/ai-assistant-integration/) `https://api.yournext.tours/api/mcp/guide`
   [![Your Next Tours MCP connector](https://glama.ai/mcp/connectors/tours.yournext/guide/badges/score.svg)](https://glama.ai/mcp/connectors/tours.yournext/guide)
   🔐 - Tour guide workspace: turn a PDF or web page into a tour program, open trips, add guests and edit your site.
