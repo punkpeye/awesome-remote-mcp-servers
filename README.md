@@ -4068,6 +4068,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MailSenpai](https://www.mailsenpai.com) `https://mcp.mailsenpai.com/mcp`
   [![MailSenpai MCP connector](https://glama.ai/mcp/connectors/com.mailsenpai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailsenpai/mcp)
   🔐 - Manage email marketing lists, subscribers, segments, templates, campaigns and stats (EU-hosted).
+- [MailStamp](https://getmailstamp.com/ai-agents) `https://app.getmailstamp.com/mcp`
+  [![MailStamp MCP connector](https://glama.ai/mcp/connectors/com.getmailstamp/mailstamp/badges/score.svg)](https://glama.ai/mcp/connectors/com.getmailstamp/mailstamp)
+  🔐 - Write, schedule and send newsletter issues, manage contacts and automations, and read reports.
 - [Mailzzy](https://mailzzy.com) `https://api.mailzzy.com/crm/mcp/`
   [![Mailzzy MCP connector](https://glama.ai/mcp/connectors/com.mailzzy/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailzzy/mcp)
   🔐 - Build audiences, draft and send email campaigns, manage contacts, segments and templates, and read campaign reports.
