@@ -1205,6 +1205,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [chartlink](https://chartlink.app) `https://chartlink.app/mcp`
   [![chartlink MCP connector](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink)
   🔓 - Charts and tables with live-updating embed links, drafted from one message; tools need a key.
+- [GISMap Online](https://mcp.gismap.online/) `https://mcp.gismap.online/mcp`
+  [![GISMap Online MCP connector](https://glama.ai/mcp/connectors/io.github.geolibrerian/gismap-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.geolibrerian/gismap-mcp)
+  🔓 - Create, style, validate and share interactive GIS maps and charts using AI agents.
 - [ngx-json-render UI](https://ngx-json-render.vercel.app) `https://ngx-json-render.vercel.app/mcp`
   [![ngx-json-render UI MCP connector](https://glama.ai/mcp/connectors/io.github.shteynu/ngx-json-render-ui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shteynu/ngx-json-render-ui)
   🔓 - Renders dashboards, forms and tables as Angular Material components inline in the chat (MCP App).
@@ -5355,9 +5358,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gemalli](https://gemalli.com/en/developers) `https://gemalli.com/api/mcp`
   [![Gemalli MCP connector](https://glama.ai/mcp/connectors/com.gemalli/trade/badges/score.svg)](https://glama.ai/mcp/connectors/com.gemalli/trade)
   🔓 - Find verified manufacturers, screen for sanctions, and look up HS codes and export controls.
-- [GISMap Online](https://mcp.gismap.online/) `https://mcp.gismap.online/mcp`
-  [![GISMap Online MCP connector](https://glama.ai/mcp/connectors/io.github.geolibrerian/gismap-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.geolibrerian/gismap-mcp)
-  🔓 - Create, style, validate and share interactive GIS maps and charts using AI agents.
 - [gluten-free.fr](https://gluten-free.fr) `https://gluten-free.fr/api/mcp`
   🔓 - Verified gluten-free product catalogue and comparison data for the French market.
 - [GMaps Lead Finder](https://gmapsleadfinder.com) `https://gmapsleadfinder.com/mcp`
