@@ -3224,6 +3224,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GAMES.GG](https://help.games.gg/en/articles/2048414-use-gamesgg-with-your-ai-assistant) `https://mcp.games.gg/mcp`
   [![GAMES.GG MCP connector](https://glama.ai/mcp/connectors/gg.games/games-gg/badges/score.svg)](https://glama.ai/mcp/connectors/gg.games/games-gg)
   🔐 - Game guides, reviews, news, deals and release dates, plus saved games and redeem code alerts.
+- [Kamea Arena](https://playkamea.netlify.app/arena) `https://playkamea.netlify.app/mcp`
+  [![Kamea Arena MCP connector](https://glama.ai/mcp/connectors/io.github.bradleymoore1/kamea-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bradleymoore1/kamea-mcp)
+  🔓 - Zero-contamination 7x7 abstract strategy game arena and live Elo benchmark for AI agents.
 - [Ludo.ai](https://ludo.ai/api-mcp-integration) `https://mcp.ludo.ai/mcp`
   [![Ludo.ai MCP connector](https://glama.ai/mcp/connectors/ai.ludo/game-assets/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ludo/game-assets)
   🔓 - Game sprites, spritesheet animations, rigged 3D models, video, music, SFX and voices; generation needs a Ludo API key.
