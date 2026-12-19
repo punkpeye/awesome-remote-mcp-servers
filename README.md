@@ -1627,7 +1627,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SkillAgent](https://skillagent.dev) `https://skillagent.dev/mcp`
   [![SkillAgent MCP connector](https://glama.ai/mcp/connectors/dev.skillagent/skills/badges/score.svg)](https://glama.ai/mcp/connectors/dev.skillagent/skills)
   🔓 - Search, rank and get install steps for AI agent skills, rules files and MCP servers indexed from GitHub.
-- [Skillfiles](https://skillfiles.dev) `https://app.skillfiles.dev/mcp`
+- [Skillfiles](https://skillfiles.io) `https://skillfiles.io/mcp`
   [![Skillfiles MCP connector](https://glama.ai/mcp/connectors/dev.skillfiles/library/badges/score.svg)](https://glama.ai/mcp/connectors/dev.skillfiles/library)
   🔐 - Keep your coding agents' Agent Skills in one private library they can search, read and write from any repository.
 - [Slop Store](https://slopapp.store) `https://slopapp.store/mcp`
