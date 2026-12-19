@@ -3862,6 +3862,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Best AI Search Agency AEO Report](https://aeoengine.ai) `https://aeoengine.ai/mcp`
   [![Best AI Search Agency AEO Report MCP connector](https://glama.ai/mcp/connectors/ai.aeoengine/best-ai-search-agency-aeo-report/badges/score.svg)](https://glama.ai/mcp/connectors/ai.aeoengine/best-ai-search-agency-aeo-report)
   🔓 - Free AEO visibility report MCP — run AI search audits for any domain.
+- [betterfind AI](https://betterfind.ai) `https://app.betterfind.ai/mcp`
+  [![betterfind AI MCP connector](https://glama.ai/mcp/connectors/ai.betterfind/betterfind/badges/score.svg)](https://glama.ai/mcp/connectors/ai.betterfind/betterfind)
+  🔐 - Check how often ChatGPT, Gemini and Perplexity recommend your business, and what to change.
 - [BizIntel](https://mcp-bizintel-production.up.railway.app) `https://mcp-bizintel-production.up.railway.app/mcp`
   [![BizIntel MCP connector](https://glama.ai/mcp/connectors/io.github.bch1212/bizintel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bch1212/bizintel)
   🔓 - Audit websites, detect tech stacks, and find and score local businesses without a website.
