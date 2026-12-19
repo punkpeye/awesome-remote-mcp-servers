@@ -5968,6 +5968,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HypeFox](https://hypefox.app/?ref=awesome-remote-mcp) `https://mcp.hypefox.app/mcp`
   [![HypeFox MCP connector](https://glama.ai/mcp/connectors/app.hypefox/hypefox/badges/score.svg)](https://glama.ai/mcp/connectors/app.hypefox/hypefox)
   🔐 - Makes and posts Shorts, Reels and TikToks on autopilot, with or without your face, and drafts comment replies.
+- [igli](https://www.igli.app/docs) `https://www.igli.app/api/mcp`
+  [![igli MCP connector](https://glama.ai/mcp/connectors/app.igli/igli/badges/score.svg)](https://glama.ai/mcp/connectors/app.igli/igli)
+  🔑 - Extract per-slide text and PDFs from public Instagram carousels, with caption and metadata.
 - [Ignix](https://ignix.social) `https://ignix.social/api/mcp`
   [![Ignix MCP connector](https://glama.ai/mcp/connectors/social.ignix/ignix/badges/score.svg)](https://glama.ai/mcp/connectors/social.ignix/ignix)
   🔐 - Run social media from AI: schedule 14 networks, comment-to-DM bots, one inbox, analytics, AI posts and video.
