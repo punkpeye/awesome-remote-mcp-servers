@@ -6648,6 +6648,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [KDAN PDF](https://pdf-reader.kdandoc.com/products/mcp/claude) `https://mcp.kdandoc.com/mcp`
   [![KDAN PDF MCP connector](https://glama.ai/mcp/connectors/com.kdandoc.mcp/kdan-pdf-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.kdandoc.mcp/kdan-pdf-mcp)
   🔓 - Compress, delete pages, redact PII, compare versions, and add or remove password protection on PDFs.
+- [KiteTasks](https://kitetasks.com/mcp) `https://mcp.kitetasks.com/mcp`
+  [![KiteTasks MCP connector](https://glama.ai/mcp/connectors/com.kitetasks/google-tasks-calendar/badges/score.svg)](https://glama.ai/mcp/connectors/com.kitetasks/google-tasks-calendar)
+  🔐 - Plan your day from Google Tasks and Google Calendar (read-only), and create, search, update and complete tasks.
 - [LFG Alarm](https://lfg.gm) `https://mcp.lfg.gm`
   [![LFG Alarm MCP connector](https://glama.ai/mcp/connectors/gm.lfg/alarm/badges/score.svg)](https://glama.ai/mcp/connectors/gm.lfg/alarm)
   🔐 - Set real alarms that ring on your phone and your friends' phones: wake-up times, events, posts, price moves or webhooks.
