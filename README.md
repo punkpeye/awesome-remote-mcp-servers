@@ -892,6 +892,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Groundmail](https://groundmail.dev) `https://mcp.groundmail.dev/mcp`
   [![Groundmail MCP connector](https://glama.ai/mcp/connectors/io.github.Groundmail/groundmail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Groundmail/groundmail)
   🔐 - Send transactional email, check delivery, and set up sending domains, templates and webhooks.
+- [Harmony](https://harmony.ai) `https://api.harmony.ai/api/mcp`
+  [![Harmony MCP connector](https://glama.ai/mcp/connectors/ai.harmony/harmony/badges/score.svg)](https://glama.ai/mcp/connectors/ai.harmony/harmony)
+  🔐 🔑 - Manage voice AI agents for sales teams, search contacts and calls, read transcripts, and query call analytics.
 - [inboxmcp](https://inboxmcp.ai) `https://app.inboxmcp.ai/mcp`
   [![inboxmcp MCP connector](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp)
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
