@@ -1971,6 +1971,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sofala](https://sofala.market) `https://sofala.market/mcp`
   [![Sofala MCP connector](https://glama.ai/mcp/connectors/market.sofala/sofala/badges/score.svg)](https://glama.ai/mcp/connectors/market.sofala/sofala)
   🔐 - Marketplace for goods, collectibles, real estate and services: list from a photo, search, message, offer, close deals.
+- [Spanne](https://spanne.dev) `https://api.spanne.dev/mcp`
+  [![Spanne MCP connector](https://glama.ai/mcp/connectors/io.github.kingsleyonoh/spanne/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kingsleyonoh/spanne)
+  🔐 - idealo competitor prices on 6 sites: every shop offer, rank with shipping and price gaps by EAN, ID or URL.
 - [Stienhardt Diamond MCP](https://stienhardt.com/agents.md?utm_source=awesome_remote_mcp&utm_medium=directory&utm_campaign=diamond_mcp) `https://diamond-mcp.stienhardt.workers.dev/mcp`
   🔓 - Diamond education, grading-report guidance, face-up size estimates, and read-only jewelry catalog search.
 - [Store Canary](https://storecanary.app/mcp) `https://mcp.storecanary.app/mcp`
