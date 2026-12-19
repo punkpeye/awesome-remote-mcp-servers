@@ -5962,6 +5962,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HeyReagent](https://heyreagent.com/linkedin-mcp?utm_source=awesome-remote-mcp&utm_medium=listing) `https://api.heyreagent.com/mcp`
   [![HeyReagent MCP connector](https://glama.ai/mcp/connectors/io.github.linglistack/heyreagent-linkedin-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.linglistack/heyreagent-linkedin-mcp)
   🔐 - Read your LinkedIn inbox, send messages and invitations, and search people on your own account. Not made by LinkedIn.
+- [HeySpring](https://getheyspring.com/ai-apps) `https://app.getheyspring.com/mcp`
+  [![HeySpring MCP connector](https://glama.ai/mcp/connectors/com.getheyspring/heyspring/badges/score.svg)](https://glama.ai/mcp/connectors/com.getheyspring/heyspring)
+  🔐 - Instagram comment-to-DM automations: read results, leads and DMs; build, publish and pause automations.
 - [Hive Publish](https://hivepublish.com) `https://hivepublish.com/api/mcp`
   [![Hive Publish MCP connector](https://glama.ai/mcp/connectors/com.hivepublish/hive/badges/score.svg)](https://glama.ai/mcp/connectors/com.hivepublish/hive)
   🔐 - Plan content, save drafts, schedule posts and review analytics for the connected Hive workspace.
