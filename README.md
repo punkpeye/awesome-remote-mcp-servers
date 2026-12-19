@@ -1470,6 +1470,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ipvolt Proxy Toolkit](https://ipvolt.com/mcp) `https://mcp.ipvolt.com/mcp`
   [![ipvolt Proxy Toolkit MCP connector](https://glama.ai/mcp/connectors/com.ipvolt.mcp/ipvolt-proxy-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/com.ipvolt.mcp/ipvolt-proxy-toolkit)
   🔓 - Search proxy setup guides, generate proxy configs and diagnose proxy errors.
+- [Joinery UI](https://joineryui.com/docs) `https://joineryui.com/mcp`
+  [![Joinery UI MCP connector](https://glama.ai/mcp/connectors/com.joineryui/joinery-ui/badges/score.svg)](https://glama.ai/mcp/connectors/com.joineryui/joinery-ui)
+  🔓 - Search Joinery UI shadcn components and SaaS screens, read props and usage, and get install steps.
 - [JSON to TOON](https://json2toon.co/mcp) `https://json2toon.co/api/mcp`
   [![JSON to TOON MCP connector](https://glama.ai/mcp/connectors/io.github.karta9821/json2toon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.karta9821/json2toon)
   🔓 - Convert JSON to TOON, a compact format that uses fewer LLM tokens, and decode TOON back to JSON.
