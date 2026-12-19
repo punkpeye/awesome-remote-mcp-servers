@@ -2816,6 +2816,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Qotien](https://qotien.fr) `https://app.qotien.fr/api/fiscal/v1/mcp`
   [![Qotien MCP connector](https://glama.ai/mcp/connectors/io.github.herve-coulon/tax-retirement/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.herve-coulon/tax-retirement)
   🔓 - French income tax, IFI, PER and 32 pension schemes, sourced to primary law and dated; x402 pay-per-call.
+- [QuantPulse x402](https://quantpulse.psyverse.fun) `https://quantpulse.psyverse.fun/mcp`
+  [![QuantPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/quantpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/quantpulse-x402)
+  🔓 - Zero-key BTC/ETH/SOL 60-minute probabilistic forecast, multi-asset RSI/EMA/ATR quant signals & Fear & Greed macro regime via MCP or x402 Base USDC.
 - [Quantral](https://quantral.com/mcp) `https://app.quantral.com/api/mcp`
   [![Quantral MCP connector](https://glama.ai/mcp/connectors/com.quantral/sentiment/badges/score.svg)](https://glama.ai/mcp/connectors/com.quantral/sentiment)
   🔐 - Per-stock sentiment scores, top signals, monthly recaps and the underlying mentions.
@@ -2933,6 +2936,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stoxly](https://www.stoxlyonline.com/mcp) `https://www.stoxlyonline.com/api/mcp`
   [![Stoxly MCP connector](https://glama.ai/mcp/connectors/io.github.wizard-exe/stoxly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wizard-exe/stoxly)
   🔓 - Free stock and ETF fundamental analysis: 10-criteria score, verdict, and key metrics for any ticker.
+- [SwapPulse x402](https://swappulse.psyverse.fun) `https://swappulse.psyverse.fun/mcp`
+  [![SwapPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/swappulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/swappulse-x402)
+  🔓 - Zero-key Base & EVM DEX swap quotes (KyberSwap/OpenOcean/ParaSwap), executable calldata, ERC-20 totalSupply() RPC & pool liquidity via MCP or x402 Base USDC.
 - [SwapWallet](https://swapwallet.app/docs/mcp) `https://swapwallet.app/mcp`
   [![SwapWallet MCP connector](https://glama.ai/mcp/connectors/app.swapwallet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.swapwallet/mcp)
   🔐 - Read balances, P&L and history; request swaps, transfers and withdrawals that the user approves in Telegram.
