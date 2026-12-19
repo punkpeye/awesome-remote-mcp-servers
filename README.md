@@ -2026,7 +2026,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [Zornade](https://zornade.com/mcp/) `https://mcp.zornade.com/mcp`
   [![Zornade MCP connector](https://glama.ai/mcp/connectors/io.github.zornade/zornade-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zornade/zornade-mcp)
-  🔑 - Italian cadastral and territorial data: parcels, geocoding, OMI valuations, risk layers and buildings.
+  🔓 - Italian cadastral and territorial data: parcels, geocoding, OMI values, risks and buildings; free API key for calls.
 
 ### 🎓 <a name="education"></a>Education
 
