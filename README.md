@@ -5054,6 +5054,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Quibbly](https://quibbly.co/linkedin-mcp) `https://server.quibbly.co/mcp`
   [![Quibbly MCP connector](https://glama.ai/mcp/connectors/co.quibbly/linkedin-inbox/badges/score.svg)](https://glama.ai/mcp/connectors/co.quibbly/linkedin-inbox)
   🔐 - Read your LinkedIn inbox, see who watched your videos, set follow-ups and draft replies you send yourself.
+- [Real Data](https://realdatahq.com/tech-stack-api) `https://realdatahq.com/mcp`
+  [![Real Data MCP connector](https://glama.ai/mcp/connectors/com.realdatahq/tech-stack/badges/score.svg)](https://glama.ai/mcp/connectors/com.realdatahq/tech-stack)
+  🔓 - Tech stack of any website with evidence and dates, DNS verified SaaS, email setup and companies using a technology.
 - [Realtimer](https://realtimer.ai/help/claude/) `https://realtimer.ai/api/mcp`
   [![Realtimer MCP connector](https://glama.ai/mcp/connectors/ai.realtimer/calls/badges/score.svg)](https://glama.ai/mcp/connectors/ai.realtimer/calls)
   🔐 - Read your saved sales call transcripts and AI summaries: find calls by client or topic and read them in full.
