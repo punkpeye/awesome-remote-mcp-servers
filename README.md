@@ -4276,6 +4276,11 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UGCfy AI](https://ugcfy.ai/mcp) `https://ugcfy.ai/api/mcp`
   [![UGCfy AI MCP connector](https://glama.ai/mcp/connectors/ai.ugcfy/ugcfy-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ugcfy/ugcfy-mcp)
   🔓 - Break down a TikTok or Reels ad and rewrite it for your product, plus UGC hooks, scripts and CPM.
+
+- [UpTraf](https://uptraf.com) `https://uptraf.com/api/mcp`
+  [![UpTraf MCP connector](https://glama.ai/mcp/connectors/com.uptraf/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.uptraf/mcp)
+  🔓 - Website traffic that shows up in SimilarWeb: audit a domain, quote and run campaigns; account tools need an API key.
+
 - [TubeText Ad Intelligence](https://apify.com/tubetext/meta-ad-library-videos) `https://mcp.apify.com/?tools=fetch-actor-details,tubetext/meta-ad-library-videos,tubetext/video-ad-analyzer,tubetext/shot-by-shot-video-analysis`
   [![TubeText Ad Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.LMSlay/tubetext-ad-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LMSlay/tubetext-ad-intelligence)
   🔐 - A brand's Facebook/Instagram ads from Meta Ad Library, plus AI teardowns of Meta and YouTube video ads.
