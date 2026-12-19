@@ -1272,6 +1272,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Atlantic Agentic Labs](https://docs.atlanticagenticlabs.com/mcp/public/) `https://ask.atlanticagenticlabs.com/mcp`
   [![Atlantic Agentic Labs MCP connector](https://glama.ai/mcp/connectors/com.atlanticagenticlabs/ask/badges/score.svg)](https://glama.ai/mcp/connectors/com.atlanticagenticlabs/ask)
   🔓 - Searches and reads LightHouse™ documentation and Atlantic's published items, with quoted passages and links.
+- [ATLAS](https://atlas-worker.hosamhosaam5.workers.dev/) `https://atlas-worker.hosamhosaam5.workers.dev/mcp/public`
+  [![ATLAS MCP connector](https://glama.ai/mcp/connectors/io.github.hosamhosaam5-ops/atlas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hosamhosaam5-ops/atlas)
+  🔓 - Free CSV/XLSX pre-import QA and email/domain verification previews, with paid x402 tiers.
 - [Ausca](https://ausca.com) `https://ausca.com/mcp`
   [![Ausca MCP connector](https://glama.ai/mcp/connectors/com.ausca/agent-services/badges/score.svg)](https://glama.ai/mcp/connectors/com.ausca/agent-services)
   🔓 - Pay per call for remote browsers, receive-only inboxes, OCR, document analysis, and media transcription.
