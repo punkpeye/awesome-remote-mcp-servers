@@ -3116,6 +3116,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Chef](https://agentchef.net) `https://agentchef.net/mcp`
   [![Agent Chef MCP connector](https://glama.ai/mcp/connectors/net.agentchef/agent-chef/badges/score.svg)](https://glama.ai/mcp/connectors/net.agentchef/agent-chef)
   🔐 - Weekly family dinner ballot: propose recipes, the household votes, and get a grocery list.
+- [Antojo](https://antojo.cambio-uruguay.com/desarrolladores) `https://menuapi.digitalshopuy.com/mcp`
+  [![Antojo MCP connector](https://glama.ai/mcp/connectors/com.cambio-uruguay.antojo/antojo/badges/score.svg)](https://glama.ai/mcp/connectors/com.cambio-uruguay.antojo/antojo)
+  🔓 - Restaurant menu prices in Uruguay: where a dish is sold, price ranges by city, and price changes.
 - [ask.recipes](https://ask.recipes) `https://mcp.ask.recipes/mcp`
   [![ask.recipes MCP connector](https://glama.ai/mcp/connectors/recipes.ask/ask-recipes/badges/score.svg)](https://glama.ai/mcp/connectors/recipes.ask/ask-recipes)
   🔐 - Recipe search, ingredient matching, nutrition filters and a private cookbook for any AI agent.
