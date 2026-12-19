@@ -536,6 +536,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Moodmark](https://moodmark.design/agents) `https://app.moodmark.design/mcp`
   [![Moodmark MCP connector](https://glama.ai/mcp/connectors/io.github.janvodvarka/moodmark/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.janvodvarka/moodmark)
   🔓 - Save websites with screenshots, palettes and fonts into a design reference library, then search and share it.
+- [MORYUNA Jewelry Designer](https://mcp.moryuna.com/) `https://mcp.moryuna.com/mcp`
+  [![MORYUNA Jewelry Designer MCP connector](https://glama.ai/mcp/connectors/com.moryuna.mcp/jewelry-designer/badges/score.svg)](https://glama.ai/mcp/connectors/com.moryuna.mcp/jewelry-designer)
+  🔓 - Design natural-stone bracelets and necklaces, explore gemstones, and open designs in 3D.
 - [Muro Paint Colors](https://usemuro.com/en/developers) `https://mcp.usemuro.com/mcp`
   [![Muro Paint Colors MCP connector](https://glama.ai/mcp/connectors/com.usemuro/paint-colors/badges/score.svg)](https://glama.ai/mcp/connectors/com.usemuro/paint-colors)
   🔓 - Search 51,000 real paint colors from 35 brands, look up codes and find cross-brand equivalents.
