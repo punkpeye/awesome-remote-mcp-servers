@@ -2161,6 +2161,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [thirdtrail](https://thirdtrail.life/docs/mcp/) `https://thirdtrail.life/mcp`
   [![thirdtrail MCP connector](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail)
   🔓 - Elevation-corrected sunrise, sunset, twilight, moon, solar irradiance, prayer and tide times; paid key to call tools.
+- [WeatherPulse x402](https://weather.psyverse.fun) `https://weather.psyverse.fun/mcp`
+  [![WeatherPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/weatherpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/weatherpulse-x402)
+  🔓 - Zero-API-key Open-Meteo global forecasts, US/EU AQI & 1-year climate anomaly trip-risk scoring via MCP & Base USDC x402.
 
 ### 📂 <a name="file-storage"></a>File Storage
 
