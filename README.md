@@ -5851,7 +5851,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
 - [Regal ID](https://regalid.com/docs/ai) `https://mcp.regalid.com`
   [![Regal ID MCP connector](https://glama.ai/mcp/connectors/com.regalid/regal-id/badges/score.svg)](https://glama.ai/mcp/connectors/com.regalid/regal-id)
-  🔐 - Create identity verification sessions, read results, screen sanctions and PEP lists, and send e-signing links.
+  🔓 - Create identity verification sessions, read results, screen sanctions and PEP lists, and send e-signing links.
 - [satledger](https://satledger.org) `https://api.satledger.org/mcp`
   [![satledger MCP connector](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt)
   🔓 - RFC 3161 timestamp over a digest you supply; USDC per call over x402, no account, verifies offline.
