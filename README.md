@@ -489,6 +489,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Designesy](https://www.designesy.org) `https://www.designesy.org/api/mcp`
   [![Designesy MCP connector](https://glama.ai/mcp/connectors/io.github.LE-VAI/designesy-org/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LE-VAI/designesy-org)
   🔓 - Scores any live URL against a 42-check design contract, validates DTCG tokens, and diffs two design systems.
+- [Detent UI](https://detentui.com/docs#mcp) `https://detentui.com/mcp`
+  [![Detent UI MCP connector](https://glama.ai/mcp/connectors/io.github.ds-spec/detent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ds-spec/detent)
+  🔓 - Finds, explains and installs shadcn React components for AI products, such as chat, approvals and diffs.
 - [Director's Lookbook](https://directorslookbook.app) `https://lookbook-mcp.riverroadlabs.workers.dev/mcp`
   [![Director's Lookbook MCP connector](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook)
   🔓 - 670+ named visual and music styles: deal a look for a feeling, get paste-ready image, video and Suno prompts.
