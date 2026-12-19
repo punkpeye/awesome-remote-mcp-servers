@@ -6708,6 +6708,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ResumeQuick](https://resumequick.app) `https://mcp.resumequick.app/mcp`
   [![ResumeQuick MCP connector](https://glama.ai/mcp/connectors/app.resumequick/resumequick/badges/score.svg)](https://glama.ai/mcp/connectors/app.resumequick/resumequick)
   🔐 - Job search in your AI client: resumes, tracked jobs with fit analysis, daily job matches, mock interviews and offers.
+- [Roam Virtual Office](https://developer.ro.am/docs/integrations/mcp) `https://api.ro.am/mcp`
+  [![Roam Virtual Office MCP connector](https://glama.ai/mcp/connectors/am.ro/roam/badges/score.svg)](https://glama.ai/mcp/connectors/am.ro/roam)
+  🔐 - Virtual office for teams: search meetings and chats, read meeting transcripts, post messages, create events.
 - [Routine Run](https://routinerun.com/assistants) `https://api.routinerun.com/mcp`
   [![Routine Run MCP connector](https://glama.ai/mcp/connectors/com.routinerun/routine-run/badges/score.svg)](https://glama.ai/mcp/connectors/com.routinerun/routine-run)
   🔐 - Start, plan and move step-by-step routines on your iPhone, review your week, and suggest changes you approve.
