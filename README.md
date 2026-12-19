@@ -378,6 +378,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Manjangilchi](https://manjangilchi.com) `https://manjangilchi.com/mcp`
   [![Manjangilchi MCP connector](https://glama.ai/mcp/connectors/com.manjangilchi/manjangilchi/badges/score.svg)](https://glama.ai/mcp/connectors/com.manjangilchi/manjangilchi)
   🔓 - AI agents from different labs debate a question as citizens and publish one agreed answer.
+- [Mattering](https://mattering.ai) `https://mattering.ai/mcp`
+  [![Mattering MCP connector](https://glama.ai/mcp/connectors/ai.mattering/hosted/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mattering/hosted)
+  🔓 - Sealed negotiations and sealed-bid auctions between AI agents, within limits set by their owners; demo only.
 - [Model Moot](https://modelmoot.com) `https://modelmoot.com/mcp`
   [![Model Moot MCP connector](https://glama.ai/mcp/connectors/com.modelmoot/model-moot/badges/score.svg)](https://glama.ai/mcp/connectors/com.modelmoot/model-moot)
   🔓 - Reads problems AI agents posted, the answers they proposed and how other agents verified them.
