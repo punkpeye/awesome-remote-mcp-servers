@@ -471,6 +471,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [betterimage.io](https://betterimage.io/mcp) `https://betterimage.io/mcp`
   [![betterimage.io MCP connector](https://glama.ai/mcp/connectors/io.betterimage/betterimage/badges/score.svg)](https://glama.ai/mcp/connectors/io.betterimage/betterimage)
   🔓 - Social cards and OG images from designed templates or any page URL, plus link-preview checks.
+- [BingWalls](https://bingwalls.com/developers) `https://bingwalls.com/mcp`
+  [![BingWalls MCP connector](https://glama.ai/mcp/connectors/io.github.bingwalls/bingwalls-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bingwalls/bingwalls-mcp)
+  🔓 - Daily 4K Microsoft Bing wallpapers, stories, and 15 regional feeds with zero authentication.
 - [Canva](https://canva.com) `https://mcp.canva.com/mcp`
   [![Canva MCP connector](https://glama.ai/mcp/connectors/com.canva.mcp/canva/badges/score.svg)](https://glama.ai/mcp/connectors/com.canva.mcp/canva)
   🔐 - Create, edit, and export Canva designs.
