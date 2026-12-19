@@ -945,6 +945,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SendFaxFast](https://sendfaxfast.com/ai-connect.html) `https://sendfaxfast.com/api/mcp.php`
   [![SendFaxFast MCP connector](https://glama.ai/mcp/connectors/com.sendfaxfast/fax/badges/score.svg)](https://glama.ai/mcp/connectors/com.sendfaxfast/fax)
   🔓 - Send real faxes (PDF/JPG/photo) from AI chat to the US, Canada, Australia, New Zealand and 39 more countries.
+- [SendHQ](https://sendhq.app/ai-agents/) `https://app.sendhq.app/mcp`
+  [![SendHQ MCP connector](https://glama.ai/mcp/connectors/app.sendhq.app/send-hq/badges/score.svg)](https://glama.ai/mcp/connectors/app.sendhq.app/send-hq)
+  🔑 - Send transactional email from verified domains and check delivery status.
 - [Sending](https://sending.dev) `https://sending.dev/api/mcp`
   [![Sending MCP connector](https://glama.ai/mcp/connectors/dev.sending/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sending/mcp)
   🔐 - Email, WhatsApp and Telegram for agents: send, campaigns, automations, contacts, agent inboxes.
