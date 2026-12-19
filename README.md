@@ -3053,6 +3053,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Wellspent](https://find.wellspent.co) `https://api.wellspent.co/mcp`
   [![Wellspent MCP connector](https://glama.ai/mcp/connectors/co.wellspent/advisors/badges/score.svg)](https://glama.ai/mcp/connectors/co.wellspent/advisors)
   🔓 - Search 24,500+ fee-only financial advisors in the US and Canada by location, specialty, and client type.
+- [WhalePulse x402](https://whalepulse.psyverse.fun) `https://whalepulse.psyverse.fun/mcp`
+  [![WhalePulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/whalepulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/whalepulse-x402)
+  🔓 - Zero-API-key Polymarket Data API v2 smart-money leaderboard, wallet PnL/HHI dossier & multi-whale consensus.
 - [WhereItGoes](https://whereitgoes.money/connect-ai) `https://api.whereitgoes.money/api/mcp`
   [![WhereItGoes MCP connector](https://glama.ai/mcp/connectors/money.whereitgoes/portfolio/badges/score.svg)](https://glama.ai/mcp/connectors/money.whereitgoes/portfolio)
   🔐 - Your own crypto portfolio across exchanges and wallets: holdings, history, FIFO P&L, fees and income. Read-only.
