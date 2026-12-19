@@ -6447,6 +6447,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Portmans Motor Lodge](https://www.portmans.co.nz/) `https://portmans-mcp.portmanshastings.workers.dev/mcp`
   [![Portmans Motor Lodge MCP connector](https://glama.ai/mcp/connectors/io.github.briandoylenz/portmans-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.briandoylenz/portmans-mcp)
   🔓 - Hotel availability, public BAR rates, and a direct booking link for Portmans Motor Lodge in Hastings, New Zealand.
+- [Prefy](https://prefy.com/mcp) `https://mcp.prefy.com/`
+  [![Prefy MCP connector](https://glama.ai/mcp/connectors/com.prefy/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.prefy/mcp)
+  🔓 - Search flights, hotels and restaurants without sign-in, plus OAuth 2.1 concierge request tools.
 - [PriceWin](https://www.price.win/) `https://mcp.price.win/mcp`
   [![PriceWin MCP connector](https://glama.ai/mcp/connectors/win.price/pricewin/badges/score.svg)](https://glama.ai/mcp/connectors/win.price/pricewin)
   🔓 - Compare live hotel and flight prices across Booking.com, Agoda, Trip.com and Traveloka, in USD.
