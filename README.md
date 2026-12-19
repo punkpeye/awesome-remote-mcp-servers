@@ -5222,6 +5222,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agentready.ch](https://agentready.ch/en) `https://agentready.ch/api/mcp`
   [![agentready.ch MCP connector](https://glama.ai/mcp/connectors/ch.agentready/swiss-company-directory/badges/score.svg)](https://glama.ai/mcp/connectors/ch.agentready/swiss-company-directory)
   🔓 - Search Swiss companies by trade and town, read sourced profiles, and list a firm for free.
+- [AiHub](https://aihub.com/developers) `https://aihub.com/mcp`
+  [![AiHub MCP connector](https://glama.ai/mcp/connectors/com.aihub/aihub/badges/score.svg)](https://glama.ai/mcp/connectors/com.aihub/aihub)
+  🔐 🔑 - Source-audited AI news, model pricing & benchmark comparisons, calibrated source scorecards, and 195+ entity timelines.
 - [Ambolt](https://ambolt.dev) `https://api.ambolt.dev/mcp`
   [![Ambolt MCP connector](https://glama.ai/mcp/connectors/dev.ambolt/ambolt/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ambolt/ambolt)
   🔓 - Company registers, tenders, rates and on-chain facts, with source and date on every answer.
