@@ -897,7 +897,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
 - [MadeAgentic](https://madeagentic.com/docs/mcp) `https://mcp.madeagentic.com/mcp`
   [![MadeAgentic MCP connector](https://glama.ai/mcp/connectors/com.madeagentic/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.madeagentic/mcp)
-  🔓 - Create a live AI website chatbot from any public URL with no API key, or manage claimed agents with a Bearer key.
+  🔓 - AI receptionist and website chatbot: create a live chatbot from any public URL with no API key, or manage claimed agents with a Bearer key.
 - [Mailbox MCP](https://mailbox-mcp.com) `https://mcp.mailbox-mcp.com/db/mcp`
   [![Mailbox MCP MCP connector](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp)
   🔐 - Read, search, file, draft and send email in your own Gmail, Outlook, Microsoft 365, iCloud or IMAP inbox.
