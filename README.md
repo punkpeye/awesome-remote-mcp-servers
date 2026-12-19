@@ -5899,7 +5899,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   
 - [ToolShield Audit](https://app.toolshield-audit.workers.dev/) `https://app.toolshield-audit.workers.dev/mcp`
   [![ToolShield Audit MCP connector](https://glama.ai/mcp/connectors/io.github.lazarus426666/toolshield-audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lazarus426666/toolshield-audit)
-  🔓 - Deterministic MCP security scanner: tool poisoning, injection, SSRF and schema checks with JSON, Markdown and SARIF 2.1.0 output; stdio + remote HTTP.
+  🔓 - Remote MCP security audit: tool lists, agent rules, Dockerfiles, GitHub Actions; graded findings.
 
 ### 📣 <a name="social-media"></a>Social Media
 
