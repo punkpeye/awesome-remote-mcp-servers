@@ -6701,10 +6701,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Job search in your AI client: resumes, tracked jobs with fit analysis, daily job matches, mock interviews and offers.
 - [RhinoBid](https://bid.rhinotenders.com/integrations) `https://mcp.rhinotenders.com/bid`
   [![RhinoBid MCP connector](https://glama.ai/mcp/connectors/com.rhinotenders/rhinobid-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.rhinotenders/rhinobid-mcp)
-  🔑 - Manage public tender bid workspaces, compliance vaults, BOAMP/TED search, DUME XML, and bid team orchestration.
+  🔓 🔑 - Manage public tender bid workspaces, compliance vaults, BOAMP/TED search, DUME XML, and bid team orchestration (public discovery, API key for execution).
 - [RhinoTenders Sourcing](https://sourcing.rhinotenders.com/integration) `https://mcp.rhinotenders.com/sourcing`
   [![RhinoTenders Sourcing MCP connector](https://glama.ai/mcp/connectors/com.rhinotenders/sourcing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.rhinotenders/sourcing-mcp)
-  🔑 🔐 - Manage B2B e-Sourcing: supplier panels, KYB verification, company library, and draft-by-default RFP workflows.
+  🔓 🔑 🔐 - Manage B2B e-Sourcing: supplier panels, KYB verification, company library, and draft-by-default RFP workflows (public discovery, OAuth 2.1 or API key for execution).
 - [Routine Run](https://routinerun.com/assistants) `https://api.routinerun.com/mcp`
   [![Routine Run MCP connector](https://glama.ai/mcp/connectors/com.routinerun/routine-run/badges/score.svg)](https://glama.ai/mcp/connectors/com.routinerun/routine-run)
   🔐 - Start, plan and move step-by-step routines on your iPhone, review your week, and suggest changes you approve.
