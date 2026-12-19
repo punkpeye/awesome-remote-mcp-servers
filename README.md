@@ -2371,6 +2371,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BLIA — Bank Product Terms](https://www.bliahub.com) `https://mcp.bliahub.com/mcp`
   [![BLIA — Bank Product Terms MCP connector](https://glama.ai/mcp/connectors/com.bliahub/blia-catalogue/badges/score.svg)](https://glama.ai/mcp/connectors/com.bliahub/blia-catalogue)
   🔓 - Bank account terms as banks publish them, dated: fees, waivers, offers. Read-only. Canada today.
+- [BrasilPulse x402](https://brasil.psyverse.fun) `https://brasil.psyverse.fun/mcp`
+  [![BrasilPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/brasilpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/brasilpulse-x402)
+  🔓 - Zero-API-key Brazil CNPJ corporate due diligence (BrasilAPI + ReceitaWS), CEP/IBGE + Mercosul NCM & Selic/CDI/ISPB Pix banks via MCP & Base USDC x402.
 - [BrinkerAdvisor Rates](https://mcp.brinkeradvisor.com/support) `https://mcp.brinkeradvisor.com/mcp`
   [![BrinkerAdvisor Rates MCP connector](https://glama.ai/mcp/connectors/com.brinkeradvisor.mcp/brinker-advisor-rates/badges/score.svg)](https://glama.ai/mcp/connectors/com.brinkeradvisor.mcp/brinker-advisor-rates)
   🔓 - Compare CD, money-market and Treasury rates from public records and build illustrative ladders.
