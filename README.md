@@ -3380,6 +3380,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Rolepeach](https://rolepeach.com) `https://rolepeach.com/mcp`
+  [![Rolepeach MCP connector](https://glama.ai/mcp/connectors/com.rolepeach/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.rolepeach/jobs)
+  🔓 🔐 - Search US jobs and internships, compare posted pay, and have Peach write each application from your résumé.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
