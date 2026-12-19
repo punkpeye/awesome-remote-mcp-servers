@@ -1976,6 +1976,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Store Canary](https://storecanary.app/mcp) `https://mcp.storecanary.app/mcp`
   [![Store Canary MCP connector](https://glama.ai/mcp/connectors/io.github.erikras/store-canary/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.erikras/store-canary)
   🔓 - Free read-only WooCommerce store checks: SSL, exposed files, SEO basics, speed, products and store policies.
+- [Tanqory Partners](https://docs.tanqory.com/connectors/) `https://mcp.tanqory.com/partners`
+  [![Tanqory Partners MCP connector](https://glama.ai/mcp/connectors/com.tanqory.mcp/partners/badges/score.svg)](https://glama.ai/mcp/connectors/com.tanqory.mcp/partners)
+  🔐 - Read partner organizations, themes, checks and development stores with role-based OAuth access.
+- [Tanqory Store](https://docs.tanqory.com/connectors/) `https://mcp.tanqory.com`
+  [![Tanqory Store MCP connector](https://glama.ai/mcp/connectors/com.tanqory.mcp/store/badges/score.svg)](https://glama.ai/mcp/connectors/com.tanqory.mcp/store)
+  🔐 - Read store products, inventory and themes through merchant-approved OAuth access.
 - [teas.co.uk](https://teas.co.uk/ai/) `https://teas.co.uk/mcp`
   [![teas.co.uk MCP connector](https://glama.ai/mcp/connectors/uk.co.teas/shop/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.teas/shop)
   🔓 - Search, compare and buy tea, coffee and hot chocolate from a UK shop; sign in to track orders.
