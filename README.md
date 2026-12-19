@@ -850,6 +850,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Atendio](https://atendio.co/conecta-tu-claude) `https://atendio.co/api/mcp`
   [![Atendio MCP connector](https://glama.ai/mcp/connectors/co.atendio/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.atendio/mcp)
   🔐 - Read WhatsApp conversations and analytics, and manage the rules of a business's AI WhatsApp assistant.
+- [Bond](https://www.bondbot.gg/mcp) `https://mcp.bondbot.gg/mcp`
+  [![Bond MCP connector](https://glama.ai/mcp/connectors/io.github.Nirlep5252/bond-discord-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nirlep5252/bond-discord-mcp)
+  🔐 - Manage a Discord server's channels, roles, permissions, messages, events and moderation as the signed-in member.
 - [BumbleBox](https://bumblebox.ai/integrations) `https://api.bumblebox.ai/api/mcp`
   [![BumbleBox MCP connector](https://glama.ai/mcp/connectors/ai.bumblebox/mail/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bumblebox/mail)
   🔓 - Search, triage and draft replies across Gmail, Outlook and IMAP mailboxes; sending only at the level you set.
