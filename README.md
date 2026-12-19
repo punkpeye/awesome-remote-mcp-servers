@@ -4170,6 +4170,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Revup](https://revup.com/docs/mcp/) `https://revup.com/mcp`
   [![Revup MCP connector](https://glama.ai/mcp/connectors/com.revup/revup/badges/score.svg)](https://glama.ai/mcp/connectors/com.revup/revup)
   🔐 - Create, customize, preview and report on sweepstakes, contests, forms, surveys, quizzes and other promotions.
+- [Right Suite](https://www.rightsuite.co/mcp) `https://www.rightsuite.co/api/mcp`
+  [![Right Suite MCP connector](https://glama.ai/mcp/connectors/co.rightsuite/right-suite/badges/score.svg)](https://glama.ai/mcp/connectors/co.rightsuite/right-suite)
+  🔐 - Test a price, landing page, cold email or ad on simulated buyers before you launch.
+
 - [RoboDebut](https://robodebut.com) `https://robodebut.com/api/mcp`
   [![RoboDebut MCP connector](https://glama.ai/mcp/connectors/com.robodebut/submissions/badges/score.svg)](https://glama.ai/mcp/connectors/com.robodebut/submissions)
   🔓 - Submit projects for manual review; homepage badge and private email required; built by LinkBunny's founder.
