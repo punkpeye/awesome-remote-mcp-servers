@@ -1747,6 +1747,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool for OpenSCAD](https://pagespool.com) `https://api.pagespool.com/mcp/openscad/`
+  [![Pagespool for OpenSCAD MCP connector](https://glama.ai/mcp/connectors/com.pagespool/openscad/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/openscad)
+  🔐 - Hosted OpenSCAD: turn OpenSCAD code or a .scad file into an STL or 3MF model, with a picture.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
