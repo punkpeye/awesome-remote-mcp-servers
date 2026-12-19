@@ -4482,7 +4482,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Make UGC videos for mobile apps with AI influencers who keep the same face.
 - [ClipVault](https://clipvaultsave.com/api) `https://clipvaultsave.com/mcp`
   [![ClipVault MCP connector](https://glama.ai/mcp/connectors/com.clipvaultsave/clipvault/badges/score.svg)](https://glama.ai/mcp/connectors/com.clipvaultsave/clipvault)
-  🔓 - Resolve public video links from TikTok, Douyin, Instagram and 33 platforms into direct media URLs and metadata; free tier needs no API key.
+  🔓 - Resolve public video links from 37 platforms into direct media URLs; free, no API key needed.
 - [CrateWire](https://cratewire.com) `https://cratewire.com/mcp`
   [![CrateWire MCP connector](https://glama.ai/mcp/connectors/com.cratewire/cratewire/badges/score.svg)](https://glama.ai/mcp/connectors/com.cratewire/cratewire)
   🔐 - Find the tracks DJs play in Instagram, TikTok and set links; follow DJs, scan link lists and read your Radar.
