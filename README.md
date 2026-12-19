@@ -808,6 +808,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [spawnpoint](https://getspawnpoint.com) `https://app.getspawnpoint.com/mcp`
   [![spawnpoint MCP connector](https://glama.ai/mcp/connectors/com.getspawnpoint/spawnpoint/badges/score.svg)](https://glama.ai/mcp/connectors/com.getspawnpoint/spawnpoint)
   🔐 - Deploy the small apps an agent builds to a live HTTPS link, private by default and shared by email like a Google Doc.
+- [Spheron](https://www.spheron.network/features/agent-gpu-sandbox/) `https://connect.spheron.ai/mcp`
+  [![Spheron MCP connector](https://glama.ai/mcp/connectors/ai.spheron/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.spheron/mcp)
+  🔐 - Find GPU offers, deploy and manage GPU VMs and sandboxes, and run commands on them, with per-connection spend limits.
 - [Symbioza](https://symbioza.dev) `https://symbioza.dev/mcp`
   [![Symbioza MCP connector](https://glama.ai/mcp/connectors/dev.symbioza/symbioza/badges/score.svg)](https://glama.ai/mcp/connectors/dev.symbioza/symbioza)
   🔐 - Run a GPU job under a hard dollar cap and collect the files it writes.
