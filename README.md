@@ -2562,6 +2562,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gloom](https://gloom.sh/docs/mcp) `https://api.gloom.sh/mcp`
   [![Gloom MCP connector](https://glama.ai/mcp/connectors/sh.gloom.api/gloom-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/sh.gloom.api/gloom-mcp)
   🔐 - US stock research: real-time quotes, financials, options flow, SEC filings, 13F, macro and news; tools need a paid plan.
+- [GoInsider](https://goinsider.kr/developers/agent/mcp/) `https://agent.goinsider.kr/mcp`
+  [![GoInsider MCP connector](https://glama.ai/mcp/connectors/kr.goinsider/goinsider/badges/score.svg)](https://glama.ai/mcp/connectors/kr.goinsider/goinsider)
+  🔓 - KR (DART), US (SEC), JP (EDINET) filings, insider trades, ETF flows, supply chain & macro; 3 free/day, Pro or x402.
 - [GrantIQ](https://mcp.grantiq.us) `https://mcp.grantiq.us/mcp/`
   [![GrantIQ MCP connector](https://glama.ai/mcp/connectors/io.github.bch1212/mcp-grantiq/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bch1212/mcp-grantiq)
   🔓 - Search Grants.gov opportunities, SAM.gov contracts, agencies, deadlines, matches, and federal award history.
