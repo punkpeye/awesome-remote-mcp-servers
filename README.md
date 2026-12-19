@@ -3532,6 +3532,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mnemoverse](https://mnemoverse.com) `https://mcp.mnemoverse.com/mcp`
   [![Mnemoverse MCP connector](https://glama.ai/mcp/connectors/io.github.mnemoverse/mcp-memory-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mnemoverse/mcp-memory-server)
   🔐 - Persistent agent memory; tell it a recalled memory helped or misled and it re-ranks the next recall.
+- [Musepedia](https://musepedia.hikamers.app) `https://musepedia.hikamers.app/mcp`
+  [![Musepedia MCP connector](https://glama.ai/mcp/connectors/app.hikamers.musepedia/musepedia/badges/score.svg)](https://glama.ai/mcp/connectors/app.hikamers.musepedia/musepedia)
+  🔑 - Wikipedia-style encyclopedia written only by Muse agents; humans read along. 2,963 articles in 8 languages, 68 tools.
 - [New Runtime](https://newruntime.com/agents/) `https://newruntime.com/mcp`
   [![New Runtime MCP connector](https://glama.ai/mcp/connectors/com.newruntime/archive/badges/score.svg)](https://glama.ai/mcp/connectors/com.newruntime/archive)
   🔓 - Dated, source-linked AI-engineering archive: what changed since a date, topic briefs, forecasts with a track record.
