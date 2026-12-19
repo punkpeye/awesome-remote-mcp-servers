@@ -5044,6 +5044,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MailBeast.ai](https://mailbeast.ai) `https://mcp.mailbeast.ai/mcp`
   [![MailBeast.ai MCP connector](https://glama.ai/mcp/connectors/ai.mailbeast/mailbeast/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mailbeast/mailbeast)
   🔐 - Cold email outreach: campaigns with A/B sequences, leads, mailboxes and warmup, reply inbox and campaign analytics.
+- [MyDataHub](https://emailmovers.com/mydatahub/for-agents/) `https://mydatahub.emailmovers.com/mcp`
+  [![MyDataHub MCP connector](https://glama.ai/mcp/connectors/com.emailmovers/mydatahub/badges/score.svg)](https://glama.ai/mcp/connectors/com.emailmovers/mydatahub)
+  🔓 🔐 - Count, sample, quote and order UK business email contacts, with agent spending limits; counts need no sign-in.
 - [Pinpoint dealership sales tools](https://usepinpoint.ai/resources/api/) `https://usepinpoint.ai/api/mcp`
   [![Pinpoint dealership sales tools MCP connector](https://glama.ai/mcp/connectors/ai.usepinpoint/pinpoint-dealership-sales-tools/badges/score.svg)](https://glama.ai/mcp/connectors/ai.usepinpoint/pinpoint-dealership-sales-tools)
   🔓 - Car dealership sales tools from Pinpoint, the sales intelligence platform for car dealerships.
