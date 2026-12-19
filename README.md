@@ -468,6 +468,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Better Design](https://better-design.com) `https://better-design.com/api/mcp`
   [![Better Design MCP connector](https://glama.ai/mcp/connectors/io.github.marvkr/better-design/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.marvkr/better-design)
   🔐 - Design systems, UI and UX principles, icons and UI review for AI coding agents.
+- [Bump.fm Artist Audio Tools](https://tools-bump-fm.vercel.app/mcp) `https://tools-bump-fm.vercel.app/api/mcp`
+  🔐 - 16 non-AI artist audio DSP tools (EBU R128 LUFS loudness, BPM/Key & Camelot, 7-point release audit, split sheets, 9-pad beat chopper, audio-to-MIDI, and 15s viral hooks). Free Bump.fm Artist Account required via OAuth 2.1.
 - [betterimage.io](https://betterimage.io/mcp) `https://betterimage.io/mcp`
   [![betterimage.io MCP connector](https://glama.ai/mcp/connectors/io.betterimage/betterimage/badges/score.svg)](https://glama.ai/mcp/connectors/io.betterimage/betterimage)
   🔓 - Social cards and OG images from designed templates or any page URL, plus link-preview checks.
