@@ -718,6 +718,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Deploy and operate Kubernetes: build or import clusters, ship apps, read logs and metrics, and triage CVEs.
 - [briq](https://briq.cloud) `https://api.briq.cloud/mcp`
   [![briq MCP connector](https://glama.ai/mcp/connectors/cloud.briq/briq/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.briq/briq)
+- [ArtifactDeploy](https://artifactdeploy.com/?via=awesome-remote-mcp) `https://mcp.artifactdeploy.com/mcp`
+  [![ArtifactDeploy MCP connector](https://glama.ai/mcp/connectors/com.artifactdeploy/artifactdeploy/badges/score.svg)](https://glama.ai/mcp/connectors/com.artifactdeploy/artifactdeploy)
+  🔐 - Deploy websites, forms and dashboards that Claude builds to your own domain with HTTPS, and update them from chat.
   🔐 - Give an agent a sandbox to run code in, Postgres, Redis or any Docker image, each on a microVM that sleeps when idle.
 - [Cloud World Model](https://www.cloudworldmodel.ai/mcp-quickstart) `https://www.cloudworldmodel.ai/mcp`
   [![Cloud World Model MCP connector](https://glama.ai/mcp/connectors/ai.cloudworldmodel/cloud-world-model/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cloudworldmodel/cloud-world-model)
