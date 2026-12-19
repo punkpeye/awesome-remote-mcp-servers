@@ -3200,6 +3200,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Chessigma](https://www.chessigma.com/developers/mcp) `https://www.chessigma.com/api/mcp`
   [![Chessigma MCP connector](https://glama.ai/mcp/connectors/com.chessigma/chessigma/badges/score.svg)](https://glama.ai/mcp/connectors/com.chessigma/chessigma)
   🔓 - Chess opening guides, FEN and PGN checks, the daily puzzle, Elo estimates and Chess.com or Lichess game review links.
+- [Collected Games](https://collected.games/connect/) `https://collected.games/mcp`
+  [![Collected Games MCP connector](https://glama.ai/mcp/connectors/games.collected/collected-games/badges/score.svg)](https://glama.ai/mcp/connectors/games.collected/collected-games)
+  🔐 - Search a video game catalog and manage your own collection: add and edit games, import lists, save recommendations.
 - [Creative Cult](https://creativecult.digital) `https://creativecult.digital/mcp`
   [![Creative Cult MCP connector](https://glama.ai/mcp/connectors/digital.creativecult/research/badges/score.svg)](https://glama.ai/mcp/connectors/digital.creativecult/research)
   🔓 - Player-review data on new video games: daily recommend share, findings, best-of lists and a release calendar.
