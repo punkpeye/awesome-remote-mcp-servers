@@ -2305,6 +2305,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Extra Chain Intel](https://extra-chain-intel.extra-toolforge-4fba.workers.dev) `https://extra-chain-intel.extra-toolforge-4fba.workers.dev/mcp`
+  [![Extra Chain Intel MCP connector](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-chain-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-chain-intel)
+  🔓 - Live crypto KYT, DeFi yields, token security and SEC EDGAR filings at $0.004 USDC via x402.
+- [Extra Market Pulse](https://extra-market-pulse.extra-toolforge-4fba.workers.dev) `https://extra-market-pulse.extra-toolforge-4fba.workers.dev/mcp`
+  [![Extra Market Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-market-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-market-pulse)
+  🔓 - Live perps funding and arb, Deribit options IV, domain agent-readiness and OSV CVE OSINT via x402.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -5328,6 +5334,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Exa](https://exa.ai) `https://mcp.exa.ai/mcp`
   [![Exa MCP connector](https://glama.ai/mcp/connectors/ai.exa/exa/badges/score.svg)](https://glama.ai/mcp/connectors/ai.exa/exa)
   🔓 - Neural web search that returns full page contents.
+- [Extra Enterprise Intel](https://extra-enterprise-intel.extra-toolforge-4fba.workers.dev) `https://extra-enterprise-intel.extra-toolforge-4fba.workers.dev/mcp`
+  [![Extra Enterprise Intel MCP connector](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-enterprise-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-enterprise-intel)
+  🔓 - Live KYB (GLEIF LEI), TPRM vendor trust, OSS due diligence, SARIF audit and sanctions checks via x402.
+- [Extra World Pulse](https://extra-world-pulse.extra-toolforge-4fba.workers.dev) `https://extra-world-pulse.extra-toolforge-4fba.workers.dev/mcp`
+  [![Extra World Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-world-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-world-pulse)
+  🔓 - Live token risk verdict, SEC EDGAR filings, ECB FX rates, IP intel and weather at $0.004 USDC via x402.
 - [file2markdown](https://www.file2markdown.ai) `https://mcp.file2markdown.ai/mcp`
   [![file2markdown MCP connector](https://glama.ai/mcp/connectors/ai.file2markdown/file2markdown/badges/score.svg)](https://glama.ai/mcp/connectors/ai.file2markdown/file2markdown)
   🔓 - Convert PDFs, Office files and web pages to clean Markdown by URL or base64; 5 free a day, Pro key for more.
@@ -5736,6 +5748,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EdgeScope](https://edge-compliance-node.org) `https://edge-compliance-node.org/mcp`
   [![EdgeScope MCP connector](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar/badges/score.svg)](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar)
   🔓 - Certificate Transparency inventory and watches, TLS and website evidence, and a script drift demo.
+- [Extra Inbox Guard](https://extra-inbox-guard.extra-toolforge-4fba.workers.dev) `https://extra-inbox-guard.extra-toolforge-4fba.workers.dev/mcp`
+  [![Extra Inbox Guard MCP connector](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-inbox-guard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-inbox-guard)
+  🔓 - Deterministic prompt-injection firewall and text sanitizer for AI agents; free demo plus x402 USDC.
+- [Extra Shield](https://extra-shield.gangkor1991.workers.dev) `https://extra-shield.gangkor1991.workers.dev/mcp`
+  [![Extra Shield MCP connector](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-shield/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bgdnkor/extra-shield)
+  🔓 - Base/EVM token risk verdicts, wallet intel, DEX pool radar and x402 endpoint audits.
 - [Fencer Intel](https://intel.fencer.dev) `https://intel.fencer.dev/mcp`
   [![Fencer Intel MCP connector](https://glama.ai/mcp/connectors/dev.fencer/intel/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fencer/intel)
   🔓 - Search a free merged vulnerability feed, get one CVE, list a live feed, or check a lockfile.
