@@ -3100,7 +3100,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Family budget for couples: read spending, budget pace, bills and balances; add or fix entries if allowed.
 - [Younesa](https://younesa.com) `https://mcp.younesa.com/mcp`
   [![Younesa MCP connector](https://glama.ai/mcp/connectors/com.younesa/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.younesa/mcp)
-  🔐 - 25 read-only tools for US SEC EDGAR filings, XBRL statements, restatements, ratios, prices, macro and GPU data.
+  🔓 - 25 read-only US SEC EDGAR, XBRL, restatement, ratio, price, macro and GPU tools; tool calls need OAuth or a key.
 
 - [Zolva](https://zolvaagent.app/docs/mcp) `https://zolvaagent.app/mcp`
   [![Zolva MCP connector](https://glama.ai/mcp/connectors/app.zolvaagent/zolva/badges/score.svg)](https://glama.ai/mcp/connectors/app.zolvaagent/zolva)
