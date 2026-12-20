@@ -5855,6 +5855,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ScanMalware](https://scanmalware.com) `https://mcp.scanmalware.com/mcp`
   [![ScanMalware MCP connector](https://glama.ai/mcp/connectors/com.scanmalware.mcp/scanmalware-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.scanmalware.mcp/scanmalware-mcp)
   🔓 - Scan URLs in a sandboxed browser and pivot across past scans by domain, IP, ASN or fingerprint.
+- [Scavenger Security Labs](https://api.leanupjs.org/) `https://api.leanupjs.org/mcp`
+  [![Scavenger Security Labs MCP connector](https://glama.ai/mcp/connectors/org.leanupjs.api/scavenger-security-labs/badges/score.svg)](https://glama.ai/mcp/connectors/org.leanupjs.api/scavenger-security-labs)
+  🔓 - Run 8 read-only Web3, Solana/EVM token, URL, supply-chain, MCP, and DNS security scanners over x402.
 - [ScreenSeal](https://apify.com/wthall05/screenseal-screen) `https://screenseal-mcp.agent-tollbooth.workers.dev/mcp`
   [![ScreenSeal MCP connector](https://glama.ai/mcp/connectors/io.github.wthall05/screenseal-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wthall05/screenseal-mcp)
   🔓 - Sanctions-screening signal for AI agents: check a person or organization against OFAC and EU lists.
@@ -6238,6 +6241,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NexTool MCP for GLPI](https://nextoolsolutions.com/mcp) `https://mcp.nextoolsolutions.com/mcp`
   [![NexTool MCP for GLPI MCP connector](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi/badges/score.svg)](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi)
   🔐 - Search, create and update GLPI tickets, ITIL problems and changes, assets and knowledge base.
+- [Optanik](https://optanik.com/integrations/mcp) `https://app.optanik.com/mcp`
+  [![Optanik MCP connector](https://glama.ai/mcp/connectors/io.github.Optanik/optanik/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Optanik/optanik)
+  🔐 - RMM for IT teams and MSPs: devices, patches, BitLocker keys, help desk tickets and passwords on Windows, Linux, macOS.
 - [ORYKSA AI Employees](https://mcp.oryksa.com) `https://mcp.oryksa.com`
   [![ORYKSA AI Employees MCP connector](https://glama.ai/mcp/connectors/com.oryksa/ai-employees/badges/score.svg)](https://glama.ai/mcp/connectors/com.oryksa/ai-employees)
   🔐 - Add an AI support agent to the site you build: it learns every page and answers visitors by chat and voice.
@@ -6267,6 +6273,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [Chao Roaming](https://chaoroaming.com/en/ai-assistants) `https://chaoroaming.com/mcp`
+  [![Chao Roaming MCP connector](https://glama.ai/mcp/connectors/com.chaoroaming/esim/badges/score.svg)](https://glama.ai/mcp/connectors/com.chaoroaming/esim)
+  🔓 - Live prepaid travel eSIM plans and prices for 200+ destinations, multi-country trip plans, phone eSIM compatibility and buy links (read-only).
 - [Seoulpin](https://seoulpin.com/booking-help/) `https://seoulpin.com/mcp`
   [![Seoulpin MCP connector](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge/badges/score.svg)](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge)
   🔓 - Free Seoul local guide, open pharmacy finder, live Naver itinerary checker, and Korean booking concierge.
@@ -6315,9 +6324,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cartagena Trip Planner](https://cartagena.info/ai-assistants/) `https://cartagena.info/mcp`
   [![Cartagena Trip Planner MCP connector](https://glama.ai/mcp/connectors/info.cartagena/cartagena-trip-planner/badges/score.svg)](https://glama.ai/mcp/connectors/info.cartagena/cartagena-trip-planner)
   🔓 - Cartagena, Colombia day plans, cruise days ashore, islands, areas, months, fees and transport.
-- [Chao Roaming](https://chaoroaming.com/en) `https://chaoroaming.com/mcp`
-  [![Chao Roaming MCP connector](https://glama.ai/mcp/connectors/com.chaoroaming/esim/badges/score.svg)](https://glama.ai/mcp/connectors/com.chaoroaming/esim)
-  🔓 - Travel eSIM plans for 200+ destinations: search plans, price multi-country trips and check phone eSIM support.
 - [CheapCarRent search](https://cheapcarent.com) `https://cheapcarent.com/mcp`
   [![CheapCarRent search MCP connector](https://glama.ai/mcp/connectors/com.cheapcarent/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.cheapcarent/search)
   🔓 - Search car rental offers by city or airport and dates, with live prices and a link to each offer.
@@ -6570,6 +6576,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Bramvia](https://bramvia.net/mcp-server) `https://bramvia.net/mcp`
   [![Bramvia MCP connector](https://glama.ai/mcp/connectors/net.bramvia/bramvia/badges/score.svg)](https://glama.ai/mcp/connectors/net.bramvia/bramvia)
   🔓 - Business Central knowledge, NAV lifecycle dates, ERP migration estimates and compliance deadlines.
+- [brifta](https://brifta.ai/mcp-meeting-notes/) `https://app.brifta.ai/mcp`
+  [![brifta MCP connector](https://glama.ai/mcp/connectors/ai.brifta.app/brifta/badges/score.svg)](https://glama.ai/mcp/connectors/ai.brifta.app/brifta)
+  🔐 - Search local Windows meeting summaries, transcripts, voice notes, and calendar from Claude or ChatGPT.
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
