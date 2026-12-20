@@ -4175,7 +4175,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Submit projects for manual review; homepage badge and private email required; built by LinkBunny's founder.
 - [Rocket Sloth](https://rocketsloth.ai) `https://rocketsloth.ai/mcp`
   [![Rocket Sloth MCP connector](https://glama.ai/mcp/connectors/ai.rocketsloth/rocketsloth/badges/score.svg)](https://glama.ai/mcp/connectors/ai.rocketsloth/rocketsloth)
-  🔑 - Monetize the games, web apps and tools you vibe-code: apply, place ad units and track earnings.
+  🔓 - Apply for ads on vibe-coded games, web apps and tools without a key, then use a token to set up ads and check earnings.
 - [Rumoro](https://rumoro.dev/) `https://mcp.rumoro.dev/mcp`
   [![Rumoro MCP connector](https://glama.ai/mcp/connectors/dev.rumoro/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.rumoro/mcp)
   🔓 - Track brand, competitor and topic mentions across 16 sources, scored for relevance and intent; tools need sign-in.
