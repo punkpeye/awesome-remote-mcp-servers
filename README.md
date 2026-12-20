@@ -6470,7 +6470,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Workbooks that research themselves: buyer lists, weekly reports and KPI trackers, every claim cited and kept current.
 - [HomeHero](https://homehero.pro/ai-assistants/) `https://api.homehero.pro/mcp`
   [![HomeHero MCP connector](https://glama.ai/mcp/connectors/pro.homehero/homehero/badges/score.svg)](https://glama.ai/mcp/connectors/pro.homehero/homehero)
-  🔐 - Search and update your synced HomeHero home inventory, locations, and household upkeep tasks (Sync plan needed).
+  🔐 - Query and update your synced HomeHero home inventory, locations, upkeep tasks, and 2D/3D floor plans (Sync plan needed).
 - [iSomor](https://tryisomor.com/en/mcp) `https://tryisomor.com/api/isomor/mcp`
   [![iSomor MCP connector](https://glama.ai/mcp/connectors/com.tryisomor/i-somor/badges/score.svg)](https://glama.ai/mcp/connectors/com.tryisomor/i-somor)
   🔐 - Translate a user's uploaded text PDFs into English or Chinese and fetch translated or bilingual PDF links.
