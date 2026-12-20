@@ -2684,7 +2684,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Pre-launch US mortgage whose rate only goes down: explain it, compare it with refinancing, or join the waitlist.
 - [Market Insight Global](https://market-insight-global.com) `https://market-insight-global.com/mcp`
   [![Market Insight Global MCP connector](https://glama.ai/mcp/connectors/com.market-insight-global/mig-financial-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.market-insight-global/mig-financial-data)
-  🔓 - Market snapshots, FRED series, SEC filings and watches, and GLEIF legal entity evidence.
+  🔓 - Keyless SEC catalyst & red-flag Alpha Tape (15 free/day): Form 4 buys, 8-K flags, YoY XBRL across 10k US tickers.
 
 - [MarketMaster](https://marketmaster.live/developers) `https://api.marketmaster.live/mcp`
   [![MarketMaster MCP connector](https://glama.ai/mcp/connectors/live.marketmaster/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/live.marketmaster/mcp)
