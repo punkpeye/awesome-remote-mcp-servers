@@ -795,7 +795,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Compare live GPU rental prices across 26 clouds and 23 models; listing is free, price queries settle per call via x402.
 - [TensorGrid](https://tensorgrid.run) `https://mcp.tensorgrid.run/mcp`
   [![TensorGrid MCP connector](https://glama.ai/mcp/connectors/run.tensorgrid/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/run.tensorgrid/mcp)
-  🔑 - Compare GPU cloud prices, rent GPU and CPU machines, and pay per AI output in USDG over x402 on Robinhood Chain.
+  🔓 - Compare GPU cloud prices, rent GPU and CPU machines, and pay per AI output in USDG over x402 on Robinhood Chain.
 - [Roar AI](https://roar-ai.com/docs/mcp) `https://cloud.roar-ai.com/mcp`
   [![Roar AI MCP connector](https://glama.ai/mcp/connectors/com.roar-ai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.roar-ai/mcp)
   🔐 - Deploy apps from GitHub with databases and domains, manage API keys and spend, and call 200+ AI models.
