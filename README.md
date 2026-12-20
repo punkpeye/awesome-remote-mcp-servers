@@ -2305,9 +2305,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
-- [LayerHop](https://layerhop.com/developers) `https://mcp.layerhop.com/mcp`
-  [![LayerHop MCP connector](https://glama.ai/mcp/connectors/com.layerhop/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.layerhop/mcp)
-  🔓 - Cross-chain swap quotes across 70 chains with every fee shown, plus swap links; never signs or holds keys.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -2669,6 +2666,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [KzCalc](https://kzcalc.com/ru/mcp/) `https://mcp.kzcalc.com/mcp`
   [![KzCalc MCP connector](https://glama.ai/mcp/connectors/com.kzcalc/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.kzcalc/calculators)
   🔓 - Kazakhstan 2026 salary, tax, benefit and mortgage estimates with primary-source links.
+- [LayerHop](https://layerhop.com/developers) `https://mcp.layerhop.com/mcp`
+  [![LayerHop MCP connector](https://glama.ai/mcp/connectors/com.layerhop/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.layerhop/mcp)
+  🔓 - Cross-chain swap quotes across 70 chains with every fee shown, plus swap links; never signs or holds keys.
 - [Layerz](https://layerz.cc/for-agents) `https://layerz.cc/mcp`
   [![Layerz MCP connector](https://glama.ai/mcp/connectors/cc.layerz.app/layerz/badges/score.svg)](https://glama.ai/mcp/connectors/cc.layerz.app/layerz)
   🔐 - Build, version and audit structured financial models from your agent, and export them to Excel.
