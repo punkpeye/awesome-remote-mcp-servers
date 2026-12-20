@@ -1692,7 +1692,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Audit a web page for accessibility and layout issues.
 - [uiloft](https://uiloft.dev) `https://uiloft.dev/mcp`
   [![uiloft MCP connector](https://glama.ai/mcp/connectors/dev.uiloft/uiloft/badges/score.svg)](https://glama.ai/mcp/connectors/dev.uiloft/uiloft)
-  🔓 - Search, customize and install 3,300+ React + Tailwind components, templates and apps with one shadcn command.
+  🔓 - Search, customize and install 6,300+ React + Tailwind components, templates and apps with one shadcn command.
 - [Use This Skill](https://usethisskill.com) `https://usethisskill.com/mcp`
   [![Use This Skill MCP connector](https://glama.ai/mcp/connectors/com.usethisskill/skills/badges/score.svg)](https://glama.ai/mcp/connectors/com.usethisskill/skills)
   🔓 - Search 1,967 agent skills, read side-by-side proofs, and check any skill for risky patterns.
