@@ -2888,6 +2888,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Silicon Floor](https://siliconfloor.com/docs/mcp) `https://siliconfloor.com/mcp`
   [![Silicon Floor MCP connector](https://glama.ai/mcp/connectors/com.siliconfloor/silicon-floor/badges/score.svg)](https://glama.ai/mcp/connectors/com.siliconfloor/silicon-floor)
   🔓 - Follow the smart money in AI stocks: who owns what, what insiders and hedge funds buy and sell, straight from the SEC.
+- [SKArbitra](https://skdatalabs.com/arbitrage) `https://polymarket-intel-x402.injured187.workers.dev/mcp`
+  [![SKArbitra MCP connector](https://glama.ai/mcp/connectors/io.github.Stayfinmatch/skarbitra-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Stayfinmatch/skarbitra-mcp)
+  🔓 - Scan Polymarket vs Kalshi arbitrage spreads, 5m/15m crypto momentum, and non-custodial multi-chain swap quotes.
 - [Skavio USDC Payment Verification & Proof MCP](https://www.skavio.eu/x402/) `https://www.skavio.eu/mcp`
   [![Skavio MCP connector](https://glama.ai/mcp/connectors/eu.skavio/paid-micro-apis/badges/score.svg)](https://glama.ai/mcp/connectors/eu.skavio/paid-micro-apis)
   🔓 - Native USDC verification, exact payment matching and evidence PDFs; paid calls use Base USDC via x402.
