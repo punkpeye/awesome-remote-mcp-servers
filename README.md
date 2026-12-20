@@ -844,6 +844,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Aitho](https://aitho.app) `https://present.aitho.app/mcp`
   [![Aitho MCP connector](https://glama.ai/mcp/connectors/app.aitho/aitho/badges/score.svg)](https://glama.ai/mcp/connectors/app.aitho/aitho)
   🔐 - Turn a slide deck into a rehearsable talk with a voice-following script and slides that advance as you speak.
+- [ArrivaMail](https://arrivamail.com) `https://api.arrivamail.com/mcp`
+  [![ArrivaMail MCP connector](https://glama.ai/mcp/connectors/io.github.ArrivaMail/arrivamail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ArrivaMail/arrivamail)
+  🔑 - Unlimited email addresses. Send unlimited emails. No daily limit. No monthly ceiling. Free sign-up.
 - [AskOne](https://askone.org) `https://askone.org/api/mcp`
   [![AskOne MCP connector](https://glama.ai/mcp/connectors/io.github.phuryn/askone/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.phuryn/askone)
   🔐 - Run live audience Q&A and polls with free AI moderation: start rooms, launch polls, answer questions, draft a FAQ.
