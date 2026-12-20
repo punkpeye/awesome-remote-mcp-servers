@@ -5329,7 +5329,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Exa MCP connector](https://glama.ai/mcp/connectors/ai.exa/exa/badges/score.svg)](https://glama.ai/mcp/connectors/ai.exa/exa)
   🔓 - Neural web search that returns full page contents.
 - [Epsilon Knot Federal & Regulatory Intelligence](https://apify.com/epsilon_knot) `https://mcp.apify.com/?tools=fetch-actor-details,epsilon_knot/sam-gov-deduped-changelog,epsilon_knot/grants-gov-deduped-changelog,epsilon_knot/federal-register-rule-diffs,epsilon_knot/sec-edgar-event-changelog`
-  [![Epsilon Knot Federal & Regulatory Intelligence MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/epsilon-knot-federal-and-regulatory-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/epsilon-knot-federal-and-regulatory-intelligence)
+  [![Epsilon Knot Federal & Regulatory Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.apextortoise-sys/epsilon-knot-gov-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apextortoise-sys/epsilon-knot-gov-intel)
   🔐 - Deduplicated SAM.gov solicitations, Grants.gov grants, Federal Register rule diffs, and SEC EDGAR filings.
 - [file2markdown](https://www.file2markdown.ai) `https://mcp.file2markdown.ai/mcp`
   [![file2markdown MCP connector](https://glama.ai/mcp/connectors/ai.file2markdown/file2markdown/badges/score.svg)](https://glama.ai/mcp/connectors/ai.file2markdown/file2markdown)
