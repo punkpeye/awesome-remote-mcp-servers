@@ -6694,7 +6694,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![QuillHub MCP connector](https://glama.ai/mcp/connectors/ai.quillhub/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.quillhub/mcp)
   🔐 - Search meeting transcripts, pull decisions and action items, and transcribe files and links.
 - [Quorely](https://quorely.app/en/mcp/install) `https://api.quorely.app/mcp`
-  [![Quorely MCP connector](https://glama.ai/mcp/connectors/app.quorely.api/quorely/badges/score.svg)](https://glama.ai/mcp/connectors/app.quorely.api/quorely)
+  [![Quorely MCP connector](https://glama.ai/mcp/connectors/app.quorely/quorely/badges/score.svg)](https://glama.ai/mcp/connectors/app.quorely/quorely)
   🔐 - Draft questionnaires and surveys, collect client responses and review project briefs before quoting.
 - [Remote Impact Jobs](https://remoteimpact.org/developers/) `https://remoteimpact.org/mcp/`
   [![Remote Impact Jobs MCP connector](https://glama.ai/mcp/connectors/org.remoteimpact/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/org.remoteimpact/jobs)
