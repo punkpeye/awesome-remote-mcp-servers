@@ -6435,6 +6435,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NC Wedding Guide](https://www.ncweddingguide.com) `https://www.ncweddingguide.com/mcp`
   [![NC Wedding Guide MCP connector](https://glama.ai/mcp/connectors/io.github.Sebastianrtj/nc-wedding-guide/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Sebastianrtj/nc-wedding-guide)
   🔓 - Search North Carolina wedding venues and vendors, estimate costs, build budgets, and prepare vendor inquiries.
+- [Nina Loves Vegas](https://ninalovesvegas.com/agents) `https://ninalovesvegas.com/mcp`
+  [![Nina Loves Vegas MCP connector](https://glama.ai/mcp/connectors/com.ninalovesvegas/site/badges/score.svg)](https://glama.ai/mcp/connectors/com.ninalovesvegas/site)
+  🔓 - Las Vegas family trips: kid-friendly guides, family events by date and big-group vacation homes.
 - [NomadPoint Travel Facts](https://nomadpoint.app/llms.txt) `https://gxhdcvoveufbkthhendf.supabase.co/functions/v1/mcp-public`
   [![NomadPoint Travel Facts MCP connector](https://glama.ai/mcp/connectors/app.nomadpoint/travel-facts/badges/score.svg)](https://glama.ai/mcp/connectors/app.nomadpoint/travel-facts)
   🔓 - Visa rules for any passport, Schengen 90/180 day counts, and itinerary links a traveller saves for free.
@@ -6504,6 +6507,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vedar](https://vedarai.ru/mcp) `https://vedarai.ru/api/mcp`
   [![Vedar MCP connector](https://glama.ai/mcp/connectors/ru.vedarai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ru.vedarai/mcp)
   🔓 - Kamchatka travel: live tours and availability, safety alerts, weather, stays and trip plans.
+- [Vegas Team Retreat](https://vegasteamretreat.com/agents) `https://vegasteamretreat.com/mcp`
+  [![Vegas Team Retreat MCP connector](https://glama.ai/mcp/connectors/com.vegasteamretreat/site/badges/score.svg)](https://glama.ai/mcp/connectors/com.vegasteamretreat/site)
+  🔓 - Las Vegas team trips: convention calendar, homes matched to team size and local events by date.
 - [ViaFrei](https://viafrei.de) `https://mcp.viafrei.de/mcp`
   [![ViaFrei MCP connector](https://glama.ai/mcp/connectors/de.viafrei.mcp/via-frei/badges/score.svg)](https://glama.ai/mcp/connectors/de.viafrei.mcp/via-frei)
   🔓 - Germany's open mobility data: Autobahn traffic, DB trains, local transit, fuel, EV charging, parking and DWD warnings.
