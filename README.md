@@ -767,7 +767,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Manage Heroku apps, dynos, add-ons, and logs.
 - [Infrly](https://docs.getinfrly.com/guides/mcp.html) `https://mcp.getinfrly.com/mcp`
   [![Infrly MCP connector](https://glama.ai/mcp/connectors/com.getinfrly/infrly/badges/score.svg)](https://glama.ai/mcp/connectors/com.getinfrly/infrly)
-  🔑 - Deploy a GitHub repo as a web service, static site or cron job, then read deploys, build logs and why a deploy failed.
+  🔓 🔑 - Deploy a GitHub repo as a web service, static site or cron job, then read deploys, build logs and why a deploy failed.
 - [kad.dev](https://kad.dev) `https://kad.dev/mcp`
   [![kad.dev MCP connector](https://glama.ai/mcp/connectors/dev.kad/kaddev/badges/score.svg)](https://glama.ai/mcp/connectors/dev.kad/kaddev)
   🔐 - Deploy and run web apps from an agent: live URL per commit, managed Postgres, S3 storage, logs, rollback.
