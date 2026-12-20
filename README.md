@@ -3099,6 +3099,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![YABA MCP connector](https://glama.ai/mcp/connectors/day.yaba/yaba/badges/score.svg)](https://glama.ai/mcp/connectors/day.yaba/yaba)
   🔐 - Family budget for couples: read spending, budget pace, bills and balances; add or fix entries if allowed.
 
+- [ZecBlock](https://zecblock.com/docs/mcp) `https://api.zecblock.com/v1/mcp`
+  [![ZecBlock MCP connector](https://glama.ai/mcp/connectors/com.zecblock/zcash/badges/score.svg)](https://glama.ai/mcp/connectors/com.zecblock/zcash)
+  🔓 - Read-only Zcash data: blocks, transactions, addresses, mempool, shielded pools, exchange flows and SQL.
 - [Zolva](https://zolvaagent.app/docs/mcp) `https://zolvaagent.app/mcp`
   [![Zolva MCP connector](https://glama.ai/mcp/connectors/app.zolvaagent/zolva/badges/score.svg)](https://glama.ai/mcp/connectors/app.zolvaagent/zolva)
   🔓 - Trading agents on Robinhood Chain: each hourly buy, sell or hold with its reason, plus stock token and crypto prices.
