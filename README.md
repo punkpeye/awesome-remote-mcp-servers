@@ -495,6 +495,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Figma](https://figma.com) `https://mcp.figma.com/mcp`
   [![Figma MCP connector](https://glama.ai/mcp/connectors/com.figma.mcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.figma.mcp/mcp)
   🔐 - Read Figma files and turn frames and components into code.
+- [Fontsona](https://fontsona.ai/docs/) `https://fontsona.ai/mcp`
+  [![Fontsona MCP connector](https://glama.ai/mcp/connectors/ai.fontsona/fontsona/badges/score.svg)](https://glama.ai/mcp/connectors/ai.fontsona/fontsona)
+  🔐 - Apply licensed fonts and saved presets as checked CSS matched across nine scripts, with glyph and licence checks.
 - [Framevine](https://framevine.com/integrations) `https://mcp.framevine.com/mcp`
   [![Framevine MCP connector](https://glama.ai/mcp/connectors/com.framevine/framevine/badges/score.svg)](https://glama.ai/mcp/connectors/com.framevine/framevine)
   🔐 - Generate, extend and edit AI videos and images, then assemble them on a timeline.
