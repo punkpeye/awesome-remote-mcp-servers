@@ -5078,6 +5078,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgingResearch.News](https://agingresearch.news/connect) `https://agingresearch.news/api/mcp`
   [![AgingResearch.News MCP connector](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news)
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
+- [An Atlas of C. G. Jung](https://mcp.symbolicworld.observer/) `https://mcp.symbolicworld.observer/mcp`
+  [![An Atlas of C. G. Jung MCP connector](https://glama.ai/mcp/connectors/io.github.damianspendel/symbolic-world-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.damianspendel/symbolic-world-mcp)
+  🔓 - How C. G. Jung connects the concepts of his Collected Works, each relation cited by volume and paragraph.
 - [ByteTrail](https://bytetrail.space/agents) `https://bytetrail.space/mcp`
   [![ByteTrail MCP connector](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail/badges/score.svg)](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail)
   🔓 - New AI research papers, developer tool trends, AI news and startup funding rounds, each with filters.
