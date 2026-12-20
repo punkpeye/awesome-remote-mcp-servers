@@ -3333,7 +3333,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![NobetciEczane.org MCP connector](https://glama.ai/mcp/connectors/org.nobetcieczane/nobetci-eczane/badges/score.svg)](https://glama.ai/mcp/connectors/org.nobetcieczane/nobetci-eczane)
   🔓 - Today's on-duty pharmacies in all 81 provinces of Türkiye and the TRNC, by district or nearest to a location.
 - [Nuzzle](https://nuzzle.mom/en/mcp) `https://mcp.nuzzle.mom/mcp`
-  [![Nuzzle MCP connector](https://glama.ai/mcp/connectors/io.github.zekby/nuzzle-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zekby/nuzzle-mcp)
+  [![Nuzzle MCP connector](https://glama.ai/mcp/connectors/io.github.nuzzlemom/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nuzzlemom/mcp)
   🔐 - Read and log baby feeds, sleep, diapers, growth, and milestones with animal aliases and excluded medical logs.
 - [P.R.O. Apple Health](https://proapp.uk/apple-health-mcp) `https://mcp.proapp.uk`
   [![P.R.O. Apple Health MCP connector](https://glama.ai/mcp/connectors/io.github.runwithfun/pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.runwithfun/pro)
