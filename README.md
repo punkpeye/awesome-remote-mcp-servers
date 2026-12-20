@@ -1368,10 +1368,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Finds what an AI job needs, shortlists from 450+ OpenRouter models, and tests the best on your tasks.
 
 ### 🛒 <a name="e-commerce"></a>E-Commerce
-- [ProveCart](https://provecart.com) `https://api.provecart.com/mcp`
-  [![ProveCart MCP connector](https://glama.ai/mcp/connectors/com.provecart/provecart/badges/score.svg)](https://glama.ai/mcp/connectors/com.provecart/provecart)
-  🔑 - Pre-payment verification for agent commerce, checking orders, bookings and reservations before payment.
-
 - [3Descu](https://quote.3descu.com/) `https://zzamnvhadwibvafqcfpd.supabase.co/functions/v1/mcp`
   [![3Descu MCP connector](https://glama.ai/mcp/connectors/io.github.cadi27tech/3descu-quote/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cadi27tech/3descu-quote)
   🔓 - Quote FDM and SLA 3D printing from an ISO 9001:2015 certified EU factory; measures public STL or OBJ links.
@@ -1497,6 +1493,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PoloPan Fashion MCP](https://polopan.com) `https://mcp-server.polopan.com/mcp`
   [![PoloPan Fashion MCP connector](https://glama.ai/mcp/connectors/com.polopan.mcp-server/mcp-fashion/badges/score.svg)](https://glama.ai/mcp/connectors/com.polopan.mcp-server/mcp-fashion)
   🔓 - Shop fashion: break an outfit photo into items, get in-stock looks for an occasion and check out.
+- [ProveCart](https://provecart.com) `https://api.provecart.com/mcp`
+  [![ProveCart MCP connector](https://glama.ai/mcp/connectors/com.provecart/provecart/badges/score.svg)](https://glama.ai/mcp/connectors/com.provecart/provecart)
+  🔓 - Public discovery, with a trial or integrator key for pre-payment order, booking and reservation checks.
 - [Pryx](https://pryx.fr) `https://pryx.fr/mcp`
   [![Pryx MCP connector](https://glama.ai/mcp/connectors/io.github.KilianPA/pryx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.KilianPA/pryx)
   🔓 - French buying advice: pick the right appliance or electronics by budget and specs, with best prices.
