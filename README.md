@@ -2652,6 +2652,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Konverter Pro](https://konverter-pro.de) `https://konverter-pro.de/api/v1/mcp`
   [![Konverter Pro MCP connector](https://glama.ai/mcp/connectors/de.konverter-pro/konverter-pro/badges/score.svg)](https://glama.ai/mcp/connectors/de.konverter-pro/konverter-pro)
   🔓 - German bank statements and PayPal, SumUp or Stripe reports to verified DATEV, Lexware or MT940 files; pay per job.
+- [KR Data Hub — Korean DART English Financials](https://krdata-dart-api.krdata.workers.dev/llms.txt) `https://krdata-dart-api.krdata.workers.dev/mcp`
+  [![KR Data Hub — Korean DART English Financials MCP connector](https://glama.ai/mcp/connectors/io.github.zenithse1211/korea-dart-english-financials/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zenithse1211/korea-dart-english-financials)
+  🔓 - English DART financials and 90-day disclosures for 350 Korean listed companies; free sample, x402 paid.
 - [Kristo Intelligence](https://kristo-intelligence-api.onrender.com) `https://kristo-intelligence-api.onrender.com/mcp`
   🔓 - DeFi trading signals and market intelligence on Base; x402 pay-per-call in USDC.
 - [Kultranz](https://kultranz.com/pages/api-docs/) `https://api.kultranz.com/mcp`
@@ -4948,6 +4951,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kolmo Construction](https://www.kolmo.io/developers) `https://www.kolmo.io/mcp`
   [![Kolmo Construction MCP connector](https://glama.ai/mcp/connectors/io.kolmo/kolmo-construction/badges/score.svg)](https://glama.ai/mcp/connectors/io.kolmo/kolmo-construction)
   🔓 - WA permit rules for 80+ cities, parcel zoning, contractor license checks and Seattle cost estimates.
+- [KR Data Hub — Seoul Commercial Area Summary](https://krdata-commercial-area.pages.dev) `https://krdata-api.krdata.workers.dev/mcp`
+  [![KR Data Hub — Seoul Commercial Area Summary MCP connector](https://glama.ai/mcp/connectors/io.github.zenithse1211/korea-commercial-district/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zenithse1211/korea-commercial-district)
+  🔓 - Seoul 427-dong commercial area data: stores, population and 12-month real-estate stats; free tool, x402 paid.
 - [Kranli](https://kranli.ch) `https://kranli.ch/mcp`
   [![Kranli MCP connector](https://glama.ai/mcp/connectors/ch.kranli/permis-construire/badges/score.svg)](https://glama.ai/mcp/connectors/ch.kranli/permis-construire)
   🔓 - Search Swiss building permit applications by municipality and trade, with official source links.
