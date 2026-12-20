@@ -5614,7 +5614,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Free tools for signed-record verify and EU DPP readiness; paid seal verify is $0.05 USDC on Base via x402.
 - [BreachWatch](https://identity-breach-response.org) `https://identity-breach-response.org/mcp`
   [![BreachWatch MCP connector](https://glama.ai/mcp/connectors/org.identity-breach-response/breachwatch/badges/score.svg)](https://glama.ai/mcp/connectors/org.identity-breach-response/breachwatch)
-  🔓 - Passive domain exposure audits, email authentication, and DNS cutover evidence.
+  🔓 - Keyless MSP prospect risk dossier & BEC spoofing engine (SPF/DMARC/DKIM/KEV, Ed25519 receipts; 15 free/day).
 - [CertScore.ai MCP Light](https://certscore.ai/mcp/light) `https://mcp.certscore.ai/mcp/light`
   [![CertScore.ai MCP Light MCP connector](https://glama.ai/mcp/connectors/ai.certscore/mcp-light/badges/score.svg)](https://glama.ai/mcp/connectors/ai.certscore/mcp-light)
   🔓 - Four tools scan public websites for cookie, tracker, consent, policy, and HTTPS/TLS risk signals.
