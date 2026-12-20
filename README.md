@@ -5080,7 +5080,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
 - [Arcanum.Life](https://arcanum.life/en/api/) `https://api.arcanum.life/mcp`
   [![Arcanum.Life MCP connector](https://glama.ai/mcp/connectors/io.github.Joda-Krok/arcanum-astrology/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Joda-Krok/arcanum-astrology)
-  🔑 - Western and Vedic astrology, Tarot, numerology and Human Design on NASA JPL DE440 ephemerides.
+  🔓 - Western and Vedic astrology, Tarot, numerology, Human Design on NASA JPL DE440; tool calls need a free API key.
 - [ByteTrail](https://bytetrail.space/agents) `https://bytetrail.space/mcp`
   [![ByteTrail MCP connector](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail/badges/score.svg)](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail)
   🔓 - New AI research papers, developer tool trends, AI news and startup funding rounds, each with filters.
