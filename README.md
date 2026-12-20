@@ -5304,6 +5304,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CrawlerData](https://crawlerdata.com) `https://api.crawlerdata.com/mcp`
   [![CrawlerData MCP connector](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp/badges/score.svg)](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp)
   🔐 - Google Search results with AI Overviews and their cited sources, plus News, Images, Local and Shopping data.
+- [CrawlSlim](https://crawlslim.pages.dev) `https://crawlslim-api.veltraxlabs.workers.dev/mcp`
+  [![CrawlSlim MCP connector](https://glama.ai/mcp/connectors/io.github.veltraxlabs-gif/crawlslim-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.veltraxlabs-gif/crawlslim-mcp)
+  🔓 - Extract public web pages into clean LLM-ready Markdown, link graphs, sitemaps, and structured JSON.
 - [CuratorSearch](https://curatorsearch.com/developers) `https://curatorsearch.com/mcp`
   [![CuratorSearch MCP connector](https://glama.ai/mcp/connectors/com.curatorsearch/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.curatorsearch/jobs)
   🔓 - Search live museum and curatorial jobs, one institution's openings, and the sector's pay-transparency rate.
