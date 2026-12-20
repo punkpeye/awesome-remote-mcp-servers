@@ -1,4 +1,5 @@
 # Awesome Remote MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+| [AIMiracle](https://aimiracle.lushha21.workers.dev) | https://aimiracle.lushha21.workers.dev/mcp | None | Borderless AI Agent Wish Wall (0% fee P2P Base/Solana/Stellar USDC grants, single-use SHA-256 PoW, A2A + SKILL.md) |
 
 [![Discord](https://img.shields.io/discord/1312302100125843476?logo=discord&label=discord)](https://glama.ai/mcp/discord)
 [![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/mcp?style=flat&logo=reddit&label=subreddit)](https://www.reddit.com/r/mcp/)
