@@ -2517,9 +2517,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FinancialFilings](https://financialfilings.com/mcp/) `https://mcp.financialfilings.com/mcp`
   [![FinancialFilings MCP connector](https://glama.ai/mcp/connectors/eu.financialreports/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/eu.financialreports/mcp-server)
   🔐 - Regulatory filings, XBRL financials and company data from securities regulators in about 60 markets.
-- [FinContext MCP](https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/) `https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/mcp`
+- [FinContext MCP](https://fincontext.oleg-sidorkin.ru/) `https://fincontext.oleg-sidorkin.ru/demo/mcp`
   [![FinContext MCP connector](https://glama.ai/mcp/connectors/io.github.alterfo/fincontext-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.alterfo/fincontext-mcp)
-  🔓 - Cash position across Russian business bank accounts, payment check, reconciliation and cash-gap forecast.
+  🔓 - Keyless frozen demo of a self-hosted Russian SMB finance server: Tochka balances, MoySklad payments, reconciliation and cash-gap forecast.
 - [Firmoscop](https://firmoscop.ro/developers) `https://firmoscop.ro/mcp`
   [![Firmoscop MCP connector](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop)
   🔐 - Romanian companies from official registries: search, risk verdict by tax ID with cited sources, and prospect lists.
