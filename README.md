@@ -5263,7 +5263,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Production web scraping and extraction engine with markdown conversion, DOM pruning, and anti-bot mitigation.
 - [DropRadar](https://consensus-protocol-v4.org) `https://consensus-protocol-v4.org/mcp`
   [![DropRadar MCP connector](https://glama.ai/mcp/connectors/org.consensus-protocol-v4/drop-radar/badges/score.svg)](https://glama.ai/mcp/connectors/org.consensus-protocol-v4/drop-radar)
-  🔓 - NIC Chile and Afnic deletion lists, dated replay, exact registration evidence, and saved shortlists.
+  🔓 - Keyless clean-authority expired-domain sniper (Tranco 1M, Wikipedia, Wayback anti-spam, Ed25519 receipts).
 - [EffectHub](https://effecthub.net) `https://effecthub.net/api/mcp`
   [![EffectHub MCP connector](https://glama.ai/mcp/connectors/net.effecthub/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/net.effecthub/catalog)
   🔓 - Search, compare and find alternatives among 3,000+ AI tools, with pricing, liveness and Effect and Trust scores.
