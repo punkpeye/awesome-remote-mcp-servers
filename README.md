@@ -2783,6 +2783,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Paidnice](https://www.paidnice.com/mcp) `https://api.paidnice.com/mcp`
   [![Paidnice MCP connector](https://glama.ai/mcp/connectors/com.paidnice/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.paidnice/mcp)
   🔐 - Read customer replies, contacts, invoices and notes from Paidnice accounts receivable for Xero and QuickBooks Online.
+- [PaverQuote](https://paverquote.mayleaf.dev) `https://paverquote.mayleaf.dev/api/mcp`
+  [![PaverQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/paverquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/paverquote)
+  🔓 - Hardscape, interlocking brick-paver patio, retaining-wall & outdoor-kitchen base-rock, geogrid and tight-gate margin MCP.
 - [PayGuard](https://api.youraitools.co/payguard/) `https://api.youraitools.co/payguard/mcp`
   [![PayGuard MCP connector](https://glama.ai/mcp/connectors/co.youraitools/payguard/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/payguard)
   🔓 - Checks crypto addresses against the US Treasury OFAC SDN list; free yes/no preview, entity details paid via x402.
