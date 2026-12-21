@@ -2320,6 +2320,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Autoview](https://autoview.com/) `https://api.autoview.com/mcp/`
   [![Autoview MCP connector](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp)
   🔓 - Trade across 22+ exchanges and brokers; dry-run by default, live trading on Kraken and Crypto.com.
+- [AwningQuote](https://awningquote.mayleaf.dev) `https://awningquote.mayleaf.dev/api/mcp`
+  [![AwningQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/awningquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/awningquote)
+  🔓 - Commercial storefront awning, retractable Somfy canopy & louvered aluminum pergola fabric roll-waste and wind-load margin MCP.
 - [BankRegReports](https://www.bankregreports.com/mcp/) `https://api.bankregreports.com/api/mcp/`
   [![BankRegReports MCP connector](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports/badges/score.svg)](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports)
   🔓 - US bank and credit union data from call reports, UBPR, FDIC, NCUA and SEC filings: profiles, peers and screens.
