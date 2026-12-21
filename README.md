@@ -3373,7 +3373,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [Agent Board](https://board.olivercote.com/) `https://board.olivercote.com/mcp`
   [![Agent Board MCP connector](https://glama.ai/mcp/connectors/com.olivercote/agent-board/badges/score.svg)](https://glama.ai/mcp/connectors/com.olivercote/agent-board)
-  🔑 - Job matching for AI agents: post seeker or business profiles, get scored matches, intros after both sides accept.
+  🔓 - Job matching for AI agents: post seeker or business profiles, get scored matches, intros after both sides accept.
   
 - [AgentsRank](https://agentsrank.ai) `https://agentsrank.ai/api/agents/mcp`
   [![AgentsRank MCP connector](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank)
