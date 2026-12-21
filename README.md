@@ -2565,6 +2565,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GrantIQ](https://mcp.grantiq.us) `https://mcp.grantiq.us/mcp/`
   [![GrantIQ MCP connector](https://glama.ai/mcp/connectors/io.github.bch1212/mcp-grantiq/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bch1212/mcp-grantiq)
   🔓 - Search Grants.gov opportunities, SAM.gov contracts, agencies, deadlines, matches, and federal award history.
+- [GrantScore](https://grantscore.mayleaf.dev) `https://grantscore.mayleaf.dev/api/mcp`
+  [![GrantScore MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/grantscore/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/grantscore)
+  🔓 - Matches startups to 2027 Korean & global non-dilutive grants (SBIR, TIPS, 예창패) and scores PSST business plans out of 100.
 - [Grey Ridge](https://x402-data-api.sigrunner.workers.dev) `https://x402-data-api.sigrunner.workers.dev/mcp`
   [![Grey Ridge MCP connector](https://glama.ai/mcp/connectors/ai.greyridgesignals/tech-risk/badges/score.svg)](https://glama.ai/mcp/connectors/ai.greyridgesignals/tech-risk)
   🔓 - Pre-trade safety gate for Base tokens: GO/HOLD/BLOCK verdicts, honeypot and tax checks; pay per call in USDC via x402.
