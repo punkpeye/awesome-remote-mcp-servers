@@ -1675,6 +1675,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Aggregate](https://theaggregate.ai/mcp) `https://theaggregate.ai/mcp`
   [![The Aggregate MCP connector](https://glama.ai/mcp/connectors/ai.theaggregate/the-aggregate/badges/score.svg)](https://glama.ai/mcp/connectors/ai.theaggregate/the-aggregate)
   🔓 - LLM rankings fitted across public benchmarks: leaderboard, model profiles, comparisons and source-linked scores.
+- [TokenCut](https://tokencut.mayleaf.dev) `https://tokencut.mayleaf.dev/api/mcp`
+  [![TokenCut MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/tokencut/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/tokencut)
+  🔓 - Compares 22 LLM API models and calculates prompt-caching and 70/30 smart multi-model routing cost savings.
 - [Toolbox](https://toolbox.allthepossibles.com) `https://toolbox.allthepossibles.com/mcp`
   [![Toolbox MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/toolbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/toolbox)
   🔓 - Thirteen small deterministic tools for agent builders, from CLAUDE.md lint to JWT decoding.
