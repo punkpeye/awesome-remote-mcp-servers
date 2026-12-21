@@ -2935,7 +2935,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Free stock and ETF fundamental analysis: 10-criteria score, verdict, and key metrics for any ticker.
 - [StripingQuote](https://stripingquote.mayleaf.dev) `https://stripingquote.mayleaf.dev/api/mcp`
   [![StripingQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/stripingquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/stripingquote)
-  🔓 - Commercial parking-lot line striping, ADA stall compliance & thermoplastic marking margin simulator with empty-lot addendum generator
+  🔓 - Commercial parking-lot line striping, ADA stall compliance & thermoplastic marking margin simulator with empty-lot addendum generator.
 - [SwapWallet](https://swapwallet.app/docs/mcp) `https://swapwallet.app/mcp`
   [![SwapWallet MCP connector](https://glama.ai/mcp/connectors/app.swapwallet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.swapwallet/mcp)
   🔐 - Read balances, P&L and history; request swaps, transfers and withdrawals that the user approves in Telegram.
