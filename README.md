@@ -1609,9 +1609,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Runx](https://runx.ai) `https://api.runx.ai/mcp`
   [![Runx MCP connector](https://glama.ai/mcp/connectors/ai.runx/runx/badges/score.svg)](https://glama.ai/mcp/connectors/ai.runx/runx)
   🔓 - Search the skill catalog and inspect a skill's manifest, authority, and install command.
-- [S&P web checks](https://simpleandpretty.co/web-checks/guides/mcp) `https://simpleandpretty.co/web-checks/mcp`
-  [![S&P web checks MCP connector](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks/badges/score.svg)](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks)
-  🔓 - Free website checks: AI visibility, email spoofing, accessibility, design, and speed, with fix guides.
 - [Sato Hub](https://satohub.ai/mcp) `https://satohub.ai/api/mcp`
   [![Sato Hub MCP connector](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents/badges/score.svg)](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents)
   🔓 - Search a scored index of crypto-agent tooling, then preflight a repo, package, endpoint or token.
@@ -1726,6 +1723,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [wealth-agent](https://wealth-agent.wealthagent-app.workers.dev) `https://wealth-agent.wealthagent-app.workers.dev/mcp`
   [![wealth-agent MCP connector](https://glama.ai/mcp/connectors/io.github.jukky-source/wealth-agent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jukky-source/wealth-agent)
   🔓 - Pay-per-call utility tools over x402 plus a free tier: research briefs, CSV cleanup, code review, regex.
+- [Web checks](https://webchecks.app/integrations/mcp) `https://webchecks.app/mcp`
+  [![Web checks MCP connector](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks/badges/score.svg)](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks)
+  🔓 - Free AI visibility, accessibility, design, speed, email and sport blocks checks for any website.
 - [web3ctx](https://web3ctx.scarai.xyz) `https://mcp.scarai.xyz/mcp`
   [![web3ctx MCP connector](https://glama.ai/mcp/connectors/io.github.FarseenSh/web3ctx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.FarseenSh/web3ctx)
   🔓 - Version-true web3 context: validated integration recipes, EIPs, ABIs and contract addresses.
