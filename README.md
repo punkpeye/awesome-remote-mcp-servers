@@ -1399,6 +1399,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fixlight](https://fixlight.fernwaylabs.com/) `https://fixlight.fernwaylabs.com/mcp`
   [![Fixlight MCP connector](https://glama.ai/mcp/connectors/io.github.fernwaylabs/fixlight/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fernwaylabs/fixlight)
   🔓 - Checks a public web page for accessibility problems and explains each one in plain English.
+- [FlowPacks](https://flowpacks.mayleaf.dev) `https://flowpacks.mayleaf.dev/api/mcp`
+  [![FlowPacks MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/flowpacks/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/flowpacks)
+  🔓 - Recommends production-ready n8n & Make business automation blueprints with ROI estimates and free importable JSON workflows.
 - [Footgun](https://getfootgun.com) `https://getfootgun.com/api/mcp`
   [![Footgun MCP connector](https://glama.ai/mcp/connectors/com.getfootgun/footgun/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfootgun/footgun)
   🔓 - Dated, verified fixes for known API, platform and AI coding tool breakages, checked before your agent codes.
