@@ -2577,6 +2577,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Guard Radar](https://guard-radar.pages.dev/check) `https://guard-radar.pages.dev/mcp`
   [![Guard Radar MCP connector](https://glama.ai/mcp/connectors/dev.pages.guard-radar/guard/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.guard-radar/guard)
   🔓 - Token safety verdicts, Aave and Morpho liquidation risk for any wallet, and verdict-gated swaps on EVM and Solana.
+- [GutterQuote](https://gutterquote.mayleaf.dev) `https://gutterquote.mayleaf.dev/api/mcp`
+  [![GutterQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/gutterquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/gutterquote)
+  🔓 - Seamless aluminum/copper gutter & micro-mesh guard coil-yield scrap, linear-foot run-rate and fascia-rot margin MCP.
 - [HesapNokta](https://www.hesapnokta.com) `https://www.hesapnokta.com/mcp`
   [![HesapNokta MCP connector](https://glama.ai/mcp/connectors/io.github.omercebeci/hesapnokta/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omercebeci/hesapnokta)
   🔓 - Turkish salary, severance, tax, rent, loan, exam and date calculators using current official rates.
