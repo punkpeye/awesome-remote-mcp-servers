@@ -113,6 +113,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 * 🔄 - [Version Control](#version-control)
 * 🏢 - [Workplace & Productivity](#workplace--productivity)
 * 🧰 - [Other Tools & Integrations](#other-tools--integrations)
+- [JINXAI NEXUS](https://mcp.dubwarz.live/) `https://mcp.dubwarz.live/MCP`
+  [![JINXAI NEXUS MCP connector](https://glama.ai/mcp/connectors/io.github.aeuphoraex/jinxai-nexus-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aeuphoraex/jinxai-nexus-mcp)
+  🔓 - Rust + WASM AI host with 71 tools for GGUF surgery, 2.5-bit ternary compression, image/LoRA, and edge offload.
 
 ### 🔗 <a name="aggregators"></a>Aggregators
 - [7Maps](https://7it.co.il/7maps/) `https://7it.co.il/7maps/mcp`
