@@ -3933,6 +3933,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Keyword Research API](https://apify.com/gaelasao/keyword-research-api) `https://mcp.apify.com/?tools=gaelasao/keyword-research-api`
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
+- [PhotoQuote](https://photoquote.mayleaf.dev) `https://photoquote.mayleaf.dev/api/mcp`
+  [![PhotoQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/photoquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/photoquote)
+  🔓 - Commercial, e-commerce product & wedding photography CODB, retouching-hours, and paid-ads usage-licensing quote simulator MCP.
 
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
