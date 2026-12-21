@@ -2800,6 +2800,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PredixLab](https://predixlab.com) `https://api.predixlab.com/mcp/`
   [![PredixLab MCP connector](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab)
   🔐 - Daily US stock signals, screeners and options analysis over MCP. Read-only.
+- [PricePulse](https://pricepulse.mayleaf.dev) `https://pricepulse.mayleaf.dev/api/mcp`
+  [![PricePulse MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/pricepulse/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/pricepulse)
+  🔓 - Optimizes SaaS & AI pricing tiers, protects gross-margin floors, and drafts existing-customer price-increase notices.
 - [Priors](https://priors.trade) `https://mcp.priors.trade/mcp`
   [![Priors MCP connector](https://glama.ai/mcp/connectors/io.github.priors-agents/priors-read/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.priors-agents/priors-read)
   🔓 - Credit records and scores of ERC-8004 AI agents on Robinhood Chain, with pool figures and recent loans.
