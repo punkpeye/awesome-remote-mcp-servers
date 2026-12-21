@@ -1651,6 +1651,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Speedbot.dev](https://speedbot.dev) `https://speedbot.dev/mcp/core`
   [![Speedbot.dev MCP connector](https://glama.ai/mcp/connectors/io.github.ulasarslan6262-ui/speedbot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ulasarslan6262-ui/speedbot)
   🔓 - Preview free Hire plans for independent AI agent code review, research, and data checks.
+- [Stack Audit](https://stackaudithq.com/mcp) `https://stackaudithq.com/api/mcp`
+  [![Stack Audit MCP connector](https://glama.ai/mcp/connectors/com.stackaudithq/stack-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.stackaudithq/stack-audit)
+  🔓 - Stack Audit finds the waste in your SaaS spend and benchmarks what you pay against companies.
 - [StoreFast](https://storefast.app/docs/mcp) `https://storefast.app/mcp`
   [![StoreFast MCP connector](https://glama.ai/mcp/connectors/io.github.LegendarySpy/storefast/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LegendarySpy/storefast)
   🔐 - Publish MSIX updates to the Microsoft Store, translate release notes, edit listings, and read downloads and reviews.
@@ -1696,6 +1699,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UI Verify](https://uiverify.ai) `https://uiverify.ai/api/mcp`
   [![UI Verify MCP connector](https://glama.ai/mcp/connectors/ai.uiverify/ui-verify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.uiverify/ui-verify)
   🔓 - Audit a web page for accessibility and layout issues.
+- [Usage Ledger](https://getusageledger.com/mcp) `https://getusageledger.com/api/mcp`
+  [![Usage Ledger MCP connector](https://glama.ai/mcp/connectors/com.getusageledger/usage-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.getusageledger/usage-ledger)
+  🔓 - Usage Ledger Founding Pilot turns your OpenAI and Anthropic usage exports into one CFO-readable.
 - [Use This Skill](https://usethisskill.com) `https://usethisskill.com/mcp`
   [![Use This Skill MCP connector](https://glama.ai/mcp/connectors/com.usethisskill/skills/badges/score.svg)](https://glama.ai/mcp/connectors/com.usethisskill/skills)
   🔓 - Search 1,967 agent skills, read side-by-side proofs, and check any skill for risky patterns.
@@ -1862,6 +1868,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Home Generator HQ](https://homegeneratorhq.com) `https://homegeneratorhq.com/mcp`
   [![Home Generator HQ MCP connector](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators/badges/score.svg)](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators)
   🔓 - Search and compare 33 standby and portable generators and power stations, with prices, sizing help and buy links.
+- [Listing Desk](https://getlistingdesk.com/mcp) `https://getlistingdesk.com/api/mcp`
+  [![Listing Desk MCP connector](https://glama.ai/mcp/connectors/com.getlistingdesk/listing-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getlistingdesk/listing-desk)
+  🔓 - Self-serve product-compliance monitoring for Amazon sellers and e-commerce brands.
 - [New Shopify Stores Radar](https://apify.com/prelaunch-radar/new-shopify-stores-pre-launch-radar) `https://mcp.apify.com/?tools=prelaunch-radar/new-shopify-stores-pre-launch-radar`
   [![New Shopify Stores Radar MCP connector](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp)
   🔐 - New and pre-launch Shopify stores from public certificate logs: RDAP date, niche, country; no PII.
@@ -1942,12 +1951,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PoloPan Fashion MCP](https://polopan.com) `https://mcp-server.polopan.com/mcp`
   [![PoloPan Fashion MCP connector](https://glama.ai/mcp/connectors/com.polopan.mcp-server/mcp-fashion/badges/score.svg)](https://glama.ai/mcp/connectors/com.polopan.mcp-server/mcp-fashion)
   🔓 - Shop fashion: break an outfit photo into items, get in-stock looks for an occasion and check out.
+- [Price Engine](https://getpriceengine.com/mcp) `https://getpriceengine.com/api/mcp`
+  [![Price Engine MCP connector](https://glama.ai/mcp/connectors/com.getpriceengine/price-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.getpriceengine/price-engine)
+  🔓 - Get Price Engine tracks competitor prices across your SKUs and tells you where each price is.
 - [ProductGuru](https://myproduct.guru/developers) `https://myproduct.guru/mcp`
   [![ProductGuru MCP connector](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup)
   🔓 - Look up a product by EAN or UPC barcode: name, brand, category, specs and official government recall notices.
 - [Pryx](https://pryx.fr) `https://pryx.fr/mcp`
   [![Pryx MCP connector](https://glama.ai/mcp/connectors/io.github.KilianPA/pryx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.KilianPA/pryx)
   🔓 - French buying advice: pick the right appliance or electronics by budget and specs, with best prices.
+- [Reclaim Desk](https://getreclaimdesk.com/mcp) `https://getreclaimdesk.com/api/mcp`
+  [![Reclaim Desk MCP connector](https://glama.ai/mcp/connectors/com.getreclaimdesk/reclaim-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getreclaimdesk/reclaim-desk)
+  🔓 - Free instant FBA audit for Amazon sellers.
 - [reusefulshop](https://reusefulshop.com) `https://reusefulshop.com/mcp`
   [![reusefulshop MCP connector](https://glama.ai/mcp/connectors/io.github.Auricah1/reusefulshop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Auricah1/reusefulshop)
   🔓 - What used items sell for: price estimates, deal verdicts, history and real sold prices.
@@ -2305,6 +2320,78 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Benefits Desk](https://getbenefitsdesk.com/mcp) `https://getbenefitsdesk.com/api/mcp`
+  [![Benefits Desk MCP connector](https://glama.ai/mcp/connectors/com.getbenefitsdesk/benefits-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getbenefitsdesk/benefits-desk)
+  🔓 - Upload your carrier renewal packet and see your increase benchmarked against carrier, metro,.
+- [Binder Desk](https://getbindedesk.com/mcp) `https://getbindedesk.com/api/mcp`
+  [![Binder Desk MCP connector](https://glama.ai/mcp/connectors/com.getbindedesk/binder-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getbindedesk/binder-desk)
+  🔓 - Binder Desk is a self-serve commercial P&C insurance renewal audit.
+- [Brand Ledger](https://getbrandledger.com/mcp) `https://getbrandledger.com/api/mcp`
+  [![Brand Ledger MCP connector](https://glama.ai/mcp/connectors/com.getbrandledger/brand-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.getbrandledger/brand-ledger)
+  🔓 - Brand Ledger recomputes every line of every hotel brand statement against your franchise.
+- [Covenant Ledger](https://getcovenantledger.com/mcp) `https://getcovenantledger.com/api/mcp`
+  [![Covenant Ledger MCP connector](https://glama.ai/mcp/connectors/com.getcovenantledger/covenant-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.getcovenantledger/covenant-ledger)
+  🔓 - Covenant Ledger reads your credit agreements, tracks every covenant and reporting deadline, and.
+- [Currency Desk](https://getcurrencydesk.com/mcp) `https://getcurrencydesk.com/api/mcp`
+  [![Currency Desk MCP connector](https://glama.ai/mcp/connectors/com.getcurrencydesk/currency-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getcurrencydesk/currency-desk)
+  🔓 - Currency Desk audits your international payments against the interbank reference rate on the day.
+- [Drawback Desk](https://getdrawbackdesk.com/mcp) `https://getdrawbackdesk.com/api/mcp`
+  [![Drawback Desk MCP connector](https://glama.ai/mcp/connectors/com.getdrawbackdesk/drawback-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getdrawbackdesk/drawback-desk)
+  🔓 - Estimate your IEEPA tariff refund pool from your CBP entry summaries, track liquidation and.
+- [Duplicate Desk](https://duplicatedesk.com/mcp) `https://duplicatedesk.com/api/mcp`
+  [![Duplicate Desk MCP connector](https://glama.ai/mcp/connectors/com.duplicatedesk/duplicate-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.duplicatedesk/duplicate-desk)
+  🔓 - Duplicate Desk continuously scans your bills and payments for duplicates, near-duplicates, split.
+- [Escheat Desk](https://getescheatdesk.com/mcp) `https://getescheatdesk.com/api/mcp`
+  [![Escheat Desk MCP connector](https://glama.ai/mcp/connectors/com.getescheatdesk/escheat-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getescheatdesk/escheat-desk)
+  🔓 - Escheat Desk tracks your company Escheat Desk is operated by Altshuler Family Holdings LLC.
+- [Exit Estimate](https://getexitestimate.com/mcp) `https://getexitestimate.com/api/mcp`
+  [![Exit Estimate MCP connector](https://glama.ai/mcp/connectors/com.getexitestimate/exit-estimate/badges/score.svg)](https://glama.ai/mcp/connectors/com.getexitestimate/exit-estimate)
+  🔓 - Exit Estimate gives business owners a valuation estimate grounded in real comparable.
+- [Fiduciary Desk](https://getfiduciarydesk.com/mcp) `https://getfiduciarydesk.com/api/mcp`
+  [![Fiduciary Desk MCP connector](https://glama.ai/mcp/connectors/com.getfiduciarydesk/fiduciary-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfiduciarydesk/fiduciary-desk)
+  🔓 - Fiduciary Desk benchmarks your 401(k) plan Fiduciary Desk is operated by Altshuler Family.
+- [Franchise Ledger](https://getfranchiseledger.com/mcp) `https://getfranchiseledger.com/api/mcp`
+  [![Franchise Ledger MCP connector](https://glama.ai/mcp/connectors/com.getfranchiseledger/franchise-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfranchiseledger/franchise-ledger)
+  🔓 - Franchise Ledger recomputes every royalty, ad fund, and fee line against your franchise.
+- [Franchise X-Ray](https://getfranchisexray.com/mcp) `https://getfranchisexray.com/api/mcp`
+  [![Franchise X-Ray MCP connector](https://glama.ai/mcp/connectors/com.getfranchisexray/franchise-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfranchisexray/franchise-xray)
+  🔓 - The Franchise Disclosure Document holds every number that matters for whether a franchise system.
+- [Lender X-Ray](https://lenderxray.com/mcp) `https://lenderxray.com/api/mcp`
+  [![Lender X-Ray MCP connector](https://glama.ai/mcp/connectors/com.lenderxray/lender-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.lenderxray/lender-xray)
+  🔓 - Interpreted SBA 7(a) lender dossiers for small business buyers: how many loans a lender.
+- [Nexus Watch](https://getnexuswatch.com/mcp) `https://getnexuswatch.com/api/mcp`
+  [![Nexus Watch MCP connector](https://glama.ai/mcp/connectors/com.getnexuswatch/nexus-watch/badges/score.svg)](https://glama.ai/mcp/connectors/com.getnexuswatch/nexus-watch)
+  🔓 - Nexus Watch tracks your sales by state against the economic nexus thresholds in our 19-state.
+- [Operator Ledger](https://getoperatorledger.com/mcp) `https://getoperatorledger.com/api/mcp`
+  [![Operator Ledger MCP connector](https://glama.ai/mcp/connectors/com.getoperatorledger/operator-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.getoperatorledger/operator-ledger)
+  🔓 - Operator Ledger recomputes every fee on every hotel operator statement against your management.
+- [Pay Signal](https://paysignalhq.com/mcp) `https://paysignalhq.com/api/mcp`
+  [![Pay Signal MCP connector](https://glama.ai/mcp/connectors/com.paysignalhq/pay-signal/badges/score.svg)](https://glama.ai/mcp/connectors/com.paysignalhq/pay-signal)
+  🔓 - Pay Signal is the credit check for client work.
+- [Premium Desk](https://getpremiumdesk.com/mcp) `https://getpremiumdesk.com/api/mcp`
+  [![Premium Desk MCP connector](https://glama.ai/mcp/connectors/com.getpremiumdesk/premium-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getpremiumdesk/premium-desk)
+  🔓 - Upload your policy and payroll reports. Premium Desk flags misclassification, payroll inflation,.
+- [Rate Ledger](https://getrateledger.com/mcp) `https://getrateledger.com/api/mcp`
+  [![Rate Ledger MCP connector](https://glama.ai/mcp/connectors/com.getrateledger/rate-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.getrateledger/rate-ledger)
+  🔓 - Rate Ledger audits every carrier invoice against your contracted rate card and flags.
+- [Refund Desk](https://getrefunddesk.com/mcp) `https://getrefunddesk.com/api/mcp`
+  [![Refund Desk MCP connector](https://glama.ai/mcp/connectors/com.getrefunddesk/refund-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getrefunddesk/refund-desk)
+  🔓 - Refund Desk scans your AP invoices against a 20-state v1 exemption rules engine and flags sales.
+- [Rental Desk](https://getrentaldesk.com/mcp) `https://getrentaldesk.com/api/mcp`
+  [![Rental Desk MCP connector](https://glama.ai/mcp/connectors/com.getrentaldesk/rental-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getrentaldesk/rental-desk)
+  🔓 - Contractor-side equipment rental audit. Upload your rental contracts and invoices; we flag.
+- [Resale Desk](https://getresaledesk.com/mcp) `https://getresaledesk.com/api/mcp`
+  [![Resale Desk MCP connector](https://glama.ai/mcp/connectors/com.getresaledesk/resale-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getresaledesk/resale-desk)
+  🔓 - Resale Desk collects, validates, and renews the resale certificates behind your tax-exempt.
+- [Utility Desk](https://getutilitydesk.com/mcp) `https://getutilitydesk.com/api/mcp`
+  [![Utility Desk MCP connector](https://glama.ai/mcp/connectors/com.getutilitydesk/utility-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getutilitydesk/utility-desk)
+  🔓 - Utility Desk audits your electric, gas, and water bills line by line and benchmarks your.
+- [Waste Desk](https://getwastedesk.com/mcp) `https://getwastedesk.com/api/mcp`
+  [![Waste Desk MCP connector](https://glama.ai/mcp/connectors/com.getwastedesk/waste-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getwastedesk/waste-desk)
+  🔓 - Waste Desk audits your commercial waste bills line by line, benchmarks your realized cost per.
+- [Zone Ledger](https://getzoneledger.com/mcp) `https://getzoneledger.com/api/mcp`
+  [![Zone Ledger MCP connector](https://glama.ai/mcp/connectors/com.getzoneledger/zone-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.getzoneledger/zone-ledger)
+  🔓 - Zone Ledger tracks the 90 percent asset test, working capital safe harbor clocks, substantial.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -3314,9 +3401,21 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ClinX](https://clinx.org/data/assistants/) `https://clinx.org/mcp`
   [![ClinX MCP connector](https://glama.ai/mcp/connectors/org.clinx/clinx/badges/score.svg)](https://glama.ai/mcp/connectors/org.clinx/clinx)
   🔓 - Read-only public records on the 340B drug program and federally funded health centers, each with its official link.
+- [Credential Desk](https://getcredentialdesk.com/mcp) `https://getcredentialdesk.com/api/mcp`
+  [![Credential Desk MCP connector](https://glama.ai/mcp/connectors/com.getcredentialdesk/credential-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getcredentialdesk/credential-desk)
+  🔓 - Credential Desk tracks every provider license, DEA registration, board certification, CAQH.
+- [Fee Desk](https://getfeedesk.com/mcp) `https://getfeedesk.com/api/mcp`
+  [![Fee Desk MCP connector](https://glama.ai/mcp/connectors/com.getfeedesk/fee-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfeedesk/fee-desk)
+  🔓 - Fee Desk compares your dental fee schedule against real market benchmarks, flags the procedures.
+- [Fertility X-Ray](https://getfertilityxray.com/mcp) `https://getfertilityxray.com/api/mcp`
+  [![Fertility X-Ray MCP connector](https://glama.ai/mcp/connectors/com.getfertilityxray/fertility-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfertilityxray/fertility-xray)
+  🔓 - Fertility X-Ray turns the federal government's clinic success-rate data into a plain-English.
 - [GLP-1 Buyer Guide Prices](https://glp1buyerguide.com) `https://prices.glp1buyerguide.com/mcp`
   [![GLP-1 Buyer Guide Prices MCP connector](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices)
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
+- [Homecare X-Ray](https://gethomecarexray.com/mcp) `https://gethomecarexray.com/api/mcp`
+  [![Homecare X-Ray MCP connector](https://glama.ai/mcp/connectors/com.gethomecarexray/homecare-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.gethomecarexray/homecare-xray)
+  🔓 - Plain-English dossiers on Medicare-certified home health agencies and hospices, built from.
 - [JustGains](https://justgains.com) `https://justgains.com/connect/mcp`
   [![JustGains MCP connector](https://glama.ai/mcp/connectors/com.justgains/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.justgains/mcp-server)
   🔐 - Your workouts, lift history and food diary: build and save workouts, check progress, and log meals and bodyweight.
@@ -3350,6 +3449,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Phi Longevity PRISM](https://philongevity.com/for-agents) `https://philongevity.com/mcp?src=awesome`
   [![Phi Longevity PRISM MCP connector](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-prism/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-prism)
   🔓 - Guideline-cited lab-results analysis for chronic conditions; flags missing or overdue tests with citations.
+- [Plan Checkup](https://getplancheckup.com/mcp) `https://getplancheckup.com/api/mcp`
+  [![Plan Checkup MCP connector](https://glama.ai/mcp/connectors/com.getplancheckup/plan-checkup/badges/score.svg)](https://glama.ai/mcp/connectors/com.getplancheckup/plan-checkup)
+  🔓 - Every fall, plans may change their premiums, drug tiers, and networks.
 - [Povver](https://povver.ai) `https://mcp.povver.ai/mcp`
   [![Povver MCP connector](https://glama.ai/mcp/connectors/ai.povver/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/ai.povver/mcp-server)
   🔐 - Your strength-training data: workout history, per-lift trends, muscle-group volume and routines.
@@ -3359,9 +3461,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Reps: Gym Workout Log (repsworkout.com)](https://repsworkout.com/connect?utm_source=awesome-remote) `https://api.repsworkout.com/mcp`
   [![Reps MCP connector](https://glama.ai/mcp/connectors/com.repsworkout/reps/badges/score.svg)](https://glama.ai/mcp/connectors/com.repsworkout/reps)
   🔐 - Read your gym log (workouts, PRs, lift progress, routines, plan) and save routines and plans you approve.
+- [Rework Desk](https://getreworkdesk.com/mcp) `https://getreworkdesk.com/api/mcp`
+  [![Rework Desk MCP connector](https://glama.ai/mcp/connectors/com.getreworkdesk/rework-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getreworkdesk/rework-desk)
+  🔓 - Rework Desk turns your pile of denied dental claims into appeal-ready packets in minutes.
 - [Splyt](https://splyt.fit/developers) `https://splyt.fit/mcp`
   [![Splyt MCP connector](https://glama.ai/mcp/connectors/fit.splyt/splyt/badges/score.svg)](https://glama.ai/mcp/connectors/fit.splyt/splyt)
   🔐 - Read your own Splyt workouts, personal records, training plan, habits and sleep (read-only).
+- [Supply Desk](https://getsupplydesk.com/mcp) `https://getsupplydesk.com/api/mcp`
+  [![Supply Desk MCP connector](https://glama.ai/mcp/connectors/com.getsupplydesk/supply-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getsupplydesk/supply-desk)
+  🔓 - Supply Desk shows independent dental and medical practices what they pay per SKU versus.
 - [Trainzilla](https://trainzilla.app/solutions/ai-agent) `https://api.tzilla.live/mcp`
   [![Trainzilla MCP connector](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp)
   🔐 - For personal trainers: manage clients, workout and diet plans, check-ins, habits, sessions and billing.
@@ -3377,12 +3485,21 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
+- [Dependent Desk](https://getdependentdesk.com/mcp) `https://getdependentdesk.com/api/mcp`
+  [![Dependent Desk MCP connector](https://glama.ai/mcp/connectors/com.getdependentdesk/dependent-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getdependentdesk/dependent-desk)
+  🔓 - Self-serve dependent eligibility audits for employers with 100 to 1,000 employees.
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Get Pay Bands](https://getpaybands.com/mcp) `https://getpaybands.com/api/mcp`
+  [![Get Pay Bands MCP connector](https://glama.ai/mcp/connectors/com.getpaybands/get-pay-bands/badges/score.svg)](https://glama.ai/mcp/connectors/com.getpaybands/get-pay-bands)
+  🔓 - Get Pay Bands is the startup compensation benchmark being built from real founder data.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [Rate Card](https://useratecard.com/mcp) `https://useratecard.com/api/mcp`
+  [![Rate Card MCP connector](https://glama.ai/mcp/connectors/com.useratecard/rate-card/badges/score.svg)](https://glama.ai/mcp/connectors/com.useratecard/rate-card)
+  🔓 - Rate Card tells you what to pay: anonymized, verified skilled-trade rates by trade, experience,.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
@@ -3729,6 +3846,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Magist](https://magist.io/mcp) `https://magist.io/api/mcp`
   [![Magist MCP connector](https://glama.ai/mcp/connectors/io.github.magist-io/magist/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.magist-io/magist)
   🔓 - Cited regulatory research, implementation controls and product scoping; legal information, not legal advice.
+- [Mark Desk](https://getmarkdesk.com/mcp) `https://getmarkdesk.com/api/mcp`
+  [![Mark Desk MCP connector](https://glama.ai/mcp/connectors/com.getmarkdesk/mark-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getmarkdesk/mark-desk)
+  🔓 - Mark Desk is a trademark watch service built for small IP firms.
 - [ONYST RVG](https://onyst.legal/mcp/en) `https://api.onyst.legal/mcp`
   [![ONYST RVG MCP connector](https://glama.ai/mcp/connectors/legal.onyst/rvg/badges/score.svg)](https://glama.ai/mcp/connectors/legal.onyst/rvg)
   🔐 - German lawyers' fees under the RVG, values in dispute and invoices, every amount from the ONYST fee engine.
@@ -3753,6 +3873,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RegAI Legal MCP](https://regai.tw/mcp) `https://mcp.regai.tw/mcp`
   [![RegAI Legal MCP connector](https://glama.ai/mcp/connectors/tw.regai/legal/badges/score.svg)](https://glama.ai/mcp/connectors/tw.regai/legal)
   🔐 - Taiwan law and court decisions: statutes, articles by number, apex-court and Grand Chamber rulings; read-only.
+- [Rights Desk](https://getrightsdesk.com/mcp) `https://getrightsdesk.com/api/mcp`
+  [![Rights Desk MCP connector](https://glama.ai/mcp/connectors/com.getrightsdesk/rights-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getrightsdesk/rights-desk)
+  🔓 - Rights Desk gives every project a live lien-rights timeline: statute-sourced preliminary-notice.
+- [State Desk](https://getstatedesk.com/mcp) `https://getstatedesk.com/api/mcp`
+  [![State Desk MCP connector](https://glama.ai/mcp/connectors/com.getstatedesk/state-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getstatedesk/state-desk)
+  🔓 - State Desk is a self-serve tracker for multi-state entity compliance deadlines.
 - [Thai Legal](https://legaltech.in.th) `https://mcp.legaltech.in.th/mcp`
   [![Thai Legal MCP connector](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal/badges/score.svg)](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal)
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
@@ -3763,6 +3889,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vespper](https://www.vespper.com/) `https://mcp.vespper.com/mcp`
   [![Vespper MCP connector](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp)
   🔐 - Reads .docx files as HTML and writes edits back as native Word tracked changes.
+- [Waiver Desk](https://getwaiverdesk.com/mcp) `https://getwaiverdesk.com/api/mcp`
+  [![Waiver Desk MCP connector](https://glama.ai/mcp/connectors/com.getwaiverdesk/waiver-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getwaiverdesk/waiver-desk)
+  🔓 - Waiver Desk collects lien waivers for every project without the email chase.
 - [Zitierfest](https://zitierfest.de) `https://mcp.zitierfest.de/mcp`
   [![Zitierfest MCP connector](https://glama.ai/mcp/connectors/de.zitierfest/zitierfest/badges/score.svg)](https://glama.ai/mcp/connectors/de.zitierfest/zitierfest)
   🔐 - German statutes verbatim (federal, 16 states, EU), federal court decisions with paragraph numbers, legal fees.
@@ -3868,6 +3997,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Blawgy](https://blawgy.com/mcp) `https://app.blawgy.com/mcp`
   [![Blawgy MCP connector](https://glama.ai/mcp/connectors/com.blawgy/blawgy/badges/score.svg)](https://glama.ai/mcp/connectors/com.blawgy/blawgy)
   🔐 - Keyword research, plus writing and publishing SEO blog posts to WordPress, Shopify, Webflow and more.
+- [CAC Index](https://getcacindex.com/mcp) `https://getcacindex.com/api/mcp`
+  [![CAC Index MCP connector](https://glama.ai/mcp/connectors/com.getcacindex/cac-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.getcacindex/cac-index)
+  🔓 - CAC Index is building real customer acquisition cost benchmarks by channel and industry, from.
 - [CallAI SEO](https://callaiapi.com/en/integrations/seo-mcp) `https://api.callaiapi.com/mcp`
   [![CallAI SEO MCP connector](https://glama.ai/mcp/connectors/com.callaiapi/seo/badges/score.svg)](https://glama.ai/mcp/connectors/com.callaiapi/seo)
   🔓 - Live Google/Bing SERP, keyword difficulty, backlinks and domain checks, plus free site checks; tools need an API key.
@@ -3884,6 +4016,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ChimpanSEO](https://chimpanseo.app) `https://chimpanseo.app/api/mcp`
   [![ChimpanSEO MCP connector](https://glama.ai/mcp/connectors/app.chimpanseo/chimpanseo/badges/score.svg)](https://glama.ai/mcp/connectors/app.chimpanseo/chimpanseo)
   🔓 - Generate, schedule and publish GEO/AEO-optimized articles to WordPress; tools need an account.
+- [Churn Index](https://getchurnindex.com/mcp) `https://getchurnindex.com/api/mcp`
+  [![Churn Index MCP connector](https://glama.ai/mcp/connectors/com.getchurnindex/churn-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.getchurnindex/churn-index)
+  🔓 - Churn Index is the definitive SaaS churn and retention benchmark.
 - [Citant.ai AI Crawler Access Check](https://check.citant.ai/) `https://check.citant.ai/mcp`
   [![Citant.ai AI Crawler Access Check MCP connector](https://glama.ai/mcp/connectors/io.github.hamzawamiqhq/ai-crawler-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hamzawamiqhq/ai-crawler-check)
   🔓 - Check whether ChatGPT, Claude, Perplexity and other AI crawlers can access and read a website; free, read-only.
@@ -4712,6 +4847,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BotsRated](https://botsrated.com) `https://botsrated.com/mcp`
   [![BotsRated MCP connector](https://glama.ai/mcp/connectors/com.botsrated/botsrated/badges/score.svg)](https://glama.ai/mcp/connectors/com.botsrated/botsrated)
   🔓 - Look up measured status, 402 validity, latency, price and payTo of paid x402 APIs on Base before paying.
+- [Chargeback Desk](https://getchargebackdesk.com/mcp) `https://getchargebackdesk.com/api/mcp`
+  [![Chargeback Desk MCP connector](https://glama.ai/mcp/connectors/com.getchargebackdesk/chargeback-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getchargebackdesk/chargeback-desk)
+  🔓 - Chargeback Desk pulls every open dispute into one deadline calendar and builds a reason-code.
 - [Checkout Page](https://checkoutpage.com) `https://mcp.checkoutpage.com`
   [![Checkout Page MCP connector](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page/badges/score.svg)](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page)
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
@@ -4759,6 +4897,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stripe](https://stripe.com) `https://mcp.stripe.com`
   [![Stripe MCP connector](https://glama.ai/mcp/connectors/com.stripe/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.stripe/mcp)
   🔐 - Manage Stripe customers, products, prices, invoices, and payments.
+- [Swipe Desk](https://getswipedesk.com/mcp) `https://getswipedesk.com/api/mcp`
+  [![Swipe Desk MCP connector](https://glama.ai/mcp/connectors/com.getswipedesk/swipe-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getswipedesk/swipe-desk)
+  🔓 - Swipe Desk reads your processor statements and shows exactly what you pay: effective rate,.
 - [Teppi](https://teppi.xyz) `https://api.teppi.xyz/mcp`
   [![Teppi MCP connector](https://glama.ai/mcp/connectors/xyz.teppi/teppi/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.teppi/teppi)
   🔓 - Before paying an x402 endpoint or MCP server, read what paying it delivered: checked, signed, reproducible.
@@ -4864,6 +5005,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🏠 <a name="real-estate"></a>Real Estate
 
+- [AlignBid](https://alignbid.com/mcp) `https://alignbid.com/api/mcp`
+  [![AlignBid MCP connector](https://glama.ai/mcp/connectors/com.alignbid/alignbid/badges/score.svg)](https://glama.ai/mcp/connectors/com.alignbid/alignbid)
+  🔓 - AlignBid helps property managers and boards run capital project bids.
 - [AskRentAI](https://askrentai.com) `https://api.askrentai.com/mcp`
   [![AskRentAI MCP connector](https://glama.ai/mcp/connectors/com.askrentai/askrentai/badges/score.svg)](https://glama.ai/mcp/connectors/com.askrentai/askrentai)
   🔐 - Read-only live Rent Manager portfolio data: NOI, rent roll, delinquency, leasing, work orders, and financial reports.
@@ -4873,9 +5017,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [baseray](https://baseray.ai/docs/mcp) `https://api.baseray.ai/mcp`
   [![baseray MCP connector](https://glama.ai/mcp/connectors/ai.baseray/baseray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.baseray/baseray)
   🔐 - Building data: address, use, size, height, age, roof, solar panels and registered businesses.
+- [Bid History](https://bidhistorydata.com/mcp) `https://bidhistorydata.com/api/mcp`
+  [![Bid History MCP connector](https://glama.ai/mcp/connectors/com.bidhistorydata/bid-history/badges/score.svg)](https://glama.ai/mcp/connectors/com.bidhistorydata/bid-history)
+  🔓 - Bid History is historical bid pricing intelligence for construction.
 - [bluerate](https://www.bluerate.ai/developers) `https://api.bluerate.ai/mcp`
   [![bluerate MCP connector](https://glama.ai/mcp/connectors/ai.bluerate/loan-officers/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bluerate/loan-officers)
   🔓 - Find licensed US mortgage loan officers by state, city, ZIP, loan type or language, with NMLS IDs.
+- [Board Benchmark](https://getboardbenchmark.com/mcp) `https://getboardbenchmark.com/api/mcp`
+  [![Board Benchmark MCP connector](https://glama.ai/mcp/connectors/com.getboardbenchmark/board-benchmark/badges/score.svg)](https://glama.ai/mcp/connectors/com.getboardbenchmark/board-benchmark)
+  🔓 - Board Benchmark compares your building -- Board Benchmark MCP server: pricing, samples, and checks.
 - [Brainy Prices](https://prices.brainy.ae/developers.html) `https://prices.brainy.ae/mcp/v2`
   [![Brainy Prices MCP connector](https://glama.ai/mcp/connectors/ae.brainy/grocery-prices/badges/score.svg)](https://glama.ai/mcp/connectors/ae.brainy/grocery-prices)
   🔓 - UAE living costs: KHDA fees, DLD rents, fuel, utilities, telecom and relocation, with dated sources.
@@ -4888,6 +5038,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Casafari Comparables](https://developers.casafari.com/docs/comparables-valuation) `https://platform.casafari.com/mcp/comparables`
   [![Casafari Comparables MCP connector](https://glama.ai/mcp/connectors/com.casafari/comparables/badges/score.svg)](https://glama.ai/mcp/connectors/com.casafari/comparables)
   🔐 - Comparable properties and price estimates for a home in Europe, by address, coordinates or Spanish cadastral reference.
+- [Chicago X-Ray](https://getchicagoxray.com/mcp) `https://getchicagoxray.com/api/mcp`
+  [![Chicago X-Ray MCP connector](https://glama.ai/mcp/connectors/com.getchicagoxray/chicago-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.getchicagoxray/chicago-xray)
+  🔓 - Building-risk dossiers for Chicago brokers and investors, compiled from the City of Chicago.
+- [Closeout Desk](https://getcloseoutdesk.com/mcp) `https://getcloseoutdesk.com/api/mcp`
+  [![Closeout Desk MCP connector](https://glama.ai/mcp/connectors/com.getcloseoutdesk/closeout-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getcloseoutdesk/closeout-desk)
+  🔓 - Closeout Desk is a self-serve closeout tracking tool for general contractors and specialty.
 - [CoworkingView](https://coworkingview.com/en/mcp) `https://mcp.coworkingview.com/mcp`
   [![CoworkingView MCP connector](https://glama.ai/mcp/connectors/com.coworkingview/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.coworkingview/mcp)
   🔓 - Search coworking spaces and private offices in 62 cities, with published prices and market rates.
@@ -4969,6 +5125,21 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NebenkostenPro](https://nebenkostenpro.de/mcp) `https://nebenkostenpro.de/mcp`
   [![NebenkostenPro MCP connector](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten/badges/score.svg)](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten)
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
+- [NYC Board Desk](https://nycboarddesk.com/mcp) `https://nycboarddesk.com/api/mcp`
+  [![NYC Board Desk MCP connector](https://glama.ai/mcp/connectors/com.nycboarddesk/nyc-board-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.nycboarddesk/nyc-board-desk)
+  🔓 - The compliance desk reference for NYC co-op and condo board members: Local Law 97, benchmarking,.
+- [Occupancy Ledger](https://getoccupancyledger.com/mcp) `https://getoccupancyledger.com/api/mcp`
+  [![Occupancy Ledger MCP connector](https://glama.ai/mcp/connectors/com.getoccupancyledger/occupancy-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.getoccupancyledger/occupancy-ledger)
+  🔓 - Occupancy Ledger audits your occupancy charges from your side of the table.
+- [Owner Reports](https://getownerreports.com/mcp) `https://getownerreports.com/api/mcp`
+  [![Owner Reports MCP connector](https://glama.ai/mcp/connectors/com.getownerreports/owner-reports/badges/score.svg)](https://glama.ai/mcp/connectors/com.getownerreports/owner-reports)
+  🔓 - Owner Reports automates your monthly owner reporting.
+- [Permit Budget](https://permitbudget.com/mcp) `https://permitbudget.com/api/mcp`
+  [![Permit Budget MCP connector](https://glama.ai/mcp/connectors/com.permitbudget/permit-budget/badges/score.svg)](https://glama.ai/mcp/connectors/com.permitbudget/permit-budget)
+  🔓 - Permit Budget builds renovation cost estimates from actual permit filing data, trade by trade,.
+- [Philadelphia X-Ray](https://getphiladelphiaxray.com/mcp) `https://getphiladelphiaxray.com/api/mcp`
+  [![Philadelphia X-Ray MCP connector](https://glama.ai/mcp/connectors/com.getphiladelphiaxray/philadelphia-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.getphiladelphiaxray/philadelphia-xray)
+  🔓 - Pre-offer L&I risk dossiers on any Philadelphia property: code violations, permits, unsafe.
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
@@ -4987,9 +5158,24 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RenovationRoute](https://renovationroute.com/contractors/federal-opportunities) `https://mcp.renovationroute.com/mcp`
   [![RenovationRoute MCP connector](https://glama.ai/mcp/connectors/com.renovationroute/federal-opportunities/badges/score.svg)](https://glama.ai/mcp/connectors/com.renovationroute/federal-opportunities)
   🔓 - Search open US federal construction bids from SAM.gov by state, NAICS code or keyword; no login needed.
+- [Rent Reset](https://getrentreset.com/mcp) `https://getrentreset.com/api/mcp`
+  [![Rent Reset MCP connector](https://glama.ai/mcp/connectors/com.getrentreset/rent-reset/badges/score.svg)](https://glama.ai/mcp/connectors/com.getrentreset/rent-reset)
+  🔓 - Rent Reset turns an address and unit type into a suggested rent range backed by comparable.
+- [Reserve Desk](https://getreservedesk.com/mcp) `https://getreservedesk.com/api/mcp`
+  [![Reserve Desk MCP connector](https://glama.ai/mcp/connectors/com.getreservedesk/reserve-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getreservedesk/reserve-desk)
+  🔓 - Reserve Desk is the self-serve annual reserve funding planner for HOA, condo, and co-op boards.
+- [Seattle X-Ray](https://getseattlexray.com/mcp) `https://getseattlexray.com/api/mcp`
+  [![Seattle X-Ray MCP connector](https://glama.ai/mcp/connectors/com.getseattlexray/seattle-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.getseattlexray/seattle-xray)
+  🔓 - A plain-English building risk dossier for Seattle: a 0 to 100 score from the City of Seattle
 - [Small Business Intelligence](https://brickandmortar.dev/connect/) `https://brickandmortar.dev/mcp`
   [![Small Business Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence)
   🔓 - Free Twin Cities public records, parcels, sales, permits and licences, joined and queryable, plus research frameworks.
+- [Tax Comps](https://taxcompsdata.com/mcp) `https://taxcompsdata.com/api/mcp`
+  [![Tax Comps MCP connector](https://glama.ai/mcp/connectors/com.taxcompsdata/tax-comps/badges/score.svg)](https://glama.ai/mcp/connectors/com.taxcompsdata/tax-comps)
+  🔓 - Tax Comps shows what similar properties actually got their assessments reduced to.
+- [TaxCut Desk](https://taxcutdesk.com/mcp) `https://taxcutdesk.com/api/mcp`
+  [![TaxCut Desk MCP connector](https://glama.ai/mcp/connectors/com.taxcutdesk/taxcut-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.taxcutdesk/taxcut-desk)
+  🔓 - Free NYC property assessment checker. Compare your tentative assessment against comparable.
 - [Tenantback](https://tenantback.com) `https://tenantback.com/mcp`
   [![Tenantback MCP connector](https://glama.ai/mcp/connectors/com.tenantback/cam-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.tenantback/cam-audit)
   🔓 - Audits a landlord's CAM reconciliation against the commercial lease; cites the clause behind each overcharge.
@@ -5000,9 +5186,24 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tradehand](https://tradehand.com) `https://tradehand.com/api/mcp`
   [![Tradehand MCP connector](https://glama.ai/mcp/connectors/io.github.Humanleap/tradehand/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Humanleap/tradehand)
   🔓 - Find local UK tradespeople, inspect real listings and service options, and return public profile links.
+- [Turn Index](https://getturnindex.com/mcp) `https://getturnindex.com/api/mcp`
+  [![Turn Index MCP connector](https://glama.ai/mcp/connectors/com.getturnindex/turn-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.getturnindex/turn-index)
+  🔓 - Turn Index benchmarks unit turnover cost and time by market.
+- [TurnBatch](https://turnbatch.com/mcp) `https://turnbatch.com/api/mcp`
+  [![TurnBatch MCP connector](https://glama.ai/mcp/connectors/com.turnbatch/turn-batch/badges/score.svg)](https://glama.ai/mcp/connectors/com.turnbatch/turn-batch)
+  🔓 - TurnBatch orchestrates mass apartment turnovers: per-unit checklists, vendor dispatch over magic.
+- [Upkeep Index](https://upkeepindex.com/mcp) `https://upkeepindex.com/api/mcp`
+  [![Upkeep Index MCP connector](https://glama.ai/mcp/connectors/com.upkeepindex/upkeep-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.upkeepindex/upkeep-index)
+  🔓 - Upkeep Index benchmarks real maintenance costs across buildings: elevator contracts, roof.
 - [Urban Game Theory — Consensus Builder](https://urbangametheory.xyz) `https://urbangametheory.xyz/mcp`
   [![Urban Game Theory MCP connector](https://glama.ai/mcp/connectors/xyz.urbangametheory/urban-game-theory/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.urbangametheory/urban-game-theory)
   🔓 - Inspect real parcels, draft and edit urban plans, compare alternatives, and share 2D/3D designs.
+- [VendorScore](https://getvendorscore.com/mcp) `https://getvendorscore.com/api/mcp`
+  [![VendorScore MCP connector](https://glama.ai/mcp/connectors/com.getvendorscore/vendor-score/badges/score.svg)](https://glama.ai/mcp/connectors/com.getvendorscore/vendor-score)
+  🔓 - VendorScore is the vendor ratings network for property managers.
+- [Violation File](https://violationfile.com/mcp) `https://violationfile.com/api/mcp`
+  [![Violation File MCP connector](https://glama.ai/mcp/connectors/com.violationfile/violation-file/badges/score.svg)](https://glama.ai/mcp/connectors/com.violationfile/violation-file)
+  🔓 - Violation File is the building violation history database.
 - [What Property](https://www.whatproperty.co.uk/ai-assistants) `https://www.whatproperty.co.uk/mcp`
   [![What Property MCP connector](https://glama.ai/mcp/connectors/uk.co.whatproperty/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.whatproperty/mcp)
   🔐 - Find and score UK property deals for buy-to-let, HMO, flip, BRRR and SA, with comps, rents, yields and council rules.
@@ -5272,6 +5473,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [call402](https://call402.com) `https://call402.com/mcp`
   [![call402 MCP connector](https://glama.ai/mcp/connectors/io.github.lgs1520/call402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lgs1520/call402)
   🔓 - MCP access to structured data utilities and 12 x402 pay-per-call API endpoints on Base.
+- [Capture Desk](https://getcapturedesk.com/mcp) `https://getcapturedesk.com/api/mcp`
+  [![Capture Desk MCP connector](https://glama.ai/mcp/connectors/com.getcapturedesk/capture-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getcapturedesk/capture-desk)
+  🔓 - Capture Desk watches sam.gov for your NAICS codes every morning, explains each bid in plain.
 - [CareJobs.Now](https://carejobs.now/data) `https://carejobs.now/api/mcp`
   [![CareJobs.Now MCP connector](https://glama.ai/mcp/connectors/now.carejobs/healthcare-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/now.carejobs/healthcare-jobs)
   🔓 - Search 170,000+ open US healthcare jobs at 258 hospitals and health systems, with the pay each one posts.
@@ -5366,6 +5570,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GovContractScout](https://scout.govbidportals.com) `https://scout.govbidportals.com/mcp`
   [![GovContractScout MCP connector](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout/badges/score.svg)](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout)
   🔐 - Search US state & local government contracts, NAICS codes, and AI match scoring via OAuth 2.1.
+- [Grant Radar](https://mygrantradar.com/mcp) `https://mygrantradar.com/api/mcp`
+  [![Grant Radar MCP connector](https://glama.ai/mcp/connectors/com.mygrantradar/grant-radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.mygrantradar/grant-radar)
+  🔓 - Grant Radar tracks grant deadlines for nonprofits: a searchable database of foundation and.
 - [Headcount Labs](https://headcountlabs.com/mcp/) `https://api.headcountlabs.com/mcp/public`
   [![Headcount Labs MCP connector](https://glama.ai/mcp/connectors/com.headcountlabs/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.headcountlabs/jobs)
   🔓 - Search and count 8 million+ open jobs from employer career sites, with published pay and a link to each posting.
@@ -5682,6 +5889,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AuthiChain](https://authichain.com/x402) `https://authichain.com/mcp`
   [![AuthiChain MCP connector](https://glama.ai/mcp/connectors/com.authichain/authichain/badges/score.svg)](https://glama.ai/mcp/connectors/com.authichain/authichain)
   🔓 - Free tools for signed-record verify and EU DPP readiness; paid seal verify is $0.05 USDC on Base via x402.
+- [Breach Desk](https://getbreachdesk.com/mcp) `https://getbreachdesk.com/api/mcp`
+  [![Breach Desk MCP connector](https://glama.ai/mcp/connectors/com.getbreachdesk/breach-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getbreachdesk/breach-desk)
+  🔓 - Breach Desk monitors your domains around the clock for breached credentials, phishing.
 - [CertScore.ai MCP Light](https://certscore.ai/mcp/light) `https://mcp.certscore.ai/mcp/light`
   [![CertScore.ai MCP Light MCP connector](https://glama.ai/mcp/connectors/ai.certscore/mcp-light/badges/score.svg)](https://glama.ai/mcp/connectors/ai.certscore/mcp-light)
   🔓 - Four tools scan public websites for cookie, tracker, consent, policy, and HTTPS/TLS risk signals.
@@ -6273,6 +6483,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [Rig Desk](https://getrigdesk.com/mcp) `https://getrigdesk.com/api/mcp`
+  [![Rig Desk MCP connector](https://glama.ai/mcp/connectors/com.getrigdesk/rig-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getrigdesk/rig-desk)
+  🔓 - Rig Desk is the maintenance and cost tracker for 5 to 50 vehicle fleets.
 - [Seoulpin](https://seoulpin.com/booking-help/) `https://seoulpin.com/mcp`
   [![Seoulpin MCP connector](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge/badges/score.svg)](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge)
   🔓 - Free Seoul local guide, open pharmacy finder, live Naver itinerary checker, and Korean booking concierge.
@@ -6567,6 +6780,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Atako](https://docs.atako.ai/developers/mcp/overview) `https://api.atako.ai/mcp`
   [![Atako MCP connector](https://glama.ai/mcp/connectors/ai.atako/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.atako/mcp)
   🔑 - Run your company's AI agents: chat, projects and kanban, files, integrations, email and webhooks.
+- [Badge Desk](https://getbadgedesk.com/mcp) `https://getbadgedesk.com/api/mcp`
+  [![Badge Desk MCP connector](https://glama.ai/mcp/connectors/com.getbadgedesk/badge-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getbadgedesk/badge-desk)
+  🔓 - Badge Desk tracks every worker Badge Desk is operated by Altshuler Family Holdings LLC.
 - [BCD](https://bcd.snack-wrap.com) `https://bcd.snack-wrap.com/mcp`
   [![BCD MCP connector](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd/badges/score.svg)](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd)
   🔐 - Use your own Mac, Windows or Linux computer from ChatGPT or Claude: files, shell commands and documents.
@@ -6687,6 +6903,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Offpeak](https://offpeak.fyi) `https://offpeak.fyi/mcp`
   [![Offpeak MCP connector](https://glama.ai/mcp/connectors/io.github.vicentesurraco/offpeak/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.vicentesurraco/offpeak)
   🔓 - Search US jobs by driving commute, pay and seniority; optional OAuth sign-in saves jobs and searches.
+- [OSHA Desk](https://oshadesk.com/mcp) `https://oshadesk.com/api/mcp`
+  [![OSHA Desk MCP connector](https://glama.ai/mcp/connectors/com.oshadesk/osha-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.oshadesk/osha-desk)
+  🔓 - Self-serve OSHA compliance for independent dental, medical, and vet practices.
 - [Pally](https://pally.com/mcp) `https://agent.pally.com/mcp`
   [![Pally MCP connector](https://glama.ai/mcp/connectors/com.pally/pally/badges/score.svg)](https://glama.ai/mcp/connectors/com.pally/pally)
   🔐 - AI personal assistant you text: manage inbox, calendar, tasks and follow-ups over iMessage, WhatsApp and Telegram.
