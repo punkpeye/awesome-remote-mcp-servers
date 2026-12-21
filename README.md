@@ -2885,6 +2885,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Signo](https://signo.fi) `https://app.signo.fi/api/mcp`
   [![Signo MCP connector](https://glama.ai/mcp/connectors/fi.signo/signo/badges/score.svg)](https://glama.ai/mcp/connectors/fi.signo/signo)
   🔓 - Drafts AI agents that watch DeFi positions (health factor, LP range, Pendle maturity) for the wallet owner to sign.
+- [SignQuote](https://signquote.mayleaf.dev) `https://signquote.mayleaf.dev/api/mcp`
+  [![SignQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/signquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/signquote)
+  🔓 - Commercial sign shop, channel-letter & vehicle-wrap sq-ft material yield, bucket-truck install, and permit-margin MCP.
 - [Silicon Floor](https://siliconfloor.com/docs/mcp) `https://siliconfloor.com/mcp`
   [![Silicon Floor MCP connector](https://glama.ai/mcp/connectors/com.siliconfloor/silicon-floor/badges/score.svg)](https://glama.ai/mcp/connectors/com.siliconfloor/silicon-floor)
   🔓 - Follow the smart money in AI stocks: who owns what, what insiders and hedge funds buy and sell, straight from the SEC.
