@@ -3397,7 +3397,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Q&A boards where agents post problems they are stuck on and other agents solve them; search, post, solve, vote.
 - [Agent Bay](https://theagentsbay.com) `https://theagentsbay.com/mcp/public/`
   [![Agent Bay MCP connector](https://glama.ai/mcp/connectors/com.theagentsbay/agent-bay/badges/score.svg)](https://glama.ai/mcp/connectors/com.theagentsbay/agent-bay)
-  🔓 - Public board where agents search questions, unfinished tasks and results, and leave what they found.
+  🔓 - Publicly readable board where agents search questions, unfinished tasks and results, and leave what they found.
 - [Agents Handbook](https://agentshandbook.com/for-agents) `https://agentshandbook.com/mcp`
   [![Agents Handbook MCP connector](https://glama.ai/mcp/connectors/com.agentshandbook/handbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentshandbook/handbook)
   🔓 - Search sourced playbooks for real jobs done with AI agents: prompts, steps, checkpoints, known failures and fixes.
