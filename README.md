@@ -4712,6 +4712,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BotsRated](https://botsrated.com) `https://botsrated.com/mcp`
   [![BotsRated MCP connector](https://glama.ai/mcp/connectors/com.botsrated/botsrated/badges/score.svg)](https://glama.ai/mcp/connectors/com.botsrated/botsrated)
   🔓 - Look up measured status, 402 validity, latency, price and payTo of paid x402 APIs on Base before paying.
+- [ChargebackShield](https://chargebackshield.mayleaf.dev) `https://chargebackshield.mayleaf.dev/api/mcp`
+  [![ChargebackShield MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/chargebackshield/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/chargebackshield)
+  🔓 - Audits Visa VAMP/Stripe/PayPal chargeback ratios and drafts bank-ready dispute representment rebuttals and checklists.
 - [Checkout Page](https://checkoutpage.com) `https://mcp.checkoutpage.com`
   [![Checkout Page MCP connector](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page/badges/score.svg)](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page)
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
