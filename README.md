@@ -2996,6 +2996,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TradingMCP](https://tradingmcp.ai) `https://mcp.cryptosieve.com/mcp`
   [![TradingMCP MCP connector](https://glama.ai/mcp/connectors/io.github.atilaahmettaner/tradingview-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.atilaahmettaner/tradingview-mcp)
   🔓 - Market screeners, technical analysis, backtests and charts for crypto, stocks and FX; tool calls need an API key.
+- [TreeQuote](https://treequote.mayleaf.dev) `https://treequote.mayleaf.dev/api/mcp`
+  [![TreeQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/treequote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/treequote)
+  🔓 - Tree removal, stump-grinding & arborist crew rigging/crane day-rate, 22% workers-comp, and storm-surge margin MCP.
 - [TRON USDT Risk Checker](https://usdt.chikocorp.com/mcp-server) `https://usdt.chikocorp.com/mcp`
   [![TRON USDT Risk Checker MCP connector](https://glama.ai/mcp/connectors/io.github.chico10117/tron-usdt-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.chico10117/tron-usdt-mcp)
   🔓 - Tether USDT blacklist check for TRON addresses (free), plus OFAC screening and AML reports via x402 or API key.
