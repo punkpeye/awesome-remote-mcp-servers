@@ -5730,6 +5730,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DomainCanary](https://domaincanary.com/guides/check-your-domain-from-chatgpt-or-claude) `https://domaincanary.com/mcp`
   [![DomainCanary MCP connector](https://glama.ai/mcp/connectors/com.domaincanary/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.domaincanary/mcp)
   🔓 - Check a domain's DMARC, SPF and DKIM, build an SPF record, explain bounces, read DMARC reports.
+- [DomainRisk](https://domainrisk.mayleaf.dev) `https://domainrisk.mayleaf.dev/api/mcp`
+  [![DomainRisk MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/domainrisk/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/domainrisk)
+  🔓 - Live domain RDAP expiry, DNS security (NS/CAA/SPF/DMARC) & brand-typosquatting risk auditor with Cloudflare/Route53 hardening packs.
 - [Dragons Eye](https://ransomware-tracker.com) `https://api.ransomware-tracker.com/mcp`
   [![Dragons Eye MCP connector](https://glama.ai/mcp/connectors/com.ransomware-tracker.api/dragonseye/badges/score.svg)](https://glama.ai/mcp/connectors/com.ransomware-tracker.api/dragonseye)
   🔓 - Ransomware leak-site claims by company or domain, plus IOC, CVE and ransomware group intel; paid per call via x402.
