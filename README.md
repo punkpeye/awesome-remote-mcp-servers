@@ -2217,6 +2217,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Aayat AI](https://aayatai.com) `https://aayatai.com/mcp`
   [![Aayat AI MCP connector](https://glama.ai/mcp/connectors/io.github.faisal-maverick/aayat-ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.faisal-maverick/aayat-ai)
   🔓 - Crypto token scam checks, wallet risk, gas, web search and live docs; free daily trial, then USDC credits or x402.
+- [AbateQuote](https://abatequote.mayleaf.dev) `https://abatequote.mayleaf.dev/api/mcp`
+  [![AbateQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/abatequote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/abatequote)
+  🔓 - OSHA Class I/II asbestos & lead-paint abatement containment, 3rd-party PCM/TEM air-clearance & hazmat disposal margin simulator.
 - [Acquy annuaire](https://annuaire.acquy.fr/mcp) `https://mcp.acquy.fr/mcp`
   [![Acquy annuaire MCP connector](https://glama.ai/mcp/connectors/fr.acquy/annuaire/badges/score.svg)](https://glama.ai/mcp/connectors/fr.acquy/annuaire)
   🔐 - French company data (SIRENE, RNE, BODACC, court rulings, public tenders) with a solvency score and credit limit.
