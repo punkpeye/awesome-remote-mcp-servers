@@ -3918,6 +3918,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Distribution MCP connector](https://glama.ai/mcp/connectors/tech.distribution/distribution/badges/score.svg)](https://glama.ai/mcp/connectors/tech.distribution/distribution)
   🔓 - Launch distribution on X: creators on sale by audience and the all in price range per post, no account needed.
 
+- [EmailCut](https://emailcut.mayleaf.dev) `https://emailcut.mayleaf.dev/api/mcp`
+  [![EmailCut MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/emailcut/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/emailcut)
+  🔓 - 8-platform email marketing ESP bill comparator, zombie-subscriber waste auditor & sunset winback sequence generator.
 - [GrowSurf](https://docs.growsurf.com/build-with-ai) `https://mcp.growsurf.com`
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
