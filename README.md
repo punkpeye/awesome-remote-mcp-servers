@@ -2074,6 +2074,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Talkfirst](https://talkfirst.io/?utm_source=awesome-remote-mcp&utm_medium=catalog) `https://mcp.talkfirst.io/mcp`
   [![Talkfirst MCP connector](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst)
   🔐 - Speaking practice in English, Polish, Lithuanian and Czech (beta): pronunciation, voice chats, quizzes, audio lessons.
+- [TutorMath](https://tutormath.mayleaf.dev) `https://tutormath.mayleaf.dev/api/mcp`
+  [![TutorMath MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/tutormath/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/tutormath)
+  🔓 - Simulate tutoring center & academy class-size break-even, 1:1 vs pod margin, churn LTV, and tuition policies.
 - [Underlayer](https://underlayerhq.com/docs/mcp) `https://underlayerhq.com/api/mcp`
   [![Underlayer MCP connector](https://glama.ai/mcp/connectors/com.underlayerhq/underlayer/badges/score.svg)](https://glama.ai/mcp/connectors/com.underlayerhq/underlayer)
   🔐 - Build, publish and track in-product training courses: screens, learners, completions, certificates and SCORM export.
