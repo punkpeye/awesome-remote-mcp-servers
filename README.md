@@ -3785,6 +3785,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Adsap MCP connector](https://glama.ai/mcp/connectors/ai.adsap/adsap/badges/score.svg)](https://glama.ai/mcp/connectors/ai.adsap/adsap)
   🔐 - Meta and Google Ads automation: launch ads in bulk and preview every change first.
 
+- [AdSpendLeak](https://adspendleak.mayleaf.dev) `https://adspendleak.mayleaf.dev/api/mcp`
+  [![AdSpendLeak MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/adspendleak/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/adspendleak)
+  🔓 - Audits Meta, Google, TikTok & Naver paid-ads waste, double-counted ROAS overlap, true MER/nCAC, and creative fatigue.
 - [AdsTurbo](https://adsturbo.ai) `https://adsturbo.ai/klian/novartapi/mcp`
   [![AdsTurbo MCP connector](https://glama.ai/mcp/connectors/io.github.AdsTurbo/adsturbo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AdsTurbo/adsturbo)
   🔓 - Clone a winning ad around your product, make AI-actor and product videos, and translate them with lip sync.
