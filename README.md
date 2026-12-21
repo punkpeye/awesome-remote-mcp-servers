@@ -1125,6 +1125,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Bullpen](https://bullpen.sale) `https://bullpen.sale/mcp`
   [![Bullpen MCP connector](https://glama.ai/mcp/connectors/sale.bullpen/bullpen/badges/score.svg)](https://glama.ai/mcp/connectors/sale.bullpen/bullpen)
   🔓 - AI phone crew gets past phone trees and hold to a real person, then rings your rep in; OAuth to place calls.
+- [CRMLeak](https://crmleak.mayleaf.dev) `https://crmleak.mayleaf.dev/api/mcp`
+  [![CRMLeak MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/crmleak/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/crmleak)
+  🔓 - 3-year HubSpot, Salesforce, Pipedrive, Attio, Zoho & Close CRM TCO, seat-waste & contact-tier trap auditor with renewal negotiation drafter.
 - [Data Parrot](https://dataparrot.ai) `https://api-v3.dataparrot.ai/api/v3/data-parrot/mcp`
   [![Data Parrot MCP connector](https://glama.ai/mcp/connectors/ai.dataparrot/data-parrot/badges/score.svg)](https://glama.ai/mcp/connectors/ai.dataparrot/data-parrot)
   🔐 - AI revenue analysis of your HubSpot data.
