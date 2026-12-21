@@ -2864,6 +2864,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sentio Connect](https://connect.sentio.xyz) `https://connect.sentio.xyz/v1/mcp`
   [![Sentio Connect MCP connector](https://glama.ai/mcp/connectors/xyz.sentio/connect/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.sentio/connect)
   🔐 - Wallet balances, token prices, portfolio value, DeFi positions and holding history across EVM chains and Sui.
+- [SepticQuote](https://septicquote.mayleaf.dev) `https://septicquote.mayleaf.dev/api/mcp`
+  [![SepticQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/septicquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/septicquote)
+  🔓 - Septic tank pumping, buried-lid dig, aerobic ATU route & chamber leach-field replacement margin simulator with utility waiver generator.
 - [Shingou](https://shingou.io) `https://api.shingou.io/mcp`
   [![Shingou MCP connector](https://glama.ai/mcp/connectors/io.shingou/sentiment/badges/score.svg)](https://glama.ai/mcp/connectors/io.shingou/sentiment)
   🔓 - Hourly news sentiment and market events for 30 crypto pairs, with source links and hashed history; free key.
