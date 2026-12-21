@@ -4703,6 +4703,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agentpay](https://entangleit.com/agentpay/) `https://entangleit.com/api/agentpay/mcp`
   [![agentpay MCP connector](https://glama.ai/mcp/connectors/com.entangleit/agentpay/badges/score.svg)](https://glama.ai/mcp/connectors/com.entangleit/agentpay)
   🔓 - Pay-per-call LLM (Fuse) and x402 APIs paid in BSV sats from prepaid agent wallets; free trial wallet, chat needs a key.
+- [AppFeeCut](https://appfeecut.mayleaf.dev) `https://appfeecut.mayleaf.dev/api/mcp`
+  [![AppFeeCut MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/appfeecut/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/appfeecut)
+  🔓 - Simulate iOS App Store & Google Play 30%/15% commissions vs web-to-app checkout revenue and break-even drop-off.
 - [AurasPay](https://auraspay.com/mcp) `https://mcp.auraspay.com/api/mcp`
   [![AurasPay MCP connector](https://glama.ai/mcp/connectors/com.auraspay/merchant-payments/badges/score.svg)](https://glama.ai/mcp/connectors/com.auraspay/merchant-payments)
   🔐 - Review merchant payments and prepare payment links with separate human approval for changes.
