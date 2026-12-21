@@ -2858,6 +2858,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Scrapling x402 Data Store](https://scraplingdata.xyz) `https://scraplingdata.xyz/mcp`
   [![Scrapling x402 Data Store MCP connector](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store)
   🔓 - Crypto prices, DeFi TVL and yields, Polymarket odds, token risk and web scraping; pay per call in USDC via x402.
+- [SeawallQuote](https://seawallquote.mayleaf.dev) `https://seawallquote.mayleaf.dev/api/mcp`
+  [![SeawallQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/seawallquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/seawallquote)
+  🔓 - Marine seawall, sheet-pile, boat-dock piling & rip-rap barge-mobilization margin simulator with caprock-refusal addendum generator.
 - [Sector Pulse](https://sector-pulse.app) `https://sector-pulse.app/api/mcp`
   [![Sector Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse)
   🔓 - US sector rotation: 30 sector baskets ranked each session, with a daily record; history needs a key.
