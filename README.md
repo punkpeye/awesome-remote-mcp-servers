@@ -2353,6 +2353,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Beyond Payday](https://beyondpayday.com/mcp) `https://beyondpayday.com/api/mcp`
   [![Beyond Payday MCP connector](https://glama.ai/mcp/connectors/com.beyondpayday/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.beyondpayday/mcp)
   🔐 - Household finance planner: cash flow, net worth, bills, debts, savings goals and retirement projections.
+- [BillRate](https://billrate.mayleaf.dev) `https://billrate.mayleaf.dev/api/mcp`
+  [![BillRate MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/billrate/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/billrate)
+  🔓 - Freelancer, consultant & agency true billable hourly/day rate, utilization & blended margin simulator with rate-increase email drafter.
 - [Billstride](https://billstride.com/mcp) `https://billstride.com/api/mcp`
   [![Billstride MCP connector](https://glama.ai/mcp/connectors/com.billstride/billstride/badges/score.svg)](https://glama.ai/mcp/connectors/com.billstride/billstride)
   🔐 - Create, send and track invoices, chase overdue payments, see revenue, and export ZUGFeRD, XRechnung and DATEV.
