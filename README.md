@@ -1976,6 +1976,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Store Canary](https://storecanary.app/mcp) `https://mcp.storecanary.app/mcp`
   [![Store Canary MCP connector](https://glama.ai/mcp/connectors/io.github.erikras/store-canary/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.erikras/store-canary)
   🔓 - Free read-only WooCommerce store checks: SSL, exposed files, SEO basics, speed, products and store policies.
+- [StoreLeak](https://storeleak.mayleaf.dev) `https://storeleak.mayleaf.dev/api/mcp`
+  [![StoreLeak MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/storeleak/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/storeleak)
+  🔓 - Live 14-signal Shopify, WooCommerce & Cafe24 store CRO, app-bloat, pixel & checkout-friction auditor.
 - [teas.co.uk](https://teas.co.uk/ai/) `https://teas.co.uk/mcp`
   [![teas.co.uk MCP connector](https://glama.ai/mcp/connectors/uk.co.teas/shop/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.teas/shop)
   🔓 - Search, compare and buy tea, coffee and hot chocolate from a UK shop; sign in to track orders.
