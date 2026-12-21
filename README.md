@@ -3918,6 +3918,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Distribution MCP connector](https://glama.ai/mcp/connectors/tech.distribution/distribution/badges/score.svg)](https://glama.ai/mcp/connectors/tech.distribution/distribution)
   🔓 - Launch distribution on X: creators on sale by audience and the all in price range per post, no account needed.
 
+- [FunnelMath](https://funnelmath.mayleaf.dev) `https://funnelmath.mayleaf.dev/api/mcp`
+  [![FunnelMath MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/funnelmath/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/funnelmath)
+  🔓 - Reverse-engineer B2B SaaS pipeline coverage, SDR/AE headcount ramp, CAC payback & board GTM operating plans.
 - [GrowSurf](https://docs.growsurf.com/build-with-ai) `https://mcp.growsurf.com`
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
