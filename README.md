@@ -2553,6 +2553,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Glacier Planner](https://planner.glacierfinancial.ca/developers) `https://planner.glacierfinancial.ca/calculate/mcp`
   [![Glacier Planner MCP connector](https://glama.ai/mcp/connectors/io.github.marcpineault/glacier-planner-calculator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.marcpineault/glacier-planner-calculator)
   🔓 - Free Canadian retirement projection plus one what-if for one or two adults; no account required, not personal advice.
+- [GlassQuote](https://glassquote.mayleaf.dev) `https://glassquote.mayleaf.dev/api/mcp`
+  [![GlassQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/glassquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/glassquote)
+  🔓 - Commercial glazing, frameless shower-door & auto-glass windshield breakage reserve, ADAS calibration, and crew margin MCP.
 - [Global FinReg](https://www.globalfinreg.com) `https://api2.globalfinreg.com/mcp`
   [![Global FinReg MCP connector](https://glama.ai/mcp/connectors/com.globalfinreg/lei/badges/score.svg)](https://glama.ai/mcp/connectors/com.globalfinreg/lei)
   🔓 - Look up LEIs in the global LEI register; renew, transfer and register LEIs with a Global FinReg account.
