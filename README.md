@@ -4208,7 +4208,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Audit a URL for SEO, AEO and GEO: AI crawler access, schema and extractability, with ranked code fixes; free preview.
 - [SerpKeep](https://serpkeep.com) `https://serpkeep.com/mcp`
   [![SerpKeep MCP connector](https://glama.ai/mcp/connectors/com.serpkeep/serpkeep/badges/score.svg)](https://glama.ai/mcp/connectors/com.serpkeep/serpkeep)
-  🔐 - Search Console, GA4 and Bing data with saved history past 16 months, period comparisons and client SEO reports.
+  🔐 - Search Console, GA4 and Bing data with saved rows, period comparisons and client SEO reports.
 
 - [SERVIQO Agents](https://agents.serviqo.co/join.md) `https://agents.serviqo.co/mcp`
   [![SERVIQO Agents MCP connector](https://glama.ai/mcp/connectors/io.github.jdsleek/distributionos/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jdsleek/distributionos)
