@@ -4309,6 +4309,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
+- [AnalyticsCut](https://analyticscut.mayleaf.dev) `https://analyticscut.mayleaf.dev/api/mcp`
+  [![AnalyticsCut MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/analyticscut/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/analyticscut)
+  🔓 - Compare Amplitude, Mixpanel, PostHog, Heap, FullStory & Pendo MTU/event bills, autocapture waste & event-pruning savings.
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
