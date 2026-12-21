@@ -2305,6 +2305,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [RoofQuote](https://roofquote.mayleaf.dev) `https://roofquote.mayleaf.dev/api/mcp`
+  [![RoofQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/roofquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/roofquote)
+  🔓 - Roofing & storm-restoration per-square pricing, tear-off waste, steep-pitch labor, and Xactimate gap simulator MCP.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
