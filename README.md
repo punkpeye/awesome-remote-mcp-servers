@@ -2529,6 +2529,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FLOPS Index](https://app.flopsindex.com/i/) `https://app.flopsindex.com/mcp`
   [![FLOPS Index MCP connector](https://glama.ai/mcp/connectors/com.flopsindex.app/flopsindex-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.flopsindex.app/flopsindex-mcp)
   🔓 - Indicative GPU rental reference prices (spot, on-demand, DePIN), refreshed every 6 hours, each with a verify URL.
+- [FloralQuote](https://floralquote.mayleaf.dev) `https://floralquote.mayleaf.dev/api/mcp`
+  [![FloralQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/floralquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/floralquote)
+  🔓 - Wedding & event florist wholesale stem-bunch waste, hardgoods amortization, 3.5x recipe markup, and strike-labor MCP.
 - [FocusPulse](https://www.focuspulse.pro/mcp-docs.html) `https://mcp.focuspulse.pro/mcp`
   [![FocusPulse MCP connector](https://glama.ai/mcp/connectors/pro.focuspulse/focuspulse/badges/score.svg)](https://glama.ai/mcp/connectors/pro.focuspulse/focuspulse)
   🔓 - India and US news stories linked to listed companies, commodities and indices, with sources.
