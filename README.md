@@ -2583,6 +2583,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HEY Research Lab](https://heyresearch.xyz/developers/agents) `https://heyresearch.xyz/mcp`
   [![HEY Research Lab MCP connector](https://glama.ai/mcp/connectors/io.github.hey-research-lab/hey-research/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hey-research-lab/hey-research)
   🔓 - Builder research for Robinhood Chain: which projects are still building and what they shipped, each with its source.
+- [HireCost](https://hirecost.mayleaf.dev) `https://hirecost.mayleaf.dev/api/mcp`
+  [![HireCost MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/hirecost/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/hirecost)
+  🔓 - Calculate true 10-country employer cost-to-company (including Korea 4대보험 & severance) and compare EOR vs local entity break-even.
 - [HKEx Filings](https://hkex-listco-updates.ascent-partners.com/live-mcp/) `https://hkex-listco-updates.ascent-partners.com/api/mcp`
   [![HKEx Filings MCP connector](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/hkex-filings/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/hkex-filings)
   🔓 - Search 25+ years of Hong Kong Stock Exchange filings, browse facets and extract document text; read-only.
