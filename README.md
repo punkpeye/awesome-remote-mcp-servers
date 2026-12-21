@@ -6012,6 +6012,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pith](https://pith.day/connect/mcp) `https://pith.day/api/mcp`
   [![Pith MCP connector](https://glama.ai/mcp/connectors/day.pith/pith-instagram-publishing/badges/score.svg)](https://glama.ai/mcp/connectors/day.pith/pith-instagram-publishing)
   🔐 - Publish your photo and caption to Instagram, and review and approve daily AI story drafts.
+- [Pochi](https://pochi.icery.tw/guides/ai) `https://pochi.icery.tw/mcp`
+  [![Pochi MCP connector](https://glama.ai/mcp/connectors/tw.icery.pochi/pochi/badges/score.svg)](https://glama.ai/mcp/connectors/tw.icery.pochi/pochi)
+  🔐 - Schedule and publish posts to Instagram, Threads, Facebook and YouTube, with approval links, and read post insights.
 - [Post Bridge](https://www.post-bridge.com/mcp) `https://www.post-bridge.com/api/mcp/mcp`
   [![Post Bridge MCP connector](https://glama.ai/mcp/connectors/io.github.jackfriks/post-bridge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jackfriks/post-bridge)
   🔐 - Publish, schedule and analyze posts across ten platforms, from Instagram and TikTok to LinkedIn and Bluesky.
