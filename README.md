@@ -2314,6 +2314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AStockEvent](https://astockevent.com/) `https://astockevent.com/mcp/`
   [![AStockEvent MCP connector](https://glama.ai/mcp/connectors/com.astockevent/astockevent/badges/score.svg)](https://glama.ai/mcp/connectors/com.astockevent/astockevent)
   🔓 - Source-linked Chinese A-share filings, penalties, share reductions, regulatory letters and stock halts.
+- [AudioQuote](https://audioquote.mayleaf.dev) `https://audioquote.mayleaf.dev/api/mcp`
+  [![AudioQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/audioquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/audioquote)
+  🔓 - Custom home-theater, commercial AV smart-home integration & monthly RMR valuation margin MCP.
 - [ausecon](https://auseconmcp.com) `https://mcp.auseconmcp.com/mcp`
   [![ausecon MCP connector](https://glama.ai/mcp/connectors/io.github.AnthonyPuggs/ausecon-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AnthonyPuggs/ausecon-mcp-server)
   🔓 - Read-only Australian economic data from ABS, RBA and APRA, including GDP, inflation and interest rates.
