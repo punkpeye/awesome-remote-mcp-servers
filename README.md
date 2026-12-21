@@ -2855,6 +2855,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Rychlá Hypo](https://rychlahypo.cz/api-dokumentace) `https://rychlahypo.cz/mcp`
   [![Rychlá Hypo MCP connector](https://glama.ai/mcp/connectors/cz.rychlahypo/mortgages/badges/score.svg)](https://glama.ai/mcp/connectors/cz.rychlahypo/mortgages)
   🔓 - Czech mortgages: rates with APRC for 6 major banks, payment comparison and max loan per bank from income.
+- [SafeCalc](https://safecalc.mayleaf.dev) `https://safecalc.mayleaf.dev/api/mcp`
+  [![SafeCalc MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/safecalc/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/safecalc)
+  🔓 - Simulates YC post-money SAFE dilution, option-pool shuffles, Korean RCPS, and startup exit waterfalls.
 - [Scrapling x402 Data Store](https://scraplingdata.xyz) `https://scraplingdata.xyz/mcp`
   [![Scrapling x402 Data Store MCP connector](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store)
   🔓 - Crypto prices, DeFi TVL and yields, Polymarket odds, token risk and web scraping; pay per call in USDC via x402.
