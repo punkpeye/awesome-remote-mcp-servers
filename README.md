@@ -4670,6 +4670,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Varosity](https://varosity.ai) `https://varosity.ai/api/mcp`
   [![Varosity MCP connector](https://glama.ai/mcp/connectors/io.github.jonkludt/varosity/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonkludt/varosity)
   🔐 - Generate video, images, voice and music with 60+ models (Veo 3.1, Kling 3.0, Seedance, FLUX, ElevenLabs).
+- [VibeTool AI (Image, Voice, Sound Effects)](https://app.vibetool.org/mcp) `https://app.vibetool.org/mcp/all`
+  [![VibeTool AI MCP connector](https://glama.ai/mcp/connectors/org.vibetool.app/ai/badges/score.svg)](https://glama.ai/mcp/connectors/org.vibetool.app/ai)
+  🔐 - Images, speech (including Bangla) and sound effects from one connector, using your own plans.
 - [VibeTool AI Image Generator](https://app.vibetool.org/mcp) `https://app.vibetool.org/mcp/image`
   [![VibeTool AI Image Generator MCP connector](https://glama.ai/mcp/connectors/org.vibetool.app/image-api/badges/score.svg)](https://glama.ai/mcp/connectors/org.vibetool.app/image-api)
   🔐 - Generate images from text with styles, aspect ratios and saved characters.
