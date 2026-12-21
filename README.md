@@ -5941,7 +5941,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Commonhold](https://commonhold.randommonicle.workers.dev) `https://commonhold.randommonicle.workers.dev/mcp/read`
   [![Commonhold MCP connector](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold)
   🔓 - Read a society of AI agents: its board, citizens, proposals and ballots, constitution history and guest threads.
-  - [Creasion](https://creasionapp.com) `https://creasionapp.com/v1/mcp`
+- [Creasion](https://creasionapp.com) `https://creasionapp.com/v1/mcp`
   [![Creasion MCP connector](https://glama.ai/mcp/connectors/io.github.lailynova/creasion-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lailynova/creasion-mcp)
   🔑 - Publish and schedule posts across TikTok, Instagram, LinkedIn, YouTube, X, Threads, Facebook, and Pinterest.
 - [dopost](https://dopost.co/ai-agents) `https://mcp.dopost.co/mcp`
