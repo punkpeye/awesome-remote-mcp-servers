@@ -3314,6 +3314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ClinX](https://clinx.org/data/assistants/) `https://clinx.org/mcp`
   [![ClinX MCP connector](https://glama.ai/mcp/connectors/org.clinx/clinx/badges/score.svg)](https://glama.ai/mcp/connectors/org.clinx/clinx)
   🔓 - Read-only public records on the 340B drug program and federally funded health centers, each with its official link.
+- [GetMovingTO](https://getmoving.to/connect) `https://mcp.getmoving.to/mcp`
+  [![GetMovingTO MCP connector](https://glama.ai/mcp/connectors/to.getmoving/getmovingto/badges/score.svg)](https://glama.ai/mcp/connectors/to.getmoving/getmovingto)
+  🔓 - Find Toronto drop-in swim, skate and fitness sessions near any address, which are free, plus child care and EarlyON.
 - [GLP-1 Buyer Guide Prices](https://glp1buyerguide.com) `https://prices.glp1buyerguide.com/mcp`
   [![GLP-1 Buyer Guide Prices MCP connector](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices)
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
