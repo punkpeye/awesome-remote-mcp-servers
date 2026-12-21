@@ -1862,6 +1862,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Home Generator HQ](https://homegeneratorhq.com) `https://homegeneratorhq.com/mcp`
   [![Home Generator HQ MCP connector](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators/badges/score.svg)](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators)
   🔓 - Search and compare 33 standby and portable generators and power stations, with prices, sizing help and buy links.
+- [MarginLeak](https://marginleak.mayleaf.dev) `https://marginleak.mayleaf.dev/api/mcp`
+  [![MarginLeak MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/marginleak/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/marginleak)
+  🔓 - Audits Amazon FBA, Shopify, Coupang, and 3PL settlement CSVs for hidden fee leaks and break-even ROAS.
 - [New Shopify Stores Radar](https://apify.com/prelaunch-radar/new-shopify-stores-pre-launch-radar) `https://mcp.apify.com/?tools=prelaunch-radar/new-shopify-stores-pre-launch-radar`
   [![New Shopify Stores Radar MCP connector](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp)
   🔐 - New and pre-launch Shopify stores from public certificate logs: RDAP date, niche, country; no PII.
