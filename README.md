@@ -2951,6 +2951,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Terminal Tax](https://terminal.tax) `https://mcp.terminal.tax/v1/hosted-mcp`
   [![Terminal Tax MCP connector](https://glama.ai/mcp/connectors/tax.terminal/filing/badges/score.svg)](https://glama.ai/mcp/connectors/tax.terminal/filing)
   🔓 - Prepare a 2025 US federal Form 1040 for e-file; the person reviews, signs and pays on one hosted page.
+- [TerrazzoQuote](https://terrazzoquote.mayleaf.dev) `https://terrazzoquote.mayleaf.dev/api/mcp`
+  [![TerrazzoQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/terrazzoquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/terrazzoquote)
+  🔓 - Commercial NTMA thin-set epoxy terrazzo flooring, brass divider-strip, moisture-vapor & diamond-grind margin simulator.
 - [Tessera Analytics](https://tesseralytics.dev/mcp-server) `https://tesseralytics.dev/mcp`
   [![Tessera Analytics MCP connector](https://glama.ai/mcp/connectors/dev.tesseralytics/hyperliquid-data/badges/score.svg)](https://glama.ai/mcp/connectors/dev.tesseralytics/hyperliquid-data)
   🔓 - Daily Hyperliquid perp funding, positioning and crowding across every market; tools need a free key.
