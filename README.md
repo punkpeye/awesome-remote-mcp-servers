@@ -2594,7 +2594,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Sourced Hong Kong insurance facts: fulfillment ratios, VHIS plans, savings and critical illness product data.
 - [HoodQuote](https://hoodquote.mayleaf.dev) `https://hoodquote.mayleaf.dev/api/mcp`
   [![HoodQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/hoodquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/hoodquote)
-  🔓 - Commercial kitchen exhaust hood cleaning, NFPA 96 night-route & rooftop grease-fan margin simulator with deficiency notice generator
+  🔓 - Commercial kitchen exhaust hood cleaning, NFPA 96 night-route & rooftop grease-fan margin simulator with deficiency notice generator.
 - [HowToRomania](https://howtoromania.io) `https://api.howtoromania.io/mcp`
   [![HowToRomania MCP connector](https://glama.ai/mcp/connectors/io.howtoromania/api/badges/score.svg)](https://glama.ai/mcp/connectors/io.howtoromania/api)
   🔓 - Romanian company lookup (ANAF/ONRC), financials, KYB risk, court cases, e-Factura and legislation; 100 free credits.
