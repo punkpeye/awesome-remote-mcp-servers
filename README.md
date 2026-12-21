@@ -3056,6 +3056,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WhereItGoes](https://whereitgoes.money/connect-ai) `https://api.whereitgoes.money/api/mcp`
   [![WhereItGoes MCP connector](https://glama.ai/mcp/connectors/money.whereitgoes/portfolio/badges/score.svg)](https://glama.ai/mcp/connectors/money.whereitgoes/portfolio)
   🔐 - Your own crypto portfolio across exchanges and wallets: holdings, history, FIFO P&L, fees and income. Read-only.
+- [WildlifeQuote](https://wildlifequote.mayleaf.dev) `https://wildlifequote.mayleaf.dev/api/mcp`
+  [![WildlifeQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/wildlifequote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/wildlifequote)
+  🔓 - Nuisance wildlife removal, full-perimeter roofline exclusion & attic guano decontamination margin simulator with trap-window addendum generator.
 - [XFINLAB Intelligence](https://www.xfinlab.com/intelligence-api.html) `https://api.xfinlab.com/api/mcp`
   [![XFINLAB Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab)
    🔓 - Market events, FinBERT sentiment, technical analysis, and AI news intelligence feeds; tools need a free API key.
