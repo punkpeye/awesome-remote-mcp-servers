@@ -3026,6 +3026,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vantage](https://vantagemcp.dev) `https://vantagemcp.dev/mcp`
   [![Vantage MCP connector](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage)
   🔐 - Ask questions about cloud cost and usage data.
+- [Vennett](https://vennett.app/mcp) `https://vennett.app/api/mcp`
+  [![Vennett MCP connector](https://glama.ai/mcp/connectors/app.vennett/vennett/badges/score.svg)](https://glama.ai/mcp/connectors/app.vennett/vennett)
+  🔓 - Public read only tools: league standings, house strategies, calculators, blog search and draft checks.
 - [Veqen](https://veqen-app.com/docs/mcp) `https://veqen-app.com/mcp`
   [![Veqen MCP connector](https://glama.ai/mcp/connectors/io.github.Keyveve/veqen/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Keyveve/veqen)
   🔐 - Track AI cost by customer and feature, compare model prices, inspect reconciliation and create budgets.
