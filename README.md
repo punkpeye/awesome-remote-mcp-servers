@@ -2846,6 +2846,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![RevExOS MCP connector](https://glama.ai/mcp/connectors/com.revexos/revexos/badges/score.svg)](https://glama.ai/mcp/connectors/com.revexos/revexos)
   🔓 - Quote-to-cash tools: parse invoices and POs, 3-way match, proration, revenue schedules, dunning emails.
 
+- [RunwayCut](https://runwaycut.mayleaf.dev) `https://runwaycut.mayleaf.dev/api/mcp`
+  [![RunwayCut MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/runwaycut/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/runwaycut)
+  🔓 - Startup runway, burn multiple, default-alive check & monthly investor update simulator.
 - [RWA Data MCP Server](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp) `https://rwa-data-mcp.dave-a-bear.workers.dev/mcp`
   [![RWA Data MCP Server MCP connector](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp)
     🔓 - Stablecoin & RWA market data for AI agents: metrics, peg monitoring, prices, claim verification; x402 USDC pay-per-call.
