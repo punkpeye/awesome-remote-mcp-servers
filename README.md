@@ -6483,6 +6483,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StickerByVIN](https://stickerbyvin.com) `https://stickerbyvin.com/mcp`
   [![StickerByVIN MCP connector](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker/badges/score.svg)](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker)
   🔓 - Check if a car's original window sticker (Monroney label) is on file for a VIN, plus recalls.
+- [Tango.ooo](https://tango.ooo) `https://tango.ooo/api/mcp`
+  [![Tango.ooo MCP connector](https://glama.ai/mcp/connectors/ooo.tango/tango-ooo/badges/score.svg)](https://glama.ai/mcp/connectors/ooo.tango/tango-ooo)
+  🔓 - Worldwide Argentine tango events, maestros, DJs, Rioplatense discography, and Tango Passport archives.
 - [Things To Do API](https://thingstodoapi.com) `https://api.thingstodoapi.com/mcp`
   [![Things To Do API MCP connector](https://glama.ai/mcp/connectors/com.thingstodoapi/events/badges/score.svg)](https://glama.ai/mcp/connectors/com.thingstodoapi/events)
   🔓 - Local events in plain words: concerts, pop-ups, markets and classes, with times, venues and prices.
