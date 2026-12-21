@@ -2473,6 +2473,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Diogenes Web3 Security](https://diogenesgateway.com/#web3-security) `https://diogenesgateway.com/mcp/web3-security`
   [![Diogenes Web3 Security MCP connector](https://glama.ai/mcp/connectors/io.github.stand-out-of-my-sun/diogenes-web3-security-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.stand-out-of-my-sun/diogenes-web3-security-mcp)
   🔓 - EIP-712 and Permit2 phishing decoders, Solana priority fee oracle, and token honeypot auditor.
+- [DuctQuote](https://ductquote.mayleaf.dev) `https://ductquote.mayleaf.dev/api/mcp`
+  [![DuctQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/ductquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/ductquote)
+  🔓 - NADCA negative-air duct cleaning, dryer-vent clearing & IAQ coil upsell margin simulator with asbestos addendum generator.
 - [Eagle Virtual](https://eaglevirtual.com/mcp) `https://mcp.eaglevirtual.com/mcp`
   [![Eagle Virtual MCP connector](https://glama.ai/mcp/connectors/com.eaglevirtual/stablecoin-freeze-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/com.eaglevirtual/stablecoin-freeze-tracker)
   🔓 - Check any wallet against the dated on-chain record of USDT and USDC blacklistings, freezes and seizures.
