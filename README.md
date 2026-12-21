@@ -2945,6 +2945,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tapetide](https://tapetide.com/mcp) `https://mcp.tapetide.com/mcp`
   [![Tapetide MCP connector](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp)
   🔐 - Indian stock market research: NSE and BSE quotes, financials, 326-ratio screener, FII/DII flows, options and filings.
+- [TaxShield](https://taxshield.mayleaf.dev) `https://taxshield.mayleaf.dev/api/mcp`
+  [![TaxShield MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/taxshield/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/taxshield)
+  🔓 - Simulates 2026-2027 Korean sole-prop vs 1-person corporation tax savings and US LLC vs S-Corp self-employment tax optimization.
 - [Tensorust Ontology](https://shop.tensorust.com/mcp) `https://shop.tensorust.com/api/mcp`
   [![Tensorust Ontology MCP connector](https://glama.ai/mcp/connectors/com.tensorust.shop/tensorust-ontology/badges/score.svg)](https://glama.ai/mcp/connectors/com.tensorust.shop/tensorust-ontology)
   🔓 - US company ownership, BDC loan marks, banned-vendor grant exposure and contractor credit from public filings.
