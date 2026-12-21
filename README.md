@@ -4270,6 +4270,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tracetify](https://tracetify.com/mcp) `https://tracetify.com/api/mcp`
   [![Tracetify MCP connector](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp)
   🔓 - Find competitors, trace how they grew from dated public sources, and see their ads; tools need an account.
+- [TrialMath](https://trialmath.mayleaf.dev) `https://trialmath.mayleaf.dev/api/mcp`
+  [![TrialMath MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/trialmath/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/trialmath)
+  🔓 - Compare SaaS opt-in trial, CC-upfront, freemium & reverse-trial 12-month Net ARR and free-user GPU/infra cost drag.
 - [twelvebit](https://twelvebit.app/mcp) `https://twelvebit.app/api/mcp`
   [![twelvebit MCP connector](https://glama.ai/mcp/connectors/app.twelvebit/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/app.twelvebit/analytics)
   🔐 - Web and revenue analytics: traffic, goals, funnels, visitor journeys and revenue by source.
