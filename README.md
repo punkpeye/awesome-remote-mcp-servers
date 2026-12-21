@@ -2485,6 +2485,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [El Tablero](https://eltablero.ar/docs) `https://eltablero.ar/api/mcp`
   [![El Tablero MCP connector](https://glama.ai/mcp/connectors/ar.eltablero/el-tablero-argentina-economic-data/badges/score.svg)](https://glama.ai/mcp/connectors/ar.eltablero/el-tablero-argentina-economic-data)
   🔓 - Argentine economic data from BCRA and INDEC: FX, inflation, rates, reserves, projections and release calendar.
+- [ElevatorQuote](https://elevatorquote.mayleaf.dev) `https://elevatorquote.mayleaf.dev/api/mcp`
+  [![ElevatorQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/elevatorquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/elevatorquote)
+  🔓 - Independent elevator & escalator maintenance route-density, callback overtime bleed and 3x ARR valuation MCP.
 
 - [emissaoja](https://emissaoja.com.br/emitir-nota-fiscal-por-ia) `https://emissaoja.com.br/mcp`
   [![emissaoja MCP connector](https://glama.ai/mcp/connectors/br.com.emissaoja/nfse/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.emissaoja/nfse)
