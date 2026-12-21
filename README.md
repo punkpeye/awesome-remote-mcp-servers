@@ -2392,6 +2392,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CeylonCharts](https://www.ceyloncharts.com) `https://mcp.ceyloncharts.com/mcp`
   [![CeylonCharts MCP connector](https://glama.ai/mcp/connectors/com.ceyloncharts.mcp/ceylon-charts/badges/score.svg)](https://glama.ai/mcp/connectors/com.ceyloncharts.mcp/ceylon-charts)
   🔐 - Colombo Stock Exchange (CSE) market data — prices, fundamentals, technicals, screening, and macro indicators.
+- [CharterQuote](https://charterquote.mayleaf.dev) `https://charterquote.mayleaf.dev/api/mcp`
+  [![CharterQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/charterquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/charterquote)
+  🔓 - Fishing charter boat, yacht day-charter & sightseeing excursion fuel-burn, OTA commission and weather-cancel margin MCP.
 - [Clear Tape](https://cleartape.ai/mcp) `https://app.cleartape.ai/mcp`
   [![Clear Tape MCP connector](https://glama.ai/mcp/connectors/ai.cleartape/clear-tape/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cleartape/clear-tape)
   🔓 - Exact trading calculators (position size, R:R, expectancy, ATR stop, Kelly), system rules, glossary and lesson search.
