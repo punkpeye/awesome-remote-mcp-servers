@@ -4642,7 +4642,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Transcribe Brazilian Portuguese audio and video with speaker diarization; tools require OAuth sign-in or an API key.
 - [TranscriptBay](https://transcriptbay.com/api-docs) `https://transcriptbay.com/api/mcp`
   [![TranscriptBay MCP connector](https://glama.ai/mcp/connectors/com.transcriptbay/transcript-bay/badges/score.svg)](https://glama.ai/mcp/connectors/com.transcriptbay/transcript-bay)
-  🔑 - Transcribe YouTube, TikTok, Reels, X & Facebook links into Markdown, SRT, VTT, and AI summaries.
+  🔓 - Transcribe YouTube, TikTok, Reels, X & Facebook links into Markdown, SRT, VTT & AI summaries; tools need a key.
 - [Transkriba](https://transkriba.ru/mcp) `https://transkriba.ru/api/mcp`
   [![Transkriba MCP connector](https://glama.ai/mcp/connectors/ru.transkriba/transcription/badges/score.svg)](https://glama.ai/mcp/connectors/ru.transkriba/transcription)
   🔓 - Transcribe Russian audio and video from files or URLs; tools need a key.
