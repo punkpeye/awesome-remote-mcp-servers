@@ -3651,6 +3651,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AcqPath MCP connector](https://glama.ai/mcp/connectors/com.getacqpath/acqpath/badges/score.svg)](https://glama.ai/mcp/connectors/com.getacqpath/acqpath)
   🔓 - Check observed machine-readable source-rights declarations before AI, RAG, indexing, training or search.
 
+- [AIActKit](https://aiactkit.mayleaf.dev) `https://aiactkit.mayleaf.dev/api/mcp`
+  [![AIActKit MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/aiactkit/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/aiactkit)
+  🔓 - Classify EU AI Act Art. 50 & Korea AI Basic Act risk tiers, statutory penalties, and compliance checklists.
 - [Akashi Notari](https://akashi-notari.com) `https://anchor.akashi-notari.com/mcp`
   [![Akashi Notari MCP connector](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari)
   🔓 - Proof of existence for files: anchor a SHA-256 hash on Base and look up proofs; an anchor costs $0.01 over x402.
