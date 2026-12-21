@@ -2549,7 +2549,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Live gas prices, Bitcoin fees, USD cost to send USDT on 12 networks, exchange withdrawal fees.
 - [GateQuote](https://gatequote.mayleaf.dev) `https://gatequote.mayleaf.dev/api/mcp`
   [![GateQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/gatequote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/gatequote)
-  🔓 - Automated driveway gate, slide/swing operator & UL 325 access-control margin simulator with safety addendum generator
+  🔓 - Automated driveway gate, slide/swing operator & UL 325 access-control margin simulator with safety addendum generator.
 - [Gemral Edge](https://www.gemral.com/edge) `https://mcp.gemral.com/mcp`
   [![Gemral Edge MCP connector](https://glama.ai/mcp/connectors/io.github.gemral-edge/gemral-edge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gemral-edge/gemral-edge)
   🔐 - Point-in-time US public records: federal contracts, congressional and insider trades, lobbying, tied to tickers.
