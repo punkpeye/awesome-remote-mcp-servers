@@ -4408,6 +4408,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sentry](https://sentry.io) `https://mcp.sentry.dev/mcp`
   [![Sentry MCP connector](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry)
   🔐 - Investigate Sentry issues, events, and releases, and run Seer root-cause analysis.
+- [SLACalc](https://slacalc.mayleaf.dev) `https://slacalc.mayleaf.dev/api/mcp`
+  [![SLACalc MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/slacalc/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/slacalc)
+  🔓 - Composite multi-dependency uptime SLA ceiling, downtime budget & service-credit liability calculator with enterprise SLA clause generator.
 - [SolidPing](https://www.solidping.io) `https://solidping.io/api/v1/mcp?auth=required`
   [![SolidPing MCP connector](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping)
   🔐 - Create, run and diagnose uptime checks across 40+ types, read incidents, and manage status pages and maintenance.
