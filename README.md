@@ -2517,6 +2517,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FinancialFilings](https://financialfilings.com/mcp/) `https://mcp.financialfilings.com/mcp`
   [![FinancialFilings MCP connector](https://glama.ai/mcp/connectors/eu.financialreports/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/eu.financialreports/mcp-server)
   🔐 - Regulatory filings, XBRL financials and company data from securities regulators in about 60 markets.
+- [FireQuote](https://firequote.mayleaf.dev) `https://firequote.mayleaf.dev/api/mcp`
+  [![FireQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/firequote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/firequote)
+  🔓 - Fire-sprinkler, backflow & commercial hood-suppression NFPA-25/72/96 inspection route and deficiency-repair margin MCP.
 - [Firmoscop](https://firmoscop.ro/developers) `https://firmoscop.ro/mcp`
   [![Firmoscop MCP connector](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop)
   🔐 - Romanian companies from official registries: search, risk verdict by tax ID with cited sources, and prospect lists.
