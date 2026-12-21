@@ -707,6 +707,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Adapter Desk](https://adapterdesk.com/mcp) `https://adapterdesk.com/api/mcp`
   [![Adapter Desk MCP connector](https://glama.ai/mcp/connectors/com.adapterdesk/adapter-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.adapterdesk/adapter-desk)
   🔓 - Multi-site deploy and hosting for agencies with flat pricing and per-site rollback.
+
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
   [![Agentgates Compute MCP connector](https://glama.ai/mcp/connectors/ai.agentgates/compute/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentgates/compute)
   🔓 - Plans, live prices and quotes for confidential VMs (Intel TDX) rented by the hour in USDC over x402.
@@ -1966,6 +1967,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sellers Companion](https://sellerscompanion.com/mcp.html) `https://sellerscompanion.com/api/mcp`
   [![Sellers Companion MCP connector](https://glama.ai/mcp/connectors/com.sellerscompanion/sellers-companion/badges/score.svg)](https://glama.ai/mcp/connectors/com.sellerscompanion/sellers-companion)
   🔓 - One login for every store you sell on, with accuracy-tested channel checks.
+
 - [Sense2](https://sense2.com.au) `https://sense2.com.au/api/mcp`
   🔓 - Search 4,000+ Australian promotional products, get quantity-break quotes, browse categories and case studies.
 - [Shopify Speed Check](https://www.skaidigital.com/tools/shopify-speed-test) `https://tools.skaidigital.com/mcp`
@@ -2047,9 +2049,11 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [College X-Ray](https://getcollegexray.com/mcp) `https://getcollegexray.com/api/mcp`
   [![College X-Ray MCP connector](https://glama.ai/mcp/connectors/com.getcollegexray/college-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.getcollegexray/college-xray)
   🔓 - Federal-data dossiers on U.S. colleges for families and counselors.
+
 - [Daycare X-Ray](https://getdaycarexray.com/mcp) `https://getdaycarexray.com/api/mcp`
   [![Daycare X-Ray MCP connector](https://glama.ai/mcp/connectors/com.getdaycarexray/daycare-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.getdaycarexray/daycare-xray)
   🔓 - Plain-English dossiers on licensed NYC daycares, nurseries, and preschools.
+
 - [DesarrolloMCP](https://desarrollomcp.com/servidor-mcp) `https://desarrollomcp.com/mcp`
   [![DesarrolloMCP MCP connector](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp)
   🔓 - Spanish-language MCP course: search and read lessons and articles; optional OAuth sign-in for your progress.
@@ -2062,6 +2066,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Haul Ledger](https://gethaulledger.com/mcp) `https://gethaulledger.com/api/mcp`
   [![Haul Ledger MCP connector](https://glama.ai/mcp/connectors/com.gethaulledger/haul-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.gethaulledger/haul-ledger)
   🔓 - Public, in-person CDL training locations from the FMCSA Training Provider Registry.
+
 - [Kaucim](https://www.kaucim.ai/en/mcp) `https://www.kaucim.ai/api/mcp`
   [![Kaucim MCP connector](https://glama.ai/mcp/connectors/io.github.mingyan9989/kaucim-public-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mingyan9989/kaucim-public-mcp)
   🔓 - BaZi and Zi Wei charts, Chinese almanac, auspicious dates and fortune sticks from a calendar engine.
@@ -2323,6 +2328,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MCR Tieout Desk](https://mcrtieoutdesk.com/mcp.html) `https://mcrtieoutdesk.com/api/mcp`
   [![MCR Tieout Desk MCP connector](https://glama.ai/mcp/connectors/com.mcrtieoutdesk/mcr-tieout-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcrtieoutdesk/mcr-tieout-desk)
   🔓 - Check NMLS Mortgage Call Report tieouts and filing deadlines before you file.
+
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -3170,6 +3176,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Meal Ledger](https://getmealledger.com/mcp.html) `https://getmealledger.com/api/mcp`
   [![Meal Ledger MCP connector](https://glama.ai/mcp/connectors/com.getmealledger/meal-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.getmealledger/meal-ledger)
   🔓 - Estimate CACFP meal reimbursement from meal counts by tier, inside your AI assistant.
+
 - [Mon Batch Cooking](https://monbatchcooking.fr/assistant-ia) `https://api.monbatchcooking.fr/mcp`
   [![Mon Batch Cooking MCP connector](https://glama.ai/mcp/connectors/fr.monbatchcooking.api/mon-batch-cooking/badges/score.svg)](https://glama.ai/mcp/connectors/fr.monbatchcooking.api/mon-batch-cooking)
   🔓 - Search and read French batch cooking recipes, find dishes from pantry items and plan a cooking session.
@@ -3362,6 +3369,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nursing Home X-Ray](https://getnursinghomexray.com/mcp) `https://getnursinghomexray.com/api/mcp`
   [![Nursing Home X-Ray MCP connector](https://glama.ai/mcp/connectors/com.getnursinghomexray/nursing-home-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.getnursinghomexray/nursing-home-xray)
   🔓 - Federal inspection dossiers on U.S. nursing homes for families.
+
 - [P.R.O. Apple Health](https://proapp.uk/apple-health-mcp) `https://mcp.proapp.uk`
   [![P.R.O. Apple Health MCP connector](https://glama.ai/mcp/connectors/io.github.runwithfun/pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.runwithfun/pro)
   🔐 - Your Apple Health workouts, sleep, HRV and training plan in ChatGPT, Claude, Gemini and Grok. Free, from any device.
@@ -3750,6 +3758,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Liquor Ledger](https://getliquorledger.com/mcp.html) `https://getliquorledger.com/api/mcp`
   [![Liquor Ledger MCP connector](https://glama.ai/mcp/connectors/com.getliquorledger/liquor-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.getliquorledger/liquor-ledger)
   🔓 - Search real NY SLA liquor license records by premises name or city.
+
 - [MachineWitness](https://machinewitness.eu/api) `https://machinewitness.eu/mcp`
   [![MachineWitness MCP connector](https://glama.ai/mcp/connectors/eu.machinewitness/archive/badges/score.svg)](https://glama.ai/mcp/connectors/eu.machinewitness/archive)
   🔓 - EU archive of robots.txt, ai.txt and AI opt-outs: check if a domain is observed, order time-stamped captures.
@@ -3783,6 +3792,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Registry Desk](https://getregistrydesk.com/mcp) `https://getregistrydesk.com/api/mcp`
   [![Registry Desk MCP connector](https://glama.ai/mcp/connectors/com.getregistrydesk/registry-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.getregistrydesk/registry-desk)
   🔓 - About 40 states require your nonprofit to register before you ask their residents for money.
+
 - [Thai Legal](https://legaltech.in.th) `https://mcp.legaltech.in.th/mcp`
   [![Thai Legal MCP connector](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal/badges/score.svg)](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal)
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
@@ -3967,6 +3977,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [List Guard](https://getlistguard.com/mcp) `https://getlistguard.com/api/mcp`
   [![List Guard MCP connector](https://glama.ai/mcp/connectors/com.getlistguard/list-guard/badges/score.svg)](https://glama.ai/mcp/connectors/com.getlistguard/list-guard)
   🔓 - Clean your email list before you send: flag invalid, risky, and typo'd addresses first.
+
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
@@ -4233,6 +4244,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sender Grade](https://sendergrade.com/mcp) `https://sendergrade.com/api/mcp`
   [![Sender Grade MCP connector](https://glama.ai/mcp/connectors/com.sendergrade/sender-grade/badges/score.svg)](https://glama.ai/mcp/connectors/com.sendergrade/sender-grade)
   🔓 - Deliverability monitor for outbound operators and agencies.
+
 - [SEO Expert: Digital Darts](https://www.digitaldarts.com.au/shopify-seo-expert-digital-darts-app/mcp) `https://seo.digitaldarts.com.au/mcp`
   [![SEO Expert: Digital Darts MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/seo-expert/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/seo-expert)
   🔐 - Audit a Shopify store's SEO and fix meta tags, alt text, structured data and broken links from chat.
@@ -4427,6 +4439,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pulse Lantern](https://pulselantern.com/mcp) `https://pulselantern.com/api/mcp`
   [![Pulse Lantern MCP connector](https://glama.ai/mcp/connectors/com.pulselantern/pulse-lantern/badges/score.svg)](https://glama.ai/mcp/connectors/com.pulselantern/pulse-lantern)
   🔓 - Uptime and SSL monitoring built for web agencies: 50 client sites for $9 per month per agency.
+
 - [RealUptime](https://docs.realuptime.io/mcp) `https://mcp.realuptime.io/public`
   [![RealUptime MCP connector](https://glama.ai/mcp/connectors/io.realuptime/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.realuptime/mcp)
   🔓 - Check whether a popular service is down, from multi-region probe readings beside the vendor's own status.
@@ -5011,12 +5024,14 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NYC Building X-Ray](https://buildingxray.nyc/mcp) `https://buildingxray.nyc/api/mcp`
   [![NYC Building X-Ray MCP connector](https://glama.ai/mcp/connectors/nyc.buildingxray/nyc-building-xray/badges/score.svg)](https://glama.ai/mcp/connectors/nyc.buildingxray/nyc-building-xray)
   🔓 - A plain-English financial risk report on any NYC co-op or condo building.
+
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
 - [Precon Wire](https://preconwire.com/mcp) `https://preconwire.com/api/mcp`
   [![Precon Wire MCP connector](https://glama.ai/mcp/connectors/com.preconwire/precon-wire/badges/score.svg)](https://glama.ai/mcp/connectors/com.preconwire/precon-wire)
   🔓 - Precon Wire is a daily NYC construction lead feed for specialty trade contractors and suppliers.
+
 - [Prism](https://prism.parad1gm.com/agents) `https://prism.parad1gm.com/api/prism-mcp`
   [![Prism MCP connector](https://glama.ai/mcp/connectors/com.parad1gm/prism/badges/score.svg)](https://glama.ai/mcp/connectors/com.parad1gm/prism)
   🔐 - Every deadline in a lease, mortgage, insurance or HOA document, with its date and source quote.
@@ -5150,6 +5165,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FEI Scope](https://feiscope.com/mcp) `https://feiscope.com/api/mcp`
   [![FEI Scope MCP connector](https://glama.ai/mcp/connectors/com.feiscope/fei-scope/badges/score.svg)](https://glama.ai/mcp/connectors/com.feiscope/fei-scope)
   🔓 - FEI Scope watches the FDA record for small makers and distributors.
+
 - [Fengshui Calculator](https://fengshuicalculator.com/docs/mcp/) `https://fengshuicalculator.com/v1/mcp`
   [![Fengshui Calculator MCP connector](https://glama.ai/mcp/connectors/com.fengshuicalculator/fengshui-calculator/badges/score.svg)](https://glama.ai/mcp/connectors/com.fengshuicalculator/fengshui-calculator)
   🔓 - Verifiable Chinese calendar & feng shui: BaZi, flying stars, Kua, almanac with SHA-256 replayable provenance.
@@ -6090,6 +6106,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Queue Ledger](https://queueledger.com/mcp) `https://queueledger.com/api/mcp`
   [![Queue Ledger MCP connector](https://glama.ai/mcp/connectors/com.queueledger/queue-ledger/badges/score.svg)](https://glama.ai/mcp/connectors/com.queueledger/queue-ledger)
   🔓 - MCP social scheduler with exact-words approval gate for multi-brand portfolios.
+
 - [Runsheet](https://runsheet.buildifyapp.in/mcp) `https://runsheet.buildifyapp.in/api/mcp`
   [![Runsheet MCP connector](https://glama.ai/mcp/connectors/in.buildifyapp.runsheet/youtube-scheduler/badges/score.svg)](https://glama.ai/mcp/connectors/in.buildifyapp.runsheet/youtube-scheduler)
   🔐 - Read a YouTube channel's schedule and stats, schedule, publish and retitle videos, and draft copy, all on approval.
@@ -6333,6 +6350,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vehicle X-Ray](https://vehiclexray.com/mcp) `https://vehiclexray.com/api/mcp`
   [![Vehicle X-Ray MCP connector](https://glama.ai/mcp/connectors/com.vehiclexray/car-xray/badges/score.svg)](https://glama.ai/mcp/connectors/com.vehiclexray/car-xray)
   🔓 - Plain-English dossiers on a car by year, make, model, trim, and mileage.
+
 - [WhichTrim](https://whichtrim.com) `https://whichtrim.com/portal/mcp`
   [![WhichTrim MCP connector](https://glama.ai/mcp/connectors/com.whichtrim/vehicle-records/badges/score.svg)](https://glama.ai/mcp/connectors/com.whichtrim/vehicle-records)
   🔓 - US vehicle recalls, complaints, fuel economy, crash ratings, VIN decoding and OBD-II codes.
