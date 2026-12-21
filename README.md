@@ -3016,7 +3016,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Safety check for a Base token or address before you trade or pay it; USDC per call via x402.
 - [TurfQuote](https://turfquote.mayleaf.dev) `https://turfquote.mayleaf.dev/api/mcp`
   [![TurfQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/turfquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/turfquote)
-  🔓 - Artificial turf, pet-lawn & putting-green roll-waste, crushed-base & infill margin simulator with window-melt waiver generator
+  🔓 - Artificial turf, pet-lawn & putting-green roll-waste, crushed-base & infill margin simulator with window-melt waiver generator.
 - [Unlock Pulse](https://billibo6.github.io/unlockpulse/ai.html) `https://unlockpulse-mcp.unlockpulse.workers.dev/mcp`
   [![Unlock Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse)
   🔓 - Token unlock calendar for the next 60 days, rated by size vs circulating supply, with past-unlock price history.
