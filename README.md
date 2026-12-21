@@ -3848,7 +3848,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Car dealership sales tools from Pinpoint, the sales intelligence platform for car dealerships.
 
 - [Programmable](https://programmable.info/developers) `https://programmable.info/api/mcp`
-  🔑 - Find companies from public records, enrich domains with about 50 columns, look up work-email formats and run saved prospecting agents; auth is an API key.
+  [![Programmable MCP connector](https://glama.ai/mcp/connectors/info.programmable/programmable/badges/score.svg)](https://glama.ai/mcp/connectors/info.programmable/programmable)
+  🔐 - Find companies in public records, enrich domains, look up work-email formats and run saved prospecting agents.
 - [PumpGTM](https://pumpgtm.com/docs/mcp) `https://mcp.pumpgtm.com/mcp`
   [![PumpGTM MCP connector](https://glama.ai/mcp/connectors/com.pumpgtm/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pumpgtm/mcp)
   🔐 - Find buyers, run LinkedIn, email and X outreach from your own accounts, and approve drafted replies.
