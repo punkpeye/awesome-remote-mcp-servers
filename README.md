@@ -2388,7 +2388,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Personal-finance workspace: connected accounts, spending, budgets, goals and investments.
 - [CarpetQuote](https://carpetquote.mayleaf.dev) `https://carpetquote.mayleaf.dev/api/mcp`
   [![CarpetQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/carpetquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/carpetquote)
-  🔓 - Carpet, tile-and-grout steam, VLM encapsulation & upholstery cleaning margin simulator with pet-odor addendum generator
+  🔓 - Carpet, tile-and-grout steam, VLM encapsulation & upholstery cleaning margin simulator with pet-odor addendum generator.
 - [Cashboard Signals](https://cashboard.live/docs/signals-api) `https://cashboard.live/mcp`
   [![Cashboard Signals MCP connector](https://glama.ai/mcp/connectors/live.cashboard/signals/badges/score.svg)](https://glama.ai/mcp/connectors/live.cashboard/signals)
   🔓 - Hyperliquid perps scans, OI movers, funding extremes, Solana swaps; pay per call in USDC via x402, free daily samples.
