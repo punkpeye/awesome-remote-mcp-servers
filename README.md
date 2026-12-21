@@ -2845,6 +2845,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RevExOS](https://revexos.com/mcp) `https://revexos.com/api/mcp`
   [![RevExOS MCP connector](https://glama.ai/mcp/connectors/com.revexos/revexos/badges/score.svg)](https://glama.ai/mcp/connectors/com.revexos/revexos)
   🔓 - Quote-to-cash tools: parse invoices and POs, 3-way match, proration, revenue schedules, dunning emails.
+- [RiggingQuote](https://riggingquote.mayleaf.dev) `https://riggingquote.mayleaf.dev/api/mcp`
+  [![RiggingQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/riggingquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/riggingquote)
+  🔓 - Heavy machinery moving, industrial plant relocation & millwright rigging Versa-Lift, gantry & heavy-haul permit margin simulator.
 
 - [RWA Data MCP Server](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp) `https://rwa-data-mcp.dave-a-bear.workers.dev/mcp`
   [![RWA Data MCP Server MCP connector](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp)
