@@ -2791,6 +2791,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Prices, 24h volume, movers and results for prediction markets on Polymarket, Kalshi and six more venues.
 - [Plaid](https://plaid.com) `https://api.dashboard.plaid.com/mcp/sse`
   🔑 - Query Plaid dashboard data for connected financial accounts.
+- [PlumbQuote](https://plumbquote.mayleaf.dev) `https://plumbquote.mayleaf.dev/api/mcp`
+  [![PlumbQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/plumbquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/plumbquote)
+  🔓 - Sewer-line excavation, trenchless pipe-bursting, CIPP lining & 4000-PSI hydro-jetting camera-ROI and street-cut margin MCP.
 - [PMWallets](https://pmwallets.com/ai-agents) `https://api.pmwallets.com/mcp`
   [![PMWallets MCP connector](https://glama.ai/mcp/connectors/io.github.polymarketwallets/pmwallets/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.polymarketwallets/pmwallets)
   🔐 - Polymarket traders ranked by realized PnL, with their records, live fills and past trades as daily files.
