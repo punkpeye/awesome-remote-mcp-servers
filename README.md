@@ -4597,7 +4597,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Generate full songs with vocals, instrumentals and sound effects from text, quoted in credits first.
 - [Refs](https://refs.video/connect) `https://refs.video/mcp`
   [![Refs MCP connector](https://glama.ai/mcp/connectors/video.refs/refs/badges/score.svg)](https://glama.ai/mcp/connectors/video.refs/refs)
-  🔐 - Search shot-by-shot breakdowns of launch videos, demos and UGC ads, and plan new videos from them.
+  🔓 - Search shot-by-shot breakdowns of launch videos, demos and UGC ads, and plan new videos from them.
 - [Revid](https://www.revid.ai/mcp) `https://www.revid.ai/api/mcp`
   [![Revid MCP connector](https://glama.ai/mcp/connectors/ai.revid/revid/badges/score.svg)](https://glama.ai/mcp/connectors/ai.revid/revid)
   🔐 - Research what goes viral, make finished short-form videos and post them to TikTok, YouTube, Instagram and X.
