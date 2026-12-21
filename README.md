@@ -5719,7 +5719,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Domain intelligence: compromised domain and IP checks, TLD stats, Top 1M ranks, new domains, registrars and DNS.
 - [nittim](https://nittim.com) `https://nittim.com/api/mcp?src=awesome_remote`
   [![nittim MCP connector](https://glama.ai/mcp/connectors/com.nittim/nittim/badges/score.svg)](https://glama.ai/mcp/connectors/com.nittim/nittim)
-  🔑 - Production-safety audits for AI-built code, a fix per finding; free secrets and dependency scan.
+  🔓 🔑 - Production-safety audits for AI-built code, a fix per finding; free secrets and dependency scan.
 - [NPMScan](https://npmscan.com/mcp) `https://npmscan.com/api/mcp`
   [![NPMScan MCP connector](https://glama.ai/mcp/connectors/com.npmscan/npmscan/badges/score.svg)](https://glama.ai/mcp/connectors/com.npmscan/npmscan)
   🔓 - Checks npm packages for known vulnerabilities, malware, typosquats, risky install scripts and maintainer takeovers.
