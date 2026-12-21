@@ -207,6 +207,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Index Agentica](https://indexagentica.com/?utm_source=awesome-list&utm_medium=pr&utm_campaign=launch-2026q4) `https://mcp.indexagentica.com/mcp`
   [![Index Agentica MCP connector](https://glama.ai/mcp/connectors/com.indexagentica/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.indexagentica/mcp)
   🔓 - Search an agent-first directory of agent tools, MCP servers, skills, protocols and APIs; no key needed.
+- [Inetna](https://inetna.com) `https://inetna.com/mcp`
+  [![Inetna MCP connector](https://glama.ai/mcp/connectors/com.inetna/inetna-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.inetna/inetna-mcp)
+  🔓 - Search 310k+ MCP entries and 255k+ functions, and verify deterministic SHA-256 schemas (100% ad-free).
 - [INITE Atlas](https://inite.ai/en/atlas) `https://inite.ai/api/mcp/atlas`
   [![INITE Atlas MCP connector](https://glama.ai/mcp/connectors/ai.inite/atlas/badges/score.svg)](https://glama.ai/mcp/connectors/ai.inite/atlas)
   🔓 - Look up 20,000+ AI tools: prices and their history, APIs, and each vendor's MCP server measured daily.
