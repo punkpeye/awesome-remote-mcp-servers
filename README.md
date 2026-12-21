@@ -3049,7 +3049,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - EU VAT (VIES), EORI, company registers, EU/UN/OFAC/UK sanctions, KYB and e-invoice checks; 20 free calls/day.
 - [WaterproofQuote](https://waterproofquote.mayleaf.dev) `https://waterproofquote.mayleaf.dev/api/mcp`
   [![WaterproofQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/waterproofquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/waterproofquote)
-  🔓 - Basement waterproofing, French drain, foundation helical-pier margin simulator & pier-depth addendum generator
+  🔓 - Basement waterproofing, French drain, foundation helical-pier margin simulator & pier-depth addendum generator.
 - [Web3Juice](https://web3juice.com/mcp) `https://web3juice.com/api/mcp`
   [![Web3Juice MCP connector](https://glama.ai/mcp/connectors/com.web3juice/web3juice/badges/score.svg)](https://glama.ai/mcp/connectors/com.web3juice/web3juice)
   🔓 - DeFi yield data for ~17,000 pools: base vs reward APY, 90-day history and side-by-side pool comparisons.
