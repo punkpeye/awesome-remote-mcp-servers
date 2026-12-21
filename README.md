@@ -1962,6 +1962,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Look up fragrances: verdicts, notes, drydowns, similar picks and bottle prices for your country.
 - [Sense2](https://sense2.com.au) `https://sense2.com.au/api/mcp`
   🔓 - Search 4,000+ Australian promotional products, get quantity-break quotes, browse categories and case studies.
+- [ShippingCut](https://shippingcut.mayleaf.dev) `https://shippingcut.mayleaf.dev/api/mcp`
+  [![ShippingCut MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/shippingcut/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/shippingcut)
+  🔓 - E-commerce parcel DIM-weight, USPS/UPS/FedEx/DHL/EMS zone shipping cost comparator & carrier rate-negotiation generator.
 - [Shopify Speed Check](https://www.skaidigital.com/tools/shopify-speed-test) `https://tools.skaidigital.com/mcp`
   [![Shopify Speed Check MCP connector](https://glama.ai/mcp/connectors/com.skaidigital.tools/shopify-speed-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.skaidigital.tools/shopify-speed-check)
   🔓 - Check a Shopify store's PageSpeed and Core Web Vitals, find slowing apps, compare plan fees, get a headless estimate.
