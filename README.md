@@ -5875,6 +5875,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Solana Pulse](https://solana-pulse-gateway-1021990235790.us-central1.run.app) `https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp`
   [![Solana Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway)
   🔓 - Safety checks for AI agents on Solana: transaction preflight, intent matching and token safety verdicts.
+- [SSLCheck](https://sslcheck.mayleaf.dev) `https://sslcheck.mayleaf.dev/api/mcp`
+  [![SSLCheck MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/sslcheck/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/sslcheck)
+  🔓 - Live SSL/TLS certificate expiry, chain validity, TLS 1.3 & HSTS auditor with Nginx/Caddy/GitHub Actions config generator.
 - [TamingDNS](https://tamingdns.com/mcp) `https://tamingdns.com/mcp`
   [![TamingDNS MCP connector](https://glama.ai/mcp/connectors/com.tamingdns/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tamingdns/mcp)
   🔓 - Checks SPF, DKIM, DMARC, MX, MTA-STS, TLS-RPT, BIMI, DANE and DNSSEC, and analyses email headers.
