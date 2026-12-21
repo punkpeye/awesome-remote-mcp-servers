@@ -471,6 +471,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [betterimage.io](https://betterimage.io/mcp) `https://betterimage.io/mcp`
   [![betterimage.io MCP connector](https://glama.ai/mcp/connectors/io.betterimage/betterimage/badges/score.svg)](https://glama.ai/mcp/connectors/io.betterimage/betterimage)
   🔓 - Social cards and OG images from designed templates or any page URL, plus link-preview checks.
+- [Birthday Website Maker](https://birthdaywebsite.app) `https://birthdaywebsite.app/mcp`
+  [![Birthday Website Maker MCP connector](https://glama.ai/mcp/connectors/io.github.1sadjlk/birthday-website-maker/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.1sadjlk/birthday-website-maker)
+  🔓 - Draft personalized birthday cards, pick celebration themes, and configure interactive virtual birthday cakes with zero authentication.
 - [Canva](https://canva.com) `https://mcp.canva.com/mcp`
   [![Canva MCP connector](https://glama.ai/mcp/connectors/com.canva.mcp/canva/badges/score.svg)](https://glama.ai/mcp/connectors/com.canva.mcp/canva)
   🔐 - Create, edit, and export Canva designs.
