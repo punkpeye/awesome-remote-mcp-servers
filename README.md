@@ -1841,6 +1841,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ESEO](https://eseo.su/developers) `https://eseo.su/api/mcp`
   [![ESEO MCP connector](https://glama.ai/mcp/connectors/su.eseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/su.eseo/mcp)
   🔓 - SEO score, limits check and AI generation of product cards for Wildberries, Ozon and Yandex Market.
+- [FeedAudit](https://feedaudit.mayleaf.dev) `https://feedaudit.mayleaf.dev/api/mcp`
+  [![FeedAudit MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/feedaudit/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/feedaudit)
+  🔓 - Audit Google Merchant Center, Meta Catalog & Naver Shopping product feeds for disapproval risks and draft suspension appeals.
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
