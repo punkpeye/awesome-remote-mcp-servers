@@ -2380,6 +2380,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Buzzberg](https://buzzberg.ai/mcp) `https://mcp.buzzberg.ai/mcp`
   [![Buzzberg MCP connector](https://glama.ai/mcp/connectors/ai.buzzberg/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.buzzberg/mcp)
   🔐 - Trade ideas, author track records and sentiment from X, YouTube, Reddit and Substack, plus earnings calls and 13F.
+- [CabinetQuote](https://cabinetquote.mayleaf.dev) `https://cabinetquote.mayleaf.dev/api/mcp`
+  [![CabinetQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/cabinetquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/cabinetquote)
+  🔓 - Custom millwork, kitchen cabinet & closet shop 4x8 sheet-nesting yield, CNC/edgebander burden, and hardware BOM MCP.
 - [CalcBright](https://calcbright.com/developers) `https://calcbright.com/mcp`
   [![CalcBright MCP connector](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright)
   🔓 - 100+ calculators: mortgage, take-home pay, sales tax/VAT, BMI, dates, units, live currency and gold prices.
