@@ -2535,6 +2535,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Foresee](https://go-foresee.com) `https://agents.go-foresee.com/mcp`
   [![Foresee MCP connector](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee)
   🔓 - Compare live home and auto insurance quotes from carriers' own sites.
+- [ForkliftQuote](https://forkliftquote.mayleaf.dev) `https://forkliftquote.mayleaf.dev/api/mcp`
+  [![ForkliftQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/forkliftquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/forkliftquote)
+  🔓 - Forklift planned-maintenance (PM) route, aerial scissor/boom-lift rental utilization and road-tech efficiency margin MCP.
 - [Fruit Stand](https://fruitstand.dev) `https://api.fruitstand.dev/mcp`
   [![Fruit Stand MCP connector](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns)
   🔓 - Historical return data for funds and tickers.
