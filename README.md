@@ -1034,6 +1034,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Underlayer](https://underlayerhq.com/docs/mcp) `https://underlayerhq.com/api/mcp`
   [![Underlayer MCP connector](https://glama.ai/mcp/connectors/com.underlayerhq/underlayer/badges/score.svg)](https://glama.ai/mcp/connectors/com.underlayerhq/underlayer)
   🔐 - Build, publish and track in-product training courses: screens, learners, completions, certificates and SCORM export.
+- [Yapkin](https://yapkin.app/developers) `https://mcp.yapkin.app/mcp`
+  [![Yapkin MCP connector](https://glama.ai/mcp/connectors/app.yapkin/yapkin/badges/score.svg)](https://glama.ai/mcp/connectors/app.yapkin/yapkin)
+  🔐 - Save words and phrases to your Yapkin language flashcards, get short meanings and see which cards are due.
 
 ### 🎓 <a name="education"></a>Education
 
