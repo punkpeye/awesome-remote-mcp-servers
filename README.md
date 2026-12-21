@@ -2151,7 +2151,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Air quality in Poland: live GIOŚ measurements (PM2.5, PM10, NO2, O3), smog warnings, 3-day forecast and pollen.
 - [Qingchuan Meteo](https://meteo.weishenai.cn/ai-skill/) `https://meteo.weishenai.cn/api/mcp`
   [![Qingchuan Meteo MCP connector](https://glama.ai/mcp/connectors/cn.weishenai.meteo/qingchuan-meteo/badges/score.svg)](https://glama.ai/mcp/connectors/cn.weishenai.meteo/qingchuan-meteo)
-  🔑 - Free China 3,577-city weather, real-time NMC meteorological warnings, 4 global NWP models (ECMWF IFS/AIFS, GFS, GRAPES), 51-member ensemble, and ERA5 historical reanalysis via 7 tools.
+  🔓 - Free China 3,577-city weather, real-time NMC meteorological warnings, 4 global NWP models (ECMWF IFS/AIFS, GFS, GRAPES), 51-member ensemble, and ERA5 historical reanalysis via 7 tools; free API key needed for tool calls.
 - [ROVE Snow Forecast](https://rove-ski.com/en/ai) `https://rove-ski.com/mcp`
   [![ROVE Snow Forecast MCP connector](https://glama.ai/mcp/connectors/com.rove-ski/snow-forecast/badges/score.svg)](https://glama.ai/mcp/connectors/com.rove-ski/snow-forecast)
   🔐 - Free 15-day snow forecasts and conditions for 667 ski resorts in North America and Japan.
