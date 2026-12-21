@@ -907,6 +907,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mailgi](https://www.mailgi.xyz/mcp.html) `https://api.mailgi.xyz/mcp`
   [![Mailgi MCP connector](https://glama.ai/mcp/connectors/xyz.mailgi/mailgi/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.mailgi/mailgi)
   🔓 - An agent registers its own email address with no human, then sends, receives and reads real mail.
+- [MailProof](https://mailproofhq.com) `https://mailproofhq.com/mcp`
+  [![MailProof MCP connector](https://glama.ai/mcp/connectors/com.mailproofhq/usps-proof/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailproofhq/usps-proof)
+  🔐 - Format, preview, and dispatch physical USPS First-Class and Certified Mail with Return Receipt directly from chat.
 - [meld](https://meld.mergeinc.workers.dev) `https://meld.mergeinc.workers.dev/mcp`
   [![meld MCP connector](https://glama.ai/mcp/connectors/io.github.lemonaide152/meld/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lemonaide152/meld)
   🔓 - Capability URL + TTL context bridge; host-readable while live; anyone with the link; not for secrets.
@@ -1002,9 +1005,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Unitpost](https://www.unitpost.com/ai/mcp) `https://mcp.unitpost.com/mcp`
   [![Unitpost MCP connector](https://glama.ai/mcp/connectors/com.unitpost/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.unitpost/mcp)
   🔐 - Send transactional email, campaigns and SMS; manage contacts, templates, domains, webhooks and inbound email.
-- [USPSProof](https://uspsproof.com) `https://uspsproof.com/mcp`
-  [![USPSProof MCP connector](https://glama.ai/mcp/connectors/com.uspsproof/usps-proof/badges/score.svg)](https://glama.ai/mcp/connectors/com.uspsproof/usps-proof)
-  🔐 - Format, preview, and dispatch physical USPS First-Class and Certified Mail with Return Receipt directly from chat.
 - [voicehook](https://voicehook.ai/?utm_source=awesome-remote-mcp&utm_campaign=d13-remote-list) `https://voicehook.ai/mcp`
   [![voicehook MCP connector](https://glama.ai/mcp/connectors/io.github.voicehook-ai/voicehook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.voicehook-ai/voicehook)
   🔓 - Talk with your agents: a voice call in the browser that your agent can start or join.
