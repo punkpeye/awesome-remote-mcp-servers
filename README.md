@@ -661,12 +661,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔑 - Undetectable cloud browser sessions; navigate, extract, click, and solve captchas on blocked sites.
 
 - [Browserless](https://www.browserless.io) `https://mcp.browserless.io/mcp`
+  [![Browserless MCP connector](https://glama.ai/mcp/connectors/io.browserless/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.browserless/mcp)
+  🔐 - Cloud browsers for AI agents: scrape, search, crawl and map sites, export pages, and run a browser agent.
 
--   🔐 - Cloud browsers for AI agents: scrape, search, crawl and map sites, export pages, and run a browser agent.
-
--
-
--   - [Cloudflare Browser Rendering](https://developers.cloudflare.com/browser-rendering/) `https://browser.mcp.cloudflare.com/mcp`
+- [Cloudflare Browser Rendering](https://developers.cloudflare.com/browser-rendering/) `https://browser.mcp.cloudflare.com/mcp`
   🔐 - Render pages, capture screenshots, and scrape HTML from a URL.
 
 - [Clearcrawl](https://agentreader.onrender.com/llms.txt) `https://agentreader.onrender.com/clearcrawl/mcp`
