@@ -1844,6 +1844,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
+- [FulfillCut](https://fulfillcut.mayleaf.dev) `https://fulfillcut.mayleaf.dev/api/mcp`
+  [![FulfillCut MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/fulfillcut/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/fulfillcut)
+  🔓 - Compare in-house warehouse, 3PL, Amazon MCF & Korea Naver NFA fulfillment cost-per-order with 3PL RFP & SLA redline generator.
 - [gaisho](https://gaisho.co) `https://mcp.gaisho.co/mcp`
   [![gaisho MCP connector](https://glama.ai/mcp/connectors/co.gaisho/gaisho/badges/score.svg)](https://glama.ai/mcp/connectors/co.gaisho/gaisho)
   🔐 - Shopping data for AI agents: product search, price ranges, price checks and seller vetting across US online stores.
