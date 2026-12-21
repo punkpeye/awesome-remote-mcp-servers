@@ -3851,6 +3851,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BacklinkGPT](https://backlinkgpt.com/agents) `https://backlinkgpt.com/api/mcp`
   [![BacklinkGPT MCP connector](https://glama.ai/mcp/connectors/io.github.fmd-labs/backlinkgpt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fmd-labs/backlinkgpt)
   🔐 - Backlink data, competitor link gaps, verified contacts, inbox outreach and checks on won links.
+
 - [BacklinkMCP](https://backlinkmcp.com/mcp-server-for-seo) `https://backlinkmcp.com/api/mcp`
   [![BacklinkMCP MCP connector](https://glama.ai/mcp/connectors/io.github.johnsmalls22-rgb/backlinkmcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.johnsmalls22-rgb/backlinkmcp-server)
   🔓 - Domain authority, top linking domains, link-gap prospects and AI-answer visibility checks from a domain-level index.
