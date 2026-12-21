@@ -2869,7 +2869,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Hourly news sentiment and market events for 30 crypto pairs, with source links and hashed history; free key.
 - [ShredQuote](https://shredquote.mayleaf.dev) `https://shredquote.mayleaf.dev/api/mcp`
   [![ShredQuote MCP connector](https://glama.ai/mcp/connectors/dev.mayleaf/shredquote/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mayleaf/shredquote)
-  🔓 - Mobile paper-shredding, HIPAA/NAID console route & ITAD hard-drive destruction margin simulator with chain-of-custody generator
+  🔓 - Mobile paper-shredding, HIPAA/NAID console route & ITAD hard-drive destruction margin simulator with chain-of-custody generator.
 - [Shumi](https://shumi.ai) `https://mcp.shumi.ai/mcp`
   [![Shumi MCP connector](https://glama.ai/mcp/connectors/ai.shumi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.shumi/mcp)
   🔓 - Crypto prices, trends, funding rates, sentiment, narratives, market regime and pair ideas; free key.
