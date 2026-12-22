@@ -6170,6 +6170,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Padel Expert Lab](https://padelexpertlab.com/connecteur-ia/) `https://padelexpertlab.com/api/mcp/`
   [![Padel Expert Lab MCP connector](https://glama.ai/mcp/connectors/com.padelexpertlab/raquettes/badges/score.svg)](https://glama.ai/mcp/connectors/com.padelexpertlab/raquettes)
   🔓 - Padel racket picks by player profile, search and side-by-side brand specs for France and Belgium, in French.
+- [Soccer Nightly](https://soccernightly.com/mcp-docs) `https://soccernightly.com/mcp`
+  [![Soccer Nightly MCP connector](https://glama.ai/mcp/connectors/com.soccernightly/soccer-nightly/badges/score.svg)](https://glama.ai/mcp/connectors/com.soccernightly/soccer-nightly)
+  🔓 - MLS scores, standings, our xG, player stats, game probabilities, playoff chances, power rankings and rare stat lines.
 - [PadelTrue](https://padeltrue.com/agents) `https://padeltrue.com/mcp`
   [![PadelTrue MCP connector](https://glama.ai/mcp/connectors/io.github.odedkovach/padeltrue/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.odedkovach/padeltrue)
   🔓 - Search and compare padel rackets by published specs, each spec linked to its source.
