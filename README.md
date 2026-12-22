@@ -4307,7 +4307,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![wordradar MCP connector](https://glama.ai/mcp/connectors/io.github.lian-yang/wordradar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lian-yang/wordradar)
   🔓 - Live keyword radar: first-seen dates on a million-word suggest ledger, HN launch tracking and SERP difficulty scores.
 
-  - [Xoru](https://xoru.app/) `https://xoru.app/api/mcp`
+- [Xoru](https://xoru.app/) `https://xoru.app/api/mcp`
   [![Xoru MCP connector](https://glama.ai/mcp/connectors/app.xoru/xoru/badges/score.svg)](https://glama.ai/mcp/connectors/app.xoru/xoru)
   🔑 - Finds people asking for software like yours, gets their work email, drafts the reply.
 
