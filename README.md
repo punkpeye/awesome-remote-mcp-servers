@@ -807,7 +807,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Create website projects, deploy supported GitHub repositories, and inspect deployment status, logs, and usage.
 - [SoloRack](https://solorack.com/ai-agents/) `https://solorack.com/mcp`
   [![SoloRack MCP connector](https://glama.ai/mcp/connectors/com.solorack/mac/badges/score.svg)](https://glama.ai/mcp/connectors/com.solorack/mac)
-  🔑 - Rent dedicated Mac minis and let your agent manage them: access details, restarts, SSH keys, renewal, checkout.
+  🔓 - Rent dedicated Mac minis and let your agent manage them: access details, restarts, SSH keys, renewal, checkout. Tool calls need a free API key.
 - [spawnpoint](https://getspawnpoint.com) `https://app.getspawnpoint.com/mcp`
   [![spawnpoint MCP connector](https://glama.ai/mcp/connectors/com.getspawnpoint/spawnpoint/badges/score.svg)](https://glama.ai/mcp/connectors/com.getspawnpoint/spawnpoint)
   🔐 - Deploy the small apps an agent builds to a live HTTPS link, private by default and shared by email like a Google Doc.
