@@ -2122,6 +2122,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Digital-Simon EMS](https://umweltsicherheit.org/mcp) `https://mcp.umweltsicherheit.org/mcp`
   [![Digital-Simon EMS MCP connector](https://glama.ai/mcp/connectors/org.umweltsicherheit.mcp/digital-simon-ems/badges/score.svg)](https://glama.ai/mcp/connectors/org.umweltsicherheit.mcp/digital-simon-ems)
   🔑 - Device list, live readings and history for PV, storage and meters; switching only with explicit approval.
+- [Dogoda](https://dogoda.app/en/api#mcp) `https://dogoda.app/mcp`
+  [![Dogoda MCP connector](https://glama.ai/mcp/connectors/app.dogoda/weather/badges/score.svg)](https://glama.ai/mcp/connectors/app.dogoda/weather)
+  🔓 - Current weather, hourly and 10-day forecasts and search over 2M+ places worldwide, built on open data.
 - [echorune](https://echorune.net) `https://echorune.net/mcp`
   [![echorune MCP connector](https://glama.ai/mcp/connectors/io.github.luoshu-echorune/echorune-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luoshu-echorune/echorune-radar)
   🔓 - Current weather, a two-hour rain curve and a rain-radar map drawn as text.
