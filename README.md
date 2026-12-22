@@ -2848,7 +2848,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [RpcNode](https://rpcnode.dev/mcp) `https://mcp.rpcnode.dev/mcp`
   [![RpcNode MCP connector](https://glama.ai/mcp/connectors/io.github.rpcnode/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rpcnode/mcp)
-  🔑 - Call blockchain RPCs, monitor addresses, check network health and screen wallets for AML risk.
+  🔓 - Discover tools freely. RPC calls, address monitoring and AML checks require a RpcNode API key.
 
 - [RWA Data MCP Server](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp) `https://rwa-data-mcp.dave-a-bear.workers.dev/mcp`
   [![RWA Data MCP Server MCP connector](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp)
