@@ -2948,6 +2948,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tapetide](https://tapetide.com/mcp) `https://mcp.tapetide.com/mcp`
   [![Tapetide MCP connector](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp)
   🔐 - Indian stock market research: NSE and BSE quotes, financials, 326-ratio screener, FII/DII flows, options and filings.
+- [Tapetide Backtesting](https://tapetide.com/backtest#mcp) `https://backtest-mcp.tapetide.com/mcp`
+  [![Tapetide Backtesting MCP connector](https://glama.ai/mcp/connectors/com.tapetide/backtest-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tapetide/backtest-mcp)
+  🔐 - Backtest Indian options, futures and stock strategies on past NSE and BSE data. Runs need a paid plan.
 - [Tensorust Ontology](https://shop.tensorust.com/mcp) `https://shop.tensorust.com/api/mcp`
   [![Tensorust Ontology MCP connector](https://glama.ai/mcp/connectors/com.tensorust.shop/tensorust-ontology/badges/score.svg)](https://glama.ai/mcp/connectors/com.tensorust.shop/tensorust-ontology)
   🔓 - US company ownership, BDC loan marks, banned-vendor grant exposure and contractor credit from public filings.
