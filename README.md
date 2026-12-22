@@ -4778,9 +4778,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![x402 Pre-Flight & Bazaar Readiness Checker MCP connector](https://glama.ai/mcp/connectors/com.northwestwa/x402-preflight/badges/score.svg)](https://glama.ai/mcp/connectors/com.northwestwa/x402-preflight)
   🔓 - x402 pre-flight, manifest drift, MCP, SEO, email-DNS, and Canada solar/energy checks; pay per call in USDC.
 
-
-
-
 ### 📋 <a name="project-management"></a>Project Management
 
 - [AgileHero](https://agilehero.io) `https://mcp.agilehero.io/mcp`
