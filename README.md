@@ -788,6 +788,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Porkbun](https://porkbun.com/mcp) `https://mcp.porkbun.com/mcp`
   [![Porkbun MCP connector](https://glama.ai/mcp/connectors/com.porkbun/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.porkbun/mcp)
   🔐 - Manage domains, DNS, nameservers, DNSSEC, URL forwarding and static site deploys on your Porkbun account.
+- [Prograker VPS](https://prograker.tech/ai-agents.html) `https://mcp.prograker.tech/mcp`
+  [![Prograker VPS MCP connector](https://glama.ai/mcp/connectors/tech.prograker/vps/badges/score.svg)](https://glama.ai/mcp/connectors/tech.prograker/vps)
+  🔑 - Order and manage South African Linux VPSs, run commands and take snapshots; a human pays.
 - [Render](https://render.com) `https://mcp.render.com/mcp`
   🔐 - Deploy and inspect Render services, databases, and logs.
 - [rentgpu.link](https://rentgpu.link/agents) `https://rentgpu.link/mcp`
