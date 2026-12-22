@@ -1944,7 +1944,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Shop fashion: break an outfit photo into items, get in-stock looks for an occasion and check out.
 - [Pricemend](https://pricemend.com/mcp) `https://pricemend.com/mcp`
   [![Pricemend MCP connector](https://glama.ai/mcp/connectors/io.github.omarelmenoufy/pricemend/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omarelmenoufy/pricemend)
-  🔓 - Check products for CPSC, FDA and NHTSA recalls by UPC, model or listing title, plus store return deadlines and chargeback rules.
+  🔓 - Import duty for the US, UK and 27 EU countries by HTS code, CPSC, FDA and NHTSA recall checks, and store return deadlines and chargeback rules.
 - [ProductGuru](https://myproduct.guru/developers) `https://myproduct.guru/mcp`
   [![ProductGuru MCP connector](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup)
   🔓 - Look up a product by EAN or UPC barcode: name, brand, category, specs and official government recall notices.
