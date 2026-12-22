@@ -216,6 +216,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Makeroo](https://makeroo.app/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://makeroo.app/mcp`
   [![Makeroo MCP connector](https://glama.ai/mcp/connectors/app.makeroo/makeroo/badges/score.svg)](https://glama.ai/mcp/connectors/app.makeroo/makeroo)
   🔓 - Search live product launches and submit a product to a free, AI-verified launch directory for its maker.
+- [Maraca (Rattle Package Registry)](https://maraca.dev) `https://maraca.dev/mcp`
+  🔓 - Search 420+ formally verified Rattle packages, inspect AnTT proof tiers and formal interfaces, verify the Ed25519 transparency log, and browse Rewrite Everything bounties (no auth; Official MCP Registry `dev.maraca/registry`).
 - [MCP Charts](https://mcpcharts.com) `https://mcpcharts.com/mcp`
   [![MCP Charts MCP connector](https://glama.ai/mcp/connectors/com.mcpcharts/mcpcharts/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpcharts/mcpcharts)
   🔓 - Find MCP servers, skills, plugins, agents, prompts and rules for a task, with compatibility evidence.
