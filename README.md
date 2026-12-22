@@ -4851,7 +4851,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Work management for AI agents: plan Ideas, Batches and Works, keep context, ship Deliveries.
 - [SprintFlint](https://sprintflint.com/mcp) `https://mcp.sprintflint.com`
   [![SprintFlint MCP connector](https://glama.ai/mcp/connectors/io.github.neoflintai/sprintflint/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.neoflintai/sprintflint)
-  🔑 - Read sprints, file and update issues, and post comments on your team's sprint board.
+  🔓 - Read sprints, file and update issues, and post comments; tool calls need a token from a free account.
 - [Stellary](https://stellary.co) `https://api.stellary.co/mcp`
   [![Stellary MCP connector](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management)
   🔐 - Project boards, a cockpit and governed agent missions.
