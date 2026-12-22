@@ -1614,7 +1614,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Design, mock, test, document and monitor your APIs from one living OpenAPI spec.
 - [Runner Relay](https://runnerrelay.com) `https://runnerrelay.com/mcp`
   [![Runner Relay MCP connector](https://glama.ai/mcp/connectors/com.runnerrelay/runner-relay/badges/score.svg)](https://glama.ai/mcp/connectors/com.runnerrelay/runner-relay)
-  🔐 - Set up per-minute GitHub Actions runners and Linux machines, check usage and balance, and create top-up links.
+  🔓 - Set up per-minute GitHub Actions runners, check usage and balance, create top-up links. OAuth or key for account tools.
 - [Runx](https://runx.ai) `https://api.runx.ai/mcp`
   [![Runx MCP connector](https://glama.ai/mcp/connectors/ai.runx/runx/badges/score.svg)](https://glama.ai/mcp/connectors/ai.runx/runx)
   🔓 - Search the skill catalog and inspect a skill's manifest, authority, and install command.
