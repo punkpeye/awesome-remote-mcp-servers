@@ -2026,6 +2026,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zineps](https://mcp.zineps.com/docs/login) `https://mcp.zineps.com/mcp`
   [![Zineps MCP connector](https://glama.ai/mcp/connectors/com.zineps.mcp/zineps/badges/score.svg)](https://glama.ai/mcp/connectors/com.zineps.mcp/zineps)
   🔐 - Manage shipments, shipping labels, orders, invoices, and partner operations with a Zineps account.
+- [ProductShot AI](https://productshotai.app) `https://productshotai.app/mcp`
+  [![ProductShot AI MCP connector](https://glama.ai/mcp/connectors/io.github.1sadjlk/productshot-ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.1sadjlk/productshot-ai)
+  🔐 - Detail-locked ecommerce product photography studio with Product Lock (up to 14 reference images), 60+ seller workflows, 36 scene templates, and 15 native aspect ratios.
+
 
 ### 🎓 <a name="education"></a>Education
 
