@@ -1228,6 +1228,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Stack Directory](https://agentstackdirectory.com) `https://agentstackdirectory.com/mcp`
   [![Agent Stack Directory MCP connector](https://glama.ai/mcp/connectors/com.agentstackdirectory/agent-stack-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentstackdirectory/agent-stack-directory)
   🔓 - Search, inspect and compare infrastructure tools for AI agents: browsers, sandboxes, memory, search APIs and more.
+- [Agent Utils (x402)](https://agent-utils-x402.agentutils402.workers.dev) `https://agent-utils-x402.agentutils402.workers.dev/mcp`
+  [![Agent Utils (x402) MCP connector](https://glama.ai/mcp/connectors/io.github.awesomejerry/agent-utils-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.awesomejerry/agent-utils-x402)
+  🔓 - Pay-per-call utilities for agents: web extraction, domain intel, FX, crypto, package data and Taiwan stocks/invoices.
 - [agent-manager Docs](https://agent-manager.dev) `https://agent-manager.dev/mcp`
   [![agent-manager Docs MCP connector](https://glama.ai/mcp/connectors/io.github.YoanWai/agent-manager-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.YoanWai/agent-manager-docs)
   🔓 - Search and read the agent-manager docs, list its supported coding CLIs, and get the latest release.
