@@ -2195,6 +2195,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💰 <a name="finance"></a>Finance
 
+- [AlgoEdge Research](https://algoedgeresearch.com) `https://algoedgeresearch.com/mcp`
+  [![AlgoEdge Research MCP connector](https://glama.ai/mcp/connectors/com.algoedgeresearch/algo-edge-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.algoedgeresearch/algo-edge-research)
+  🔓 - Quant research: expected moves and IV rank for ~90 ETFs, plus live strategy stances with hash-checked records.
+
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
   🔓 - UK CIS calculators: deductions, filing deadlines, late return penalties, gross payment test and verification.
