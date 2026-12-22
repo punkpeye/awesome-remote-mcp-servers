@@ -6144,12 +6144,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
-- [FMCSA Carrier Lookup](https://fmcsa.undtec.com/) `https://fmcsa.undtec.com/mcp`
-  [![FMCSA Carrier Lookup MCP connector](https://glama.ai/mcp/connectors/com.undtec/fmcsa/badges/score.svg)](https://glama.ai/mcp/connectors/com.undtec/fmcsa)
-  🔓 - FMCSA status, safety rating, authority and insurance filings of a US motor carrier.
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
   [![Travel Risk API MCP connector](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api)
   🔐 - Country risk scores, government travel advisories, disaster and conflict alerts, flight status and in-flight Wi-Fi.
+- [FMCSA Carrier Lookup](https://fmcsa.undtec.com/) `https://fmcsa.undtec.com/mcp`
+  [![FMCSA Carrier Lookup MCP connector](https://glama.ai/mcp/connectors/com.undtec/fmcsa/badges/score.svg)](https://glama.ai/mcp/connectors/com.undtec/fmcsa)
+  🔓 - FMCSA status, safety rating, authority and insurance filings of a US motor carrier.
 - [VIN Decoder](https://vin.undtec.com/) `https://vin.undtec.com/mcp`
   [![VIN Decoder MCP connector](https://glama.ai/mcp/connectors/com.undtec/vin/badges/score.svg)](https://glama.ai/mcp/connectors/com.undtec/vin)
   🔓 - Decode a 17-character VIN: year, make, model, engine and plant from NHTSA vPIC.
