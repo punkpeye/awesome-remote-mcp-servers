@@ -3755,7 +3755,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Taiwan law and court decisions: statutes, articles by number, apex-court and Grand Chamber rulings; read-only.
 - [Regulatory Data](https://inventorintp.github.io/regulatory-data-api/mcp.html) `https://regulatory-data-api.onrender.com/mcp`
   [![Regulatory Data MCP connector](https://glama.ai/mcp/connectors/io.github.InventorINTP/regulatory-data-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.InventorINTP/regulatory-data-api)
-  🔑 - Korean MFDS cosmetic and food data, FDA device radar and SEC EDGAR for agents.
+  🔓 - Korean MFDS cosmetic and food data, FDA device radar and SEC EDGAR; tool calls need an API key.
 - [Thai Legal](https://legaltech.in.th) `https://mcp.legaltech.in.th/mcp`
   [![Thai Legal MCP connector](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal/badges/score.svg)](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal)
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
