@@ -2523,6 +2523,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Firmoscop](https://firmoscop.ro/developers) `https://firmoscop.ro/mcp`
   [![Firmoscop MCP connector](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop)
   🔐 - Romanian companies from official registries: search, risk verdict by tax ID with cited sources, and prospect lists.
+- [Firmowid](https://firmowid.pl/funkcje/claude-chatgpt-mcp) `https://firmowid.pl/mcp`
+  [![Firmowid MCP connector](https://glama.ai/mcp/connectors/pl.firmowid/firmowid/badges/score.svg)](https://glama.ai/mcp/connectors/pl.firmowid/firmowid)
+  🔐 - Polish KSeF e-invoices, bank payment matching, time tracking, and project profit for companies.
 - [FlexYield](https://flexyield.io) `https://flexyield.io/mcp`
   [![FlexYield MCP connector](https://glama.ai/mcp/connectors/io.flexyield/flex-yield-blockchain-rpc-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.flexyield/flex-yield-blockchain-rpc-gateway)
   🔓 - RPC gateway for six mainnets with failover: balances, history, ABIs, gas and transactions; x402 pay-per-call.
