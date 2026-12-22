@@ -3020,6 +3020,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Unlock Pulse](https://billibo6.github.io/unlockpulse/ai.html) `https://unlockpulse-mcp.unlockpulse.workers.dev/mcp`
   [![Unlock Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse)
   🔓 - Token unlock calendar for the next 60 days, rated by size vs circulating supply, with past-unlock price history.
+- [US HTS Tariff & Landed Cost (via Apify)](https://apify.com/ferraz_michel/usitc-hts-tariff-mcp) `https://mcp.apify.com?tools=ferraz_michel/usitc-hts-tariff-mcp`
+  [![US HTS Tariff & Landed Cost (via Apify) MCP connector](https://glama.ai/mcp/connectors/io.github.ferrazmichel/usitc-hts-tariff-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ferrazmichel/usitc-hts-tariff-mcp)
+  🔐 - US HTS duty rates and landed cost with Chapter 99, MPF/HMF, via Apify (account required).
 - [USDi](https://www.usdicoin.com/) `https://usdi-mcp.onrender.com/mcp`
   [![USDi MCP connector](https://glama.ai/mcp/connectors/io.github.MikeAshtonEILLC/usdi-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MikeAshtonEILLC/usdi-mcp-server)
   🔓 - CPI-indexed cryptocurrency: live exchange rate, contract/pool addresses, and mint/redeem mechanics.
