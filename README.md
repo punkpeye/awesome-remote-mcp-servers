@@ -660,6 +660,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Browser Forest MCP connector](https://glama.ai/mcp/connectors/com.browserforest/browser-forest/badges/score.svg)](https://glama.ai/mcp/connectors/com.browserforest/browser-forest)
   🔑 - Undetectable cloud browser sessions; navigate, extract, click, and solve captchas on blocked sites.
 
+- [Browser302](https://browser302.com/claude-code-cursor-mcp-browser/) `https://app.browser302.com/mcp`
+  [![Browser302 MCP connector](https://glama.ai/mcp/connectors/com.browser302/browser302-remote-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.browser302/browser302-remote-mcp)
+  🔑 - Isolated Windows Direct3D11 cloud browser containers (19 tools): compact `@e1` semantic DOM snapshots, Set-of-Marks overlays, TOTP 2FA vault, and residential IP binding.
+
 - [Cloudflare Browser Rendering](https://developers.cloudflare.com/browser-rendering/) `https://browser.mcp.cloudflare.com/mcp`
   🔐 - Render pages, capture screenshots, and scrape HTML from a URL.
 
