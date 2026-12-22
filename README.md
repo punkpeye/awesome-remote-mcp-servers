@@ -3484,7 +3484,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FoxNose Knowledge](https://foxnose.net/docs/mcp) `https://mcp.foxnose.net/_mcp`
   [![FoxNose Knowledge MCP connector](https://glama.ai/mcp/connectors/net.foxnose/knowledge/badges/score.svg)](https://glama.ai/mcp/connectors/net.foxnose/knowledge)
   🔑 - Hybrid search over vectors, full text and structured filters, with auto-embeddings.
-- [Fulcrum Wiki](https://www.fulcrum.wiki) `https://mcp.fulcrum.wiki/mcp` [![Fulcrum Wiki MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/wiki.fulcrum.mcp/fulcrum-wiki/badges/score.svg)](https://glama.ai/mcp/connectors/wiki.fulcrum.mcp/fulcrum-wiki) 🔐 - Search, read, and update plain Markdown wiki pages stored in your own Google Drive.
+- [Fulcrum Wiki](https://www.fulcrum.wiki) `https://mcp.fulcrum.wiki/mcp`
+  [![Fulcrum Wiki MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/wiki.fulcrum.mcp/fulcrum-wiki/badges/score.svg)](https://glama.ai/mcp/connectors/wiki.fulcrum.mcp/fulcrum-wiki)
+  🔐 - Search, read, and update plain Markdown wiki pages stored in your own Google Drive.
 - [Gravity](https://www.gravitynotes.app/connect-ai-apps) `https://mcp.gravitynotes.app/mcp`
   [![Gravity MCP connector](https://glama.ai/mcp/connectors/app.gravitynotes/gravity/badges/score.svg)](https://glama.ai/mcp/connectors/app.gravitynotes/gravity)
   🔐 - Save, search and edit notes in your Gravity list, and move old notes back to the top.
