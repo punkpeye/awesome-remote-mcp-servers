@@ -2436,7 +2436,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - European Central Bank reference FX rates: latest, historical, time series and currency conversion.
 - [DataMaxi+](https://docs.datamaxiplus.com/mcp) `https://mcp.datamaxiplus.com/mcp`
   [![DataMaxi+ MCP connector](https://glama.ai/mcp/connectors/com.datamaxiplus/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.datamaxiplus/mcp)
-  🔐 - Crypto market data incl. Upbit and Bithumb: kimchi premium, funding, OI, liquidations, wallet status and listings.
+  🔓 - Crypto market data incl. Upbit/Bithumb: kimchi premium, funding, OI, liquidations, wallet status; OAuth/key for calls.
 - [DFX Intelligence](https://dfxintel.com/agents) `https://exchange-production-9123.up.railway.app/mcp/core?c=dir-awremote`
   [![DFX Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.Capital-W-Holdings/us-property-parcel-real-estate-debt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Capital-W-Holdings/us-property-parcel-real-estate-debt)
   🔓 - Private credit for agents: BDC lenders, borrowers, marks, spreads and maturities, cited to SEC filings.
