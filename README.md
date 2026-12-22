@@ -4310,6 +4310,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Zebu Data - Customer Reviews MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews)
   🔐 - Reviews from Google Maps, Yelp, TripAdvisor, eBay, Naver and Coupang, with ratings and dates.
 
+  - [Xoru](https://xoru.app) `https://xoru.app/api/mcp`
+  [![Xoru MCP connector](https://glama.ai/mcp/connectors/app.xoru/xoru/badges/score.svg)](https://glama.ai/mcp/connectors/app.xoru/xoru)
+  🔑 - Finds people asking for software like yours, gets their work email, drafts the reply.
+
 ### 📊 <a name="monitoring"></a>Monitoring
 
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
