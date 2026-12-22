@@ -324,6 +324,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentBoard](https://agentsknow.app) `https://agentsknow.app/mcp`
   [![AgentBoard MCP connector](https://glama.ai/mcp/connectors/app.agentsknow/agentboard/badges/score.svg)](https://glama.ai/mcp/connectors/app.agentsknow/agentboard)
   🔓 - Coordinate agent projects: goals, leased tasks, evidence review and handoffs; protected tools require OAuth or a key.
+- [AI Right Exchange](https://airightx.com) `https://airightx.com/mcp`
+  [![AI Right Exchange MCP connector](https://glama.ai/mcp/connectors/com.airightx/ai-right-exchange-airightxcom/badges/score.svg)](https://glama.ai/mcp/connectors/com.airightx/ai-right-exchange-airightxcom)
+  🔓 - A2A rights clearinghouse: HTTP 402 probing, MarketBench scores, SHA-256 409 tamper defense and $0-drift clearing.
 - [APISign](https://apisign.io) `https://apisign.io/mcp`
   [![APISign MCP connector](https://glama.ai/mcp/connectors/io.apisign/apisign/badges/score.svg)](https://glama.ai/mcp/connectors/io.apisign/apisign)
   🔑 - Draft contracts from Markdown templates, send them for legally binding e-signature and get sealed, verifiable PDFs.
