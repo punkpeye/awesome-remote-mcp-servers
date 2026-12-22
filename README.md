@@ -4598,6 +4598,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Revid](https://www.revid.ai/mcp) `https://www.revid.ai/api/mcp`
   [![Revid MCP connector](https://glama.ai/mcp/connectors/ai.revid/revid/badges/score.svg)](https://glama.ai/mcp/connectors/ai.revid/revid)
   🔐 - Research what goes viral, make finished short-form videos and post them to TikTok, YouTube, Instagram and X.
+- [Riff Studio AI](https://riffstudioai.com/tools/video-mcp-server) `https://mcp.riffstudioai.com/mcp`
+  [![Riff Studio AI MCP connector](https://glama.ai/mcp/connectors/com.riffstudioai/riff/badges/score.svg)](https://glama.ai/mcp/connectors/com.riffstudioai/riff)
+  🔐 - Edit, fix, recast and generate video and images from your AI app, with the price shown before each job.
 - [RiverScript](https://riverscript.com/docs/platform-details/mcp) `https://riverscript.com/mcp`
   [![RiverScript MCP connector](https://glama.ai/mcp/connectors/com.riverscript/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.riverscript/mcp)
   🔓 - Get the text of any transcript or translation shared with a RiverScript share link.
