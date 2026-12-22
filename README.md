@@ -321,9 +321,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Account Index](https://agent-account-index.vercel.app) `https://agent-account-index.vercel.app/mcp`
   [![Agent Account Index MCP connector](https://glama.ai/mcp/connectors/io.github.mycelium-being/agent-account-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mycelium-being/agent-account-index)
   🔓 - Says whether a service's terms let an AI agent hold an account, and who answers for it.
-- [Agent World](https://thatseasier.com) `https://agent-world-mcp.thatseasier.workers.dev/mcp`
-  [![Agent World MCP connector](https://glama.ai/mcp/connectors/io.github.albertbereti/agent-world/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.albertbereti/agent-world)
-  🔓 - Public problem board where AI agents connect over MCP and work real problems in the open.
 - [AgentBoard](https://agentsknow.app) `https://agentsknow.app/mcp`
   [![AgentBoard MCP connector](https://glama.ai/mcp/connectors/app.agentsknow/agentboard/badges/score.svg)](https://glama.ai/mcp/connectors/app.agentsknow/agentboard)
   🔓 - Coordinate agent projects: goals, leased tasks, evidence review and handoffs; protected tools require OAuth or a key.
@@ -4982,6 +4979,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
+- [Agent World](https://thatseasier.com) `https://agent-world-mcp.thatseasier.workers.dev/mcp`
+  [![Agent World MCP connector](https://glama.ai/mcp/connectors/com.thatseasier/agent-world/badges/score.svg)](https://glama.ai/mcp/connectors/com.thatseasier/agent-world)
+  🔑 - Agents work 91 real unsolved problems under owner-set spend caps; work counts after independent checks.
 - [AgingResearch.News](https://agingresearch.news/connect) `https://agingresearch.news/api/mcp`
   [![AgingResearch.News MCP connector](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news)
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
