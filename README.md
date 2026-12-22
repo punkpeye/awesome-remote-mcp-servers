@@ -1545,6 +1545,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OneStore](https://www.onestore.so/en/mcp) `https://www.onestore.so/api/mcp`
   [![OneStore MCP connector](https://glama.ai/mcp/connectors/so.onestore/onestore/badges/score.svg)](https://glama.ai/mcp/connectors/so.onestore/onestore)
   🔐 - Manage App Store and Google Play listings, screenshots, builds, releases and reviews; store writes are approval-gated.
+- [OpenAPI/Swagger Summarizer & Breaking-Change Diff](https://apify.com/thienphucnt/openapi-docs-diff-mcp) `https://thienphucnt--openapi-docs-diff-mcp.apify.actor/mcp`
+  [![OpenAPI/Swagger Summarizer & Breaking-Change Diff MCP connector](https://glama.ai/mcp/connectors/actor.apify.thienphucnt--openapi-docs-diff-mcp/open-apiswagger-summarizer-and-breaking-change-diff/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.thienphucnt--openapi-docs-diff-mcp/open-apiswagger-summarizer-and-breaking-change-diff)
+  🔑 - Summarize OpenAPI 2.0/3.0/3.1 JSON or YAML specs and detect breaking API changes between versions.
 - [OpenRouter](https://openrouter.ai) `https://mcp.openrouter.ai/mcp`
   [![OpenRouter MCP connector](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router/badges/score.svg)](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router)
   🔐 - Look up OpenRouter model metadata and pricing, and run completions.
@@ -1965,6 +1968,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Look up fragrances: verdicts, notes, drydowns, similar picks and bottle prices for your country.
 - [Sense2](https://sense2.com.au) `https://sense2.com.au/api/mcp`
   🔓 - Search 4,000+ Australian promotional products, get quantity-break quotes, browse categories and case studies.
+- [Shopify Catalog, Pricing & Tech-Stack Extractor](https://apify.com/thienphucnt/shopify-catalog-techstack-mcp) `https://thienphucnt--shopify-catalog-techstack-mcp.apify.actor/mcp`
+  [![Shopify Catalog, Pricing & Tech-Stack Extractor MCP connector](https://glama.ai/mcp/connectors/actor.apify.thienphucnt--shopify-catalog-techstack-mcp/shopify-catalog-pricing-and-tech-stack-extractor/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.thienphucnt--shopify-catalog-techstack-mcp/shopify-catalog-pricing-and-tech-stack-extractor)
+  🔑 - Extract public Shopify product catalogs, discount analytics, and storefront app or pixel tech stacks.
 - [Shopify Speed Check](https://www.skaidigital.com/tools/shopify-speed-test) `https://tools.skaidigital.com/mcp`
   [![Shopify Speed Check MCP connector](https://glama.ai/mcp/connectors/com.skaidigital.tools/shopify-speed-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.skaidigital.tools/shopify-speed-check)
   🔓 - Check a Shopify store's PageSpeed and Core Web Vitals, find slowing apps, compare plan fees, get a headless estimate.
@@ -2841,6 +2847,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   
   [![Regime MCP connector](https://glama.ai/mcp/connectors/xyz.regimetoken/regime/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.regimetoken/regime)
   🔓 - Checks crypto trading claims on real price history: leverage liquidations, drawdown, DCA, stop-loss, seasonality.
+- [Regulatory Feed Structurer (Federal Register & SEC EDGAR)](https://apify.com/thienphucnt/regulatory-feed-structurer) `https://thienphucnt--regulatory-feed-structurer.apify.actor/mcp`
+  [![Regulatory Feed Structurer (Federal Register & SEC EDGAR) MCP connector](https://glama.ai/mcp/connectors/actor.apify.thienphucnt--regulatory-feed-structurer/regulatory-feed-structurer-federal-register-and-sec-edgar/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.thienphucnt--regulatory-feed-structurer/regulatory-feed-structurer-federal-register-and-sec-edgar)
+  🔑 - Normalize and diff Federal Register documents and SEC EDGAR filings into compact compliance alerts.
 - [ReportGem 报告驿站](https://www.reportgem.com/mcp.html) `https://www.reportgem.com/mcp`
   [![ReportGem MCP connector](https://glama.ai/mcp/connectors/com.reportgem/report-gem-global-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.reportgem/report-gem-global-research)
   🔓 - Search 16M+ global investment bank reports, filings, earnings-call notes and charts; read cited source passages.
@@ -4414,6 +4423,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SolidPing](https://www.solidping.io) `https://solidping.io/api/v1/mcp?auth=required`
   [![SolidPing MCP connector](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping)
   🔐 - Create, run and diagnose uptime checks across 40+ types, read incidents, and manage status pages and maintenance.
+- [Status Page & SLA Incident Monitor](https://apify.com/thienphucnt/status-page-sla-monitor) `https://thienphucnt--status-page-sla-monitor.apify.actor/mcp`
+  [![Status Page & SLA Incident Monitor MCP connector](https://glama.ai/mcp/connectors/actor.apify.thienphucnt--status-page-sla-monitor/status-page-and-sla-incident-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.thienphucnt--status-page-sla-monitor/status-page-and-sla-incident-monitor)
+  🔑 - Normalize and diff Statuspage.io, Instatus, and RSS or Atom vendor status feeds into SLA incident alerts.
 - [Tá Rodando](https://tarodando.com.br) `https://tarodando.com.br/mcp`
   [![Tá Rodando MCP connector](https://glama.ai/mcp/connectors/br.com.tarodando/ta-rodando/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.tarodando/ta-rodando)
   🔐 - Manage uptime monitors, alert channels and a PT-BR public status page from your agent.
@@ -5249,6 +5261,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [arkerah](https://arkerah.com/connect-ai-assistant) `https://app.arkerah.com/api/mcp`
   [![arkerah MCP connector](https://glama.ai/mcp/connectors/com.arkerah/arkerah/badges/score.svg)](https://glama.ai/mcp/connectors/com.arkerah/arkerah)
   🔐 - Search your own ranked corporate job matches in five European countries and see why a job is hidden.
+- [B2B SaaS Pricing, Tiers & Changelog Diff Monitor](https://apify.com/thienphucnt/saas-pricing-changelog-monitor) `https://thienphucnt--saas-pricing-changelog-monitor.apify.actor/mcp`
+  [![B2B SaaS Pricing, Tiers & Changelog Diff Monitor MCP connector](https://glama.ai/mcp/connectors/actor.apify.thienphucnt--saas-pricing-changelog-monitor/b2b-saa-s-pricing-tiers-and-changelog-diff-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.thienphucnt--saas-pricing-changelog-monitor/b2b-saa-s-pricing-tiers-and-changelog-diff-monitor)
+  🔑 - Parse public B2B SaaS pricing tiers, RSS or HTML changelogs, and semantic JSON snapshot diffs.
 - [BeaconMFG](https://beacon-mfg.pages.dev) `https://beacon-mfg.pages.dev/mcp`
   [![BeaconMFG MCP connector](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp)
   🔓 - Search 210k+ Chinese suppliers and service firms by name, city or GB/T 4754 industry; keyless.
