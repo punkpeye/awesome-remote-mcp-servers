@@ -4309,6 +4309,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
+- [AlertsDown](https://alertsdown.com/mcp) `https://api.alertsdown.com/api/mcp`
+  [![AlertsDown MCP connector](https://glama.ai/mcp/connectors/io.github.nicokacz/alertsdown/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nicokacz/alertsdown)
+  🔐 - Monitor websites, APIs and MCP servers, review incidents and manage downtime alerts.
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
