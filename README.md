@@ -861,7 +861,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Your AI rings your iPhone, speaks its question, and gets your spoken answer back as text.
 - [Called.cloud](https://called.cloud/docs) `https://called.cloud/mcp`
   [![Called.cloud MCP connector](https://glama.ai/mcp/connectors/cloud.called/calledcloud/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.called/calledcloud)
-  🔑 - BYOK AI phone calling over Twilio with Gemini, Grok, OpenAI, or Claude, live whisper, transfers, and transcripts.
+  🔓 - BYOK AI phone calling over Twilio with Gemini, Grok, OpenAI, or Claude; tool calls need a free API key.
 - [CallForMe](https://callforme.tel) `https://callforme.tel/mcp`
   [![CallForMe MCP connector](https://glama.ai/mcp/connectors/tel.callforme/callforme/badges/score.svg)](https://glama.ai/mcp/connectors/tel.callforme/callforme)
   🔐 - Have your agent phone a business for quotes, bookings or cancellations and get the transcript and answers back.
