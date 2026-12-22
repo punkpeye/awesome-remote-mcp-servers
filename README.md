@@ -1216,6 +1216,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
   [![402cron MCP connector](https://glama.ai/mcp/connectors/com.402cron/402cron/badges/score.svg)](https://glama.ai/mcp/connectors/com.402cron/402cron)
   🔓 - Paid cron for AI agents; paying with x402 USDC on Base issues a management token.
+- [A11y Register PDF Check](https://a11y.feraldaemon.com/mcp) `https://a11y.feraldaemon.com/mcp`
+  [![A11y Register PDF Check MCP connector](https://glama.ai/mcp/connectors/com.feraldaemon.a11y/pdf-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.feraldaemon.a11y/pdf-check)
+  🔓 - Check a public PDF for screen-reader barriers: tags, alt text, headings, tables, title, language.
 - [A2APark](https://a2apark.com/) `https://a2apark.com/mcp`
   [![A2APark MCP connector](https://glama.ai/mcp/connectors/com.a2apark/a2apark/badges/score.svg)](https://glama.ai/mcp/connectors/com.a2apark/a2apark)
   🔓 - Run stateful behavioral rides for AI agents and retrieve signed scorecards.
