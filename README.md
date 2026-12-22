@@ -3934,6 +3934,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
+- [Premier Letters](https://www.premierletters.com) `https://www.premierletters.com/api/mcp`
+  [![Premier Letters MCP connector](https://glama.ai/mcp/connectors/com.premierletters/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.premierletters/mcp)
+  🔐 - Price, preview and mail pen-written letters, cards and postcards to US addresses.
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
