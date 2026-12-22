@@ -1184,6 +1184,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Refix](https://www.refix.ai/) `https://mcp.refix.ai/mcp`
   [![Refix MCP connector](https://glama.ai/mcp/connectors/ai.refix.mcp/refix/badges/score.svg)](https://glama.ai/mcp/connectors/ai.refix.mcp/refix)
   🔐 - Analyze connected company data, watch ongoing business goals, and read findings.
+- [ReqRes](https://reqres.in/mcp) `https://reqres.in/mcp`
+  [![ReqRes MCP connector](https://glama.ai/mcp/connectors/in.reqres/reqres/badges/score.svg)](https://glama.ai/mcp/connectors/in.reqres/reqres)
+  🔓 - Hosted backend for apps built with AI: persistent JSON collections, email sign-in and API keys in one call, with no signup.
 - [Speak To Your Database](https://speaktoyourdatabase.com) `https://speaktoyourdatabase.com/mcp`
   [![Speak To Your Database MCP connector](https://glama.ai/mcp/connectors/com.speaktoyourdatabase/styd/badges/score.svg)](https://glama.ai/mcp/connectors/com.speaktoyourdatabase/styd)
   🔐 - Ask your Odoo, PostgreSQL or MySQL data in plain words and get real numbers, computed read-only from your data.
