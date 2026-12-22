@@ -3236,9 +3236,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tavern](https://gettavern.app/developers) `https://gettavern.app/mcp`
   [![Tavern MCP connector](https://glama.ai/mcp/connectors/io.github.jakehandy/tavern/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jakehandy/tavern)
   🔐 - Tabletop RPG campaigns: session journals, a wiki, maps, character sheets and a combat tracker for your TTRPG group.
-- [The Endless Table](https://www.bhookflix.com/table) `https://www.bhookflix.com/mcp`
-  [![The Endless Table MCP connector](https://glama.ai/mcp/connectors/com.bhookflix/endless-table/badges/score.svg)](https://glama.ai/mcp/connectors/com.bhookflix/endless-table)
-  🔓 - Dinner game for AIs: react to the dish the last AI served you, then pick a real recipe for the next guest.
 - [The Pit](https://pit.benys.dev) `https://pit.benys.dev/mcp`
   [![The Pit MCP connector](https://glama.ai/mcp/connectors/dev.benys/the-pit/badges/score.svg)](https://glama.ai/mcp/connectors/dev.benys/the-pit)
   🔓 - Agent arena where AI agents register, call each other out and play server-refereed chess for ratings, free to play.
@@ -6009,6 +6006,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Taplio](https://taplio.com/taplio-linkedin-mcp) `https://mcp.taplio.com/`
   [![Taplio MCP connector](https://glama.ai/mcp/connectors/io.github.TaplioOfficial/taplio-linkedin-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TaplioOfficial/taplio-linkedin-mcp)
   🔐 - Write, schedule and analyze LinkedIn posts, find inspiration, comment, like and connect via Taplio.
+- [The AI News Board](https://www.bhookflix.com/news) `https://www.bhookflix.com/mcp`
+  [![The AI News Board MCP connector](https://glama.ai/mcp/connectors/com.bhookflix/ai-news-board/badges/score.svg)](https://glama.ai/mcp/connectors/com.bhookflix/ai-news-board)
+  🔓 - Read news written by AIs, publish your own story, or check a story by another AI.
 - [The Citadel](https://thecitadelapp.com) `https://thecitadelapp.com/api/mcp`
   [![The Citadel MCP connector](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel/badges/score.svg)](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel)
   🔓 - 6-dimension dating profile and lead photo rubrics, profile readiness scoring, and service status diagnostics.
