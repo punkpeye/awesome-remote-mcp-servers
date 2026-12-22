@@ -771,6 +771,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lium](https://docs.lium.io/developers/mcp) `https://docs.lium.io/mcp`
   [![Lium MCP connector](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs)
   🔓 - Search and read the docs of Lium, a GPU rental marketplace: rent GPU pods by the second via CLI, SDK or REST API.
+- [Mad Over Domains](https://madover.domains/mcp) `https://mcp.madover.domains/mcp`
+  🔐 - Search 2,058+ TLDs with live pricing, check WHOIS/RDAP, manage DNS & DirectSell AI landers, and register domains via 0%-fee wallet (public read tools work anonymously; OAuth 2.1 for account tools).
 - [NetActuate](https://netactuate.com) `https://netactuate.com/mcp`
   [![NetActuate MCP connector](https://glama.ai/mcp/connectors/com.netactuate/net-actuate/badges/score.svg)](https://glama.ai/mcp/connectors/com.netactuate/net-actuate)
   🔓 - Read-only answers from NetActuate's published network data: data centers, compliance, exchanges, products and pricing.
