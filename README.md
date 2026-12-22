@@ -1551,6 +1551,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OtaKit](https://otakit.app) `https://console.otakit.app/mcp`
   [![OtaKit MCP connector](https://glama.ai/mcp/connectors/io.github.OtaKit/otakit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.OtaKit/otakit)
   🔐 - Ship over-the-air updates for Capacitor apps: publish releases with approval, control rollouts, read health, revert.
+- [Ourano Deals & DevCrypto](https://ourano.us/devcrypto/) `https://ourano.us/mcp`
+  🔓 - Search 596+ curated free AI credits, developer cloud tiers, coding bounties, and pay-per-call x402 API catalogs; no auth.
 - [OutilsIA](https://outilsia.fr/chatgpt-ia-locale) `https://outilsia.fr/mcp`
   [![OutilsIA MCP connector](https://glama.ai/mcp/connectors/fr.outilsia/local-ai-advisor/badges/score.svg)](https://glama.ai/mcp/connectors/fr.outilsia/local-ai-advisor)
   🔓 - Local AI advisor: PC fit, Ollama models, dated benchmarks and upgrade decisions, read-only.
