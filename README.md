@@ -6474,6 +6474,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SkyAccess](https://skyaccess.com) `https://mcp.skyaccess.com/mcp`
   [![SkyAccess MCP connector](https://glama.ai/mcp/connectors/com.skyaccess/skyaccess/badges/score.svg)](https://glama.ai/mcp/connectors/com.skyaccess/skyaccess)
   🔓 - Private jet empty legs: search live flights, check one by id, get booking links and charter price estimates.
+- [SlipHaul](https://sliphaul.com) `https://sliphaul.com/mcp`
+  [![SlipHaul MCP connector](https://glama.ai/mcp/connectors/com.sliphaul/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sliphaul/mcp)
+  🔑 - Pay-per-call freight paperwork: invoices, detention, Load Link, cargo claims, broker demand letters.
 - [SlickTrip](https://slicktrip.com) `https://mcp.slicktrip.com/mcp`
   [![SlickTrip MCP connector](https://glama.ai/mcp/connectors/com.slicktrip/slicktrip/badges/score.svg)](https://glama.ai/mcp/connectors/com.slicktrip/slicktrip)
   🔓 - Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts.
