@@ -6127,6 +6127,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VoiceMoat](https://voicemoat.com/mcp) `https://app.voicemoat.com/api/mcp`
   [![VoiceMoat MCP connector](https://glama.ai/mcp/connectors/com.voicemoat/voicemoat/badges/score.svg)](https://glama.ai/mcp/connectors/com.voicemoat/voicemoat)
   🔐 - Score drafts against your voice profile, improve them, and schedule or publish posts on Twitter/X and LinkedIn.
+- [Warmr](https://warmr.pt-pro.ch/en/ai-assistant) `https://warmr.pt-pro.ch/app/mcp`
+  [![Warmr MCP connector](https://glama.ai/mcp/connectors/ch.pt-pro/warmr/badges/score.svg)](https://glama.ai/mcp/connectors/ch.pt-pro/warmr)
+  🔐 - Plan, schedule and publish Instagram, TikTok, LinkedIn and YouTube posts, read stats and answer comments.
 - [XPlanner](https://xplanner.co/en/mcp) `https://mcp.xplanner.co/mcp`
   [![XPlanner MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/io.github.Sooler-Studio/xplanner/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Sooler-Studio/xplanner)
   🔐 - Turn ideas into platform-ready drafts, schedule posts, and publish from one content workspace.
