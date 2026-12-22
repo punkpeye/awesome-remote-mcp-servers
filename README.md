@@ -826,6 +826,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [while.sh](https://while.sh/en/) `https://app.while.sh/mcp`
   [![while.sh MCP connector](https://glama.ai/mcp/connectors/sh.while/while/badges/score.svg)](https://glama.ai/mcp/connectors/sh.while/while)
   🔐 - French PaaS built for AI agents: deploy apps, PostgreSQL, caches, S3 and jobs over MCP.
+- [Zinn Digital](https://zinndigital.com/mcp) `https://api.zinndigital.com/v1/mcp`
+  [![Zinn Digital MCP connector](https://glama.ai/mcp/connectors/com.zinndigital/zinndigital/badges/score.svg)](https://glama.ai/mcp/connectors/com.zinndigital/zinndigital)
+  🔐 - Deploy and manage apps (Zinn Deploy), WordPress sites, domains, DNS and SEO from your AI assistant; every deploy gets security, error and browser checks.
   
 ### 💬 <a name="communication"></a>Communication
 
