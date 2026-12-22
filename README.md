@@ -6159,7 +6159,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Official 2026 USA Pickleball rules, free 4-decimal player ratings, and court/club directory.
 - [OddsSocket](https://oddssocket.com) `https://api.oddssocket.com/mcp`
   [![OddsSocket MCP connector](https://glama.ai/mcp/connectors/com.oddssocket/odds/badges/score.svg)](https://glama.ai/mcp/connectors/com.oddssocket/odds)
-  🔑 - Read-only sports odds from 760+ bookmakers in 54 countries: list bookmakers, events and current prices.
+  🔓 - Sports odds from 760+ bookmakers in 54 countries: list bookmakers free; events and prices need an API key.
 - [OpenMapp](https://www.openmapp.com) `https://www.openmapp.com/mcp`
   [![OpenMapp MCP connector](https://glama.ai/mcp/connectors/com.openmapp/openmapp/badges/score.svg)](https://glama.ai/mcp/connectors/com.openmapp/openmapp)
   🔓 - Find US BJJ gyms with weekly schedules, open mats, and visitor drop-in prices.
