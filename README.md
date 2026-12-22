@@ -2730,7 +2730,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Critical minerals and rare earths: supply risk, trade flows, export controls, counterparties and patent R&D.
 - [Mispria](https://mispria.com/developers) `https://mcp.mispria.com/mcp`
   [![Mispria MCP connector](https://glama.ai/mcp/connectors/com.mispria/mispria/badges/score.svg)](https://glama.ai/mcp/connectors/com.mispria/mispria)
-  🔑 - Live model probability vs order book, implied volatility and settlement rules for Polymarket and Kalshi crypto markets.
+  🔓 🔑 - Live model probability vs order book, implied volatility and settlement rules for Polymarket and Kalshi crypto markets.
 - [MoltNode by Chord](https://moltnode.ag) `https://moltnode.ag/mcp`
   [![MoltNode by Chord MCP connector](https://glama.ai/mcp/connectors/ag.moltnode/molt-node-by-chord/badges/score.svg)](https://glama.ai/mcp/connectors/ag.moltnode/molt-node-by-chord)
   🔓 - Read 31 blockchains over JSON-RPC and get DEX swap quotes with unsigned transactions via Chord.
