@@ -1512,6 +1512,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MiniTools](https://minitools.bigfloppy.net) `https://minitools.bigfloppy.net/mcp`
   [![MiniTools MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.minitools/minitools/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.minitools/minitools)
   🔓 - Six tiny devtools (slugs, timestamps, case, hash, base64, UUID) over GET endpoints and MCP; no key needed.
+- [Mission Kit](https://missionkit.io) `https://mcp.missionkit.io/mcp`
+  [![Mission Kit MCP connector](https://glama.ai/mcp/connectors/io.missionkit/mission-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.missionkit/mission-kit)
+  🔓 - Finds coding-agent skills to apply in chat and drafts Mission Kit plan and HANDOFF files for a repository.
 - [Model Tested](https://modeltested.com/mcp/) `https://modeltested.com/mcp`
   [![Model Tested MCP connector](https://glama.ai/mcp/connectors/com.modeltested/llm-benchmarks/badges/score.svg)](https://glama.ai/mcp/connectors/com.modeltested/llm-benchmarks)
   🔓 - Independent test scores for open-weight LLMs: find the best model for your GPU or Mac, compare models.
