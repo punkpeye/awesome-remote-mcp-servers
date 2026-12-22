@@ -716,6 +716,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ankra](https://docs.ankra.ai/platform/mcp-server) `https://platform.ankra.app/api/v1/mcp`
   [![Ankra MCP connector](https://glama.ai/mcp/connectors/ai.ankra/platform/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ankra/platform)
   🔐 - Deploy and operate Kubernetes: build or import clusters, ship apps, read logs and metrics, and triage CVEs.
+- [ArabyHost Domain Search](https://arabyhost.com/en/guides/search-domain-with-ai/) `https://panel.arabyhost.com/mcp/domains`
+  [![ArabyHost Domain Search MCP connector](https://glama.ai/mcp/connectors/com.arabyhost/domains/badges/score.svg)](https://glama.ai/mcp/connectors/com.arabyhost/domains)
+  🔓 - Check domain names live and get domain and hosting prices in Egyptian pounds, Saudi riyals or US dollars.
 - [briq](https://briq.cloud) `https://api.briq.cloud/mcp`
   [![briq MCP connector](https://glama.ai/mcp/connectors/cloud.briq/briq/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.briq/briq)
   🔐 - Give an agent a sandbox to run code in, Postgres, Redis or any Docker image, each on a microVM that sleeps when idle.
