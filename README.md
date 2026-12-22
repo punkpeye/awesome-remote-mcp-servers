@@ -3335,6 +3335,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MedVertical](https://medvertical.com/developers/mcp) `https://medvertical.com/mcp`
   [![MedVertical MCP connector](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs/badges/score.svg)](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs)
   🔓 - Read-only HL7 FHIR validation docs, product primitives, FAQs, and EN/DE technical articles for MedVertical Records.
+- [MoveKit](https://movekit.com/docs/agents/mcp) `https://movekit.com/mcp/catalog`
+  [![MoveKit MCP connector](https://glama.ai/mcp/connectors/com.movekit/exercise-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.movekit/exercise-catalog)
+  🔓 - Search 708+ looping 3D exercise animations, audited form cues, muscles, equipment, and check workout coverage.
 - [MoveMate](https://movemate.app/ai) `https://api.movemate.app/mcp`
   [![MoveMate MCP connector](https://glama.ai/mcp/connectors/app.movemate/movemate/badges/score.svg)](https://glama.ai/mcp/connectors/app.movemate/movemate)
   🔐 - Your gym log: training stats, PRs and lift progression, plus workouts you approve scheduled straight into the app.
