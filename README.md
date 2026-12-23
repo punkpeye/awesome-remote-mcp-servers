@@ -5228,6 +5228,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agentready.ch](https://agentready.ch/en) `https://agentready.ch/api/mcp`
   [![agentready.ch MCP connector](https://glama.ai/mcp/connectors/ch.agentready/swiss-company-directory/badges/score.svg)](https://glama.ai/mcp/connectors/ch.agentready/swiss-company-directory)
   🔓 - Search Swiss companies by trade and town, read sourced profiles, and list a firm for free.
+- [AI Agent Data Tools](https://github.com/chenzhiwei951/ai-agent-data-tools-mcp) `https://mcp.apify.com/?tools=chenzhiwei951/company-lead-tech-enricher,chenzhiwei951/hn-jobs-leads-intelligence-scraper,chenzhiwei951/github-dev-leads-finder,chenzhiwei951/sitemap-rss-changelog-monitor,chenzhiwei951/open-source-package-intel`
+  🔐 - 5 production Streamable-HTTP data tools (Official MCP Registry: `io.github.chenzhiwei951/ai-agent-data-tools`) for B2B domain & tech-stack enrichment, Hacker News hiring/Show HN leads, GitHub developer discovery, sitemap/RSS/changelog monitoring, and PyPI/npm/Crates.io package intelligence.
 - [Ambolt](https://ambolt.dev) `https://api.ambolt.dev/mcp`
   [![Ambolt MCP connector](https://glama.ai/mcp/connectors/dev.ambolt/ambolt/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ambolt/ambolt)
   🔓 - Company registers, tenders, rates and on-chain facts, with source and date on every answer.
