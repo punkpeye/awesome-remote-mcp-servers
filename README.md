@@ -6506,7 +6506,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Personal travel journal: trips, flights, stays, stats and photo search; import trips and add bookings.
 - [TURKIYEXPLORE](https://turkiyexplore.com) `https://turkiyexplore.com/api/mcp`
   [![TURKIYEXPLORE MCP connector](https://glama.ai/mcp/connectors/io.github.Nextycoon/turkiyexplore/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nextycoon/turkiyexplore)
-  🔓 - Search Türkiye destinations, view province guides, and draft illustrative travel itineraries.
+  🔓 - Search Türkiye's public directory, explore sectors and economic activities, view province guides, and draft illustrative itineraries.
 - [Untap](https://untap.money/connect) `https://untap.money/api/mcp`
   [![Untap MCP connector](https://glama.ai/mcp/connectors/io.github.aneduaim/untap-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aneduaim/untap-mcp)
   🔓 - Checks UK train Delay Repay, UK261 and EU261 flight compensation and TfL refunds, with the amount and how to claim.
