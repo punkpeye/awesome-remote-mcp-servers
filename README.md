@@ -1732,6 +1732,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WBX Sandbox](https://sandbox.wbx.cz) `https://sandbox.wbx.cz/mcp`
   [![WBX Sandbox MCP connector](https://glama.ai/mcp/connectors/cz.wbx/sandbox/badges/score.svg)](https://glama.ai/mcp/connectors/cz.wbx/sandbox)
   🔐 - Run code in isolated Linux microVMs: commands, files, background jobs and batches with price limits, HTTPS app links.
+- [WCAGDoc Studio](https://wcagdoc.com/api/v1/docs) `https://wcagdoc.com/mcp`
+  [![WCAGDoc Studio MCP connector](https://glama.ai/mcp/connectors/com.wcagdoc/wcagdoc/badges/score.svg)](https://glama.ai/mcp/connectors/com.wcagdoc/wcagdoc)
+  🔑 - Deterministic PDF/UA-1, WCAG 2.2 AA, ADA & BFSG PDF remediation, 4-Gate X-Ray diagnostics, and volatile-RAM ZDR.
 - [wealth-agent](https://wealth-agent.wealthagent-app.workers.dev) `https://wealth-agent.wealthagent-app.workers.dev/mcp`
   [![wealth-agent MCP connector](https://glama.ai/mcp/connectors/io.github.jukky-source/wealth-agent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jukky-source/wealth-agent)
   🔓 - Pay-per-call utility tools over x402 plus a free tier: research briefs, CSV cleanup, code review, regex.
