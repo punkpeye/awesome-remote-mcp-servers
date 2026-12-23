@@ -6552,9 +6552,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AccountHub](https://accounthub.ai) `https://accounthub.ai/api/mcp`
   [![AccountHub MCP connector](https://glama.ai/mcp/connectors/ai.accounthub/account-hub/badges/score.svg)](https://glama.ai/mcp/connectors/ai.accounthub/account-hub)
   🔐 - Search and act across multiple Gmail, Google Calendar, Drive and Contacts accounts, Slack workspaces and Notion.
+- [AI Agent Cost Checker](https://aiconsultants.withmagic.ai/ai-agent-cost-checker/) `https://aiconsultants.withmagic.ai/mcp`
+  [![AI Agent Cost Checker MCP connector](https://glama.ai/mcp/connectors/ai.withmagic.aiconsultants/ai-agent-cost-checker/badges/score.svg)](https://glama.ai/mcp/connectors/ai.withmagic.aiconsultants/ai-agent-cost-checker)
+  🔓 - AI agent, chatbot and automation prices from 731 consultant websites; checks quotes and finds local consultants.
 - [AI Applyd](https://aiapplyd.com/mcps) `https://mcp.aiapplyd.com/mcp`
   [![AI Applyd MCP connector](https://glama.ai/mcp/connectors/io.github.whateverneveranywhere/aiapplyd/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.whateverneveranywhere/aiapplyd)
   🔓 - Resume scoring and rewrites, cover letters and auto-apply on 12 ATS platforms; needs Google sign-in.
+- [AI Payback Finder](https://aiconsultants.withmagic.ai/ai-payback-finder/) `https://aiconsultants.withmagic.ai/payback/mcp`
+  [![AI Payback Finder MCP connector](https://glama.ai/mcp/connectors/ai.withmagic.aiconsultants/ai-payback-finder/badges/score.svg)](https://glama.ai/mcp/connectors/ai.withmagic.aiconsultants/ai-payback-finder)
+  🔓 - Is automating a business chore worth it: monthly cost now, real AI fix prices from 731 consultant sites, payback months.
 - [AI Rollout Framework](https://airolloutframework.com) `https://airolloutframework.com/mcp`
   [![AI Rollout Framework MCP connector](https://glama.ai/mcp/connectors/com.airolloutframework/ai-rollout-framework/badges/score.svg)](https://glama.ai/mcp/connectors/com.airolloutframework/ai-rollout-framework)
   🔓 - 90-day AI adoption framework for managers: overview, pricing, FAQ and an AI readiness assessment.
