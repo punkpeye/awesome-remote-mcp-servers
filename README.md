@@ -294,6 +294,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ToolRouter](https://toolrouter.com) `https://api.toolrouter.com/mcp`
   [![ToolRouter MCP connector](https://glama.ai/mcp/connectors/io.github.Humanleap/toolrouter/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Humanleap/toolrouter)
   🔓 - Discover tools for research, media and connected accounts; paid operations need account access.
+- [ToolShield Audit](https://app.toolshield-audit.workers.dev) `https://app.toolshield-audit.workers.dev/mcp`
+  [![ToolShield Audit MCP connector](https://glama.ai/mcp/connectors/io.github.lazarus426666/toolshield-audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lazarus426666/toolshield-audit)
+  🔐 - Static security scanner for MCP server manifests and tool definitions: capability scope, prompt-injection surface, command injection.
 - [ToolsMonk](https://toolsmonk.com) `https://toolsmonk.com/api/mcp`
   [![ToolsMonk MCP connector](https://glama.ai/mcp/connectors/com.toolsmonk/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.toolsmonk/catalog)
   🔓 - Find the right one of 255 free browser-based PDF, image, text and SEO tools by describing the task.
