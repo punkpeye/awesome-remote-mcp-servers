@@ -1808,6 +1808,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BirkinBagStock](https://birkinbagstock.com) `https://birkinbagstock.com/mcp`
   [![BirkinBagStock MCP connector](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp)
   🔓 - Independent Hermès resale index: inventory, market prices, auction calendar and results.
+- [BoxNCase](https://www.boxncase.com/agents/mcp) `https://www.boxncase.com/mcp`
+  [![BoxNCase MCP connector](https://glama.ai/mcp/connectors/com.boxncase.www/wholesale-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.boxncase.www/wholesale-catalog)
+  🔓 - Search wholesale specialty food & restaurant supply, compare case-to-unit pricing, check ZIP delivery and build carts.
 - [Cambridge China Bridge](https://camchinabridge.co.uk) `https://camchinabridge.co.uk/mcp`
   [![Cambridge China Bridge MCP connector](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing)
   🔓 - UK import duty, landed cost, anti-dumping and UK compliance checks for goods from China, plus CNY and freight planning.
