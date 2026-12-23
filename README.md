@@ -3936,7 +3936,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [Premier Letters](https://www.premierletters.com) `https://www.premierletters.com/api/mcp`
   [![Premier Letters MCP connector](https://glama.ai/mcp/connectors/com.premierletters/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.premierletters/mcp)
-  🔐 - Price, preview and mail pen-written letters, cards and postcards to US addresses.
+  🔓 - Price, preview and mail pen-written letters, cards and postcards to US addresses; ordering asks for sign-in.
 
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
