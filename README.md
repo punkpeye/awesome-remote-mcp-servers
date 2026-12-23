@@ -6066,7 +6066,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [SocialGummy](https://www.socialgummy.com/mcp) `https://www.socialgummy.com/api/mcp`
   [![SocialGummy MCP connector](https://glama.ai/mcp/connectors/io.github.Fogged1/socialgummy-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Fogged1/socialgummy-mcp)
-  🔐 - Render carousels, schedule posts to TikTok, LinkedIn, Pinterest and Bluesky, and find Reddit leads.
+  🔓 - Render carousels, schedule social posts and find Reddit leads; connects openly, but tool calls need an OAuth sign-in.
 - [Social Fetch](https://www.socialfetch.dev) `https://api.socialfetch.dev/mcp`
   🔓 - Scrape public social media profiles, posts, comments and transcripts, live on every request.
 - [SocialDataX Hongguo](https://socialdatax.com/ai?from=awesome-remote-punkpeye) `https://mcp.socialdatax.com/hongguo/mcp`
