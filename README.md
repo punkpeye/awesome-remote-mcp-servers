@@ -2878,7 +2878,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Crypto prices, trends, funding rates, sentiment, narratives, market regime and pair ideas; free key.
 - [Sidechair](https://sidechair.trading/mcp) `https://sidechair.trading/edu-api/mcp`
   [![Sidechair MCP connector](https://glama.ai/mcp/connectors/trading.sidechair/sidechair/badges/score.svg)](https://glama.ai/mcp/connectors/trading.sidechair/sidechair)
-  🔑 - Pull price bars, check SPY options walls (Pro) and quiz yourself on trading lessons. Read-only; free key.
+  🔓 - Pull price bars, check SPY options walls (Pro) and quiz yourself on trading lessons. Read-only; tool calls need a free key.
 - [Signal Band](https://signalband.net/developers?utm_source=github&utm_medium=organic&utm_campaign=dir-punkpeye-remote) `https://signalband.net/mcp`
   [![Signal Band MCP connector](https://glama.ai/mcp/connectors/net.signalband/decision-engines/badges/score.svg)](https://glama.ai/mcp/connectors/net.signalband/decision-engines)
   🔓 - Evidence-weighted decision engines for venture and AI business cases: fund, pilot or stop, by published rules.
