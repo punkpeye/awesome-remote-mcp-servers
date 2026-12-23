@@ -5932,7 +5932,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Publish, schedule and analyze posts across ten platforms, from Instagram and TikTok to LinkedIn and Bluesky.
 - [PostJr](https://postjr.com) `https://app.postjr.com/mcp`
   [![PostJr MCP connector](https://glama.ai/mcp/connectors/com.postjr/postjr/badges/score.svg)](https://glama.ai/mcp/connectors/com.postjr/postjr)
-  🔐 - Schedule, check and cancel social posts on X, Bluesky, Mastodon, LinkedIn, YouTube Shorts, Discord, Telegram and Slack.
+  🔐 - Schedule, check and cancel social posts on X, Bluesky, Mastodon, LinkedIn, YouTube Shorts, Discord, Telegram and Slack, and send TikTok drafts.
 - [PostLake](https://postlake.dev) `https://api.postlake.dev/mcp`
   [![PostLake MCP connector](https://glama.ai/mcp/connectors/dev.postlake/social/badges/score.svg)](https://glama.ai/mcp/connectors/dev.postlake/social)
   🔐 - Publish, schedule and analyze posts across 9 networks, including X, LinkedIn, Instagram, TikTok and Bluesky.
