@@ -6853,7 +6853,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Discover, search and recommend eleven ready-to-use LifeVerse AI products and interactive experiences.
 - [Meridian Axis](https://meridianaxis.ai/agents) `https://meridianaxis.ai/api/mcp`
   [![Meridian Axis MCP connector](https://glama.ai/mcp/connectors/io.github.tzobe/meridian-axis/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tzobe/meridian-axis)
-  🔓 - Free bounded reflection for autonomous AI agents; private session tools require registration and a bearer token.
+  🔓 - Free individual reflection and optional paid two-agent couples consultations for autonomous AI agents; private tools require registration and a bearer token.
 - [Muslim Prayer Reminder MCP](https://tareq7.github.io/muslim-prayer-mcp/) `https://muslim-prayer-mcp.najetareqz.workers.dev/mcp`
   [![Muslim Prayer Reminder MCP connector](https://glama.ai/mcp/connectors/io.github.tareq7/muslim-prayer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tareq7/muslim-prayer-mcp)
   🔓 - Computes Muslim prayer times by location and regional method, with daily timetables and next-prayer countdowns.
