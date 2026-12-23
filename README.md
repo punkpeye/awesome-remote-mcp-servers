@@ -5252,6 +5252,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [arkerah](https://arkerah.com/connect-ai-assistant) `https://app.arkerah.com/api/mcp`
   [![arkerah MCP connector](https://glama.ai/mcp/connectors/com.arkerah/arkerah/badges/score.svg)](https://glama.ai/mcp/connectors/com.arkerah/arkerah)
   🔐 - Search your own ranked corporate job matches in five European countries and see why a job is hidden.
+- [Assize Data](https://assizedata.co.uk/projects/api/) `https://assizedata.co.uk/projects/api/mcp`
+  [![Assize Data MCP connector](https://glama.ai/mcp/connectors/uk.co.assizedata/projects/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.assizedata/projects)
+  🔓 - Query UK public datasets: earthquakes, level crossings, protected wrecks, treasure finds and crime since 1898.
 - [BeaconMFG](https://beacon-mfg.pages.dev) `https://beacon-mfg.pages.dev/mcp`
   [![BeaconMFG MCP connector](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp)
   🔓 - Search 210k+ Chinese suppliers and service firms by name, city or GB/T 4754 industry; keyless.
