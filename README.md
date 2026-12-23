@@ -1479,6 +1479,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Klarhimmel UI](https://ui.klarhimmel.com/get-started/mcp) `https://ui.klarhimmel.com/mcp`
   [![Klarhimmel UI MCP connector](https://glama.ai/mcp/connectors/com.klarhimmel.ui/klarhimmel-ui/badges/score.svg)](https://glama.ai/mcp/connectors/com.klarhimmel.ui/klarhimmel-ui)
   🔓 - Search 300+ shadcn-compatible blocks, templates and components and get each one's install command.
+- [Klonker Domain Availability RDAP](https://apify.com/klonker/domain-availability-rdap) `https://klonker--domain-availability-rdap.apify.actor/mcp`
+  [![Klonker Domain Availability RDAP MCP connector](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-domain-availability-rdap/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-domain-availability-rdap)
+  🔑 - Checks bulk domain availability with baseName x TLD expansion, DNS verification, and Non-PII IANA RDAP expiry dates.
 - [Klonker Domain Stack Profiler](https://apify.com/klonker/domain-stack-profiler) `https://klonker--domain-stack-profiler.apify.actor/mcp`
   [![Klonker Domain Stack Profiler MCP connector](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-domain-stack-profiler/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-domain-stack-profiler)
   🔑 - Detects CMS/Shopify themes, CDNs, DNS/SPF/DMARC, TLS expiry, and Non-PII RDAP domain metadata.
@@ -5126,6 +5129,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ithy Research Library](https://ithy.com/connect) `https://ithy.com/mcp`
   [![Ithy Research Library MCP connector](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library/badges/score.svg)](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library)
   🔓 - Search and read public AI-assisted articles with source links and original/revision dates; no login or generation.
+- [Klonker Open Research Papers](https://apify.com/klonker/open-research-papers-mcp) `https://klonker--open-research-papers-mcp.apify.actor/mcp`
+  [![Klonker Open Research Papers MCP connector](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-open-research-papers-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-open-research-papers-mcp)
+  🔑 - Unified Non-PII open scientific paper search across OpenAlex, Crossref, arXiv, and Europe PMC with DOI deduplication.
 - [Labour Market Statistics (Monitly)](https://monit.ly/mcp-docs#public-servers) `https://monit.ly/api/mcp/labour`
   [![Labour Market Statistics (Monitly) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/labour-market-statistics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/labour-market-statistics)
   🔓 - Unemployment, employment, wages and labour costs for 150+ countries from Eurostat, OECD, ILO and World Bank.
