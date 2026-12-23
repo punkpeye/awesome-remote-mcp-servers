@@ -216,6 +216,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Makeroo](https://makeroo.app/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://makeroo.app/mcp`
   [![Makeroo MCP connector](https://glama.ai/mcp/connectors/app.makeroo/makeroo/badges/score.svg)](https://glama.ai/mcp/connectors/app.makeroo/makeroo)
   🔓 - Search live product launches and submit a product to a free, AI-verified launch directory for its maker.
+- [MartLLM](https://martllm.com) `https://api.martllm.com/mcp/public`
+  [![MartLLM MCP connector](https://glama.ai/mcp/connectors/com.martllm/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.martllm/mcp)
+  🔓 - Search model prices and quote an image, video or speech job before running it.
 - [MCP Charts](https://mcpcharts.com) `https://mcpcharts.com/mcp`
   [![MCP Charts MCP connector](https://glama.ai/mcp/connectors/com.mcpcharts/mcpcharts/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpcharts/mcpcharts)
   🔓 - Find MCP servers, skills, plugins, agents, prompts and rules for a task, with compatibility evidence.
