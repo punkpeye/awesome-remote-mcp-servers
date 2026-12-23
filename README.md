@@ -6645,6 +6645,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [hedwigAI](https://mcp.hedwigai.com) `https://mcp.hedwigai.com`
   [![hedwigAI MCP connector](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai/badges/score.svg)](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai)
   🔐 - Workbooks that research themselves: buyer lists, weekly reports and KPI trackers, every claim cited and kept current.
+- [Hyper List](https://hyperlist.top/en/) `https://mcp.hyperlist.top/mcp`
+  [![Hyper List MCP connector](https://glama.ai/mcp/connectors/top.hyperlist/hyper-list/badges/score.svg)](https://glama.ai/mcp/connectors/top.hyperlist/hyper-list)
+  🔐 - Look up tasks, projects, contacts and meetings on your Hyper List to-do list; read-only.
 - [iSomor](https://tryisomor.com/en/mcp) `https://tryisomor.com/api/isomor/mcp`
   [![iSomor MCP connector](https://glama.ai/mcp/connectors/com.tryisomor/i-somor/badges/score.svg)](https://glama.ai/mcp/connectors/com.tryisomor/i-somor)
   🔐 - Translate a user's uploaded text PDFs into English or Chinese and fetch translated or bilingual PDF links.
