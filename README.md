@@ -1753,6 +1753,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool for Broken Links](https://pagespool.com) `https://api.pagespool.com/mcp/brokenlinks/`
+  [![Pagespool for Broken Links MCP connector](https://glama.ai/mcp/connectors/com.pagespool/broken-links/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/broken-links)
+  🔐 - Broken link checker: find the dead links, 404 errors and missing images of a public website.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
