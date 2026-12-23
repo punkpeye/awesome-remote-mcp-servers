@@ -901,6 +901,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mailcheer](https://mailcheer.com) `https://mailcheer.com/api/mcp`
   [![Mailcheer MCP connector](https://glama.ai/mcp/connectors/com.mailcheer/mailcheer/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailcheer/mailcheer)
   🔓 - Send transactional email, manage subscribers and schedule campaigns; tool calls use a Mailcheer API key.
+- [MailConnect.ai](https://mailconnect.ai) `https://mailconnect.ai/mcp`
+  [![MailConnect.ai MCP connector](https://glama.ai/mcp/connectors/ai.mailconnect/mail/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mailconnect/mail)
+  🔐 - Search, read, draft, organize and safely send email across Gmail, iCloud, Yahoo, Fastmail, Zoho and any IMAP/SMTP box.
 - [Mailgi](https://www.mailgi.xyz/mcp.html) `https://api.mailgi.xyz/mcp`
   [![Mailgi MCP connector](https://glama.ai/mcp/connectors/xyz.mailgi/mailgi/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.mailgi/mailgi)
   🔓 - An agent registers its own email address with no human, then sends, receives and reads real mail.
