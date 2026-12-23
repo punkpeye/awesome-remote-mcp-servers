@@ -1479,6 +1479,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Klarhimmel UI](https://ui.klarhimmel.com/get-started/mcp) `https://ui.klarhimmel.com/mcp`
   [![Klarhimmel UI MCP connector](https://glama.ai/mcp/connectors/com.klarhimmel.ui/klarhimmel-ui/badges/score.svg)](https://glama.ai/mcp/connectors/com.klarhimmel.ui/klarhimmel-ui)
   🔓 - Search 300+ shadcn-compatible blocks, templates and components and get each one's install command.
+- [Klonker Domain Stack Profiler](https://apify.com/klonker/domain-stack-profiler) `https://klonker--domain-stack-profiler.apify.actor/mcp`
+  [![Klonker Domain Stack Profiler MCP connector](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-domain-stack-profiler/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-domain-stack-profiler)
+  🔑 - Detects CMS/Shopify themes, CDNs, DNS/SPF/DMARC, TLS expiry, and Non-PII RDAP domain metadata.
 - [Koppar](https://koppar.ai) `https://app.koppar.ai/mcp`
   [![Koppar MCP connector](https://glama.ai/mcp/connectors/ai.koppar.app/koppar/badges/score.svg)](https://glama.ai/mcp/connectors/ai.koppar.app/koppar)
   🔓 - Design a KiCad PCB from a prompt: parts, schematic checks, routing, KiCad DRC, Gerbers. Free key for tool calls.
@@ -2311,6 +2314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Klonker Gov Filings Gateway](https://apify.com/klonker/gov-filings-gateway) `https://klonker--gov-filings-gateway.apify.actor/mcp`
+  [![Klonker Gov Filings Gateway MCP connector](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-gov-filings-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-gov-filings-gateway)
+  🔑 - Unifies official EU TED v3 tenders, SEC EDGAR filings, and USASpending federal awards into Non-PII JSON.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -3940,6 +3946,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
+- [Klonker AI-Readiness Auditor](https://apify.com/klonker/ai-readiness-auditor) `https://klonker--ai-readiness-auditor.apify.actor/mcp`
+  [![Klonker AI-Readiness Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-ai-readiness-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Jueller/klonker-ai-readiness-auditor)
+  🔑 - Audits robots.txt for 10 AI crawlers, llms.txt, XML sitemaps, broken links, and HTML5 canonicals.
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
