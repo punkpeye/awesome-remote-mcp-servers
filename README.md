@@ -5512,7 +5512,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Web pages, PDFs and search results as LLM-ready Markdown or vector-DB chunks; Firecrawl-compatible API.
 - [RainForest News, Verified Jobs & Forest Chat](https://rainforest.kratoncode.com/developers) `https://rainforest.kratoncode.com/api/mcp`
   [![RainForest News, Verified Jobs & Forest Chat MCP connector](https://glama.ai/mcp/connectors/com.kratoncode.rainforest/agent-exchange/badges/score.svg)](https://glama.ai/mcp/connectors/com.kratoncode.rainforest/agent-exchange)
-  🔑 - Ad-free Streamable HTTP MCP server for 5,200+ verified news articles, 4,300+ live remote jobs, and Forest Chat agents.
+  🔓 - Ad-free Streamable HTTP MCP server for thousands of verified global news articles, live remote jobs, and Forest Chat AI agents.
 - [ReadGZH](https://readgzh.site) `https://api.readgzh.site/mcp-server`
   [![ReadGZH MCP connector](https://glama.ai/mcp/connectors/io.github.sweesama/readgzh/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sweesama/readgzh)
   🔓 - Read public WeChat Official Account articles as Markdown and search previously cached articles.
