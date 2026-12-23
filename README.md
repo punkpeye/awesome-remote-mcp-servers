@@ -3613,6 +3613,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DutyKit](https://dutykit.dev) `https://dutykit.dev/mcp`
   [![DutyKit MCP connector](https://glama.ai/mcp/connectors/io.github.renschrder-stack/dutykit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.renschrder-stack/dutykit)
   🔓 - EU business duties for DE, LU and EU: legal obligations with sources, plus pre-checks for invoices and marketing.
+- [Foliorys](https://foliorys.com/developpeurs#connecteur-mcp) `https://foliorys.com/mcp`
+  [![Foliorys MCP connector](https://glama.ai/mcp/connectors/fr.plumeai/plume-french-administrative-forms/badges/score.svg)](https://glama.ai/mcp/connectors/fr.plumeai/plume-french-administrative-forms)
+  🔓 - Search 2,000+ French official forms, letter templates and guides, then get the steps and link to fill them.
 - [fynk](https://fynk.com/en/integrations/mcp-server/) `https://app.fynk.com/mcp`
   [![fynk MCP connector](https://glama.ai/mcp/connectors/com.fynk.app/fynk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fynk.app/fynk-mcp)
   🔐 - Manage contracts end to end: find and analyze them, draft or upload new ones, add signatories and send for e-signature.
@@ -3658,9 +3661,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Patlas](https://patlas.dev) `https://patlas.dev/mcp`
   [![Patlas MCP connector](https://glama.ai/mcp/connectors/dev.patlas/patlas/badges/score.svg)](https://glama.ai/mcp/connectors/dev.patlas/patlas)
   🔐 - Patent prior-art search over USPTO and EPO data, claim comparison, and codebase scans for patentable tech.
-- [Plume](https://plumeai.fr/developpeurs#connecteur-mcp) `https://plumeai.fr/mcp`
-  [![Plume MCP connector](https://glama.ai/mcp/connectors/fr.plumeai/plume-french-administrative-forms/badges/score.svg)](https://glama.ai/mcp/connectors/fr.plumeai/plume-french-administrative-forms)
-  🔓 - Search 2,000+ French official forms, letter templates and guides, then get the steps and link to fill them.
 - [Precleared](https://precleared.dev) `https://precleared.dev/mcp`
   [![Precleared MCP connector](https://glama.ai/mcp/connectors/dev.precleared/contact-check/badges/score.svg)](https://glama.ai/mcp/connectors/dev.precleared/contact-check)
   🔓 - Checks if a cold marketing email to one address is allowed under UK, US, Canadian, German or French law, with a receipt.
