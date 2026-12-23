@@ -3714,6 +3714,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [klaro.legal](https://klaro.legal/en-us/embed-widget) `https://klaro.legal/api/mcp`
   [![klaro.legal MCP connector](https://glama.ai/mcp/connectors/legal.klaro/document-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/legal.klaro/document-explainer)
   🔓 - Explains contracts, official letters and tax assessments clause by clause in plain language; not legal advice.
+- [LawyersTrend](https://lawyerstrend.com/connect-ai) `https://mcp.lawyerstrend.com/mcp`
+  [![LawyersTrend MCP connector](https://glama.ai/mcp/connectors/com.lawyerstrend/lawyerstrend/badges/score.svg)](https://glama.ai/mcp/connectors/com.lawyerstrend/lawyerstrend)
+  🔐 - Find US doctors who treat on a medical lien, PI lawyers, state lien rules and personal injury news.
 - [Lebanese Legislation](https://lebaneselegislation.com/ai/) `https://lebaneselegislation.com/mcp`
   [![Lebanese Legislation MCP connector](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp)
   🔓 - Lebanese laws, articles, court rulings and Official Gazette issues since 1904, in Arabic and French, verbatim.
