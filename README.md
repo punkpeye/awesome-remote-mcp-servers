@@ -1669,6 +1669,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TechFabric](https://www.techfabric.com) `https://www.techfabric.com/mcp`
   [![TechFabric MCP connector](https://glama.ai/mcp/connectors/com.techfabric/techfabric/badges/score.svg)](https://glama.ai/mcp/connectors/com.techfabric/techfabric)
   🔓 - Search and read TechFabric's Databricks and AI content: blog posts with FAQs, services, case studies.
+- [TensaHub](https://tensahub.com/en/claude-connector) `https://tensahub.com/mcp`
+  [![TensaHub MCP connector](https://glama.ai/mcp/connectors/com.tensahub/tensahub/badges/score.svg)](https://glama.ai/mcp/connectors/com.tensahub/tensahub)
+  🔓 - Search 1,200+ free and paid LLM APIs (pricing, context window, measured latency) and query keyless models directly.
 - [Termalin](https://termal.in) `https://termal.in/mcp`
   [![Termalin MCP connector](https://glama.ai/mcp/connectors/in.termal/termalin-web/badges/score.svg)](https://glama.ai/mcp/connectors/in.termal/termalin-web)
   🔐 - Run commands and read or write files over SSH/SFTP on your enrolled servers.
