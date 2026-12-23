@@ -3630,6 +3630,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UseMyContext](https://usemycontext.ai) `https://mcp.usemycontext.ai/mcp`
   [![UseMyContext MCP connector](https://glama.ai/mcp/connectors/io.github.usemycontext/usemycontext/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usemycontext/usemycontext)
   🔓 - Your own profile and files as AI context; anonymous access gets metadata only.
+- [ValorBrain](https://valorbrain.si/) `https://mcpbrain.valor.digital/mcp`
+  [![ValorBrain MCP connector](https://glama.ai/mcp/connectors/io.github.ValorBrain/valorbrain/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ValorBrain/valorbrain)
+  🔐 - Shared memory for teams of AI agents: save and search decisions and dated facts with their author and source, and hand work from one session to another.
 - [Vedaword](https://vedaword.com/en/mcp) `https://mcp.vedaword.com`
   [![Vedaword MCP connector](https://glama.ai/mcp/connectors/com.vedaword/library/badges/score.svg)](https://glama.ai/mcp/connectors/com.vedaword/library)
   🔓 - Search Sanskrit scripture by meaning, read verses and look up terms, with citations and honest "no answer".
