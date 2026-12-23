@@ -5182,7 +5182,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Find pinned robot code and inspect source, compatibility and execution evidence.
 - [sim4](https://sim4agent.com) `https://sim4agent.com/mcp`
   [![sim4 MCP connector](https://glama.ai/mcp/connectors/com.sim4agent/fem/badges/score.svg)](https://glama.ai/mcp/connectors/com.sim4agent/fem)
-  🔐 - FEM stress analysis: upload a CAD part, place supports and loads on faces, get stress, safety factor and a 3D view.
+  🔓 - FEM stress analysis of CAD parts: loads on faces in, stress, safety factor and 3D view out. Jobs need a free account.
 - [SNEWPapers](https://snewpapers.com/connect) `https://mcp.snewpapers.com/mcp`
   [![SNEWPapers MCP connector](https://glama.ai/mcp/connectors/com.snewpapers/research/badges/score.svg)](https://glama.ai/mcp/connectors/com.snewpapers/research)
   🔐 - Search and cite newspaper articles extracted from Library of Congress scans, 1736-1963; subscription required.
