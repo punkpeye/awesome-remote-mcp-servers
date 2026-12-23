@@ -130,6 +130,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AIsa](https://aisa.one) `https://mcp.aisa.one/mcp`
   [![AIsa MCP connector](https://glama.ai/mcp/connectors/one.aisa/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/one.aisa/mcp)
   🔐 - One key for 950+ SEO, finance, social, search and sales APIs, with a spend cap on each call.
+- [AgenticOS Specialists](https://docs.agenticos.hk/specialists-mcp/) `https://mcp.agenticos.hk/specialists`
+  [![AgenticOS Specialists MCP connector](https://glama.ai/mcp/connectors/hk.agenticos/specialists/badges/score.svg)](https://glama.ai/mcp/connectors/hk.agenticos/specialists)
+  🔐 - Run hired AI specialists, recall persistent Tier 2 memory, inspect skills, and manage scheduled runs.
 - [Agent Deals](https://agent-deals.gm-tools.workers.dev) `https://agent-deals.gm-tools.workers.dev/mcp`
   [![Agent Deals MCP connector](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/agent-deals/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/agent-deals)
   🔓 - Find the cheapest working x402 API for a task among 13,000+ health-checked services; pay per call in USDC on Base.
