@@ -2311,9 +2311,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
-- [Sidechair](https://sidechair.trading/mcp) `https://sidechair.trading/edu-api/mcp`
-  [![Sidechair MCP connector](https://glama.ai/mcp/connectors/trading.sidechair/sidechair/badges/score.svg)](https://glama.ai/mcp/connectors/trading.sidechair/sidechair)
-  ðŸ”‘ - Pull price bars, check SPY options walls (Pro) and quiz yourself on trading lessons. Read-only; free key.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -2879,6 +2876,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shumi](https://shumi.ai) `https://mcp.shumi.ai/mcp`
   [![Shumi MCP connector](https://glama.ai/mcp/connectors/ai.shumi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.shumi/mcp)
   🔓 - Crypto prices, trends, funding rates, sentiment, narratives, market regime and pair ideas; free key.
+- [Sidechair](https://sidechair.trading/mcp) `https://sidechair.trading/edu-api/mcp`
+  [![Sidechair MCP connector](https://glama.ai/mcp/connectors/trading.sidechair/sidechair/badges/score.svg)](https://glama.ai/mcp/connectors/trading.sidechair/sidechair)
+  🔑 - Pull price bars, check SPY options walls (Pro) and quiz yourself on trading lessons. Read-only; free key.
 - [Signal Band](https://signalband.net/developers?utm_source=github&utm_medium=organic&utm_campaign=dir-punkpeye-remote) `https://signalband.net/mcp`
   [![Signal Band MCP connector](https://glama.ai/mcp/connectors/net.signalband/decision-engines/badges/score.svg)](https://glama.ai/mcp/connectors/net.signalband/decision-engines)
   🔓 - Evidence-weighted decision engines for venture and AI business cases: fund, pilot or stop, by published rules.
