@@ -704,6 +704,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
+- [Adamant OS](https://adamant.baifai.dev/) `https://adamant.baifai.dev/mcp`
+  [![Adamant OS MCP connector](https://glama.ai/mcp/connectors/dev.baifai/adamant/badges/score.svg)](https://glama.ai/mcp/connectors/dev.baifai/adamant)
+  🔓 - Query Adamant OS architecture, AWS Graviton launch guides, and live bare-metal ARM64 hardware telemetry.
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
   [![Agentgates Compute MCP connector](https://glama.ai/mcp/connectors/ai.agentgates/compute/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentgates/compute)
   🔓 - Plans, live prices and quotes for confidential VMs (Intel TDX) rented by the hour in USDC over x402.
