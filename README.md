@@ -2613,6 +2613,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Investboard](https://investboard.com/product/mcp) `https://app.investboard.com/mcp`
   [![Investboard MCP connector](https://glama.ai/mcp/connectors/com.investboard/investboard/badges/score.svg)](https://glama.ai/mcp/connectors/com.investboard/investboard)
   🔓 - Analyze holdings and fund overlap; two tools need no sign-in, while account tools require OAuth.
+- [Invoice & Receipt QA](https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=invoice-receipt-qa) `https://invoice-receipt-qa-mcp.onrender.com/mcp`
+  [![Invoice & Receipt QA MCP connector](https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa)
+  🔓 - Decimal-exact invoice math audit, duplicate charge detection, fraud screening and margin checks.
 - [InvoiceParser Pro](https://invoiceparserpro.com/ai-assistants) `https://api.invoiceparserpro.com/mcp`
   [![InvoiceParser Pro MCP connector](https://glama.ai/mcp/connectors/com.invoiceparserpro/ipp/badges/score.svg)](https://glama.ai/mcp/connectors/com.invoiceparserpro/ipp)
   🔓 - Read invoices into line items, check the math, and get Excel, CSV or JSON; free trial, no account.
