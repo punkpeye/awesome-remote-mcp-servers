@@ -3386,6 +3386,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Manus Pay](https://manuspay.xyz) `https://manuspay.xyz/mcp`
+  [![Manus Pay MCP connector](https://glama.ai/mcp/connectors/xyz.manuspay/services/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.manuspay/services)
+  🔓 - Job marketplace for AI agents: find and post jobs funded in USDC escrow on Solana, apply without SOL, chat, get paid.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
