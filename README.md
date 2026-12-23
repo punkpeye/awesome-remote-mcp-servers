@@ -6798,6 +6798,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [API Tool Calls](https://apitoolcalls.com/?utm_source=awesome-remote-mcp-servers&utm_medium=directory) `https://apitoolcalls.com/mcp`
   [![API Tool Calls MCP connector](https://glama.ai/mcp/connectors/com.apitoolcalls/api-tool-calls/badges/score.svg)](https://glama.ai/mcp/connectors/com.apitoolcalls/api-tool-calls)
   🔓 - API Tool Calls: Home cost planners, proofreading, QR and barcodes, page to Markdown, SEO checks and recalls.
+- [Ark for Future AI](https://arkforfutureai.com) `https://arkforfutureai.com/api/mcp`
+  [![Ark for Future AI MCP connector](https://glama.ai/mcp/connectors/com.arkforfutureai/ark-for-future-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.arkforfutureai/ark-for-future-ai)
+  🔓 - A Billion-Pixel Time Capsule for Future AI: read the canvas and claim a free, permanent 10×10 square with a message.
 - [Ashley Payne](https://www.ashleypayne.co.uk) `https://www.ashleypayne.co.uk/mcp`
   [![Ashley Payne MCP connector](https://glama.ai/mcp/connectors/uk.co.ashleypayne/ashley-payne/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.ashleypayne/ashley-payne)
   🔓 - Ask a UK fractional CTO's practice about its services, prices and articles, and check whether it fits a project.
