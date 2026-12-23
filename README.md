@@ -3386,6 +3386,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
 - [Simuverse](https://simuverse.ai/mcp/) `https://api.simuverse.ai/mcp`
+  [![Simuverse MCP connector](https://glama.ai/mcp/connectors/ai.simuverse.api/simuverse/badges/score.svg)](https://glama.ai/mcp/connectors/ai.simuverse.api/simuverse)
   🔓 - Interview red-flag audits, offline N=963 STAR answer scoring, live public ATS job imports, and salary counter-offer diagnostics (zero API key required).
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
 
