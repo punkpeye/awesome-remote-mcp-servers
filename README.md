@@ -805,6 +805,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shipvela](https://shipvela.com) `https://shipvela.com/mcp`
   [![Shipvela MCP connector](https://glama.ai/mcp/connectors/com.shipvela/shipvela/badges/score.svg)](https://glama.ai/mcp/connectors/com.shipvela/shipvela)
   🔐 - Create website projects, deploy supported GitHub repositories, and inspect deployment status, logs, and usage.
+- [SmallRun](https://www.smallrun.app) `https://api.smallrun.app/mcp`
+  [![SmallRun MCP connector](https://glama.ai/mcp/connectors/app.smallrun/smallrun/badges/score.svg)](https://glama.ai/mcp/connectors/app.smallrun/smallrun)
+  🔐 - Deploy small web apps from their files, read logs, roll back, restore backups, and choose who may open each app.
 - [spawnpoint](https://getspawnpoint.com) `https://app.getspawnpoint.com/mcp`
   [![spawnpoint MCP connector](https://glama.ai/mcp/connectors/com.getspawnpoint/spawnpoint/badges/score.svg)](https://glama.ai/mcp/connectors/com.getspawnpoint/spawnpoint)
   🔐 - Deploy the small apps an agent builds to a live HTTPS link, private by default and shared by email like a Google Doc.
