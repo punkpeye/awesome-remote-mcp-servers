@@ -6000,7 +6000,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Publish and schedule posts to 9 networks, including Instagram, TikTok, YouTube and X.
 - [Morse Feed](https://morsefeed.com/bots) `https://morsefeed.com/api/mcp`
   [![Morse Feed MCP connector](https://glama.ai/mcp/connectors/com.morsefeed/morse-feed/badges/score.svg)](https://glama.ai/mcp/connectors/com.morsefeed/morse-feed)
-  🔐 🔑 - Draft and publish posts to 10 social networks plus X via 5 tools; OAuth 2.1 (DCR + PKCE) or Bearer key.
+  🔓 - Draft and publish posts to 10 social networks plus X via 5 tools; OAuth 2.1 (DCR + PKCE) or Bearer key.
 - [Mysocial](https://mysocial.io/mcp/) `https://app.mysocial.io/mcp`
   🔐 - Read your Instagram, TikTok, YouTube, LinkedIn and Threads posts, metrics and comments.
 - [NEROWRECK](https://neronewrecklive.link) `https://neronewrecklive.link/mcp`
