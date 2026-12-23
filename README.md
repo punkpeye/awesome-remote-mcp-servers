@@ -3609,7 +3609,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stele](https://stele-ai.dev) `https://app.stele-ai.dev/api/mcp`
   [![Stele MCP connector](https://glama.ai/mcp/connectors/dev.stele-ai/stele/badges/score.svg)](https://glama.ai/mcp/connectors/dev.stele-ai/stele)
   🔐 - Shared project memory for coding agents: recall and record decisions, lessons and risks, and claim tasks.
-- [StudioMeyer Memory](https://studiomeyer.io/en/services/memory) `https://memory.studiomeyer.io/mcp?profile=kern`
+- [StudioMeyer Memory](https://studiomeyer.io/en/services/memory) `https://memory.studiomeyer.io/mcp-base`
   [![StudioMeyer Memory MCP connector](https://glama.ai/mcp/connectors/io.studiomeyer/memory/badges/score.svg)](https://glama.ai/mcp/connectors/io.studiomeyer/memory)
   🔐 - Persistent knowledge graph memory for AI agents with entities, dated facts, lessons, and semantic & full-text search, EU-hosted in Germany.
 - [Substrate](https://trysubstrate.co/?utm_source=awesome-remote-mcp&utm_medium=listing&utm_campaign=plugin-listings&utm_content=plugin) `https://app.trysubstrate.co/mcp`
