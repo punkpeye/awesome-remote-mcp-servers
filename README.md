@@ -6417,6 +6417,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MAQAMI Travel](https://maqami.co) `https://mcp.maqami.co/`
   [![MAQAMI Travel MCP connector](https://glama.ai/mcp/connectors/co.maqami.mcp/maqami-travel/badges/score.svg)](https://glama.ai/mcp/connectors/co.maqami.mcp/maqami-travel)
   🔓 - Search hotels and flights with live rates and hotel details, then send a secure checkout link on book.maqami.co.
+- [MartysDeals](https://martysdeals.com/developers/) `https://mcp.martysdeals.com/mcp`
+  [![MartysDeals MCP connector](https://glama.ai/mcp/connectors/com.martysdeals/flight-deals/badges/score.svg)](https://glama.ai/mcp/connectors/com.martysdeals/flight-deals)
+  🔓 - Free, read-only cheap flight deals from Canadian airports in CAD, with fare history. Prices not guaranteed.
 - [Maxwell Directory](https://maxwellinternational.ai) `https://api.maxwellinternational.ai/mcp`
   [![Maxwell Directory MCP connector](https://glama.ai/mcp/connectors/ai.maxwellinternational/data/badges/score.svg)](https://glama.ai/mcp/connectors/ai.maxwellinternational/data)
   🔓 - Local providers worldwide (first-party listings), plus ski-trip and public data. Free search; paid answers via x402.
