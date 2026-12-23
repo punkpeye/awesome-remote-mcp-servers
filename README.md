@@ -2319,7 +2319,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Trade across 22+ exchanges and brokers; dry-run by default, live trading on Kraken and Crypto.com.
 - [Baltic Firms](https://www.balticfirms.eu/en/developers/mcp) `https://www.balticfirms.eu/mcp`
   [![Baltic Firms MCP connector](https://glama.ai/mcp/connectors/eu.balticfirms/baltic-firms/badges/score.svg)](https://glama.ai/mcp/connectors/eu.balticfirms/baltic-firms)
-  🔑 - Companies of Lithuania, Latvia and Estonia from official registers: status, VAT, financials, taxes, employees.
+  🔓 - Lithuanian, Latvian and Estonian companies from official registers: status, VAT, financials; calls need a free key.
 - [BankRegReports](https://www.bankregreports.com/mcp/) `https://api.bankregreports.com/api/mcp/`
   [![BankRegReports MCP connector](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports/badges/score.svg)](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports)
   🔓 - US bank and credit union data from call reports, UBPR, FDIC, NCUA and SEC filings: profiles, peers and screens.
