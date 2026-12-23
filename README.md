@@ -6118,6 +6118,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Unsora](https://tryunsora.com) `https://mcp.tryunsora.com/mcp`
   [![Unsora MCP connector](https://glama.ai/mcp/connectors/com.tryunsora.mcp/unsora/badges/score.svg)](https://glama.ai/mcp/connectors/com.tryunsora.mcp/unsora)
   🔐 - Generate AI images, video, music and voiceovers, clip long videos, and schedule social posts.
+- [Upload-Post](https://www.upload-post.com) `https://mcp.upload-post.com/mcp`
+  [![Upload-Post MCP connector](https://glama.ai/mcp/connectors/com.upload-post/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.upload-post/mcp)
+  🔐 - Publish and schedule posts to TikTok, Instagram, YouTube, LinkedIn and more networks, with comments, DMs and analytics.
 - [Viewlify](https://viewlify.app/tiktok-data-api) `https://viewlify.app/api/mcp`
   [![Viewlify MCP connector](https://glama.ai/mcp/connectors/io.github.benjaminb10/viewlify/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benjaminb10/viewlify)
   🔓 - Find TikTok videos that beat their creator's usual views, plus rising videos, hashtags and sounds by niche.
