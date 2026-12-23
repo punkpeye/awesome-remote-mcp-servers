@@ -2796,7 +2796,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Polymarket traders ranked by realized PnL, with their records, live fills and past trades as daily files.
 - [PNL trader kit](https://pnl.social/agents) `https://pnl.meme/v1/mcp`
   [![PNL trader kit MCP connector](https://glama.ai/mcp/connectors/meme.pnl/pnl-trader-kit/badges/score.svg)](https://glama.ai/mcp/connectors/meme.pnl/pnl-trader-kit)
-  🔓 - 18 read-only tools: named traders, their live trades, calls and records across memecoins and Hyperliquid perps.
+  🔓 - Crypto traders by name: who is long or short, what each holds, who called a coin; your own wallet signs any trade.
 - [Polish Company Financials (Compabase)](https://compabase.com/docs/mcp/) `https://compabase.com/api/mcp/financials`
   [![Polish Company Financials (Compabase) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials)
   🔓 - Financial statements of Polish companies (KRS): revenue, profit, assets, industry rankings and sector benchmarks.
