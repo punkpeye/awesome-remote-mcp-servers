@@ -4834,7 +4834,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Manage Linear issues, projects, and cycles.
 - [Lyxar](https://www.lyxar.ai/mcp) `https://www.lyxar.ai/api/mcp`
   [![Lyxar MCP connector](https://glama.ai/mcp/connectors/ai.lyxar/lyxar/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lyxar/lyxar)
-  🔐 - How teams and AI agents work together: who does what, under what rules, with tasks, decisions and plans.
+  🔑 - How teams and AI agents work together: who does what, under what rules, with tasks, decisions and plans.
 - [Madda Tasks](https://www.maddatech.com/mcp.html) `https://mcp.maddatech.com/mcp`
   [![Madda Tasks MCP connector](https://glama.ai/mcp/connectors/com.maddatech/madda-tasks/badges/score.svg)](https://glama.ai/mcp/connectors/com.maddatech/madda-tasks)
   🔐 - Create and schedule projects and tasks, manage dependencies, baselines, reports and AI agents in Madda Tasks.
