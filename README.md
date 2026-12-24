@@ -3203,6 +3203,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AI Game Developer](https://ai-game.dev) `https://ai-game.dev/mcp`
   [![AI Game Developer MCP connector](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP)
   🔐 - Drive your own Unity, Unreal Engine or Godot editor: scenes, objects, assets, scripts and screenshots.
+- [Bingofy](https://www.bingofy.co/blog/music-bingo-in-chatgpt) `https://www.bingofy.co/api/mcp`
+  [![Bingofy MCP connector](https://glama.ai/mcp/connectors/co.bingofy.www/music-bingo/badges/score.svg)](https://glama.ai/mcp/connectors/co.bingofy.www/music-bingo)
+  🔓 - Turn Spotify playlists into printable 3x3–5x5 music bingo cards with live previews, custom styling, and photos.
 - [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
   [![Centering Lab MCP connector](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab)
   🔓 - Measure trading card centering from a photo and check PSA, BGS, CGC and SGC centering limits.
