@@ -2718,6 +2718,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Marcel Retraite MCP connector](https://glama.ai/mcp/connectors/fr.marcel-retraite/marcel/badges/score.svg)](https://glama.ai/mcp/connectors/fr.marcel-retraite/marcel)
   🔓 - Deterministic, sourced French tax and retirement calculations; information only, not advice.
 
+- [Manteclaw MCP Lite](https://manteclaw-mcp-lite.fly.dev/) `https://manteclaw-mcp-lite.fly.dev/mcp`
+  [![Manteclaw MCP Lite MCP connector](https://glama.ai/mcp/connectors/dev.fly.manteclaw-mcp-lite/manteclaw-mcp-lite/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fly.manteclaw-mcp-lite/manteclaw-mcp-lite)
+  🔓 - 100 free tools: Base chain data, token prices, DeFi TVL and yields, ENS, wallets and Chainlink oracles.
+
 - [Marian](https://marianmortgage.com/agents#mcp-server) `https://mcp.marianmortgage.com/mcp`
   [![Marian MCP connector](https://glama.ai/mcp/connectors/com.marianmortgage/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.marianmortgage/mcp)
   🔓 - Pre-launch US mortgage whose rate only goes down: explain it, compare it with refinancing, or join the waitlist.
