@@ -2525,7 +2525,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Regulatory filings, XBRL financials and company data from securities regulators in about 60 markets.
 - [FinAPI](https://finapi-site.pages.dev/docs) `https://finapi-site.pages.dev/mcp`
   [![FinAPI MCP connector](https://glama.ai/mcp/connectors/io.github.aialls-netizen/finapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aialls-netizen/finapi)
-  🔓 - FX, crypto (BTCUSDT) and China A-share quotes/history (EURUSD, 600519.SH); open initialize/tools/list discovery, X-API-Key required on tools/call (free 500 req/day self-serve key).
+  🔓 - FX, crypto and China A-share quotes/history (EURUSD, BTCUSDT, 600519.SH); open discovery + 12 free guest quotes/day, API key for history and 500 req/day free tier.
 - [Firmoscop](https://firmoscop.ro/developers) `https://firmoscop.ro/mcp`
   [![Firmoscop MCP connector](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop)
   🔐 - Romanian companies from official registries: search, risk verdict by tax ID with cited sources, and prospect lists.
