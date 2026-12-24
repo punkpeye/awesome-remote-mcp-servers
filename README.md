@@ -5186,6 +5186,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SNEWPapers](https://snewpapers.com/connect) `https://mcp.snewpapers.com/mcp`
   [![SNEWPapers MCP connector](https://glama.ai/mcp/connectors/com.snewpapers/research/badges/score.svg)](https://glama.ai/mcp/connectors/com.snewpapers/research)
   🔐 - Search and cite newspaper articles extracted from Library of Congress scans, 1736-1963; subscription required.
+- [Threadravel Genealogy MCP](https://threadravel.com/mcp) `https://threadravel.com/mcp`
+  [![Threadravel Genealogy MCP connector](https://glama.ai/mcp/connectors/com.threadravel/genealogy-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.threadravel/genealogy-mcp)
+  🔓 - Research ancestors, check dates and citations, import or export GEDCOM, and share a family tree with relatives.
 - [Vuntum](https://vuntum.com) `https://vuntum.com/mcp`
   [![Vuntum MCP connector](https://glama.ai/mcp/connectors/com.vuntum/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vuntum/mcp)
   🔓 - Sourced, dated data on consumer robots and physical AI: specs, prices, evidence levels.
