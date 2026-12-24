@@ -3236,6 +3236,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ludo.ai](https://ludo.ai/api-mcp-integration) `https://mcp.ludo.ai/mcp`
   [![Ludo.ai MCP connector](https://glama.ai/mcp/connectors/ai.ludo/game-assets/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ludo/game-assets)
   🔓 - Game sprites, spritesheet animations, rigged 3D models, video, music, SFX and voices; generation needs a Ludo API key.
+- [Macronomix](https://macronomix.ai/connect) `https://macronomix.ai/mcp`
+  [![Macronomix MCP connector](https://glama.ai/mcp/connectors/ai.macronomix/macronomix/badges/score.svg)](https://glama.ai/mcp/connectors/ai.macronomix/macronomix)
+  🔓 - Economics game: govern islands for 12 weeks or replay the 1973 oil shock, 2008 crunch and 2020 shutdown.
 - [PC Game Price Broker](https://company.eloai.io) `https://company.eloai.io/mcp`
   [![PC Game Price Broker MCP connector](https://glama.ai/mcp/connectors/io.eloai.company/price-broker/badges/score.svg)](https://glama.ai/mcp/connectors/io.eloai.company/price-broker)
   🔓 - Lowest live price for any PC game across 13 stores, with every store price and the record low.
