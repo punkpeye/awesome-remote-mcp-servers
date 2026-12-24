@@ -1954,6 +1954,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ProductGuru](https://myproduct.guru/developers) `https://myproduct.guru/mcp`
   [![ProductGuru MCP connector](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup)
   🔓 - Look up a product by EAN or UPC barcode: name, brand, category, specs and official government recall notices.
+- [ProveCart](https://provecart.com) `https://api.provecart.com/mcp`
+  [![ProveCart MCP connector](https://glama.ai/mcp/connectors/com.provecart/provecart/badges/score.svg)](https://glama.ai/mcp/connectors/com.provecart/provecart)
+  🔓 - Public discovery, with a trial or integrator key for pre-payment order, booking and reservation checks.
 - [Pryx](https://pryx.fr) `https://pryx.fr/mcp`
   [![Pryx MCP connector](https://glama.ai/mcp/connectors/io.github.KilianPA/pryx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.KilianPA/pryx)
   🔓 - French buying advice: pick the right appliance or electronics by budget and specs, with best prices.
