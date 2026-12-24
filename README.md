@@ -5540,6 +5540,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ScrapingBot](https://scrapingbot.io/mcp) `https://scrapingbot.io/api/mcp`
   [![ScrapingBot MCP connector](https://glama.ai/mcp/connectors/io.scrapingbot/scrapingbot/badges/score.svg)](https://glama.ai/mcp/connectors/io.scrapingbot/scrapingbot)
   🔓 - Public TikTok, Instagram, Google and Amazon data, page scraping and AI extraction; a free key unlocks the tools.
+- [Seltz](https://seltz.ai) `https://mcp.seltz.ai/mcp`
+  [![Seltz MCP connector](https://glama.ai/mcp/connectors/ai.seltz/seltz-ai-seltz-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.seltz/seltz-ai-seltz-mcp)
+  🔐 - Real-time web search with source URLs and snippets, plus full pages as Markdown, up to 5 per fetch.
 - [SerpKite](https://serpkite.com/docs/mcp) `https://api.serpkite.com/v1/mcp`
   [![SerpKite MCP connector](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite)
   🔐 - Google web, news, maps, scholar and shopping results, plus public webpages as Markdown, for AI agents. OAuth or API key.
