@@ -5604,6 +5604,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ToolSnap](https://mcp.toolsnap.app) `https://mcp.toolsnap.app/mcp`
   [![ToolSnap MCP connector](https://glama.ai/mcp/connectors/app.toolsnap/toolsnap-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.toolsnap/toolsnap-mcp)
   🔓 - Deterministic page-to-text, PDF, CSV/JSON, sitemap and feed extraction; 36 of 47 tools free, x402 for the rest.
+- [TradeChain](https://www.trade-chain.xyz/mcp-server) `https://www.trade-chain.xyz/api/mcp/public`
+  [![TradeChain MCP connector](https://glama.ai/mcp/connectors/xyz.trade-chain/tradechain/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.trade-chain/tradechain)
+  🔓 - UK Tradesperson due diligence tool and directory: find tradespeople by trade and location, then check a business's proprietary trust score, reviews and Companies House status before you hire.
 - [Trends MCP](https://trendsmcp.ai) `https://api.trendsmcp.ai/mcp`
   [![Trends MCP connector](https://glama.ai/mcp/connectors/ai.trendsmcp/trends/badges/score.svg)](https://glama.ai/mcp/connectors/ai.trendsmcp/trends)
   🔓 - Live trend data from Google, TikTok, YouTube, Amazon, Reddit, and 20+ other sources.
