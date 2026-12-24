@@ -2863,6 +2863,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [Rychlá Hypo](https://rychlahypo.cz/api-dokumentace) `https://rychlahypo.cz/mcp`
   [![Rychlá Hypo MCP connector](https://glama.ai/mcp/connectors/cz.rychlahypo/mortgages/badges/score.svg)](https://glama.ai/mcp/connectors/cz.rychlahypo/mortgages)
+- [Schrödinger's Market](https://docs.schrodingersmarket.com/api/mcp/) `https://api.schrodingersmarket.com/sse` 🔑 - Air-gapped market microstructure server: daily NY Fed liquidity plumbing (SRF, SOFR, ON RRP), SEC EDGAR catalyst surveillance across 63 core stocks, SHA-256 audited regime states, and stateless Black-Scholes Greeks & Fractional Kelly calculators.
   🔓 - Czech mortgages: rates with APRC for 6 major banks, payment comparison and max loan per bank from income.
 - [Scrapling x402 Data Store](https://scraplingdata.xyz) `https://scraplingdata.xyz/mcp`
   [![Scrapling x402 Data Store MCP connector](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store)
