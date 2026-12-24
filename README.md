@@ -874,6 +874,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Emitd](https://emitd.com) `https://mcp.emitd.com/mcp`
   [![Emitd MCP connector](https://glama.ai/mcp/connectors/com.emitd/emitd/badges/score.svg)](https://glama.ai/mcp/connectors/com.emitd/emitd)
   🔓 - Transactional email, message activity, templates, contacts, automations, and inbound mail for AI agents.
+- [EmojiDig](https://emojidig.com) `https://emojidig.com/mcp`
+  [![EmojiDig MCP connector](https://glama.ai/mcp/connectors/com.emojidig/emoji-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.emojidig/emoji-search)
+  🔓 - Find emoji by meaning, mood, slang or name, and look up any emoji's name, codepoints and category.
 - [ErzyCall](https://app.erzycall.com/docs/mcp) `https://app.erzycall.com/api/mcp`
   [![ErzyCall MCP connector](https://glama.ai/mcp/connectors/com.erzycall.app/erzy-call/badges/score.svg)](https://glama.ai/mcp/connectors/com.erzycall.app/erzy-call)
   🔐 - Make and take real phone calls.
