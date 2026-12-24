@@ -1744,6 +1744,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webskan](https://webskan.com/developers/) `https://webskan.com/mcp`
   [![Webskan MCP connector](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan)
   🔓 - Audit a live website (Lighthouse, SEO, accessibility, security headers, broken links) and re-check what was fixed.
+- [x402 GEO Auditor](https://x402-geo-auditor-production.up.railway.app) `https://x402-geo-auditor-production.up.railway.app/mcp`
+  [![x402 GEO Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-geo-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-geo-auditor)
+  🔓 - AI search GEO visibility auditor for robots.txt AI crawlers, /llms.txt, /sitemap.xml, JSON-LD, and OpenGraph over Streamable HTTP MCP and x402 ($0.001 Base USDC).
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
