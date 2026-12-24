@@ -314,7 +314,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - AI automation platform (n8n/Zapier alternative): build, schedule and run workflows from your agent; tools need a key.
 - [x402 Freeq One](https://x402.freeq.one) `https://x402.freeq.one/mcp`
   [![x402 Freeq One MCP connector](https://glama.ai/mcp/connectors/one.freeq/x402-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/one.freeq/x402-gateway)
-  🔓 - 400+ pay-per-call tools for agents: enrichment, search, SEO, SEC, crypto, docs. USDC via x402.
+  🔓 - 500+ pay-per-call tools for agents: enrichment, search, SEO, SEC, crypto, docs. USDC via x402.
 - [Zapier](https://zapier.com) `https://mcp.zapier.com/api/mcp/mcp`
   [![Zapier MCP connector](https://glama.ai/mcp/connectors/com.zapier.mcp/zapier/badges/score.svg)](https://glama.ai/mcp/connectors/com.zapier.mcp/zapier)
   🔐 - Run your Zapier actions across thousands of connected apps as MCP tools.
