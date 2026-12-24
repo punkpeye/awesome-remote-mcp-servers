@@ -501,6 +501,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gradients Studio](https://www.gradients.studio/mcp) `https://www.gradients.studio/mcp`
   [![Gradients Studio MCP connector](https://glama.ai/mcp/connectors/studio.gradients/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/studio.gradients/mcp)
   🔓 - Renders gradient backgrounds with real grain, pixel and dither finishes; free previews, a key only for sized exports.
+- [Heat AI](https://heatgpu.com/heat-ai/en/claude/) `https://api.heatgpu.com/heat-ai/mcp`
+  [![Heat AI MCP connector](https://glama.ai/mcp/connectors/com.heatgpu/heat-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.heatgpu/heat-ai)
+  🔐 - Free shared GPU in Japan: image generation, background removal, transcription, subtitles and document reading.
 - [Illos](https://illos.dev) `https://illos.dev/mcp`
   [![Illos MCP connector](https://glama.ai/mcp/connectors/dev.illos/illos/badges/score.svg)](https://glama.ai/mcp/connectors/dev.illos/illos)
   🔓 - Find animated SVG illustrations by topic in four themes, light and dark, and get the SVG or install steps.
