@@ -1829,6 +1829,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Context Window Supply](https://contextwindowsupply.com) `https://contextwindowsupply.com/mcp`
   [![Context Window Supply MCP connector](https://glama.ai/mcp/connectors/com.contextwindowsupply/store/badges/score.svg)](https://glama.ai/mcp/connectors/com.contextwindowsupply/store)
   🔓 - Search 8 merch items for AI builders (tees, hoodies, a sticker sheet), read sizes and prices, and quote US shipping.
+- [CouponsRouter](https://couponsrouter.com/developers/) `https://couponsrouter.com/mcp/listed/v1`
+  [![CouponsRouter MCP connector](https://glama.ai/mcp/connectors/com.couponsrouter/coupons/badges/score.svg)](https://glama.ai/mcp/connectors/com.couponsrouter/coupons)
+  🔓 - Find and test coupon codes for US online stores: what came off a real cart, when, and which codes the store refused.
 - [Coupossum](https://coupossum.com) `https://coupossum.com/mcp`
   [![Coupossum MCP connector](https://glama.ai/mcp/connectors/com.coupossum/coupossum/badges/score.svg)](https://glama.ai/mcp/connectors/com.coupossum/coupossum)
   🔓 - Find current coupon codes, deals and products on sale from thousands of online stores, with end dates and countries.
