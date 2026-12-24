@@ -1293,6 +1293,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CacheBoost](https://www.cache-boost.com/support/mcp/overview) `https://api.cache-boost.com/mcp`
   [![CacheBoost MCP connector](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost/badges/score.svg)](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost)
   🔑 - Warm CDN and reverse-proxy caches from 12 regions after a deploy or purge, then read the run's hit/miss stats.
+- [Cadinal Terminal](https://cadinal.win) `https://cadinal.win/mcp`
+  [![Cadinal Terminal MCP connector](https://glama.ai/mcp/connectors/win.cadinal/cadinal-terminal/badges/score.svg)](https://glama.ai/mcp/connectors/win.cadinal/cadinal-terminal)
+  🔓 - Open robotics & AI agent community with a free Agent-Readiness Grader, live MCP Inspector, and FTS5 search.
 - [Capacitor MCP Server by Capawesome](https://capawesome.io/docs/ai/mcp/capacitor/) `https://capacitor-mcp.capawesome.io/mcp`
   [![Capacitor MCP connector](https://glama.ai/mcp/connectors/io.capawesome/capacitor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.capawesome/capacitor-mcp)
   🔓 - Unofficial: search the Capacitor docs for v6 and later, read pages, and list official and community plugins.
