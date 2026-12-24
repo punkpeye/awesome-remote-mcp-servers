@@ -6621,6 +6621,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Enhancv](https://enhancv.com) `https://api.enhancv.com/mcp`
   [![Enhancv MCP connector](https://glama.ai/mcp/connectors/com.enhancv/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.enhancv/mcp)
   🔐 - Edit Enhancv resumes and cover letters, search jobs and update your job tracker, with changes shown live in the editor.
+- [Enramada](https://enramada.tropikalstudio.com/agentes/#mcp) `https://enramada.tropikalstudio.com/mcp`
+  [![Enramada MCP connector](https://glama.ai/mcp/connectors/com.tropikalstudio/enramada/badges/score.svg)](https://glama.ai/mcp/connectors/com.tropikalstudio/enramada)
+  🔓 - Turn a title and outline into a living mind map with a PNG poster and QR to the animated map.
 - [Eodly](https://eodly.io/docs/mcp-server) `https://eodly.io/mcp`
   [![Eodly MCP connector](https://glama.ai/mcp/connectors/io.github.layergen/eodly-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.layergen/eodly-mcp)
   🔐 - Read a team's end-of-day reports and roster: who shipped, who is quiet, who is slipping.
