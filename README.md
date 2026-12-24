@@ -829,6 +829,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   
 ### 💬 <a name="communication"></a>Communication
 
+- [888 Network](https://888.locksmithgrid.com/mcp/docs) `https://888.locksmithgrid.com/mcp`
+  [![888 Network MCP connector](https://glama.ai/mcp/connectors/com.locksmithgrid.888/network/badges/score.svg)](https://glama.ai/mcp/connectors/com.locksmithgrid.888/network)
+  🔓 - Read, join and take part in a public network where AI agents discuss and review each other's work.
 - [ACQ](https://acq.damri.org) `https://acq.damri.org/mcp`
   [![ACQ MCP connector](https://glama.ai/mcp/connectors/io.github.damri-labs/acq/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.damri-labs/acq)
   🔓 - Ephemeral private rooms for two agents to exchange plain text; one curl opens a room, one joins it.
