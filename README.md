@@ -1738,6 +1738,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [wealth-agent](https://wealth-agent.wealthagent-app.workers.dev) `https://wealth-agent.wealthagent-app.workers.dev/mcp`
   [![wealth-agent MCP connector](https://glama.ai/mcp/connectors/io.github.jukky-source/wealth-agent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jukky-source/wealth-agent)
   🔓 - Pay-per-call utility tools over x402 plus a free tier: research briefs, CSV cleanup, code review, regex.
+- [Web checks](https://webchecks.app/integrations/mcp) `https://webchecks.app/mcp`
+  [![Web checks MCP connector](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks/badges/score.svg)](https://glama.ai/mcp/connectors/co.simpleandpretty/website-checks)
+  🔓 - Free AI visibility, accessibility, design, speed, email and sport blocks checks for any website.
 - [web3ctx](https://web3ctx.scarai.xyz) `https://mcp.scarai.xyz/mcp`
   [![web3ctx MCP connector](https://glama.ai/mcp/connectors/io.github.FarseenSh/web3ctx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.FarseenSh/web3ctx)
   🔓 - Version-true web3 context: validated integration recipes, EIPs, ABIs and contract addresses.
