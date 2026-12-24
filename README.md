@@ -264,9 +264,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SkillTide](https://anclum.com) `https://anclum.com/mcp`
   [![SkillTide MCP connector](https://glama.ai/mcp/connectors/io.github.wdfdaivd/skilltide-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wdfdaivd/skilltide-mcp)
   🔓 - Search 7,500+ MCP servers, agent skills and AI projects with verified official links.
-- [Smarty-Pants](https://smarty-pants.ai) `https://smarty-pants.ai/mcp`
-  [![Smarty Pants Malicious URL MCP connector](https://glama.ai/mcp/connectors/io.github.RandallShanePhD/SmartyPantsAPI/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.RandallShanePhD/SmartyPantsAPI)
-  🔐 - Malicious URL detection for agentic cybersecurity.
 - [Socketlist](https://socketlist.pages.dev/mcp-server/) `https://socketlist.pages.dev/mcp`
   [![Socketlist MCP connector](https://glama.ai/mcp/connectors/io.github.thunderbid/socketlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thunderbid/socketlist-mcp)
   🔓 - Search 800+ open-source MCP servers by keyword or use case, with summaries, stars and install configs.
@@ -5721,6 +5718,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Check whether AI agents can safely operate a WordPress site: llms.txt, robots.txt and schema.org.
 - [Sitelemetry](https://sitelemetry.com/mcp-guide) `https://sitelemetry.com/mcp`
   [![Sitelemetry MCP connector](https://glama.ai/mcp/connectors/com.sitelemetry/sitelemetry/badges/score.svg)](https://glama.ai/mcp/connectors/com.sitelemetry/sitelemetry)
+- [Smarty-Pants.AI](https://smarty-pants.ai) `https://smarty-pants.io/mcp`
+  [![Smarty-Pants.AI MCP connector](https://glama.ai/mcp/connectors/io.github.RandallShanePhD/smarty-pants-ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.RandallShanePhD/smarty-pants-ai)
+  🔓 - Scores links for phishing and malware risk without opening them; tool calls need a free API key.
   🔐 - Audit sites you own for security, SEO, AI readiness, accessibility, performance and integrations.
 - [SniffPup](https://sniffpup.com/docs/mcp) `https://sniffpup.com/api/mcp`
   [![SniffPup MCP connector](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup)
