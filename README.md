@@ -5413,7 +5413,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Company report on who owns and runs a company, its filings, court matters and press.
 - [LiveDataLink](https://livedatalink.ai) `https://livedatalink.ai/mcp`
   [![LiveDataLink MCP connector](https://glama.ai/mcp/connectors/io.github.blackboxfoundry/livedatalink/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.blackboxfoundry/livedatalink)
-  🔓 - Query 60 public-data domains, including sanctions, courts, markets, health and energy.
+  🔓 - Query 393 source-linked tools across 84 public-data domains (sanctions, courts, markets, health, freight, energy) with 9 vertical MCP bundles and OAuth 2.1.
 - [Local Business Facts](https://agentric-facts.agentric.workers.dev) `https://agentric-facts.agentric.workers.dev/mcp`
   [![Local Business Facts MCP connector](https://glama.ai/mcp/connectors/io.github.thepecanpie69-art/agentric-local-business-facts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thepecanpie69-art/agentric-local-business-facts)
   🔓 - Source-cited business facts (phone, address, hours, socials) from any business website URL, worldwide.
