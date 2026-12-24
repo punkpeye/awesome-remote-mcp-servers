@@ -5313,6 +5313,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CrawlerData](https://crawlerdata.com) `https://api.crawlerdata.com/mcp`
   [![CrawlerData MCP connector](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp/badges/score.svg)](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp)
   🔐 - Google Search results with AI Overviews and their cited sources, plus News, Images, Local and Shopping data.
+- [CrawlGrid](https://crawlgrid.si) `https://api.crawlgrid.si/mcp`
+  [![CrawlGrid MCP connector](https://glama.ai/mcp/connectors/si.crawlgrid/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/si.crawlgrid/mcp)
+  🔐 - Search, map, scrape, crawl, browser sessions, schema extraction and page monitoring, plus commerce and SEO intel.
 - [CuratorSearch](https://curatorsearch.com/developers) `https://curatorsearch.com/mcp`
   [![CuratorSearch MCP connector](https://glama.ai/mcp/connectors/com.curatorsearch/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.curatorsearch/jobs)
   🔓 - Search live museum and curatorial jobs, one institution's openings, and the sector's pay-transparency rate.
