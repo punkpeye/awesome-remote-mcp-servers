@@ -1747,6 +1747,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
+- [x402 Settle Ping](https://x402-settle-ping-production.up.railway.app) `https://x402-settle-ping-production.up.railway.app/mcp`
+  [![x402 Settle Ping MCP connector](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-settle-ping/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-settle-ping)
+  🔓 - Live x402 v1 and v2 settlement echo, EIP-3009 payment header decoder, and Ed25519 receipt verifier on Base USDC.
 - [XF Model Source](https://xfms.xpansion.dev) `https://xfms.xpansion.dev/mcp`
   [![XF Model Source MCP connector](https://glama.ai/mcp/connectors/dev.xpansion/xfms/badges/score.svg)](https://glama.ai/mcp/connectors/dev.xpansion/xfms)
   🔓 - Finds what an AI job needs, shortlists from 450+ OpenRouter models, and tests the best on your tasks.
