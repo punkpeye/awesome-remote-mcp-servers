@@ -6285,6 +6285,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [KdeJeMetro](https://kdejemetro.cz/mcp) `https://kdejemetro.cz/api/mcp`
+  [![KdeJeMetro MCP connector](https://glama.ai/mcp/connectors/com.darbujan/kdejemetro/badges/score.svg)](https://glama.ai/mcp/connectors/com.darbujan/kdejemetro)
+  🔓 - Nearest Prague metro entrances, step-free access of each entrance, and Prague ticket prices.
 - [Seoulpin](https://seoulpin.com/booking-help/) `https://seoulpin.com/mcp`
   [![Seoulpin MCP connector](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge/badges/score.svg)](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge)
   🔓 - Free Seoul local guide, open pharmacy finder, live Naver itinerary checker, and Korean booking concierge.
