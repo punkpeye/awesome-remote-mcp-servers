@@ -4441,6 +4441,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [AIVoiceCalc](https://aivoicecalc.com/developers) `https://aivoicecalc.com/mcp`
+  [![AIVoiceCalc MCP connector](https://glama.ai/mcp/connectors/com.aivoicecalc/calculator/badges/score.svg)](https://glama.ai/mcp/connectors/com.aivoicecalc/calculator)
+  🔓 - Compare AI voice, video, and clipping subscription costs by monthly usage, 4K, seats, and upfront annual bills.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
