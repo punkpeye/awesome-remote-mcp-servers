@@ -6026,7 +6026,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Publish and schedule videos and images on TikTok, Instagram and YouTube, with post stats; tools need an API key.
 - [RadarHit](https://radarhit.com/en/developers) `https://radarhit.com/mcp`
   [![RadarHit MCP connector](https://glama.ai/mcp/connectors/com.radarhit/radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.radarhit/radar)
-  🔐 - Find viral TikTok, Reels and Shorts in any niche, with outlier scores, transcripts, hooks and creator stats.
+  🔓 - Find viral TikTok, Reels and Shorts in any niche, with outlier scores, transcripts, hooks and creator stats; tool calls need an OAuth sign-in.
 - [Runsheet](https://runsheet.buildifyapp.in/mcp) `https://runsheet.buildifyapp.in/api/mcp`
   [![Runsheet MCP connector](https://glama.ai/mcp/connectors/in.buildifyapp.runsheet/youtube-scheduler/badges/score.svg)](https://glama.ai/mcp/connectors/in.buildifyapp.runsheet/youtube-scheduler)
   🔐 - Read a YouTube channel's schedule and stats, schedule, publish and retitle videos, and draft copy, all on approval.
