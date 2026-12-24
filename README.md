@@ -1657,6 +1657,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StoreFast](https://storefast.app/docs/mcp) `https://storefast.app/mcp`
   [![StoreFast MCP connector](https://glama.ai/mcp/connectors/io.github.LegendarySpy/storefast/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LegendarySpy/storefast)
   🔐 - Publish MSIX updates to the Microsoft Store, translate release notes, edit listings, and read downloads and reviews.
+- [StoreGate](https://storegate-live-api-production.up.railway.app) `https://storegate-live-api-production.up.railway.app/mcp`
+  [![StoreGate MCP connector](https://glama.ai/mcp/connectors/io.github.epistemedeus/storegate-live-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.epistemedeus/storegate-live-api)
+  🔓 - Audit remote MCP servers for OAuth 2.1, tool schema, and HTTP 200 semantic errors across 1,000 indexed servers.
 - [Supero](https://supero.dev) `https://api.supero.dev/mcp/v1/messages`
   [![Supero MCP connector](https://glama.ai/mcp/connectors/io.github.supero-platform/supero/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.supero-platform/supero)
  🔓 - Define schemas, CRUD, RBAC and one-call deploys for multi-tenant apps from an AI editor; tool calls need a key.
