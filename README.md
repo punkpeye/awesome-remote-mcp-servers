@@ -1557,6 +1557,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OutilsIA](https://outilsia.fr/chatgpt-ia-locale) `https://outilsia.fr/mcp`
   [![OutilsIA MCP connector](https://glama.ai/mcp/connectors/fr.outilsia/local-ai-advisor/badges/score.svg)](https://glama.ai/mcp/connectors/fr.outilsia/local-ai-advisor)
   🔓 - Local AI advisor: PC fit, Ollama models, dated benchmarks and upgrade decisions, read-only.
+- [PageHistory](https://fourzerotwo.app) `https://fourzerotwo.app/mcp`
+  [![PageHistory MCP connector](https://glama.ai/mcp/connectors/app.fourzerotwo/pagehistory/badges/score.svg)](https://glama.ai/mcp/connectors/app.fourzerotwo/pagehistory)
+  🔓 - AI model and GPU price history, model retirements and page changes; 6 free tools, 10 pay-per-call in USDC via x402.
 - [Pandus Accessibility](https://pandus.online/en/accessibility-mcp-server) `https://pandus.online/mcp`
   [![Pandus Accessibility MCP connector](https://glama.ai/mcp/connectors/online.pandus/accessibility/badges/score.svg)](https://glama.ai/mcp/connectors/online.pandus/accessibility)
   🔓 - Explains WCAG 2.2 accessibility rules for free; with an account, what to fix on your sites and new checks.
