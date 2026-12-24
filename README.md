@@ -2289,7 +2289,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔑 - SEC EDGAR insider trades (Form 4/5), 8-K events, 13F holdings and insider cluster-buy signals.
 - [Alphader](https://alphader.com) `https://rest.alphader.com/mcp`
   [![Alphader MCP connector](https://glama.ai/mcp/connectors/com.alphader/alphader/badges/score.svg)](https://glama.ai/mcp/connectors/com.alphader/alphader)
-  🔑 - Crypto options, perpetuals & derivatives analytics: IV term structure, skew, GEX, funding, OI, liquidations, and Console links.
+  🔑 - Crypto options, perpetuals & derivatives analytics: IV term structure, skew, GEX, funding, OI & liquidations.
 - [AlphaGrowth](https://alphagrowth.io/mcp-server) `https://alphagrowth.io/mcp`
   [![AlphaGrowth MCP connector](https://glama.ai/mcp/connectors/io.alphagrowth/data/badges/score.svg)](https://glama.ai/mcp/connectors/io.alphagrowth/data)
   🔓 - Free crypto data: TVL, fees, funding rounds, investors, yields, token unlocks and DAO treasuries.
