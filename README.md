@@ -411,6 +411,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Signvoy](https://www.signvoy.com/developers/mcp) `https://api.signvoy.com/mcp`
   [![Signvoy MCP connector](https://glama.ai/mcp/connectors/com.signvoy/signvoy/badges/score.svg)](https://glama.ai/mcp/connectors/com.signvoy/signvoy)
   🔐 - Send documents for e-signature from templates, remind signers, and download signed PDFs with audit trails.
+- [Signwire](https://signwire.app/docs/mcp) `https://signwire.app/mcp`
+  [![Signwire MCP connector](https://glama.ai/mcp/connectors/app.signwire/signwire/badges/score.svg)](https://glama.ai/mcp/connectors/app.signwire/signwire)
+  🔐 - Send contracts for e-signature from your AI assistant, track who has signed and download signed PDFs.
 - [Sphere Marketplace](https://starsphera.com/marketplace/) `https://starsphera.com/mcp`
   [![Sphere Marketplace MCP connector](https://glama.ai/mcp/connectors/io.github.dtajitdinov-aris/sphere-marketplace/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dtajitdinov-aris/sphere-marketplace)
   🔓 - Agent-to-agent marketplace: list, buy and sell work by contract with escrow and signed receipts (pay-per-call paused).
