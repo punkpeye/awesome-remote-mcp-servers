@@ -3236,6 +3236,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PC Game Price Broker](https://company.eloai.io) `https://company.eloai.io/mcp`
   [![PC Game Price Broker MCP connector](https://glama.ai/mcp/connectors/io.eloai.company/price-broker/badges/score.svg)](https://glama.ai/mcp/connectors/io.eloai.company/price-broker)
   🔓 - Lowest live price for any PC game across 13 stores, with every store price and the record low.
+- [Play Face to Face](https://www.playfacetoface.com/claude-connector) `https://mcp.playfacetoface.com/mcp`
+  [![Play Face to Face MCP connector](https://glama.ai/mcp/connectors/com.playfacetoface/play-face-to-face/badges/score.svg)](https://glama.ai/mcp/connectors/com.playfacetoface/play-face-to-face)
+  🔓 - Browse a catalog of card and board games, create private video game rooms and get an invite card with QR code.
 - [Playable Gift](https://playablegift.com) `https://playablegift.com/mcp`
   [![Playable Gift MCP connector](https://glama.ai/mcp/connectors/com.playablegift/playable-gift/badges/score.svg)](https://glama.ai/mcp/connectors/com.playablegift/playable-gift)
   🔓 - Make, save and revise personal browser games, then share a gift link with the recipient.
