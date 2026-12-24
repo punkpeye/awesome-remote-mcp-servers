@@ -2812,6 +2812,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Priors](https://priors.trade) `https://mcp.priors.trade/mcp`
   [![Priors MCP connector](https://glama.ai/mcp/connectors/io.github.priors-agents/priors-read/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.priors-agents/priors-read)
   🔓 - Credit records and scores of ERC-8004 AI agents on Robinhood Chain, with pool figures and recent loans.
+- [Proof of Stock](https://proofofstock.com) `https://proofofstock.com/mcp`
+  [![Proof of Stock MCP connector](https://glama.ai/mcp/connectors/com.proofofstock/proof-of-stock/badges/score.svg)](https://glama.ai/mcp/connectors/com.proofofstock/proof-of-stock)
+  🔓 - Is a stock token the issuer's own? Look-alike flags, issuer prices, pool depth and a buy dry-run. Base, Robinhood Chain.
 - [pumpdata](https://pumpdata.fun/?utm_source=github&utm_medium=listing&utm_campaign=open) `https://pumpdata.fun/mcp`
   [![pumpdata MCP connector](https://glama.ai/mcp/connectors/fun.pumpdata/pumpdata/badges/score.svg)](https://glama.ai/mcp/connectors/fun.pumpdata/pumpdata)
   🔓 - Every pump.fun trade, ever: base rates, wallet and launch records, and pick-list replays for trading agents over x402.
