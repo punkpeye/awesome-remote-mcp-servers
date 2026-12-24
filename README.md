@@ -4802,6 +4802,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [dot•requirements](https://dotrequirements.io) `https://app.dotrequirements.io/mcp`
   [![dot•requirements MCP connector](https://glama.ai/mcp/connectors/io.dotrequirements/dotrequirements/badges/score.svg)](https://glama.ai/mcp/connectors/io.dotrequirements/dotrequirements)
   🔐 - Draft testable requirements specs from chat, style-check them, publish to your team, and see test coverage.
+- [DroneBundle](https://dronebundle.com/ai-connectors) `https://api.dronebundle.com/v1/mcp`
+  [![DroneBundle MCP connector](https://glama.ai/mcp/connectors/com.dronebundle/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dronebundle/mcp)
+  🔐 - Run a drone operation: projects, jobs, flights, pilots and certificates, equipment, maintenance and safety.
 - [Edworking MCP](https://mcp.edworking.com) `https://mcp.edworking.com/mcp`
   [![Edworking MCP connector](https://glama.ai/mcp/connectors/io.github.Edworking/edworking-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Edworking/edworking-mcp)
   🔐 - Read and manage Edworking projects, tasks, conversations and files with scoped access.
