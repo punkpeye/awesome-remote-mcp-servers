@@ -635,6 +635,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vibesignet](https://vibesignet.com) `https://vibesignet.com/api/mcp`
   [![Vibesignet MCP connector](https://glama.ai/mcp/connectors/com.vibesignet/templates/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibesignet/templates)
   🔓 - Search website templates and components, and fetch their build prompts for AI coding agents; full prompts need a key.
+- [Viralth](https://viralth.com/developers) `https://viralth.com/api/mcp`
+  [![Viralth MCP connector](https://glama.ai/mcp/connectors/com.viralth/viralth/badges/score.svg)](https://glama.ai/mcp/connectors/com.viralth/viralth)
+  🔐 - Designs YouTube thumbnails from a headline: four ideas, ten looks, arrows and shapes, with or without your face.
 - [Whimsical](https://whimsical.com/mcp) `https://mcp.whimsical.com/mcp`
   [![Whimsical MCP connector](https://glama.ai/mcp/connectors/com.whimsical/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.whimsical/mcp)
   🔐 - Turn prompts into editable flowcharts, mind maps, sequence diagrams and wireframes, and search your Whimsical workspace.
