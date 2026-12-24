@@ -3966,6 +3966,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DripRaven](https://dripraven.com) `https://app.dripraven.com/mcp`
   [![DripRaven MCP connector](https://glama.ai/mcp/connectors/com.dripraven/dripraven/badges/score.svg)](https://glama.ai/mcp/connectors/com.dripraven/dripraven)
   🔐 - WhatsApp Business campaigns: import and segment contacts, schedule broadcasts and track delivery.
+- [ESP Cost](https://espcost.com/mcp) `https://espcost.com/api/mcp`
+  [![ESP Cost MCP connector](https://glama.ai/mcp/connectors/com.espcost/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.espcost/mcp)
+  🔓 - Read-only USD email marketing pricing calculator and comparison across 9 ESPs from verified public rate cards.
 - [ExtensionDash](https://extensiondash.com/) `https://extensiondash.com/mcp`
   [![ExtensionDash MCP connector](https://glama.ai/mcp/connectors/io.github.tonic20/extensions-dashboard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tonic20/extensions-dashboard)
   🔓 - Research Chrome and Firefox extension catalogs as a guest; OAuth unlocks your listing and keyword tracking.
