@@ -4523,7 +4523,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Image Metadata Inspector MCP connector](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector/badges/score.svg)](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector)
   🔓 - Read EXIF, GPS, XMP, C2PA and AI-generator metadata from a public image or video URL.
 - [imagic](https://imagic.ink/mcp) `https://mcp.imagic.ink/mcp`
-  🔐 - Local AI photo culling, burst grouping, RAW editing, AI masking and batch export driven from Claude or ChatGPT; photos stay on your computer.
+  [![imagic MCP connector](https://glama.ai/mcp/connectors/io.github.Lukefen31/imagic/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Lukefen31/imagic)
+  🔐 - Cull, group bursts, edit RAW and batch export photos in the imagic desktop app on your own computer.
 - [Incarn](https://www.incarn.co/developers) `https://api.incarn.co/mcp`
   [![Incarn MCP connector](https://glama.ai/mcp/connectors/co.incarn/photo-animation/badges/score.svg)](https://glama.ai/mcp/connectors/co.incarn/photo-animation)
   🔓 - Animate old family photos and ancestor portraits into short lifelike videos.
