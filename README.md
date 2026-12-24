@@ -4173,6 +4173,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ReputeMap](https://reputemap.com/mcp) `https://api.reputemap.com/mcp`
   [![ReputeMap MCP connector](https://glama.ai/mcp/connectors/com.reputemap/reputemap/badges/score.svg)](https://glama.ai/mcp/connectors/com.reputemap/reputemap)
   🔓 - Read Google reviews and stats, draft AI replies, publish the ones you approve, request reviews.
+- [Revive Adserver Help](https://reviveadservermod.com/revive-adserver-mcp-connector) `https://reviveadservermod.com/mcp/`
+  [![Revive Adserver Help MCP connector](https://glama.ai/mcp/connectors/com.reviveadservermod/revive-help/badges/score.svg)](https://glama.ai/mcp/connectors/com.reviveadservermod/revive-help)
+  🔓 - Revive Adserver help: troubleshooting, ad tags, VAST and ads.txt checks, pacing and revenue calculators.
 - [Revnu](https://revnu.com/mcp) `https://revnu.com/api/mcp`
   [![Revnu MCP connector](https://glama.ai/mcp/connectors/com.revnu/revnu/badges/score.svg)](https://glama.ai/mcp/connectors/com.revnu/revnu)
   🔐 - Review growth work, browse leads and results, message your growth agent, and schedule workflows.
