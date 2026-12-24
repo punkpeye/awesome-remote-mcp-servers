@@ -5802,6 +5802,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Moderation API](https://moderationapi.com) `https://mcp.moderationapi.com/mcp`
   [![Moderation API MCP connector](https://glama.ai/mcp/connectors/com.moderationapi.mcp/moderation-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.moderationapi.mcp/moderation-api)
   🔐 - Content moderation and trust & safety: triage review queues, check authors, tune policies and report.
+- [MoE402](https://moe402.com) `https://moe402.com/api/mcp`
+  [![MoE402 MCP connector](https://glama.ai/mcp/connectors/com.moe402/moe402/badges/score.svg)](https://glama.ai/mcp/connectors/com.moe402/moe402)
+  🔓 - Verifiable 7-chain smart-contract neural nets, pre-trade drainer verdicts, and 32 zero-key crypto tools.
 - [Movahedi Privacy](https://movahedi.ca/mcp) `https://movahedi.ca/mcp`
   [![Movahedi Privacy API MCP server](https://glama.ai/mcp/connectors/ca.movahedi/movahedi-privacy-api/badges/score.svg)](https://glama.ai/mcp/connectors/ca.movahedi/movahedi-privacy-api)
   🔓 - Canadian privacy compliance: enforcement actions, glossary and Law 25 checks.
