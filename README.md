@@ -3544,6 +3544,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [New Runtime](https://newruntime.com/agents/) `https://newruntime.com/mcp`
   [![New Runtime MCP connector](https://glama.ai/mcp/connectors/com.newruntime/archive/badges/score.svg)](https://glama.ai/mcp/connectors/com.newruntime/archive)
   🔓 - Dated, source-linked AI-engineering archive: what changed since a date, topic briefs, forecasts with a track record.
+- [Newsstand](https://newsstand.email/connect?ref=awesome-remote-mcp) `https://newsstand.email/api/mcp`
+  [![Newsstand MCP connector](https://glama.ai/mcp/connectors/email.newsstand/newsstand/badges/score.svg)](https://glama.ai/mcp/connectors/email.newsstand/newsstand)
+  🔐 - Send web articles to your Kindle, save them for your next daily edition, or send today's edition now.
 - [NextLang](https://www.nextlang.co/mcp) `https://www.nextlang.co/api/mcp`
   [![NextLang MCP connector](https://glama.ai/mcp/connectors/co.nextlang/nextlang/badges/score.svg)](https://glama.ai/mcp/connectors/co.nextlang/nextlang)
   🔐 - Make Anki, Quizlet, Mochi and Brainscape flashcard decks and review your vocabulary with spaced repetition.
