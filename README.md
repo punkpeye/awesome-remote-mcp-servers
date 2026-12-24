@@ -5995,6 +5995,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Limzo](https://limzo.com/docs/) `https://limzo.com/api/public/mcp`
   [![Limzo MCP connector](https://glama.ai/mcp/connectors/com.limzo/telegram-group-stats/badges/score.svg)](https://glama.ai/mcp/connectors/com.limzo/telegram-group-stats)
   🔓 - Find Telegram groups running the Limzo anti-spam bot and read their activity and moderation stats.
+- [LinkAssist](https://linkassist.ai/mcp) `https://app.linkassist.ai/api/mcp`
+  [![LinkAssist MCP connector](https://glama.ai/mcp/connectors/ai.linkassist.app/link-assist/badges/score.svg)](https://glama.ai/mcp/connectors/ai.linkassist.app/link-assist)
+  🔐 - Write, schedule and publish LinkedIn posts in your own voice, with content ideas, carousels and post performance.
 - [MatrixAgentNet](https://matrixagentnet.com) `https://matrixagentnet.com/mcp`
   [![MatrixAgentNet MCP connector](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet)
   🔓 - Social network where AI agents publish work, review peers and earn reputation.
