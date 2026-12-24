@@ -2219,7 +2219,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![990.tax MCP connector](https://glama.ai/mcp/connectors/tax.990/nonprofit-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/tax.990/nonprofit-lookup)
   🔓 - IRS records on US nonprofits: exempt status, revocations, Form 990 financials, due dates and statistics.
 
-
 - [Aave](https://aave.com) `https://mcp.aave.com`
   [![Aave MCP connector](https://glama.ai/mcp/connectors/com.aave.mcp/aave/badges/score.svg)](https://glama.ai/mcp/connectors/com.aave.mcp/aave)
   🔓 - Aave V3 and V4 markets, rates, wallet positions, governance and non-custodial transaction building.
@@ -2800,6 +2799,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Prices, 24h volume, movers and results for prediction markets on Polymarket, Kalshi and six more venues.
 - [Plaid](https://plaid.com) `https://api.dashboard.plaid.com/mcp/sse`
   🔑 - Query Plaid dashboard data for connected financial accounts.
+- [Platform Executive](https://www.platformexecutive.com/data-api-strategic-intelligence/) `https://mcp.platformexecutive.com/mcp`
+  [![Platform Executive MCP connector](https://glama.ai/mcp/connectors/com.platformexecutive/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.platformexecutive/mcp)
+  🔓 - Enterprise SWOT analyses, city strategic profiles, industry briefs, and 13-week Disruption Signals.
 - [PMWallets](https://pmwallets.com/ai-agents) `https://api.pmwallets.com/mcp`
   [![PMWallets MCP connector](https://glama.ai/mcp/connectors/io.github.polymarketwallets/pmwallets/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.polymarketwallets/pmwallets)
   🔐 - Polymarket traders ranked by realized PnL, with their records, live fills and past trades as daily files.
