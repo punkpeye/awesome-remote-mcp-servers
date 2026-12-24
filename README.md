@@ -6434,7 +6434,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Visa rules for any passport, Schengen 90/180 day counts, and itinerary links a traveller saves for free.
 - [Noodle Lines](https://noodlelines.com/mcp) `https://noodlelines.com/v1/mcp`
   [![Noodle Lines MCP connector](https://glama.ai/mcp/connectors/com.noodlelines/transit/badges/score.svg)](https://glama.ai/mcp/connectors/com.noodlelines/transit)
-  🔓 - Live NYC subway, LIRR, Metro-North and Boston MBTA arrivals, train positions, alerts and trip planning.
+  🔓 - Live NYC, Boston, Philadelphia, Chicago and Bay Area trains: arrivals, train positions, alerts and trip planning.
 - [OctoTrip](https://octotrip.app) `https://mcp.octotrip.app/rental-cars/mcp`
   [![OctoTrip MCP connector](https://glama.ai/mcp/connectors/app.octotrip/rental-cars/badges/score.svg)](https://glama.ai/mcp/connectors/app.octotrip/rental-cars)
   🔓 - Search and compare rental cars with real-time pricing across providers worldwide.
