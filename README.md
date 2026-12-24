@@ -4182,6 +4182,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RoboDebut](https://robodebut.com) `https://robodebut.com/api/mcp`
   [![RoboDebut MCP connector](https://glama.ai/mcp/connectors/com.robodebut/submissions/badges/score.svg)](https://glama.ai/mcp/connectors/com.robodebut/submissions)
   🔓 - Submit projects for manual review; homepage badge and private email required; built by LinkBunny's founder.
+- [ROC SEO](https://getrocseo.com/features/mcp-server/) `https://app.getrocseo.com/mcp`
+  [![ROC SEO MCP connector](https://glama.ai/mcp/connectors/com.getrocseo/roc-seo/badges/score.svg)](https://glama.ai/mcp/connectors/com.getrocseo/roc-seo)
+  🔓 - Audit any public page: SEO, AI bot access, robots.txt, schema, redirects, sitemap and speed; free, no sign-up.
 - [Rumoro](https://rumoro.dev/) `https://mcp.rumoro.dev/mcp`
   [![Rumoro MCP connector](https://glama.ai/mcp/connectors/dev.rumoro/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.rumoro/mcp)
   🔓 - Track brand, competitor and topic mentions across 16 sources, scored for relevance and intent; tools need sign-in.
