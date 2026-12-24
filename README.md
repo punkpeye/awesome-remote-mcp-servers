@@ -5823,6 +5823,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OrionCMD Checks](https://orioncmd.com) `https://api.orioncmd.com/mcp`
   [![OrionCMD Checks MCP connector](https://glama.ai/mcp/connectors/com.orioncmd.api/checks/badges/score.svg)](https://glama.ai/mcp/connectors/com.orioncmd.api/checks)
   🔓 - Domain threat checks, a 30-day domain watch, and TLS, DNS/email-auth and expiry checks; paid per call in USDC via x402.
+- [Package & MCP Install Check](https://apify.com/datamachine/package-install-check) `https://mcp.apify.com/?tools=datamachine/package-install-check`
+  [![Package & MCP Install Check MCP connector](https://glama.ai/mcp/connectors/io.github.Datamachine-create/package-install-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Datamachine-create/package-install-check)
+  🔐 - Checks npm, PyPI, Go and other packages and MCP servers before install: hallucinated names, CVEs, malware, typosquats.
 - [PatchLabs](https://patchlabs.dev/docs/mcp) `https://api.patchlabs.dev/mcp`
   [![PatchLabs MCP connector](https://glama.ai/mcp/connectors/dev.patchlabs/patchlabs/badges/score.svg)](https://glama.ai/mcp/connectors/dev.patchlabs/patchlabs)
   🔓 - Security checks for apps built with Lovable, Supabase or Bolt: RLS and headers free, app checks with an API key.
