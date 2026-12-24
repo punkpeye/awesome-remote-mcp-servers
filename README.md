@@ -1545,6 +1545,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Omniyond](https://omniyond.com/#mcp) `https://omniyond.com/mcp`
   [![Omniyond MCP connector](https://glama.ai/mcp/connectors/com.omniyond/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.omniyond/mcp)
   🔑 - Schedule HTTP calls, screenshots, PDFs, OG images, QR codes, short links and page extract on one API key.
+- [One Good Engineer](https://onegoodengineer.pl/en/plugin/) `https://mcp.onegoodengineer.pl/mcp`
+  [![One Good Engineer MCP connector](https://glama.ai/mcp/connectors/io.github.one-good-engineer/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.one-good-engineer/mcp)
+  🔓 - Check an MCP server's tool titles and annotations against Claude and ChatGPT directory rules.
 - [OneStore](https://www.onestore.so/en/mcp) `https://www.onestore.so/api/mcp`
   [![OneStore MCP connector](https://glama.ai/mcp/connectors/so.onestore/onestore/badges/score.svg)](https://glama.ai/mcp/connectors/so.onestore/onestore)
   🔐 - Manage App Store and Google Play listings, screenshots, builds, releases and reviews; store writes are approval-gated.
