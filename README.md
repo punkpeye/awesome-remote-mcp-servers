@@ -6612,6 +6612,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Eggtimer.app](https://eggtimer.app/ai.html) `https://eggtimer.app/api/mcp`
   [![Eggtimer.app MCP connector](https://glama.ai/mcp/connectors/app.eggtimer/eggtimer/badges/score.svg)](https://glama.ai/mcp/connectors/app.eggtimer/eggtimer)
   🔓 - Create shareable browser timer links for countdowns, clock times, Pomodoro, Tabata and multi-step recipes.
+- [Ekaya](https://ekaya.ai) `https://mcp.ekaya.ai/mcp`
+  [![Ekaya MCP connector](https://glama.ai/mcp/connectors/ai.ekaya.mcp/ekaya/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ekaya.mcp/ekaya)
+  🔐 - Create personalized productivity apps, hosted with a database and connected to over 600 services and databases.
 - [Emboss](https://getemboss.ai) `https://api.getemboss.ai/mcp`
   [![Emboss MCP connector](https://glama.ai/mcp/connectors/io.github.edwinorange/emboss/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.edwinorange/emboss)
   🔐 - Makes PDF forms fillable, fills them from data or documents, reads them back, and faxes the result.
