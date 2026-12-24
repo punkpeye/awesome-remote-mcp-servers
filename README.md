@@ -1747,6 +1747,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
+- [x402 Weather Pulse](https://x402-weather-pulse-production.up.railway.app) `https://x402-weather-pulse-production.up.railway.app/mcp`
+  [![x402 Weather Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-weather-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-weather-pulse)
+  🔓 - Live global current weather, 1 to 14 day forecasts, geocoding, and WMO code lookup via Streamable HTTP MCP and x402.
 - [XF Model Source](https://xfms.xpansion.dev) `https://xfms.xpansion.dev/mcp`
   [![XF Model Source MCP connector](https://glama.ai/mcp/connectors/dev.xpansion/xfms/badges/score.svg)](https://glama.ai/mcp/connectors/dev.xpansion/xfms)
   🔓 - Finds what an AI job needs, shortlists from 450+ OpenRouter models, and tests the best on your tasks.
