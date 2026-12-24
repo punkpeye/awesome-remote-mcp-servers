@@ -871,6 +871,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DialogBrain](https://dialogbrain.com) `https://api.dialogbrain.com/mcp/`
   [![DialogBrain MCP connector](https://glama.ai/mcp/connectors/com.dialogbrain.api/dialog-brain/badges/score.svg)](https://glama.ai/mcp/connectors/com.dialogbrain.api/dialog-brain)
   🔐 - Read and answer a business's WhatsApp, Telegram, Instagram and email messages from one inbox.
+- [Discord Timestamp Generator](https://discordtimestampgen.com) `https://discordtimestampgen.com/mcp`
+  [![Discord Timestamp Generator MCP connector](https://glama.ai/mcp/connectors/com.discordtimestampgen/discord-timestamp/badges/score.svg)](https://glama.ai/mcp/connectors/com.discordtimestampgen/discord-timestamp)
+  🔓 - Turn a date and time zone into Discord <t:unix:F> timestamp codes, and decode snowflake IDs into creation dates.
 - [Emitd](https://emitd.com) `https://mcp.emitd.com/mcp`
   [![Emitd MCP connector](https://glama.ai/mcp/connectors/com.emitd/emitd/badges/score.svg)](https://glama.ai/mcp/connectors/com.emitd/emitd)
   🔓 - Transactional email, message activity, templates, contacts, automations, and inbound mail for AI agents.
