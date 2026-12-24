@@ -6813,6 +6813,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BioVet](https://bio.vet/) `https://bio.vet/mcp`
   [![BioVet MCP connector](https://glama.ai/mcp/connectors/vet.bio/biovet-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/vet.bio/biovet-mcp)
   🔓 - Find a 24/7 vet clinic in Moscow, check live prices and free doctor slots, book a visit, and triage symptoms.
+- [Cadinal LatchLoop](https://oncadinal.com/mcp) `https://oncadinal.com/mcp`
+  [![Cadinal LatchLoop MCP connector](https://glama.ai/mcp/connectors/com.oncadinal/latchloop/badges/score.svg)](https://glama.ai/mcp/connectors/com.oncadinal/latchloop)
+  🔓 - Pre-PO industrial MRO and robotics SKU trap lookup, Gate-1 scope pre-checks, and human-approved checkout handoffs.
 - [CAFE Saju & BaZi](https://24plus.ai.kr/partner/docs) `https://mcp.24plus.ai.kr/mcp`
   [![CAFE Saju & BaZi MCP connector](https://glama.ai/mcp/connectors/io.github.dangamsoft/cafe-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dangamsoft/cafe-mcp)
   🔓 - Korean Saju and Chinese BaZi (Four Pillars) charts, Five Elements, chart structure and a solar-term calendar.
