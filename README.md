@@ -3675,6 +3675,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Claim Done](https://claimdone.com.au/connect-your-ai-assistant/) `https://claimdone.com.au/mcp`
   [![Claim Done MCP connector](https://glama.ai/mcp/connectors/au.com.claimdone/claimdone/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.claimdone/claimdone)
   🔓 - Drafts Australian letters of demand, tribunal applications and notices, and returns a payment link. Not a law firm.
+- [Claire Demarches](https://clairedemarches.fr/aide/connecter-claire-a-votre-ia) `https://clairedemarches.fr/mcp/public`
+  [![Claire Demarches MCP connector](https://glama.ai/mcp/connectors/fr.clairedemarches/claire-demarches/badges/score.svg)](https://glama.ai/mcp/connectors/fr.clairedemarches/claire-demarches)
+  🔓 - French administrative procedures: official guides, Cerfa forms filled in as PDF, benefits estimated with OpenFisca.
 - [ClevSec EU compliance](https://clevsec.one/mcp/) `https://mcp.clevsec.one/mcp`
   [![ClevSec EU compliance MCP connector](https://glama.ai/mcp/connectors/one.clevsec/eu-compliance/badges/score.svg)](https://glama.ai/mcp/connectors/one.clevsec/eu-compliance)
   🔓 - Rule-based NIS2, DORA, GDPR and Cyber Resilience Act checks, with the legal sources for every answer.
