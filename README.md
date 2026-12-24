@@ -4723,7 +4723,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
 - [Critorino](https://critorino.com/api) `https://api.critorino.com/mcp`
   [![Critorino MCP connector](https://glama.ai/mcp/connectors/com.critorino/payments/badges/score.svg)](https://glama.ai/mcp/connectors/com.critorino/payments)
-  🔑 - Take crypto and card payments to your own wallet, sell subscriptions, and start swaps and card purchases.
+  🔓 - Take crypto and card payments to your own wallet, sell subscriptions and start swaps; calls need a free key.
 - [Dodo Payments](https://dodopayments.com) `https://mcp.dodopayments.com/mcp`
   🔐 - Manage Dodo Payments products, subscriptions, and payouts.
 - [I Am Wallet](https://proof.zketernity.app/agent/llms.txt) `https://proof.zketernity.app/agent/mcp`
