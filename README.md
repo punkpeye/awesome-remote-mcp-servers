@@ -6036,6 +6036,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PostQuest](https://post-quest.com/mcp) `https://mcp.post-quest.com/mcp`
   [![PostQuest MCP connector](https://glama.ai/mcp/connectors/com.post-quest/postquest/badges/score.svg)](https://glama.ai/mcp/connectors/com.post-quest/postquest)
   🔐 - Draft, validate, schedule and publish posts to 10 networks, with platform rule checks and post analytics.
+- [PostSpan](https://postspan.io) `https://mcp.postspan.io/mcp`
+  [![PostSpan MCP connector](https://glama.ai/mcp/connectors/io.postspan/postspan/badges/score.svg)](https://glama.ai/mcp/connectors/io.postspan/postspan)
+  🔐 - Draft, review, schedule and publish posts to about 30 networks in your brand voice, with approvals and results.
 - [PostWire](https://postwire.io/mcp/) `https://postwire.io/api/mcp`
   [![PostWire MCP connector](https://glama.ai/mcp/connectors/io.github.Perufitlife/postwire-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Perufitlife/postwire-mcp)
   🔓 - Write a native post per network from one idea and publish it to TikTok, Instagram, YouTube and more; tools need OAuth.
