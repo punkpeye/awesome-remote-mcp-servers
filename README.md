@@ -3717,6 +3717,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [klaro.legal](https://klaro.legal/en-us/embed-widget) `https://klaro.legal/api/mcp`
   [![klaro.legal MCP connector](https://glama.ai/mcp/connectors/legal.klaro/document-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/legal.klaro/document-explainer)
   🔓 - Explains contracts, official letters and tax assessments clause by clause in plain language; not legal advice.
+- [Laws.sg](https://laws.sg/legal-ai) `https://laws.sg/mcp`
+  [![Laws.sg MCP connector](https://glama.ai/mcp/connectors/io.github.Aturio/laws-sg/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Aturio/laws-sg)
+  🔐 - Search Singapore Acts, subsidiary legislation, and court judgments with section-level citation verification, statutory definitions, and amendment history.
 - [Lebanese Legislation](https://lebaneselegislation.com/ai/) `https://lebaneselegislation.com/mcp`
   [![Lebanese Legislation MCP connector](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp)
   🔓 - Lebanese laws, articles, court rulings and Official Gazette issues since 1904, in Arabic and French, verbatim.
