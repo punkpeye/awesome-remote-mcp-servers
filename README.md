@@ -169,6 +169,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CorpusIQ](https://www.corpusiq.io/mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-remote-mcp-servers) `https://mcp2.corpusiq.io/mcp`
   [![CorpusIQ MCP connector](https://glama.ai/mcp/connectors/io.corpusiq/multi-source-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.corpusiq/multi-source-mcp)
   🔓 - One MCP endpoint for 40+ business systems; tools list without a key, per-connector sign-in for cited answers.
+- [Corsair](https://corsair.dev) `https://mcp.corsair.dev/mcp`
+  [![Corsair MCP connector](https://glama.ai/mcp/connectors/dev.corsair/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.corsair/mcp)
+  🔐 - Connect Claude, ChatGPT, Cursor and Codex to 1,000+ apps through one URL, with approvals before risky actions.
 - [DDMarketer](https://www.ddmarketer.com) `https://www.ddmarketer.com/api/mcp`
   [![DDMarketer MCP connector](https://glama.ai/mcp/connectors/io.github.CodePhantom-1/ddmarketer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CodePhantom-1/ddmarketer-mcp)
   🔓 - Validated SaaS opportunities mined from real user complaints, scored 0-100 for intent; search and scores need no key.
