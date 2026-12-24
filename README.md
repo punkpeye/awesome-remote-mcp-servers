@@ -5528,7 +5528,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Scoutee](https://scoutee.org/en/mcp-public-tenders) `https://scoutee.org/api/mcp/public`
   [![Scoutee MCP connector](https://glama.ai/mcp/connectors/org.scoutee/scoutee/badges/score.svg)](https://glama.ai/mcp/connectors/org.scoutee/scoutee)
   🔓 - Search public tenders across Europe and North America and read notice previews.
-- [ScrapeNow](https://www.scrapenow.io/mcp) `https://mcp.scrapenow.io/mcp`
+- [ScrapeNow](https://www.scrapenow.io/mcp?utm_source=awesome-remote&utm_medium=directory) `https://mcp.scrapenow.io/mcp`
   [![ScrapeNow MCP connector](https://glama.ai/mcp/connectors/io.scrapenow/scrapenow/badges/score.svg)](https://glama.ai/mcp/connectors/io.scrapenow/scrapenow)
   🔐 - Ready-made web scrapers and proxies for AI assistants, paid only per use.
 - [ScrapeUnblocker](https://www.scrapeunblocker.com) `https://mcp.scrapeunblocker.com/mcp`
