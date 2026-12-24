@@ -2932,7 +2932,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Free stock and ETF fundamental analysis: 10-criteria score, verdict, and key metrics for any ticker.
 - [Summo](https://summo.cash/docs/agents) `https://mcp.summo.cash`
   [![Summo MCP connector](https://glama.ai/mcp/connectors/cash.summo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/cash.summo/mcp)
-  🔐 - Read a self-custodial wallet; request sends, swaps, perps, bets, yield and QR payments; the owner's phone approves.
+  🔐 - Read a self-custodial wallet; request sends, swaps, perps, predictions, yield and QR payments; owner's phone approves.
 - [SwapWallet](https://swapwallet.app/docs/mcp) `https://swapwallet.app/mcp`
   [![SwapWallet MCP connector](https://glama.ai/mcp/connectors/app.swapwallet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.swapwallet/mcp)
   🔐 - Read balances, P&L and history; request swaps, transfers and withdrawals that the user approves in Telegram.
