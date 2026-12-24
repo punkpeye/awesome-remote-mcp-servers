@@ -4021,6 +4021,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![How It Spread MCP connector](https://glama.ai/mcp/connectors/com.howitspread/howitspread/badges/score.svg)](https://glama.ai/mcp/connectors/com.howitspread/howitspread)
   🔓 - Viral marketing precedents with dated, sourced spread timelines and a Spread Score. No sign-in.
 
+- [HypeDesk](https://hypedesk.io) `https://hypedesk.io/mcp`
+  [![HypeDesk MCP connector](https://glama.ai/mcp/connectors/io.hypedesk/product-launches/badges/score.svg)](https://glama.ai/mcp/connectors/io.hypedesk/product-launches)
+  🔐 - Find places to promote your product, see how to submit to each, and track the results; needs a paid plan.
+
 - [iMario](https://imario.ai) `https://mcp.imario.ai/mcp`
   [![iMario MCP connector](https://glama.ai/mcp/connectors/ai.imario/imario/badges/score.svg)](https://glama.ai/mcp/connectors/ai.imario/imario)
   🔐 - Ask synthetic audiences built from real people how they react to copy, pages, prices and images.
