@@ -1732,6 +1732,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webskan](https://webskan.com/developers/) `https://webskan.com/mcp`
   [![Webskan MCP connector](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan)
   🔓 - Audit a live website (Lighthouse, SEO, accessibility, security headers, broken links) and re-check what was fixed.
+- [x402 HTTP Security Grader](https://x402-http-sec-grader-production.up.railway.app) `https://x402-http-sec-grader-production.up.railway.app/mcp`
+  [![x402 HTTP Security Grader MCP connector](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-http-sec-grader/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-http-sec-grader)
+  🔓 - Live HTTPS security header, HSTS, CSP, cookie flag, and TLS grader (A+ to F) with Nginx/Cloudflare/Express fixes over Streamable HTTP MCP and x402 ($0.001 Base USDC).
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
