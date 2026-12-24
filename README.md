@@ -2275,6 +2275,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [aikstockdata](https://aikstockdata.com/en) `https://mcp.aikstockdata.com/mcp`
   [![aikstockdata MCP connector](https://glama.ai/mcp/connectors/com.aikstockdata/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aikstockdata/mcp)
   🔓 - Korean stocks: daily closes, minute-stamped DART filings, earnings and post-filing price paths.
+- [Air Radar](https://airradar.pro/mcp/public-data) `https://airradar.pro/api/developer/mcp/public`
+  [![Air Radar MCP connector](https://glama.ai/mcp/connectors/pro.airradar/market-research/badges/score.svg)](https://glama.ai/mcp/connectors/pro.airradar/market-research)
+  🔓 - US company filings, financials and insider trades, plus yields, exchange rates and economic data.
 - [AIStrategyMiner](https://aistrategyminer.com/en/docs/ai/connect) `https://aistrategyminer.com/mcp`
   [![AIStrategyMiner MCP connector](https://glama.ai/mcp/connectors/com.aistrategyminer/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aistrategyminer/mcp)
   🔓 - Draft and validate trading strategy flows from templates, then open them in a visual no-code Strategy Builder.
