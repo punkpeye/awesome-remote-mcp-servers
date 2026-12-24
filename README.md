@@ -2205,6 +2205,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ### 💰 <a name="finance"></a>Finance
 
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
+- [Radar MCP Server](https://radarbg.com/mcp?ref=awesome-remote-mcp) `https://radarbg.com/mcp`
+  [![Radar MCP Server MCP connector](https://glama.ai/mcp/connectors/com.radarbg/radar-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.radarbg/radar-tools)
+  🔓 - 1,113 EU finance, VAT/VIES, bank-statement, KYB and DNS tools; free keyless tier or x402.
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
   🔓 - UK CIS calculators: deductions, filing deadlines, late return penalties, gross payment test and verification.
 - [100pro Token Risk Screen](https://x402.rendraputra.dev/llms.txt) `https://x402.rendraputra.dev/mcp`
