@@ -5730,6 +5730,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [disclose.io Lookup](https://lookup.disclose.io/guide/mcp) `https://lookup.disclose.io/mcp`
   [![disclose.io Lookup MCP connector](https://glama.ai/mcp/connectors/io.github.disclose/lookup-disclose-io/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.disclose/lookup-disclose-io)
   🔓 - Find the security contact or vulnerability disclosure policy for a domain, package, repository or app.
+- [DMARCBot](https://dmarcbot.app) `https://dmarcbot.app/mcp`
+  [![DMARCBot MCP connector](https://glama.ai/mcp/connectors/app.dmarcbot/dns-deliverability-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.dmarcbot/dns-deliverability-mcp)
+  🔓 - Checks a domain's SPF, DKIM and DMARC, and lets AI assistants set up email authentication with a free account.
 - [DnsGuard](https://dnsguard.mike-tusa.workers.dev/) `https://dnsguard.mike-tusa.workers.dev/mcp`
   [![DnsGuard MCP connector](https://glama.ai/mcp/connectors/dev.workers.mike-tusa.dnsguard/dnsguard/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.mike-tusa.dnsguard/dnsguard)
   🔓 - Checks a domain's SPF, DKIM, DMARC, BIMI, MX, MTA-STS and TLS-RPT, with a 0–100 score and fixes.
