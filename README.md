@@ -5631,6 +5631,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VeritaHire Jobs](https://veritahire.com/for-ai/) `https://veritahire.com/mcp`
   [![VeritaHire Jobs MCP connector](https://glama.ai/mcp/connectors/com.veritahire/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.veritahire/jobs)
   🔓 - Search ~2.5M live US jobs from 19,000+ employers' own career sites, with posted pay, apply links and still-open checks.
+- [vimplement.tools](https://vimplement-tools.pages.dev/mcp-server/) `https://vimplement-tools.pages.dev/api/mcp`
+  [![vimplement.tools MCP connector](https://glama.ai/mcp/connectors/io.github.bergvictor/vimplement-mcp-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bergvictor/vimplement-mcp-toolkit)
+  🔓 - 15 live official-data tools: SEC EDGAR, OFAC SDN, CISA KEV/NVD, FDA, SAM.gov, EU TED, ATS jobs, Shopify & Brreg.
 - [Web Data Toolkit](https://web-data-toolkit.vercel.app) `https://web-data-toolkit.vercel.app/mcp`
   [![Web Data Toolkit MCP connector](https://glama.ai/mcp/connectors/io.github.leekung125/web-data-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leekung125/web-data-toolkit)
   🔓 - YouTube transcripts, Google Trends, and Google Play and App Store reviews; use the free public demo key or your own.
