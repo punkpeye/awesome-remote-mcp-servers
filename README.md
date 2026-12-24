@@ -5875,6 +5875,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TamingDNS](https://tamingdns.com/mcp) `https://tamingdns.com/mcp`
   [![TamingDNS MCP connector](https://glama.ai/mcp/connectors/com.tamingdns/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tamingdns/mcp)
   🔓 - Checks SPF, DKIM, DMARC, MX, MTA-STS, TLS-RPT, BIMI, DANE and DNSSEC, and analyses email headers.
+- [ToolShield Audit](https://app.toolshield-audit.workers.dev) `https://app.toolshield-audit.workers.dev/mcp`
+  [![ToolShield Audit MCP connector](https://glama.ai/mcp/connectors/io.github.lazarus426666/toolshield-audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lazarus426666/toolshield-audit)
+  🔓 - Audit MCP manifests and public GitHub repos for poisoned tools, risky actions and leaked secrets.
 - [Tanod](https://tanod.dev) `https://tanod.dev/mcp`
   [![Tanod MCP connector](https://glama.ai/mcp/connectors/dev.tanod/tanod/badges/score.svg)](https://glama.ai/mcp/connectors/dev.tanod/tanod)
   🔓 - Pre-transaction address checks, agent skill and MCP package scans, Solidity scans; paid per call via x402.
