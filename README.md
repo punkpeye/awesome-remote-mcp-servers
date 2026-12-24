@@ -2053,6 +2053,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Spelling Bee Hive](https://www.spellingbeehive.com/spelling-bee-mcp) `https://www.spellingbeehive.com/mcp`
   [![Spelling Bee Hive MCP connector](https://glama.ai/mcp/connectors/com.spellingbeehive/spelling-bee/badges/score.svg)](https://glama.ai/mcp/connectors/com.spellingbeehive/spelling-bee)
   🔓 - Look up spelling bee words with pronunciations, meanings and origins, and run practice rounds at nine levels.
+- [Taiwan Dictionary](https://cubelv.com/en/mcp/taiwan-dictionary/) `https://app-api.cubelv.com/mcp/taiwan-dictionary`
+  [![Taiwan Dictionary MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-dictionary/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-dictionary)
+  🔓 - Taiwan Mandarin and Taiwanese Hokkien dictionaries: readings, meanings, idioms, audio, regional words.
 - [Talkfirst](https://talkfirst.io/?utm_source=awesome-remote-mcp&utm_medium=catalog) `https://mcp.talkfirst.io/mcp`
   [![Talkfirst MCP connector](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst)
   🔐 - Speaking practice in English, Polish, Lithuanian and Czech (beta): pronunciation, voice chats, quizzes, audio lessons.
@@ -3350,6 +3353,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Splyt](https://splyt.fit/developers) `https://splyt.fit/mcp`
   [![Splyt MCP connector](https://glama.ai/mcp/connectors/fit.splyt/splyt/badges/score.svg)](https://glama.ai/mcp/connectors/fit.splyt/splyt)
   🔐 - Read your own Splyt workouts, personal records, training plan, habits and sleep (read-only).
+- [Taiwan Clinics Open Now](https://cubelv.com/en/mcp/taiwan-clinics/) `https://app-api.cubelv.com/mcp/taiwan-clinics`
+  [![Taiwan Clinics Open Now MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-clinics/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-clinics)
+  🔓 - Taiwan clinics and pharmacies open now, weekly sessions, funded vaccine sites and eligibility.
 - [Trainzilla](https://trainzilla.app/solutions/ai-agent) `https://api.tzilla.live/mcp`
   [![Trainzilla MCP connector](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp)
   🔐 - For personal trainers: manage clients, workout and diet plans, check-ins, habits, sessions and billing.
@@ -6210,6 +6216,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mazdek AI](https://mazdek.ai) `https://api.mazdek.ai/api/mcp`
   [![mazdek AI MCP connector](https://glama.ai/mcp/connectors/ai.mazdek/mazdek-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mazdek/mazdek-ai)
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
+- [Taiwan Address](https://cubelv.com/en/mcp/taiwan-address/) `https://app-api.cubelv.com/mcp/taiwan-address`
+  [![Taiwan Address MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-address/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-address)
+  🔓 - Taiwan addresses between Chinese and English: postal format, postcodes, road checks, up to 100 at once.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
@@ -6416,6 +6425,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StickerByVIN](https://stickerbyvin.com) `https://stickerbyvin.com/mcp`
   [![StickerByVIN MCP connector](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker/badges/score.svg)](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker)
   🔓 - Check if a car's original window sticker (Monroney label) is on file for a VIN, plus recalls.
+- [Taiwan Parking](https://cubelv.com/en/mcp/taiwan-parking/) `https://app-api.cubelv.com/mcp/taiwan-parking`
+  [![Taiwan Parking MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-parking/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-parking)
+  🔓 - Taiwan car parks with live spaces and cost estimates; EV chargers with live connector status.
 - [Taiwan Transit](https://cubelv.com/en/mcp/taiwan-transit/) `https://app-api.cubelv.com/mcp/taiwan-transit`
   [![Taiwan Transit MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-transit/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-transit)
   🔓 - Taiwan transit in English: HSR and TRA timetables, fares, delays, metro, bus arrivals, YouBike.
