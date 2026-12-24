@@ -3476,6 +3476,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [eudr](https://eudr.dev) `https://eudr.dev/mcp`
   [![eudr MCP connector](https://glama.ai/mcp/connectors/io.github.Vortx-AI/eudr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Vortx-AI/eudr)
   🔓 - Check farm plots against the EU Deforestation Regulation and prepare signed Annex II Due Diligence Statements.
+- [Enramada](https://enramada.tropikalstudio.com/agentes/#mcp) `https://enramada.tropikalstudio.com/mcp`
+  [![Enramada MCP connector](https://glama.ai/mcp/connectors/com.tropikalstudio/enramada/badges/score.svg)](https://glama.ai/mcp/connectors/com.tropikalstudio/enramada)
+  🔓 - Turn a title and outline into a living mind map with a PNG poster and QR to the animated map.
 - [Engram](https://engram.page) `https://mcp.engram.page`
   [![Engram MCP connector](https://glama.ai/mcp/connectors/io.github.engram-app/engram/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.engram-app/engram)
   🔐 - Search, read and edit your Obsidian notes as AI memory, synced to the cloud and reachable with Obsidian closed.
