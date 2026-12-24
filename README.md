@@ -1735,6 +1735,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
+- [x402 Cron Timezone Planner](https://x402-cron-tz-planner-production.up.railway.app) `https://x402-cron-tz-planner-production.up.railway.app/mcp`
+  [![x402 Cron Timezone Planner MCP connector](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-cron-tz-planner/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-cron-tz-planner)
+  🔓 - Compute DST-safe cron schedules, next run windows, and timezone conversions across IANA zones over Streamable HTTP MCP and x402 ($0.001 Base USDC).
 - [XF Model Source](https://xfms.xpansion.dev) `https://xfms.xpansion.dev/mcp`
   [![XF Model Source MCP connector](https://glama.ai/mcp/connectors/dev.xpansion/xfms/badges/score.svg)](https://glama.ai/mcp/connectors/dev.xpansion/xfms)
   🔓 - Finds what an AI job needs, shortlists from 450+ OpenRouter models, and tests the best on your tasks.
