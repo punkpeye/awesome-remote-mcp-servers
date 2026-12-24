@@ -2836,6 +2836,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RateSonar](https://ratesonar.com) `https://api.ratesonar.com/mcp`
   [![RateSonar MCP connector](https://glama.ai/mcp/connectors/com.ratesonar/rates/badges/score.svg)](https://glama.ai/mcp/connectors/com.ratesonar/rates)
   🔓 - Daily dated record of advertised Australian bank and lender rates: compare, history, rate changes and RBA curves.
+- [RealCryptoCap](https://realcryptocap.com/api) `https://realcryptocap.com/mcp`
+  [![RealCryptoCap MCP connector](https://glama.ai/mcp/connectors/com.realcryptocap/realcryptocap/badges/score.svg)](https://glama.ai/mcp/connectors/com.realcryptocap/realcryptocap)
+  🔓 - Live crypto prices (HTX), real market cap rankings of native crypto, coin comparisons, AI market brief and news.
 - [Rechnungslotse](https://rechnungslotse.de/mcp) `https://rechnungslotse.de/api/mcp`
   [![Rechnungslotse MCP connector](https://glama.ai/mcp/connectors/de.rechnungslotse/e-rechnung/badges/score.svg)](https://glama.ai/mcp/connectors/de.rechnungslotse/e-rechnung)
   🔓 - German e-invoicing: create, validate and read XRechnung and ZUGFeRD invoices against EN 16931.
