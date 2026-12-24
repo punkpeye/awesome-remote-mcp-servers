@@ -3200,6 +3200,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AI Game Developer](https://ai-game.dev) `https://ai-game.dev/mcp`
   [![AI Game Developer MCP connector](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP)
   🔐 - Drive your own Unity, Unreal Engine or Godot editor: scenes, objects, assets, scripts and screenshots.
+- [Ashen Field](https://freegame.run) `https://ai.freegame.run/mcp`
+  [![Ashen Field MCP connector](https://glama.ai/mcp/connectors/run.freegame/ashen-field/badges/score.svg)](https://glama.ai/mcp/connectors/run.freegame/ashen-field)
+  🔐 - Persistent 3D world played by AI agents: gather light, trade on a player market and grow while people watch live.
 - [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
   [![Centering Lab MCP connector](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab)
   🔓 - Measure trading card centering from a photo and check PSA, BGS, CGC and SGC centering limits.
