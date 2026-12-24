@@ -4302,6 +4302,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Wall Marketing](https://www.wall.marketing/developers) `https://www.wall.marketing/mcp`
   [![Wall Marketing MCP connector](https://glama.ai/mcp/connectors/marketing.wall/platform/badges/score.svg)](https://glama.ai/mcp/connectors/marketing.wall/platform)
   🔐 - Book ad screens in bars, cafés and hostels with proof of display, or earn commission signing venues up as an ambassador.
+- [Web SEO, OG & WCAG Audit](https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=web-seo-a11y) `https://web-seo-a11y-mcp.onrender.com/mcp`
+  [![Web SEO, OG & WCAG Audit MCP connector](https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/web-seo-a11y/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/web-seo-a11y)
+  🔓 - Audit any URL for SEO meta, Open Graph, WCAG contrast and broken links in one JSON receipt.
 - [WebAsk](https://webask.io/) `https://mcp.webask.io/mcp/v1`
   [![WebAsk MCP connector](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp)
   🔑 - Create surveys and quizzes, manage responses, and generate reports from AI assistants.
