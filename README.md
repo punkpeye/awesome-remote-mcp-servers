@@ -1140,6 +1140,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FavCRM](https://favcrm.io/en/ai-agents/) `https://api.favcrm.io/mcp`
   [![FavCRM MCP connector](https://glama.ai/mcp/connectors/io.favcrm/favcrm/badges/score.svg)](https://glama.ai/mcp/connectors/io.favcrm/favcrm)
   🔓 - Manage bookings, customers, memberships, loyalty, invoices, and WhatsApp messaging; API key or OAuth for calls.
+- [GruGru](https://grugru.eu/api-guide#ai) `https://grugru.eu/mcp`
+  [![GruGru MCP connector](https://glama.ai/mcp/connectors/eu.grugru/gru-gru/badges/score.svg)](https://glama.ai/mcp/connectors/eu.grugru/gru-gru)
+  🔐 - Read and update sales leads, pipeline, targets and KPI scorecards with your own access rights.
 - [HubSpot](https://hubspot.com) `https://mcp.hubspot.com/anthropic`
   🔐 - Query and update HubSpot CRM contacts, companies, and deals.
 - [Oria CRM](https://realoria.com/crm/mcp) `https://realoria.com/api/mcp`
