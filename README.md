@@ -4640,6 +4640,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StudioSphere Pulse](https://pulse.studiosphere.space) `https://mcp.studiosphere.space/mcp`
   [![StudioSphere Pulse MCP connector](https://glama.ai/mcp/connectors/space.studiosphere/pulse/badges/score.svg)](https://glama.ai/mcp/connectors/space.studiosphere/pulse)
   🔓 - Audio analysis for authorized public URLs: BPM, musical key, and waveform peaks.
+- [Tembrica](https://tembrica.com/docs/api#mcp) `https://tembrica.com/mcp`
+  [![Tembrica MCP connector](https://glama.ai/mcp/connectors/com.tembrica/tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.tembrica/tools)
+  🔓 - Transcribe, split speakers, separate vocals, voice text, edit video and PDF; calls need a sign-in (OAuth) and tokens.
 - [TranscriptAPI](https://transcriptapi.io/mcp) `https://api.transcriptapi.io/mcp`
   [![TranscriptAPI MCP connector](https://glama.ai/mcp/connectors/io.transcriptapi/youtube-transcript/badges/score.svg)](https://glama.ai/mcp/connectors/io.transcriptapi/youtube-transcript)
   🔓 - YouTube transcripts with timestamps, plus video search, channel uploads and playlists. Calls need a free API key.
