@@ -5186,6 +5186,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SNEWPapers](https://snewpapers.com/connect) `https://mcp.snewpapers.com/mcp`
   [![SNEWPapers MCP connector](https://glama.ai/mcp/connectors/com.snewpapers/research/badges/score.svg)](https://glama.ai/mcp/connectors/com.snewpapers/research)
   🔐 - Search and cite newspaper articles extracted from Library of Congress scans, 1736-1963; subscription required.
+- [Trelden Plant Checks](https://trelden.com/tools) `https://trelden.com/mcp`
+  [![Trelden Plant Checks MCP connector](https://glama.ai/mcp/connectors/com.trelden/trelden-plant-checks/badges/score.svg)](https://glama.ai/mcp/connectors/com.trelden/trelden-plant-checks)
+  🔓 - Inspect piping component files, check line lists and compare P&ID registers with exported model lines.
+- [Trelden Plant Design](https://trelden.com/plugins) `https://trelden.com/mcp/design`
+  [![Trelden Plant Design MCP connector](https://glama.ai/mcp/connectors/com.trelden/trelden-plant-design/badges/score.svg)](https://glama.ai/mcp/connectors/com.trelden/trelden-plant-design)
+  🔓 - Balance process streams, estimate pipe sizes and material quantities, and preview rack and vessel layouts.
 - [Vuntum](https://vuntum.com) `https://vuntum.com/mcp`
   [![Vuntum MCP connector](https://glama.ai/mcp/connectors/com.vuntum/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vuntum/mcp)
   🔓 - Sourced, dated data on consumer robots and physical AI: specs, prices, evidence levels.
