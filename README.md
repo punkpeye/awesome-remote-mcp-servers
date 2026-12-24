@@ -1587,7 +1587,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search Quasar Framework (Vue) UI Components and fetch their source; an optional key unlocks Paid ones.
 - [QuickInbox](https://quickinbox.net/business-mcp) `https://quickinbox.net/mcp`
   [![QuickInbox MCP connector](https://glama.ai/mcp/connectors/net.quickinbox/quick-inbox-email-and-sms-testing/badges/score.svg)](https://glama.ai/mcp/connectors/net.quickinbox/quick-inbox-email-and-sms-testing)
-  🔑 - Test inboxes for agents: create an address, read real email and SMS, extract OTP codes and verification links.
+  🔐 - Test inboxes for agents: create an address, read real email and SMS, extract OTP codes and verification links. One-click OAuth Connect or an API key.
 - [Razi Tools](https://www.razi.pro/developer) `https://www.razi.pro/api/mcp`
   [![Razi Tools MCP connector](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools)
   🔓 - File and text tools: merge, split and compress PDFs, OCR, image compression, QR codes and JWTs.
