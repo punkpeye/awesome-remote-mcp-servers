@@ -3759,6 +3759,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RegAI Legal MCP](https://regai.tw/mcp) `https://mcp.regai.tw/mcp`
   [![RegAI Legal MCP connector](https://glama.ai/mcp/connectors/tw.regai/legal/badges/score.svg)](https://glama.ai/mcp/connectors/tw.regai/legal)
   🔐 - Taiwan law and court decisions: statutes, articles by number, apex-court and Grand Chamber rulings; read-only.
+- [SriLaws](https://srilaws.com/legal-ai) `https://srilaws.com/mcp`
+  [![SriLaws MCP connector](https://glama.ai/mcp/connectors/io.github.Aturio/srilaws/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Aturio/srilaws)
+  🔐 - Search Sri Lanka Acts and statutory legislation in English with section-level citation verification, statutory definitions, and edition notices.
 - [Thai Legal](https://legaltech.in.th) `https://mcp.legaltech.in.th/mcp`
   [![Thai Legal MCP connector](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal/badges/score.svg)](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal)
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
