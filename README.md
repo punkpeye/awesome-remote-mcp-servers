@@ -1305,6 +1305,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Carrick](https://carrick.tools) `https://api.carrick.tools/mcp`
   [![Carrick MCP connector](https://glama.ai/mcp/connectors/io.github.carrick-tools/carrick/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.carrick-tools/carrick)
   🔐 - Indexes TypeScript codebases across services and repositories so agents search functions by intent rather than name.
+- [Caskey Coding](https://caskeycoding.com/mcp) `https://mcp.caskeycoding.com/mcp`
+  [![Caskey Coding MCP connector](https://glama.ai/mcp/connectors/com.caskeycoding/public-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.caskeycoding/public-mcp)
+  🔓 - Search engineering posts and run 7 deterministic math tools (Black-Scholes, implied vol, GBM, bootstrap, entropy).
 - [Ceraph React Native MCP](https://ceraph.dev) `https://mcp.ceraph.dev/mcp`
   [![Ceraph React Native MCP connector](https://glama.ai/mcp/connectors/dev.ceraph.mcp/ceraph-react-native-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ceraph.mcp/ceraph-react-native-mcp)
   🔐 - Let your coding agent test React Native and Expo apps end-to-end on iOS and Android devices, simulators and emulators.
