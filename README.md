@@ -6735,6 +6735,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SheetRender](https://sheetrender.com/docs/chatgpt-and-claude) `https://mcp.sheetrender.com/mcp`
   [![SheetRender MCP connector](https://glama.ai/mcp/connectors/io.github.sheetrender/sheetrender-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sheetrender/sheetrender-mcp)
   🔓 - Fills built-in certificate, letter, receipt and offer-letter templates from rows, one PDF per row.
+- [SingularityApp](https://singularity-app.com/) `https://mcp.singularity-app.com/mcp`
+  [![SingularityApp MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.singularity-app/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.singularity-app/mcp)
+  🔐 - Official remote MCP server for SingularityApp to manage tasks, projects, checklists, habits, Kanban boards, and time tracking via OAuth.
 - [specgit](https://specgit.com/mcp) `https://specgit.com/api/agent`
   [![specgit MCP connector](https://glama.ai/mcp/connectors/com.specgit/docs-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.specgit/docs-agent)
   🔐 - Collaborate live on GitHub Markdown docs, Canvas boards, and Bases: edit, suggest, comment, and publish.
