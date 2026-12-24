@@ -3699,6 +3699,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [disclosedby](https://disclosedby.com) `https://disclosedby.com/api/mcp`
   [![disclosedby MCP connector](https://glama.ai/mcp/connectors/com.disclosedby/record/badges/score.svg)](https://glama.ai/mcp/connectors/com.disclosedby/record)
   🔓 - Dated quotes of GDPR art. 28 subprocessor lists: who lists whom, what changed, and what a list said on a date.
+- [DMD Costs legal costs tools](https://www.dmdcosts.co.uk/legal-costs-help) `https://www.dmdcosts.co.uk/mcp`
+  [![DMD Costs legal costs tools MCP connector](https://glama.ai/mcp/connectors/io.github.Ments123/dmd-costs-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ments123/dmd-costs-tools)
+  🔓 - England and Wales legal costs: CPR deadlines, Part 36, fixed costs, court fees and interest, citing each rule.
 - [DpaLedger](https://dpaledger.eu) `https://dpaledger.eu/mcp`
   [![DpaLedger MCP connector](https://glama.ai/mcp/connectors/eu.dpaledger/dpaledger-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/eu.dpaledger/dpaledger-mcp)
   🔓 - GDPR Art. 28 SaaS sub-processor catalog across 288 vendors (6,566 entries) with live US DoC DPF registry checks.
