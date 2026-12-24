@@ -6510,6 +6510,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Trvlrr](https://trvlrr.app/assistants) `https://trvlrr.app/mcp`
   [![Trvlrr MCP connector](https://glama.ai/mcp/connectors/app.trvlrr/trvlrr/badges/score.svg)](https://glama.ai/mcp/connectors/app.trvlrr/trvlrr)
   🔐 - Personal travel journal: trips, flights, stays, stats and photo search; import trips and add bookings.
+- [Underbook](https://underbook.co/mcp) `https://underbook-mcp.underbook.workers.dev/mcp`
+  [![Underbook MCP connector](https://glama.ai/mcp/connectors/co.underbook/hotel-prices/badges/score.svg)](https://glama.ai/mcp/connectors/co.underbook/hotel-prices)
+  🔓 - One hotel stay's nightly price on each booking site Google Hotels lists, lowest first, with a link to the full result.
 - [Untap](https://untap.money/connect) `https://untap.money/api/mcp`
   [![Untap MCP connector](https://glama.ai/mcp/connectors/io.github.aneduaim/untap-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aneduaim/untap-mcp)
   🔓 - Checks UK train Delay Repay, UK261 and EU261 flight compensation and TfL refunds, with the amount and how to claim.
