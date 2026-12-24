@@ -4975,6 +4975,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NebenkostenPro](https://nebenkostenpro.de/mcp) `https://nebenkostenpro.de/mcp`
   [![NebenkostenPro MCP connector](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten/badges/score.svg)](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten)
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
+- [PDMFácil](https://pdmfacil.pt/mcp-guide) `https://pdmfacil.pt/mcp`
+  [![PDMFácil MCP connector](https://glama.ai/mcp/connectors/pt.pdmfacil/pdmfacil/badges/score.svg)](https://glama.ai/mcp/connectors/pt.pdmfacil/pdmfacil)
+  🔐 - Portuguese municipal plans (PDM) by point: zoning, RAN, REN, building rules and sources. Needs an account with credits.
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
