@@ -1960,13 +1960,13 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Free read-only WooCommerce store checks: SSL, exposed files, SEO basics, speed, products and store policies.
 - [Taiwan Deals](https://cubelv.com/en/mcp/taiwan-deals/) `https://app-api.cubelv.com/mcp/taiwan-deals`
   [![Taiwan Deals MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-deals/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-deals)
-  🔓 - Taiwan price drops across online stores against recorded prices, and checks whether a price is a good one.
+  🔓 - Products that dropped in price at Taiwan online stores, and whether a price is a good deal.
 - [Taiwan Price Compare](https://cubelv.com/en/mcp/taiwan-price-compare/) `https://app-api.cubelv.com/mcp/taiwan-price-compare`
   [![Taiwan Price Compare MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-price-compare/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-price-compare)
-  🔓 - Taiwan online store prices for a model or product: cheapest store, price history, price alerts with sign-in.
+  🔓 - Compare prices at Taiwan online stores, see price history and get notified of price drops.
 - [Taiwan Product Rankings](https://cubelv.com/en/mcp/taiwan-product-rankings/) `https://app-api.cubelv.com/mcp/taiwan-product-rankings`
   [![Taiwan Product Rankings MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-product-rankings/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-product-rankings)
-  🔓 - Taiwan product rankings in 100 categories: ratings, reviews, today's lowest price, sources.
+  🔓 - Ranked product picks in Taiwan with scores, buyer ratings, review links and today's lowest price.
 - [teas.co.uk](https://teas.co.uk/ai/) `https://teas.co.uk/mcp`
   [![teas.co.uk MCP connector](https://glama.ai/mcp/connectors/uk.co.teas/shop/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.teas/shop)
   🔓 - Search, compare and buy tea, coffee and hot chocolate from a UK shop; sign in to track orders.
@@ -2064,7 +2064,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Look up spelling bee words with pronunciations, meanings and origins, and run practice rounds at nine levels.
 - [Taiwan Dictionary](https://cubelv.com/en/mcp/taiwan-dictionary/) `https://app-api.cubelv.com/mcp/taiwan-dictionary`
   [![Taiwan Dictionary MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-dictionary/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-dictionary)
-  🔓 - Taiwan Mandarin and Taiwanese Hokkien dictionaries: readings, meanings, idioms, audio, regional words.
+  🔓 - Mandarin and Taiwanese Hokkien dictionaries of Taiwan: readings, meanings, examples, idioms.
 - [Talkfirst](https://talkfirst.io/?utm_source=awesome-remote-mcp&utm_medium=catalog) `https://mcp.talkfirst.io/mcp`
   [![Talkfirst MCP connector](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst)
   🔐 - Speaking practice in English, Polish, Lithuanian and Czech (beta): pronunciation, voice chats, quizzes, audio lessons.
@@ -2299,12 +2299,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
-- [Taiwan IPO Lottery](https://cubelv.com/en/mcp/taiwan-ipo-lottery/) `https://app-api.cubelv.com/mcp/taiwan-ipo-lottery`
-  [![Taiwan IPO Lottery MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-ipo-lottery/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-ipo-lottery)
-  🔓 - Taiwan IPO share lottery in English: open applications, price spread, draw dates, winning rates.
-- [Taiwan Receipt Lottery](https://cubelv.com/en/mcp/taiwan-receipt-lottery/) `https://app-api.cubelv.com/mcp/taiwan-receipt-lottery`
-  [![Taiwan Receipt Lottery MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-receipt-lottery/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-receipt-lottery)
-  🔓 - Taiwan receipt lottery in English: winning numbers, receipt checks, prize amounts, claim periods.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -2930,21 +2924,54 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Synci](https://synci.io) `https://api.synci.io/mcp`
   [![Synci MCP connector](https://glama.ai/mcp/connectors/io.synci/synci/badges/score.svg)](https://glama.ai/mcp/connectors/io.synci/synci)
   🔐 - Read-only bank, brokerage and crypto accounts: balances, transactions, holdings and connection health.
+- [Taiwan Day Trading](https://cubelv.com/en/mcp/taiwan-day-trading/) `https://app-api.cubelv.com/mcp/taiwan-day-trading`
+  [![Taiwan Day Trading MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-day-trading/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-day-trading)
+  🔐 - Taiwan day trading lookup: eligible stocks, disposition measures, restrictions and break-even cost.
+- [Taiwan Dividends](https://cubelv.com/en/mcp/taiwan-dividends/) `https://app-api.cubelv.com/mcp/taiwan-dividends`
+  [![Taiwan Dividends MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-dividends/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-dividends)
+  🔐 - Taiwan ex-dividend and payment dates: dividend per share, last day to buy, and reminders.
+- [Taiwan Earnings Calendar](https://cubelv.com/en/mcp/taiwan-earnings-calendar/) `https://app-api.cubelv.com/mcp/taiwan-earnings-calendar`
+  [![Taiwan Earnings Calendar MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-earnings-calendar/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-earnings-calendar)
+  🔐 - Earnings, investor conference and shareholder meeting dates for Taiwan stocks.
 - [Taiwan Economy](https://cubelv.com/en/mcp/taiwan-economy/) `https://app-api.cubelv.com/mcp/taiwan-economy`
   [![Taiwan Economy MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-economy/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-economy)
   🔓 - Taiwan economic data in English: CPI, business cycle signals, rates, release calendars, NTD rates.
 - [Taiwan ETFs](https://cubelv.com/en/mcp/taiwan-etfs/) `https://app-api.cubelv.com/mcp/taiwan-etfs`
   [![Taiwan ETFs MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-etfs/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-etfs)
-  🔓 - Taiwan ETF data in English: full holdings, holding changes, distributions, fund size, mutual funds.
+  🔐 - Taiwan ETF data in English: full holdings, holding changes, distributions, fund size, mutual funds.
 - [Taiwan Futures](https://cubelv.com/en/mcp/taiwan-futures/) `https://app-api.cubelv.com/mcp/taiwan-futures`
   [![Taiwan Futures MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-futures/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-futures)
-  🔓 - Taiwan futures and options in English: TAIFEX quotes, open interest, put/call ratios, option chains.
+  🔐 - Taiwan futures and options in English: TAIFEX settlement prices, open interest, option chains, VIX.
+- [Taiwan Gold Price](https://cubelv.com/en/mcp/taiwan-gold-price/) `https://app-api.cubelv.com/mcp/taiwan-gold-price`
+  [![Taiwan Gold Price MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gold-price/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gold-price)
+  🔓 - Gold price in Taiwan per gram, qian, tael and ounce, the value of your gold, history and alerts.
+- [Taiwan IPO Lottery](https://cubelv.com/en/mcp/taiwan-ipo-lottery/) `https://app-api.cubelv.com/mcp/taiwan-ipo-lottery`
+  [![Taiwan IPO Lottery MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-ipo-lottery/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-ipo-lottery)
+  🔓 - Taiwan IPO share lottery in English: open applications, price spread, draw dates, winning rates.
 - [Taiwan Market Open Data (Unofficial)](https://twse-mcp.taux.io/) `https://twse-mcp.taux.io/mcp`
   [![Taiwan Market Open Data MCP connector](https://glama.ai/mcp/connectors/io.github.taux-io/twse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.taux-io/twse-mcp)
   🔓 - Unofficial access to Taiwan Stock Exchange and Futures Exchange open data: stock, ETF and futures snapshots, live quotes and 275 datasets.
+- [Taiwan Market Recap](https://cubelv.com/en/mcp/taiwan-market-recap/) `https://app-api.cubelv.com/mcp/taiwan-market-recap`
+  [![Taiwan Market Recap MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-market-recap/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-market-recap)
+  🔐 - Daily Taiwan stock market recap: TAIEX move, stocks and sectors behind it, breadth, turnover.
+- [Taiwan Market Themes](https://cubelv.com/en/mcp/taiwan-market-themes/) `https://app-api.cubelv.com/mcp/taiwan-market-themes`
+  [![Taiwan Market Themes MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-market-themes/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-market-themes)
+  🔐 - Taiwan's strongest industries and concept stock themes each day, with member stocks.
+- [Taiwan Options](https://cubelv.com/en/mcp/taiwan-options/) `https://app-api.cubelv.com/mcp/taiwan-options`
+  [![Taiwan Options MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-options/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-options)
+  🔐 - Taiwan index support, resistance, volatility and expected range from TAIEX options.
+- [Taiwan Portfolio](https://cubelv.com/en/mcp/taiwan-portfolio/) `https://app-api.cubelv.com/mcp/taiwan-portfolio`
+  [![Taiwan Portfolio MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-portfolio/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-portfolio)
+  🔐 - Track Taiwan stock and ETF holdings with cost and profit, and paper trade with virtual money.
+- [Taiwan Receipt Lottery](https://cubelv.com/en/mcp/taiwan-receipt-lottery/) `https://app-api.cubelv.com/mcp/taiwan-receipt-lottery`
+  [![Taiwan Receipt Lottery MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-receipt-lottery/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-receipt-lottery)
+  🔓 - Taiwan receipt lottery in English: winning numbers, receipt checks, prize amounts, claim periods.
+- [Taiwan Stock Futures](https://cubelv.com/en/mcp/taiwan-stock-futures/) `https://app-api.cubelv.com/mcp/taiwan-stock-futures`
+  [![Taiwan Stock Futures MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stock-futures/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stock-futures)
+  🔐 - Taiwan single stock and ETF futures compared with the stock price: gap, margin and history.
 - [Taiwan Stocks](https://cubelv.com/en/mcp/taiwan-stocks/) `https://app-api.cubelv.com/mcp/taiwan-stocks`
   [![Taiwan Stocks MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stocks/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stocks)
-  🔓 - Taiwan stock data in English: TWSE/TPEx quotes, institutional flows, filings, revenue, dividends.
+  🔐 - Taiwan stock data in English: closing prices, flows, filings, revenue, dividends, screens, alerts.
 - [Tapetide](https://tapetide.com/mcp) `https://mcp.tapetide.com/mcp`
   [![Tapetide MCP connector](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp)
   🔐 - Indian stock market research: NSE and BSE quotes, financials, 326-ratio screener, FII/DII flows, options and filings.
@@ -3073,9 +3100,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [skanfirmy](https://skanfirmy.pl) `https://skanfirmy.pl/mcp`
   [![skanfirmy MCP connector](https://glama.ai/mcp/connectors/io.github.bartosz-kuc/skanfirmy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bartosz-kuc/skanfirmy)
   🔓 - Verify Polish companies by NIP, KRS or REGON, plus the VAT white list and EU VAT via VIES.
-- [Taiwan Gold Price](https://cubelv.com/en/mcp/taiwan-gold-price/) `https://app-api.cubelv.com/mcp/taiwan-gold-price`
-  [![Taiwan Gold Price MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gold-price/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gold-price)
-  🔓 - Gold price in Taiwan per gram, qian, tael and ounce, the value of your gold, history and alerts.
 - [VoxOdds](https://voxodds.com) `https://voxodds.com/mcp`
   [![VoxOdds MCP connector](https://glama.ai/mcp/connectors/com.voxodds/voxodds/badges/score.svg)](https://glama.ai/mcp/connectors/com.voxodds/voxodds)
   🔓 - Live Polymarket and Kalshi odds, executable quotes with fees, and pre-bet EV checks.
@@ -3181,7 +3205,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Restaurants, markets and street food in 200+ cities, plus food festivals and bookable tours.
 - [Taiwan Restaurants](https://cubelv.com/en/mcp/taiwan-restaurants/) `https://app-api.cubelv.com/mcp/taiwan-restaurants`
   [![Taiwan Restaurants MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-restaurants/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-restaurants)
-  🔓 - Taiwan restaurants in English: by area, cuisine, price, occasion; phones, websites, hours, map links.
+  🔓 - Restaurants in Taiwan by area, cuisine, price and occasion, with phones, websites and hours.
 - [Ullas Opskrifter](https://ullasopskrifter.dk) `https://ullasopskrifter.dk/mcp`
   [![Ullas Opskrifter MCP connector](https://glama.ai/mcp/connectors/dk.ullasopskrifter/recipes/badges/score.svg)](https://glama.ai/mcp/connectors/dk.ullasopskrifter/recipes)
   🔓 - Search and read Danish recipes, ingredients and categories; read-only.
@@ -3367,7 +3391,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Read your own Splyt workouts, personal records, training plan, habits and sleep (read-only).
 - [Taiwan Clinics Open Now](https://cubelv.com/en/mcp/taiwan-clinics/) `https://app-api.cubelv.com/mcp/taiwan-clinics`
   [![Taiwan Clinics Open Now MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-clinics/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-clinics)
-  🔓 - Taiwan clinics and pharmacies open now, weekly sessions, funded vaccine sites and eligibility.
+  🔓 - Clinics and pharmacies in Taiwan open now, by area and specialty, and where to get vaccinated.
 - [Taiwan Food Nutrition](https://cubelv.com/en/mcp/taiwan-food-nutrition/) `https://app-api.cubelv.com/mcp/taiwan-food-nutrition`
   [![Taiwan Food Nutrition MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-food-nutrition/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-food-nutrition)
   🔓 - Calories and nutrients of Taiwanese dishes and foods, plus a food log of what you eat each day.
@@ -6248,7 +6272,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 - [Taiwan Address](https://cubelv.com/en/mcp/taiwan-address/) `https://app-api.cubelv.com/mcp/taiwan-address`
   [![Taiwan Address MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-address/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-address)
-  🔓 - Taiwan addresses between Chinese and English: postal format, postcodes, road checks, up to 100 at once.
+  🔓 - Taiwan addresses between Chinese and English, with Chunghwa Post spellings, postcodes and roads.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
@@ -6469,7 +6493,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Gasoline and diesel prices in Taiwan, next week's change, history, gas stations and alerts.
 - [Taiwan Parking](https://cubelv.com/en/mcp/taiwan-parking/) `https://app-api.cubelv.com/mcp/taiwan-parking`
   [![Taiwan Parking MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-parking/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-parking)
-  🔓 - Taiwan car parks with live spaces and cost estimates; EV chargers with live connector status.
+  🔓 - Parking in Taiwan with live spaces and costs, and EV chargers available now, near any place.
 - [Taiwan Trails](https://cubelv.com/en/mcp/taiwan-trails/) `https://app-api.cubelv.com/mcp/taiwan-trails`
   [![Taiwan Trails MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-trails/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-trails)
   🔓 - Taiwan hiking trail closures, difficulty and mountain hut beds left by date, with alerts.
