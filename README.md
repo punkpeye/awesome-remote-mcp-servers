@@ -4604,6 +4604,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RaoMusic](https://www.raomusic.com/plugin) `https://www.raomusic.com/api/mcp`
   [![RaoMusic MCP connector](https://glama.ai/mcp/connectors/io.github.raomusic/raomusic/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.raomusic/raomusic)
   🔐 - Generate full songs with vocals, instrumentals and sound effects from text, quoted in credits first.
+- [RecDou Live Replay & Transcript Archive](https://recdou.com/?lang=en) `https://mcp.recdou.com/mcp`
+  [![RecDou Live Replay & Transcript Archive MCP connector](https://glama.ai/mcp/connectors/com.recdou.mcp/live-replay/badges/score.svg)](https://glama.ai/mcp/connectors/com.recdou.mcp/live-replay)
+  🔓 - Check TikTok & Douyin LIVE status, 7-day schedules, plans, and generate cloud recording setup links.
 - [Revid](https://www.revid.ai/mcp) `https://www.revid.ai/api/mcp`
   [![Revid MCP connector](https://glama.ai/mcp/connectors/ai.revid/revid/badges/score.svg)](https://glama.ai/mcp/connectors/ai.revid/revid)
   🔐 - Research what goes viral, make finished short-form videos and post them to TikTok, YouTube, Instagram and X.
