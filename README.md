@@ -4291,6 +4291,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vaneform](https://vaneform.com/docs/api) `https://vaneform.com/mcp`
   [![Vaneform MCP connector](https://glama.ai/mcp/connectors/io.github.jiangqizheng/vaneform-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jiangqizheng/vaneform-mcp)
   🔓 - Free website traffic lookups: monthly visits, sources, countries and domain compares.
+- [Verpeak](https://verpeak.com) `https://verpeak.com/api/mcp`
+  [![Verpeak MCP connector](https://glama.ai/mcp/connectors/com.verpeak/verpeak/badges/score.svg)](https://glama.ai/mcp/connectors/com.verpeak/verpeak)
+  🔑 - Query AI search visibility, Wilson bounds, claim verdicts, pricing drift, and GEO fix packs across 10 engines.
 - [VertoDigital](https://vertodigital.com) `https://mcp.vertodigital.com/mcp`
   [![VertoDigital MCP Server MCP connector](https://glama.ai/mcp/connectors/com.vertodigital/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vertodigital/mcp)
   🔓 - B2B pipeline marketing agency: match challenges to services, search case studies, read pages, send enquiries.
