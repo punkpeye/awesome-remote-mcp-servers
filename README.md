@@ -3221,6 +3221,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Foundplay](https://foundplay.io/connect) `https://foundplay.io/mcp`
   [![Foundplay MCP connector](https://glama.ai/mcp/connectors/io.foundplay/foundplay/badges/score.svg)](https://glama.ai/mcp/connectors/io.foundplay/foundplay)
   🔓 - Search free indie browser games by genre, phone support or multiplayer, with a link to each game's page.
+- [Game Sound Effects](https://anvolworks.com/games/) `https://anvolworks.com/games/mcp`
+  [![Game Sound Effects MCP connector](https://glama.ai/mcp/connectors/io.github.ChrisWu132/game-sound-effects/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ChrisWu132/game-sound-effects)
+  🔓 - Get a matching set of CC0 game sounds in one style, with MP3 links and one download command.
 - [gamecollecting.app](https://gamecollecting.app/ai) `https://gamecollecting.app/mcp`
   [![gamecollecting.app MCP connector](https://glama.ai/mcp/connectors/app.gamecollecting/price-guide/badges/score.svg)](https://glama.ai/mcp/connectors/app.gamecollecting/price-guide)
   🔓 - Accurate price guides and valuations for over 100,000 games and 190,000 editions, from completed sales.
