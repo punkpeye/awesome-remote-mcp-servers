@@ -3047,7 +3047,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vérif Entreprise FR](https://api-production-24833.up.railway.app) `https://api-production-24833.up.railway.app/mcp`
   [![Vérif Entreprise FR MCP connector](https://glama.ai/mcp/connectors/app.railway.up.api-production-24833/verif-entreprise-fr/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.api-production-24833/verif-entreprise-fr)
   🔓 - Verify French companies by SIREN: legal status, BODACC insolvency proceedings and RGE certifications, paid via x402.
-- [Vesper by SypherScore](https://sypherscore.com/mcp) `https://sypherscore.com/mcp`
+- [Vesper by SypherScore](https://sypherscore.com/mcp) `https://sypherscore.com/api/mcp`
+  [![Vesper by SypherScore MCP connector](https://glama.ai/mcp/connectors/com.sypherscore/vesper-by-sypher-score/badges/score.svg)](https://glama.ai/mcp/connectors/com.sypherscore/vesper-by-sypher-score)
   🔓 - Read-only perpetual DEX funding rates across 29 exchanges, QFEX $1M CPM execution benchmarks, and non-custodial bot mode discovery ($1.26B+ DeFiLlama tracked volume).
 - [VetAgent](https://vetagent.dev) `https://vetagent.dev/mcp`
   [![VetAgent MCP connector](https://glama.ai/mcp/connectors/dev.vetagent/vetagent/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vetagent/vetagent)
