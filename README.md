@@ -1213,6 +1213,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Push CSV, JSON or Parquet from an agent and get a link a human can explore with filters, SQL and charts.
 
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
+- [dwb-bridge](https://getdwb.com/mcp) `https://getdwb.com/mcp`
+  🔑 - Remote Streamable HTTP MCP server & 10 MB auditable Go local host (`vesofts/dwb`) that lets US VPS or cloud coding agents (Claude Code, Codex CLI, Cursor) edit files and run commands on your Mac, Linux servers, Raspberry Pi, and NAS without SSH or file sync, with Web Console approvals and red-green diffs.
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
   [![402cron MCP connector](https://glama.ai/mcp/connectors/com.402cron/402cron/badges/score.svg)](https://glama.ai/mcp/connectors/com.402cron/402cron)
   🔓 - Paid cron for AI agents; paying with x402 USDC on Base issues a management token.
