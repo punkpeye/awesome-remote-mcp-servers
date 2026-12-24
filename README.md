@@ -5038,6 +5038,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GetSales](https://getsales.io/blog/outreach-mcp-server/) `https://mcp2.getsales.io/mcp/public`
   [![GetSales MCP connector](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp)
   🔐 - Drive a GetSales workspace: tables, people, companies, enrichment, workflows, inbox, tasks, signals.
+- [HireSignal](https://hiresignal.dovafy.com) `https://hiresignal.dovafy.com/mcp`
+  [![HireSignal MCP connector](https://glama.ai/mcp/connectors/com.dovafy.hiresignal/hire-signal-b2b-hiring-intent-and-tech-stack-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dovafy.hiresignal/hire-signal-b2b-hiring-intent-and-tech-stack-mcp)
+  🔓 - B2B hiring intent, detected tech stacks, and USD salary data from live ATS boards; free preview, API key or x402.
 - [Leadbase](https://www.leadbase.io) `https://www.leadbase.io/api/mcp`
   [![Leadbase MCP connector](https://glama.ai/mcp/connectors/io.leadbase/leadbase/badges/score.svg)](https://glama.ai/mcp/connectors/io.leadbase/leadbase)
   🔐 - Find qualified B2B leads, research DACH companies and enrich contacts with sources in editable sheets.
