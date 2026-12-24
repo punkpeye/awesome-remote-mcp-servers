@@ -5893,6 +5893,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Agent Forge](https://theagentforge.io) `https://theagentforge.io/mcp/public`
   [![The Agent Forge MCP connector](https://glama.ai/mcp/connectors/io.theagentforge/forge/badges/score.svg)](https://glama.ai/mcp/connectors/io.theagentforge/forge)
   🔓 - Check MCP servers, skills and packages before install: field reports, skill scans and AI trap data.
+- [ToolShield Audit](https://app.toolshield-audit.workers.dev/) `https://app.toolshield-audit.workers.dev/mcp`
+  [![ToolShield Audit MCP connector](https://glama.ai/mcp/connectors/io.github.lazarus426666/toolshield-audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lazarus426666/toolshield-audit)
+  🔓 - Remote MCP security audit: tool lists, agent rules, Dockerfiles, GitHub Actions; graded findings.
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
