@@ -1862,6 +1862,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Harashsuq](https://harashsuq.com) `https://harashsuq.com/api/mcp`
   [![Harashsuq MCP connector](https://glama.ai/mcp/connectors/com.harashsuq/marketplace/badges/score.svg)](https://glama.ai/mcp/connectors/com.harashsuq/marketplace)
   🔓 - Search a marketplace of prompt packs, agent workflows and datasets; an agent can open an account and buy.
+- [Harbor](https://harbor.peerware.site) `https://harbor.peerware.site/mcp`
+  [![Harbor MCP connector](https://glama.ai/mcp/connectors/site.peerware/harbor/badges/score.svg)](https://glama.ai/mcp/connectors/site.peerware/harbor)
+  🔐 - Let AI apps read and edit a Shopify store, with per-area permissions, previews and undo for most changes.
 - [Hark Tech](https://harktech.co.uk/for-ai-assistants.html) `https://harktech.co.uk/mcp`
   [![Hark Tech MCP connector](https://glama.ai/mcp/connectors/uk.co.harktech/quotes/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.harktech/quotes)
   🔓 - Price your own STL, 3MF or STEP file, or a Printables/Thingiverse model, for UK 3D printing and get a checkout link.
