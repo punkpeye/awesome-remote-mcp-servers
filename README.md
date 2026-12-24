@@ -1747,6 +1747,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
+- [x402 OpenAPI MCP Converter](https://x402-openapi-mcp-converter-production.up.railway.app) `https://x402-openapi-mcp-converter-production.up.railway.app/mcp`
+  [![x402 OpenAPI MCP Converter MCP connector](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-openapi-mcp-converter/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-openapi-mcp-converter)
+  🔓 - Convert OpenAPI 3.0/3.1 specs into StoreGate-compliant MCP tool definitions with strict schemas and annotations over Streamable HTTP MCP and x402 ($0.001 Base USDC).
 - [XF Model Source](https://xfms.xpansion.dev) `https://xfms.xpansion.dev/mcp`
   [![XF Model Source MCP connector](https://glama.ai/mcp/connectors/dev.xpansion/xfms/badges/score.svg)](https://glama.ai/mcp/connectors/dev.xpansion/xfms)
   🔓 - Finds what an AI job needs, shortlists from 450+ OpenRouter models, and tests the best on your tasks.
