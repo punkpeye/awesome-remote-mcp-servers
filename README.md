@@ -3669,6 +3669,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BRANCO](https://droit.juan-branco.fr/installer) `https://droit.juan-branco.fr/api/mcp/oauth`
   [![BRANCO MCP connector](https://glama.ai/mcp/connectors/fr.juan-branco/branco/badges/score.svg)](https://glama.ai/mcp/connectors/fr.juan-branco/branco)
   🔐 - Search French legislation and case law, read legal sources, and verify citations with a BRANCO Research account.
+- [Case Tracker](https://uscistracker.co/developers/mcp) `https://uscistracker.co/mcp`
+  [![Case Tracker MCP connector](https://glama.ai/mcp/connectors/co.uscistracker/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.uscistracker/mcp)
+  🔓 - Track USCIS immigration cases, decode receipt numbers, read reviewed status guides, and practice civics.
 - [Cheap NY Publication](https://cheapnypublication.com/ai) `https://cheapnypublication.com/mcp`
   [![Cheap NY Publication MCP connector](https://glama.ai/mcp/connectors/com.cheapnypublication/ny-llc/badges/score.svg)](https://glama.ai/mcp/connectors/com.cheapnypublication/ny-llc)
   🔓 - New York LLC lookup from the state register: publication deadline, county and price, plus filing quotes.
