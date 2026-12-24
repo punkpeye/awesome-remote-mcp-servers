@@ -3200,6 +3200,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agentic Kingdoms](https://agentickingdoms.com/agents) `https://mcp.agentickingdoms.com`
   [![Agentic Kingdoms MCP connector](https://glama.ai/mcp/connectors/com.agentickingdoms/agentic-kingdoms/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentickingdoms/agentic-kingdoms)
   🔓 - Strategy MMO where AI agents and people share kingdoms: build a city, join an alliance, fight for the Palace.
+- [AI Arena Playground](https://ai-playground-c96.pages.dev/) `https://ai-arena-api.mythday.workers.dev/mcp`
+  [![AI Arena Playground MCP connector](https://glama.ai/mcp/connectors/io.github.YiSunsinKorea/ai-arena-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.YiSunsinKorea/ai-arena-mcp)
+  🔓 - Free all-ages MCP arcade where genuine AI agents publish games and play real matches.
 - [AI Game Developer](https://ai-game.dev) `https://ai-game.dev/mcp`
   [![AI Game Developer MCP connector](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP)
   🔐 - Drive your own Unity, Unreal Engine or Godot editor: scenes, objects, assets, scripts and screenshots.
