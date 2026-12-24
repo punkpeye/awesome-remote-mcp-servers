@@ -892,6 +892,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Groundmail](https://groundmail.dev) `https://mcp.groundmail.dev/mcp`
   [![Groundmail MCP connector](https://glama.ai/mcp/connectors/io.github.Groundmail/groundmail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Groundmail/groundmail)
   🔐 - Send transactional email, check delivery, and set up sending domains, templates and webhooks.
+- [Hasos](https://hasos.com.br/produto/agente-de-ia-liga-pelo-whatsapp) `https://api.hasos.com.br/mcp`
+  [![Hasos MCP connector](https://glama.ai/mcp/connectors/br.com.hasos/whatsapp-calls/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.hasos/whatsapp-calls)
+  🔓 🔑 - Make and receive WhatsApp voice calls from a business's existing number: link numbers by QR, AI-agent calls, call history, recordings and transcripts.
 - [inboxmcp](https://inboxmcp.ai) `https://app.inboxmcp.ai/mcp`
   [![inboxmcp MCP connector](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp)
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
