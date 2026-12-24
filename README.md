@@ -2914,7 +2914,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Live cross-network DeFi data: chains, tokens, swap quotes, money market rates, intent lookups and SDK docs.
 - [Sorgera E-Invoicing](https://services.sorgera.com/docs/agents) `https://services.sorgera.com/api/mcp`
   [![Sorgera E-Invoicing MCP connector](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp)
-  🔓 - Validate Peppol, PINT, ZUGFeRD, Factur-X and KSeF e-invoices (API key); free Peppol lookup and credit rates.
+  🔓 - Validate Peppol, PINT, ZUGFeRD 2.5/2.6, Factur-X 1.09/1.10, KSeF FA(3) and Spain Facturae 3.2.2 / Veri*Factu e-invoices (16 tools, API key); free Peppol lookup and credit rates.
 - [SpainCompanyAPI](https://spaincompanyapi.com/docs#mcp) `https://apiempresas.es/api/mcp`
   [![SpainCompanyAPI MCP connector](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas)
   🔓 - Spanish company lookup by tax ID: status, legal form, LEI, revoked tax IDs; KYB and sanctions with an API key.
