@@ -1225,6 +1225,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Aeon](https://www.aeon.fun/connect) `https://www.aeon.fun/connect/mcp`
   [![Aeon MCP connector](https://glama.ai/mcp/connectors/fun.aeon/aeon/badges/score.svg)](https://glama.ai/mcp/connectors/fun.aeon/aeon)
   🔐 - Run and manage your Aeon autonomous agent on GitHub Actions: skills, runs, memory, strategy and settings.
+- [Agent Spec Diff](https://agent-spec-diff-production.up.railway.app) `https://agent-spec-diff-production.up.railway.app/mcp`
+  [![Agent Spec Diff MCP connector](https://glama.ai/mcp/connectors/io.github.epistemedeus/agent-spec-diff/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.epistemedeus/agent-spec-diff)
+  🔓 - Detect breaking semantic changes between OpenAPI 3.x specs and MCP tool manifests with CI-ready remediation patches.
 - [Agent Stack Directory](https://agentstackdirectory.com) `https://agentstackdirectory.com/mcp`
   [![Agent Stack Directory MCP connector](https://glama.ai/mcp/connectors/com.agentstackdirectory/agent-stack-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentstackdirectory/agent-stack-directory)
   🔓 - Search, inspect and compare infrastructure tools for AI agents: browsers, sandboxes, memory, search APIs and more.
