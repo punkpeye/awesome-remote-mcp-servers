@@ -5864,6 +5864,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ScanMalware](https://scanmalware.com) `https://mcp.scanmalware.com/mcp`
   [![ScanMalware MCP connector](https://glama.ai/mcp/connectors/com.scanmalware.mcp/scanmalware-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.scanmalware.mcp/scanmalware-mcp)
   🔓 - Scan URLs in a sandboxed browser and pivot across past scans by domain, IP, ASN or fingerprint.
+- [Scanpane](https://scanpane.com) `https://scanpane.com/api/mcp`
+  [![Scanpane MCP connector](https://glama.ai/mcp/connectors/com.scanpane/scanpane/badges/score.svg)](https://glama.ai/mcp/connectors/com.scanpane/scanpane)
+  🔓 - Passive 25s pre-launch security, privacy, SEO/AI-search, and buyer-readiness website audit.
 - [Scavenger Security Labs](https://api.leanupjs.org/) `https://api.leanupjs.org/mcp`
   [![Scavenger Security Labs MCP connector](https://glama.ai/mcp/connectors/org.leanupjs.api/scavenger-security-labs/badges/score.svg)](https://glama.ai/mcp/connectors/org.leanupjs.api/scavenger-security-labs)
   🔓 - Run 8 read-only Web3, Solana/EVM token, URL, supply-chain, MCP, and DNS security scanners over x402.
