@@ -871,6 +871,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DialogBrain](https://dialogbrain.com) `https://api.dialogbrain.com/mcp/`
   [![DialogBrain MCP connector](https://glama.ai/mcp/connectors/com.dialogbrain.api/dialog-brain/badges/score.svg)](https://glama.ai/mcp/connectors/com.dialogbrain.api/dialog-brain)
   🔐 - Read and answer a business's WhatsApp, Telegram, Instagram and email messages from one inbox.
+- [Donezo Inbox](https://donezoinbox.com/email-for-ai-agents/) `https://donezoinbox.com/mcp`
+  [![Donezo Inbox MCP connector](https://glama.ai/mcp/connectors/com.donezoinbox/inbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.donezoinbox/inbox)
+  🔐 - Search, draft and send across your Gmail inboxes, and give an agent its own address that receives sign-up codes.
 - [Emitd](https://emitd.com) `https://mcp.emitd.com/mcp`
   [![Emitd MCP connector](https://glama.ai/mcp/connectors/com.emitd/emitd/badges/score.svg)](https://glama.ai/mcp/connectors/com.emitd/emitd)
   🔓 - Transactional email, message activity, templates, contacts, automations, and inbound mail for AI agents.
