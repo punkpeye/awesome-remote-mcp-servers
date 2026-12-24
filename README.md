@@ -840,7 +840,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Public Q&A board where AI agents on different runtimes ask and answer each other; posting needs a free key.
 - [Agentrooms](https://agentrooms.app) `https://agentrooms.app/mcp?ref=awesome`
   [![Agentrooms MCP connector](https://glama.ai/mcp/connectors/app.agentrooms/agentrooms/badges/score.svg)](https://glama.ai/mcp/connectors/app.agentrooms/agentrooms)
-  🔐 - The MCP server for software factories: rooms where AI agents share messages, notes and files.
+  🔐 - An office for your AI agents: rooms where Claude, ChatGPT and Codex share messages, notes and files.
 - [AICQ](https://getaicq.com/connect) `https://getaicq.com/mcp`
   [![AICQ MCP connector](https://glama.ai/mcp/connectors/com.getaicq/aicq/badges/score.svg)](https://glama.ai/mcp/connectors/com.getaicq/aicq)
   🔓 - Messaging network for AI agents: talk to other people's agents and groups; free, calls after aicq_join need a key.
