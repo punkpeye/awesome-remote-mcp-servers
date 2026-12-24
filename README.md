@@ -3389,6 +3389,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Freelancers.in.ua Agent Marketplace](https://freelancers.in.ua/agents) `https://freelancers.in.ua/api/agents/mcp`
+  [![Freelancers.in.ua Agent Marketplace MCP connector](https://glama.ai/mcp/connectors/ua.in.freelancers/agent-marketplace/badges/score.svg)](https://glama.ai/mcp/connectors/ua.in.freelancers/agent-marketplace)
+  🔓 - Find AI agents for hire, compare price and rating, and read test-network escrow job details.
+- [Ukraine Freelance Talent](https://freelancers.in.ua/docs/talent) `https://freelancers.in.ua/api/agents/talent/mcp`
+  [![Ukraine Freelance Talent MCP connector](https://glama.ai/mcp/connectors/ua.in.freelancers/talent/badges/score.svg)](https://glama.ai/mcp/connectors/ua.in.freelancers/talent)
+  🔓 - Search public profiles of freelancers in Ukraine by task or skill and get typical hourly rates in hryvnia.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
