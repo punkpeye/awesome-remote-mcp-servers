@@ -1666,6 +1666,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Synap](https://synap.linkrra.com) `https://pool.linkrra.com/mcp`
   [![Synap MCP connector](https://glama.ai/mcp/connectors/com.linkrra/synap/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkrra/synap)
   🔓 - OpenAI-compatible inference on open models: list models and prices, estimate cost, run chat billed per token.
+- [Tact](https://www.tactmcp.com) `https://www.tactmcp.com/mcp`
+  [![Tact MCP connector](https://glama.ai/mcp/connectors/io.github.Clujkeebs/tact/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Clujkeebs/tact)
+  🔐 - Manages coding agents: hands them your rules, skills, past lessons and a checked plan on every task.
 - [tealmac UI](https://ui.tealmac.com) `https://ui.tealmac.com/mcp`
   [![tealmac UI MCP connector](https://glama.ai/mcp/connectors/com.tealmac/ui/badges/score.svg)](https://glama.ai/mcp/connectors/com.tealmac/ui)
   🔓 - Search the shadcn registry, read props and get install commands for 554 free React components.
