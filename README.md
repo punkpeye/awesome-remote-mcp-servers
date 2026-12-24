@@ -1049,6 +1049,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GoodBarber](https://www.goodbarber.com/mcp/) `https://mcp.goodbarber.dev/mcp/sse`
   [![GoodBarber MCP connector](https://glama.ai/mcp/connectors/dev.goodbarber/goodbarber-public-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.goodbarber/goodbarber-public-mcp)
   🔐 - Manage a GoodBarber no-code app: content, push notifications, shop orders, members, and analytics.
+- [Idun Blue](https://idunblue.com/en/help/local-ai-developers/) `https://api.idun.blue/mcp`
+  [![Idun Blue MCP connector](https://glama.ai/mcp/connectors/blue.idun/idun-blue/badges/score.svg)](https://glama.ai/mcp/connectors/blue.idun/idun-blue)
+  🔐 - Build and edit websites, courses, offers and email series in an Idun Blue workspace, with drafts and approvals.
 - [INKFLOW](https://inkflowstudio.org) `https://api.inkflowstudio.org/api/mcp`
   [![INKFLOW MCP connector](https://glama.ai/mcp/connectors/org.inkflowstudio/inkflow/badges/score.svg)](https://glama.ai/mcp/connectors/org.inkflowstudio/inkflow)
   🔓 - Writes complete books, series, manuals and translations, plus TikTok/YouTube promo videos; free Chapter 1 with no key.
