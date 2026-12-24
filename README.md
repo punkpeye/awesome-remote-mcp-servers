@@ -1345,6 +1345,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Public discovery; authenticated tools evaluate/read/export. $10/1,000 completed records. EU27/UK/US pilot; no execution.
 - [DeepWiki](https://deepwiki.com) `https://mcp.deepwiki.com/mcp`
   🔓 - Ask questions about any public GitHub repository's generated wiki.
+- [DemoÚčet](https://demoucet.cz/en/docs/mcp) `https://demoucet.cz/mcp`
+  [![DemoÚčet MCP connector](https://glama.ai/mcp/connectors/cz.demoucet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/cz.demoucet/mcp)
+  🔓 - Free financial sandbox for AI agents: buy and sell assets in virtual accounts without real money.
 - [DevKit quick-tools](https://devkit.bigfloppy.net) `https://devkit.bigfloppy.net/mcp`
   [![DevKit quick-tools MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.devkit/devkit/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.devkit/devkit)
   🔓 - Free base64, hash, slug, UUID, timestamp and URL-encoding tools with a JSON API; no signup, 60 req/min per IP.
