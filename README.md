@@ -575,6 +575,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pixohub](https://pixohub.com/developers) `https://mcp.pixohub.com/mcp`
   [![Pixohub MCP connector](https://glama.ai/mcp/connectors/io.github.MonsterInstitute/pixohub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MonsterInstitute/pixohub)
   🔓 - Platform image sizes and upload limits from official sources, image format advice and measured compression tests.
+- [PlantMorph](https://plantmorph.com/assistants-ia) `https://plantmorph.com/mcp`
+  [![PlantMorph MCP connector](https://glama.ai/mcp/connectors/io.github.pollenetpixels/plantmorph/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pollenetpixels/plantmorph)
+  🔓 - Search 570 real plant species, get free GLB models at real scale, and compose garden planting plans.
 - [ProfessionalHeadshot.io](https://professionalheadshot.io) `https://professionalheadshot.io/api/mcp`
   [![ProfessionalHeadshot.io MCP connector](https://glama.ai/mcp/connectors/io.professionalheadshot/professionalheadshot/badges/score.svg)](https://glama.ai/mcp/connectors/io.professionalheadshot/professionalheadshot)
   🔓 - Official LinkedIn, Slack and GitHub profile photo specs with sources, headshot style guides and a free headshot audit.
