@@ -2299,6 +2299,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [American Default Research](https://americandefault.org/press/mcp/) `https://mcp.americandefault.org/mcp`
   [![American Default Research MCP connector](https://glama.ai/mcp/connectors/org.americandefault/research/badges/score.svg)](https://glama.ai/mcp/connectors/org.americandefault/research)
   🔓 - Read-only U.S. household-finance indicators, county distress scorecards and the American Distress Index, with citations.
+- [Analogues](https://analogues.com/ai-connector/) `https://analogues.com/app/api/mcp/public`
+  [![Analogues MCP connector](https://glama.ai/mcp/connectors/com.analogues/market-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.analogues/market-research)
+  🔓 - Free read-only EOD US market regime, 11 sectors, dealer gamma, max pain and IV across 100+ tickers.
 - [Ankr Agent RPC](https://www.ankr.com/web3-api/agent-rpc/) `https://mcp.ankr.com/rpc`
   [![Ankr Agent RPC MCP connector](https://glama.ai/mcp/connectors/io.github.w3tech/agent-rpc-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.w3tech/agent-rpc-mcp)
   🔓 - Read chain data on 200+ networks and Sui: logs, balances, NFTs, decoded calls. Ankr API key, or pay per call via x402.
