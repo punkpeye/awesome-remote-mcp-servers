@@ -6111,7 +6111,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - YouTube research: channel and video stats, transcripts, outlier videos, viral title formats and competitor tracking.
 - [TubeMetrix](https://tubemetrix.net/mcp) `https://tubemetrix.net/api/mcp`
   [![TubeMetrix MCP connector](https://glama.ai/mcp/connectors/net.tubemetrix/tubemetrix/badges/score.svg)](https://glama.ai/mcp/connectors/net.tubemetrix/tubemetrix)
-  🔐 - Fetch YouTube comments, live chat, replies, transcripts, and video/channel metadata for AI analysis.
+  🔓 - Fetch YouTube comments, live chat, replies, transcripts, and video/channel metadata for AI analysis.
 - [TweetAPI](https://tweetapi.com/mcp) `https://mcp.tweetapi.com/mcp`
   [![TweetAPI MCP connector](https://glama.ai/mcp/connectors/com.tweetapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tweetapi/mcp)
   🔐 - Read-only Twitter data: search tweets, profiles, followers, lists, communities and Spaces.
