@@ -5281,6 +5281,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [call402](https://call402.com) `https://call402.com/mcp`
   [![call402 MCP connector](https://glama.ai/mcp/connectors/io.github.lgs1520/call402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lgs1520/call402)
   🔓 - MCP access to structured data utilities and 12 x402 pay-per-call API endpoints on Base.
+- [CapsuleNet B2A Business Directory](https://mesh.dabyte.ai/aeo) `https://mesh.dabyte.ai/mcp`
+  [![CapsuleNet MCP connector](https://glama.ai/mcp/connectors/ai.dabyte.mesh/capsulenet/badges/score.svg)](https://glama.ai/mcp/connectors/ai.dabyte.mesh/capsulenet)
+  🔓 - Search 100,000+ 6-layer business capsules (Global and RF), B2B pricing tiers, SLA compliance and discounts.
+
 - [CareJobs.Now](https://carejobs.now/data) `https://carejobs.now/api/mcp`
   [![CareJobs.Now MCP connector](https://glama.ai/mcp/connectors/now.carejobs/healthcare-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/now.carejobs/healthcare-jobs)
   🔓 - Search 170,000+ open US healthcare jobs at 258 hospitals and health systems, with the pay each one posts.
