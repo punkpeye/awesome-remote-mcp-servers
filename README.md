@@ -6684,6 +6684,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NeoMind](https://neomindhub.com) `https://app.neomindhub.com/mcp`
   [![NeoMind MCP connector](https://glama.ai/mcp/connectors/com.neomindhub.app/neo-mind/badges/score.svg)](https://glama.ai/mcp/connectors/com.neomindhub.app/neo-mind)
   🔐 - Get briefings, review leads and enquiries, ask AI employees, and approve or reject their work in NeoMind.
+- [Nest](https://nest.scales.baby/docs/) `https://nest.scales.baby/mcp`
+  [![Nest MCP connector](https://glama.ai/mcp/connectors/io.github.scales-baby/nest/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.scales-baby/nest)
+  🔐 - Save weekly goals, tasks and promises, find them again in a new chat, and run timed focus sessions.
 - [NoClick](https://www.noclick.com/mcp) `https://api.noclick.io/mcp`
   [![NoClick MCP connector](https://glama.ai/mcp/connectors/io.github.noclickapp/noclick/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.noclickapp/noclick)
   🔐 - Build, run, and monitor workflows and background AI agents across connected apps.
