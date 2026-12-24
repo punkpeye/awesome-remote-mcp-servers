@@ -4024,6 +4024,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![How It Spread MCP connector](https://glama.ai/mcp/connectors/com.howitspread/howitspread/badges/score.svg)](https://glama.ai/mcp/connectors/com.howitspread/howitspread)
   🔓 - Viral marketing precedents with dated, sourced spread timelines and a Spread Score. No sign-in.
 
+- [Hyper Ads](https://www.hyperfx.ai/mcp) `https://backend.hyperfx.ai/mcp/`
+  [![Hyper Ads MCP connector](https://glama.ai/mcp/connectors/ai.hyperfx/hyper-ads/badges/score.svg)](https://glama.ai/mcp/connectors/ai.hyperfx/hyper-ads)
+  🔐 - Create, launch and optimize ads across 10+ ad platforms with AI agents and 200+ marketing tools and skills.
+
 - [iMario](https://imario.ai) `https://mcp.imario.ai/mcp`
   [![iMario MCP connector](https://glama.ai/mcp/connectors/ai.imario/imario/badges/score.svg)](https://glama.ai/mcp/connectors/ai.imario/imario)
   🔐 - Ask synthetic audiences built from real people how they react to copy, pages, prices and images.
