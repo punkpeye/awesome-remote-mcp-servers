@@ -1958,6 +1958,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Store Canary](https://storecanary.app/mcp) `https://mcp.storecanary.app/mcp`
   [![Store Canary MCP connector](https://glama.ai/mcp/connectors/io.github.erikras/store-canary/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.erikras/store-canary)
   🔓 - Free read-only WooCommerce store checks: SSL, exposed files, SEO basics, speed, products and store policies.
+- [Taiwan Deals](https://cubelv.com/en/mcp/taiwan-deals/) `https://app-api.cubelv.com/mcp/taiwan-deals`
+  [![Taiwan Deals MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-deals/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-deals)
+  🔓 - Taiwan price drops across online stores against recorded prices, and checks whether a price is a good one.
+- [Taiwan Price Compare](https://cubelv.com/en/mcp/taiwan-price-compare/) `https://app-api.cubelv.com/mcp/taiwan-price-compare`
+  [![Taiwan Price Compare MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-price-compare/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-price-compare)
+  🔓 - Taiwan online store prices for a model or product: cheapest store, price history, price alerts with sign-in.
+- [Taiwan Product Rankings](https://cubelv.com/en/mcp/taiwan-product-rankings/) `https://app-api.cubelv.com/mcp/taiwan-product-rankings`
+  [![Taiwan Product Rankings MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-product-rankings/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-product-rankings)
+  🔓 - Taiwan product rankings in 100 categories: ratings, reviews, today's lowest price, sources.
 - [teas.co.uk](https://teas.co.uk/ai/) `https://teas.co.uk/mcp`
   [![teas.co.uk MCP connector](https://glama.ai/mcp/connectors/uk.co.teas/shop/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.teas/shop)
   🔓 - Search, compare and buy tea, coffee and hot chocolate from a UK shop; sign in to track orders.
