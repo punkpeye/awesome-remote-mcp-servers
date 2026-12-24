@@ -459,6 +459,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎨 <a name="art--design"></a>Art & Design
 
+- [2dto3D](https://2dto3d.app/docs/mcp) `https://mcp.2dto3d.app/mcp`
+  [![2dto3D MCP connector](https://glama.ai/mcp/connectors/io.github.euphoriawolf/2dto3d/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.euphoriawolf/2dto3d)
+  🔐 - Turn product photos into realistic 3D models, host GLB files, and get a viewer, an AR link and an embed code.
 - [All SVG Icons](https://allsvgicons.com/mcp/) `https://i.allsvgicons.com/mcp`
   [![All SVG Icons MCP connector](https://glama.ai/mcp/connectors/com.allsvgicons/icons/badges/score.svg)](https://glama.ai/mcp/connectors/com.allsvgicons/icons)
   🔐 - Search and fetch SVG icons and brand logos from 200+ open-source icon sets as ready-to-use SVG markup.
