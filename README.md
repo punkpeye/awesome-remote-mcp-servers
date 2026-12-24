@@ -2820,7 +2820,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Token safety reads, deployer history and measured outcomes for Robinhood Chain and Solana contracts.
 - [QClerk](https://qclerk.org) `https://qclerk.org/mcp`
   [![QClerk MCP connector](https://glama.ai/mcp/connectors/org.qclerk/qclerk/badges/score.svg)](https://glama.ai/mcp/connectors/org.qclerk/qclerk)
-  🔑 - Real-time SEC EDGAR 424B dilution, reverse split, and 8-K filing alerts and structured data.
+  🔑 - Real-time SEC EDGAR 424B dilution, reverse split, and   🔓 filing alerts and structured data.
 - [QHooks](https://qhooks.com) `https://qhooks.com/mcp`
   [![QHooks MCP connector](https://glama.ai/mcp/connectors/com.qhooks/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.qhooks/mcp)
   🔓 - Read token markets, quote swaps, and prepare unsigned plans for the user’s wallet.
