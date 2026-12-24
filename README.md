@@ -5075,6 +5075,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SalesBook by MaxedS](https://maxeds.org/tools/salesbook) `https://mcp.maxeds.org/mcp`
   [![SalesBook by MaxedS MCP connector](https://glama.ai/mcp/connectors/org.maxeds/salesbook/badges/score.svg)](https://glama.ai/mcp/connectors/org.maxeds/salesbook)
   🔓 - Search, rank and profile enterprise tech companies from sourced public evidence, with a published methodology.
+- [Sally by Norscout](https://sally.norscout.com/ai-assistenter) `https://sally.norscout.com/mcp`
+  [![Sally by Norscout MCP connector](https://glama.ai/mcp/connectors/com.norscout/sally/badges/score.svg)](https://glama.ai/mcp/connectors/com.norscout/sally)
+  🔐 - Search Nordic companies, see why to contact your leads now (Norway), and draft sales emails you send yourself.
 - [Silicon Valley Atlas](https://svatlas.io) `https://svatlas.io/mcp`
   [![Silicon Valley Atlas MCP connector](https://glama.ai/mcp/connectors/io.svatlas/svatlas/badges/score.svg)](https://glama.ai/mcp/connectors/io.svatlas/svatlas)
   🔐 - Search sourced profiles of AI startups, founders, funding and investors; rank likely buyers; manage outreach lists.
