@@ -3073,6 +3073,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [skanfirmy](https://skanfirmy.pl) `https://skanfirmy.pl/mcp`
   [![skanfirmy MCP connector](https://glama.ai/mcp/connectors/io.github.bartosz-kuc/skanfirmy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bartosz-kuc/skanfirmy)
   🔓 - Verify Polish companies by NIP, KRS or REGON, plus the VAT white list and EU VAT via VIES.
+- [Taiwan Gold Price](https://cubelv.com/en/mcp/taiwan-gold-price/) `https://app-api.cubelv.com/mcp/taiwan-gold-price`
+  [![Taiwan Gold Price MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gold-price/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gold-price)
+  🔓 - Gold price in Taiwan per gram, qian, tael and ounce, the value of your gold, history and alerts.
 - [VoxOdds](https://voxodds.com) `https://voxodds.com/mcp`
   [![VoxOdds MCP connector](https://glama.ai/mcp/connectors/com.voxodds/voxodds/badges/score.svg)](https://glama.ai/mcp/connectors/com.voxodds/voxodds)
   🔓 - Live Polymarket and Kalshi odds, executable quotes with fees, and pre-bet EV checks.
@@ -3365,6 +3368,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Taiwan Clinics Open Now](https://cubelv.com/en/mcp/taiwan-clinics/) `https://app-api.cubelv.com/mcp/taiwan-clinics`
   [![Taiwan Clinics Open Now MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-clinics/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-clinics)
   🔓 - Taiwan clinics and pharmacies open now, weekly sessions, funded vaccine sites and eligibility.
+- [Taiwan Food Nutrition](https://cubelv.com/en/mcp/taiwan-food-nutrition/) `https://app-api.cubelv.com/mcp/taiwan-food-nutrition`
+  [![Taiwan Food Nutrition MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-food-nutrition/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-food-nutrition)
+  🔓 - Calories and nutrients of Taiwanese dishes and foods, plus a food log of what you eat each day.
 - [Trainzilla](https://trainzilla.app/solutions/ai-agent) `https://api.tzilla.live/mcp`
   [![Trainzilla MCP connector](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp)
   🔐 - For personal trainers: manage clients, workout and diet plans, check-ins, habits, sessions and billing.
@@ -3380,6 +3386,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Taiwan Government Jobs](https://cubelv.com/en/mcp/taiwan-government-jobs/) `https://app-api.cubelv.com/mcp/taiwan-government-jobs`
+  [![Taiwan Government Jobs MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-government-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-government-jobs)
+  🔓 - Taiwan public-sector jobs and civil service exams: openings, dates, admission rates, past papers.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -4980,6 +4989,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Small Business Intelligence](https://brickandmortar.dev/connect/) `https://brickandmortar.dev/mcp`
   [![Small Business Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence)
   🔓 - Free Twin Cities public records, parcels, sales, permits and licences, joined and queryable, plus research frameworks.
+- [Taiwan Home Prices](https://cubelv.com/en/mcp/taiwan-home-prices/) `https://app-api.cubelv.com/mcp/taiwan-home-prices`
+  [![Taiwan Home Prices MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-home-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-home-prices)
+  🔓 - Registered home prices and rents in Taiwan, price trends, school districts and new-deal alerts.
+- [Taiwan Social Housing](https://cubelv.com/en/mcp/taiwan-social-housing/) `https://app-api.cubelv.com/mcp/taiwan-social-housing`
+  [![Taiwan Social Housing MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-social-housing/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-social-housing)
+  🔓 - Find social housing open for applications in Taiwan, check income limits and get alerts.
 - [Tenantback](https://tenantback.com) `https://tenantback.com/mcp`
   [![Tenantback MCP connector](https://glama.ai/mcp/connectors/com.tenantback/cam-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.tenantback/cam-audit)
   🔓 - Audits a landlord's CAM reconciliation against the commercial lease; cites the clause behind each overcharge.
@@ -6157,6 +6172,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StringSpec](https://stringspec.com/connect/) `https://stringspec.com/mcp`
   [![StringSpec MCP connector](https://glama.ai/mcp/connectors/com.stringspec/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.stringspec/mcp)
   🔓 - Lab measurements of nearly 800 tennis strings: search, compare and get string recommendations.
+- [Taiwan Baseball](https://cubelv.com/en/mcp/taiwan-baseball/) `https://app-api.cubelv.com/mcp/taiwan-baseball`
+  [![Taiwan Baseball MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-baseball/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-baseball)
+  🔓 - CPBL baseball in Taiwan: scores, schedule, standings, player statistics and game alerts.
+- [Taiwan Cycling](https://cubelv.com/en/mcp/taiwan-cycling/) `https://app-api.cubelv.com/mcp/taiwan-cycling`
+  [![Taiwan Cycling MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-cycling/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-cycling)
+  🔓 - Bike rides in Taiwan: routes, climbs, headwind or tailwind by stretch, and stops on the way.
 - [Turnale](https://www.turnale.app) `https://mcp.turnale.app`
   [![Turnale MCP connector](https://glama.ai/mcp/connectors/app.turnale/turnale/badges/score.svg)](https://glama.ai/mcp/connectors/app.turnale/turnale)
   🔓 - Run recreational racket-sport tournaments: draws, schedules, live standings and dropouts.
@@ -6434,9 +6455,24 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StickerByVIN](https://stickerbyvin.com) `https://stickerbyvin.com/mcp`
   [![StickerByVIN MCP connector](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker/badges/score.svg)](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker)
   🔓 - Check if a car's original window sticker (Monroney label) is on file for a VIN, plus recalls.
+- [Taiwan Airports](https://cubelv.com/en/mcp/taiwan-airports/) `https://app-api.cubelv.com/mcp/taiwan-airports`
+  [![Taiwan Airports MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-airports/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-airports)
+  🔓 - Flights at Taiwan's airports in English: live status, delays, gates, boards and on-time records.
+- [Taiwan Campsites](https://cubelv.com/en/mcp/taiwan-campsites/) `https://app-api.cubelv.com/mcp/taiwan-campsites`
+  [![Taiwan Campsites MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-campsites/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-campsites)
+  🔓 - Find legal campsites in Taiwan, check if a campsite is legal, and see where it will stay dry.
+- [Taiwan Freeways](https://cubelv.com/en/mcp/taiwan-freeways/) `https://app-api.cubelv.com/mcp/taiwan-freeways`
+  [![Taiwan Freeways MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-freeways/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-freeways)
+  🔓 - Taiwan freeways in English: live traffic, route comparison, tolls and the best time to leave.
+- [Taiwan Fuel Prices](https://cubelv.com/en/mcp/taiwan-fuel-prices/) `https://app-api.cubelv.com/mcp/taiwan-fuel-prices`
+  [![Taiwan Fuel Prices MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-fuel-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-fuel-prices)
+  🔓 - Gasoline and diesel prices in Taiwan, next week's change, history, gas stations and alerts.
 - [Taiwan Parking](https://cubelv.com/en/mcp/taiwan-parking/) `https://app-api.cubelv.com/mcp/taiwan-parking`
   [![Taiwan Parking MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-parking/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-parking)
   🔓 - Taiwan car parks with live spaces and cost estimates; EV chargers with live connector status.
+- [Taiwan Trails](https://cubelv.com/en/mcp/taiwan-trails/) `https://app-api.cubelv.com/mcp/taiwan-trails`
+  [![Taiwan Trails MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-trails/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-trails)
+  🔓 - Taiwan hiking trail closures, difficulty and mountain hut beds left by date, with alerts.
 - [Taiwan Transit](https://cubelv.com/en/mcp/taiwan-transit/) `https://app-api.cubelv.com/mcp/taiwan-transit`
   [![Taiwan Transit MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-transit/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-transit)
   🔓 - Taiwan transit in English: HSR and TRA timetables, fares, delays, metro, bus arrivals, YouBike.
@@ -6683,6 +6719,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [specgit](https://specgit.com/mcp) `https://specgit.com/api/agent`
   [![specgit MCP connector](https://glama.ai/mcp/connectors/com.specgit/docs-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.specgit/docs-agent)
   🔐 - Collaborate live on GitHub Markdown docs, Canvas boards, and Bases: edit, suggest, comment, and publish.
+- [Taiwan Holidays and Almanac](https://cubelv.com/en/mcp/taiwan-holidays/) `https://app-api.cubelv.com/mcp/taiwan-holidays`
+  [![Taiwan Holidays and Almanac MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-holidays/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-holidays)
+  🔓 - Taiwan holidays, long weekends, lunar dates, good days to move or marry, and lunar date reminders.
 - [TakeMeUp.cv](https://takemeup.cv/en/ai-assistants) `https://takemeup.cv/api/mcp`
   [![TakeMeUp.cv MCP connector](https://glama.ai/mcp/connectors/cv.takemeup/takemeup/badges/score.svg)](https://glama.ai/mcp/connectors/cv.takemeup/takemeup)
   🔓 - CV & resume builder for Europe: country formats in 14 languages, ATS checks, cover letters, job tracker; needs sign-in.
@@ -6832,6 +6871,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Strike a Block](https://strikeablock.com) `https://strikeablock.com/mcp`
   [![Strike a Block MCP connector](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block/badges/score.svg)](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block)
   🔓 - Preview a one-line inscription as a keepsake block, browse the public vault and verify a block's proof of work.
+- [Taiwan Events](https://cubelv.com/en/mcp/taiwan-events/) `https://app-api.cubelv.com/mcp/taiwan-events`
+  [![Taiwan Events MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-events/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-events)
+  🔓 - Exhibitions, concerts, markets, festivals and fireworks in Taiwan by area and date, with alerts.
+- [Taiwan Garbage Trucks](https://cubelv.com/en/mcp/taiwan-garbage-trucks/) `https://app-api.cubelv.com/mcp/taiwan-garbage-trucks`
+  [![Taiwan Garbage Trucks MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-garbage-trucks/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-garbage-trucks)
+  🔓 - Garbage truck arrival times, recycling days and arrival alerts for stops in seven Taiwan cities.
+- [Taiwan Pet Adoption](https://cubelv.com/en/mcp/taiwan-pet-adoption/) `https://app-api.cubelv.com/mcp/taiwan-pet-adoption`
+  [![Taiwan Pet Adoption MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-pet-adoption/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-pet-adoption)
+  🔓 - Find shelter dogs and cats to adopt in Taiwan, with photos, shelter contacts and new-match alerts.
+- [Taiwan Subsidies](https://cubelv.com/en/mcp/taiwan-subsidies/) `https://app-api.cubelv.com/mcp/taiwan-subsidies`
+  [![Taiwan Subsidies MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-subsidies/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-subsidies)
+  🔓 - Find Taiwan government subsidies that fit your situation, with amounts, closing dates and alerts.
 - [Toolalize](https://toolalize.com) `https://toolalize.com/mcp`
   [![Toolalize MCP connector](https://glama.ai/mcp/connectors/io.github.Vertisky/toolalize-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Vertisky/toolalize-mcp)
   🔓 - Convert units (NIST SP 811 / SI factors) and currencies with live rates, and list every supported unit, in 13 languages.
