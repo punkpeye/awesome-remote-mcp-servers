@@ -910,6 +910,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MepMail](https://mepmail.dev) `https://api.mepmail.dev/mcp`
   [![MepMail MCP connector](https://glama.ai/mcp/connectors/io.github.JE4NVRG/mepmail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.JE4NVRG/mepmail)
   🔐 - Send email, manage broadcasts and domains, and read or reply to Correio mailboxes within granted permissions.
+- [Messaging Me](https://app.messagingme.fr/en/whatsapp-mcp/) `https://api.messagingme.app/mcp`
+  [![Messaging Me MCP connector](https://glama.ai/mcp/connectors/app.messagingme/whatsapp/badges/score.svg)](https://glama.ai/mcp/connectors/app.messagingme/whatsapp)
+  🔐 - WhatsApp on Meta's official API: connect a number, build scenarios, send templates and reply to customers.
 - [Multi Mail](https://lumman.co/mcp/multi-mail) `https://mail.lumman.co/mcp`
   [![Multi Mail MCP connector](https://glama.ai/mcp/connectors/co.lumman/mail/badges/score.svg)](https://glama.ai/mcp/connectors/co.lumman/mail)
   🔐 - Search, read, draft, send and organise mail across several Gmail, Outlook, Microsoft 365, iCloud and Fastmail mailboxes.
