@@ -1750,6 +1750,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
+- [x402 Digital Bundles](https://bundles.samedaydesk.com) `https://bundles.samedaydesk.com/mcp`
+  [![x402 Digital Bundles MCP connector](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-digital-bundles/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.epistemedeus/x402-digital-bundles)
+  🔓 - Inspect SHA256-verified AI agent datasets, zero-dependency skill packs, and Harbor 1.4 evaluation bundles over Streamable HTTP MCP with optional Base USDC x402 ZIP delivery.
 - [XF Model Source](https://xfms.xpansion.dev) `https://xfms.xpansion.dev/mcp`
   [![XF Model Source MCP connector](https://glama.ai/mcp/connectors/dev.xpansion/xfms/badges/score.svg)](https://glama.ai/mcp/connectors/dev.xpansion/xfms)
   🔓 - Finds what an AI job needs, shortlists from 450+ OpenRouter models, and tests the best on your tasks.
