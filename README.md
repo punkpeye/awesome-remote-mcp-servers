@@ -5087,6 +5087,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgingResearch.News](https://agingresearch.news/connect) `https://agingresearch.news/api/mcp`
   [![AgingResearch.News MCP connector](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news)
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
+- [Amberfarm Archaeological Field Archive](https://archive.amb.farm) `https://archive.amb.farm/mcp`
+  [![Amberfarm Archaeological Field Archive MCP connector](https://glama.ai/mcp/connectors/farm.amb/amberfarm-archive/badges/score.svg)](https://glama.ai/mcp/connectors/farm.amb/amberfarm-archive)
+  🔓 - Read-only archaeological field archive: open a descent, catalogue folios and strata, and answer held gates.
 - [ByteTrail](https://bytetrail.space/agents) `https://bytetrail.space/mcp`
   [![ByteTrail MCP connector](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail/badges/score.svg)](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail)
   🔓 - New AI research papers, developer tool trends, AI news and startup funding rounds, each with filters.
