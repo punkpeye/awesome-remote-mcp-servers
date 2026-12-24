@@ -291,6 +291,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Toolfound](https://toolfound.com/?utm_source=awesome-list&utm_medium=pr&utm_campaign=awesome-remote-mcp) `https://toolfound.com/api/mcp`
   [![Toolfound MCP connector](https://glama.ai/mcp/connectors/com.toolfound/toolfound/badges/score.svg)](https://glama.ai/mcp/connectors/com.toolfound/toolfound)
   🔓 - Search a directory of software products, compare alternatives and plan a launch; no key needed for discovery.
+- [Toolrator](https://toolrator.org) `https://toolrator.org/mcp`
+  [![Toolrator MCP connector](https://glama.ai/mcp/connectors/org.toolrator/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/org.toolrator/mcp)
+  🔓 - Open-source search engine to find remote MCP servers, check domain discovery files, and inspect catalog health.
 - [ToolRouter](https://toolrouter.com) `https://api.toolrouter.com/mcp`
   [![ToolRouter MCP connector](https://glama.ai/mcp/connectors/io.github.Humanleap/toolrouter/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Humanleap/toolrouter)
   🔓 - Discover tools for research, media and connected accounts; paid operations need account access.
