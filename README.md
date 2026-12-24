@@ -2065,6 +2065,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Moshid](https://moshid.com/connector) `https://moshid.com/api/mcp`
   [![Moshid MCP connector](https://glama.ai/mcp/connectors/com.moshid/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.moshid/mcp)
   🔐 - Arabic AI-at-work guides and Claude skills: search the catalog, read guides, install skills, get one next step.
+- [Open Academy](https://openacademy.dev) `https://app.openacademy.dev/api/mcp/study`
+  [![Open Academy MCP connector](https://glama.ai/mcp/connectors/io.github.Jonathanvwersch/open-academy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Jonathanvwersch/open-academy)
+  🔐 - Structured learning, quizzes and spaced repetition for any subject in your AI chat.
 - [Polidict](https://polidict.com) `https://api.polidict.com/mcp`
   [![Polidict MCP connector](https://glama.ai/mcp/connectors/io.github.solomkinmv/polidict/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.solomkinmv/polidict)
   🔓 - Save words to your vocabulary, look up meanings and images, and practice them with spaced repetition.
