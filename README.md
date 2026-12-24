@@ -898,6 +898,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mailbox MCP](https://mailbox-mcp.com) `https://mcp.mailbox-mcp.com/db/mcp`
   [![Mailbox MCP MCP connector](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp)
   🔐 - Read, search, file, draft and send email in your own Gmail, Outlook, Microsoft 365, iCloud or IMAP inbox.
+- [Mailbridge](https://mailbridge.cagatays.com) `https://mailbridge.cagatays.com/mcp`
+  [![Mailbridge MCP connector](https://glama.ai/mcp/connectors/com.cagatays.mailbridge/mailbridge/badges/score.svg)](https://glama.ai/mcp/connectors/com.cagatays.mailbridge/mailbridge)
+  🔐 - Your own IMAP/SMTP mailboxes for AI agents, with per-connection mailbox and sending limits.
 - [Mailcheer](https://mailcheer.com) `https://mailcheer.com/api/mcp`
   [![Mailcheer MCP connector](https://glama.ai/mcp/connectors/com.mailcheer/mailcheer/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailcheer/mailcheer)
   🔓 - Send transactional email, manage subscribers and schedule campaigns; tool calls use a Mailcheer API key.
