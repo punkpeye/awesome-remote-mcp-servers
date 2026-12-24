@@ -1082,6 +1082,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sanity](https://sanity.io) `https://mcp.sanity.io/mcp`
   [![Sanity MCP connector](https://glama.ai/mcp/connectors/io.sanity.www/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.sanity.www/mcp)
   🔐 - Query and mutate Sanity datasets and documents.
+- [Seed to Sequel](https://seedtosequel.com/connect/?s=b8) `https://api.seedtosequel.com/mcp`
+  [![Seed to Sequel MCP connector](https://glama.ai/mcp/connectors/com.seedtosequel/seedtosequel/badges/score.svg)](https://glama.ai/mcp/connectors/com.seedtosequel/seedtosequel)
+  🔐 - Read and edit your novels, with characters, places and facts tracked by chapter and traced to their source line.
 - [Share Artifacts](https://shareartifacts.dev) `https://shareartifacts.dev/api/mcp`
   [![Share Artifacts MCP connector](https://glama.ai/mcp/connectors/io.github.arunai30/share-artifacts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arunai30/share-artifacts)
   🔐 - Publish and update static HTML reports, presentations, and explainers with controlled sharing.
