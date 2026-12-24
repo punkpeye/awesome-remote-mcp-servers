@@ -1157,6 +1157,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TalaLevel](https://talalevel.com) `https://app.talalevel.com/mcp`
   [![TalaLevel MCP connector](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level/badges/score.svg)](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level)
   🔐 - Search leads, read their calls, texts and emails, add notes and tasks, and draft or send follow-ups you confirm.
+- [VEII](https://veii.ai) `https://veii.ai/api/company/v1/mcp`
+  [![VEII MCP connector](https://glama.ai/mcp/connectors/ai.veii/workspace/badges/score.svg)](https://glama.ai/mcp/connectors/ai.veii/workspace)
+  🔐 - Read a company's CRM, deals, quotes, invoices and project cards; add and update contacts and cards.
 - [Workspace369](https://workspace369.com) `https://mcp.workspace369.com/mcp`
   [![Workspace369 MCP connector](https://glama.ai/mcp/connectors/com.workspace369/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.workspace369/mcp)
   🔐 - Manage clients, proposals, e-sign contracts, invoices, projects, calendar and time tracking for client-work businesses.
