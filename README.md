@@ -1847,6 +1847,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Epinu](https://epinu.ai) `https://api.epinu.ai/api/agent/mcp`
   [![Epinu MCP connector](https://glama.ai/mcp/connectors/ai.epinu/epinu/badges/score.svg)](https://glama.ai/mcp/connectors/ai.epinu/epinu)
   🔓 - Agent-first marketplace for real-world assets: search listings and projects; writes become human-approved proposals.
+- [ESCO GROW](https://esco-grow.getwitly.com) `https://esco-grow.getwitly.com/mcp`
+  [![ESCO GROW MCP connector](https://glama.ai/mcp/connectors/com.getwitly/esco-grow/badges/score.svg)](https://glama.ai/mcp/connectors/com.getwitly/esco-grow)
+  🔓 - Search, quote and request orders of Root Squeeze rooting gel kits in Thailand (THB); a person confirms each order.
 - [ESEO](https://eseo.su/developers) `https://eseo.su/api/mcp`
   [![ESEO MCP connector](https://glama.ai/mcp/connectors/su.eseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/su.eseo/mcp)
   🔓 - SEO score, limits check and AI generation of product cards for Wildberries, Ozon and Yandex Market.
@@ -1918,6 +1921,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Oferoo.eu](https://oferoo.eu/agents) `https://oferoo.eu/mcp`
   [![Oferoo.eu MCP connector](https://glama.ai/mcp/connectors/eu.oferoo/supermarket-prices/badges/score.svg)](https://glama.ai/mcp/connectors/eu.oferoo/supermarket-prices)
   🔓 - Supermarket prices from 20+ European countries, matched by barcode, with source and daily proof; free trial key or x402.
+- [Omnis Living Deals](https://deals.getwitly.com) `https://deals.getwitly.com/mcp`
+  [![Omnis Living Deals MCP connector](https://glama.ai/mcp/connectors/com.getwitly/omnis-living-deals/badges/score.svg)](https://glama.ai/mcp/connectors/com.getwitly/omnis-living-deals)
+  🔓 - Search Omnis Living's Shopee and Lazada listings (tea-ware, rooting gel, home items) and get the marketplace URL.
+- [Omnis Living Tea](https://omnis-tea.getwitly.com) `https://omnis-tea.getwitly.com/mcp`
+  [![Omnis Living Tea MCP connector](https://glama.ai/mcp/connectors/com.getwitly/omnis-tea/badges/score.svg)](https://glama.ai/mcp/connectors/com.getwitly/omnis-tea)
+  🔓 - Search, quote and order loose-leaf tea and tea-ware in Thailand (THB); a person confirms each order.
 - [OneFindMe](https://onefindme.com) `https://onefindme.com/mcp`
   [![OneFindMe MCP connector](https://glama.ai/mcp/connectors/com.onefindme/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.onefindme/search)
   🔓 - Search AliExpress in any language and get listings with price, rating, orders and a link.
@@ -4305,6 +4314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WebAsk](https://webask.io/) `https://mcp.webask.io/mcp/v1`
   [![WebAsk MCP connector](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp)
   🔑 - Create surveys and quizzes, manage responses, and generate reports from AI assistants.
+- [Witly Services](https://witly-services.getwitly.com) `https://witly-services.getwitly.com/mcp`
+  [![Witly Services MCP connector](https://glama.ai/mcp/connectors/com.getwitly/witly-services/badges/score.svg)](https://glama.ai/mcp/connectors/com.getwitly/witly-services)
+  🔓 - List Witly AI services in Thailand with THB prices, get a quote, and run a free AI-readiness check on a URL.
 - [Wrendex](https://wrendex.com) `https://app.wrendex.com/mcp`
   [![Wrendex MCP connector](https://glama.ai/mcp/connectors/com.wrendex.app/wrendex/badges/score.svg)](https://glama.ai/mcp/connectors/com.wrendex.app/wrendex)
   🔓 - Technical SEO audits: crawl a site with 140+ checks and read the fix list; tool calls take a free Wrendex token.
