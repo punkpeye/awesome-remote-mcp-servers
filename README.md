@@ -2314,6 +2314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Prediction Markets & Arbitrage](https://apify.com/logunderscoren/prediction-markets-arb-mcp) `https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp`
+  [![Prediction Markets & Arbitrage MCP connector](https://glama.ai/mcp/connectors/io.github.logunderscoren/prediction-markets-arb-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logunderscoren/prediction-markets-arb-mcp)
+  🔑 - Unified Kalshi, Polymarket, Manifold, and Metaculus markets with fee-adjusted cross-venue arbitrage spreads.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -3389,6 +3392,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Remote & Direct ATS Jobs](https://apify.com/logunderscoren/remote-ats-jobs-mcp) `https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp`
+  [![Remote & Direct ATS Jobs MCP connector](https://glama.ai/mcp/connectors/io.github.logunderscoren/remote-ats-jobs-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logunderscoren/remote-ats-jobs-mcp)
+  🔑 - Deduplicated remote job feeds plus Greenhouse, Ashby, Lever, SmartRecruiters, and Recruitee company boards.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -5084,6 +5090,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
+- [Academic & Biomedical Research](https://apify.com/logunderscoren/academic-biomed-mcp) `https://logunderscoren--academic-biomed-mcp.apify.actor/mcp`
+  [![Academic & Biomedical Research MCP connector](https://glama.ai/mcp/connectors/io.github.logunderscoren/academic-biomed-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logunderscoren/academic-biomed-mcp)
+  🔑 - Search OpenAlex, arXiv, PubMed, Europe PMC, Crossref, and ClinicalTrials.gov with citation verification.
 - [AgingResearch.News](https://agingresearch.news/connect) `https://agingresearch.news/api/mcp`
   [![AgingResearch.News MCP connector](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news)
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
@@ -5592,6 +5601,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TCI Job Finder](https://tcijobfinder.com) `https://tcijobfinder.com/api/mcp`
   [![TCI Job Finder MCP connector](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder)
   🔓 - Search current job vacancies in the Turks and Caicos Islands, with links to the job page and the official advert.
+- [Tech News, HN, GitHub & Launches](https://apify.com/logunderscoren/tech-news-launches-mcp) `https://logunderscoren--tech-news-launches-mcp.apify.actor/mcp`
+  [![Tech News, HN, GitHub & Launches MCP connector](https://glama.ai/mcp/connectors/io.github.logunderscoren/tech-news-launches-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logunderscoren/tech-news-launches-mcp)
+  🔑 - Google News, Hacker News, GitHub new repos, Product Hunt, Lobsters, and DEV.to with dedup scoring.
 - [TerraLab MCP](https://terra-lab.ai/mcp) `https://mcp.terra-lab.ai/mcp`
   [![TerraLab MCP connector](https://glama.ai/mcp/connectors/ai.terra-lab/terralab/badges/score.svg)](https://glama.ai/mcp/connectors/ai.terra-lab/terralab)
   🔓 - Extract open map data, convert GIS files and coordinates, and retrieve elevation and French cadastral parcels.
@@ -6148,6 +6160,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🏆 <a name="sports"></a>Sports
 
+- [All-Sports Live Data & Fantasy](https://apify.com/logunderscoren/all-sports-live-mcp) `https://logunderscoren--all-sports-live-mcp.apify.actor/mcp`
+  [![All-Sports Live Data & Fantasy MCP connector](https://glama.ai/mcp/connectors/io.github.logunderscoren/all-sports-live-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logunderscoren/all-sports-live-mcp)
+  🔑 - Live scores, standings, injuries, F1 telemetry, and FPL/Sleeper trends from ESPN, NHL, MLB, and OpenF1.
 - [Ball Ranks](https://ballranks.com) `https://ballranks.com/api/mcp`
   [![Ball Ranks MCP connector](https://glama.ai/mcp/connectors/io.github.Ollynov/ball-ranks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ollynov/ball-ranks)
   🔓 - NFL and NBA fantasy rankings and player projections, with weekly NFL and season-long data.
