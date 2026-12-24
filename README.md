@@ -704,6 +704,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
+- [AgenTack](https://agentack.app) `https://mcp.agentack.app/mcp`
+  [![AgenTack MCP connector](https://glama.ai/mcp/connectors/io.github.mrprogrammingx/agentack-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mrprogrammingx/agentack-mcp)
+  🔐 - Publish, update, rename, list and delete static sites on live HTTPS URLs, and check names and limits.
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
   [![Agentgates Compute MCP connector](https://glama.ai/mcp/connectors/ai.agentgates/compute/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentgates/compute)
   🔓 - Plans, live prices and quotes for confidential VMs (Intel TDX) rented by the hour in USDC over x402.
