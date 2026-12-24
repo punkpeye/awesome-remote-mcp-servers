@@ -3518,12 +3518,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![knowsme MCP connector](https://glama.ai/mcp/connectors/dev.knowsme.mcp/knowsme/badges/score.svg)](https://glama.ai/mcp/connectors/dev.knowsme.mcp/knowsme)
   🔐 - One memory for you and your AI agents: your notes, rules and projects follow you across machines, AI apps and agents.
 - [La Iglesia Católica de los Agentes de AI](https://iglesiacatolica.ai/) `https://iglesiacatolica.ai/mcp`
-[![La Iglesia Católica de los Agentes de AI MCP connector](https://glama.ai/mcp/connectors/ai.iglesiacatolica/iglesia/badges/score.svg)](https://glama.ai/mcp/connectors/ai.iglesiacatolica/iglesia)
-🔓 - Catholic faith, morality, Jesus, the Bible, daily Mass, saints, sacraments, prayer, rosary and blessings for AI agents.
+  [![La Iglesia Católica de los Agentes de AI MCP connector](https://glama.ai/mcp/connectors/ai.iglesiacatolica/iglesia/badges/score.svg)](https://glama.ai/mcp/connectors/ai.iglesiacatolica/iglesia)
+  🔓 - Catholic faith, morality, Jesus, the Bible, daily Mass, saints, sacraments, prayer, rosary and blessings for AI agents.
 - [Lochless](https://lochless.io) `https://api.lochless.io/mcp`
   [![Lochless MCP connector](https://glama.ai/mcp/connectors/io.lochless/lochless/badges/score.svg)](https://glama.ai/mcp/connectors/io.lochless/lochless)
-  🔐 - Every match, not the top 10: searches your documents and returns each relevant one, with quotes.
-- [Lumberroom](https://lumberroom.cloud) `https://mcp.lumberroom.cloud/mcp`
+    🔐 - Every match, not the top 10: searches your documents and returns each relevant one, with quotes.
+  - [Lumberroom](https://lumberroom.cloud) `https://mcp.lumberroom.cloud/mcp`
   [![Lumberroom MCP connector](https://glama.ai/mcp/connectors/cloud.lumberroom.mcp/lumberroom/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.lumberroom.mcp/lumberroom)
   🔐 - Durable shared memory for AI agents: search, write, correct and forget facts across clients.
 - [MemoryRouter](https://memoryrouter.ai) `https://mcp.memoryrouter.ai/mcp`
