@@ -4417,6 +4417,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sentry](https://sentry.io) `https://mcp.sentry.dev/mcp`
   [![Sentry MCP connector](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry)
   🔐 - Investigate Sentry issues, events, and releases, and run Seer root-cause analysis.
+- [Sites in the Woods](https://sitesinthewoods.com/developers/mcp) `https://sitesinthewoods.com/mcp`
+  [![Sites in the Woods MCP connector](https://glama.ai/mcp/connectors/com.sitesinthewoods/monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.sitesinthewoods/monitor)
+  🔓 - Score any site's AI agent readiness with no account; sign in to read uptime, incidents and alerts for your own sites.
 - [SolidPing](https://www.solidping.io) `https://solidping.io/api/v1/mcp?auth=required`
   [![SolidPing MCP connector](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping)
   🔐 - Create, run and diagnose uptime checks across 40+ types, read incidents, and manage status pages and maintenance.
