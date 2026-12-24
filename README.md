@@ -4111,7 +4111,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Nuqti MCP connector](https://glama.ai/mcp/connectors/com.nuqti/nuqti-ahrefs-alternative-seo-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.nuqti/nuqti-ahrefs-alternative-seo-data)
   🔓 - SEO data: domain overview, backlinks, referring domains, link history, keyword ideas and on-page checks.
 - [ogarnijseo](https://www.ogarnijseo.pl/mcp) `https://www.ogarnijseo.pl/api/mcp`
-  [![ogarnijseo MCP connector](https://glama.ai/mcp/connectors/io.github.gettin-maker/ogarnijseo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gettin-maker/ogarnijseo)
+  [![ogarnijseo MCP connector](https://glama.ai/mcp/connectors/io.github.ogarnijseo/ogarnijseo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ogarnijseo/ogarnijseo)
   🔐 - SEO for Polish websites: what to fix, Search Console, AI visibility and page topics with search volume.
 - [OnPage.dev](https://onpage.dev/mcp) `https://onpage.dev/mcp`
   [![OnPage.dev MCP connector](https://glama.ai/mcp/connectors/dev.onpage/onpage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.onpage/onpage)
