@@ -6268,6 +6268,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🌍 <a name="translation--localization"></a>Translation & Localization
 
+- [Ahoy SEO](https://ahoyseo.com) `https://app.ahoyseo.com/mcp`
+  [![Ahoy SEO MCP connector](https://glama.ai/mcp/connectors/com.ahoyseo.app/ahoy-seo/badges/score.svg)](https://glama.ai/mcp/connectors/com.ahoyseo.app/ahoy-seo)
+  🔐 - Translate websites for multilingual SEO: add languages, edit translated pages and check per-language indexing issues.
 - [eVerbary](https://www.everbary.com/integrations/ai-assistants) `https://orders.everbary.com/mcp`
   [![eVerbary MCP connector](https://glama.ai/mcp/connectors/com.everbary.www/orders/badges/score.svg)](https://glama.ai/mcp/connectors/com.everbary.www/orders)
   🔐 - Quote, order, pay for and track certified translations of official documents for USCIS, courts and universities.
