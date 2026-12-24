@@ -4227,6 +4227,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Signal by StackEnhance](https://stackenhance.com/signal) `https://mcp.stackenhance.com/mcp`
   [![Signal by StackEnhance MCP connector](https://glama.ai/mcp/connectors/com.stackenhance/signal/badges/score.svg)](https://glama.ai/mcp/connectors/com.stackenhance/signal)
   🔓 - How often Nordic and German e-commerce brands send marketing email: send counts, dates and the most active senders.
+- [Social Media Agency Directory](https://socialmediaagencydirectory.com/for-ai-agents) `https://socialmediaagencydirectory.com/mcp`
+  [![Social Media Agency Directory MCP connector](https://glama.ai/mcp/connectors/com.socialmediaagencydirectory/agency-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.socialmediaagencydirectory/agency-directory)
+  🔓 - Search 2,700+ social media marketing agencies by city, country, service, platform and budget, and read their profiles.
+
 - [Soundlink](https://www.getsoundlink.com/docs/mcp-server) `https://api.getsoundlink.com/mcp`
   [![Soundlink MCP connector](https://glama.ai/mcp/connectors/com.getsoundlink.api/soundlink-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.getsoundlink.api/soundlink-mcp-server)
   🔐 - Read-only Meta-to-Spotify attribution, cost per listener, campaign comparisons, and returning-listener analytics.
