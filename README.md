@@ -6498,6 +6498,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Things To Do API](https://thingstodoapi.com) `https://api.thingstodoapi.com/mcp`
   [![Things To Do API MCP connector](https://glama.ai/mcp/connectors/com.thingstodoapi/events/badges/score.svg)](https://glama.ai/mcp/connectors/com.thingstodoapi/events)
   🔓 - Local events in plain words: concerts, pop-ups, markets and classes, with times, venues and prices.
+- [Timeline](https://timeline.place) `https://timeline.place/mcp`
+  [![Timeline MCP connector](https://glama.ai/mcp/connectors/place.timeline/timeline/badges/score.svg)](https://glama.ai/mcp/connectors/place.timeline/timeline)
+  🔐 - Your iPhone location history: stops, trips, saved places, agent notes and arrival events.
 - [TourismMCP](https://ai.projektionisten.eu/mcp-landingpage/#tmcp) `https://ai.projektionisten.eu/tmcp`
   [![TourismMCP connector](https://glama.ai/mcp/connectors/eu.projektionisten/tourism/badges/score.svg)](https://glama.ai/mcp/connectors/eu.projektionisten/tourism)
   🔐 - German travel: sights, opening hours, prices, events, weather and tides, densest in Lower Saxony.
