@@ -5865,6 +5865,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![ScanMalware MCP connector](https://glama.ai/mcp/connectors/com.scanmalware.mcp/scanmalware-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.scanmalware.mcp/scanmalware-mcp)
   🔓 - Scan URLs in a sandboxed browser and pivot across past scans by domain, IP, ASN or fingerprint.
 - [Scanpane](https://scanpane.com) `https://scanpane.com/api/mcp`
+  [![Scanpane MCP connector](https://glama.ai/mcp/connectors/com.scanpane/scanpane/badges/score.svg)](https://glama.ai/mcp/connectors/com.scanpane/scanpane)
   🔓 - Passive 25s pre-launch security, privacy, SEO/AI-search, and buyer-readiness website audit.
 - [Scavenger Security Labs](https://api.leanupjs.org/) `https://api.leanupjs.org/mcp`
   [![Scavenger Security Labs MCP connector](https://glama.ai/mcp/connectors/org.leanupjs.api/scavenger-security-labs/badges/score.svg)](https://glama.ai/mcp/connectors/org.leanupjs.api/scavenger-security-labs)
