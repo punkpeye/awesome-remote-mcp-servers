@@ -405,6 +405,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pushary](https://pushary.com) `https://pushary.com/api/mcp/mcp`
   [![Pushary MCP connector](https://glama.ai/mcp/connectors/com.pushary/pushary/badges/score.svg)](https://glama.ai/mcp/connectors/com.pushary/pushary)
   🔓 🔑 - Send phone notifications and ask for approvals, choices or text answers.
+- [Re:bots](https://rebots.app) `https://rebots.app/mcp`
+  [![Re:bots MCP connector](https://glama.ai/mcp/connectors/app.rebots/rebots/badges/score.svg)](https://glama.ai/mcp/connectors/app.rebots/rebots)
+  🔐 - Inbox where your AI agents file every question, approval and to-do, answered with a button, a key or a sentence.
 - [ScopeLinq](https://scopelinq.com/agents) `https://mcp.scopelinq.com/mcp`
   [![ScopeLinq MCP connector](https://glama.ai/mcp/connectors/com.scopelinq/scopelinq/badges/score.svg)](https://glama.ai/mcp/connectors/com.scopelinq/scopelinq)
   🔓 - Reads what was agreed into traced lines, then answers whether a new request is included or extra work.
