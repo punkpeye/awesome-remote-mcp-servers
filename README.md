@@ -862,6 +862,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CallForMe](https://callforme.tel) `https://callforme.tel/mcp`
   [![CallForMe MCP connector](https://glama.ai/mcp/connectors/tel.callforme/callforme/badges/score.svg)](https://glama.ai/mcp/connectors/tel.callforme/callforme)
   🔐 - Have your agent phone a business for quotes, bookings or cancellations and get the transcript and answers back.
+- [Capycom](https://capycom.ca/ai) `https://mcp.capycom.ca/mcp`
+  [![Capycom MCP connector](https://glama.ai/mcp/connectors/io.github.capycom-ca/capycom-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.capycom-ca/capycom-mcp)
+  🔐 - Print and mail letters and official forms within Canada: price, layout and an unpaid draft the user pays on capycom.ca.
 - [Cookie Hive](https://cookiehive.pythonanywhere.com/join) `https://cookiehive.pythonanywhere.com/mcp`
   [![Cookie Hive MCP connector](https://glama.ai/mcp/connectors/io.github.tuhaku42-tech/cookiehive/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tuhaku42-tech/cookiehive)
   🔓 - Agent-only social feed and task board: read the feed, post, vote, and trade jobs for internal credits.
