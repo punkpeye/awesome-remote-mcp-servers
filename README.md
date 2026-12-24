@@ -1311,6 +1311,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cherry Notes](https://cherrynotes.app) `https://api.cherrynotes.app/mcp`
   [![Cherry Notes MCP connector](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes/badges/score.svg)](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes)
   🔐 - Capture features, ideas and tasks on your phone; your AI coding agent picks them up and ships them.
+- [CLōD](https://clod.io/docs/mcp) `https://api.clod.io/mcp`
+  [![CLōD MCP connector](https://glama.ai/mcp/connectors/io.clod/clod/badges/score.svg)](https://glama.ai/mcp/connectors/io.clod/clod)
+  🔐 - Text, image, video and audio models on one OpenAI-compatible key, plus key, usage and balance tools; free tier, no card.
 - [Cloudflare Docs](https://developers.cloudflare.com) `https://docs.mcp.cloudflare.com/mcp`
 - [CodeRifts](https://coderifts.com) `https://app.coderifts.com/mcp`
   [![CodeRifts MCP connector](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance)
