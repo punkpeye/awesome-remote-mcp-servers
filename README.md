@@ -5316,6 +5316,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CuratorSearch](https://curatorsearch.com/developers) `https://curatorsearch.com/mcp`
   [![CuratorSearch MCP connector](https://glama.ai/mcp/connectors/com.curatorsearch/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.curatorsearch/jobs)
   🔓 - Search live museum and curatorial jobs, one institution's openings, and the sector's pay-transparency rate.
+- [DafTipul GTM & RAG Actors](https://daftipul-actors.pages.dev/) `https://mcp.apify.com/?tools=daftipul_studio/shopify-woocommerce-store-leads-live,daftipul_studio/b2b-website-contact-tech-enricher,daftipul_studio/multi-ats-career-jobs-hiring-intent,daftipul_studio/pdf-to-markdown-rag-extractor,daftipul_studio/fast-website-markdown-rag-crawler`
+  [![DafTipul GTM & RAG Actors MCP connector](https://glama.ai/mcp/connectors/io.github.omeir831/daftipul-gtm-rag/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omeir831/daftipul-gtm-rag)
+  🔐 - Store leads, B2B contact and tech enrichment, ATS jobs, and PDF or website to Markdown for RAG.
 - [Datacircle](https://datacircle.dev) `https://api.datacircle.dev/mcp`
   [![Datacircle MCP connector](https://glama.ai/mcp/connectors/dev.datacircle/datacircle/badges/score.svg)](https://glama.ai/mcp/connectors/dev.datacircle/datacircle)
   🔓 - Find the best GTM APIs: list every API, see who is best for each, search every plan. Free, no key.
@@ -5480,6 +5483,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Parlel](https://parlel.com) `https://api.parlel.com/mcp`
   [![Parlel MCP connector](https://glama.ai/mcp/connectors/com.parlel.api/parlel/badges/score.svg)](https://glama.ai/mcp/connectors/com.parlel.api/parlel)
   🔓 - Free search of people, companies and open roles on an open professional network.
+- [PDF to Markdown & RAG Chunks](https://apify.com/daftipul_studio/pdf-to-markdown-rag-extractor) `https://mcp.apify.com/?tools=daftipul_studio/pdf-to-markdown-rag-extractor`
+  [![PDF to Markdown & RAG Chunks MCP connector](https://glama.ai/mcp/connectors/io.github.omeir831/pdf-to-markdown-rag/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omeir831/pdf-to-markdown-rag)
+  🔐 - Converts public PDF URLs or base64 PDFs to Markdown and RAG chunks with page numbers; scanned PDFs are skipped.
 - [PdfParse](https://pdfparse.net/mcp) `https://mcp.pdfparse.net/mcp`
   [![PdfParse MCP connector](https://glama.ai/mcp/connectors/io.github.PabloG6/pdfparse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PabloG6/pdfparse)
   🔐 - Extract PDFs into structured tables, query saved records, and configure document inbox workflows.
