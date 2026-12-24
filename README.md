@@ -5851,7 +5851,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
 - [QuantumCrypto.dev](https://www.quantumcrypto.dev/data/#mcp) `https://www.quantumcrypto.dev/mcp`
   [![QuantumCrypto.dev MCP connector](https://glama.ai/mcp/connectors/dev.quantumcrypto/pqc-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/dev.quantumcrypto/pqc-tracker)
-  🔓 - Primary-sourced post-quantum crypto readiness across 85 chains, 44 wallets, 27 proposals, and 130 TLS endpoints.
+  🔓 - Primary-sourced post-quantum crypto readiness across 128 chains, 70 wallets, 27 proposals, 26 mainnet PQ proofs, live BTC exposure, and 150 TLS endpoints.
 - [satledger](https://satledger.org) `https://api.satledger.org/mcp`
   [![satledger MCP connector](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt)
   🔓 - RFC 3161 timestamp over a digest you supply; USDC per call over x402, no account, verifies offline.
