@@ -6057,6 +6057,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Schedchie](https://www.schedchie.com/ai) `https://mcp.schedchie.com/mcp`
   [![Schedchie MCP connector](https://glama.ai/mcp/connectors/com.schedchie.www/schedchie/badges/score.svg)](https://glama.ai/mcp/connectors/com.schedchie.www/schedchie)
   🔐 - Schedule, edit and retry posts on Instagram, TikTok and more, upload media and read analytics; posting to X is extra.
+- [Set to Send](https://settosend.com/developers/mcp) `https://settosend.com/api/mcp`
+  [![Set to Send MCP connector](https://glama.ai/mcp/connectors/com.settosend/set-to-send/badges/score.svg)](https://glama.ai/mcp/connectors/com.settosend/set-to-send)
+  🔑 - Schedule Bluesky and Pinterest posts that the account owner has approved, and read, hold or cancel them.
 - [Slop](https://useslop.com/mcp) `https://useslop.com/api/mcp`
   [![Slop MCP connector](https://glama.ai/mcp/connectors/com.useslop/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.useslop/mcp)
   🔓 - Read and search a feed of what people built with AI, and post it with a Build Receipt; replies and remixes need a key.
