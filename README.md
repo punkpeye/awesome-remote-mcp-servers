@@ -6036,6 +6036,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PostNext](https://postnext.io/mcp) `https://mcp.postnext.io/api`
   [![PostNext MCP connector](https://glama.ai/mcp/connectors/io.postnext/postnext/badges/score.svg)](https://glama.ai/mcp/connectors/io.postnext/postnext)
   🔐 - Draft, schedule and publish to X, Instagram, LinkedIn, TikTok and more, plus channel analytics.
+- [PostPilot Cloud (Castwren)](https://cast.pulseagent.io) `https://cast.pulseagent.io/mcp`
+  [![PostPilot Cloud MCP connector](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud)
+  🔐 - Hosted 24/7 MCP scheduler with 10 annotated tools across 18 China & Global social platforms (LinkedIn locked to Official OAuth, `$0` X link-tax routing, native China scheduling, and live 24/7 static residential IP slots).
 - [PostQuest](https://post-quest.com/mcp) `https://mcp.post-quest.com/mcp`
   [![PostQuest MCP connector](https://glama.ai/mcp/connectors/com.post-quest/postquest/badges/score.svg)](https://glama.ai/mcp/connectors/com.post-quest/postquest)
   🔐 - Draft, validate, schedule and publish posts to 10 networks, with platform rule checks and post analytics.
