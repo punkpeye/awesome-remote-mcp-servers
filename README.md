@@ -2950,7 +2950,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Prepare a 2025 US federal Form 1040 for e-file; the person reviews, signs and pays on one hosted page.
 - [TerryCalls](https://terrycalls.com/developers) `https://terrycalls.com/api/mcp`
   [![TerryCalls MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.terrycalls/terry-calls/badges/score.svg)](https://glama.ai/mcp/connectors/com.terrycalls/terry-calls)
-  🔐 - Live Polymarket US Bitcoin Up/Down calls (5m/15m/1h) and settled call history; not affiliated with Polymarket or Kalshi.
+  🔐 - Live and settled Up/Down markets on Polymarket US: Bitcoin calls with their record, 7 more coins, gold, silver, oil and gas. Not affiliated with Polymarket or Kalshi.
 - [Tessera Analytics](https://tesseralytics.dev/mcp-server) `https://tesseralytics.dev/mcp`
   [![Tessera Analytics MCP connector](https://glama.ai/mcp/connectors/dev.tesseralytics/hyperliquid-data/badges/score.svg)](https://glama.ai/mcp/connectors/dev.tesseralytics/hyperliquid-data)
   🔓 - Daily Hyperliquid perp funding, positioning and crowding across every market; tools need a free key.
