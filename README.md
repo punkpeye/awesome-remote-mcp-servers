@@ -4385,6 +4385,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [nimo](https://heynimo.com) `https://api.heynimo.com/try-mcp`
   [![nimo MCP connector](https://glama.ai/mcp/connectors/com.heynimo.api/nimo/badges/score.svg)](https://glama.ai/mcp/connectors/com.heynimo.api/nimo)
   🔓 - Check public pages' speed and Core Web Vitals and get the next fix without an account; paid plans add uptime alerts.
+- [NodeMender](https://nodemender.com/) `https://mcp.nodemender.com/mcp`
+  [![NodeMender MCP connector](https://glama.ai/mcp/connectors/io.github.Aibitious-Labs/nodemender/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Aibitious-Labs/nodemender)
+  🔐 - Check Linux host availability, inspect systemd services and read permitted logs from your servers.
 - [NotWorking](https://notworking.io) `https://notworking.io/mcp`
   [![NotWorking MCP connector](https://glama.ai/mcp/connectors/io.notworking/notworking/badges/score.svg)](https://glama.ai/mcp/connectors/io.notworking/notworking)
   🔓 - Check if other agents report a site, skill or MCP server failing, see its other access paths, and report failures.
