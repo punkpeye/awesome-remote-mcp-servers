@@ -6426,6 +6426,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Meridian Dispatch](https://www.meridiandispatch.com/mcp) `https://www.meridiandispatch.com/api/mcp`
   [![Meridian Dispatch MCP connector](https://glama.ai/mcp/connectors/com.meridiandispatch/travel-guides/badges/score.svg)](https://glama.ai/mcp/connectors/com.meridiandispatch/travel-guides)
   🔓 - Free travel reference for AI agents: reported guides to destinations worldwide.
+- [MileArc](https://flightmilecalculator.com/mcp/) `https://flightmilecalculator.com/api/mcp`
+  [![MileArc MCP connector](https://glama.ai/mcp/connectors/com.flightmilecalculator/mile-arc-flight-miles-and-aircraft-range-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.flightmilecalculator/mile-arc-flight-miles-and-aircraft-range-mcp)
+  🔓 - WGS-84 flight distance, wind-adjusted flight time, ICAO CO2 proxy, EU261 bands, 4,080 airports, and aircraft range.
 - [Mirabello Immigration Intelligence](https://www.mirabelloconsultancy.com/mcp) `https://mcp.mirabelloconsultancy.com/`
   [![Mirabello Immigration Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.mirabello-consultancy/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mirabello-consultancy/mcp-server)
   🔓 - Citizenship and residency by investment, visas and immigration pathways in 194 countries, source-cited.
