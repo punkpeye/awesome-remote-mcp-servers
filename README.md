@@ -4688,6 +4688,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vidova](https://vidova.ai) `https://mcp.vidova.ai/mcp`
   [![Vidova MCP connector](https://glama.ai/mcp/connectors/ai.vidova/vidova/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vidova/vidova)
   🔐 - Edit videos on a real timeline, generate clips, music and voice, track faces and render finished cuts.
+- [Wondercraft](https://www.wondercraft.ai/mcp?utm_source=awesome_remote_mcp&utm_medium=mcp_dir&utm_campaign=exp05_mcp_directories&ref=exp05_mcp_directories) `https://mcp.wondercraft.ai/mcp`
+  [![Wondercraft MCP connector](https://glama.ai/mcp/connectors/ai.wondercraft/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.wondercraft/mcp)
+  🔐 - Make product video ads, training videos, images, voiceovers, music and sound effects; needs a paid plan.
 - [Words into Music](https://wordsintomusic.com/mcp/) `https://mcp.wordsintomusic.com/mcp`
   [![Words into Music MCP connector](https://glama.ai/mcp/connectors/com.wordsintomusic.mcp/words-into-music/badges/score.svg)](https://glama.ai/mcp/connectors/com.wordsintomusic.mcp/words-into-music)
   🔐 - Generate songs from prompts or lyrics, check credits, and access your private song library.
