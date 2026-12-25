@@ -1536,6 +1536,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Offline Protocol](https://www.offlineprotocol.com/docs/tools/overview) `https://mcp.offlineprotocol.com/public/mcp`
   [![Offline Protocol MCP connector](https://glama.ai/mcp/connectors/com.offlineprotocol/hosted/badges/score.svg)](https://glama.ai/mcp/connectors/com.offlineprotocol/hosted)
   🔓 - Find Offline Protocol SDK packages, integration guides and workflows for apps that keep working without the internet.
+- [okship](https://okship.vyrakit.com) `https://okship.vyrakit.com/mcp`
+  [![okship MCP connector](https://glama.ai/mcp/connectors/io.github.okship-hq/okship/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.okship-hq/okship)
+  🔓 - Run deterministic zero-LLM 100-point SaaS launch audits (security headers, SEO, llms.txt, AI crawlers, Markdown negotiation, compliance) and inspect okship protocol specs.
 - [Olbrain Alchemist](https://docs.olbrain.com/alchemist) `https://alchemist.olbrain.com/mcp/`
   [![Olbrain Alchemist MCP connector](https://glama.ai/mcp/connectors/com.olbrain/alchemist/badges/score.svg)](https://glama.ai/mcp/connectors/com.olbrain/alchemist)
   🔐 - Build, test and publish Olbrain AI agents (chat agents, jobs, teams), with an approval card before anything goes live.
