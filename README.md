@@ -4098,6 +4098,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Miraqo](https://miraqo.io) `https://app.miraqo.io/mcp`
   [![Miraqo MCP connector](https://glama.ai/mcp/connectors/io.github.deleteweb/seo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.deleteweb/seo)
   🔐 - Rankings, audits, backlinks, Search Console and AI visibility for your Miraqo SEO projects.
+- [mkttools](https://mkttools.com/mcp/) `https://mkttools.com/api/mcp`
+  [![mkttools MCP connector](https://glama.ai/mcp/connectors/com.mkttools/mkttools/badges/score.svg)](https://glama.ai/mcp/connectors/com.mkttools/mkttools)
+  🔓 - Read-only Year-1 MarTech pricing, SAML SSO tier gates, contract limits, and comparisons across 41 marketing tools.
 - [Nitrosend](https://nitrosend.com) `https://api.nitrosend.com/mcp`
   [![Nitrosend MCP connector](https://glama.ai/mcp/connectors/com.nitrosend/nitrosend/badges/score.svg)](https://glama.ai/mcp/connectors/com.nitrosend/nitrosend)
   🔐 - Draft campaigns and flows, manage audiences, send tests, and inspect results in your Nitrosend account.
