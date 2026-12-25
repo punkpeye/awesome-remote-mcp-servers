@@ -3689,7 +3689,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Forms US LLCs and nonprofits through agent intake, and searches federal, state and city law with verbatim citations.
 - [Court Calendar](https://simpleledger-guides.pages.dev/api/court-calendar/) `https://court-calendar-api.simulatornfl.workers.dev/mcp`
   [![Court Calendar MCP connector](https://glama.ai/mcp/connectors/io.github.fadedflystv-cyber/court-calendar-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fadedflystv-cyber/court-calendar-api)
-  🔑 - Court holidays, court days and deadline counting for federal courts and 10 states, with coverage labels and citations.
+  🔓 - Court holidays, court days and deadline counting for federal courts and 10 states, with coverage labels and citations.
 - [Court Rules](https://www.courtrules.app) `https://mcp.courtrules.app/mcp`
   [![Court Rules MCP connector](https://glama.ai/mcp/connectors/app.courtrules/court-rules/badges/score.svg)](https://glama.ai/mcp/connectors/app.courtrules/court-rules)
   🔓 - US judge filing rules, court holidays and enforcement data; free samples, OAuth for full access.
@@ -3767,7 +3767,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Taiwan law and court decisions: statutes, articles by number, apex-court and Grand Chamber rulings; read-only.
 - [Texas Statutory Deadlines](https://simpleledger-guides.pages.dev/api/texas-deadlines/) `https://tx-deadlines-api.simulatornfl.workers.dev/mcp`
   [![Texas Statutory Deadlines MCP connector](https://glama.ai/mcp/connectors/io.github.fadedflystv-cyber/texas-statutory-deadlines/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fadedflystv-cyber/texas-statutory-deadlines)
-  🔑 - Texas statutory deadline calculations for probate, guardianship, meetings, liens and notices, with statute citations.
+  🔓 - Texas statutory deadline calculations for probate, guardianship, meetings, liens and notices, with statute citations.
 - [Thai Legal](https://legaltech.in.th) `https://mcp.legaltech.in.th/mcp`
   [![Thai Legal MCP connector](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal/badges/score.svg)](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal)
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
@@ -3777,7 +3777,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Point-in-time amendment history for 506 UK legislation provisions across employment, equality, consumer and company law.
 - [Unclaimed Property Reporting Deadlines & Dormancy](https://simpleledger-guides.pages.dev/api/unclaimed-property/) `https://unclaimed-property-api.simulatornfl.workers.dev/mcp`
   [![Unclaimed Property Reporting Deadlines & Dormancy MCP connector](https://glama.ai/mcp/connectors/io.github.fadedflystv-cyber/unclaimed-property-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fadedflystv-cyber/unclaimed-property-api)
-  🔑 - Unclaimed property holder report deadlines and dormancy periods, verified for DE, FL, NY, CA and IL.
+  🔓 - Unclaimed property holder report deadlines and dormancy periods, verified for DE, FL, NY, CA and IL.
 - [Vespper](https://www.vespper.com/) `https://mcp.vespper.com/mcp`
   [![Vespper MCP connector](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp)
   🔐 - Reads .docx files as HTML and writes edits back as native Word tracked changes.
