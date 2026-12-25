@@ -3707,7 +3707,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - EU business duties for DE, LU and EU: legal obligations with sources, plus pre-checks for invoices and marketing.
 - [EU B2B Intelligence](https://www.keenkeldwelhonger.nl) `https://mcp.keenkeldwelhonger.nl/mcp`
   [![EU B2B Intelligence MCP connector](https://glama.ai/mcp/connectors/nl.keenkeldwelhonger.mcp/eu-b2b-intelligence-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/nl.keenkeldwelhonger.mcp/eu-b2b-intelligence-mcp-server)
-  🔐 - Zero-PII EU, NL and US B2B open-data intelligence across 94 radars with automation priority scores.
+  🔐 - Zero-PII government and regulatory open-data intelligence: 129 verified GREEN feeds across 32 jurisdictions, with automation priority scores.
 - [fynk](https://fynk.com/en/integrations/mcp-server/) `https://app.fynk.com/mcp`
   [![fynk MCP connector](https://glama.ai/mcp/connectors/com.fynk.app/fynk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fynk.app/fynk-mcp)
   🔐 - Manage contracts end to end: find and analyze them, draft or upload new ones, add signatories and send for e-signature.
