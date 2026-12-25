@@ -3338,6 +3338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MedBillAnalyzer](https://medbillanalyzer.com) `https://app.medbillanalyzer.com/mcp/apps?via=awesome_remote`
   [![MedBillAnalyzer MCP connector](https://glama.ai/mcp/connectors/com.medbillanalyzer/medbillanalyzer/badges/score.svg)](https://glama.ai/mcp/connectors/com.medbillanalyzer/medbillanalyzer)
   🔓 - Compares a medical bill with your insurer's EOB and flags mismatches; free scan, $10 per bill for findings and a letter.
+- [Medrix](https://medrixhealth.com/ai/) `https://medrixhealth.com/mcp`
+  [![Medrix MCP connector](https://glama.ai/mcp/connectors/com.medrixhealth/medrix/badges/score.svg)](https://glama.ai/mcp/connectors/com.medrixhealth/medrix)
+  🔓 - Latvian medicines compendium: LV/EN leaflets, pharmacy stock, prices, pill ID, regimen checks, and 24/7 ERs.
 - [MedVertical](https://medvertical.com/developers/mcp) `https://medvertical.com/mcp`
   [![MedVertical MCP connector](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs/badges/score.svg)](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs)
   🔓 - Read-only HL7 FHIR validation docs, product primitives, FAQs, and EN/DE technical articles for MedVertical Records.
