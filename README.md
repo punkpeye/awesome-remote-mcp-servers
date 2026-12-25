@@ -2595,6 +2595,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HKEx Filings](https://hkex-listco-updates.ascent-partners.com/live-mcp/) `https://hkex-listco-updates.ascent-partners.com/api/mcp`
   [![HKEx Filings MCP connector](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/hkex-filings/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/hkex-filings)
   🔓 - Search 25+ years of Hong Kong Stock Exchange filings, browse facets and extract document text; read-only.
+- [HOF Partners](https://www.hof-partners.com) `https://www.hof-partners.com/mcp/`
+  [![HOF Partners MCP connector](https://glama.ai/mcp/connectors/com.hof-partners.www/accounting/badges/score.svg)](https://glama.ai/mcp/connectors/com.hof-partners.www/accounting)
+  🔓 - Look up a Dubai accounting firm's tax services, AED fees and FAQs, and request a consultation.
 - [HOLD!](https://whohold.com/en) `https://whohold.com/mcp`
   [![HOLD! MCP connector](https://glama.ai/mcp/connectors/com.whohold/hold-korea-stock-ownership-and-insider-trades/badges/score.svg)](https://glama.ai/mcp/connectors/com.whohold/hold-korea-stock-ownership-and-insider-trades)
   🔓 - Who owns Korean listed stocks: 5%+ holders, insider trades, NPS moves and average cost, from DART filings.
