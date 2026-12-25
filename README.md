@@ -2975,6 +2975,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The White Report](https://thewhitereport.com/agents) `https://thewhitereport.com/mcp.php`
   [![The White Report MCP connector](https://glama.ai/mcp/connectors/io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC/white-report/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC/white-report)
   🔓 - Crypto & AI news archive: latest stories, search, full text, market ticker, and dated calls graded publicly.
+- [ThesisForge](https://www.thesisforge.tech/?ai=mcp) `https://www.thesisforge.tech/mcp`
+  🔓 - Free US equity, SEC 13F & CTA futures MCP: 8,185 stocks PIT 10Y financials & dividends, 8,810 13F filers (2,223 active managers), 30 superinvestors, daily DBMF/KMLM CTA weights, and a 45Y FIRE stress engine.
 - [Tickerz](https://tickerz.com/connect) `https://tickerz.com/mcp`
   [![Tickerz MCP connector](https://glama.ai/mcp/connectors/com.tickerz/tickerz/badges/score.svg)](https://glama.ai/mcp/connectors/com.tickerz/tickerz)
   🔓 - Daily indexes of memecoin launches, Kalshi and Polymarket volume and x402 payments, on-chain in Bitcoin.
