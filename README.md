@@ -4006,6 +4006,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [gtm.help](https://gtm.help) `https://gtm.help/mcp`
   [![gtm.help MCP connector](https://glama.ai/mcp/connectors/help.gtm/gtm-help/badges/score.svg)](https://glama.ai/mcp/connectors/help.gtm/gtm-help)
   🔓 - Turn a website into ranked growth plays, find Reddit, LinkedIn and X threads to answer, and track shipped work.
+- [GSC PAP](https://gscpap.com) `https://mcp.gscpap.com/mcp`
+  [![GSC PAP MCP connector](https://glama.ai/mcp/connectors/com.gscpap/gsc-pap/badges/score.svg)](https://glama.ai/mcp/connectors/com.gscpap/gsc-pap)
+  🔐 - Read-only Search Console, GA4, Bing Webmaster and PageSpeed data, with search history kept past 16 months.
 - [HarborRank](https://harborrank.com/features/mcp) `https://app.harborrank.com/mcp`
   [![HarborRank MCP connector](https://glama.ai/mcp/connectors/com.harborrank/harborrank/badges/score.svg)](https://glama.ai/mcp/connectors/com.harborrank/harborrank)
   🔐 - Keyword metrics, live Google SERPs, backlinks, rank tracking, site audits and read-only Search Console data.
