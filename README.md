@@ -3943,6 +3943,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
+- [Next Big](https://nextbig.io/mcp) `https://app.nextbig.io/mcp`
+  [![Next Big MCP connector](https://glama.ai/mcp/connectors/io.nextbig/trends/badges/score.svg)](https://glama.ai/mcp/connectors/io.nextbig/trends)
+  🔓 - See which US searches are rising, cooling or fading, compare them, and get the numbers with their dates.
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
