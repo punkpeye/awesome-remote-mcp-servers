@@ -3206,6 +3206,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
   [![Centering Lab MCP connector](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab)
   🔓 - Measure trading card centering from a photo and check PSA, BGS, CGC and SGC centering limits.
+- [ChessDrive](https://chessdrive.io) `https://api.chessdrive.io/mcp`
+  [![ChessDrive MCP connector](https://glama.ai/mcp/connectors/io.chessdrive/chessdrive/badges/score.svg)](https://glama.ai/mcp/connectors/io.chessdrive/chessdrive)
+  🔐 - Review Lichess and Chess.com games, analyze positions with an engine, search master games, and play on a board.
 - [Chessigma](https://www.chessigma.com/developers/mcp) `https://www.chessigma.com/api/mcp`
   [![Chessigma MCP connector](https://glama.ai/mcp/connectors/com.chessigma/chessigma/badges/score.svg)](https://glama.ai/mcp/connectors/com.chessigma/chessigma)
   🔓 - Chess opening guides, FEN and PGN checks, the daily puzzle, Elo estimates and Chess.com or Lichess game review links.
