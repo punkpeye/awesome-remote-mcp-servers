@@ -2038,6 +2038,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CELPass](https://celpass.com/mcp-server) `https://celpass.com/mcp`
   [![CELPass MCP connector](https://glama.ai/mcp/connectors/com.celpass/celpip/badges/score.svg)](https://glama.ai/mcp/connectors/com.celpass/celpip)
   🔓 - CELPIP English test practice questions with answers, sample answers, and Canada's Nov 2026 CRS points calculator.
+- [AI Cert Mocks](https://aicertmocks.com/) `https://aicertmocks.com/api/mcp`
+  [![AI Cert Mocks MCP connector](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide)
+  🔓 - Free Dec 2026 Claude certification blueprints (CCAR-F v1.2, CCDV-F v1.1), track recommender and 50 diagnostic items.
 - [Apex AI Academy](https://apexai.academy/developers/) `https://apexai.academy/mcp`
   [![Apex AI Academy MCP connector](https://glama.ai/mcp/connectors/academy.apexai/apex-ai-academy/badges/score.svg)](https://glama.ai/mcp/connectors/academy.apexai/apex-ai-academy)
   🔓 - Co-Learn with your Agent: AI lessons with Human and Agent views, plus courses, search, news and pricing.
