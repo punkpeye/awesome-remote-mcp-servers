@@ -2655,6 +2655,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kema Invoice](https://invoice.kema-studio.com) `https://mcp.kema-studio.com/api/mcp`
   [![Kema Invoice MCP connector](https://glama.ai/mcp/connectors/com.kema-studio/invoice/badges/score.svg)](https://glama.ai/mcp/connectors/com.kema-studio/invoice)
   🔐 - Compliant French e-invoicing for freelancers: create, issue, certify and track invoices, quotes and deposits.
+- [KIMCHI-Radar](https://r7ai.xyz/kimchi) `https://r7ai.xyz/kimchi/api/mcp`
+  [![KIMCHI-Radar MCP connector](https://glama.ai/mcp/connectors/io.github.R7lab/kimchi-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.R7lab/kimchi-radar)
+  🔓 - Live Korea crypto Kimchi Premium, Upbit/Bithumb/Coinone KRW spreads, L2 slippage, and global perp funding rates.
 - [Knoww](https://knoww.app) `https://mcp.knoww.app/mcp`
   [![Knoww MCP connector](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww/badges/score.svg)](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww)
   🔐 - Read-only Polymarket search, market details, order books, price history, and interactive market cards.
