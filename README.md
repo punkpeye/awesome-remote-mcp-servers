@@ -3738,7 +3738,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Magist](https://magist.io/mcp) `https://magist.io/api/mcp`
   [![Magist MCP connector](https://glama.ai/mcp/connectors/io.github.magist-io/magist/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.magist-io/magist)
   🔓 - Cited regulatory research, implementation controls and product scoping; legal information, not legal advice.
-- [ONYST RVG](https://onyst.legal/mcp/en) `https://api.onyst.legal/mcp`
+-[ONOMARK](https://onomark.com/developers/)`https://nqnqpbusjrsartwjfznu.supabase.co/functions/v1/onomark-mcp`
+  [![ONOMARK MCP connector](https://glama.ai/mcp/connectors/com.onomark/onomark/badges/score.svg)](https://glama.ai/mcp/connectors/com.onomark/onomark)
+    🔑 - Trademark checks across 9 registers in one call, plus EU VAT, IBAN and email validation for agents.
+  - [ONYST RVG](https://onyst.legal/mcp/en) `https://api.onyst.legal/mcp`
   [![ONYST RVG MCP connector](https://glama.ai/mcp/connectors/legal.onyst/rvg/badges/score.svg)](https://glama.ai/mcp/connectors/legal.onyst/rvg)
   🔐 - German lawyers' fees under the RVG, values in dispute and invoices, every amount from the ONYST fee engine.
 - [Pakistan Case Law](https://pakistancaselaw.com) `https://pakistancaselaw.com/mcp`
