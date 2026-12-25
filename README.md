@@ -1154,6 +1154,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SignalRaven](https://signalraven.ai) `https://api.signalraven.ai/mcp`
   [![SignalRaven MCP connector](https://glama.ai/mcp/connectors/io.github.signalraven/signalraven/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.signalraven/signalraven)
   🔐 - LinkedIn buying-intent signals, prospect and account research, and openers from your workspace.
+- [StudioMeyer CRM](https://studiomeyer.io/en/services/crm) `https://crm.studiomeyer.io/mcp`
+  [![StudioMeyer CRM MCP connector](https://glama.ai/mcp/connectors/io.studiomeyer/crm/badges/score.svg)](https://glama.ai/mcp/connectors/io.studiomeyer/crm)
+  🔐 - Remote CRM server with 37 tools for companies, contacts, deals, tasks, notes, and read-only Stripe revenue sync, EU-hosted in Germany.
 - [TalaLevel](https://talalevel.com) `https://app.talalevel.com/mcp`
   [![TalaLevel MCP connector](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level/badges/score.svg)](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level)
   🔐 - Search leads, read their calls, texts and emails, add notes and tasks, and draft or send follow-ups you confirm.
