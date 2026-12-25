@@ -6710,7 +6710,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Build editable right-to-left Persian (Farsi) PowerPoint decks from a topic or text; tool calls need a Perizent key.
 - [Poly-Glot AI Workspace](https://hmoses.github.io/poly-glot-site/mcp-integrations.html) `https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp`
   [![Poly-Glot AI Workspace MCP connector](https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace)
-  🔓 - Multilingual prompt workspace with 2,075 templates, 38 languages, 15 MCP tools, Compare Mode and BYOM. Verified Apple Pro entitlement is required for protected tools.
+  🔓 - Build prompts with 2,075 templates, 38 languages, 15 tools and 8 AIs; protected tools require Apple Pro.
 - [QuillHub](https://quillhub.ai/en/help/mcp-claude-cursor) `https://mcp.quillhub.ai/mcp`
   [![QuillHub MCP connector](https://glama.ai/mcp/connectors/ai.quillhub/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.quillhub/mcp)
   🔐 - Search meeting transcripts, pull decisions and action items, and transcribe files and links.
