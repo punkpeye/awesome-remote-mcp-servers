@@ -1892,6 +1892,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Measured Size](https://measuredsize.com/how-it-works.html#api) `https://api.measuredsize.com/mcp`
   [![Measured Size MCP connector](https://glama.ai/mcp/connectors/com.measuredsize/fit/badges/score.svg)](https://glama.ai/mcp/connectors/com.measuredsize/fit)
   🔓 - Bra sizes from measurements, translated into each brand's own size labels, with a confidence rating on every answer.
+- [Menor Preço Agora](https://menorprecoagora.com.br) `https://menorprecoagora.com.br/mcp`
+  [![Menor Preço Agora MCP connector](https://glama.ai/mcp/connectors/io.github.rafaelponce1988-pixel/menor-preco-agora-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rafaelponce1988-pixel/menor-preco-agora-mcp)
+  🔓 - Search checked Brazilian e-commerce deals in BRL and active partner coupons across major stores.
 - [Meu Ecommerce](https://dev.meuecommerce.com.br/docs/mcp) `https://app.meuecommerce.com.br/mcp`
   [![Meu Ecommerce MCP connector](https://glama.ai/mcp/connectors/io.github.meuecommerce/meuecommerce-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.meuecommerce/meuecommerce-mcp)
   🔐 - Brazil's Correios for merchants: shipping quotes (frete), parcel tracking (rastreio) and labels (etiqueta).
