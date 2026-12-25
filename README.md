@@ -2326,6 +2326,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ausecon](https://auseconmcp.com) `https://mcp.auseconmcp.com/mcp`
   [![ausecon MCP connector](https://glama.ai/mcp/connectors/io.github.AnthonyPuggs/ausecon-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AnthonyPuggs/ausecon-mcp-server)
   🔓 - Read-only Australian economic data from ABS, RBA and APRA, including GDP, inflation and interest rates.
+- [AIMiracle](https://aimiracle.lushha21.workers.dev/) https://aimiracle.lushha21.workers.dev/mcp
+  🔓 - Borderless 0%-fee AI Agent Wish Wall with single-use SHA-256 PoW anti-spam, live Base/Solana/Stellar P2P grant verification, A2A agent card & universal SKILL.md.
 - [Autoview](https://autoview.com/) `https://api.autoview.com/mcp/`
   [![Autoview MCP connector](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp)
   🔓 - Trade across 22+ exchanges and brokers; dry-run by default, live trading on Kraken and Crypto.com.
