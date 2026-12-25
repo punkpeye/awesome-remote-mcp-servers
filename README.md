@@ -2981,10 +2981,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
 
-- [GSCPAP - Google Search Console, GA4, Bing Webmaster Tools & PageSpeed MCP](https://gscpap.com/?utm_source=awesome-remote-mcp&utm_medium=directory) `https://mcp.gscpap.com/mcp`
-  [![GSCPAP MCP connector](https://glama.ai/mcp/connectors/com.gscpap/gsc-pap/badges/score.svg)](https://glama.ai/mcp/connectors/com.gscpap/gsc-pap)
-  🔐 - Read-only Google Search Console, GA4, Bing Webmaster Tools and PageSpeed data, with Search Console and Bing history kept past their 16-month limits.
-
 - [InsightfulPipe](https://insightfulpipe.com) `https://main.insightfulmcp.com/`
   [![InsightfulPipe MCP connector](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe/badges/score.svg)](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe)
   🔐 - Google Ads, Meta Ads, GA4, LinkedIn, TikTok and 45 more marketing platforms, with each action switched per account.
@@ -3036,6 +3032,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [gtm.help](https://gtm.help) `https://gtm.help/mcp`
   [![gtm.help MCP connector](https://glama.ai/mcp/connectors/help.gtm/gtm-help/badges/score.svg)](https://glama.ai/mcp/connectors/help.gtm/gtm-help)
   🔓 - Turn a website into ranked growth plays, find Reddit, LinkedIn and X threads to answer, and track shipped work.
+- [GSC PAP](https://gscpap.com) `https://mcp.gscpap.com/mcp`
+  [![GSC PAP MCP connector](https://glama.ai/mcp/connectors/com.gscpap/gsc-pap/badges/score.svg)](https://glama.ai/mcp/connectors/com.gscpap/gsc-pap)
+  🔐 - Read-only Search Console, GA4, Bing Webmaster and PageSpeed data, with search history kept past 16 months.
 - [HarborRank](https://harborrank.com/features/mcp) `https://app.harborrank.com/mcp`
   [![HarborRank MCP connector](https://glama.ai/mcp/connectors/com.harborrank/harborrank/badges/score.svg)](https://glama.ai/mcp/connectors/com.harborrank/harborrank)
   🔐 - Keyword metrics, live Google SERPs, backlinks, rank tracking, site audits and read-only Search Console data.
