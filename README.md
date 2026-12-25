@@ -4978,6 +4978,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NebenkostenPro](https://nebenkostenpro.de/mcp) `https://nebenkostenpro.de/mcp`
   [![NebenkostenPro MCP connector](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten/badges/score.svg)](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten)
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
+- [Perizia Phrasebook](https://perizia.feraldaemon.com/mcp/?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://perizia.feraldaemon.com/mcp`
+  [![Perizia Phrasebook MCP connector](https://glama.ai/mcp/connectors/com.feraldaemon/italian-perizia-phrasebook/badges/score.svg)](https://glama.ai/mcp/connectors/com.feraldaemon/italian-perizia-phrasebook)
+  🔓 - Italian court appraisal (perizia) terms, page-cited text scan and auction price decay.
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
