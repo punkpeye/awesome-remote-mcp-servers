@@ -5658,6 +5658,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
+- [A2APulse x402](https://a2apulse.psyverse.fun) `https://a2apulse.psyverse.fun/mcp`
+  [![A2APulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/a2apulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/a2apulse-x402)
+  🔓 - Zero-API-key Google A2A Agent Card (/.well-known/agent-card.json), MCP server-card & x402 payTo spoofing pre-flight security observatory.
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
