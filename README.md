@@ -1168,6 +1168,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Read and build curated catalog data with a receipt on every value; review decisions stay with a person.
 - [Convex](https://convex.dev) `https://mcp.convex.dev/mcp`
   🔓 - Query and manage Convex deployments, tables, and functions.
+- [DataHashi](https://datahashi.com/docs/guides/mcp/) `https://engine.datahashi.com/mcp`
+  [![DataHashi MCP connector](https://glama.ai/mcp/connectors/com.datahashi.engine/data-hashi/badges/score.svg)](https://glama.ai/mcp/connectors/com.datahashi.engine/data-hashi)
+  🔐 - Governed semantic layer for Snowflake, BigQuery, Postgres, and MySQL with read-only, SQL-free MCP tools.
 - [datatomcp](https://datatomcp.com) `https://app.datatomcp.com/mcp`
   [![datatomcp MCP connector](https://glama.ai/mcp/connectors/com.datatomcp/datatomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.datatomcp/datatomcp)
   🔐 - Query your CSV files and Google Sheets with exact filters, groups and totals; read-only, EU-hosted.
