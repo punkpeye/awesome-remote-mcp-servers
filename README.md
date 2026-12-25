@@ -4655,6 +4655,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Treza](https://www.trezalabs.com/connect) `https://www.trezalabs.com/api/mcp`
   [![Treza MCP connector](https://glama.ai/mcp/connectors/io.github.treza-labs/treza/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.treza-labs/treza)
   🔐 - Video pipelines that script, render, narrate, caption and publish to YouTube and TikTok.
+  - [TTSForFree](https://ttsforfree.com/en/mcp/) `https://api.ttsforfree.com/mcp`
+  [![TTSForFree MCP connector](https://glama.ai/mcp/connectors/io.github.CalmNguyen/ttsforfree/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CalmNguyen/ttsforfree)
+  🔐 - Text-to-speech in 100+ languages, SRT voiceovers, transcription and multi-speaker video dubbing as hosted MP3s.
 - [TubeText TikTok Transcripts](https://apify.com/tubetext/tiktok-transcript) `https://mcp.apify.com/?tools=fetch-actor-details,tubetext/tiktok-transcript,tubetext/video-breakdown-ai,tubetext/shot-by-shot-video-analysis`
   [![TubeText TikTok Transcripts MCP connector](https://glama.ai/mcp/connectors/io.github.LMSlay/tubetext-tiktok-transcripts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LMSlay/tubetext-tiktok-transcripts)
   🔐 - TikTok transcripts (captions or Whisper), quick AI breakdowns and shot-by-shot analysis of any video.
