@@ -5787,6 +5787,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leash](https://openleash.com) `https://secure.openleash.com/mcp`
   [![Leash MCP connector](https://glama.ai/mcp/connectors/io.github.open-leash/leash/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.open-leash/leash)
   🔐 - Protected personal account access with configurable checks, activity history and undo for supported actions.
+- [Liebreich Software](https://liebreichsoftware.com/agents/) `https://liebreichsoftware.com/mcp`
+  [![Liebreich B2B Enrich & EU Compliance MCP connector](https://glama.ai/mcp/connectors/com.liebreichsoftware/compliance/badges/score.svg)](https://glama.ai/mcp/connectors/com.liebreichsoftware/compliance)
+  🔓 - EU compliance (XRechnung 3.0, NIS2/DORA, WCAG/BFSG, GDPR, VIES/LEI, CVE) & B2B enrichment with Ed25519 proofs.
 - [Malinois](https://malinois.app) `https://malinois.app/mcp`
   [![Malinois MCP connector](https://glama.ai/mcp/connectors/app.malinois/scan/badges/score.svg)](https://glama.ai/mcp/connectors/app.malinois/scan)
   🔓 - Passive leak check for a live app you own: open Supabase/Firebase data, keys in JS, exposed .env/.git.
