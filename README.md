@@ -6756,6 +6756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tempi](https://meettempi.com/ai) `https://meettempi.com/mcp`
   [![Tempi MCP connector](https://glama.ai/mcp/connectors/com.meettempi/tempi/badges/score.svg)](https://glama.ai/mcp/connectors/com.meettempi/tempi)
   🔓 - Find open times on anyone's Tempi booking link and book, reschedule or cancel meetings, no account needed.
+- [Thine](https://www.thine.com/mcp) `https://mcp.thine.com/mcp`
+  [![Thine MCP connector](https://glama.ai/mcp/connectors/io.github.foyer-work/thine/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.foyer-work/thine)
+  🔐 - Search the conversations and meetings you recorded: notes, summaries, exact quotes, people and to-dos. Read-only.
 - [Time of Meeting](https://timeofmeeting.com/mcp) `https://timeofmeeting.com/mcp`
   [![Time of Meeting MCP connector](https://glama.ai/mcp/connectors/com.timeofmeeting/time-of-meeting/badges/score.svg)](https://glama.ai/mcp/connectors/com.timeofmeeting/time-of-meeting)
   🔓 - Find fair meeting times across time zones: show the overlap, convert times and make calendar links.
