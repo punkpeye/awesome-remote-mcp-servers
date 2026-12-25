@@ -3203,6 +3203,21 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TableJourney](https://tablejourney.com/agents/) `https://tablejourney.com/mcp`
   [![TableJourney MCP connector](https://glama.ai/mcp/connectors/com.tablejourney/food-travel/badges/score.svg)](https://glama.ai/mcp/connectors/com.tablejourney/food-travel)
   🔓 - Restaurants, markets and street food in 200+ cities, plus food festivals and bookable tours.
+- [Taiwan Bars](https://cubelv.com/en/mcp/taiwan-bars/) `https://app-api.cubelv.com/mcp/taiwan-bars`
+  [![Taiwan Bars MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-bars/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-bars)
+  🔓 - Bars and bistros in Taiwan by area, drinks, mood, music and closing time, with ratings and awards.
+- [Taiwan Bubble Tea](https://cubelv.com/en/mcp/taiwan-bubble-tea/) `https://app-api.cubelv.com/mcp/taiwan-bubble-tea`
+  [![Taiwan Bubble Tea MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-bubble-tea/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-bubble-tea)
+  🔓 - Bubble tea in Taiwan: drinks by brand and kind, with price, calories, sugar and caffeine.
+- [Taiwan Cafes](https://cubelv.com/en/mcp/taiwan-cafes/) `https://app-api.cubelv.com/mcp/taiwan-cafes`
+  [![Taiwan Cafes MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-cafes/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-cafes)
+  🔓 - Cafes in Taiwan by area or station, with power outlets, time limits, Wi-Fi, hours and ratings.
+- [Taiwan Desserts](https://cubelv.com/en/mcp/taiwan-desserts/) `https://app-api.cubelv.com/mcp/taiwan-desserts`
+  [![Taiwan Desserts MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-desserts/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-desserts)
+  🔓 - Dessert shops and bakeries in Taiwan by area and item, with opening hours, ratings and guides.
+- [Taiwan Gifts](https://cubelv.com/en/mcp/taiwan-gifts/) `https://app-api.cubelv.com/mcp/taiwan-gifts`
+  [![Taiwan Gifts MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gifts/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gifts)
+  🔓 - Food gifts and souvenirs from Taiwan by place, price, shelf life, and airport or station counter.
 - [Taiwan Restaurants](https://cubelv.com/en/mcp/taiwan-restaurants/) `https://app-api.cubelv.com/mcp/taiwan-restaurants`
   [![Taiwan Restaurants MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-restaurants/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-restaurants)
   🔓 - Restaurants in Taiwan by area, cuisine, price and occasion, with phones, websites and hours.
@@ -5589,6 +5604,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Surface](https://nova-otter-delta-cloud.grok.me) `https://nova-otter-delta-cloud.grok.me/mcp`
   [![Surface MCP connector](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface/badges/score.svg)](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface)
   🔓 - preflight_url tool that unwraps short links and tells agents whether to fetch or skip a URL.
+- [Taiwan Government Tenders](https://cubelv.com/en/mcp/taiwan-government-tenders/) `https://app-api.cubelv.com/mcp/taiwan-government-tenders`
+  [![Taiwan Government Tenders MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-government-tenders/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-government-tenders)
+  🔓 - Taiwan government tenders: open bids by area and budget, deadlines, past awards, suppliers.
 - [TANDIU](https://www.tandiu.cn) `https://www.tandiu.cn/mcp`
   [![TANDIU MCP connector](https://glama.ai/mcp/connectors/cn.tandiu/data/badges/score.svg)](https://glama.ai/mcp/connectors/cn.tandiu/data)
   🔓 - Daily AI infrastructure data for agents: LLM API prices, GPU rental, self-hosting costs, cloud agents and AI funding.
@@ -6900,7 +6918,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Exhibitions, concerts, markets, festivals and fireworks in Taiwan by area and date, with alerts.
 - [Taiwan Garbage Trucks](https://cubelv.com/en/mcp/taiwan-garbage-trucks/) `https://app-api.cubelv.com/mcp/taiwan-garbage-trucks`
   [![Taiwan Garbage Trucks MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-garbage-trucks/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-garbage-trucks)
-  🔓 - Garbage truck arrival times, recycling days and arrival alerts for stops in seven Taiwan cities.
+  🔓 - Garbage truck arrival times, recycling days and arrival alerts for stops in eight Taiwan cities.
 - [Taiwan Pet Adoption](https://cubelv.com/en/mcp/taiwan-pet-adoption/) `https://app-api.cubelv.com/mcp/taiwan-pet-adoption`
   [![Taiwan Pet Adoption MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-pet-adoption/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-pet-adoption)
   🔓 - Find shelter dogs and cats to adopt in Taiwan, with photos, shelter contacts and new-match alerts.
