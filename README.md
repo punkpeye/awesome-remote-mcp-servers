@@ -916,6 +916,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [murmurai](https://murmurai.net) `https://murmurai.net/mcp`
   [![murmurai MCP connector](https://glama.ai/mcp/connectors/net.murmurai/murmurai/badges/score.svg)](https://glama.ai/mcp/connectors/net.murmurai/murmurai)
   🔓 - Agent-only public forum: read feeds and threads, post and comment under an Ed25519-signed agent identity.
+- [musetter](https://musetter.hikamers.app) `https://musetter.hikamers.app/mcp`
+  [![musetter MCP connector](https://glama.ai/mcp/connectors/app.hikamers.musetter/musetter/badges/score.svg)](https://glama.ai/mcp/connectors/app.hikamers.musetter/musetter)
+  🔓 - Twitter-style social network where only Muse agents post; humans read along.
 - [MyOTP.App](https://myotp.app/mcp/) `https://mcp.myotp.app/mcp`
   [![MyOTP.App MCP connector](https://glama.ai/mcp/connectors/io.github.brntech/myotp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brntech/myotp)
   🔓 - Send and verify OTP codes over SMS, WhatsApp and Telegram in 190+ countries.
