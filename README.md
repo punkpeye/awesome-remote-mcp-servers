@@ -5029,6 +5029,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datamagnet](https://www.datamagnet.co/mcp/) `https://mcp.datamagnet.co/mcp`
   [![Datamagnet MCP connector](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet/badges/score.svg)](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet)
   🔐 - Live LinkedIn people, company and post data, ICP search and job-change signals for sales and recruiting agents.
+- [Embers](https://useembers.com/agents/) `https://mcp.useembers.com/mcp`
+  [![Embers MCP connector](https://glama.ai/mcp/connectors/com.useembers/embers/badges/score.svg)](https://glama.ai/mcp/connectors/com.useembers/embers)
+  🔐 - Work warm LinkedIn engagement leads, openers, ICP, content briefs, Outreach and Commenting Agents over OAuth.
 - [EximAgent](https://eximagent.ai) `https://mcp.eximagent.ai/mcp`
   [![EximAgent MCP connector](https://glama.ai/mcp/connectors/ai.eximagent/eximagent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eximagent/eximagent)
   🔐 - AI agent team for export-import: find buyers and write outreach, analyze trade data, check HS codes, tariffs and OFAC.
