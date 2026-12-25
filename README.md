@@ -3206,6 +3206,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
   [![Centering Lab MCP connector](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab)
   🔓 - Measure trading card centering from a photo and check PSA, BGS, CGC and SGC centering limits.
+- [ChessCadence](https://chesscadence.com/developers/mcp) `https://chesscadence.com/mcp`
+  [![ChessCadence MCP connector](https://glama.ai/mcp/connectors/com.chesscadence/chesscadence/badges/score.svg)](https://glama.ai/mcp/connectors/com.chesscadence/chesscadence)
+  🔓 - Chess opening guides, player ratings, typical mistakes by rating, a daily puzzle and free Stockfish game review links.
 - [Chessigma](https://www.chessigma.com/developers/mcp) `https://www.chessigma.com/api/mcp`
   [![Chessigma MCP connector](https://glama.ai/mcp/connectors/com.chessigma/chessigma/badges/score.svg)](https://glama.ai/mcp/connectors/com.chessigma/chessigma)
   🔓 - Chess opening guides, FEN and PGN checks, the daily puzzle, Elo estimates and Chess.com or Lichess game review links.
