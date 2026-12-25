@@ -2188,6 +2188,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Playbook](https://dev.playbook.com/docs/guides/mcp/) `https://mcp.playbook.com/mcp`
   [![Playbook MCP connector](https://glama.ai/mcp/connectors/com.playbook/playbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.playbook/playbook)
   🔐 - Media backend: search, organize, upload, and share creative files and folders.
+- [Priviy Cloud Storage](https://www.priviy.com/en/cloud-storage-cost-calculator) `https://www.priviy.com/mcp`
+  [![Priviy Cloud Storage MCP connector](https://glama.ai/mcp/connectors/com.priviy/cloud-storage/badges/score.svg)](https://glama.ai/mcp/connectors/com.priviy/cloud-storage)
+  🔓 - Cheapest cloud storage for a size, user count and horizon: free plans that fit and Proton vs pCloud totals, prices read on official pages.
 - [quickS3](https://quicks3.com/s3-mcp-server/) `https://quicks3.com/mcp`
   [![quickS3 MCP connector](https://glama.ai/mcp/connectors/com.quicks3/quicks3/badges/score.svg)](https://glama.ai/mcp/connectors/com.quicks3/quicks3)
   🔐 - List, upload, download, and share files in S3, R2, B2, Wasabi, and Spaces buckets, scoped by delegated roles.
