@@ -3005,6 +3005,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TradingMCP](https://tradingmcp.ai) `https://mcp.cryptosieve.com/mcp`
   [![TradingMCP MCP connector](https://glama.ai/mcp/connectors/io.github.atilaahmettaner/tradingview-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.atilaahmettaner/tradingview-mcp)
   🔓 - Market screeners, technical analysis, backtests and charts for crypto, stocks and FX; tool calls need an API key.
+- [TreasuryFlow](https://treasuryflow.ai/mcp) `https://app.treasuryflow.ai/mcp`
+  [![TreasuryFlow MCP connector](https://glama.ai/mcp/connectors/ai.treasuryflow/treasuryflow/badges/score.svg)](https://glama.ai/mcp/connectors/ai.treasuryflow/treasuryflow)
+  🔐 - Read-only live cash positions, 13-week cash forecast, AR aging, and vendor spend across connected US banks.
 - [TRON USDT Risk Checker](https://usdt.chikocorp.com/mcp-server) `https://usdt.chikocorp.com/mcp`
   [![TRON USDT Risk Checker MCP connector](https://glama.ai/mcp/connectors/io.github.chico10117/tron-usdt-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.chico10117/tron-usdt-mcp)
   🔓 - Tether USDT blacklist check for TRON addresses (free), plus OFAC screening and AML reports via x402 or API key.
