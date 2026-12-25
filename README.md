@@ -1871,6 +1871,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Home Generator HQ](https://homegeneratorhq.com) `https://homegeneratorhq.com/mcp`
   [![Home Generator HQ MCP connector](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators/badges/score.svg)](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators)
   🔓 - Search and compare 33 standby and portable generators and power stations, with prices, sizing help and buy links.
+- [Koliaski Krovatki](https://www.koliaski-krovatki.ru/mcp/) `https://www.koliaski-krovatki.ru/mcp/api.php`
+  [![Koliaski Krovatki MCP connector](https://glama.ai/mcp/connectors/ru.koliaski-krovatki.www/baby-store/badges/score.svg)](https://glama.ai/mcp/connectors/ru.koliaski-krovatki.www/baby-store)
+  🔓 - Find strollers, car seats and cribs by budget and weight, then compare prices and stock in Russia.
+- [Mamy s Nami](https://mamisnami.ru/mcp/) `https://mamisnami.ru/mcp/`
+  [![Mamy s Nami MCP connector](https://glama.ai/mcp/connectors/ru.mamisnami/baby-market/badges/score.svg)](https://glama.ai/mcp/connectors/ru.mamisnami/baby-market)
+  🔓 - Search baby products across Russian stores, compare models and prepare a draft to buy or sell an item.
 - [New Shopify Stores Radar](https://apify.com/prelaunch-radar/new-shopify-stores-pre-launch-radar) `https://mcp.apify.com/?tools=prelaunch-radar/new-shopify-stores-pre-launch-radar`
   [![New Shopify Stores Radar MCP connector](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp)
   🔐 - New and pre-launch Shopify stores from public certificate logs: RDAP date, niche, country; no PII.
@@ -3362,6 +3368,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Povver](https://povver.ai) `https://mcp.povver.ai/mcp`
   [![Povver MCP connector](https://glama.ai/mcp/connectors/ai.povver/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/ai.povver/mcp-server)
   🔐 - Your strength-training data: workout history, per-lift trends, muscle-group volume and routines.
+- [Pregnancy Calendar RU](https://kalendar-beremennost.ru/mcp/) `https://kalendar-beremennost.ru/mcp/`
+  [![Pregnancy Calendar RU MCP connector](https://glama.ai/mcp/connectors/ru.kalendar-beremennost/pregnancy-calendar/badges/score.svg)](https://glama.ai/mcp/connectors/ru.kalendar-beremennost/pregnancy-calendar)
+  🔓 - Read Russian weekly pregnancy guides and calculate days to week 40 without sharing personal dates.
 - [Psychologie & Sérénité](https://psychologieetserenite.com/?via=awesome-remote-mcp-servers) `https://psychologieetserenite.com/mcp`
   [![Psychologie & Sérénité MCP connector](https://glama.ai/mcp/connectors/com.psychologieetserenite/catalogue/badges/score.svg)](https://glama.ai/mcp/connectors/com.psychologieetserenite/catalogue)
   🔓 - Read-only catalogue of psychology tests, books, articles and services, with EUR prices and purchase links (FR/EN).
@@ -5183,6 +5192,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Robot Skill Hub](https://hub.superfastrobotics.com/) `https://api.superfastrobotics.com/mcp`
   [![Robot Skill Hub MCP connector](https://glama.ai/mcp/connectors/io.github.Superfast-Robotics/robot-skill-hub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Superfast-Robotics/robot-skill-hub)
   🔓 - Find pinned robot code and inspect source, compatibility and execution evidence.
+- [Russian Journal Finder](https://arxivorg.ru/mcp/) `https://arxivorg.ru/mcp/`
+  [![Russian Journal Finder MCP connector](https://glama.ai/mcp/connectors/ru.arxivorg/journal-finder/badges/score.svg)](https://glama.ai/mcp/connectors/ru.arxivorg/journal-finder)
+  🔓 - Compare journal fees and requirements by ISSN and find Russian-language papers, conferences and grants.
 - [SNEWPapers](https://snewpapers.com/connect) `https://mcp.snewpapers.com/mcp`
   [![SNEWPapers MCP connector](https://glama.ai/mcp/connectors/com.snewpapers/research/badges/score.svg)](https://glama.ai/mcp/connectors/com.snewpapers/research)
   🔐 - Search and cite newspaper articles extracted from Library of Congress scans, 1736-1963; subscription required.
