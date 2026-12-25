@@ -1756,6 +1756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool for Dikcube](https://pagespool.com) `https://api.pagespool.com/mcp/dikcube/`
+  [![Pagespool for Dikcube MCP connector](https://glama.ai/mcp/connectors/com.pagespool/dikcube/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/dikcube)
+  🔐 - Puzzle cube solver: from the colors of a mixed 3x3 cube to the turns that solve it, step by step.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
