@@ -4714,7 +4714,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Pay-per-call LLM (Fuse) and x402 APIs paid in BSV sats from prepaid agent wallets; free trial wallet, chat needs a key.
 - [AgentPay](https://agentpay.dpdns.org) `https://agentpay.dpdns.org/mcp`
   [![AgentPay MCP connector](https://glama.ai/mcp/connectors/io.sslip.132.207.211.13.agentpay/agent-pay/badges/score.svg)](https://glama.ai/mcp/connectors/io.sslip.132.207.211.13.agentpay/agent-pay)
-  🔑 - USDC agent wallets with spend caps, escrow, withdrawal links and signed receipts on Base.
+  🔓 - USDC agent wallets with spend caps, escrow, withdrawal links and signed receipts on Base.
 - [AurasPay](https://auraspay.com/mcp) `https://mcp.auraspay.com/api/mcp`
   [![AurasPay MCP connector](https://glama.ai/mcp/connectors/com.auraspay/merchant-payments/badges/score.svg)](https://glama.ai/mcp/connectors/com.auraspay/merchant-payments)
   🔐 - Review merchant payments and prepare payment links with separate human approval for changes.
