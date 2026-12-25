@@ -6012,6 +6012,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [oganvil](https://oganvil.rowu.workers.dev) `https://oganvil.rowu.workers.dev/mcp`
   [![oganvil MCP connector](https://glama.ai/mcp/connectors/dev.workers.rowu.oganvil/og-image-api/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.rowu.oganvil/og-image-api)
   🔓 - Generate 1200x630 OG images as PNG or SVG from a title and tagline; free tier.
+- [Oktio.app](https://about.oktio.app) `https://api.oktio.app/v1/mcp-server`
+  [![Oktio.app MCP connector](https://glama.ai/mcp/connectors/app.oktio/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.oktio/mcp)
+  🔐 - Instagram analytics, media kits, campaign reports and brand deals for creators.
 - [OmniSocials](https://omnisocials.com) `https://mcp.omnisocials.com/`
   [![OmniSocials MCP connector](https://glama.ai/mcp/connectors/com.omnisocials.mcp/omni-socials/badges/score.svg)](https://glama.ai/mcp/connectors/com.omnisocials.mcp/omni-socials)
   🔑 - Publish and schedule posts across social networks.
