@@ -6495,6 +6495,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StickerByVIN](https://stickerbyvin.com) `https://stickerbyvin.com/mcp`
   [![StickerByVIN MCP connector](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker/badges/score.svg)](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker)
   🔓 - Check if a car's original window sticker (Monroney label) is on file for a VIN, plus recalls.
+- [Sunsy](https://mcp.sunsy.app/buy) `https://mcp.sunsy.app/buy/mcp`
+  [![Sunsy MCP connector](https://glama.ai/mcp/connectors/app.sunsy/travel-esim-buy/badges/score.svg)](https://glama.ai/mcp/connectors/app.sunsy/travel-esim-buy)
+  🔓 - Buy a travel eSIM for 200+ destinations: find a plan, order, pay with Stripe, top up, get help.
 - [Things To Do API](https://thingstodoapi.com) `https://api.thingstodoapi.com/mcp`
   [![Things To Do API MCP connector](https://glama.ai/mcp/connectors/com.thingstodoapi/events/badges/score.svg)](https://glama.ai/mcp/connectors/com.thingstodoapi/events)
   🔓 - Local events in plain words: concerts, pop-ups, markets and classes, with times, venues and prices.
