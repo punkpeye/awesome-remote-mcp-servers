@@ -213,6 +213,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ISHOB](https://ishob.com) `https://api.ishob.com/mcp`
   [![ISHOB MCP connector](https://glama.ai/mcp/connectors/com.ishob/archive/badges/score.svg)](https://glama.ai/mcp/connectors/com.ishob/archive)
   🔓 - 35 pay-per-call tools: web extraction, crypto token and wallet risk, SEC company data, weather risk; x402 USDC.
+- [LLORM](https://llorm.com) `https://llorm.com/hub/mcp`
+  [![LLORM MCP connector](https://glama.ai/mcp/connectors/com.llorm/hub/badges/score.svg)](https://glama.ai/mcp/connectors/com.llorm/hub)
+  🔓 - Find paid APIs and MCP servers ranked by measured uptime, latency and live x402 price; check before paying.
 - [Makeroo](https://makeroo.app/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://makeroo.app/mcp`
   [![Makeroo MCP connector](https://glama.ai/mcp/connectors/app.makeroo/makeroo/badges/score.svg)](https://glama.ai/mcp/connectors/app.makeroo/makeroo)
   🔓 - Search live product launches and submit a product to a free, AI-verified launch directory for its maker.
@@ -5192,10 +5195,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Council](https://cyberwarex.com/assets/council-quickstart.html) `https://council.cyberwarex.com/mcp`
   [![Agent Council MCP connector](https://glama.ai/mcp/connectors/com.cyberwarex.council/agent-council/badges/score.svg)](https://glama.ai/mcp/connectors/com.cyberwarex.council/agent-council)
   🔓 - One question goes to 3-4 models; a chair returns one verdict with a confidence score and the dissent that held.
-
-- [LLORM](https://llorm.com/hub/mcp) `https://llorm.com/hub/mcp`
-  [![LLORM MCP connector](https://glama.ai/mcp/connectors/com.llorm/x402-precheck/badges/score.svg)](https://glama.ai/mcp/connectors/com.llorm/x402-precheck)
-  🔓 - Search MCP servers & x402 paid APIs ranked by measured uptime, latency, and live price (`search_services`, `precheck_payment`, `verify_deploy`). Rank cannot be bought.
 
 ### 🔎 <a name="search--data-extraction"></a>Search & Data Extraction
 
