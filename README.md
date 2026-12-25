@@ -3389,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [The Jobs API](https://thejobsapi.com/docs/mcp) `https://api.thejobsapi.com/mcp`
+  [![The Jobs API MCP connector](https://glama.ai/mcp/connectors/com.thejobsapi/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.thejobsapi/jobs)
+  🔓 🔑 - Discover tools without signing in, then use an API key to search jobs, read postings and count jobs by region.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
