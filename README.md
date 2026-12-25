@@ -3390,6 +3390,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
 
+- [Workday Jobs Scraper & Global Enterprise Careers](https://apify.com/spiky_closet/workday-jobs-scraper) `https://spiky-closet--workday-jobs-scraper.apify.actor/mcp`
+  [![Workday Jobs Scraper MCP connector](https://glama.ai/mcp/connectors/io.github.yun87457-web/workday-jobs-scraper-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yun87457-web/workday-jobs-scraper-mcp)
+  🔑 - Search 372K+ live enterprise jobs across 2,687 Workday portals plus Oracle Cloud HCM & Eightfold fallback with USD salaries, 135+ tech tags, >2,000 cap bypass, and SEC/Wikidata company metadata.
+
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
