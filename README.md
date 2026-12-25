@@ -1568,6 +1568,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PCBEditor](https://pcbeditor.com/mcp) `https://mcp.pcbeditor.com/mcp`
   [![PCBEditor MCP connector](https://glama.ai/mcp/connectors/com.pcbeditor/pcbeditor/badges/score.svg)](https://glama.ai/mcp/connectors/com.pcbeditor/pcbeditor)
   🔐 - Design, route, design-rule check and export manufacturable PCBs (Gerber, KiCad) from a plain-language description.
+- [PCBKit](https://pcbkit.io) `https://mcp.pcbkit.io/mcp`
+  [![PCBKit MCP connector](https://glama.ai/mcp/connectors/io.github.pcbkit-io/pcbkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pcbkit-io/pcbkit)
+  🔐 - Design a device: circuit and board in KiCad, real parts, tested firmware and a case, shown live in the browser.
 - [PDFOven](https://pdfoven.com) `https://pdfoven.com/mcp`
   [![PDFOven MCP connector](https://glama.ai/mcp/connectors/com.pdfoven/pdfoven/badges/score.svg)](https://glama.ai/mcp/connectors/com.pdfoven/pdfoven)
   🔓 - Render PDFs and PNG images from HTML, Markdown, URLs or Handlebars templates; tools need a free key (100 renders/mo).
