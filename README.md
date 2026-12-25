@@ -2314,6 +2314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Unicorn Screener](https://unicornscreener.vc/startup-api) `https://unicornscreener.vc/api/mcp`
+  [![Unicorn Screener MCP connector](https://glama.ai/mcp/connectors/vc.unicornscreener/unicorn-screener/badges/score.svg)](https://glama.ai/mcp/connectors/vc.unicornscreener/unicorn-screener)
+  🔓 - Startup database and due diligence: valuations, funding rounds, investors, founders and 100-point Unicorn Scores.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
