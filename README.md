@@ -6024,6 +6024,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Post Bridge](https://www.post-bridge.com/mcp) `https://www.post-bridge.com/api/mcp/mcp`
   [![Post Bridge MCP connector](https://glama.ai/mcp/connectors/io.github.jackfriks/post-bridge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jackfriks/post-bridge)
   🔐 - Publish, schedule and analyze posts across ten platforms, from Instagram and TikTok to LinkedIn and Bluesky.
+- [Post-Upload](https://post-upload.com) `https://api.post-upload.com/mcp`
+  [![Post-Upload MCP connector](https://glama.ai/mcp/connectors/com.post-upload/post-upload/badges/score.svg)](https://glama.ai/mcp/connectors/com.post-upload/post-upload)
+  🔐 🔑 - Publish, schedule and retry posts and read analytics across 22 social networks.
 - [Postie](https://postie.ieverse.ai/claude) `https://postie.ieverse.ai/mcp`
   [![Postie MCP connector](https://glama.ai/mcp/connectors/ai.ieverse/postie/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ieverse/postie)
   🔐 - Read your LinkedIn post queue and save rewrites; it can't publish, and nothing goes out until you mark it Ready.
