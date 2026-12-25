@@ -3939,6 +3939,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![InsightfulPipe MCP connector](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe/badges/score.svg)](https://glama.ai/mcp/connectors/com.insightfulmcp.main/insightful-pipe)
   🔐 - Google Ads, Meta Ads, GA4, LinkedIn, TikTok and 45 more marketing platforms, with each action switched per account.
 
+- [Libellule ECO](https://kallok-code.github.io/libellule-eco/geo-aeo.html) `https://kalloktherok1994-libellule-mcp.hf.space/mcp`
+  [![Libellule ECO MCP connector](https://glama.ai/mcp/connectors/io.github.kallok-code/libellule-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kallok-code/libellule-mcp)
+  🔓 - AI visibility audit (GEO/AEO): 20 deterministic checks on any website (robots.txt rules for 10 AI crawlers, JSON-LD, llms.txt, sitemap) returning a 0-100 score with the evidence of every check.
+
 - [Keyword Research API](https://apify.com/gaelasao/keyword-research-api) `https://mcp.apify.com/?tools=gaelasao/keyword-research-api`
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
