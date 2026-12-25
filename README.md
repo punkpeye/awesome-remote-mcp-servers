@@ -4556,6 +4556,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lazybird](https://lazybird.app/chatgpt-claude-connector) `https://api.lazybird.app/mcp`
   [![Lazybird MCP connector](https://glama.ai/mcp/connectors/io.github.lazybirdai/lazybird/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lazybirdai/lazybird)
   🔐 - Search 500+ AI voices in 150+ languages, turn scripts into MP3 voiceovers, and design or clone voices.
+- [Leap](https://www.tryleap.ai/developers?utm_source=punkpeye-awesome-remote-mcp-servers&utm_medium=directory) `https://app.tryleap.ai/api/mcp`
+  [![Leap MCP connector](https://glama.ai/mcp/connectors/ai.tryleap/leap/badges/score.svg)](https://glama.ai/mcp/connectors/ai.tryleap/leap)
+  🔐 - Make images, video, music and speech with Veo, Kling, FLUX and more, and pay per run.
 - [Lexu](https://www.lexu.io/en/developers) `https://www.lexu.io/mcp`
   [![Lexu MCP connector](https://glama.ai/mcp/connectors/io.lexu/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.lexu/mcp)
   🔐 - Generate images, videos, music and voice-overs on one credit balance, priced before each job.
