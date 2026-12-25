@@ -5838,6 +5838,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PkgGuard](https://api.youraitools.co/pkgguard/) `https://api.youraitools.co/pkgguard/mcp`
   [![PkgGuard MCP connector](https://glama.ai/mcp/connectors/co.youraitools/pkgguard/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/pkgguard)
   🔓 - Checks packages and lockfiles against OSV.dev for known vulnerabilities and malware; 30 free calls/day, then x402 USDC.
+- [PQC-Radar](https://pqc.r7ai.xyz) `https://pqc.r7ai.xyz/api/mcp`
+  [![PQC-Radar MCP connector](https://glama.ai/mcp/connectors/io.github.R7lab/pqc-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.R7lab/pqc-radar)
+  🔓 - Live RFC 8446 5-group Post-Quantum TLS 1.3 (ML-KEM) & SSH KEXINIT wire prober, Top-50 PQC census filter, and CI gate policy evaluator.
 - [Prompt Injection Scanner](https://tools.openkrill.app/#injection-scan) `https://injectionscan.openkrill.app/mcp`
   [![Prompt Injection Scanner MCP connector](https://glama.ai/mcp/connectors/app.openkrill/injection-scan/badges/score.svg)](https://glama.ai/mcp/connectors/app.openkrill/injection-scan)
   🔓 - Check text before your agent reads it: hidden instructions, invisible characters and links that leak data.
