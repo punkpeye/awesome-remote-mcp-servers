@@ -1261,6 +1261,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AiLinkAny](https://ailinkany.com) `https://mcp.ailinkany.com/mcp`
   [![AiLinkAny MCP connector](https://glama.ai/mcp/connectors/io.github.zhangduochuan/ailinkany/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhangduochuan/ailinkany)
   🔐 - Control authorized Windows PCs: files, shell, apps and task status; computer execution needs a subscription.
+- [aiot.do](https://aiot.do/en/docs/mcp-guide) `https://aiot.do/mcp-search/`
+  [![aiot.do MCP connector](https://glama.ai/mcp/connectors/do.aiot/aiotdo-industrial-cnc-and-plc-knowledge-search/badges/score.svg)](https://glama.ai/mcp/connectors/do.aiot/aiotdo-industrial-cnc-and-plc-knowledge-search)
+  🔑 - Search 360 CNC & PLC protocol guides and inspect 277 C#, C++, and Node-RED industrial source-code packages.
 - [AISkills402](https://aiskills402.com) `https://mcp.aiskills402.com/mcp`
   [![AISkills402 MCP connector](https://glama.ai/mcp/connectors/com.aiskills402/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aiskills402/mcp)
   🔓 - Search tested agent skill files (SKILL.md) and read their cards for free; buy a file once with x402 in USDC on Base.
