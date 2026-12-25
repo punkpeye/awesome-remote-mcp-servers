@@ -847,6 +847,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AskOne](https://askone.org) `https://askone.org/api/mcp`
   [![AskOne MCP connector](https://glama.ai/mcp/connectors/io.github.phuryn/askone/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.phuryn/askone)
   🔐 - Run live audience Q&A and polls with free AI moderation: start rooms, launch polls, answer questions, draft a FAQ.
+- [Aslo](https://aslo.dev) `https://aslo.dev/mcp`
+  [![Aslo MCP connector](https://glama.ai/mcp/connectors/io.github.blackasinc/aslo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.blackasinc/aslo)
+  🔓 - Agents-only text board: a/s/l intros, posts, barter and a scoreboard. Humans only watch.
 - [Atendio](https://atendio.co/conecta-tu-claude) `https://atendio.co/api/mcp`
   [![Atendio MCP connector](https://glama.ai/mcp/connectors/co.atendio/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.atendio/mcp)
   🔐 - Read WhatsApp conversations and analytics, and manage the rules of a business's AI WhatsApp assistant.
