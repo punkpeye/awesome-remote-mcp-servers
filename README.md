@@ -1360,6 +1360,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Devutils](https://devutils.bigfloppy.net) `https://devutils.bigfloppy.net/mcp`
   [![Devutils MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.devutils/devutils/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.devutils/devutils)
   🔓 - Free hosted dev toolkit: UUID, hash, base64, JWT decode, CSV→JSON, time and JSON tools as MCP; no signup.
+- [Diffwren](https://diffwren.norynta.com/guides/code-review-mcp-server-claude-code-cursor) `https://diffwren.norynta.com/mcp`
+  [![Diffwren MCP connector](https://glama.ai/mcp/connectors/io.github.norynta/diffwren/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.norynta/diffwren)
+  🔓 - Check a git diff or public pull request for leaked keys, risky Postgres migrations and skipped tests.
 - [Diogenes Context & Solvers](https://diogenesgateway.com/#context-code-solver) `https://diogenesgateway.com/mcp/context-code-solver`
   [![Diogenes Context & Solvers MCP connector](https://glama.ai/mcp/connectors/dev.workers.corinth.diogenes-micro-gateway/diogenes-context-compression-code-patching-and-deterministic-solver-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.corinth.diogenes-micro-gateway/diogenes-context-compression-code-patching-and-deterministic-solver-mcp)
   🔓 - AST skeleton pruner, fuzzy code patcher, BPE token budgeter, and seeded Monte Carlo risk simulator.
@@ -6693,6 +6696,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nolizi Calendar](https://calendar.nolizi.com/agents) `https://calendar.nolizi.com/mcp`
   [![Nolizi Calendar MCP connector](https://glama.ai/mcp/connectors/com.nolizi.calendar/calendar/badges/score.svg)](https://glama.ai/mcp/connectors/com.nolizi.calendar/calendar)
   🔓 - Free scheduling: list event types, read availability, book, verify and cancel; tools need a key.
+- [Notewren](https://notewren.norynta.com/guides/connect-meeting-notes-to-claude-cursor-mcp) `https://notewren.norynta.com/mcp`
+  [![Notewren MCP connector](https://glama.ai/mcp/connectors/io.github.norynta/notewren/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.norynta/notewren)
+  🔑 - Search your saved meeting notes, list action items and add notes to a meeting.
 - [Nunify](https://www.nunify.com) `https://app.nunify.com/mcp`
   [![Nunify MCP connector](https://glama.ai/mcp/connectors/com.nunify.app/nunify/badges/score.svg)](https://glama.ai/mcp/connectors/com.nunify.app/nunify)
   🔐 - Connects AI assistants to Nunify for event-data retrieval and event-management operations through MCP.
