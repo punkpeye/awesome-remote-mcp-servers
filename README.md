@@ -3389,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [NaRabotu](https://narabotu.co.il/ru/ai) `https://narabotu.co.il/api/v1/mcp`
+  [![NaRabotu MCP connector](https://glama.ai/mcp/connectors/il.co.narabotu/narabotu/badges/score.svg)](https://glama.ai/mcp/connectors/il.co.narabotu/narabotu)
+  🔓 - Jobs in Israel in Russian and Hebrew: search vacancies, typical pay and worker rights, and post a vacancy or a job-seeker profile from the chat.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
