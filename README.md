@@ -3386,6 +3386,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
+- [beBee Jobs & Salaries](https://bebee.com/ai-apps) `https://bebee.com/mcp`
+  [![beBee Jobs & Salaries MCP connector](https://glama.ai/mcp/connectors/io.github.jcamara-oink/bebee-jobs-salaries/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jcamara-oink/bebee-jobs-salaries)
+  🔓 - 13 read-only tools for salaries, city purchasing power, skill premiums, jobs & local pros across 99 countries.
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
