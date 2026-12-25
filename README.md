@@ -2201,6 +2201,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stream Vessel](https://streamvessel.com/mcp) `https://mcp.streamvessel.com`
   [![Stream Vessel MCP connector](https://glama.ai/mcp/connectors/com.streamvessel.mcp/stream-vessel/badges/score.svg)](https://glama.ai/mcp/connectors/com.streamvessel.mcp/stream-vessel)
   🔐 - Browse, search, move and share files in your own S3-compatible buckets (AWS S3, MinIO, IDrive e2).
+- [Tissue Objectgate](https://tissue.systems/objectgate/) `https://tissue.systems/mcp/objectgate`
+  [![Tissue Objectgate MCP connector](https://glama.ai/mcp/connectors/systems.tissue/objectgate/badges/score.svg)](https://glama.ai/mcp/connectors/systems.tissue/objectgate)
+  🔐 - Share S3 files behind a sign-in and review download activity.
 
 ### 💰 <a name="finance"></a>Finance
 
