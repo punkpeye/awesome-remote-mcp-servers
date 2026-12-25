@@ -1337,6 +1337,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ConvertFileFast](https://www.convertfilefast.com) `https://mcp.convertfilefast.com/mcp`
   [![ConvertFileFast MCP connector](https://glama.ai/mcp/connectors/io.github.MLTCorp/convertfilefast/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MLTCorp/convertfilefast)
   🔓 - Convert documents, images and data files between formats, and merge, split, compress or protect PDFs.
+- [Crossea IDE-ON](https://hub.crossea.info/ide-on) `https://hub.crossea.info/v1/ide-on/mcp`
+  [![Crossea IDE-ON MCP connector](https://glama.ai/mcp/connectors/info.crossea/ide-on/badges/score.svg)](https://glama.ai/mcp/connectors/info.crossea/ide-on)
+  🔐 - Audit, ship, protect & operate AI-built apps with progressive tool loading, DB/FTP release, docs & GA4 growth.
 - [Cuelark Tools](https://tools.cuelark.com/mcp) `https://tools.cuelark.com/mcp`
   [![Cuelark Tools MCP connector](https://glama.ai/mcp/connectors/com.cuelark/tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.cuelark/tools)
   🔓 - Exact text and data tools: JSON, tokens, cron, dates, US tax, routing checks, and citations.
