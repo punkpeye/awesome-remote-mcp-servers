@@ -2942,6 +2942,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stoxly](https://www.stoxlyonline.com/mcp) `https://www.stoxlyonline.com/api/mcp`
   [![Stoxly MCP connector](https://glama.ai/mcp/connectors/io.github.wizard-exe/stoxly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wizard-exe/stoxly)
   🔓 - Free stock and ETF fundamental analysis: 10-criteria score, verdict, and key metrics for any ticker.
+- [SwapBridge](https://swapbridge.app/docs/mcp) `https://swapbridge.app/mcp`
+  [![SwapBridge MCP connector](https://glama.ai/mcp/connectors/io.github.sagteam-dev/swapbridge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sagteam-dev/swapbridge)
+  🔓 - Get crypto swap quotes, check addresses, create swap orders and follow their status across hundreds of coins.
 - [SwapWallet](https://swapwallet.app/docs/mcp) `https://swapwallet.app/mcp`
   [![SwapWallet MCP connector](https://glama.ai/mcp/connectors/app.swapwallet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.swapwallet/mcp)
   🔐 - Read balances, P&L and history; request swaps, transfers and withdrawals that the user approves in Telegram.
