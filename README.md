@@ -4137,6 +4137,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Proxy](https://useproxy.dev) `https://mcp.useproxy.dev/mcp`
   [![Proxy MCP connector](https://glama.ai/mcp/connectors/dev.useproxy/proxy/badges/score.svg)](https://glama.ai/mcp/connectors/dev.useproxy/proxy)
   🔐 - Search Meta, Google, LinkedIn and TikTok ad libraries for competitor ads, creatives and transcripts.
+- [PulseAgent AX](https://pulseagent.io) `https://pulseagent.io/api/ax/mcp`
+  [![PulseAgent AX MCP connector](https://glama.ai/mcp/connectors/io.pulseagent/ax-remediation/badges/score.svg)](https://glama.ai/mcp/connectors/io.pulseagent/ax-remediation)
+  🔓 - Audits AI buyer readiness and generates UCP manifests, deterministic B2A quotes, and Edge AX 3.0 starter kits.
+
 - [QQQ AI Visibility Checker](https://qqq.ee/en/mcp-server/) `https://qqq.ee/mcp`
   [![QQQ AI Visibility Checker MCP connector](https://glama.ai/mcp/connectors/ee.qqq/ai-visibility/badges/score.svg)](https://glama.ai/mcp/connectors/ee.qqq/ai-visibility)
   🔓 - Free AI visibility check: AI crawler access, AI search readiness and brand citations in ChatGPT, Gemini, Perplexity.
