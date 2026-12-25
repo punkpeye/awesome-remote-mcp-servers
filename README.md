@@ -2053,6 +2053,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FRCEM Mentor](https://www.frcementor.com/blog/frcem-practice-questions-claude-chatgpt) `https://www.frcementor.com/mcp`
   [![FRCEM Mentor MCP connector](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor/badges/score.svg)](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor)
   🔓 - FRCEM Final SBA exam practice for UK emergency medicine doctors: free questions marked with explanations and references.
+- [GoodStar](https://goodstar.app/?utm_source=awesome-remote-mcp-servers) `https://goodstar.app/mcp`
+  [![GoodStar MCP connector](https://glama.ai/mcp/connectors/app.goodstar/chinese-astrology/badges/score.svg)](https://glama.ai/mcp/connectors/app.goodstar/chinese-astrology)
+  🔓 - BaZi, Zi Wei Dou Shu and Qi Zheng Si Yu charts, with an encyclopedia that cites the classical texts.
 - [GraphChinese](https://graphchinese.com/?utm_source=awesome-remote-mcp-servers&utm_medium=listing&utm_campaign=mcp-directory) `https://graphchinese.com/mcp`
   [![GraphChinese MCP connector](https://glama.ai/mcp/connectors/com.graphchinese/chinese-dictionary-grammar/badges/score.svg)](https://glama.ai/mcp/connectors/com.graphchinese/chinese-dictionary-grammar)
   🔓 - Chinese dictionary and grammar: word lookup, text segmentation with HSK level, 195 grammar points.
