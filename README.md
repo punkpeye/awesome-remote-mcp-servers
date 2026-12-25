@@ -1500,6 +1500,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MCP Checkup](https://mcpcheckup.com) `https://mcpcheckup.com/mcp`
   [![MCP Checkup MCP connector](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp)
   🔓 - Look up, check and monitor public MCP servers before connecting, with signed attestations.
+- [mcpkit](https://apify.com/mcpkit) `https://mcp.apify.com/?tools=mcpkit/pdf-to-markdown,mcpkit/tech-stack-detector,mcpkit/merge-dedup-datasets,mcpkit/sitemap-urls-extractor,mcpkit/bulk-file-downloader,mcpkit/website-contact-scraper,mcpkit/website-to-markdown`
+  [![mcpkit MCP connector](https://glama.ai/mcp/connectors/io.github.mcpkit-dev/mcpkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mcpkit-dev/mcpkit)
+  🔐 - Websites and PDFs to Markdown for RAG, tech stack lookup, CSV merge and dedup, sitemap URLs, bulk downloads, contacts.
 - [McpStamp Check](https://www.mcpstamp.com/check/) `https://mcp.zovo.one/stamp/mcp`
   [![McpStamp Check MCP connector](https://glama.ai/mcp/connectors/io.github.theluckystrike/mcpstamp-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.theluckystrike/mcpstamp-check)
   🔓 - Scores any remote MCP server for Claude, ChatGPT, Gemini and MCP Registry readiness, with a fix per failed check.
