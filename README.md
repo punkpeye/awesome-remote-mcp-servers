@@ -2314,6 +2314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [VisionBoard Finance](https://visionboardfinance.com/mcp) `https://visionboardfinance.com/mcp`
+  [![VisionBoard Finance MCP connector](https://glama.ai/mcp/connectors/com.visionboardfinance/visionboard-finance/badges/score.svg)](https://glama.ai/mcp/connectors/com.visionboardfinance/visionboard-finance)
+  🔓 - Live US macro business-cycle score & shadow CPI/U-6 gaps, S&P 500 11-sector rotation, WTI/Brent & 3-2-1 refinery crack spreads, 18,600+ Phase 2/3 ClinicalTrials.gov biotech catalysts, 100-point NCT protocol audits, options implied moves, and short-squeeze rankings. Read-only; free daily tier requires no auth.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
