@@ -5562,7 +5562,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search and compare startup credits and offers, inspect their evidence, and read Agent Readiness grades.
 - [SpeedyHub Proxy](https://speedyhub.io) `https://speedyhub.io/api/mcp`
   [![SpeedyHub Proxy MCP connector](https://glama.ai/mcp/connectors/io.speedyhub/proxy/badges/score.svg)](https://glama.ai/mcp/connectors/io.speedyhub/proxy)
-  🔑 - Fetch any URL through rotating residential proxies in 30 countries, check usage and rotate sessions.
+  🔓 - Fetch URLs through rotating residential proxies in 30 countries; tool calls need a SpeedyHub API key.
 - [StatOrigin](https://statorigin.org) `https://statorigin.org/mcp`
   [![StatOrigin MCP connector](https://glama.ai/mcp/connectors/org.statorigin/statorigin/badges/score.svg)](https://glama.ai/mcp/connectors/org.statorigin/statorigin)
   🔓 - Verified industry statistics: search indicators, fetch values with publisher, report and source quote.
