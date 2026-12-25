@@ -4503,7 +4503,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Machine-readable catalog of the Cumulative Web Inc label: track search, sync briefs, live Radio 365, playlist pitching.
 - [DeCadre](https://aisflows.com/decadre/) `https://aisflows.com/api/decadre/mcp`
   [![DeCadre MCP connector](https://glama.ai/mcp/connectors/com.aisflows/de-cadre/badges/score.svg)](https://glama.ai/mcp/connectors/com.aisflows/de-cadre)
-  🔐 - Deconstruct reference videos (≤210s) into timed storyboards, 3D LUTs, LUFS/BPM beat grids, clean SRT, 8 editor/code packs & AI prompts across 11 languages.
+  🔑 - AI video analyzer: Image/Video/Audio prompts, LUT/BPM, storyboards & CapCut/Resolve/Premiere/Final Cut/Remotion/HyperFrames/FFmpeg/Blender timelines.
 - [Dora](https://doravideo.com) `https://doravideo.com/mcp`
   [![Dora MCP connector](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp)
   🔐 - Generate finished AI videos and images from a prompt or a photo.
