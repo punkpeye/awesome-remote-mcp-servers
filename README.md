@@ -3389,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Perfolio](https://perfolio.io/platform/agents?ref=awesome-remote-mcp) `https://perfolio.io/api/mcp`
+  [![Perfolio MCP connector](https://glama.ai/mcp/connectors/io.perfolio/perfolio/badges/score.svg)](https://glama.ai/mcp/connectors/io.perfolio/perfolio)
+  🔑 - Your coding agents draft your work record from real commits and PRs; you accept each draft in your Inbox.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
