@@ -3035,6 +3035,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vantage](https://vantagemcp.dev) `https://vantagemcp.dev/mcp`
   [![Vantage MCP connector](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vantagemcp/vantage)
   🔐 - Ask questions about cloud cost and usage data.
+- [VatPulse x402](https://vat.psyverse.fun) `https://vat.psyverse.fun/mcp`
+  [![VatPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/vatpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/vatpulse-x402)
+  🔓 - Zero-key EC VIES EU VAT reverse-charge verification, ISO 13616 IBAN/BIC/SEPA validator & ECB daily EuroFX invoice compliance (with x402 Base USDC options).
 - [Veqen](https://veqen-app.com/docs/mcp) `https://veqen-app.com/mcp`
   [![Veqen MCP connector](https://glama.ai/mcp/connectors/io.github.Keyveve/veqen/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Keyveve/veqen)
   🔐 - Track AI cost by customer and feature, compare model prices, inspect reconciliation and create budgets.
