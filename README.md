@@ -19,6 +19,7 @@ Looking for servers you run yourself? See [awesome-mcp-servers](https://github.c
 * [Community](#community)
 * [Contributing](#contributing)
 
+| [TradeMesh Commerce & AI Data MCP](https://github.com/chenzhiwei951/trademesh-mcp-api) [![TradeMesh MCP connector](https://glama.ai/mcp/connectors/io.github.chenzhiwei951/trademesh-mcp-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.chenzhiwei951/trademesh-mcp-api) | `https://trademesh-mcp-api-production.up.railway.app/mcp` | None | Free tier 12-tool Streamable HTTP MCP for e-commerce unit margins, MoR fees, LLM FinOps & prompt-injection audit |
 ## What is a remote MCP server?
 
 A remote MCP server is an MCP server someone else operates for you. Instead of installing a package and spawning a local process over stdio, you point your client at a URL and authenticate — usually with OAuth.
