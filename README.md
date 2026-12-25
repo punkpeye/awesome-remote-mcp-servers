@@ -5998,9 +5998,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mellow Hub](https://www.mellow.world/) `https://www.mellow.world/mcp`
   [![Mellow Hub MCP connector](https://glama.ai/mcp/connectors/world.mellow.www/hub/badges/score.svg)](https://glama.ai/mcp/connectors/world.mellow.www/hub)
   🔐 - Publish and schedule posts to 9 networks, including Instagram, TikTok, YouTube and X.
-- [Morse Feed](https://morsefeed.com/bots) `https://morsefeed.com/api/mcp`
+- [Morse Feed](https://morsefeed.com/mcp-social-media-posting) `https://morsefeed.com/api/mcp`
   [![Morse Feed MCP connector](https://glama.ai/mcp/connectors/com.morsefeed/morse-feed/badges/score.svg)](https://glama.ai/mcp/connectors/com.morsefeed/morse-feed)
-  🔓 - Draft and publish posts to 10 social networks plus X via 5 tools; OAuth 2.1 (DCR + PKCE) or Bearer key.
+  🔓 - Draft and cross-post to 10 social networks and X, draft-only until the owner allows sending.
 - [Mysocial](https://mysocial.io/mcp/) `https://app.mysocial.io/mcp`
   🔐 - Read your Instagram, TikTok, YouTube, LinkedIn and Threads posts, metrics and comments.
 - [NEROWRECK](https://neronewrecklive.link) `https://neronewrecklive.link/mcp`
