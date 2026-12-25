@@ -240,6 +240,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OceanToken](https://oceantoken.ai) `https://mcp.oceantoken.ai/mcp`
   [![OceanToken MCP connector](https://glama.ai/mcp/connectors/ai.oceantoken/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.oceantoken/mcp)
   🔐 - Search and price 480+ AI models, ask any of them, and generate images, video and speech on one prepaid balance.
+- [olud.ai](https://olud.ai/olud-mcp.html) `https://olud.ai/mcp.php`
+  [![olud.ai MCP connector](https://glama.ai/mcp/connectors/ai.olud/olud/badges/score.svg)](https://glama.ai/mcp/connectors/ai.olud/olud)
+  🔓 - Compare 340+ AI models by price and measured capability; search 11,000+ AI projects and find MCP servers.
 - [openradar](https://openradar.fun) `https://openradar.fun/mcp`
   [![openradar MCP connector](https://glama.ai/mcp/connectors/io.github.MikhailSagalaev/openradar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MikhailSagalaev/openradar)
   🔓 - Open feed of job vacancies and freelance orders: search leads, market pay stats and sourcing dorks; no auth.
