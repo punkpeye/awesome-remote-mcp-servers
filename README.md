@@ -2311,6 +2311,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [apifirme](https://apifirme.dev) `https://api.apifirme.dev/mcp`
   [![apifirme MCP connector](https://glama.ai/mcp/connectors/dev.apifirme.api/apifirme/badges/score.svg)](https://glama.ai/mcp/connectors/dev.apifirme.api/apifirme)
   🔐 - Romanian company data from official registers: status, VAT, financial statements, new registrations, BNR rates.
+- [Appcanto](https://appcanto.com/en) `https://api.appcanto.com/mcp`
+  [![Appcanto MCP connector](https://glama.ai/mcp/connectors/io.github.Younkyum/appcanto-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Younkyum/appcanto-mcp)
+  🔑 - Track revenue, payouts, subscriptions, ranks and reviews across App Store Connect, Google Play, AdMob, AdSense and GA4.
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
