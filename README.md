@@ -696,7 +696,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [Signal Desk](https://x402-mcp.huntercarver24.workers.dev) `https://x402-mcp.huntercarver24.workers.dev/mcp`
   [![Signal Desk MCP connector](https://glama.ai/mcp/connectors/io.github.huntercarver24/signal-desk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.huntercarver24/signal-desk)
-  🔓 - Host files, publish pages, make PDFs and images, clip videos, capture web pages, schedule callbacks; paid over x402.
+  🔓 - Host files, publish pages, edit pictures, make PDFs and images, clip videos, capture web pages; paid over x402.
 
 - [SnapRender](https://snap-render.com) `https://app.snap-render.com/mcp`
   [![SnapRender MCP connector](https://glama.ai/mcp/connectors/com.snap-render.app/snap-render/badges/score.svg)](https://glama.ai/mcp/connectors/com.snap-render.app/snap-render)
