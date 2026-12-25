@@ -458,6 +458,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Farm management for Brazil: pest scouting, work orders, inventory, fleet and cost per field.
 
 ### 🎨 <a name="art--design"></a>Art & Design
+- [DepthCarve](https://depthcarve.com/depth-map-api) `https://depthcarve.com/api/mcp` 🔐🔑 - True 16-bit CNC router and fiber/CO2 laser relief depth-map generator, machine presets, and scrap-waste ROI estimator (OAuth 2.1 + API Key).
 
 - [All SVG Icons](https://allsvgicons.com/mcp/) `https://i.allsvgicons.com/mcp`
   [![All SVG Icons MCP connector](https://glama.ai/mcp/connectors/com.allsvgicons/icons/badges/score.svg)](https://glama.ai/mcp/connectors/com.allsvgicons/icons)
@@ -4443,6 +4444,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Watch a place on a web page or a whole page; get told when it changes or when a price or text condition is met.
 
 ### 🎥 <a name="multimedia"></a>Multimedia
+- [SeedVR2](https://seedvr2.net/skill.md) `https://seedvr2.net/api/mcp` 🔐 - Hosted 4K AI video restoration and upscaling remote MCP server (0 GB local VRAM, OAuth 2.1, credit estimation, async upscale jobs, auto-refund on failure).
 
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
