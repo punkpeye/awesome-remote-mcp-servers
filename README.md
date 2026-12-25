@@ -5081,6 +5081,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [usedby](https://www.usedby.ai/developers) `https://www.usedby.ai/mcp`
+  [![usedby MCP connector](https://glama.ai/mcp/connectors/ai.usedby/usedby/badges/score.svg)](https://glama.ai/mcp/connectors/ai.usedby/usedby)
+  🔓 - Which companies publicly use which AI and software tools, each line with its public source and proof level.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
