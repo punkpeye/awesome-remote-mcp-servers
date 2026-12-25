@@ -5375,6 +5375,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GovContractScout](https://scout.govbidportals.com) `https://scout.govbidportals.com/mcp`
   [![GovContractScout MCP connector](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout/badges/score.svg)](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout)
   🔐 - Search US state & local government contracts, NAICS codes, and AI match scoring via OAuth 2.1.
+- [GovPulse x402](https://gov.psyverse.fun) `https://gov.psyverse.fun/mcp`
+  [![GovPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/govpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/govpulse-x402)
+  🔓 - Zero-key USASpending.gov federal contracts, 12-char SAM UEI contractor dossiers, and Federal Register rule & comment countdowns (with x402 USDC options).
 - [Headcount Labs](https://headcountlabs.com/mcp/) `https://api.headcountlabs.com/mcp/public`
   [![Headcount Labs MCP connector](https://glama.ai/mcp/connectors/com.headcountlabs/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.headcountlabs/jobs)
   🔓 - Search and count 8 million+ open jobs from employer career sites, with published pay and a link to each posting.
