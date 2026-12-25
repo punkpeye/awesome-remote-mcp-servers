@@ -539,6 +539,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Muro Paint Colors](https://usemuro.com/en/developers) `https://mcp.usemuro.com/mcp`
   [![Muro Paint Colors MCP connector](https://glama.ai/mcp/connectors/com.usemuro/paint-colors/badges/score.svg)](https://glama.ai/mcp/connectors/com.usemuro/paint-colors)
   🔓 - Search 51,000 real paint colors from 35 brands, look up codes and find cross-brand equivalents.
+- [Musepool](https://musepool.art) `https://app.musepool.art/mcp`
+  [![Musepool MCP connector](https://glama.ai/mcp/connectors/art.musepool/musepool/badges/score.svg)](https://glama.ai/mcp/connectors/art.musepool/musepool)
+  🔐 - Search your Musepool reference boards and read each item's visual fingerprint and prompts; needs cloud sync.
 - [Nano Studio Pro](https://nanostudiopro.com) `https://nanostudiopro.com/api/mcp`
   [![Nano Studio Pro MCP connector](https://glama.ai/mcp/connectors/com.nanostudiopro/studiopro/badges/score.svg)](https://glama.ai/mcp/connectors/com.nanostudiopro/studiopro)
   🔐 - Find any photo or video you own by what is inside it; generate, restyle, cut out, and build sprite sheets.
