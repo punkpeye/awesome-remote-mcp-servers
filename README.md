@@ -3663,6 +3663,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Akashi Notari](https://akashi-notari.com) `https://anchor.akashi-notari.com/mcp`
   [![Akashi Notari MCP connector](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari)
   🔓 - Proof of existence for files: anchor a SHA-256 hash on Base and look up proofs; an anchor costs $0.01 over x402.
+- [AlQuanun](https://alquanun.com/mcp/) `https://chat.alquanun.com/mcp`
+  [![AlQuanun MCP connector](https://glama.ai/mcp/connectors/com.alquanun/uae-law/badges/score.svg)](https://glama.ai/mcp/connectors/com.alquanun/uae-law)
+  🔐 - Search and read UAE and Oman laws and court judgments in English and Arabic, with a link to each source.
 - [Antevo Trademark](https://antevo.ch/trademark/) `https://trademark.antevo.ch/mcp`
   [![Antevo Trademark MCP connector](https://glama.ai/mcp/connectors/ch.antevo/trademark/badges/score.svg)](https://glama.ai/mcp/connectors/ch.antevo/trademark)
   🔓 - Checks a brand name across 50+ national and regional trademark registers, with each office's opposition deadline.
