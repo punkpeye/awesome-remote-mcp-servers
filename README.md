@@ -1850,6 +1850,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ESEO](https://eseo.su/developers) `https://eseo.su/api/mcp`
   [![ESEO MCP connector](https://glama.ai/mcp/connectors/su.eseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/su.eseo/mcp)
   🔓 - SEO score, limits check and AI generation of product cards for Wildberries, Ozon and Yandex Market.
+- [FactoryXray](https://factoryxray.com/) `https://factoryxray.com/mcp`
+  🔓 - Verify China direct factory clusters, calculate 68 CBM 40HQ container loads, convert domestic RMB quotes to FOB USD, and lookup export HS codes with ASEAN Form E 0% tariff rates.
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
@@ -2032,7 +2034,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zineps](https://mcp.zineps.com/docs/login) `https://mcp.zineps.com/mcp`
   [![Zineps MCP connector](https://glama.ai/mcp/connectors/com.zineps.mcp/zineps/badges/score.svg)](https://glama.ai/mcp/connectors/com.zineps.mcp/zineps)
   🔐 - Manage shipments, shipping labels, orders, invoices, and partner operations with a Zineps account.
-
 ### 🎓 <a name="education"></a>Education
 
 - [CELPass](https://celpass.com/mcp-server) `https://celpass.com/mcp`
