@@ -1157,6 +1157,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TalaLevel](https://talalevel.com) `https://app.talalevel.com/mcp`
   [![TalaLevel MCP connector](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level/badges/score.svg)](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level)
   🔐 - Search leads, read their calls, texts and emails, add notes and tasks, and draft or send follow-ups you confirm.
+- [WIbookAI](https://wibookai.com) `https://app.wibookai.com/mcp`
+  [![WIbookAI MCP connector](https://glama.ai/mcp/connectors/com.wibookai/business/badges/score.svg)](https://glama.ai/mcp/connectors/com.wibookai/business)
+  🔐 - Business manager for wedding venues and vendors: leads, events, tours, tasks, payments and client emails, with confirmation before anything a client sees.
 - [Workspace369](https://workspace369.com) `https://mcp.workspace369.com/mcp`
   [![Workspace369 MCP connector](https://glama.ai/mcp/connectors/com.workspace369/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.workspace369/mcp)
   🔐 - Manage clients, proposals, e-sign contracts, invoices, projects, calendar and time tracking for client-work businesses.
@@ -6783,6 +6786,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webtzm](https://webtzm.com/docs/ai-assistants) `https://webtzm.com/mcp/workspace`
   [![Webtzm MCP connector](https://glama.ai/mcp/connectors/io.github.anotherdteach-maker/webtzm/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.anotherdteach-maker/webtzm)
   🔐 - Create and manage forms that send submissions to Google Sheets, and get their HTML for any website.
+- [WIplanAI](https://wiplanai.com) `https://app.wiplanai.com/mcp`
+  [![WIplanAI MCP connector](https://glama.ai/mcp/connectors/com.wiplanai/planner/badges/score.svg)](https://glama.ai/mcp/connectors/com.wiplanai/planner)
+  🔐 - Wedding planner for couples: guest list and RSVPs, budget, vendors, seating, checklist and the day's timeline.
 - [xTiles](https://xtiles.app/en/imagine/?utm_source=gh_awesome_remote&utm_medium=mcp_registry&utm_campaign=mcp_listings) `https://mcp.xtiles.app/mcp`
   [![xTiles MCP connector](https://glama.ai/mcp/connectors/app.xtiles/xtiles-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.xtiles/xtiles-mcp)
   🔐 - Turn AI chats into xTiles projects, notes and tasks, and pull any project back into the chat with its current state.
