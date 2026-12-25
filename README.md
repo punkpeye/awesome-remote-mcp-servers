@@ -1451,7 +1451,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔑 - Shrink agent prompts, block forbidden imports without calling a model, and review PRs; zero data retention.
 - [Hilvanor](https://hilvanor.qualityvanguard.dev/?lang=en) `https://mcp.qualityvanguard.dev/mcp`
   [![Hilvanor MCP connector](https://glama.ai/mcp/connectors/io.github.quality-vanguard-uy/hilvanor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.quality-vanguard-uy/hilvanor)
-  🔑 - Checkpoint-driven QA governance, test planning, and 3 read-only PR security auditors (SARIF 2.1.0), no AI API key.
+  🔑 - End-to-end AI SDLC MCP: analysis, architecture, Jira, dev, QA, deploy, and read-only PR audits (no AI API key).
 - [HopBase](https://hop-base.com/en/docs/getting-started/ai-agent) `https://api.hop-base.com/mcp`
   [![HopBase MCP connector](https://glama.ai/mcp/connectors/com.hop-base/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.hop-base/mcp)
   🔓 - Read-only tools for a HopBase AI gateway key: models, limits, docs search, balance and usage; calls need a key.
