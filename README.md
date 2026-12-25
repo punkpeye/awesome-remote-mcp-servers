@@ -2649,6 +2649,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kairos Signal](https://kairossignal.com) `https://kairossignal.com/mcp`
   [![Kairos Signal MCP connector](https://glama.ai/mcp/connectors/com.kairossignal/kairos-signal-63-layer-symplectic-neural-ode/badges/score.svg)](https://glama.ai/mcp/connectors/com.kairossignal/kairos-signal-63-layer-symplectic-neural-ode)
   🔓 - Query DePIN supply telemetry and network data with source, observation time, and verification links.
+- [KalshiPulse x402](https://kalshi.psyverse.fun) `https://kalshi.psyverse.fun/mcp`
+  [![KalshiPulse x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/kalshipulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/kalshipulse-x402)
+  🔓 - Zero-key US CFTC-regulated Kalshi prediction market odds, binary L2 orderbook VWAP slippage & cross-venue Polymarket divergence radar (with x402 USDC options).
 - [Kellian](https://kellian.app/for-agents) `https://mcp.kellian.app`
   [![Kellian MCP connector](https://glama.ai/mcp/connectors/app.kellian/kellian/badges/score.svg)](https://glama.ai/mcp/connectors/app.kellian/kellian)
   🔓 - Free hourly alerts on Polymarket price moves, smart money and trades of $10,000 or more, and who's buying each side.
