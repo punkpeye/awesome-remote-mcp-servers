@@ -3991,6 +3991,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GEO Audit](https://geo-al6bxcngia-ue.a.run.app) `https://geo-al6bxcngia-ue.a.run.app/mcp`
   [![GEO Audit MCP connector](https://glama.ai/mcp/connectors/app.run.a.geo-al6bxcngia-ue/geo-audit/badges/score.svg)](https://glama.ai/mcp/connectors/app.run.a.geo-al6bxcngia-ue/geo-audit)
   🔓 - Scores any URL's AI-search visibility across 20 weighted checks, with fixes; $1.50/call via x402 plus a free lite tier.
+- [GEO-Radar](https://r7ai.xyz/geo) `https://r7ai.xyz/geo/api/mcp`
+  [![GEO-Radar MCP connector](https://glama.ai/mcp/connectors/io.github.R7lab/geo-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.R7lab/geo-radar)
+  🔓 - Live AI Search Readiness (GEO/AEO), `/llms.txt` soft-404, 10-bot `/robots.txt` AI crawler, Schema.org JSON-LD, and Post-Quantum TLS 1.3 (ML-KEM) auditor plus Top-50 census and CI policy gate evaluator.
 - [GetAppNiche](https://getappniche.com/mcp) `https://api.getappniche.com/mcp`
   [![GetAppNiche MCP connector](https://glama.ai/mcp/connectors/com.getappniche/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.getappniche/mcp)
   🔓 - App Store and Google Play data: app search, revenue and download estimates, keywords, reviews; API key for calls.
