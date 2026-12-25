@@ -3944,7 +3944,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
 - [Listvaro](https://listvaro.com) `https://listvaro.com/api/mcp`
-  [![Listvaro MCP connector](https://glama.ai/mcp/connectors/com.listvaro/listvaro-b2b-data-hygiene-and-email-verification-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.listvaro/listvaro-b2b-data-hygiene-and-email-verification-mcp)
+  [![Listvaro MCP connector](https://glama.ai/mcp/connectors/com.listvaro/listvaro-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.listvaro/listvaro-mcp)
   🔓 - Clean, deduplicate and verify B2B email lists via live MX/SPF/DMARC DNS checks, validate HubSpot/Shopify CRM CSVs, diff suppression lists, and normalize contacts.
 
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
