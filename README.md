@@ -1237,6 +1237,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agenterm](https://github.com/Heming9/agenterm/blob/main/docs/usage.md#connect-your-agent) `https://agenterm.net/mcp`
   [![Agenterm MCP connector](https://glama.ai/mcp/connectors/net.agenterm/agenterm/badges/score.svg)](https://glama.ai/mcp/connectors/net.agenterm/agenterm)
   🔓 - Create remote terminal invitations, execute commands, and manage interactive sessions on authorized computers.
+- [AgentFix](https://agentfixes.com/mcp-server) `https://agentfixes.com/mcp`
+  [![AgentFix MCP connector](https://glama.ai/mcp/connectors/io.github.asifnazeer24/agentfix/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.asifnazeer24/agentfix)
+  🔓 - Search step-by-step fixes for errors in Claude Code, Cursor, Codex, OpenClaw, MCP and n8n.
 - [Agentic Atlas](https://agentic-atlas.dev/) `https://agentic-atlas.dev/mcp/`
   [![Agentic Atlas MCP connector](https://glama.ai/mcp/connectors/dev.agentic-atlas/atlas/badges/score.svg)](https://glama.ai/mcp/connectors/dev.agentic-atlas/atlas)
   🔓 - Field guide to building better agents: design patterns, tradeoffs and decision guidance.
