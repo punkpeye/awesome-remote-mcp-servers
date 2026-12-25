@@ -5844,6 +5844,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PromptBrake Free Tools](https://promptbrake.com/free-tools) `https://promptbrake.com/free-tools/mcp`
   [![PromptBrake Free Tools MCP connector](https://glama.ai/mcp/connectors/io.github.AJ888/promptbrake-free-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AJ888/promptbrake-free-tools)
   🔓 - Prompt-injection payloads, OWASP LLM risk guidance, release planning, and CI test-pack creation.
+- [PromptGate x402](https://promptgate.psyverse.fun/) `https://promptgate.psyverse.fun/mcp`
+  [![PromptGate x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/promptgate-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/promptgate-x402)
+  🔓 - Indirect prompt injection firewall and HTML/Unicode tag sanitizer for GitHub issues, PRs, and Markdown.
 - [Promptguard](https://mcp.glc-rag.hu/guide/promptguard) `https://mcp.glc-rag.hu/mcp`
   🔑 - Layered prompt-injection checks for LLM hosts; 100 welcome credits on signup.
 - [PromptGuard](https://promptguard.co) `https://api.promptguard.co/mcp`
