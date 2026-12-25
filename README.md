@@ -4407,7 +4407,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Find out why an unattended run stalled or failed and read tamper-evident proof; needs a free key.
 - [Scoutlio](https://scoutlio.com/en/use-cases/ai-assistants) `https://scoutlio.com/mcp`
   [![Scoutlio MCP connector](https://glama.ai/mcp/connectors/com.scoutlio/scoutlio/badges/score.svg)](https://glama.ai/mcp/connectors/com.scoutlio/scoutlio)
-  🔐 - Watch public web pages and prices for changes and get alerts by email, Slack or webhook.
+  🔓 - Watch public web pages and prices for changes and get alerts by email, Slack or webhook.
 - [Sentry](https://sentry.io) `https://mcp.sentry.dev/mcp`
   [![Sentry MCP connector](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry)
   🔐 - Investigate Sentry issues, events, and releases, and run Seer root-cause analysis.
