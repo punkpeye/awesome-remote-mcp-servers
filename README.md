@@ -5009,6 +5009,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tradehand](https://tradehand.com) `https://tradehand.com/api/mcp`
   [![Tradehand MCP connector](https://glama.ai/mcp/connectors/io.github.Humanleap/tradehand/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Humanleap/tradehand)
   🔓 - Find local UK tradespeople, inspect real listings and service options, and return public profile links.
+- [TrancheIQ](https://gettrancheiq.com) `https://gettrancheiq.com/api/mcp`
+  [![TrancheIQ MCP connector](https://glama.ai/mcp/connectors/com.gettrancheiq/trancheiq/badges/score.svg)](https://glama.ai/mcp/connectors/com.gettrancheiq/trancheiq)
+  🔓 - Deterministic CRE and development PF underwriting: DSCR, debt yield, LTV/LTC sizing, and deal risk screen.
+
+
+
 - [Urban Game Theory — Consensus Builder](https://urbangametheory.xyz) `https://urbangametheory.xyz/mcp`
   [![Urban Game Theory MCP connector](https://glama.ai/mcp/connectors/xyz.urbangametheory/urban-game-theory/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.urbangametheory/urban-game-theory)
   🔓 - Inspect real parcels, draft and edit urban plans, compare alternatives, and share 2D/3D designs.
