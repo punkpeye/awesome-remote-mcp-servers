@@ -6179,6 +6179,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Football Charts](https://www.football-charts.com/developers) `https://mcp.football-charts.com/mcp`
   [![Football Charts MCP connector](https://glama.ai/mcp/connectors/io.github.ddevetak/footballcharts-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ddevetak/footballcharts-mcp)
   🔓 - Results, fixtures, tables, goal timing and season projections for 93 football leagues, lower divisions included.
+- [GoalPrior](https://goalprior.com) `https://goalprior.com/mcp`
+  [![GoalPrior MCP connector](https://glama.ai/mcp/connectors/com.goalprior/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.goalprior/mcp)
+  🔓 - Football match probabilities, expected goals (λ), FPL Clean Sheet %, and global IPF team ratings fitted on 625,028 historical scores (1995–2026) with pre-match SHA-256 seals.
 - [Padel Expert Lab](https://padelexpertlab.com/connecteur-ia/) `https://padelexpertlab.com/api/mcp/`
   [![Padel Expert Lab MCP connector](https://glama.ai/mcp/connectors/com.padelexpertlab/raquettes/badges/score.svg)](https://glama.ai/mcp/connectors/com.padelexpertlab/raquettes)
   🔓 - Padel racket picks by player profile, search and side-by-side brand specs for France and Belgium, in French.
