@@ -4173,6 +4173,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ReputeMap](https://reputemap.com/mcp) `https://api.reputemap.com/mcp`
   [![ReputeMap MCP connector](https://glama.ai/mcp/connectors/com.reputemap/reputemap/badges/score.svg)](https://glama.ai/mcp/connectors/com.reputemap/reputemap)
   🔓 - Read Google reviews and stats, draft AI replies, publish the ones you approve, request reviews.
+- [ReviewPulse MCP](https://reviewpulse-mcp.mawlii.workers.dev) `https://reviewpulse-mcp.mawlii.workers.dev/mcp`
+  [![ReviewPulse MCP connector](https://glama.ai/mcp/connectors/com.mawlii/reviewpulse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mawlii/reviewpulse-mcp)
+  🔓 - Rank 1-2 star App Store review pain points with severity scores and verbatim quotes.
 - [Revnu](https://revnu.com/mcp) `https://revnu.com/api/mcp`
   [![Revnu MCP connector](https://glama.ai/mcp/connectors/com.revnu/revnu/badges/score.svg)](https://glama.ai/mcp/connectors/com.revnu/revnu)
   🔐 - Review growth work, browse leads and results, message your growth agent, and schedule workflows.
