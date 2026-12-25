@@ -4462,6 +4462,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AvatarSay](https://avatarsay.com/mcp) `https://avatarsay.com/mcp`
   [![AvatarSay MCP connector](https://glama.ai/mcp/connectors/com.avatarsay/avatar-say/badges/score.svg)](https://glama.ai/mcp/connectors/com.avatarsay/avatar-say)
   🔓 - Generate fictional character portraits and lip-synced talking MP4 videos from text in 8 styles and 8 voices.
+- [AwesomeVideo](https://awesomevideoeditor.com/mcp) `https://api.awesomevideoeditor.com/mcp`
+  [![AwesomeVideo MCP connector](https://glama.ai/mcp/connectors/com.awesomevideoeditor/awesomevideo/badges/score.svg)](https://glama.ai/mcp/connectors/com.awesomevideoeditor/awesomevideo)
+  🔓 - Caption, transcribe, translate and dub videos in 17 languages, and cut face-tracked 9:16 shorts; free trial key via the create_key tool, no sign-up.
 - [Azurade AI](https://azurade.com/developers/) `https://azurade.com/mcp`
   [![Azurade AI MCP connector](https://glama.ai/mcp/connectors/com.azurade/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.azurade/mcp)
   🔐 - Generate images and videos with Veo 3.1, Seedance 2.5, Nano Banana Pro and 30+ more models; credits never expire.
