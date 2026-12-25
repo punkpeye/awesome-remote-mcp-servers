@@ -6393,6 +6393,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gingerguide](https://gingerguide.app) `https://gingerguide.app/mcp`
   [![Gingerguide City Catalog MCP connector](https://glama.ai/mcp/connectors/app.gingerguide/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/app.gingerguide/catalog)
   🔓 - Narrated audio-tour sights for 129 European cities, with coordinates and visit times.
+- [goAFK](https://goafk.io/docs/mcp) `https://goafk.io/mcp`
+  [![goAFK MCP connector](https://glama.ai/mcp/connectors/io.github.goAFK-Inc/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.goAFK-Inc/mcp-server)
+  🔓 - Search prepaid travel eSIM plans in 148 countries and get checkout links with card, crypto (USDT), or MIR; no KYC.
 - [Goliath Travel MCP](https://goliath.travel) `https://goliath.travel/mcp`
   [![Goliath Travel MCP MCP connector](https://glama.ai/mcp/connectors/travel.goliath/goliath/badges/score.svg)](https://glama.ai/mcp/connectors/travel.goliath/goliath)
   🔐 - Free, read-only travel MCP server comparing cash fares, award seats, hotels, trains, cars, cruises and transfers.
