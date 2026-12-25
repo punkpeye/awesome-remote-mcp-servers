@@ -5510,6 +5510,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Quant Agent Shop](https://quantagentshop.com) `https://quantagentshop.com/mcp`
   [![Quant Agent Shop MCP connector](https://glama.ai/mcp/connectors/com.quantagentshop/web-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.quantagentshop/web-tools)
   🔓 - Web search, pages as Markdown, cited answers and PDF creation; pay per call in USDC on Base via x402, no account.
+- [R7Lab MCP](https://r7ai.xyz/mcp) `https://r7ai.xyz/mcp`
+  [![R7Lab MCP connector](https://glama.ai/mcp/connectors/io.github.R7lab/r7lab-mcp-actors/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.R7lab/r7lab-mcp-actors)
+  🔓 - Pure-HTTP intelligence server with 8 read-only tools for GEO/AEO and Post-Quantum TLS 1.3 audits, Kalshi/Polymarket/Manifold spreads, TrustMRR SaaS revenue, App/Play/Chrome Store + MV3 audits, 6,425+ YC startups, and Korea crypto/Naver/Musinsa data.
 - [Ragfeed](https://ragfeed.de/claude) `https://api.ragfeed.de/mcp`
   [![Ragfeed MCP connector](https://glama.ai/mcp/connectors/io.github.LeifAlbrand/ragfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LeifAlbrand/ragfeed)
   🔐 - Web pages, PDFs and search results as LLM-ready Markdown or vector-DB chunks; Firecrawl-compatible API.
