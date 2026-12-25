@@ -1756,6 +1756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool for Pandoc](https://pagespool.com) `https://api.pagespool.com/mcp/pandoc/`
+  [![Pagespool for Pandoc MCP connector](https://glama.ai/mcp/connectors/com.pagespool/pandoc/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/pandoc)
+  🔐 - Markdown to Word: a .docx with real headings, tables, footnotes and equations, or an EPUB.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
