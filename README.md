@@ -160,6 +160,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alba.design](https://alba.design) `https://alba.design/mcp`
   [![Alba.design MCP connector](https://glama.ai/mcp/connectors/design.alba/albadesign/badges/score.svg)](https://glama.ai/mcp/connectors/design.alba/albadesign)
   🔓 - Remote MCP server of the Alba.design builder: create a website or store draft, get features, pricing and doc search.
+- [ClauseRadar x402](https://clauseradar.psyverse.fun) `https://clauseradar.psyverse.fun/mcp`
+  [![ClauseRadar x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/clauseradar-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/clauseradar-x402)
+  🔓 - 15-rule contract, MSA, NDA & AI-terms redline auditor with counter-clause generator.
 - [code402](https://code402.dev) `https://mcp.code402.dev/mcp`
   [![code402 MCP connector](https://glama.ai/mcp/connectors/io.github.89rat/code402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.89rat/code402)
   🔓 - Storefront for x402 APIs: discover services, probe payment terms and list your own API.
@@ -172,6 +175,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DDMarketer](https://www.ddmarketer.com) `https://www.ddmarketer.com/api/mcp`
   [![DDMarketer MCP connector](https://glama.ai/mcp/connectors/io.github.CodePhantom-1/ddmarketer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CodePhantom-1/ddmarketer-mcp)
   🔓 - Validated SaaS opportunities mined from real user complaints, scored 0-100 for intent; search and scores need no key.
+- [DepGuard x402](https://depguard.psyverse.fun) `https://depguard.psyverse.fun/mcp`
+  [![DepGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/depguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/depguard-x402)
+  🔓 - Deterministic npm & PyPI slopsquatting, OSV CVE, and copyleft license auditor.
 - [DexL Agents](https://agents.dexl.io) `https://agents.dexl.io/mcp`
   [![DexL Agents MCP connector](https://glama.ai/mcp/connectors/io.github.dexl-io/agents/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dexl-io/agents)
   🔓 - Pay-per-call chat models, text to speech, web search, on-chain reads and NLP tools in USDC via x402; browsing is free.
