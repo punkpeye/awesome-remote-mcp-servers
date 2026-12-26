@@ -3461,6 +3461,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dexio](https://dexio.wiki) `https://app.dexio.wiki/mcp`
   [![Dexio MCP connector](https://glama.ai/mcp/connectors/wiki.dexio/dexio/badges/score.svg)](https://glama.ai/mcp/connectors/wiki.dexio/dexio)
   🔐 - One wiki all your agents read and write over MCP, with every version kept and the agent behind each change recorded.
+- [Dhamma.Gift](https://dhamma.gift/docs/tech/mcp/) `https://api.dhamma.gift/mcp`
+  [![Dhamma.Gift MCP connector](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon/badges/score.svg)](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon)
+  🔓 - Read and search the Pali Canon: 6 Pali editions compared word by word, translations, a sutta-defined dictionary.
 - [Digital Garden](https://digitalgarden.si/agents/) `https://mcp.digitalgarden.si/mcp`
   [![Digital Garden MCP connector](https://glama.ai/mcp/connectors/si.digitalgarden.mcp/digital-garden-by-alicia-notes/badges/score.svg)](https://glama.ai/mcp/connectors/si.digitalgarden.mcp/digital-garden-by-alicia-notes)
   🔓 - Search and cite Alicia’s notes on WebGPU, three.js, Houdini, glTF, OpenUSD and AI workflows.
