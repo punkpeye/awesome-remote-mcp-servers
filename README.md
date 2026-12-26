@@ -4119,6 +4119,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pageree](https://pageree.com) `https://mcp.pageree.com/`
   [![Pageree MCP connector](https://glama.ai/mcp/connectors/com.pageree/landing-pages/badges/score.svg)](https://glama.ai/mcp/connectors/com.pageree/landing-pages)
   🔐 - Publish landing pages from your assistant with a working lead form, then improve them from per-section visitor data.
+- [Pandorium Growth Tools](https://mcp.pandoriumagency.com/) `https://mcp.pandoriumagency.com/mcp`
+  [![Pandorium Growth Tools MCP connector](https://glama.ai/mcp/connectors/com.pandoriumagency.mcp/growth-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.pandoriumagency.mcp/growth-tools)
+  🔓 - Estimate missed lead cost, Google Ads budget, break-even ROAS and wasted ad spend from the figures you give.
 - [Peak Answer](https://peakanswer.com) `https://peakanswer.com/api/mcp`
   [![Peak Answer MCP connector](https://glama.ai/mcp/connectors/com.peakanswer/peak-answer/badges/score.svg)](https://glama.ai/mcp/connectors/com.peakanswer/peak-answer)
   🔐 - Whether AI search recommends your brand, which buying questions competitors win, and the technical faults stopping engines reading you.
