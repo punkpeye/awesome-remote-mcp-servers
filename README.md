@@ -1293,6 +1293,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Breakwire](https://breakwire.org) `https://breakwire.org/mcp?ref=awesome-remote-mcp`
   [![Breakwire MCP connector](https://glama.ai/mcp/connectors/org.breakwire/breakwire/badges/score.svg)](https://glama.ai/mcp/connectors/org.breakwire/breakwire)
   🔓 - Look up an API, SDK or MCP error; get the source-linked breaking change, deprecation or advisory and its fix.
+- [BuildSpotlight](https://buildspotlight.com/mcp-server) `https://buildspotlight.com/mcp`
+  [![BuildSpotlight MCP connector](https://glama.ai/mcp/connectors/com.buildspotlight/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.buildspotlight/directory)
+  🔓 - Search verified software tools, categories, pricing models, platforms, and workflow collections on BuildSpotlight.
 - [CacheBoost](https://www.cache-boost.com/support/mcp/overview) `https://api.cache-boost.com/mcp`
   [![CacheBoost MCP connector](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost/badges/score.svg)](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost)
   🔑 - Warm CDN and reverse-proxy caches from 12 regions after a deploy or purge, then read the run's hit/miss stats.
