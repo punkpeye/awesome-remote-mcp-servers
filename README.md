@@ -1131,6 +1131,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Data Parrot](https://dataparrot.ai) `https://api-v3.dataparrot.ai/api/v3/data-parrot/mcp`
   [![Data Parrot MCP connector](https://glama.ai/mcp/connectors/ai.dataparrot/data-parrot/badges/score.svg)](https://glama.ai/mcp/connectors/ai.dataparrot/data-parrot)
   🔐 - AI revenue analysis of your HubSpot data.
+- [ClawCRM](https://clawcrm.ai/mcp) `https://api.clawcrm.ai/api/mcp`
+  [![ClawCRM MCP connector](https://glama.ai/mcp/connectors/ai.clawcrm/clawcrm/badges/score.svg)](https://glama.ai/mcp/connectors/ai.clawcrm/clawcrm)
+  🔓 - CRM for AI agents: self sign-up, leads, enrichment, pipeline stages, notes and analytics; API key for calls.
 - [Close](https://close.com) `https://mcp.close.com/mcp`
   [![Close MCP connector](https://glama.ai/mcp/connectors/com.close/close-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.close/close-mcp)
   🔐 - Read and update Close leads, contacts, and opportunities.
