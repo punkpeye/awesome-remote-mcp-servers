@@ -22,6 +22,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [ClickUp](https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server) | Tasks, documents, comments and time entries in ClickUp. | `https://mcp.clickup.com/mcp` | not visible without a login | auth-required |
 | [Cloudflare API](https://github.com/cloudflare/mcp) | Workers, DNS and the rest of the Cloudflare API. | `https://mcp.cloudflare.com/mcp` | not visible without a login | auth-required |
 | [Consensus](https://docs.consensus.app/consensus-mcp) | Searches peer-reviewed papers and other scholarly articles. | `https://mcp.consensus.app/mcp` | not visible without a login | auth-required |
+| [CorpusIQ](https://www.corpusiq.io/mcp) | Queries 30+ connected business systems and returns source-cited answers. | `https://mcp2.corpusiq.io/mcp` | not visible without a login | unchecked |
 | [Datadog](https://docs.datadoghq.com/mcp_server/setup/) | Logs, metrics, traces, monitors and incidents in Datadog. | `https://mcp.datadoghq.com/v1/mcp` | not visible without a login | auth-required |
 | [Dropbox](https://help.dropbox.com/integrations/connect-dropbox-mcp-server) | Searches, reads and shares files and Paper documents in Dropbox. | `https://mcp.dropbox.com/mcp` | not visible without a login | auth-required |
 | [Expo](https://docs.expo.dev/mcp/) | Documentation, builds and workflows for Expo and React Native apps. | `https://mcp.expo.dev/mcp` | not visible without a login | auth-required |

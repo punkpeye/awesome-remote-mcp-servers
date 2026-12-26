@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**78 servers**, 17 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**79 servers**, 17 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -128,6 +128,7 @@ Design files, whiteboards, diagrams and site builders.
 Customer records, conversations and money. Check what a tool may change before you connect it.
 
 - [Attio](https://docs.attio.com/mcp/overview) - Records, notes and tasks in the Attio CRM. Endpoint: `https://mcp.attio.com/mcp`. OAuth, official.
+- [CorpusIQ](https://www.corpusiq.io/mcp) - Queries 30+ connected business systems and returns source-cited answers. Endpoint: `https://mcp2.corpusiq.io/mcp`. OAuth, official.
 - [HubSpot](https://developers.hubspot.com/ai-tools/mcp) - Contacts, companies, deals and tickets in the HubSpot CRM. Endpoint: `https://mcp.hubspot.com`. OAuth, official.
 - [Intercom](https://developers.intercom.com/docs/guides/mcp) - Searches conversations and contacts in Intercom workspaces hosted in the US. Endpoint: `https://mcp.intercom.com/mcp`. OAuth, official.
 - [PayPal](https://developer.paypal.com/ai-tools/mcp-server) - Creates and looks up invoices and orders in PayPal. Endpoint: `https://mcp.paypal.com/mcp`. OAuth, official.

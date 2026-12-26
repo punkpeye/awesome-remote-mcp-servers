@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 78,
+  "count": 79,
   "servers": [
     {
       "slug": "ai-k-stock-data",
@@ -347,6 +347,22 @@
         "2026-07-28"
       ],
       "health": "ok"
+    },
+    {
+      "slug": "corpusiq",
+      "name": "CorpusIQ",
+      "vendor": "CorpusIQ",
+      "endpoint": "https://mcp2.corpusiq.io/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://www.corpusiq.io/mcp",
+      "category": "business",
+      "blurb": "Queries 30+ connected business systems and returns source-cited answers.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "datadog",
