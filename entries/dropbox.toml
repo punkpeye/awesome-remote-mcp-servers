@@ -1,0 +1,9 @@
+name = "Dropbox"
+vendor = "Dropbox"
+endpoint = "https://mcp.dropbox.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://help.dropbox.com/integrations/connect-dropbox-mcp-server"
+category = "messages"
+blurb = "Searches, reads and shares files and Paper documents in Dropbox."
+official = true

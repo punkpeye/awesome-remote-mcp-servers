@@ -1,0 +1,9 @@
+name = "DeepWiki"
+vendor = "Cognition"
+endpoint = "https://mcp.deepwiki.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://docs.devin.ai/work-with-devin/deepwiki-mcp"
+category = "code"
+blurb = "Reads generated wikis of public GitHub repositories and answers questions about them."
+official = true
