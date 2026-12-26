@@ -2765,6 +2765,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NuMetric](https://numetric.work) `https://numetric-mcp.virifi.xyz/mcp`
   [![NuMetric MCP connector](https://glama.ai/mcp/connectors/xyz.virifi.numetric-mcp/numetric/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.virifi.numetric-mcp/numetric)
   🔐 - Read-only NuMetric accounting and ERP data: statements, KPIs, receivables, payables, invoices and documents.
+- [Observatório de Taxas](https://observatoriodetaxas.tec.br) `https://observatorio-taxas-mcp.onrender.com/mcp`
+  [![Observatório de Taxas MCP connector](https://glama.ai/mcp/connectors/io.github.iosbilario/observatorio-de-taxas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.iosbilario/observatorio-de-taxas)
+  🔓 - Official Brazilian economic indicators (Selic, IPCA, PTAX) with source and history since 2015.
 - [Octagon](https://octagonagents.com) `https://mcp.octagonagents.com/mcp`
   [![Octagon MCP connector](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon/badges/score.svg)](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon)
   🔐 - Private- and public-market financial research data.
