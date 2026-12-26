@@ -2019,6 +2019,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [X402 Git](https://x402git.com) `https://x402git.com/api/mcp`
   [![X402 Git MCP connector](https://glama.ai/mcp/connectors/com.x402git/git-x402/badges/score.svg)](https://glama.ai/mcp/connectors/com.x402git/git-x402)
   🔓 - Search private git repos and agent skills for sale, read each free manifest, then buy with USDC over x402.
+- [yavendió!](https://yavendio.com/us/docs/mcp-claude) `https://api-gateway.ya.onl/mcp`
+  [![yavendió! MCP connector](https://glama.ai/mcp/connectors/com.yavendio/yavendio/badges/score.svg)](https://glama.ai/mcp/connectors/com.yavendio/yavendio)
+  🔐 - AI agent team for fashion businesses: your store's sales, orders, products and contacts.
 - [Zack billiger](https://zack-billiger.com/en/) `https://mcp.zack-billiger.com/mcp`
   [![Zack billiger MCP connector](https://glama.ai/mcp/connectors/com.zack-billiger/zack-billiger/badges/score.svg)](https://glama.ai/mcp/connectors/com.zack-billiger/zack-billiger)
   🔓 - Search AliExpress in natural language and compare products by price, rating, variants and pictures.
