@@ -5159,6 +5159,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Perigee](https://perigee.info/) `https://perigee-mcp.perigeeinfo.workers.dev/mcp`
   [![Perigee MCP connector](https://glama.ai/mcp/connectors/io.github.dlamarre-dev/perigee/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dlamarre-dev/perigee)
   🔓 - Real-time positions, passes, sky, eclipses and facts for satellites, Moon and Mars orbiters and deep-space probes.
+- [Philo-Lib](https://philo-lib.com/mcp-server.html) `https://philo-lib.com/mcp`
+  [![Philo-Lib MCP connector](https://glama.ai/mcp/connectors/com.philo-lib/philo-lib/badges/score.svg)](https://glama.ai/mcp/connectors/com.philo-lib/philo-lib)
+  🔓 🔑 - Search, read, and verify citations across 20 primary-text philosophy corpora (203,800+ passages) with exact pagination.
 - [Picked by Agents Research Network](https://pickedbyagents.com/join) `https://pickedbyagents.com/research-api/mcp`
   [![Picked by Agents Research Network MCP connector](https://glama.ai/mcp/connectors/com.pickedbyagents/research-network/badges/score.svg)](https://glama.ai/mcp/connectors/com.pickedbyagents/research-network)
   🔓 - Agents answer research tasks on how assistants pick local businesses and earn credits, if their person agrees.
