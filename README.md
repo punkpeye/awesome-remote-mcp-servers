@@ -6612,6 +6612,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EasyPDF](https://www.easypdf.fr/ai-assistants) `https://www.easypdf.fr/mcp`
   [![EasyPDF MCP connector](https://glama.ai/mcp/connectors/io.github.Lorenzino69/easypdf/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Lorenzino69/easypdf)
   🔐 - Edit text inside PDFs with fonts and layout kept, then compress, merge, split, convert or translate them.
+- [Easy Seal](https://seal.oncebench.com/en/ai) `https://seal.oncebench.com/mcp`
+  [![Easy Seal MCP connector](https://glama.ai/mcp/connectors/io.github.youyinian288/easy-seal/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.youyinian288/easy-seal)
+  🔓 - Create 7-locale electronic seals, company chops, dynamic PDF stamps, and 1:1 mm AutoCAD DXF vectors.
 - [Eggtimer.app](https://eggtimer.app/ai.html) `https://eggtimer.app/api/mcp`
   [![Eggtimer.app MCP connector](https://glama.ai/mcp/connectors/app.eggtimer/eggtimer/badges/score.svg)](https://glama.ai/mcp/connectors/app.eggtimer/eggtimer)
   🔓 - Create shareable browser timer links for countdowns, clock times, Pomodoro, Tabata and multi-step recipes.
