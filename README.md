@@ -2068,6 +2068,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Moshid](https://moshid.com/connector) `https://moshid.com/api/mcp`
   [![Moshid MCP connector](https://glama.ai/mcp/connectors/com.moshid/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.moshid/mcp)
   🔐 - Arabic AI-at-work guides and Claude skills: search the catalog, read guides, install skills, get one next step.
+- [Peptidoo](https://peptidoo.com.au/ai-assistants) `https://peptidoo.com.au/mcp`
+  [![Peptidoo MCP connector](https://glama.ai/mcp/connectors/au.com.peptidoo/peptidoo/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.peptidoo/peptidoo)
+  🔓 - Read-only peptide evidence and Australian regulatory status for education; no dosage, sourcing or medical advice.
 - [Polidict](https://polidict.com) `https://api.polidict.com/mcp`
   [![Polidict MCP connector](https://glama.ai/mcp/connectors/io.github.solomkinmv/polidict/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.solomkinmv/polidict)
   🔓 - Save words to your vocabulary, look up meanings and images, and practice them with spaced repetition.
