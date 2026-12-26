@@ -459,6 +459,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎨 <a name="art--design"></a>Art & Design
 
+- [12fonts](https://12fonts.com/en/mcp/) `https://12fonts.com/mcp`
+  [![12fonts MCP connector](https://glama.ai/mcp/connectors/com.12fonts/fonts/badges/score.svg)](https://glama.ai/mcp/connectors/com.12fonts/fonts)
+  🔓 - Search free Arabic and global fonts, examine font styles and obtain embed code for your projects.
 - [All SVG Icons](https://allsvgicons.com/mcp/) `https://i.allsvgicons.com/mcp`
   [![All SVG Icons MCP connector](https://glama.ai/mcp/connectors/com.allsvgicons/icons/badges/score.svg)](https://glama.ai/mcp/connectors/com.allsvgicons/icons)
   🔐 - Search and fetch SVG icons and brand logos from 200+ open-source icon sets as ready-to-use SVG markup.
