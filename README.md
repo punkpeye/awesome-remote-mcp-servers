@@ -4031,6 +4031,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [IndustryLens](https://industry-lens.com) `https://api.industry-lens.com/mcp/public`
   [![IndustryLens MCP connector](https://glama.ai/mcp/connectors/com.industry-lens/mcp-public/badges/score.svg)](https://glama.ai/mcp/connectors/com.industry-lens/mcp-public)
   🔓 - Competitive intelligence on B2B SaaS markets: competitor profiles, strategic moves, pricing changes and reports.
+
+- [IntentHound](https://getintenthound.com/mcp-guide) `https://app.getintenthound.com/mcp`
+  [![IntentHound MCP connector](https://glama.ai/mcp/connectors/com.getintenthound/intenthound/badges/score.svg)](https://glama.ai/mcp/connectors/com.getintenthound/intenthound)
+  🔐 - Monitor buying-intent leads in Facebook groups, Reddit, and X, score posts 0-100 with AI, and draft replies.
   
 - [Jepto](https://www.jepto.com/integration/mcp) `https://mcp.jepto.com`
   [![Jepto MCP connector](https://glama.ai/mcp/connectors/com.jepto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.jepto/mcp)
