@@ -6209,6 +6209,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Squadcard](https://squadcard.app/agents) `https://squadcard.app/api/mcp`
   [![Squadcard MCP connector](https://glama.ai/mcp/connectors/io.github.iuliczki/squadcard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.iuliczki/squadcard)
   🔐 - Run a weekly football game: fair teams, fixtures, squads with invite links, who's in and the score.
+- [StrikerAPI](https://strikerapi.com) `https://mcp.strikerapi.com/mcp`
+  [![StrikerAPI MCP connector](https://glama.ai/mcp/connectors/io.github.noahowsh/strikerapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.noahowsh/strikerapi)
+  🔓 - Soccer in 17 competitions: lineups, match events with shot maps and xG, tables, ratings and odds.
 - [StringSpec](https://stringspec.com/connect/) `https://stringspec.com/mcp`
   [![StringSpec MCP connector](https://glama.ai/mcp/connectors/com.stringspec/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.stringspec/mcp)
   🔓 - Lab measurements of nearly 800 tennis strings: search, compare and get string recommendations.
