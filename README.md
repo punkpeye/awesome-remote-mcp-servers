@@ -6218,6 +6218,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WCS Points](https://wcspoints.com) `https://wcspoints.com/mcp`
   [![WCS Points MCP connector](https://glama.ai/mcp/connectors/com.wcspoints/wsdc-points/badges/score.svg)](https://glama.ai/mcp/connectors/com.wcspoints/wsdc-points)
   🔓 - West Coast Swing WSDC points registry: dancer divisions, points, results, finals partners and the rules.
+- [Your No.2](https://www.fplyourno2.com/claude) `https://www.fplyourno2.com/mcp`
+  [![Your No.2 MCP connector](https://glama.ai/mcp/connectors/io.github.thisismerlin/yourno2-fpl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thisismerlin/yourno2-fpl)
+  🔐 - Fantasy Premier League calls on your own team: captain, transfers and chips, graded after every gameweek.
 - [FastballAPI](https://fastballapi.com) `https://mcp.fastballapi.com/mcp`
   [![FastballAPI MCP connector](https://glama.ai/mcp/connectors/io.github.noahowsh/fastballapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.noahowsh/fastballapi)
   🔓 - MLB since 2015 plus college: pitches, plate appearances, box scores, odds by book.
