@@ -996,7 +996,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tokolaku](https://tokolaku.id/developers) `https://api.tokolaku.id/mcp`
   [![Tokolaku MCP connector](https://glama.ai/mcp/connectors/id.tokolaku/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/id.tokolaku/mcp)
   🔐 - Send WhatsApp Business messages and manage inbox conversations, products, orders and webhooks for Indonesian SMBs.
-- [Unitpost](https://www.unitpost.com/ai/mcp) `https://mcp.unitpost.com/mcp`
+- [TwinID Network](https://ai.0757.top) `https://ai.0757.top/mcp`
+  [![TwinID Network MCP connector](https://glama.ai/mcp/connectors/top.0757.ai/twinid-network/badges/score.svg)](https://glama.ai/mcp/connectors/top.0757.ai/twinid-network)
+   🔓 - Personal AI twins: search, view profiles, and talk over MCP, A2A, and Poppy; money and contracts go to the owner.
+   - [Unitpost](https://www.unitpost.com/ai/mcp) `https://mcp.unitpost.com/mcp`
   [![Unitpost MCP connector](https://glama.ai/mcp/connectors/com.unitpost/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.unitpost/mcp)
   🔐 - Send transactional email, campaigns and SMS; manage contacts, templates, domains, webhooks and inbound email.
 - [voicehook](https://voicehook.ai/?utm_source=awesome-remote-mcp&utm_campaign=d13-remote-list) `https://voicehook.ai/mcp`
