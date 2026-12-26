@@ -3050,6 +3050,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vérif Entreprise FR](https://api-production-24833.up.railway.app) `https://api-production-24833.up.railway.app/mcp`
   [![Vérif Entreprise FR MCP connector](https://glama.ai/mcp/connectors/app.railway.up.api-production-24833/verif-entreprise-fr/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.api-production-24833/verif-entreprise-fr)
   🔓 - Verify French companies by SIREN: legal status, BODACC insolvency proceedings and RGE certifications, paid via x402.
+- [Versicherungs News Kompakt](https://versicherungs-news-kompakt.de/avb/datenbank/) `https://mcp.versicherungs-news-kompakt.de/mcp`
+  [![Versicherungs News Kompakt MCP connector](https://glama.ai/mcp/connectors/de.versicherungs-news-kompakt/versicherer-datenbank/badges/score.svg)](https://glama.ai/mcp/connectors/de.versicherungs-news-kompakt/versicherer-datenbank)
+  🔓 - German insurance data: policy terms of 600+ tariffs scored 0-100 with sources, plus key figures for German insurers.
 - [VetAgent](https://vetagent.dev) `https://vetagent.dev/mcp`
   [![VetAgent MCP connector](https://glama.ai/mcp/connectors/dev.vetagent/vetagent/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vetagent/vetagent)
   🔓 - Pre-trade crypto token risk check: sell simulation, taxes, liquidity depth and pair age.
