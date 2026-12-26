@@ -5471,6 +5471,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Openings](https://avagama.co/openings/) `https://openings.avagama.co/mcp`
   [![Openings MCP connector](https://glama.ai/mcp/connectors/co.avagama/openings/badges/score.svg)](https://glama.ai/mcp/connectors/co.avagama/openings)
   🔐 - Search jobs on verified employer job boards, with every result linking to the employer's own posting.
+- [OpenIntel](https://sanfeng666.github.io/open-intel-mcp/) `https://rapidapi-edge-hub.rapidapi-edge-hub.workers.dev/mcp`
+  [![OpenIntel MCP connector](https://glama.ai/mcp/connectors/io.github.sanfeng666/open-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sanfeng666/open-intel-mcp)
+  🔓 - Live Kalshi & Polymarket prediction odds, 125+ direct ATS job boards, and B2B domain email, DNS, and tech enrichment.
 - [Openpath](https://openpath.sh) `https://openpath.sh/mcp/search`
   [![Openpath MCP connector](https://glama.ai/mcp/connectors/sh.openpath/openpath/badges/score.svg)](https://glama.ai/mcp/connectors/sh.openpath/openpath)
   🔓 - Live jobs (Austin, TX and remote) and Austin-area local businesses, each with an Apply link or an Openpath inbox.
