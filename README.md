@@ -3517,6 +3517,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [knowsme](https://knowsme.dev) `https://mcp.knowsme.dev/mcp`
   [![knowsme MCP connector](https://glama.ai/mcp/connectors/dev.knowsme.mcp/knowsme/badges/score.svg)](https://glama.ai/mcp/connectors/dev.knowsme.mcp/knowsme)
   🔐 - One memory for you and your AI agents: your notes, rules and projects follow you across machines, AI apps and agents.
+- [Lobu](https://lobu.ai) `https://lobu.ai/mcp`
+  [![Lobu MCP connector](https://glama.ai/mcp/connectors/io.github.lobu-ai/lobu/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lobu-ai/lobu)
+  🔐 - Shared company memory for agents: search knowledge, query connected sources by SQL or SDK, open views and approvals.
 - [Lochless](https://lochless.io) `https://api.lochless.io/mcp`
   [![Lochless MCP connector](https://glama.ai/mcp/connectors/io.lochless/lochless/badges/score.svg)](https://glama.ai/mcp/connectors/io.lochless/lochless)
   🔐 - Every match, not the top 10: searches your documents and returns each relevant one, with quotes.
