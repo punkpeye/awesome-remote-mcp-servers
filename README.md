@@ -6288,6 +6288,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Seoulpin](https://seoulpin.com/booking-help/) `https://seoulpin.com/mcp`
   [![Seoulpin MCP connector](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge/badges/score.svg)](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge)
   🔓 - Free Seoul local guide, open pharmacy finder, live Naver itinerary checker, and Korean booking concierge.
+- [Sinefener](https://sinefener.com) `https://sinefener.com/mcp`
+  [![Sinefener MCP connector](https://glama.ai/mcp/connectors/com.sinefener/sinefener/badges/score.svg)](https://glama.ai/mcp/connectors/com.sinefener/sinefener)
+  🔓 - Live cinema showtimes, ticket prices, IMAX/4DX/Gold Class formats, and discount days across four Turkish cities.
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
   [![Travel Risk API MCP connector](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api)
   🔐 - Country risk scores, government travel advisories, disaster and conflict alerts, flight status and in-flight Wi-Fi.
