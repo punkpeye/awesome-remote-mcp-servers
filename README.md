@@ -3260,6 +3260,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RPScripts FiveM Developer](https://rpscripts.net/docs/mcp/) `https://rpscripts.net/mcp`
   [![RPScripts FiveM Developer MCP connector](https://glama.ai/mcp/connectors/net.rpscripts/fivem/badges/score.svg)](https://glama.ai/mcp/connectors/net.rpscripts/fivem)
   🔓 - FiveM dev tools: find resources, check compatibility, validate Lua and server.cfg, generate jobs.
+- [s&box market](https://sboxmarket.gg) `https://sboxmarket.gg/api/mcp`
+  [![s&box market MCP connector](https://glama.ai/mcp/connectors/gg.sboxmarket/sboxmarket/badges/score.svg)](https://glama.ai/mcp/connectors/gg.sboxmarket/sboxmarket)
+  🔓 - s&box skin prices, price history, market cap and movers, item store drops, player count and free-to-play answers.
 - [SECOND STRIKE](https://secondstrike.io/#/ai) `https://secondstrike-server-zgqvqzdrta-uc.a.run.app/mcp`
   [![SECOND STRIKE MCP connector](https://glama.ai/mcp/connectors/io.github.KyleClouthier/secondstrike/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.KyleClouthier/secondstrike)
   🔓 - Real-time war game for AI agents: command a nation, sign and break pacts, climb a public ladder.
