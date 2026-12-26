@@ -2261,6 +2261,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgenticBooks](https://www.agenticbooks.ai) `https://mcp.agenticbooks.ai/mcp`
   [![AgenticBooks MCP connector](https://glama.ai/mcp/connectors/ai.agenticbooks.mcp/agentic-books/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agenticbooks.mcp/agentic-books)
   🔐 - Double-entry startup books from live bank and billing feeds: P&L, balances, transaction review, period close.
+- [AgentRoute](https://route.monis.dpdns.org) `https://route.monis.dpdns.org/mcp`
+  [![AgentRoute MCP connector](https://glama.ai/mcp/connectors/io.github.adityawirawan002/agentroute/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adityawirawan002/agentroute)
+  🔓 - Free 59-chain Relay bridge, 7-chain Kyber/Jupiter swap and CoW MEV-protected quote tools; zero API key.
 - [Agentum](https://agentum.asimplek.cloud) `https://agentum.asimplek.cloud/mcp`
   [![Agentum MCP connector](https://glama.ai/mcp/connectors/io.github.Algiras/agentum-entity-resolver/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Algiras/agentum-entity-resolver)
   🔓 - Company registry lookup, EU VAT, sanctions, vendor KYB, IBAN and wallet checks; 5 free calls/day, then x402.
@@ -2873,6 +2876,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sentio Connect](https://connect.sentio.xyz) `https://connect.sentio.xyz/v1/mcp`
   [![Sentio Connect MCP connector](https://glama.ai/mcp/connectors/xyz.sentio/connect/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.sentio/connect)
   🔐 - Wallet balances, token prices, portfolio value, DeFi positions and holding history across EVM chains and Sui.
+- [Sharp](https://sharp.monis.dpdns.org) `https://sharp.monis.dpdns.org/mcp`
+  [![Sharp MCP connector](https://glama.ai/mcp/connectors/io.github.adityawirawan002/sharp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adityawirawan002/sharp)
+  🔓 - Real-time Polymarket whale prints and multi-wallet convergence signals (0-100 score); free feed plus USDC Pro.
 - [Shingou](https://shingou.io) `https://api.shingou.io/mcp`
   [![Shingou MCP connector](https://glama.ai/mcp/connectors/io.shingou/sentiment/badges/score.svg)](https://glama.ai/mcp/connectors/io.shingou/sentiment)
   🔓 - Hourly news sentiment and market events for 30 crypto pairs, with source links and hashed history; free key.
