@@ -4131,6 +4131,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Plainrouter Sandbox](https://plainrouter.com/docs/mcp/setup) `https://plainrouter.com/mcp/sandbox`
   [![Plainrouter Sandbox MCP connector](https://glama.ai/mcp/connectors/com.plainrouter/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.plainrouter/mcp)
   🔓 - Test Meta advertising account, signal-health, and performance tools with synthetic data.
+- [Podzone](https://podzone.fm/features/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=referral&utm_campaign=2026-12-directories) `https://api.podzone.fm/mcp`
+  [![Podzone MCP connector](https://glama.ai/mcp/connectors/fm.podzone/podzone/badges/score.svg)](https://glama.ai/mcp/connectors/fm.podzone/podzone)
+  🔐 - Search and read podcast transcripts, follow sponsors, hosts, guests and rising topics, and set up mention alerts.
 - [Postbox Services Email Tools](https://postboxservices.com/mcp/) `https://mcp.postboxservices.com/mcp`
   [![Postbox Services MCP connector](https://glama.ai/mcp/connectors/com.postboxservices/postbox-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.postboxservices/postbox-tools)
   🔓 - Live email checks: 24 blacklists, spoofing/BEC grade, URL redirect tracing, full email spam tests, domain age and WHOIS.
