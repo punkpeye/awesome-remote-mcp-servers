@@ -6271,6 +6271,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🌍 <a name="translation--localization"></a>Translation & Localization
 
+- [Bareun (바른)](https://bareun.ai) `https://api.bareun.ai/mcp`
+  [![Bareun (바른) MCP connector](https://glama.ai/mcp/connectors/ai.bareun/bareun/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bareun/bareun)
+  🔐 - Korean NLP: morphological analysis, POS tagging, spelling and spacing correction, and Urimalsaem dictionary search.
 - [eVerbary](https://www.everbary.com/integrations/ai-assistants) `https://orders.everbary.com/mcp`
   [![eVerbary MCP connector](https://glama.ai/mcp/connectors/com.everbary.www/orders/badges/score.svg)](https://glama.ai/mcp/connectors/com.everbary.www/orders)
   🔐 - Quote, order, pay for and track certified translations of official documents for USCIS, courts and universities.
