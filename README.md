@@ -3756,6 +3756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PRIMAMCP](https://mcp.planitprima.com) `https://mcp.planitprima.com/mcp`
   [![PRIMAMCP MCP connector](https://glama.ai/mcp/connectors/io.github.PLANIT-TECH/primamcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PLANIT-TECH/primamcp)
   🔐 - German and EU law: statutes, court decisions, EU acts and legislative materials, with verified citations.
+- [Programmable Watch](https://programmable.watch/docs/api) `https://programmable.watch/api/mcp`
+  [![Programmable Watch MCP connector](https://glama.ai/mcp/connectors/watch.programmable/programmable-watch/badges/score.svg)](https://glama.ai/mcp/connectors/watch.programmable/programmable-watch)
+  🔑 - Supplier compliance monitoring: look up UEI and CAGE registrations, read findings and cases, and upsert suppliers.
 - [Redra](https://redra.ai) `https://mcp.redra.ai/mcp`
   [![Redra MCP connector](https://glama.ai/mcp/connectors/io.github.sacrosaunt/redra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sacrosaunt/redra)
   🔓 - Searches current US class-action settlements by company, state, deadline and proof needed, with official claim links.
@@ -3943,6 +3946,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
+- [Programmable Talk](https://programmable.talk/docs/api) `https://programmable.talk/api/mcp`
+  [![Programmable Talk MCP connector](https://glama.ai/mcp/connectors/talk.programmable/programmable-talk/badges/score.svg)](https://glama.ai/mcp/connectors/talk.programmable/programmable-talk)
+  🔑 - Create events, add registrants under each event's own rules, and register labelled AI attendees.
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
@@ -6711,6 +6717,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Poly-Glot AI Workspace](https://hmoses.github.io/dev-guide.html) `https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp`
   [![Poly-Glot AI Workspace MCP connector](https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace)
   🔓 - Multilingual prompt workspace with 1,000+ templates in 35 languages, Compare Mode, and BYOM.
+- [Programmable Media](https://programmable.media/docs/api) `https://programmable.media/api/mcp`
+  [![Programmable Media MCP connector](https://glama.ai/mcp/connectors/media.programmable/programmable-media/badges/score.svg)](https://glama.ai/mcp/connectors/media.programmable/programmable-media)
+  🔑 - Create video rooms, add AI note takers, interpreters and webinar hosts, record calls and read live transcripts.
 - [QuillHub](https://quillhub.ai/en/help/mcp-claude-cursor) `https://mcp.quillhub.ai/mcp`
   [![QuillHub MCP connector](https://glama.ai/mcp/connectors/ai.quillhub/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.quillhub/mcp)
   🔐 - Search meeting transcripts, pull decisions and action items, and transcribe files and links.
