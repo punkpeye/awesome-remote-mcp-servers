@@ -2803,6 +2803,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PMWallets](https://pmwallets.com/ai-agents) `https://api.pmwallets.com/mcp`
   [![PMWallets MCP connector](https://glama.ai/mcp/connectors/io.github.polymarketwallets/pmwallets/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.polymarketwallets/pmwallets)
   🔐 - Polymarket traders ranked by realized PnL, with their records, live fills and past trades as daily files.
+- [Podatky UA](https://podatkyua.com/vidzhet/) `https://podatky-mcp.kraiw.workers.dev/mcp`
+  [![Podatky UA MCP connector](https://glama.ai/mcp/connectors/io.github.kraiwen23/podatky-ua/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kraiwen23/podatky-ua)
+  🔓 - Ukrainian tax rates for 2026–2027, sole proprietor (FOP) monthly taxes and salary net/gross calculation.
 - [Polish Company Financials (Compabase)](https://compabase.com/docs/mcp/) `https://compabase.com/api/mcp/financials`
   [![Polish Company Financials (Compabase) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials)
   🔓 - Financial statements of Polish companies (KRS): revenue, profit, assets, industry rankings and sector benchmarks.
