@@ -2900,6 +2900,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Skavio USDC Payment Verification & Proof MCP](https://www.skavio.eu/x402/) `https://www.skavio.eu/mcp`
   [![Skavio MCP connector](https://glama.ai/mcp/connectors/eu.skavio/paid-micro-apis/badges/score.svg)](https://glama.ai/mcp/connectors/eu.skavio/paid-micro-apis)
   🔓 - Native USDC verification, exact payment matching and evidence PDFs; paid calls use Base USDC via x402.
+- [SleuthXBT](https://sleuthxbt.com/mcp) `https://sleuthxbt.com/api/mcp`
+  [![SleuthXBT MCP connector](https://glama.ai/mcp/connectors/com.sleuthxbt/sleuthxbt/badges/score.svg)](https://glama.ai/mcp/connectors/com.sleuthxbt/sleuthxbt)
+  🔐 - Onchain data in plain English: token safety, holders, wallet funding trails, Hyperliquid positions and funding rates.
 - [SmarterDividends](https://smarterdividends.com/dividend-mcp-server) `https://smarterdividends.com/mcp`
   [![SmarterDividends MCP connector](https://glama.ai/mcp/connectors/com.smarterdividends/dividends/badges/score.svg)](https://glama.ai/mcp/connectors/com.smarterdividends/dividends)
   🔓 - Dividend history, ex-dividend calendar, yields, raises and cuts for U.S. stocks and ETFs.
