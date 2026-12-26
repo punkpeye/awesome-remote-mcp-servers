@@ -4763,6 +4763,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpendGate](https://spendgate.toolweather.workers.dev) `https://spendgate.toolweather.workers.dev/mcp`
   [![SpendGate MCP connector](https://glama.ai/mcp/connectors/io.github.toolweather/spendgate/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.toolweather/spendgate)
   🔓 - Score a planned spend before an agent pays (approve / ask_human / block). Free tier; overage via x402 USDC on Base.
+- [Sipiteno](https://sipiteno.com) `https://sipiteno.com/mcp`
+  [![Sipiteno MCP connector](https://glama.ai/mcp/connectors/bot.sipi/agent-prechecks/badges/score.svg)](https://glama.ai/mcp/connectors/bot.sipi/agent-prechecks)
+  🔓 - 624 pay-per-call agent pre-checks (MCP listing checks, x402 manifest and seller-safety audits, pricing checks, webhook and trust checks) in USDC on Base.
 - [Square](https://squareup.com) `https://mcp.squareup.com/mcp`
   🔐 - Manage Square catalog, orders, payments, and customers.
 - [Stripe](https://stripe.com) `https://mcp.stripe.com`
