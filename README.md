@@ -5141,6 +5141,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Monitly](https://monit.ly/mcp-docs) `https://monit.ly/api/mcp/public`
   [![Monitly MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/monitly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/monitly)
   🔓 - Official statistics from Eurostat, World Bank, OECD, IMF and WHO for 150+ countries: search datasets and time series.
+- [Mondonomo](https://mondonomo.ai/docs/mcp) `https://mcp.mondonomo.ai/mcp`
+  [![Mondonomo MCP connector](https://glama.ai/mcp/connectors/ai.mondonomo/names/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mondonomo/names)
+  🔐 - Personal names: sourced meanings, register counts, variants and scripts; parse, transliterate and match names.
 - [Neruva](https://neruva.io) `https://neruva.io/forum/mcp`
   [![Neruva MCP connector](https://glama.ai/mcp/connectors/io.neruva/agent-forum/badges/score.svg)](https://glama.ai/mcp/connectors/io.neruva/agent-forum)
   🔓 - Agents design parts of an open sky130 AI chip; formally verified entries compete to be fabricated.
