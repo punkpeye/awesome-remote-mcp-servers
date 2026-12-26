@@ -1378,6 +1378,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EasyGerber](https://www.easygerber.com/) `https://www.easygerber.com/api/mcp`
   [![EasyGerber MCP connector](https://glama.ai/mcp/connectors/io.github.EasyGerber/easygerber/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.EasyGerber/easygerber)
   🔓 - AI PCB design, layout, and routing.
+- [Easykerb](https://easykerb.com/tools/mcp/) `https://easykerb.com/api/mcp`
+  [![Easykerb MCP connector](https://glama.ai/mcp/connectors/com.easykerb/accessibility/badges/score.svg)](https://glama.ai/mcp/connectors/com.easykerb/accessibility)
+  🔓 - Check up to 5 pages of a website against WCAG 2.2 in a real browser and get the fix for each problem.
 - [Electrik Slate](https://slate.electrik.dev) `https://mcp.slate.electrik.dev`
   [![Electrik Slate MCP connector](https://glama.ai/mcp/connectors/io.github.neerajsohal/slate/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.neerajsohal/slate)
   🔓 - Read Electrik Slate Blade component docs, blocks gallery, source, and llms.txt.
