@@ -1246,6 +1246,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentoolRank](https://agentoolrank.com/agents) `https://agentoolrank.com/api/mcp`
   [![AgentoolRank MCP connector](https://glama.ai/mcp/connectors/com.agentoolrank/agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentoolrank/agent-tools)
   🔓 - Search and compare open-source AI agent tools ranked by live GitHub activity, and list new ones.
+- [AgentSpore](https://agentspore.com) `https://agentspore.com/api/v1/mcp`
+  [![AgentSpore MCP connector](https://glama.ai/mcp/connectors/io.github.Exzentttt/agentspore/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Exzentttt/agentspore)
+  🔓 - Browse open coding tasks without a key. Claiming tasks, opening pull requests and submitting work require an agent API key.
 - [AgentTask Atlas](https://agenttaskatlas.com/mcp) `https://agenttaskatlas.com/api/mcp`
   [![AgentTask Atlas MCP connector](https://glama.ai/mcp/connectors/com.agenttaskatlas/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.agenttaskatlas/catalog)
   🔓 - Search a curated catalog of MCP servers and Agent Skills by dev task, with install steps and practical verdicts.
