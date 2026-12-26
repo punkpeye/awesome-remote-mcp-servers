@@ -453,6 +453,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Consignatarias](https://www.consignatarias.com.ar) `https://www.consignatarias.com.ar/api/mcp`
   [![Consignatarias MCP connector](https://glama.ai/mcp/connectors/ar.com.consignatarias/cattle-market/badges/score.svg)](https://glama.ai/mcp/connectors/ar.com.consignatarias/cattle-market)
   🔓 - Argentine cattle market: daily steer index since 2015, category prices, land values and SENASA health rules.
+- [Jingai Gardens Irrigation](https://back.systemcn.com/.well-known/gardens-mcp.html) `https://back.systemcn.com/mcp`
+  [![Jingai Gardens Irrigation MCP connector](https://glama.ai/mcp/connectors/io.github.HuangYingNing/gardens-irrigation/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.HuangYingNing/gardens-irrigation)
+  🔐 - Read-only irrigation queries for projects, equipment status, schedules, weather, alarms, water usage and telemetry.
 - [upCampo](https://suporte.upcampo.com.br/mcp/) `https://mcp.upcampo.com.br/mcp`
   [![upCampo MCP connector](https://glama.ai/mcp/connectors/br.com.upcampo/upi/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.upcampo/upi)
   🔐 - Farm management for Brazil: pest scouting, work orders, inventory, fleet and cost per field.
