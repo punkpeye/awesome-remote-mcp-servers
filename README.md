@@ -2855,6 +2855,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![RevExOS MCP connector](https://glama.ai/mcp/connectors/com.revexos/revexos/badges/score.svg)](https://glama.ai/mcp/connectors/com.revexos/revexos)
   🔓 - Quote-to-cash tools: parse invoices and POs, 3-way match, proration, revenue schedules, dunning emails.
 
+- [RpcNode](https://rpcnode.dev/mcp) `https://mcp.rpcnode.dev/mcp`
+  [![RpcNode MCP connector](https://glama.ai/mcp/connectors/io.github.rpcnode/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rpcnode/mcp)
+  🔓 - Discover tools freely. RPC calls, address monitoring and AML checks require a RpcNode API key.
+
 - [RWA Data MCP Server](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp) `https://rwa-data-mcp.dave-a-bear.workers.dev/mcp`
   [![RWA Data MCP Server MCP connector](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.daveabear/rwa-data-mcp)
     🔓 - Stablecoin & RWA market data for AI agents: metrics, peg monitoring, prices, claim verification; x402 USDC pay-per-call.
