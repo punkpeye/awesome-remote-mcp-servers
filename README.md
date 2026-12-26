@@ -4969,6 +4969,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LivinIsto CZ](https://www.livinisto.cz/ai-asistenti) `https://www.livinisto.cz/mcp`
   [![LivinIsto CZ MCP connector](https://glama.ai/mcp/connectors/cz.livinisto/real-estate/badges/score.svg)](https://glama.ai/mcp/connectors/cz.livinisto/real-estate)
   🔓 - Czech homes for sale and rent: plain-language search, price per m² verdict and typical prices by area.
+- [Lowe & Co Realty](https://www.loweandco.nz) `https://www.loweandco.nz/mcp`
+  [![Lowe & Co Realty MCP connector](https://glama.ai/mcp/connectors/nz.loweandco/homes/badges/score.svg)](https://glama.ai/mcp/connectors/nz.loweandco/homes)
+  🔓 - Search Wellington, NZ homes for sale, suburb reports and local agents from Lowe & Co Realty.
 - [Microburbs](https://www.microburbs.com.au/developers/api-docs) `https://api.microburbs.com.au/mcp`
   [![Microburbs MCP connector](https://glama.ai/mcp/connectors/au.com.microburbs/property-data/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.microburbs/property-data)
   🔓 - Street-level Australian property data: price forecasts, crime, sales and zoning; data needs a key.
