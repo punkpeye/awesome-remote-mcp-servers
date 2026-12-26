@@ -895,6 +895,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [inboxmcp](https://inboxmcp.ai) `https://app.inboxmcp.ai/mcp`
   [![inboxmcp MCP connector](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp)
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
+- [LeadTrapper WhatsApp Tools](https://useleadtrapper.com/claude-connectors/) `https://useleadtrapper.com/mcp`
+  [![LeadTrapper WhatsApp Tools MCP connector](https://glama.ai/mcp/connectors/com.useleadtrapper/whatsapp-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.useleadtrapper/whatsapp-tools)
+  🔓 - Create WhatsApp click-to-chat links and clean phone number lists into the international format WhatsApp needs.
 - [Mailbox MCP](https://mailbox-mcp.com) `https://mcp.mailbox-mcp.com/db/mcp`
   [![Mailbox MCP MCP connector](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp)
   🔐 - Read, search, file, draft and send email in your own Gmail, Outlook, Microsoft 365, iCloud or IMAP inbox.
@@ -5041,6 +5044,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leadbase](https://www.leadbase.io) `https://www.leadbase.io/api/mcp`
   [![Leadbase MCP connector](https://glama.ai/mcp/connectors/io.leadbase/leadbase/badges/score.svg)](https://glama.ai/mcp/connectors/io.leadbase/leadbase)
   🔐 - Find qualified B2B leads, research DACH companies and enrich contacts with sources in editable sheets.
+- [LeadTrapper Contact Finder](https://useleadtrapper.com/claude-connectors/) `https://useleadtrapper.com/mcp/contacts`
+  [![LeadTrapper Contact Finder MCP connector](https://glama.ai/mcp/connectors/com.useleadtrapper/contact-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.useleadtrapper/contact-finder)
+  🔓 - Get the emails, phones, WhatsApp numbers, addresses and social links a business website publishes.
 - [Linkedcamp](https://www.linkedcamp.com/mcp) `https://mcp.linkedcamp.com/mcp`
   [![Linkedcamp MCP connector](https://glama.ai/mcp/connectors/com.linkedcamp.mcp/linked-camp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkedcamp.mcp/linked-camp)
   🔐 - LinkedIn and email outreach for lead gen agencies: campaigns, unified inbox, leads and analytics.
