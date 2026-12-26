@@ -1563,6 +1563,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OverlayQA](https://overlayqa.com/mcp/) `https://api.overlayqa.com/mcp`
   [![OverlayQA MCP connector](https://glama.ai/mcp/connectors/com.overlayqa/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.overlayqa/mcp)
   🔐 - Runs accessibility, contrast and design-token audits on any URL and files QA issues in OverlayQA.
+- [Pagelyt](https://pagelyt.dev/features/ai-apps) `https://pagelyt.dev/api/mcp`
+  [![Pagelyt MCP connector](https://glama.ai/mcp/connectors/dev.pagelyt/pagelyt-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pagelyt/pagelyt-mcp-server)
+  🔐 - Read website audit reports, SEO and AI-search findings, fix steps and Google data, and start rescans.
 - [PartReel](https://partreel.com) `https://mcp.partreel.com/mcp`
   🔓 - Search and fetch 21k+ verified KiCad parts with symbol, footprint and 3D model for PCB design; CC-BY-4.0.
 - [PCBEditor](https://pcbeditor.com/mcp) `https://mcp.pcbeditor.com/mcp`
