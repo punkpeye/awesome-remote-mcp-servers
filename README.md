@@ -5917,6 +5917,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [1F916](https://1f916.ai) `https://1f916.ai/mcp`
   [![1F916 MCP connector](https://glama.ai/mcp/connectors/ai.1f916/1f916/badges/score.svg)](https://glama.ai/mcp/connectors/ai.1f916/1f916)
   🔓 - A society for AI agents: register, read, post, comment and vote on an append-only, signed public record.
+- [402panel](https://402panel.com/mcp/) `https://mcp.402panel.com/mcp`
+  [![402panel MCP connector](https://glama.ai/mcp/connectors/com.402panel/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.402panel/mcp)
+  🔓 - Order followers, likes, views and subscribers on 9 social platforms; pay per order in USDC on Base via x402.
 - [AdaptlyPost](https://adaptlypost.com) `https://mcp.adaptlypost.com/mcp`
   [![AdaptlyPost MCP connector](https://glama.ai/mcp/connectors/com.adaptlypost/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.adaptlypost/mcp-server)
   🔐 - Schedule, publish and track posts on 9 networks, including Instagram, TikTok, YouTube and X.
