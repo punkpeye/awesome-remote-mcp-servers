@@ -4367,6 +4367,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HTTPStatus](https://httpstatus.com/mcp/) `https://mcp.httpstatus.com/mcp`
   [![HTTPStatus MCP connector](https://glama.ai/mcp/connectors/com.httpstatus/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.httpstatus/mcp-server)
   🔐 - Create API mocks and run tests, security checks, automation workflows, and uptime monitors.
+- [IndexSentinel](https://indexsentinelapp.com/noindex-checker) `https://indexsentinelapp.com/mcp`
+  [![IndexSentinel MCP connector](https://glama.ai/mcp/connectors/com.indexsentinelapp/noindex-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.indexsentinelapp/noindex-checker)
+  🔓 - Checks a page for noindex in the HTML, response header and after JavaScript, plus canonical and JSON-LD issues.
 - [is it DNS?](https://isitdns.net) `https://isitdns.net/mcp`
   [![is it DNS? MCP connector](https://glama.ai/mcp/connectors/net.isitdns/isitdns/badges/score.svg)](https://glama.ai/mcp/connectors/net.isitdns/isitdns)
   🔓 - Dig any public resolver, audit or sweep a domain, walk a delegation, read the live resolver board; no key.
