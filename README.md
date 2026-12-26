@@ -652,6 +652,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![APEX MCP connector](https://glama.ai/mcp/connectors/xyz.apexfaucet/apex-x1/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.apexfaucet/apex-x1)
   🔓 - Render a URL, or up to 25 pages of a site, to clean text in headless Chrome; $1 per call via x402.
 
+- [Arbit Agent](https://arbitapi.com) `https://agent.arbitapi.com/mcp`
+  [![Arbit Agent MCP connector](https://glama.ai/mcp/connectors/com.arbitapi/agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.arbitapi/agent)
+  🔐 - Run web tasks in a real browser with a 1.9s median step and get text, JSON or files back; Stealth for public pages.
+
 - [Bowmark](https://bowmark.ai) `https://api.bowmark.ai/mcp`
   [![Bowmark MCP connector](https://glama.ai/mcp/connectors/ai.bowmark/bowmark/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bowmark/bowmark)
   🔓 - Typed functions an agent calls to search, price-check and book on live websites, no browser needed.
