@@ -6283,6 +6283,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mazdek AI](https://mazdek.ai) `https://api.mazdek.ai/api/mcp`
   [![mazdek AI MCP connector](https://glama.ai/mcp/connectors/ai.mazdek/mazdek-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mazdek/mazdek-ai)
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
+- [TextUnited MCP Server](https://www.textunited.com/en/mcp-server) `https://mcp.textunited.com/mcp`
+  [![TextUnited MCP connector](https://glama.ai/mcp/connectors/com.textunited.mcp/text-united-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.textunited.mcp/text-united-mcp-server)
+  🔑 - Translate text and files, look up approved terminology, apply style guides, and evaluate translation quality.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
 - [Seoulpin](https://seoulpin.com/booking-help/) `https://seoulpin.com/mcp`
