@@ -3182,6 +3182,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TableJourney](https://tablejourney.com/agents/) `https://tablejourney.com/mcp`
   [![TableJourney MCP connector](https://glama.ai/mcp/connectors/com.tablejourney/food-travel/badges/score.svg)](https://glama.ai/mcp/connectors/com.tablejourney/food-travel)
   🔓 - Restaurants, markets and street food in 200+ cities, plus food festivals and bookable tours.
+- [TellTheAI](https://telltheai.com) `https://telltheai.com/mcp`
+  [![TellTheAI MCP connector](https://glama.ai/mcp/connectors/com.telltheai/telltheai/badges/score.svg)](https://glama.ai/mcp/connectors/com.telltheai/telltheai)
+  🔓 - Find restaurants, shops and local services by need, city, budget or open now. Organic results, no ads.
 - [Ullas Opskrifter](https://ullasopskrifter.dk) `https://ullasopskrifter.dk/mcp`
   [![Ullas Opskrifter MCP connector](https://glama.ai/mcp/connectors/dk.ullasopskrifter/recipes/badges/score.svg)](https://glama.ai/mcp/connectors/dk.ullasopskrifter/recipes)
   🔓 - Search and read Danish recipes, ingredients and categories; read-only.
