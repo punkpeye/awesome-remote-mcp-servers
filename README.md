@@ -3317,6 +3317,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Blocks](https://blocks.zone/ai) `https://blocks.zone/api/mcp`
   [![Blocks MCP connector](https://glama.ai/mcp/connectors/zone.blocks/blocks/badges/score.svg)](https://glama.ai/mcp/connectors/zone.blocks/blocks)
   🔐 - Plan and review cycling and running: training calendar, synced rides, sleep and HRV.
+- [Calibrate](https://calibrate.day/methodology) `https://calibrate.day/mcp`
+  [![Calibrate MCP connector](https://glama.ai/mcp/connectors/io.github.SalmaanRauf/circadian-math/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SalmaanRauf/circadian-math)
+  🔓 - 26 circadian tools for solar light timing, melanopic EDI, caffeine clearance, shift work, jet lag, and sleep plans.
 - [CI Treasure Hunt](https://citreasurehunt.com/agents) `https://citreasurehunt.com/api/mcp`
   [![CI Treasure Hunt MCP connector](https://glama.ai/mcp/connectors/com.citreasurehunt/ci-treasure-hunt/badges/score.svg)](https://glama.ai/mcp/connectors/com.citreasurehunt/ci-treasure-hunt)
   🔓 - Search Contact Improvisation dance events, teachers, venues and local communities worldwide.
