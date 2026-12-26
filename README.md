@@ -2739,7 +2739,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Critical minerals and rare earths: supply risk, trade flows, export controls, counterparties and patent R&D.
 - [MIRAIKEI](https://miraikei.jp) `https://www.miraikei.com/mcp`  [![MIRAIKEI MCP connector](https://glama.ai/mcp/connectors/com.miraikei/miraikei/badges/score.svg)](https://glama.ai/mcp/connectors/com.miraikei/miraikei)
   🔐 - Japanese accounting suite: accounting, tax filing, invoicing, expenses, payroll and attendance.
-(https://moltnode.ag) `https://moltnode.ag/mcp`
+- [MoltNode by Chord]
   [![MoltNode by Chord MCP connector](https://glama.ai/mcp/connectors/ag.moltnode/molt-node-by-chord/badges/score.svg)](https://glama.ai/mcp/connectors/ag.moltnode/molt-node-by-chord)
   🔓 - Read 31 blockchains over JSON-RPC and get DEX swap quotes with unsigned transactions via Chord.
 - [Money Reactor](https://money-reactor.makar52nn2016.workers.dev/) `https://money-reactor.makar52nn2016.workers.dev/mcp`
