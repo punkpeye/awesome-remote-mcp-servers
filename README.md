@@ -4780,6 +4780,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [x402 Preflight](https://x402.chikocorp.com) `https://x402.chikocorp.com/mcp`
   [![x402 Preflight MCP connector](https://glama.ai/mcp/connectors/io.github.chico10117/x402-preflight/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.chico10117/x402-preflight)
   🔓 - Inspect x402/Base USDC payment endpoints and order fixed-price remediation through paid tools.
+- [x402 Pre-Flight & Bazaar Readiness Checker](https://api.northwestwa.com/v1/docs) `https://api.northwestwa.com/mcp`
+  [![x402 Pre-Flight & Bazaar Readiness Checker MCP connector](https://glama.ai/mcp/connectors/com.northwestwa/x402-preflight/badges/score.svg)](https://glama.ai/mcp/connectors/com.northwestwa/x402-preflight)
+  🔓 - x402 pre-flight, manifest drift, MCP, SEO, email-DNS, and Canada solar/energy checks; pay per call in USDC.
 
 ### 📋 <a name="project-management"></a>Project Management
 
