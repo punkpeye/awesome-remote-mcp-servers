@@ -1,0 +1,10 @@
+name = "Magent"
+vendor = "Magent"
+endpoint = "https://api.magentlab.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://magentlab.com/docs/mcp"
+category = "search"
+blurb = "Runs cited clinical calculators and looks up ICD-10-CM, RxNorm and LOINC codes, paid per call with x402."
+official = true
+maintainer = false
