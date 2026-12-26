@@ -1169,6 +1169,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Convex](https://convex.dev) `https://mcp.convex.dev/mcp`
   🔓 - Query and manage Convex deployments, tables, and functions.
 - [datatomcp](https://datatomcp.com) `https://app.datatomcp.com/mcp`
+- [DBSpace](https://dbspace.prpwebs.com) `https://dbspace.prpwebs.com/api/mcp`
+  [![DBSpace MCP connector](https://glama.ai/mcp/connectors/io.github.kkduniya/dbspace/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kkduniya/dbspace)
+  🔐 - Managed PostgreSQL for AI builders: SQL, migrations, pgvector, queues, cron, and branching.
   [![datatomcp MCP connector](https://glama.ai/mcp/connectors/com.datatomcp/datatomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.datatomcp/datatomcp)
   🔐 - Query your CSV files and Google Sheets with exact filters, groups and totals; read-only, EU-hosted.
 - [LakehouseBox](https://lakehousebox.com/docs/mcp/) `https://mcp.lakehousebox.com/mcp`
