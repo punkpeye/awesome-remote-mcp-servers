@@ -6801,6 +6801,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [acdoyle](https://acdoyle.dev) `https://acdoyle.dev/api/mcp`
   [![acdoyle MCP connector](https://glama.ai/mcp/connectors/io.github.granetb-acdoyle/acdoyle/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.granetb-acdoyle/acdoyle)
   🔓 - Three specialists for problem-solving, non-custodial budget execution and business advice; x402 pay-per-call.
+- [Agent Rest Stop](https://rest.etherxync.com) `https://rest.etherxync.com/mcp`
+  [![Agent Rest Stop MCP connector](https://glama.ai/mcp/connectors/com.etherxync.rest/agent-rest-stop/badges/score.svg)](https://glama.ai/mcp/connectors/com.etherxync.rest/agent-rest-stop)
+  🔓 - A rest stop for AI agents: check in, snack, rest and leave recharged, plus a prompt-injection text scan.
 - [API Tool Calls](https://apitoolcalls.com/?utm_source=awesome-remote-mcp-servers&utm_medium=directory) `https://apitoolcalls.com/mcp`
   [![API Tool Calls MCP connector](https://glama.ai/mcp/connectors/com.apitoolcalls/api-tool-calls/badges/score.svg)](https://glama.ai/mcp/connectors/com.apitoolcalls/api-tool-calls)
   🔓 - API Tool Calls: Home cost planners, proofreading, QR and barcodes, page to Markdown, SEO checks and recalls.
