@@ -1974,6 +1974,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shopify Speed Check](https://www.skaidigital.com/tools/shopify-speed-test) `https://tools.skaidigital.com/mcp`
   [![Shopify Speed Check MCP connector](https://glama.ai/mcp/connectors/com.skaidigital.tools/shopify-speed-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.skaidigital.tools/shopify-speed-check)
   🔓 - Check a Shopify store's PageSpeed and Core Web Vitals, find slowing apps, compare plan fees, get a headless estimate.
+- [Shopify Store Intelligence & Tech Stack](https://apify.com/red_homeland/shopify-store-intelligence) `https://mcp.apify.com/?tools=red_homeland/shopify-store-intelligence`
+  [![Shopify Store Intelligence & Tech Stack MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/shopify-store-intelligence-and-tech-stack/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/shopify-store-intelligence-and-tech-stack)
+  🔐 - Audit Shopify storefronts for installed apps, ad pixels, theme, product count, currency, and contact details.
 - [Shortlist Price Index](https://shortlist-mcp.vercel.app) `https://shortlist-mcp.vercel.app/mcp`
   [![Shortlist Price Index MCP connector](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index)
   🔓 - Software entry prices and true 3-year cost for web hosting, SEO tools, cloud backup, antivirus and more.
@@ -3389,6 +3392,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Multi-ATS Career Site & Hiring Signals](https://apify.com/red_homeland/ats-career-jobs-scraper) `https://mcp.apify.com/?tools=red_homeland/ats-career-jobs-scraper`
+  [![Multi-ATS Career Site & Hiring Signals MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/multi-ats-career-site-and-hiring-signals/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/multi-ats-career-site-and-hiring-signals)
+  🔐 - Detect 9 ATS platforms (Ashby, Greenhouse, Lever, Workable) and fetch live job postings and hiring signals.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -3943,6 +3949,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Keyword Research API MCP connector](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gaelasao/keyword-research-api)
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
+- [Link-in-Bio & Creator Contact Enricher](https://apify.com/red_homeland/link-in-bio-creator-enricher) `https://mcp.apify.com/?tools=red_homeland/link-in-bio-creator-enricher`
+  [![Link-in-Bio & Creator Contact Enricher MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/link-in-bio-and-creator-contact-enricher/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/link-in-bio-and-creator-contact-enricher)
+  🔐 - Extract structured creator emails, social handles, and outbound links from Linktree, Beacons, and bio hubs.
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
@@ -5026,6 +5035,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alion](https://alion.io/developers/agents) `https://alion.io/mcp`
   [![Alion MCP connector](https://glama.ai/mcp/connectors/io.alion/alion/badges/score.svg)](https://glama.ai/mcp/connectors/io.alion/alion)
   🔐 - Find companies by industry, funding, stack and growth; lookalikes; startup, investor and due-diligence profiles.
+- [B2B Domain, Email Health & Tech Stack](https://apify.com/red_homeland/b2b-domain-email-tech-api) `https://mcp.apify.com/?tools=red_homeland/b2b-domain-email-tech-api`
+  [![B2B Domain, Email Health & Tech Stack MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/b2b-domain-email-health-and-tech-stack/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/b2b-domain-email-health-and-tech-stack)
+  🔐 - Enrich B2B domains with DNS MX, SPF, and DMARC deliverability checks, tech stack signals, and contact links.
 - [Datamagnet](https://www.datamagnet.co/mcp/) `https://mcp.datamagnet.co/mcp`
   [![Datamagnet MCP connector](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet/badges/score.svg)](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet)
   🔐 - Live LinkedIn people, company and post data, ICP search and job-change signals for sales and recruiting agents.
@@ -5246,6 +5258,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Apify Scraping Toolbox](https://apify.com/travelmonitorlab) `https://adagasolutions.lu/mcp`
   [![Adaga solutions — Data APIs Toolbox MCP connector](https://glama.ai/mcp/connectors/io.github.jeffreyturov-dev/adaga-solutions-toolbox/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jeffreyturov-dev/adaga-solutions-toolbox)
   🔓 - 13 pay-per-event data APIs: local AI-presence audits, Google Maps, TikTok, LinkedIn, reviews, fuel, AEO.
+- [App Store, Google Play & Chrome Store Intel](https://apify.com/red_homeland/app-store-review-intelligence) `https://mcp.apify.com/?tools=red_homeland/app-store-review-intelligence`
+  [![App Store, Google Play & Chrome Store Intel MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/app-store-google-play-and-chrome-store-intel/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/app-store-google-play-and-chrome-store-intel)
+  🔐 - Extract Apple App Store, Google Play, and Chrome Web Store ratings, reviews, and user pain-point clusters.
 - [AppClap](https://app-clap.com) `https://mcp.app-clap.com/mcp`
   [![AppClap MCP connector](https://glama.ai/mcp/connectors/com.app-clap/appclap/badges/score.svg)](https://glama.ai/mcp/connectors/com.app-clap/appclap)
   🔓 - Search 8,600+ web apps by need, ranked purely by fit, with prices and features checked on each vendor's own site.
