@@ -5474,6 +5474,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Openpath](https://openpath.sh) `https://openpath.sh/mcp/search`
   [![Openpath MCP connector](https://glama.ai/mcp/connectors/sh.openpath/openpath/badges/score.svg)](https://glama.ai/mcp/connectors/sh.openpath/openpath)
   🔓 - Live jobs (Austin, TX and remote) and Austin-area local businesses, each with an Apply link or an Openpath inbox.
+- [PageToAPI](https://pagetoapi.com) `https://pagetoapi.com/mcp`
+  [![PageToAPI MCP connector](https://glama.ai/mcp/connectors/com.pagetoapi/pagetoapi/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagetoapi/pagetoapi)
+  🔐 - Read any public web page as JSON: prices, stock, listings and social stats, once or on a schedule.
 - [PageWire](https://pagewire.dev) `https://pagewire.dev/mcp`
   [![PageWire MCP connector](https://glama.ai/mcp/connectors/dev.pagewire/web/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pagewire/web)
   🔓 - Read any public page as clean Markdown, page metadata, or a page plus 4 same-site pages; USDC per call via x402.
