@@ -5598,6 +5598,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [tgden](https://tgden.com) `https://tgden.com/api/mcp`
   [![tgden MCP connector](https://glama.ai/mcp/connectors/io.github.JustJuice55/telegram-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.JustJuice55/telegram-catalog)
   🔓 - Search Telegram's public catalog of channels, group chats and bots with live stats, categories and recent posts.
+- [TeleFindr](https://telefindr.com) `https://telefindr.com/mcp`
+  🔓 - Search 1.6M+ verified public Telegram channels, supergroups and cloud/PDF posts across 6 languages with fake-subscriber ERR metrics.
 - [Tollkit](https://tollkit.dev) `https://api.tollkit.dev/mcp`
   [![Tollkit MCP connector](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract)
   🔓 - Web pages and PDFs read in a real browser, token checks, SEC and US data; x402 pay-per-call, 3 free calls a day.
