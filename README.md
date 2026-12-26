@@ -3994,6 +3994,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GetAppNiche](https://getappniche.com/mcp) `https://api.getappniche.com/mcp`
   [![GetAppNiche MCP connector](https://glama.ai/mcp/connectors/com.getappniche/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.getappniche/mcp)
   🔓 - App Store and Google Play data: app search, revenue and download estimates, keywords, reviews; API key for calls.
+- [GetRecited](https://getrecited.com/developers) `https://getrecited.com/mcp`
+  [![GetRecited MCP connector](https://glama.ai/mcp/connectors/com.getrecited/read-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.getrecited/read-api)
+  🔐 - Read a workspace's tracked brands, daily AI visibility, scans, cited sources and reports from GetRecited.
+- [GetRecited Documentation](https://getrecited.com/developers) `https://getrecited.com/mcp/docs`
+  [![GetRecited Documentation MCP connector](https://glama.ai/mcp/connectors/com.getrecited/documentation/badges/score.svg)](https://glama.ai/mcp/connectors/com.getrecited/documentation)
+  🔓 - Search and fetch GetRecited's public product, pricing and API documentation on AI search visibility.
 - [GingerLive](https://gingerlive.io) `https://mcp.gingerlive.io/mcp`
   [![GingerLive MCP connector](https://glama.ai/mcp/connectors/io.gingerlive/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.gingerlive/mcp)
   🔓 - Livestream ad formats, network reach stats, campaign case studies and streamer program.
