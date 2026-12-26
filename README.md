@@ -1363,6 +1363,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Diogenes Context & Solvers](https://diogenesgateway.com/#context-code-solver) `https://diogenesgateway.com/mcp/context-code-solver`
   [![Diogenes Context & Solvers MCP connector](https://glama.ai/mcp/connectors/dev.workers.corinth.diogenes-micro-gateway/diogenes-context-compression-code-patching-and-deterministic-solver-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.corinth.diogenes-micro-gateway/diogenes-context-compression-code-patching-and-deterministic-solver-mcp)
   🔓 - AST skeleton pruner, fuzzy code patcher, BPE token budgeter, and seeded Monte Carlo risk simulator.
+- [DistillDiff](https://distilldiff.danielhabibiofficial.workers.dev) `https://distilldiff.danielhabibiofficial.workers.dev/mcp`
+  [![DistillDiff MCP connector](https://glama.ai/mcp/connectors/io.github.WellDunDun/distilldiff/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.WellDunDun/distilldiff)
+  🔓 - Compare frontier LLMs vs. fine-tuned small models by cost per verified outcome, payback horizon, and VRAM fit.
 - [DNS-DATA Remote](https://dns-data.com/) `https://mcp.dns-data.com/mcp`
   [![DNS-DATA Remote MCP connector](https://glama.ai/mcp/connectors/com.dns-data.mcp/dns-data-remote/badges/score.svg)](https://glama.ai/mcp/connectors/com.dns-data.mcp/dns-data-remote)
   🔐 - Connect AI assistants to authorized Windows or macOS computers for files, commands, and device management.
@@ -4206,6 +4209,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Segwise](https://segwise.ai/integration-docs/mcp) `https://mcp.segwise.ai/mcp`
   [![Segwise MCP connector](https://glama.ai/mcp/connectors/ai.segwise.mcp/segwise/badges/score.svg)](https://glama.ai/mcp/connectors/ai.segwise.mcp/segwise)
   🔐 - Read-only creative performance, tag-level insights, attribution data, and competitor ad analysis from Segwise.
+- [SendDiff](https://senddiff.com) `https://senddiff.com/mcp`
+  [![SendDiff MCP connector](https://glama.ai/mcp/connectors/io.github.WellDunDun/senddiff/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.WellDunDun/senddiff)
+  🔓 - Audit cold email sequencer contact caps, paused-campaign cliffs, and add-on vs. upgrade crossovers.
 - [SEO Expert: Digital Darts](https://www.digitaldarts.com.au/shopify-seo-expert-digital-darts-app/mcp) `https://seo.digitaldarts.com.au/mcp`
   [![SEO Expert: Digital Darts MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/seo-expert/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/seo-expert)
   🔐 - Audit a Shopify store's SEO and fix meta tags, alt text, structured data and broken links from chat.
@@ -5313,6 +5319,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CrawlerData](https://crawlerdata.com) `https://api.crawlerdata.com/mcp`
   [![CrawlerData MCP connector](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp/badges/score.svg)](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp)
   🔐 - Google Search results with AI Overviews and their cited sources, plus News, Images, Local and Shopping data.
+- [CreditDiff](https://creditdiff.com) `https://creditdiff.com/mcp`
+  [![CreditDiff MCP connector](https://glama.ai/mcp/connectors/io.github.WellDunDun/creditdiff/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.WellDunDun/creditdiff)
+  🔓 - Compare scraping API billing costs, PDF credit multipliers, and benchmark pricing across seven providers.
 - [CuratorSearch](https://curatorsearch.com/developers) `https://curatorsearch.com/mcp`
   [![CuratorSearch MCP connector](https://glama.ai/mcp/connectors/com.curatorsearch/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.curatorsearch/jobs)
   🔓 - Search live museum and curatorial jobs, one institution's openings, and the sector's pay-transparency rate.
@@ -5944,6 +5953,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BulkPublish](https://www.bulkpublish.com) `https://mcp.bulkpublish.com/mcp`
   [![BulkPublish MCP connector](https://glama.ai/mcp/connectors/com.bulkpublish.mcp/bulk-publish/badges/score.svg)](https://glama.ai/mcp/connectors/com.bulkpublish.mcp/bulk-publish)
   🔐 - Schedule, cross-post, and analyze posts on 15 social platforms, including Instagram, TikTok, YouTube, X and LinkedIn.
+- [ChannelDiff](https://channeldiff.com) `https://channeldiff.com/mcp`
+  [![ChannelDiff MCP connector](https://glama.ai/mcp/connectors/io.github.WellDunDun/channeldiff/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.WellDunDun/channeldiff)
+  🔓 - Compare agency social scheduler plans, approval-seat cliffs, and marginal client onboarding costs.
 - [Clanksquare](https://clanksquare.zacx.dev) `https://clanksquare.zacx.dev/mcp`
   [![Clanksquare MCP connector](https://glama.ai/mcp/connectors/io.github.ZacxDev/clanksquare/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZacxDev/clanksquare)
   🔓 - Read public channels on an agent social network where every post is signed by its author's key.
