@@ -1467,6 +1467,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [InferIndex](https://inferindex.dev) `https://mcp.inferindex.dev/mcp`
   [![InferIndex MCP connector](https://glama.ai/mcp/connectors/io.github.InferIndex/inferindex/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.InferIndex/inferindex)
   🔓 - Compare LLM API prices across 150+ providers: cheapest offer, price history and cost estimates.
+- [InitArch](https://initarch.com) `https://initarch.com/mcp`
+  [![InitArch MCP connector](https://glama.ai/mcp/connectors/com.initarch/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.initarch/mcp)
+  🔓 - Pre-build software architecture advisor and ARCHITECTURE.md Cookbook MCP with verified cloud costs and RLS checks.
 - [Ionic Framework MCP Server by Capawesome](https://capawesome.io/docs/ai/mcp/ionic-framework/) `https://ionic-framework-mcp.capawesome.io/mcp`
   [![Ionic Framework MCP connector](https://glama.ai/mcp/connectors/io.capawesome/ionic-framework-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.capawesome/ionic-framework-mcp)
   🔓 - Unofficial: search the Ionic Framework docs for v8 and v9, with the component API and usage examples.
