@@ -5760,6 +5760,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HANRIA](https://hanria.ai) `https://check.hanria.ai/v1/mcp`
   [![HANRIA MCP connector](https://glama.ai/mcp/connectors/ai.hanria/agent-mandate-check/badges/score.svg)](https://glama.ai/mcp/connectors/ai.hanria/agent-mandate-check)
   🔓 - Free, advisory check of an agent action against its operator's mandate; returns permit, deny or escalate.
+- [Hefes Scan](https://hefes.net) `https://hefes.net/mcp`
+  [![Hefes Scan MCP connector](https://glama.ai/mcp/connectors/net.hefes/scan/badges/score.svg)](https://glama.ai/mcp/connectors/net.hefes/scan)
+  🔓 🔑 - Verify a site you own, run external security scans, read findings with fixes, and fetch a verifiable seal.
 - [HefestoAI](https://hefestoai.narapallc.com) `https://hefestoai.narapallc.com/api/mcp-protocol`
   [![HefestoAI MCP connector](https://glama.ai/mcp/connectors/io.github.artvepa80/hefestoai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.artvepa80/hefestoai)
   🔓 - Checks code an agent wrote for secrets, injection risks and declared-vs-real dependency drift before merge.
