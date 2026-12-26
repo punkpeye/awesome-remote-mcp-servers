@@ -963,6 +963,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SofortFax](https://sofortfax.de/ki-fax.html) `https://sofortfax.de/api/mcp.php`
   [![SofortFax MCP connector](https://glama.ai/mcp/connectors/de.sofortfax/fax/badges/score.svg)](https://glama.ai/mcp/connectors/de.sofortfax/fax)
   🔓 - Send real faxes (PDF/JPG/photo) from AI chat to Germany, Austria and 40+ countries; pay per fax or prepaid credits.
+- [Sonaneo](https://sonaneo.com/en/docs/mcp) `https://sonaneo.com/mcp`
+  [![Sonaneo MCP connector](https://glama.ai/mcp/connectors/com.sonaneo/sonaneo/badges/score.svg)](https://glama.ai/mcp/connectors/com.sonaneo/sonaneo)
+  🔓 - AI voice agent that phones businesses for you (bookings, quotes, appointments) and reports back.
 - [SovaTalk](https://sovatalk.com) `https://sovatalk.com/mcp`
   [![SovaTalk MCP connector](https://glama.ai/mcp/connectors/com.sovatalk/sovatalk/badges/score.svg)](https://glama.ai/mcp/connectors/com.sovatalk/sovatalk)
   🔓 - Find real people to talk to live on video: who is live, who listens about a topic, prices and site answers.
