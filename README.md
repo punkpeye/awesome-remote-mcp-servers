@@ -1171,6 +1171,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [datatomcp](https://datatomcp.com) `https://app.datatomcp.com/mcp`
   [![datatomcp MCP connector](https://glama.ai/mcp/connectors/com.datatomcp/datatomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.datatomcp/datatomcp)
   🔐 - Query your CSV files and Google Sheets with exact filters, groups and totals; read-only, EU-hosted.
+- [EdgeSearch](https://edgesearch.dev/mcp-server) `https://edgesearch.dev/mcp`
+  [![EdgeSearch MCP connector](https://glama.ai/mcp/connectors/dev.edgesearch/edge-search/badges/score.svg)](https://glama.ai/mcp/connectors/dev.edgesearch/edge-search)
+  🔓 - Drop-in Elasticsearch & Algolia search with AI vectors, hybrid RRF, SQL, and TCO tools (optional cluster key).
 - [LakehouseBox](https://lakehousebox.com/docs/mcp/) `https://mcp.lakehousebox.com/mcp`
   [![LakehouseBox MCP connector](https://glama.ai/mcp/connectors/com.lakehousebox/lakehousebox/badges/score.svg)](https://glama.ai/mcp/connectors/com.lakehousebox/lakehousebox)
   🔐 - Query and write Apache Iceberg tables hosted in Europe, and open public datasets, with DuckDB SQL.
