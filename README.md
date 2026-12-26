@@ -2032,6 +2032,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zineps](https://mcp.zineps.com/docs/login) `https://mcp.zineps.com/mcp`
   [![Zineps MCP connector](https://glama.ai/mcp/connectors/com.zineps.mcp/zineps/badges/score.svg)](https://glama.ai/mcp/connectors/com.zineps.mcp/zineps)
   🔐 - Manage shipments, shipping labels, orders, invoices, and partner operations with a Zineps account.
+- [Maideo](https://www.maideo.fr/reserver-par-ia) `https://api.maideo.fr/public/agent/mcp`
+  [![Maideo MCP connector](https://glama.ai/mcp/connectors/fr.maideo/booking/badges/score.svg)](https://glama.ai/mcp/connectors/fr.maideo/booking)
+  🔓 - Book home cleaning anywhere in France: coverage by postal code, firm quote, booking and URSSAF enrollment for the 50% immediate tax credit.
 
 ### 🎓 <a name="education"></a>Education
 
