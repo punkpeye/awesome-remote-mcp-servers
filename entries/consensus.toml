@@ -1,0 +1,9 @@
+name = "Consensus"
+vendor = "Consensus"
+endpoint = "https://mcp.consensus.app/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.consensus.app/consensus-mcp"
+category = "search"
+blurb = "Searches peer-reviewed papers and other scholarly articles."
+official = true

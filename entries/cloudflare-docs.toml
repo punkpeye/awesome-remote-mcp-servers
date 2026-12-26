@@ -1,0 +1,9 @@
+name = "Cloudflare Docs"
+vendor = "Cloudflare"
+endpoint = "https://docs.mcp.cloudflare.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+category = "docs"
+blurb = "Searches the Cloudflare developer documentation."
+official = true
