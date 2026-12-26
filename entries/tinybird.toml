@@ -1,0 +1,9 @@
+name = "Tinybird"
+vendor = "Tinybird"
+endpoint = "https://mcp.tinybird.co"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://www.tinybird.co/docs/forward/analytics-agents/mcp"
+category = "analytics"
+blurb = "Queries data sources and API endpoints in a Tinybird workspace."
+official = true

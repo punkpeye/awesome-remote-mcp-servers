@@ -1,0 +1,9 @@
+name = "Tavily"
+vendor = "Tavily"
+endpoint = "https://mcp.tavily.com/mcp/"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.tavily.com/documentation/mcp"
+category = "search"
+blurb = "Search, extract, crawl, site map and research tools from Tavily."
+official = true
