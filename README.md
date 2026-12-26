@@ -1267,6 +1267,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [API Change Feed](https://changefeed.dev) `https://changefeed.dev/mcp`
   [![API Change Feed MCP connector](https://glama.ai/mcp/connectors/dev.changefeed/api-change-feed/badges/score.svg)](https://glama.ai/mcp/connectors/dev.changefeed/api-change-feed)
   🔓 - Breaking changes, deprecations and security fixes for 38 APIs and SDKs; pay per call in USDC on Base via x402.
+- [ApiSpot](https://apispot.ru) `https://apispot.ru/mcp`
+  [![ApiSpot MCP connector](https://glama.ai/mcp/connectors/ru.apispot/apispot/badges/score.svg)](https://glama.ai/mcp/connectors/ru.apispot/apispot)
+  🔓 - Unified Russian AI API gateway pricing in RUB for 460+ models (Claude, GPT, Gemini, DeepSeek) and SDK setup.
 - [Apple RAG MCP](https://apple-rag.com) `https://mcp.apple-rag.com`
   [![Apple RAG MCP connector](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server)
   🔓 - Search official Apple developer docs and WWDC transcripts with RAG and Jev ranking.
