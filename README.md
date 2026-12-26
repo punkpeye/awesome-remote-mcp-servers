@@ -6693,6 +6693,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nolizi Calendar](https://calendar.nolizi.com/agents) `https://calendar.nolizi.com/mcp`
   [![Nolizi Calendar MCP connector](https://glama.ai/mcp/connectors/com.nolizi.calendar/calendar/badges/score.svg)](https://glama.ai/mcp/connectors/com.nolizi.calendar/calendar)
   🔓 - Free scheduling: list event types, read availability, book, verify and cancel; tools need a key.
+- [Notie](https://notie.pro/integrations/mcp) `https://notie.pro/mcp`
+  [![Notie MCP connector](https://glama.ai/mcp/connectors/pro.notie/notie/badges/score.svg)](https://glama.ai/mcp/connectors/pro.notie/notie)
+  🔐 - Create, edit and publish document-style client forms and read responses with scoped OAuth and zero delete tools.
 - [Nunify](https://www.nunify.com) `https://app.nunify.com/mcp`
   [![Nunify MCP connector](https://glama.ai/mcp/connectors/com.nunify.app/nunify/badges/score.svg)](https://glama.ai/mcp/connectors/com.nunify.app/nunify)
   🔐 - Connects AI assistants to Nunify for event-data retrieval and event-management operations through MCP.
