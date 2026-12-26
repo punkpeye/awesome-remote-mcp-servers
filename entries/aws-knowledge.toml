@@ -1,0 +1,9 @@
+name = "AWS Knowledge"
+vendor = "Amazon Web Services"
+endpoint = "https://knowledge-mcp.global.api.aws"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://awslabs.github.io/mcp/servers/aws-knowledge-mcp-server"
+category = "docs"
+blurb = "AWS documentation, API references, release notes and regional availability."
+official = true

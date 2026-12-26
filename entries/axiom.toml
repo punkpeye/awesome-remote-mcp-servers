@@ -1,0 +1,9 @@
+name = "Axiom"
+vendor = "Axiom"
+endpoint = "https://mcp.axiom.co/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://axiom.co/docs/console/intelligence/mcp-server"
+category = "monitoring"
+blurb = "Queries logs, traces and events in Axiom."
+official = true
