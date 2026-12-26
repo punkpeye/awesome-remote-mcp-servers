@@ -5177,6 +5177,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QuickUnits](https://quickunits.global) `https://quickunits.global/mcp`
   [![QuickUnits MCP connector](https://glama.ai/mcp/connectors/io.github.Robomupp/quickunits/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Robomupp/quickunits)
   🔓 - Exact unit conversion across 213 pairs: states the factor behind each answer and cites a page per conversion.
+- [RBAi MCP Cloud](https://thedreamlabinnovations.com/mcp-cloud) `https://mcp.thedreamlabinnovations.com/mcp`
+  [![RBAi MCP Cloud MCP connector](https://glama.ai/mcp/connectors/io.github.Insightwithhari/rbai-mcp-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Insightwithhari/rbai-mcp-cloud)
+  🔐 - 93 tools over the official APIs of 64 life-science databases, plus BLAST, Clustal Omega and ESMFold jobs.
 - [Research Methods Library](https://research-methods-mcp.vercel.app/) `https://research-methods-mcp.vercel.app/mcp`
   [![Research Methods Library MCP connector](https://glama.ai/mcp/connectors/io.github.mikenguyen13/research-methods-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mikenguyen13/research-methods-mcp)
   🔓 - Study designs, assumptions, runnable R and Python code, and citations from research methods textbooks.
