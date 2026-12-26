@@ -6259,6 +6259,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ORYKSA AI Employees](https://mcp.oryksa.com) `https://mcp.oryksa.com`
   [![ORYKSA AI Employees MCP connector](https://glama.ai/mcp/connectors/com.oryksa/ai-employees/badges/score.svg)](https://glama.ai/mcp/connectors/com.oryksa/ai-employees)
   🔐 - Add an AI support agent to the site you build: it learns every page and answers visitors by chat and voice.
+- [Rabt](https://rabt.systems/developers) `https://api.rabt.systems/mcp`
+  [![Rabt MCP connector](https://glama.ai/mcp/connectors/systems.rabt/rabt/badges/score.svg)](https://glama.ai/mcp/connectors/systems.rabt/rabt)
+  🔐 - Read and answer WhatsApp, email, Instagram, X, TikTok and chat tickets; manage contacts, campaigns and flows.
 - [Replai](https://replai.tw/en/guide/connect-ai-agents) `https://api.replai.tw/mcp`
   [![Replai MCP connector](https://glama.ai/mcp/connectors/tw.replai/replai/badges/score.svg)](https://glama.ai/mcp/connectors/tw.replai/replai)
   🔐 - Set up, test and publish an AI customer support Agent for your SaaS product.
