@@ -2762,6 +2762,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Neumann](https://neumann.kromatic.com/llms.txt?utm_source=awesome-remote-mcp-servers&utm_medium=mcp-directory&utm_campaign=neumann) `https://neumann.kromatic.com/mcp`
   [![Neumann MCP connector](https://glama.ai/mcp/connectors/io.github.Kromatic-Innovation/neumann/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Kromatic-Innovation/neumann)
   🔓 - Monte Carlo ranges for uncertain plans: project cost, budget, timeline, capacity, NPV/IRR/payback.
+- [Norman Finance](https://norman.finance/de/en/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=referral&utm_campaign=mcp_setup) `https://mcp.norman.finance/mcp`
+  [![Norman Finance MCP connector](https://glama.ai/mcp/connectors/finance.norman/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/finance.norman/mcp-server)
+  🔐 - Find missing receipts, check German DATEV exports and review Polish KSeF and JPK records.
 - [NuMetric](https://numetric.work) `https://numetric-mcp.virifi.xyz/mcp`
   [![NuMetric MCP connector](https://glama.ai/mcp/connectors/xyz.virifi.numetric-mcp/numetric/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.virifi.numetric-mcp/numetric)
   🔐 - Read-only NuMetric accounting and ERP data: statements, KPIs, receivables, payables, invoices and documents.
