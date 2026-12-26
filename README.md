@@ -4513,6 +4513,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Flow Music MCP Server by useapi.net](https://useapi.net/docs/api-flowmusic-v1/mcp) `https://api.useapi.net/v1/flowmusic/mcp`
   [![Flow Music MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/flowmusic/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/flowmusic)
   🔐 - Google Flow Music (Lyria 3.5) songs, covers, remixes and stems on your own account. Not affiliated with Google.
+- [Frame SVG](https://framesvg.dev/docs/mcp-server) `https://mcp.framesvg.dev/mcp`
+  [![Frame SVG MCP connector](https://glama.ai/mcp/connectors/dev.framesvg/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.framesvg/mcp)
+  🔐 - Render animated SMIL/CSS SVG to MP4 or PNG video up to 4K/240 FPS from chat; check plans and credit usage.
 - [FXI Studio](https://www.fxi.studio/mcp/info) `https://mcp.fxi.studio/mcp`
   [![FXI Studio MCP connector](https://glama.ai/mcp/connectors/io.github.fueledximagination/fxi-studio/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fueledximagination/fxi-studio)
   🔐 - Generate cinematic images and video clips and frame-chain shots into continuous motion, billed to your FXI credits.
