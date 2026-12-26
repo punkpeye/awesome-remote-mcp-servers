@@ -4016,6 +4016,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Hermoso MCP connector](https://glama.ai/mcp/connectors/io.github.hermoso-ai/hermoso/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hermoso-ai/hermoso)
   🔓 - Research competitor ads, generate image and video ads, schedule social posts and run paid ad campaigns.
 
+- [Honeyb](https://www.honeyb.ai/platform/api/mcp) `https://platform.honeyb.ai/mcp`
+  [![Honeyb MCP connector](https://glama.ai/mcp/connectors/ai.honeyb/honeyb/badges/score.svg)](https://glama.ai/mcp/connectors/ai.honeyb/honeyb)
+  🔓 🔑 - Turn any AI agent into an SEO and AI visibility expert: real answers and citations from 12 live AI apps, not model APIs.
+
 - [Honeyfield Marketing MCP](https://marketing-mcp.honeyfield.at) `https://mcp.ads.honeyfield.at/mcp`
   [![Honeyfield Marketing MCP MCP connector](https://glama.ai/mcp/connectors/at.honeyfield/marketing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/at.honeyfield/marketing-mcp)
   🔐 - Google Ads, GA4, Search Console, Meta and LinkedIn Ads for agencies, one workspace per client, writes after approval.
