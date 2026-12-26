@@ -4846,6 +4846,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Assign coding tasks to Claude Code, Codex or OpenCode on your own infrastructure and get PRs back.
 - [monday.com](https://monday.com) `https://mcp.monday.com/mcp`
   🔐 - Manage monday.com boards, items, and updates.
+- [NextThing](https://nextthinggtd.com/en/mcp) `https://mcp.nextthinggtd.com/mcp`
+  [![NextThing MCP connector](https://glama.ai/mcp/connectors/com.nextthinggtd/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nextthinggtd/mcp)
+  🔐 - Capture, clarify and complete tasks in a GTD system: inbox, next actions, projects, Waiting For and weekly review.
 - [Onplana](https://onplana.com) `https://mcp.onplana.com/mcp`
   [![Onplana MCP connector](https://glama.ai/mcp/connectors/io.github.Onplana/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Onplana/mcp-server)
   🔐 - Manage Onplana projects, tasks, sprints, risks, and portfolios, with Microsoft Project file import.
