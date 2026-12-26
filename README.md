@@ -5322,6 +5322,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Desearch](https://desearch.ai) `https://mcp.desearch.ai/mcp`
   [![Desearch MCP connector](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch)
   🔓 - AI search, X search and web search for AI agents; tool discovery is open, search calls need a Desearch API key.
+- [DeepSearch](https://github.com/Reload-Apps/deepsearch-mcp) `https://deepsearch.app/api/mcp`
+  [![DeepSearch MCP connector](https://glama.ai/mcp/connectors/app.deepsearch/deepsearch/badges/score.svg)](https://glama.ai/mcp/connectors/app.deepsearch/deepsearch)
+  🔐 - Research a person's public footprint from a name, phone, email, or username: candidate comparison, sourced dossiers, company research, reverse image search, and VIN lookup. Public sources only.
 - [Diogenes Neural Search](https://diogenesgateway.com/#neural-search-engine) `https://diogenesgateway.com/mcp/neural-search-engine`
   [![Diogenes Neural Search MCP connector](https://glama.ai/mcp/connectors/com.diogenesgateway/diogenes-neural-search-engine-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.diogenesgateway/diogenes-neural-search-engine-mcp)
   🔓 - Hybrid sparse-dense neural search, cross-encoder re-ranking, and semantic retrieval over streamable HTTP.
