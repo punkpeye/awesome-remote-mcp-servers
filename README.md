@@ -3979,6 +3979,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![FactsForAI MCP connector](https://glama.ai/mcp/connectors/com.factsforai/facts-for-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.factsforai/facts-for-ai)
   🔓 - Check if AI agents can read a local business website (robots.txt AI crawlers, LocalBusiness JSON-LD, hours, booking) and generate fixes.
 
+- [FinderLaunch](https://finderlaunch.com/developers) `https://finderlaunch.com/api/mcp`
+  [![FinderLaunch MCP connector](https://glama.ai/mcp/connectors/com.finderlaunch/finderlaunch/badges/score.svg)](https://glama.ai/mcp/connectors/com.finderlaunch/finderlaunch)
+  🔓 - Search indie product launches, read the weekly launch board, and submit launches with a free API key.
+
 - [Formgong](https://formgong.com) `https://formgong.com/mcp`
   [![Formgong MCP connector](https://glama.ai/mcp/connectors/com.formgong/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.formgong/mcp)
   🔓 - Create contact forms and get HTML/React/Next.js snippets; discovery is open, every tool call needs a sign-in.
