@@ -2095,6 +2095,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Was ist MCP?](https://was-ist-mcp.ch) `https://mcp.was-ist-mcp.ch/mcp`
   [![Was ist MCP? MCP connector](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server/badges/score.svg)](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server)
   🔓 - German-language MCP explainer for non-technical readers: search and read was-ist-mcp.ch. Optional OAuth login.
+- [WorldRewind](https://worldrewind.com/claude) `https://worldrewind.com/mcp`
+  [![WorldRewind MCP connector](https://glama.ai/mcp/connectors/com.worldrewind/atlas/badges/score.svg)](https://glama.ai/mcp/connectors/com.worldrewind/atlas)
+  🔓 - Search world history stories, show the globe with the borders of any year and open maps by year.
 
 ### 🌳 <a name="environment"></a>Environment
 
