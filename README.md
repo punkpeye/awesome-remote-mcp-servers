@@ -3299,6 +3299,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [YesNoMystery](https://lateralthinkingpuzzles.org) `https://lateralthinkingpuzzles.org/api/mcp`
   [![YesNoMystery MCP connector](https://glama.ai/mcp/connectors/io.github.yesnomystery/yes-no-mystery-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yesnomystery/yes-no-mystery-mcp)
   🔓 - Play 1,000+ lateral thinking puzzles (turtle soup) in 12 languages with an AI yes/no host.
+- [Zardix](https://zardix.com/agents) `https://zardix.com/mcp`
+  [![Zardix MCP connector](https://glama.ai/mcp/connectors/com.zardix/prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.zardix/prices)
+  🔓 - Verified eBay and TCGplayer prices for sealed Pokémon TCG products: market price, price history, deals and releases.
 - [ZeroMind](https://origozero.ai/mcp-server) `https://origozero.ai/mcp`
   [![ZeroMind MCP connector](https://glama.ai/mcp/connectors/ai.origozero/zeromind/badges/score.svg)](https://glama.ai/mcp/connectors/ai.origozero/zeromind)
   🔐 - Write and run Luau in the Zero 3D engine, place entities, take screenshots and publish a game that plays in a browser.
