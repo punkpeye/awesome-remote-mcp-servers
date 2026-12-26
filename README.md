@@ -4269,6 +4269,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![SyncSignature Email Signatures MCP connector](https://glama.ai/mcp/connectors/com.syncsignature/email-signatures/badges/score.svg)](https://glama.ai/mcp/connectors/com.syncsignature/email-signatures)
   🔐 - Manage team email signatures: teammates, groups, templates, banner campaigns and click analytics.
 
+- [Terradium](https://terradium.io) `https://mcp.terradium.io`
+  [![Terradium MCP connector](https://glama.ai/mcp/connectors/io.terradium/terradium/badges/score.svg)](https://glama.ai/mcp/connectors/io.terradium/terradium)
+  🔐 - Checks AI answers about a brand and writes the articles that close the gaps, pay per call.
+
 - [The Profound Agency](https://theprofound.agency/mcp/) `https://theprofound.agency/api/mcp/`
   [![The Profound Agency MCP connector](https://glama.ai/mcp/connectors/agency.theprofound/the-profound-agency/badges/score.svg)](https://glama.ai/mcp/connectors/agency.theprofound/the-profound-agency)
   🔓 - Search, price, and order press placements across 1,600+ publications; free AI-visibility audits.
