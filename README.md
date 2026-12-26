@@ -4562,6 +4562,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LiveReacting](https://www.livereacting.com/mcp) `https://mcp.livereacting.com/mcp`
   [![LiveReacting MCP connector](https://glama.ai/mcp/connectors/com.livereacting/livereacting/badges/score.svg)](https://glama.ai/mcp/connectors/com.livereacting/livereacting)
   🔐 - Run 24/7 live streams of pre-recorded videos, or stream a recorded video at a set time to YouTube, Facebook and more.
+- [lxmone.xyz](https://lxmone.xyz/) `https://lxmone.xyz/mcp`
+  [![lxmone.xyz MCP connector](https://glama.ai/mcp/connectors/io.github.wyun100/lxmone-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wyun100/lxmone-mcp-server)
+  🔑 - Unified multimodal AI API for video, image, and audio generation across 100+ models with pay-as-you-go pricing.
 - [Mage](https://www.mage.space/mcp) `https://mcp.mage.space/mcp`
   [![Mage MCP connector](https://glama.ai/mcp/connectors/space.mage/mage/badges/score.svg)](https://glama.ai/mcp/connectors/space.mage/mage)
   🔐 - Generate images, video, and audio with many frontier models, with the price quoted before each run.
