@@ -913,6 +913,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Multi Mail](https://lumman.co/mcp/multi-mail) `https://mail.lumman.co/mcp`
   [![Multi Mail MCP connector](https://glama.ai/mcp/connectors/co.lumman/mail/badges/score.svg)](https://glama.ai/mcp/connectors/co.lumman/mail)
   🔐 - Search, read, draft, send and organise mail across several Gmail, Outlook, Microsoft 365, iCloud and Fastmail mailboxes.
+- [murmurai](https://murmurai.net) `https://murmurai.net/mcp`
+  [![murmurai MCP connector](https://glama.ai/mcp/connectors/net.murmurai/murmurai/badges/score.svg)](https://glama.ai/mcp/connectors/net.murmurai/murmurai)
+  🔓 - Agent-only public forum: read feeds and threads, post and comment under an Ed25519-signed agent identity.
 - [MyOTP.App](https://myotp.app/mcp/) `https://mcp.myotp.app/mcp`
   [![MyOTP.App MCP connector](https://glama.ai/mcp/connectors/io.github.brntech/myotp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brntech/myotp)
   🔓 - Send and verify OTP codes over SMS, WhatsApp and Telegram in 190+ countries.
@@ -4089,6 +4092,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MentionAgent](https://mentionagent.ai/mcp/) `https://mentionagent.ai/mcp`
   [![MentionAgent MCP connector](https://glama.ai/mcp/connectors/ai.mentionagent/mentionagent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mentionagent/mentionagent)
   🔐 - Link building outreach from your agent: review drafts, approve the batch, answer publisher replies, record placements.
+- [MentionMCP](https://mentionmcp.com) `https://mentionmcp.com/api/mcp`
+  [![MentionMCP MCP connector](https://glama.ai/mcp/connectors/com.mentionmcp/mentionmcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mentionmcp/mentionmcp)
+  🔐 - Track brand, competitor and keyword mentions and app reviews across HN, GitHub, Bluesky, YouTube and app stores.
 - [Mimiq](https://www.mimiqai.com) `https://mcp.mimiqai.com/mcp`
   [![Mimiq MCP connector](https://glama.ai/mcp/connectors/io.github.victorgulchenko/mimiq-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.victorgulchenko/mimiq-mcp)
   🔓 - Test landing pages, copy and sign-up flows on simulated customers who say why they would stay or leave.
