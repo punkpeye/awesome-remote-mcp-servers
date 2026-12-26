@@ -1405,6 +1405,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Footgun](https://getfootgun.com) `https://getfootgun.com/api/mcp`
   [![Footgun MCP connector](https://glama.ai/mcp/connectors/com.getfootgun/footgun/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfootgun/footgun)
   🔓 - Dated, verified fixes for known API, platform and AI coding tool breakages, checked before your agent codes.
+- [Formatia](https://formatia.horneroapps.com/en/developers/) `https://formatia.horneroapps.com/mcp`
+  [![Formatia MCP connector](https://glama.ai/mcp/connectors/com.horneroapps.formatia/converters/badges/score.svg)](https://glama.ai/mcp/connectors/com.horneroapps.formatia/converters)
+  🔓 - Convert GPX, KML, CSV, JSON, SRT, DXF, GLB and OFX files between formats; free, no account, nothing stored.
 - [Formhaus Cloud](https://formhaus.dev) `https://api.formhaus.dev/mcp/account`
   [![Formhaus Cloud MCP connector](https://glama.ai/mcp/connectors/dev.formhaus.api/formhaus-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/dev.formhaus.api/formhaus-cloud)
   🔐 - Publish forms from JSON definitions, read submissions and manage form settings and webhooks.
