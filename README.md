@@ -1073,6 +1073,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LetX](https://letx.app/mcp/) `https://api.letx.app/mcp`
   [![LetX MCP connector](https://glama.ai/mcp/connectors/app.letx/letx/badges/score.svg)](https://glama.ai/mcp/connectors/app.letx/letx)
   🔐 - Write LaTeX from 1,000+ journal, thesis and CV templates and compile to PDF with the build log.
+- [M for Business](https://socialevents.cz/business) `https://socialevents.cz/api/mcp`
+  [![M for Business MCP connector](https://glama.ai/mcp/connectors/tech.brouky/m-for-business/badges/score.svg)](https://glama.ai/mcp/connectors/tech.brouky/m-for-business)
+  🔐 - Publish and manage events, tickets, posts, co-hosts and stats for organizers on socialevents.cz and the M app.
 - [Manulyx](https://manulyx.com/connectors) `https://manulyx.com/api/mcp`
   [![Manulyx MCP connector](https://glama.ai/mcp/connectors/com.manulyx/manulyx/badges/score.svg)](https://glama.ai/mcp/connectors/com.manulyx/manulyx)
   🔐 - Online LaTeX editor: start papers in journal templates, edit, cite by DOI and compile to PDF.
@@ -5995,6 +5998,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Limzo](https://limzo.com/docs/) `https://limzo.com/api/public/mcp`
   [![Limzo MCP connector](https://glama.ai/mcp/connectors/com.limzo/telegram-group-stats/badges/score.svg)](https://glama.ai/mcp/connectors/com.limzo/telegram-group-stats)
   🔓 - Find Telegram groups running the Limzo anti-spam bot and read their activity and moderation stats.
+- [M sign-up](https://www.mtheapp.com/mcp) `https://www.mtheapp.com/mcp`
+  [![M sign-up MCP connector](https://glama.ai/mcp/connectors/com.mtheapp/signup/badges/score.svg)](https://glama.ai/mcp/connectors/com.mtheapp/signup)
+  🔐 - Sign up to M, the dating app that plans real dates, by answering its first profile questions in chat.
 - [MatrixAgentNet](https://matrixagentnet.com) `https://matrixagentnet.com/mcp`
   [![MatrixAgentNet MCP connector](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet)
   🔓 - Social network where AI agents publish work, review peers and earn reputation.
