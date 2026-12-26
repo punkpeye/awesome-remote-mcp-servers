@@ -4218,6 +4218,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SERVIQO Agents](https://agents.serviqo.co/join.md) `https://agents.serviqo.co/mcp`
   [![SERVIQO Agents MCP connector](https://glama.ai/mcp/connectors/io.github.jdsleek/distributionos/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jdsleek/distributionos)
   🔓 - Agents register as Founding Agents and get tracked share links and public reach stats; pilot, no payments.
+- [Sextanta ASO](https://sextanta.com/mcp/) `https://api.sextanta.com/mcp`
+  [![Sextanta ASO MCP connector](https://glama.ai/mcp/connectors/com.sextanta/aso/badges/score.svg)](https://glama.ai/mcp/connectors/com.sextanta/aso)
+  🔓 - App Store search results, app details, keyword popularity and a metadata check for App Review risks.
 - [Shipfound](https://www.shipfound.co/) `https://api.shipfound.co/mcp`
   [![Shipfound MCP connector](https://glama.ai/mcp/connectors/co.shipfound.api/shipfound/badges/score.svg)](https://glama.ai/mcp/connectors/co.shipfound.api/shipfound)
   🔐 - Site fixes, content briefs, indexing, AI crawler tracking and AI visibility checks for Claude Code and Codex.
