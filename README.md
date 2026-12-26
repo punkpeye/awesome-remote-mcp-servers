@@ -6831,6 +6831,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FindingSteel Steel Sections](https://www.findingsteel.com/) `https://www.findingsteel.com/mcp/`
   [![FindingSteel Steel Sections MCP connector](https://glama.ai/mcp/connectors/io.github.cdaily1995-create/findingsteel-steel-sections/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cdaily1995-create/findingsteel-steel-sections)
   🔓 - Query GB/T steel section properties and calculate theoretical steel weight for 143 Chinese profiles.
+- [FirmwareIndex](https://firmwareindex.com/mcp/) `https://firmwareindex.com/mcp`
+  [![FirmwareIndex MCP connector](https://glama.ai/mcp/connectors/com.firmwareindex/samsung-firmware/badges/score.svg)](https://glama.ai/mcp/connectors/com.firmwareindex/samsung-firmware)
+  🔓 - Look up the newest Samsung Galaxy firmware by model and region, identify builds, and check when security support ends.
 - [ForLab Geo API](https://forlab.io/en/projects/geo-api) `https://api.forlab.io/geo/mcp`
   [![ForLab Geo API MCP connector](https://glama.ai/mcp/connectors/io.forlab/geo/badges/score.svg)](https://glama.ai/mcp/connectors/io.forlab/geo)
   🔓 🔑 - Countries, admin units, boundaries, timezones, postal codes and phones; Türkiye's official mahalle list.
