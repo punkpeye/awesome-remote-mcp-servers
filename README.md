@@ -4948,6 +4948,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HouseFile](https://www.housefile.app/mcp/about) `https://www.housefile.app/mcp`
   [![HouseFile MCP connector](https://glama.ai/mcp/connectors/app.housefile/licensing/badges/score.svg)](https://glama.ai/mcp/connectors/app.housefile/licensing)
   🔓 - Checks whether a property in England is in a council's selective or HMO licensing scheme.
+- [HouseGuide Taiwan Housing Truth](https://houseguide.ai/mcp-guide) `https://houseguide.ai/mcp`
+  [![HouseGuide Taiwan Housing Truth MCP connector](https://glama.ai/mcp/connectors/ai.houseguide/taiwan-housing-truth/badges/score.svg)](https://glama.ai/mcp/connectors/ai.houseguide/taiwan-housing-truth)
+  🔓 - Taiwan MOI real estate transactions, presale asking-vs-LVR markups, indoor real-ping prices, and cancellation scans.
 - [Irish Rent Check](https://rent-check-production.up.railway.app/) `https://rent-check-production.up.railway.app/mcp`
   [![Irish rent check MCP connector](https://glama.ai/mcp/connectors/app.railway.up.rent-check-production/irish-rent-check/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.rent-check-production/irish-rent-check)
   🔓 - Irish rents by county (CSO/RTB), free; paid town and property-price tools return x402/MPP terms.
