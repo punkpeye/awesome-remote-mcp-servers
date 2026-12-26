@@ -6212,6 +6212,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StringSpec](https://stringspec.com/connect/) `https://stringspec.com/mcp`
   [![StringSpec MCP connector](https://glama.ai/mcp/connectors/com.stringspec/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.stringspec/mcp)
   🔓 - Lab measurements of nearly 800 tennis strings: search, compare and get string recommendations.
+- [Stymie Golf](https://stymie.golf/mcp) `https://mcp-production-680d.up.railway.app/mcp`
+  [![Stymie Golf MCP connector](https://glama.ai/mcp/connectors/io.github.ThatDudeFreak/stymie-golf/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ThatDudeFreak/stymie-golf)
+  🔓 - Search 26,000+ golf courses, scorecards, equipment specs, verified deals and golf trips across 10 countries.
 - [Turnale](https://www.turnale.app) `https://mcp.turnale.app`
   [![Turnale MCP connector](https://glama.ai/mcp/connectors/app.turnale/turnale/badges/score.svg)](https://glama.ai/mcp/connectors/app.turnale/turnale)
   🔓 - Run recreational racket-sport tournaments: draws, schedules, live standings and dropouts.
