@@ -459,6 +459,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎨 <a name="art--design"></a>Art & Design
 
+- [AIBIMTool](https://aibimtool.com/mcp) `https://aibimtool.com/mcp`
+  [![AIBIMTool MCP connector](https://glama.ai/mcp/connectors/io.github.MeltFlexDevs/aibimtool/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MeltFlexDevs/aibimtool)
+  🔐 - An AI architect that turns a brief into an IFC4 BIM model, then edits it and hands over the IFC file.
 - [All SVG Icons](https://allsvgicons.com/mcp/) `https://i.allsvgicons.com/mcp`
   [![All SVG Icons MCP connector](https://glama.ai/mcp/connectors/com.allsvgicons/icons/badges/score.svg)](https://glama.ai/mcp/connectors/com.allsvgicons/icons)
   🔐 - Search and fetch SVG icons and brand logos from 200+ open-source icon sets as ready-to-use SVG markup.
@@ -527,6 +530,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MagicScreenshots](https://www.magicscreenshots.com/agents) `https://www.magicscreenshots.com/api/mcp`
   [![MagicScreenshots MCP connector](https://glama.ai/mcp/connectors/io.github.Humanleap/magicscreenshots-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Humanleap/magicscreenshots-mcp)
   🔓 - Search App Store screenshots and preview references; generation and Pro tools require a user key.
+- [MeltFlex AI](https://www.meltflexai.com/mcp) `https://www.meltflexai.com/mcp`
+  [![MeltFlex AI MCP connector](https://glama.ai/mcp/connectors/io.github.MeltFlexDevs/meltflex/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MeltFlexDevs/meltflex)
+  🔐 - Redesign or stage a room from a photo, turn floor plans into 3D renders, make walkthrough videos and 3D models.
 - [MiroMiro](https://miromiro.app/api/mcp) `https://miromiro.app/mcp`
   [![MiroMiro MCP connector](https://glama.ai/mcp/connectors/app.miromiro/miromiro/badges/score.svg)](https://glama.ai/mcp/connectors/app.miromiro/miromiro)
   🔐 - Rebuild any website section as Elementor, Shopify Liquid or Tailwind/React code, plus brand tokens and assets.
@@ -617,6 +623,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tastepix](https://tastepix.com/?ref=github-awesome-remote) `https://mcp.tastepix.com/mcp`
   [![Tastepix MCP connector](https://glama.ai/mcp/connectors/io.github.paablobello/tastepix/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.paablobello/tastepix)
   🔐 - Generate and edit images with 12 models (Nano Banana, GPT Image, FLUX…) from chat; pay per image, no API keys.
+- [TechDraw AI](https://techdrawai.com/mcp) `https://techdrawai.com/mcp`
+  [![TechDraw AI MCP connector](https://glama.ai/mcp/connectors/io.github.MeltFlexDevs/techdrawai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MeltFlexDevs/techdrawai)
+  🔐 - Photos or text to dimensioned technical drawings, DXF/DWG, printable STL, exact CAD parts (STEP) and 3D models.
 - [Tectova Runway Records](https://tectova.com/tools/mcp) `https://tectova.com/mcp`
   [![Tectova Runway Records MCP connector](https://glama.ai/mcp/connectors/com.tectova/runway-records/badges/score.svg)](https://glama.ai/mcp/connectors/com.tectova/runway-records)
   🔓 - Fashion runway records: models' careers, show casts, house histories and models by country per fashion week.
