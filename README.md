@@ -6150,6 +6150,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ORYKSA AI Employees](https://mcp.oryksa.com) `https://mcp.oryksa.com`
   [![ORYKSA AI Employees MCP connector](https://glama.ai/mcp/connectors/com.oryksa/ai-employees/badges/score.svg)](https://glama.ai/mcp/connectors/com.oryksa/ai-employees)
   🔐 - Add an AI support agent to the site you build: it learns every page and answers visitors by chat and voice.
+- [RepairBot](https://repairbot.org/assistants/) `https://repairbot.org/mcp`
+  [![RepairBot MCP connector](https://glama.ai/mcp/connectors/org.repairbot/repairbot/badges/score.svg)](https://glama.ai/mcp/connectors/org.repairbot/repairbot)
+  🔓 - Explain a home appliance error code with the safe checks, and find the maker's manual, EU repair shops and recalls.
 - [Replai](https://replai.tw/en/guide/connect-ai-agents) `https://api.replai.tw/mcp`
   [![Replai MCP connector](https://glama.ai/mcp/connectors/tw.replai/replai/badges/score.svg)](https://glama.ai/mcp/connectors/tw.replai/replai)
   🔐 - Set up, test and publish an AI customer support Agent for your SaaS product.
