@@ -1841,6 +1841,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dolphin Industrial Parts](https://dolphinindustrialparts.com/for-ai-agents/) `https://dolphinindustrialparts.com/agent/mcp`
   [![Dolphin Industrial Parts MCP connector](https://glama.ai/mcp/connectors/com.dolphinindustrialparts/parts/badges/score.svg)](https://glama.ai/mcp/connectors/com.dolphinindustrialparts/parts)
   🔓 - Look up OEM brands, models and part numbers for compatible marine and industrial spare parts; read-only, no prices.
+- [DutyMeter](https://folkkey.github.io/dutymeter-mcp/) `https://api.novaerp.vn/mcp/dutymeter`
+  [![DutyMeter MCP connector](https://glama.ai/mcp/connectors/io.github.folkkey/dutymeter-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.folkkey/dutymeter-mcp)
+  🔓 - Calculate 2026 cross-border landed cost, US Section 321 repeal, EU EUR 3+2 IOSS duty and 33-country de minimis rules.
 - [eglise.shop](https://eglise.shop) `https://eglise-shop-mcp.padbor.workers.dev/mcp`
   [![eglise.shop MCP connector](https://glama.ai/mcp/connectors/shop.eglise/librairie/badges/score.svg)](https://glama.ai/mcp/connectors/shop.eglise/librairie)
   🔓 - Search ~5,500 Christian books (FR/EN), get prices, build a cart and get a secure checkout link.
