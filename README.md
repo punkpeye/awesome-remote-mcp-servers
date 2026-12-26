@@ -2523,6 +2523,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Financial Evidence](https://beepboop2025.github.io/financial-evidence-skills/) `https://liquilens.in/mcp/financial-evidence`
   [![Financial Evidence MCP connector](https://glama.ai/mcp/connectors/io.github.beepboop2025/financial-evidence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.beepboop2025/financial-evidence)
   🔓 - Route and retrieve cited funding, bank-risk and market-liquidity evidence, preserving source dates and missingness.
+- [FinancialDataAPIs](https://financialdataapis.com/mcp) `https://api.financialdataapis.com/v1/mcp`
+  [![FinancialDataAPIs MCP connector](https://glama.ai/mcp/connectors/io.github.OwenSutka/financial-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.OwenSutka/financial-data)
+  🔑 - US equity MCP for SEC fundamentals, filings, technical signals, and backtests.
 - [FinancialFilings](https://financialfilings.com/mcp/) `https://mcp.financialfilings.com/mcp`
   [![FinancialFilings MCP connector](https://glama.ai/mcp/connectors/eu.financialreports/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/eu.financialreports/mcp-server)
   🔐 - Regulatory filings, XBRL financials and company data from securities regulators in about 60 markets.
