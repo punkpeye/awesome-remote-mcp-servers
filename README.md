@@ -1977,6 +1977,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shortlist Price Index](https://shortlist-mcp.vercel.app) `https://shortlist-mcp.vercel.app/mcp`
   [![Shortlist Price Index MCP connector](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index)
   🔓 - Software entry prices and true 3-year cost for web hosting, SEO tools, cloud backup, antivirus and more.
+- [Skinify](https://skinify.ai/tn/en/order-with-chatgpt/) `https://mcp.skinify.ai/mcp`
+  [![Skinify MCP connector](https://glama.ai/mcp/connectors/ai.skinify/shop/badges/score.svg)](https://glama.ai/mcp/connectors/ai.skinify/shop)
+  🔓 - Tunisia only: find skincare, prices in dinars, order with a phone number, cash on delivery.
 - [Sofala](https://sofala.market) `https://sofala.market/mcp`
   [![Sofala MCP connector](https://glama.ai/mcp/connectors/market.sofala/sofala/badges/score.svg)](https://glama.ai/mcp/connectors/market.sofala/sofala)
   🔐 - Marketplace for goods, collectibles, real estate and services: list from a photo, search, message, offer, close deals.
