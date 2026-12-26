@@ -3326,6 +3326,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GLP-1 Buyer Guide Prices](https://glp1buyerguide.com) `https://prices.glp1buyerguide.com/mcp`
   [![GLP-1 Buyer Guide Prices MCP connector](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices)
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
+- [Habit Pocket](https://habitpocket.io/mcp/) `https://api.habitpocket.io/mcp`
+  [![Habit Pocket MCP connector](https://glama.ai/mcp/connectors/io.habitpocket/habit-pocket/badges/score.svg)](https://glama.ai/mcp/connectors/io.habitpocket/habit-pocket)
+  🔐 - Read habits, entries, streaks and stats; log a day and add notes. Includes Apple Health and Garmin data.
 - [JustGains](https://justgains.com) `https://justgains.com/connect/mcp`
   [![JustGains MCP connector](https://glama.ai/mcp/connectors/com.justgains/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.justgains/mcp-server)
   🔐 - Your workouts, lift history and food diary: build and save workouts, check progress, and log meals and bodyweight.
