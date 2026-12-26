@@ -3707,7 +3707,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Original text of US federal and state law with official source links, current-through dates and stale flags.
 - [imzala.net](https://imzala.net/yapay-zeka) `https://mcp.imzala.net/mcp`
   [![imzala.net MCP connector](https://glama.ai/mcp/connectors/net.imzala/ictihat/badges/score.svg)](https://glama.ai/mcp/connectors/net.imzala/ictihat)
-  🔐 - Search 11.6M+ Turkish court decisions, read statutes and official links, verify citations, and run calculators.
+  🔐 - Search 11.7M Turkish court decisions, read statutes and official links, verify citations, and run calculators.
 - [klaro.legal](https://klaro.legal/en-us/embed-widget) `https://klaro.legal/api/mcp`
   [![klaro.legal MCP connector](https://glama.ai/mcp/connectors/legal.klaro/document-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/legal.klaro/document-explainer)
   🔓 - Explains contracts, official letters and tax assessments clause by clause in plain language; not legal advice.
