@@ -3326,6 +3326,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GLP-1 Buyer Guide Prices](https://glp1buyerguide.com) `https://prices.glp1buyerguide.com/mcp`
   [![GLP-1 Buyer Guide Prices MCP connector](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices)
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
+- [Healthspan Intel](https://www.healthspanintel.com/connect) `https://www.healthspanintel.com/api/mcp`
+  [![Healthspan Intel MCP connector](https://glama.ai/mcp/connectors/com.healthspanintel/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.healthspanintel/mcp)
+  🔓 - PubMed-cited longevity evidence: reviewed verdicts, clinical studies, expert audits, and retraction checks.
 - [JustGains](https://justgains.com) `https://justgains.com/connect/mcp`
   [![JustGains MCP connector](https://glama.ai/mcp/connectors/com.justgains/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.justgains/mcp-server)
   🔐 - Your workouts, lift history and food diary: build and save workouts, check progress, and log meals and bodyweight.
