@@ -4963,6 +4963,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kvartiry-Phuket](https://kvartiry-phuket.com/otkrytye-dannye/#english) `https://kvartiry-phuket.com/mcp`
   [![Kvartiry-Phuket MCP connector](https://glama.ai/mcp/connectors/com.kvartiry-phuket/phuket/badges/score.svg)](https://glama.ai/mcp/connectors/com.kvartiry-phuket/phuket)
   🔓 - Russian-language Phuket property guides, districts, asking prices and condo assessment rates, plus weather and beaches.
+- [LandscapioAI](https://www.landscapioai.com/chatgpt-landscape-design) `https://www.landscapioai.com/api/chatgpt/mcp`
+  [![LandscapioAI MCP connector](https://glama.ai/mcp/connectors/com.landscapioai/outdoor-planning/badges/score.svg)](https://glama.ai/mcp/connectors/com.landscapioai/outdoor-planning)
+  🔓 - Lawn care plans, planting borders, veg bed layouts and mulch, gravel, sod and paver calculators, with to-scale drawings.
 - [LenDb.ai](https://lendb.ai/developers) `https://lendb.ai/mcp`
   [![LenDb.ai MCP connector](https://glama.ai/mcp/connectors/ai.lendb/lendb/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lendb/lendb)
   🔓 - Find US mortgage loan officers by loan type, place and language, with sourced, dated facts.
