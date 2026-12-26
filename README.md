@@ -5081,6 +5081,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [WorkEmailFinder](https://workemailfinder.com/docs/mcp) `https://workemailfinder.com/api/mcp`
+  [![WorkEmailFinder MCP connector](https://glama.ai/mcp/connectors/com.workemailfinder/workemailfinder/badges/score.svg)](https://glama.ai/mcp/connectors/com.workemailfinder/workemailfinder)
+  🔓 - Likely work email formats for a name and company domain, email list cleaning and MX/SPF/DMARC checks.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
