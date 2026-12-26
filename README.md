@@ -1120,6 +1120,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Wix](https://wix.com) `https://mcp.wix.com/mcp`
   [![Wix MCP connector](https://glama.ai/mcp/connectors/com.wix/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.wix/mcp)
   🔐 - Manage Wix sites, business data, and bookings.
+- [Zixip](https://zixip.com/mcp/) `https://app.zixip.com/api/mcp`
+  [![Zixip MCP connector](https://glama.ai/mcp/connectors/com.zixip/workspace/badges/score.svg)](https://glama.ai/mcp/connectors/com.zixip/workspace)
+  🔐 - Build and publish websites and link-in-bio pages, with short links, QR codes, forms, a CRM and a shop.
 
 ### 👤 <a name="crm"></a>CRM
 - [Atimeüs](https://www.atimeus.com/fonctionnalites-erp/ia-et-serveur-mcp) `https://atimeus.app/mcp`
