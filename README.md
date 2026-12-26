@@ -4628,6 +4628,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Scribiz](https://scribiz.com/video-mcp) `https://scribiz.com/mcp`
   [![Scribiz MCP connector](https://glama.ai/mcp/connectors/com.scribiz/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.scribiz/mcp)
   🔓 - Video transcripts, scene-deduped on-screen OCR notes, summaries, chapters and cited moments from video links.
+- [Seadanse](https://seadanse.com/mcp) `https://mcp.seadanse.com/mcp`
+  [![Seadanse MCP connector](https://glama.ai/mcp/connectors/com.seadanse/seadanse/badges/score.svg)](https://glama.ai/mcp/connectors/com.seadanse/seadanse)
+  🔐 - Generate videos with Seedance 2.5 from text or an image, see the credit cost first, and download the MP4.
 - [SFXMint](https://sfxmint.com) `https://sfxmint.com/mcp`
   [![SFXMint MCP connector](https://glama.ai/mcp/connectors/com.sfxmint/sounds/badges/score.svg)](https://glama.ai/mcp/connectors/com.sfxmint/sounds)
   🔓 - Ask for a sound effect by role or take a ready-made kit; 4,600+ CC0 files with permanent hotlinkable URLs.
