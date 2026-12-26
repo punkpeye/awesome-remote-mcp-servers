@@ -542,6 +542,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nano Studio Pro](https://nanostudiopro.com) `https://nanostudiopro.com/api/mcp`
   [![Nano Studio Pro MCP connector](https://glama.ai/mcp/connectors/com.nanostudiopro/studiopro/badges/score.svg)](https://glama.ai/mcp/connectors/com.nanostudiopro/studiopro)
   🔐 - Find any photo or video you own by what is inside it; generate, restyle, cut out, and build sprite sheets.
+- [Next Glint](https://nextglint.com/connect/) `https://nextglint.com/mcp`
+  [![Next Glint MCP connector](https://glama.ai/mcp/connectors/com.nextglint/viltrox-lens-compatibility/badges/score.svg)](https://glama.ai/mcp/connectors/com.nextglint/viltrox-lens-compatibility)
+  🔓 - Viltrox camera lens specs, prices and camera autofocus compatibility from Viltrox's own sheets, plus field-of-view maths.
 - [Numonic](https://www.numonic.ai/docs/api/mcp) `https://www.numonic.ai/mcp`
   [![Numonic MCP connector](https://glama.ai/mcp/connectors/ai.numonic/numonic/badges/score.svg)](https://glama.ai/mcp/connectors/ai.numonic/numonic)
   🔐 - Search, organize, and publish AI-generated images and video with provenance and lineage.
