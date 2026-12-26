@@ -779,6 +779,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nerdit](https://nerdit.ai/?utm_source=awesome-remote-mcp-servers) `https://mcp.nerdit.ai/mcp`
   [![Nerdit MCP connector](https://glama.ai/mcp/connectors/ai.nerdit/nerdit/badges/score.svg)](https://glama.ai/mcp/connectors/ai.nerdit/nerdit)
   🔐 - Deploy apps, databases and local AI models to your own machines, read logs, set variables and share apps.
+- [Nettipoika Studio](https://studio.nettipoika.fi/en/for-agents) `https://studio.nettipoika.fi/mcp`
+  [![Nettipoika Studio MCP connector](https://glama.ai/mcp/connectors/fi.nettipoika.studio/studio/badges/score.svg)](https://glama.ai/mcp/connectors/fi.nettipoika.studio/studio)
+  🔐 - Create, edit, preview, publish and roll back websites and small web apps on managed hosting in Europe.
 - [Pethost](https://pethost.dev) `https://mcp.pethost.dev/mcp`
   [![Pethost MCP connector](https://glama.ai/mcp/connectors/dev.pethost/pethost/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pethost/pethost)
   🔐 - Deploy Docker Compose projects, read their logs and HTTP traffic, and run commands in their containers.
