@@ -4534,6 +4534,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Incarn](https://www.incarn.co/developers) `https://api.incarn.co/mcp`
   [![Incarn MCP connector](https://glama.ai/mcp/connectors/co.incarn/photo-animation/badges/score.svg)](https://glama.ai/mcp/connectors/co.incarn/photo-animation)
   🔓 - Animate old family photos and ancestor portraits into short lifelike videos.
+- [Infoprodia](https://infoprodia.com) `https://infoprodia.com/mcp`
+  [![Infoprodia MCP connector](https://glama.ai/mcp/connectors/io.github.sat0oshi/infoprodia/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sat0oshi/infoprodia)
+  🔐 - Pro creator methods and tested prompts for AI video, ads, motion design, websites and apps.
 - [invideo](https://invideo.io) `https://mcp.invideo.io/mcp`
   🔓 - Generate and edit videos from a prompt.
 - [Kelpo](https://kelpo.app) `https://kelpo.app/api/mcp`
