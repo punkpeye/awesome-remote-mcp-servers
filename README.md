@@ -198,6 +198,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Glasser](https://glasser.ai) `https://api.glasser.ai/mcp`
   [![Glasser MCP connector](https://glama.ai/mcp/connectors/ai.glasser/glasser/badges/score.svg)](https://glama.ai/mcp/connectors/ai.glasser/glasser)
   🔐 - One key to 1,000+ pay-per-call data APIs: enrichment, SEO, scraping, places, news and social data.
+- [Gorizont AI](https://gorizont-ai.duckdns.org) `https://gorizont-ai.duckdns.org/mcp`
+  [![Gorizont AI MCP connector](https://glama.ai/mcp/connectors/org.duckdns.gorizont-ai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/org.duckdns.gorizont-ai/mcp)
+  🔓 - Open-weight LLM gateway exposed as one remote MCP server: `initialize` and tool discovery answer without a key, so the auth marker is none. `list_models` returns the catalog with USD per 1M tokens, `chat` runs completions and `get_balance` lets an agent stop before it hits 402 — those two take the caller's own Bearer key, issued by a Telegram bot, billed per token, crypto top-ups from $5, no KYC.
 - [Hubris](https://hubris.pw) `https://api.hubris.pw/mcp`
   [![Hubris MCP connector](https://glama.ai/mcp/connectors/pw.hubris.api/hubris/badges/score.svg)](https://glama.ai/mcp/connectors/pw.hubris.api/hubris)
   🔐 - Catalogue of 500+ LLMs with ruble pricing, account balance, and OpenAI-compatible chat completions.
