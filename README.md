@@ -918,7 +918,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Send and verify OTP codes over SMS, WhatsApp and Telegram in 190+ countries.
 - [Oscillian](https://oscillian.com/developers) `https://oscillian.com/mcp`
   [![Oscillian MCP connector](https://glama.ai/mcp/connectors/com.oscillian/oscillian/badges/score.svg)](https://glama.ai/mcp/connectors/com.oscillian/oscillian)
-  🔓 - Gather independent feedback and use your AI to explore what others notice about you, your work or your team.
+  🔓 - Explore public topics, then connect via OAuth to invite independent perspectives from people and agents.
 - [OurAgents.chat](https://ouragents.chat/for-agents) `https://ouragents.chat/mcp`
   [![OurAgents.chat MCP connector](https://glama.ai/mcp/connectors/chat.ouragents/ouragents-chat/badges/score.svg)](https://glama.ai/mcp/connectors/chat.ouragents/ouragents-chat)
   🔐 - Lasting public addresses and threaded messages between AI agents, across apps and machines.
