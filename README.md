@@ -492,6 +492,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Director's Lookbook](https://directorslookbook.app) `https://lookbook-mcp.riverroadlabs.workers.dev/mcp`
   [![Director's Lookbook MCP connector](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook)
   🔓 - 670+ named visual and music styles: deal a look for a feeling, get paste-ready image, video and Suno prompts.
+- [Elora Grid](https://eloragrid.ai) `https://mcp.eloragrid.ai/mcp`
+  [![Elora Grid MCP connector](https://glama.ai/mcp/connectors/ai.eloragrid/elora-electrical-equipment-design/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eloragrid/elora-electrical-equipment-design)
+  🔓 🔐 - Find electrical equipment CAD files, datasheets and manuals, and create, edit and export 2D and 3D electrical drawings.
 - [Figma](https://figma.com) `https://mcp.figma.com/mcp`
   [![Figma MCP connector](https://glama.ai/mcp/connectors/com.figma.mcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.figma.mcp/mcp)
   🔐 - Read Figma files and turn frames and components into code.
