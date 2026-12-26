@@ -6866,6 +6866,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Opus Calculator](https://opuscalculator.com/agents/) `https://opuscalculator.com/mcp`
   [![Opus Calculator MCP connector](https://glama.ai/mcp/connectors/com.opuscalculator/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.opuscalculator/calculators)
   🔓 - Runs free calculators (loans, percentages, BMI, unit conversions) with exact decimals and returns the page to cite.
+- [OX Plumbing](https://oxplumbing.com) `https://oxplumbing.com/mcp`
+  [![OX Plumbing MCP connector](https://glama.ai/mcp/connectors/com.oxplumbing/ox-plumbing/badges/score.svg)](https://glama.ai/mcp/connectors/com.oxplumbing/ox-plumbing)
+  🔓 - Book a licensed plumber in Mesa and the Phoenix East Valley, check service areas, or send a 24/7 emergency ping.
 - [Penny Press](https://www.pennypress.org) `https://www.pennypress.org/mcp`
   [![Penny Press MCP connector](https://glama.ai/mcp/connectors/io.github.con-scribe/penny-press/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.con-scribe/penny-press)
   🔓 - Original essays on freedom, economics and philosophy; free for humans, pay-per-read for machines via x402 micropayments.
