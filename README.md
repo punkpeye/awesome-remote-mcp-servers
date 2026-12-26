@@ -1624,6 +1624,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sato Hub](https://satohub.ai/mcp) `https://satohub.ai/api/mcp`
   [![Sato Hub MCP connector](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents/badges/score.svg)](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents)
   🔓 - Search a scored index of crypto-agent tooling, then preflight a repo, package, endpoint or token.
+- [Schematik](https://www.schematik.io/mcp/docs) `https://www.schematik.io/mcp`
+  [![Schematik MCP connector](https://glama.ai/mcp/connectors/io.schematik/schematik/badges/score.svg)](https://glama.ai/mcp/connectors/io.schematik/schematik)
+  🔓 - Search electronics parts with prices and pinouts, and read build guides with wiring and firmware.
 - [Screwtape.ai](https://screwtape.ai) `https://screwtape.ai/mcp`
   [![Screwtape.ai MCP connector](https://glama.ai/mcp/connectors/ai.screwtape/screwtape/badges/score.svg)](https://glama.ai/mcp/connectors/ai.screwtape/screwtape)
   🔓 - Pass, fail, or retry verdicts on agent output, plus multi-agent consensus scoring and false-consensus risk.
