@@ -4060,6 +4060,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LinkGPT](https://www.linkgpt.app) `https://www.linkgpt.app/mcp`
   [![LinkGPT MCP connector](https://glama.ai/mcp/connectors/app.linkgpt/linkgpt/badges/score.svg)](https://glama.ai/mcp/connectors/app.linkgpt/linkgpt)
   🔑 - SEO and AI search visibility: Search Console data, keyword research, AI visibility audits and fixes.
+  - [Link Prospector](https://linkprospector.io/ai-connections) `https://linkprospector.io/mcp` [![Link Prospector MCP connector](https://glama.ai/mcp/connectors/io.linkprospector/link-prospector/badges/score.svg)](https://glama.ai/mcp/connectors/io.linkprospector/link-prospector) 🔐 - Find link prospects, plan where each link should point, and draft outreach pitches you send yourself.
 - [LocationLists](https://locationlists.com) `https://locationlists.com/mcp`
   [![LocationLists MCP connector](https://glama.ai/mcp/connectors/io.github.kylehawke-stack/locationlists/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kylehawke-stack/locationlists)
   🔓 - Search 725 US business-location datasets (dealers, contractors, chains), preview real rows, and buy CSVs.
