@@ -2717,6 +2717,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Marcel Retraite](https://marcel-retraite.fr) `https://marcel-retraite.fr/mcp`
   [![Marcel Retraite MCP connector](https://glama.ai/mcp/connectors/fr.marcel-retraite/marcel/badges/score.svg)](https://glama.ai/mcp/connectors/fr.marcel-retraite/marcel)
   🔓 - Deterministic, sourced French tax and retirement calculations; information only, not advice.
+- [Membrane Intel](https://membrane-control-plane.vercel.app) `https://membrane-control-plane.vercel.app/mcp/public`
+  [![Membrane Intel MCP connector](https://glama.ai/mcp/connectors/io.github.ty13rcl4w/membrane-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ty13rcl4w/membrane-intel)
+  🔓 - Live FDA, SEC EDGAR, ClinicalTrials.gov, OFAC and defensive security data for agents; x402 or $49/mo.
+
+
+
 
 - [Marian](https://marianmortgage.com/agents#mcp-server) `https://mcp.marianmortgage.com/mcp`
   [![Marian MCP connector](https://glama.ai/mcp/connectors/com.marianmortgage/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.marianmortgage/mcp)
