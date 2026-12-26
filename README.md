@@ -2830,6 +2830,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Per-stock sentiment scores, top signals, monthly recaps and the underlying mentions.
 - [Quidli Connect](https://connect.quid.li) `https://mcp.connect.quid.li`
   🔓 - Resolve social handles to EVM and Solana wallets, score onchain reputation and send USDC.
+- [QuorumPulse MarketPulse](https://quorumpulse.com/#marketpulse) `https://quorumpulse.com/markets/mcp`
+  [![QuorumPulse MarketPulse MCP connector](https://glama.ai/mcp/connectors/com.quorumpulse/marketpulse/badges/score.svg)](https://glama.ai/mcp/connectors/com.quorumpulse/marketpulse)
+  🔓 - SEC EDGAR filings and 6 XBRL financials for 10,000+ US tickers, FRED/ECB macro rates, and live outage catalysts.
 - [Radicado Uno](https://radicadouno.co/mcp) `https://mcp.radicadouno.co/mcp`
   [![Radicado Uno MCP connector](https://glama.ai/mcp/connectors/co.radicadouno/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.radicadouno/mcp)
   🔓 - Colombian company and procurement data by NIT (registry, contracts, sanctions). Free lookup; data tools need a key.
@@ -4397,6 +4400,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Opservo](https://getopservo.com/docs/mcp) `https://api.getopservo.com/mcp`
   [![Opservo MCP connector](https://glama.ai/mcp/connectors/com.getopservo/opservo/badges/score.svg)](https://glama.ai/mcp/connectors/com.getopservo/opservo)
   🔐 - Ask why Linux servers and Kubernetes clusters are slow or failing: health, issues, logs, incident timelines. Read-only.
+- [QuorumPulse InfraPulse](https://quorumpulse.com/#infrapulse) `https://quorumpulse.com/mcp`
+  [![QuorumPulse InfraPulse MCP connector](https://glama.ai/mcp/connectors/com.quorumpulse/infrapulse/badges/score.svg)](https://glama.ai/mcp/connectors/com.quorumpulse/infrapulse)
+  🔓 - Live status and 30d uptime for 24 cloud/AI providers, OSV/CISA-KEV package safety, DNS/HTTP triage, and LLM pricing.
 - [RealUptime](https://docs.realuptime.io/mcp) `https://mcp.realuptime.io/public`
   [![RealUptime MCP connector](https://glama.ai/mcp/connectors/io.realuptime/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.realuptime/mcp)
   🔓 - Check whether a popular service is down, from multi-region probe readings beside the vendor's own status.
@@ -5858,6 +5864,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [pwned.coffee](https://pwned.coffee/) `https://pwned.coffee/mcp`
   [![pwned.coffee MCP connector](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee/badges/score.svg)](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee)
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
+- [QuorumPulse PulseGuard](https://quorumpulse.com/#pulseguard) `https://quorumpulse.com/guard/mcp`
+  [![QuorumPulse PulseGuard MCP connector](https://glama.ai/mcp/connectors/com.quorumpulse/pulseguard/badges/score.svg)](https://glama.ai/mcp/connectors/com.quorumpulse/pulseguard)
+  🔓 - Edge prompt-injection and secret firewall, BM25 MCP tool compressor, and runaway loop and outage circuit breaker.
 - [satledger](https://satledger.org) `https://api.satledger.org/mcp`
   [![satledger MCP connector](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt)
   🔓 - RFC 3161 timestamp over a digest you supply; USDC per call over x402, no account, verifies offline.
