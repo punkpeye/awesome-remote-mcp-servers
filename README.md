@@ -3053,6 +3053,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VetAgent](https://vetagent.dev) `https://vetagent.dev/mcp`
   [![VetAgent MCP connector](https://glama.ai/mcp/connectors/dev.vetagent/vetagent/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vetagent/vetagent)
   🔓 - Pre-trade crypto token risk check: sell simulation, taxes, liquidity depth and pair age.
+- [VsNews](https://www.vsnews.ai/mcp.html) `https://www.vsnews.ai/mcp`
+  [![VsNews MCP connector](https://glama.ai/mcp/connectors/ai.vsnews/vsnews/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vsnews/vsnews)
+  🔓 - Real-time AI, tech and finance news flashes with full text, search, and KOL posts.
+
 - [W System EU Business Data](https://wsystem.dev/eu-business-data-mcp-server) `https://api.wsystem.dev/mcp/`
   [![W System EU Business Data MCP connector](https://glama.ai/mcp/connectors/io.github.zifengw/eu-business-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zifengw/eu-business-data-mcp)
   🔓 - EU VAT (VIES), EORI, company registers, EU/UN/OFAC/UK sanctions, KYB and e-invoice checks; 20 free calls/day.
