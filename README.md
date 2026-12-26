@@ -3389,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [VisaRoles](https://visaroles.com/mcp-docs) `https://visaroles.com/mcp`
+  [![VisaRoles MCP connector](https://glama.ai/mcp/connectors/com.visaroles/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.visaroles/jobs)
+  🔓 - Find tech jobs that sponsor work visas (US, UK, Canada, Germany, Ireland, Netherlands), check a company's H-1B and UK sponsor record, H-1B salaries, and whether a job ad sponsors.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
