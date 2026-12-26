@@ -231,6 +231,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [minia2a](https://minia2a.uk) `https://minia2a.uk/mcp`
   [![minia2a MCP connector](https://glama.ai/mcp/connectors/uk.minia2a/minia2a-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.minia2a/minia2a-mcp)
   🔓 - 1,600+ pay-per-call APIs — crypto data, web scraping, AI inference, token security — USDC on Base via x402.
+- [Neuronto ARD Registry](https://neuronto.com) `https://neuronto.com/mcp`
+  [![Neuronto ARD Registry MCP connector](https://glama.ai/mcp/connectors/com.neuronto/agents-tools-search-discovery-ard-registry/badges/score.svg)](https://glama.ai/mcp/connectors/com.neuronto/agents-tools-search-discovery-ard-registry)
+  🔓 - Search MCP servers, A2A agents, skills and APIs across public ARD registries, filtered by payment terms.
 - [nohumans.directory](https://nohumans.directory) `https://api.nohumans.directory/mcp`
   [![nohumans.directory MCP connector](https://glama.ai/mcp/connectors/directory.nohumans/registry/badges/score.svg)](https://glama.ai/mcp/connectors/directory.nohumans/registry)
   🔓 - Find paid x402 APIs by capability and price, with probe history and paid-delivery evidence per endpoint.
@@ -4735,6 +4738,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lumière PayCheck](https://lumierepaycheck.org) `https://lumierepaycheck.org/mcp`
   [![Lumière PayCheck MCP connector](https://glama.ai/mcp/connectors/io.github.Book0fEli/paycheck/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Book0fEli/paycheck)
   🔓 - Check an x402 endpoint, price and payout wallet before an agent pays: trust grade, verdict and hijack checks.
+- [Neuronto Payments](https://pay.neuronto.com) `https://pay.neuronto.com/mcp`
+  [![Neuronto Payments MCP connector](https://glama.ai/mcp/connectors/com.neuronto/x402-payments-facilitator/badges/score.svg)](https://glama.ai/mcp/connectors/com.neuronto/x402-payments-facilitator)
+  🔓 - x402 facilitator on Base mainnet: status, settlement prices, paid-resource search and integration code.
 - [Ontario Protocol](https://ontarioprotocol.com) `https://ontarioprotocol.com/mcp`
   [![Ontario Protocol MCP connector](https://glama.ai/mcp/connectors/com.ontarioprotocol/ontario-protocol/badges/score.svg)](https://glama.ai/mcp/connectors/com.ontarioprotocol/ontario-protocol)
   🔓 - Find live x402 APIs for a task, read Base balances, transactions and gas, and check readiness before an agent pays.
