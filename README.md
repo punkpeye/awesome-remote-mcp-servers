@@ -5679,6 +5679,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [APIR Agent Verification](https://apir.ai/developers) `https://apir.ai/api/mcp`
   [![APIR Agent Verification MCP connector](https://glama.ai/mcp/connectors/ai.apir/verify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.apir/verify)
   🔓 - Verify an AI agent's signed credential and the human mandate behind it; keys are public for offline checks.
+- [ARC Open Governance](https://arcopengovernance.org/library/shelf) `https://noetica-public.fly.dev/mcp`
+  [![ARC Open Governance MCP connector](https://glama.ai/mcp/connectors/io.github.arc-open-governance/arc-examiner/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arc-open-governance/arc-examiner)
+  🔓 - Zero-auth examination & standing MCP server issuing Ed25519-signed receipts, live SVG badges, 350 Open Alignment Values, multi-ecosystem agent discovery, and the 33-skill ARC Standard Library.
 - [arifOS](https://mcp.arif-fazil.com) `https://mcp.arif-fazil.com/mcp`
   [![arifOS MCP connector](https://glama.ai/mcp/connectors/io.github.ariffazil/arifos/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ariffazil/arifos)
   🔓 - Fail-closed governance and separation of powers for MCP-enabled AI agents.
