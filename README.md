@@ -3155,6 +3155,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HeyYumi](https://heyyumi.ai) `https://mcp.heyyumi.ai/mcp`
   [![HeyYumi MCP connector](https://glama.ai/mcp/connectors/ai.heyyumi/heyyumi/badges/score.svg)](https://glama.ai/mcp/connectors/ai.heyyumi/heyyumi)
   🔐 - Search verified Korean restaurants and bars by filters, then request a table booking in chat.
+- [Label Clerk](https://labelclerk.com) `https://labelclerk.com/mcp`
+  [![Label Clerk MCP connector](https://glama.ai/mcp/connectors/io.github.cadenfears9/labelclerk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cadenfears9/labelclerk)
+  🔓 - Read-only search of 18 public FDA food ingredient and food-contact inventories and 742 parsed FDA GRAS response letters.
 - [Loafy](https://loafy.ai/claude) `https://loafy.ai/mcp`
   [![Loafy MCP connector](https://glama.ai/mcp/connectors/ai.loafy/loafy/badges/score.svg)](https://glama.ai/mcp/connectors/ai.loafy/loafy)
   🔓 - Sourdough dough calculators, a bake planner, the open book The Sourdough Framework and a personal bake journal.
