@@ -3338,6 +3338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MedBillAnalyzer](https://medbillanalyzer.com) `https://app.medbillanalyzer.com/mcp/apps?via=awesome_remote`
   [![MedBillAnalyzer MCP connector](https://glama.ai/mcp/connectors/com.medbillanalyzer/medbillanalyzer/badges/score.svg)](https://glama.ai/mcp/connectors/com.medbillanalyzer/medbillanalyzer)
   🔓 - Compares a medical bill with your insurer's EOB and flags mismatches; free scan, $10 per bill for findings and a letter.
+- [medtourism.guide](https://medtourism.guide/api/connect/) `https://medtourism.guide/api/mcp`
+  [![medtourism.guide MCP connector](https://glama.ai/mcp/connectors/guide.medtourism/prices/badges/score.svg)](https://glama.ai/mcp/connectors/guide.medtourism/prices)
+  🔓 - Prices that clinics abroad publish, with source URL, check date and the clinic's own terms.
 - [MedVertical](https://medvertical.com/developers/mcp) `https://medvertical.com/mcp`
   [![MedVertical MCP connector](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs/badges/score.svg)](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs)
   🔓 - Read-only HL7 FHIR validation docs, product primitives, FAQs, and EN/DE technical articles for MedVertical Records.
