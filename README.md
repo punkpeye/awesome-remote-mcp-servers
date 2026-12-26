@@ -2404,6 +2404,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Clear Tape](https://cleartape.ai/mcp) `https://app.cleartape.ai/mcp`
   [![Clear Tape MCP connector](https://glama.ai/mcp/connectors/ai.cleartape/clear-tape/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cleartape/clear-tape)
   🔓 - Exact trading calculators (position size, R:R, expectancy, ATR stop, Kelly), system rules, glossary and lesson search.
+- [ClearInvoice EU](https://clearinvoice.pistacks.com/) `https://clearinvoice.pistacks.com/mcp`
+  [![ClearInvoice EU MCP connector](https://glama.ai/mcp/connectors/io.github.nsangwan/clearinvoice-eu/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nsangwan/clearinvoice-eu)
+  🔓 - Generate and validate EN 16931 XRechnung, Factur-X, and Peppol BIS 3.0 e-invoices from Stripe, Shopify, or ERP JSON.
 - [Cleave for Agents](https://cleave.fi/docs/agents) `https://api.cleave.fi/mcp`
   [![Cleave for Agents MCP connector](https://glama.ai/mcp/connectors/fi.cleave/swap/badges/score.svg)](https://glama.ai/mcp/connectors/fi.cleave/swap)
   🔓 - Plans split token swaps, cross-chain swaps and gas top-ups on 6 EVM chains as unsigned calls.
