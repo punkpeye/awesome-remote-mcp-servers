@@ -5195,6 +5195,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Web Search API Eval](https://psinglap.github.io/websearch-api-eval/) `https://websearch-api-eval.psberkeleymba.workers.dev/mcp`
   [![Web Search API Eval MCP connector](https://glama.ai/mcp/connectors/io.github.psinglap/websearch-api-eval/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.psinglap/websearch-api-eval)
   🔓 - Benchmark results for web search APIs used by AI agents: You.com, Tavily, Exa and Parallel compared on 30 queries.
+- [YPipe Open Medical Reasoning](https://ypipe.com/mcp/) `https://ypipe.com/mcp`
+  🔓 - Open CC-BY-4.0 clinical reasoning & WHO ATC drug-interaction KnowledgeModules (`34,658` RDF triples, OTC mg decomposition, PHPT/NHPT rules) with public discovery MCP and local zero-egress execution.
 - [Zero-Trust Physics](https://zerotrustphysics.com) `https://mcp.zerotrustphysics.com/mcp`
   [![Zero-Trust Physics MCP connector](https://glama.ai/mcp/connectors/com.zerotrustphysics/verifier/badges/score.svg)](https://glama.ai/mcp/connectors/com.zerotrustphysics/verifier)
   🔓 - Physics verifier for AI agents: models of real hardware, every answer with a cryptographic proof anyone can recompute.
