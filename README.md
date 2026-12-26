@@ -4444,6 +4444,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [AFF AI](https://aff-ai.com/connect?lang=en) `https://aff-ai.com/mcp`
+  [![AFF AI MCP connector](https://glama.ai/mcp/connectors/com.aff-ai/aff-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.aff-ai/aff-ai)
+  🔐 - Generate images, video and voice with 150+ models (Veo, Kling, Seedance, Flux); price quoted before every run.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
