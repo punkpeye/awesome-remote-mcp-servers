@@ -6288,6 +6288,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Seoulpin](https://seoulpin.com/booking-help/) `https://seoulpin.com/mcp`
   [![Seoulpin MCP connector](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge/badges/score.svg)](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge)
   🔓 - Free Seoul local guide, open pharmacy finder, live Naver itinerary checker, and Korean booking concierge.
+- [Stuff To Do](https://stufftodo.city/en/connector) `https://stufftodo.city/mcp`
+  [![Stuff To Do MCP connector](https://glama.ai/mcp/connectors/city.stufftodo/stuff-to-do/badges/score.svg)](https://glama.ai/mcp/connectors/city.stufftodo/stuff-to-do)
+  🔓 - Ranked things to do in Montreal from 22 guides, EN/FR: search, top places, nearby and day plans. Read-only.
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
   [![Travel Risk API MCP connector](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api)
   🔐 - Country risk scores, government travel advisories, disaster and conflict alerts, flight status and in-flight Wi-Fi.
