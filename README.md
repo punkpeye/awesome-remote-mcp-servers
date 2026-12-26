@@ -3323,6 +3323,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ClinX](https://clinx.org/data/assistants/) `https://clinx.org/mcp`
   [![ClinX MCP connector](https://glama.ai/mcp/connectors/org.clinx/clinx/badges/score.svg)](https://glama.ai/mcp/connectors/org.clinx/clinx)
   🔓 - Read-only public records on the 340B drug program and federally funded health centers, each with its official link.
+- [Contrast Therapy Finder](https://www.contrasttherapyfinder.com/ai-tools) `https://www.contrasttherapyfinder.com/mcp`
+  [![Contrast Therapy Finder MCP connector](https://glama.ai/mcp/connectors/com.contrasttherapyfinder.www/contrast-therapy-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.contrasttherapyfinder.www/contrast-therapy-finder)
+  🔓 - Find 1,500+ US sauna, cold plunge and contrast therapy studios with prices, temperatures and ratings.
 - [GLP-1 Buyer Guide Prices](https://glp1buyerguide.com) `https://prices.glp1buyerguide.com/mcp`
   [![GLP-1 Buyer Guide Prices MCP connector](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices)
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
