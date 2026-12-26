@@ -5757,6 +5757,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HallucC](https://aihcc.cloud) `https://aihcc.cloud/mcp`
   [![HallucC MCP connector](https://glama.ai/mcp/connectors/io.github.fredyee/hallucc/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fredyee/hallucc)
   🔓 - Claim-by-claim AI hallucination detection with sources, agent trajectory verification, and prompt-injection guard.
+- [HaltState](https://haltstate.ai) `https://haltstate.ai/mcp`
+  [![HaltState MCP connector](https://glama.ai/mcp/connectors/ai.haltstate/evidence-investigation/badges/score.svg)](https://glama.ai/mcp/connectors/ai.haltstate/evidence-investigation)
+  🔐 - Search what your AI agents did, follow each action's timeline, verify signed Proof Packs and export evidence.
 - [HANRIA](https://hanria.ai) `https://check.hanria.ai/v1/mcp`
   [![HANRIA MCP connector](https://glama.ai/mcp/connectors/ai.hanria/agent-mandate-check/badges/score.svg)](https://glama.ai/mcp/connectors/ai.hanria/agent-mandate-check)
   🔓 - Free, advisory check of an agent action against its operator's mandate; returns permit, deny or escalate.
