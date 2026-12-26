@@ -2721,9 +2721,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Membrane Intel MCP connector](https://glama.ai/mcp/connectors/io.github.ty13rcl4w/membrane-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ty13rcl4w/membrane-intel)
   🔓 - Live FDA, SEC EDGAR, ClinicalTrials.gov, OFAC and defensive security data for agents; x402 or $49/mo.
 
-
-
-
 - [Marian](https://marianmortgage.com/agents#mcp-server) `https://mcp.marianmortgage.com/mcp`
   [![Marian MCP connector](https://glama.ai/mcp/connectors/com.marianmortgage/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.marianmortgage/mcp)
   🔓 - Pre-launch US mortgage whose rate only goes down: explain it, compare it with refinancing, or join the waitlist.
