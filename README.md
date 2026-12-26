@@ -5745,6 +5745,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EdgeScope](https://edge-compliance-node.org) `https://edge-compliance-node.org/mcp`
   [![EdgeScope MCP connector](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar/badges/score.svg)](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar)
   🔓 - Certificate Transparency inventory and watches, TLS and website evidence, and a script drift demo.
+- [Falcyon](https://falcyon.com/agents) `https://falcyon.com/api/mcp`
+  [![Falcyon MCP connector](https://glama.ai/mcp/connectors/com.falcyon/scanner/badges/score.svg)](https://glama.ai/mcp/connectors/com.falcyon/scanner)
+  🔓 - Checks GitHub repos and npm, PyPI, crates.io and RubyGems packages for malware before you install them.
 - [Fencer Intel](https://intel.fencer.dev) `https://intel.fencer.dev/mcp`
   [![Fencer Intel MCP connector](https://glama.ai/mcp/connectors/dev.fencer/intel/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fencer/intel)
   🔓 - Search a free merged vulnerability feed, get one CVE, list a live feed, or check a lockfile.
