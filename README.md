@@ -5012,6 +5012,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Urban Game Theory — Consensus Builder](https://urbangametheory.xyz) `https://urbangametheory.xyz/mcp`
   [![Urban Game Theory MCP connector](https://glama.ai/mcp/connectors/xyz.urbangametheory/urban-game-theory/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.urbangametheory/urban-game-theory)
   🔓 - Inspect real parcels, draft and edit urban plans, compare alternatives, and share 2D/3D designs.
+- [US Mortgage Calculator](https://www.usmortgagecalc.com/developers/mcp) `https://www.usmortgagecalc.com/mcp`
+  [![US Mortgage Calculator MCP connector](https://glama.ai/mcp/connectors/com.usmortgagecalc/mortgage/badges/score.svg)](https://glama.ai/mcp/connectors/com.usmortgagecalc/mortgage)
+  🔓 - US mortgage payment, amortization, PMI/MIP, affordability, refinance and 50-state property tax calculations.
 - [What Property](https://www.whatproperty.co.uk/ai-assistants) `https://www.whatproperty.co.uk/mcp`
   [![What Property MCP connector](https://glama.ai/mcp/connectors/uk.co.whatproperty/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.whatproperty/mcp)
   🔐 - Find and score UK property deals for buy-to-let, HMO, flip, BRRR and SA, with comps, rents, yields and council rules.
