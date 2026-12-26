@@ -1243,6 +1243,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentIndex](https://agentindex.app) `https://agentindex.app/api/mcp/`
   [![AgentIndex MCP connector](https://glama.ai/mcp/connectors/app.agentindex/agentindex/badges/score.svg)](https://glama.ai/mcp/connectors/app.agentindex/agentindex)
   🔓 - Search a curated directory of open-source AI agents, MCP servers and dev tools; get details, categories and trending.
+- [AgentLensHQ](https://agentlenshq.com/skills) `https://api.agentlenshq.com/mcp`
+  [![AgentLensHQ MCP connector](https://glama.ai/mcp/connectors/com.agentlenshq.api/agent-lens-hq/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentlenshq.api/agent-lens-hq)
+  🔓 - Track trending AI GitHub repos, star velocity, and official lab signals. 7 of 8 tools are free with no API key.
 - [AgentoolRank](https://agentoolrank.com/agents) `https://agentoolrank.com/api/mcp`
   [![AgentoolRank MCP connector](https://glama.ai/mcp/connectors/com.agentoolrank/agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentoolrank/agent-tools)
   🔓 - Search and compare open-source AI agent tools ranked by live GitHub activity, and list new ones.
