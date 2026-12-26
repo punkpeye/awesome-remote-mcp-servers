@@ -5108,6 +5108,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Electronics Architect](https://electronics-architect.com/developers) `https://electronics-architect.com/mcp`
   [![Electronics Architect MCP connector](https://glama.ai/mcp/connectors/com.electronics-architect/electronics-architect/badges/score.svg)](https://glama.ai/mcp/connectors/com.electronics-architect/electronics-architect)
   🔐 - Solves DC/DC power trees with real parts: each rail's current, efficiency, dissipation and tolerance corners.
+- [EphemAPI](https://ephemapi.com) `https://api.ephemapi.com/mcp`
+  [![EphemAPI MCP connector](https://glama.ai/mcp/connectors/com.ephemapi/ephemapi/badges/score.svg)](https://glama.ai/mcp/connectors/com.ephemapi/ephemapi)
+  🔓 🔑 - NASA JPL DE440s ephemerides, historical DST and SVG/PDF charts; public discovery, API-key tool calls.
 - [FateTell](https://fatetell.com/mcp) `https://mcp.fatetell.com/mcp`
   [![FateTell MCP connector](https://glama.ai/mcp/connectors/com.fatetell/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fatetell/mcp)
   🔓 - Chinese astrology computed by FateTell's own BaZi engine: cast charts, check the Chinese almanac, open saved charts.
