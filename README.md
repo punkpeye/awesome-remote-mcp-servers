@@ -498,6 +498,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Framevine](https://framevine.com/integrations) `https://mcp.framevine.com/mcp`
   [![Framevine MCP connector](https://glama.ai/mcp/connectors/com.framevine/framevine/badges/score.svg)](https://glama.ai/mcp/connectors/com.framevine/framevine)
   🔐 - Generate, extend and edit AI videos and images, then assemble them on a timeline.
+- [GenPPT](https://genppt.com/docs/mcp) `https://genppt.com/mcp`
+  [![GenPPT MCP connector](https://glama.ai/mcp/connectors/com.genppt/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.genppt/mcp)
+  🔐 - Create, revise, and export designed PowerPoint (.pptx), native Editable PowerPoint, PDF, and carousel decks.
 - [Gradients Studio](https://www.gradients.studio/mcp) `https://www.gradients.studio/mcp`
   [![Gradients Studio MCP connector](https://glama.ai/mcp/connectors/studio.gradients/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/studio.gradients/mcp)
   🔓 - Renders gradient backgrounds with real grain, pixel and dither finishes; free previews, a key only for sized exports.
