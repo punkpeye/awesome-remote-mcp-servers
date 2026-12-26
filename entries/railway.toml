@@ -1,0 +1,9 @@
+name = "Railway"
+vendor = "Railway"
+endpoint = "https://mcp.railway.com"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.railway.com/ai/mcp-server"
+category = "cloud"
+blurb = "Projects, services, deployments and variables on Railway."
+official = true

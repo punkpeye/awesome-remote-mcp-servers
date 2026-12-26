@@ -1,0 +1,9 @@
+name = "Square"
+vendor = "Block"
+endpoint = "https://mcp.squareup.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developer.squareup.com/docs/mcp"
+category = "business"
+blurb = "Payments, orders, customers and the catalog through the Square API."
+official = true
