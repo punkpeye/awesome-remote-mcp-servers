@@ -2915,6 +2915,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SODAX](https://docs.sodax.com/builders-mcp) `https://builders.sodax.com/mcp`
   [![SODAX MCP connector](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp)
   🔓 - Live cross-network DeFi data: chains, tokens, swap quotes, money market rates, intent lookups and SDK docs.
+- [SOLQUANT-402](https://x402.monis.dpdns.org) `https://x402.monis.dpdns.org/mcp`
+  [![SOLQUANT-402 MCP connector](https://glama.ai/mcp/connectors/org.dpdns.monis/solquant-402/badges/score.svg)](https://glama.ai/mcp/connectors/org.dpdns.monis/solquant-402)
+  🔓 - Dual-chain Base & Solana USDC x402 quant intelligence MCP (11 tools): Solana SPL & Base ERC-20 token safety verdicts, smart-money orderflow, wallet risk scoring, Jupiter swap routing, perps catalyst hedging, PM-AMM pricing, Polymarket & GitHub intel.
 - [Sorgera E-Invoicing](https://services.sorgera.com/docs/agents) `https://services.sorgera.com/api/mcp`
   [![Sorgera E-Invoicing MCP connector](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp)
   🔓 - Validate Peppol, PINT, ZUGFeRD, Factur-X and KSeF e-invoices (API key); free Peppol lookup and credit rates.
