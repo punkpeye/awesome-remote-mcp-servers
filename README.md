@@ -2000,6 +2000,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Usilitel Signala](https://usilitel-signala.ru/) `https://mcp.usilitel-signala.ru/mcp`
   [![Usilitel Signala MCP connector](https://glama.ai/mcp/connectors/io.github.ostrovit201/usilitel-signala/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ostrovit201/usilitel-signala)
   🔓 - Cellular signal boosters in Russia: catalog search, live prices and stock, equipment picks and order links.
+- [Vantuni Benefits API](https://vantuni.com.br/api) `https://app.vantuni.com.br/api/v1/partner/mcp`
+  [![Vantuni Benefits API MCP connector](https://glama.ai/mcp/connectors/br.com.vantuni/api-beneficios/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.vantuni/api-beneficios)
+  🔓 🔑 - White-label brand offers and coupons for apps in Brazil and Latin America; API info and samples need no key.
 - [Vendwiser](https://vendwiser.ai) `https://app.vendwiser.ai/mcp`
   [![Vendwiser MCP connector](https://glama.ai/mcp/connectors/ai.vendwiser/vendwiser/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vendwiser/vendwiser)
   🔐 - Run an eMAG Romania seller account and Oblio invoicing: offers, orders, AWBs, invoices, with approval on every change.
