@@ -1,0 +1,10 @@
+name = "SafeCLI"
+vendor = "SafeCLI"
+endpoint = "https://safecli.org/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://safecli.org/docs/agents"
+category = "monitoring"
+blurb = "Checks public DNS, website entry and sign-in links for a hostname. Private monitoring requires owner authorization through OAuth."
+official = true
+maintainer = false
