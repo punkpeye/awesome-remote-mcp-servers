@@ -2050,6 +2050,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DesarrolloMCP](https://desarrollomcp.com/servidor-mcp) `https://desarrollomcp.com/mcp`
   [![DesarrolloMCP MCP connector](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp)
   🔓 - Spanish-language MCP course: search and read lessons and articles; optional OAuth sign-in for your progress.
+- [DeutschPrep](https://deutschprep.de/mcp-server) `https://deutschprep.de/mcp`
+  [![DeutschPrep MCP connector](https://glama.ai/mcp/connectors/de.deutschprep/german-exams/badges/score.svg)](https://glama.ai/mcp/connectors/de.deutschprep/german-exams)
+  🔓 - Goethe, telc, ÖSD, DTZ and TestDaF practice, A1 to C2: tasks with answers marked, sample answers and pass rules.
 - [FRCEM Mentor](https://www.frcementor.com/blog/frcem-practice-questions-claude-chatgpt) `https://www.frcementor.com/mcp`
   [![FRCEM Mentor MCP connector](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor/badges/score.svg)](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor)
   🔓 - FRCEM Final SBA exam practice for UK emergency medicine doctors: free questions marked with explanations and references.
