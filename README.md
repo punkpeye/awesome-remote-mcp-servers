@@ -6100,6 +6100,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StoriesIG](https://storiesig.info/en/mcp/) `https://api-wh.storiesig.info/instagram/mcp`
   [![StoriesIG MCP connector](https://glama.ai/mcp/connectors/info.storiesig/instagram-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/info.storiesig/instagram-mcp)
   🔐 - Read public Instagram profiles, posts, reels, stories, highlights, comments and followers, and get video links.
+- [SupaBird](https://supabird.io) `https://api.supabird.io/mcp`
+  [![SupaBird MCP connector](https://glama.ai/mcp/connectors/io.supabird/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.supabird/mcp)
+  🔐 - Find viral posts, write in your voice, and schedule or cross-post to X, LinkedIn, Threads and Bluesky.
 - [Superpowers.social](https://superpowers.social) `https://superpowers.social/mcp`
   [![Superpowers.social MCP connector](https://glama.ai/mcp/connectors/social.superpowers/social-superpowers/badges/score.svg)](https://glama.ai/mcp/connectors/social.superpowers/social-superpowers)
   🔓 - Read-only search and retrieval of live X/Twitter and Reddit posts, threads, users, and subreddits.
