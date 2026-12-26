@@ -1681,6 +1681,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Aggregate](https://theaggregate.ai/mcp) `https://theaggregate.ai/mcp`
   [![The Aggregate MCP connector](https://glama.ai/mcp/connectors/ai.theaggregate/the-aggregate/badges/score.svg)](https://glama.ai/mcp/connectors/ai.theaggregate/the-aggregate)
   🔓 - LLM rankings fitted across public benchmarks: leaderboard, model profiles, comparisons and source-linked scores.
+- [Tidy Byte Tools API](https://tidybytetools.com/api/) `https://api.tidybytetools.com/mcp`
+  [![Tidy Byte Tools API MCP connector](https://glama.ai/mcp/connectors/com.tidybytetools/api/badges/score.svg)](https://glama.ai/mcp/connectors/com.tidybytetools/api)
+  🔓 - 19 small text tools: repair LLM JSON, chunk Markdown, YAML/XML to JSON, diff, hash, JWT, cron and SQL format.
 - [Toolbox](https://toolbox.allthepossibles.com) `https://toolbox.allthepossibles.com/mcp`
   [![Toolbox MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/toolbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/toolbox)
   🔓 - Thirteen small deterministic tools for agent builders, from CLAUDE.md lint to JWT decoding.
