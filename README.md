@@ -698,6 +698,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![SnapRender MCP connector](https://glama.ai/mcp/connectors/com.snap-render.app/snap-render/badges/score.svg)](https://glama.ai/mcp/connectors/com.snap-render.app/snap-render)
   🔐 - Capture screenshots and PDFs, read pages as Markdown, run 50-URL batches, and schedule captures with change alerts.
 
+- [StaticBox](https://staticbox.co) `https://staticbox.co/mcp`
+  [![StaticBox MCP connector](https://glama.ai/mcp/connectors/co.staticbox/browser/badges/score.svg)](https://glama.ai/mcp/connectors/co.staticbox/browser)
+  🔐 - Drive a real Chrome on a fixed US home IP that stays signed in; watch live and take over for a step.
+
 - [ViewportWitness](https://qa.honeygate.app) `https://qa.honeygate.app/mcp`
   [![ViewportWitness MCP connector](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness)
   🔓 - Paid browser QA across three viewports: screenshots, accessibility checks and baseline diffs.
