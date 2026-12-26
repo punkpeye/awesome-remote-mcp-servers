@@ -1357,6 +1357,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DeployIt](https://deployit.ai/docs) `https://mcp.deployit.ai/demo`
   [![DeployIt MCP connector](https://glama.ai/mcp/connectors/ai.deployit/product-expert/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deployit/product-expert)
   🔓 - Answers questions about a codebase from its code, each with a status; this public demo runs on a demo repository.
+- [Devlytica](https://www.devlytica.com) `https://www.devlytica.com/mcp`
+  🔓 - Indie hacker AI & SaaS directory, 50-venue launch directory DB, 24 LLM API pricing/workload COGS models, 22 AI crawler specs, and 12x8 framework AI/SEO recipes.
 - [Devutils](https://devutils.bigfloppy.net) `https://devutils.bigfloppy.net/mcp`
   [![Devutils MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.devutils/devutils/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.devutils/devutils)
   🔓 - Free hosted dev toolkit: UUID, hash, base64, JWT decode, CSV→JSON, time and JSON tools as MCP; no signup.
