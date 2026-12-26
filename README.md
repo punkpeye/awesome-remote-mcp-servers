@@ -3287,6 +3287,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TickerMint](https://tickermint.cards/developers) `https://api.tickermint.cards/mcp`
   [![TickerMint MCP connector](https://glama.ai/mcp/connectors/io.github.seankarltonlee/tickermint/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.seankarltonlee/tickermint)
   🔓 - Daily trading card prices and history for Pokémon, One Piece, Lorcana, Yu-Gi-Oh, Riftbound and Gundam.
+- [VfxSmith](https://vfxsmith.com/agents/) `https://vfxsmith.com/mcp`
+  [![VfxSmith MCP connector](https://glama.ai/mcp/connectors/com.vfxsmith/vfxsmith/badges/score.svg)](https://glama.ai/mcp/connectors/com.vfxsmith/vfxsmith)
+  🔐 - Search 860+ pixel art VFX, recolor free, generate custom effects, and export Godot 4, Unity 2D or emission sheets.
 - [Vice City Hub](https://vicecityhub.github.io/vicecityhub/agents.html) `https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/mcp`
   [![Vice City Hub MCP connector](https://glama.ai/mcp/connectors/io.github.vicecityhub/vicecityhub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.vicecityhub/vicecityhub)
   🔓 - GTA VI news, GTA RP servers, Web3 domains, merch and crypto donations for AI agents.
