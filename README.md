@@ -808,6 +808,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [spawnpoint](https://getspawnpoint.com) `https://app.getspawnpoint.com/mcp`
   [![spawnpoint MCP connector](https://glama.ai/mcp/connectors/com.getspawnpoint/spawnpoint/badges/score.svg)](https://glama.ai/mcp/connectors/com.getspawnpoint/spawnpoint)
   🔐 - Deploy the small apps an agent builds to a live HTTPS link, private by default and shared by email like a Google Doc.
+- [StateSet Sandbox](https://sandbox.stateset.app/mcp) `https://mcp.sandbox.stateset.app/mcp`
+  🔐 - Hardened gVisor cloud sandboxes (~356ms warm boot) for production AI agents with 135 MCP tools, fail-closed domain egress allowlists, secret-free egress credential injection, hard per-run dollar and runtime caps, browser/computer-use, durable checkpoints, and pre-wired commerce integrations (Shopify, Stripe, Gorgias, Klaviyo).
 - [Symbioza](https://symbioza.dev) `https://symbioza.dev/mcp`
   [![Symbioza MCP connector](https://glama.ai/mcp/connectors/dev.symbioza/symbioza/badges/score.svg)](https://glama.ai/mcp/connectors/dev.symbioza/symbioza)
   🔐 - Run a GPU job under a hard dollar cap and collect the files it writes.
