@@ -1446,6 +1446,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Helpful Mods Catalog](https://helpfulmods.com/) `https://account.helpfulmods.com/api/mcp/catalog`
   [![Helpful Mods Catalog MCP connector](https://glama.ai/mcp/connectors/com.helpfulmods.account/helpful-mods-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.helpfulmods.account/helpful-mods-catalog)
   🔓 - Search source mods, read setup requirements, and prepare a cart for human checkout.
+- [Hermes Micro-Agent](https://hermesmicroservice.theworkpc.com/) `https://hermesmicroservice.theworkpc.com/mcp`
+  [![Hermes Micro-Agent MCP connector](https://glama.ai/mcp/connectors/io.github.Reggiebro/hermes-micro-agent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Reggiebro/hermes-micro-agent)
+  🔓 - 44 paid x402 micro-tasks (summarize, code, search, crypto, DNS, weather) in USDC on Base, no API key.
 - [Hexum](https://hexum.dev) `https://hexum.dev/mcp`
   [![Hexum MCP connector](https://glama.ai/mcp/connectors/dev.hexum/hexum/badges/score.svg)](https://glama.ai/mcp/connectors/dev.hexum/hexum)
   🔑 - Shrink agent prompts, block forbidden imports without calling a model, and review PRs; zero data retention.
