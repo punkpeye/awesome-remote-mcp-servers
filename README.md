@@ -3897,6 +3897,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Citant.ai AI Crawler Access Check MCP connector](https://glama.ai/mcp/connectors/io.github.hamzawamiqhq/ai-crawler-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hamzawamiqhq/ai-crawler-check)
   🔓 - Check whether ChatGPT, Claude, Perplexity and other AI crawlers can access and read a website; free, read-only.
 
+- [citation-tracker](https://pixelcove.co/tools/citation-tracker) `https://citation-tracker.pixelcove.co/mcp`
+  [![citation-tracker MCP connector](https://glama.ai/mcp/connectors/co.pixelcove/citation-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/co.pixelcove/citation-tracker)
+  🔓 - Checks whether Perplexity cites your domains for a prompt.
 - [Cite42](https://www.cite42.dev) `https://mcp.cite42.dev`
   [![Cite42 MCP connector](https://glama.ai/mcp/connectors/dev.cite42/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.cite42/mcp)
   🔐 - Check whether ChatGPT, Claude, Perplexity and Gemini mention your brand and what they cite; keyword and trend data.
