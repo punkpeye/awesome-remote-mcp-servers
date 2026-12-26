@@ -6555,6 +6555,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AccountHub](https://accounthub.ai) `https://accounthub.ai/api/mcp`
   [![AccountHub MCP connector](https://glama.ai/mcp/connectors/ai.accounthub/account-hub/badges/score.svg)](https://glama.ai/mcp/connectors/ai.accounthub/account-hub)
   🔐 - Search and act across multiple Gmail, Google Calendar, Drive and Contacts accounts, Slack workspaces and Notion.
+- [ADHD Wise AI](https://www.adhdwiseai.com/next-step) `https://www.adhdwiseai.com/api/mcp`
+  [![ADHD Wise AI MCP connector](https://glama.ai/mcp/connectors/com.adhdwiseai/next-step/badges/score.svg)](https://glama.ai/mcp/connectors/com.adhdwiseai/next-step)
+  🔓 - Shows one small next step of 5 minutes or less, or a short plan for today, on a card with a timer.
 - [AI Applyd](https://aiapplyd.com/mcps) `https://mcp.aiapplyd.com/mcp`
   [![AI Applyd MCP connector](https://glama.ai/mcp/connectors/io.github.whateverneveranywhere/aiapplyd/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.whateverneveranywhere/aiapplyd)
   🔓 - Resume scoring and rewrites, cover letters and auto-apply on 12 ATS platforms; needs Google sign-in.
