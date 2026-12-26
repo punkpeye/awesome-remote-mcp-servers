@@ -1270,6 +1270,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Apple RAG MCP](https://apple-rag.com) `https://mcp.apple-rag.com`
   [![Apple RAG MCP connector](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server)
   🔓 - Search official Apple developer docs and WWDC transcripts with RAG and Jev ranking.
+- [Ascent Terminal](https://ascentterminal.com/connect) `https://ascentterminal.com/v1/mcp`
+  [![Ascent Terminal MCP connector](https://glama.ai/mcp/connectors/com.ascentterminal/ascent-terminal/badges/score.svg)](https://glama.ai/mcp/connectors/com.ascentterminal/ascent-terminal)
+  🔓 - Audit MCP token tax, check OpenAI/Claude/Gemini schema safety, search 4,400+ scorecards, and verify releases.
 - [Astro Docs](https://astro.build) `https://mcp.docs.astro.build/mcp`
   🔓 - Search the Astro documentation.
 - [Atlantic Agentic Labs](https://docs.atlanticagenticlabs.com/mcp/public/) `https://ask.atlanticagenticlabs.com/mcp`
