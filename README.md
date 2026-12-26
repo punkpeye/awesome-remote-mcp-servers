@@ -4562,6 +4562,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LiveReacting](https://www.livereacting.com/mcp) `https://mcp.livereacting.com/mcp`
   [![LiveReacting MCP connector](https://glama.ai/mcp/connectors/com.livereacting/livereacting/badges/score.svg)](https://glama.ai/mcp/connectors/com.livereacting/livereacting)
   🔐 - Run 24/7 live streams of pre-recorded videos, or stream a recorded video at a set time to YouTube, Facebook and more.
+- [LumeEdit](https://lumeedit.com/ai-assistants) `https://lumeedit.com/mcp`
+  [![LumeEdit MCP connector](https://glama.ai/mcp/connectors/com.lumeedit/lumeedit/badges/score.svg)](https://glama.ai/mcp/connectors/com.lumeedit/lumeedit)
+  🔐 - Turn long videos into short captioned clips, then export them or post and schedule them to TikTok, YouTube and LinkedIn.
 - [Mage](https://www.mage.space/mcp) `https://mcp.mage.space/mcp`
   [![Mage MCP connector](https://glama.ai/mcp/connectors/space.mage/mage/badges/score.svg)](https://glama.ai/mcp/connectors/space.mage/mage)
   🔐 - Generate images, video, and audio with many frontier models, with the price quoted before each run.
