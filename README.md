@@ -417,6 +417,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [STEMPA](https://stempa.kragos.app) `https://stempa.kragos.app/mcp`
   [![STEMPA MCP connector](https://glama.ai/mcp/connectors/app.kragos/stempa/badges/score.svg)](https://glama.ai/mcp/connectors/app.kragos/stempa)
   🔐 - Asks only the gaps, then seals your answers into one brief every AI reads the same way, with a signed receipt.
+- [Sundry](https://sundry.to/mcp) `https://sundry.to/api/mcp`
+  [![Sundry MCP connector](https://glama.ai/mcp/connectors/to.sundry/sundry/badges/score.svg)](https://glama.ai/mcp/connectors/to.sundry/sundry)
+  🔓 - Create zero-login group planning links (date polls, dinner splits, gift wishlists, Secret Santa) with browser confirm.
 - [Syncbook](https://syncbook.org) `https://syncbook.org/mcp/public`
   [![Syncbook MCP connector](https://glama.ai/mcp/connectors/io.github.theguysaccount/syncbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.theguysaccount/syncbook)
   🔓 - Find collaborators by shared offers and needs, and prepare a profile for human review.
