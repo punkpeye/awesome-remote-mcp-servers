@@ -6627,6 +6627,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ERP Partner Finder](https://erppartnerfinder.com) `https://erppartnerfinder.com/api/mcp`
   [![ERP Partner Finder MCP connector](https://glama.ai/mcp/connectors/com.erppartnerfinder/partner-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.erppartnerfinder/partner-finder)
   🔓 - Search and compare Odoo implementation partners in Germany, Austria and Switzerland, with rule-based shortlists.
+- [Ferry](https://ferrynotes.com/agents) `https://ferrynotes.app/mcp`
+  [![Ferry MCP connector](https://glama.ai/mcp/connectors/com.ferrynotes/ferry/badges/score.svg)](https://glama.ai/mcp/connectors/com.ferrynotes/ferry)
+  🔐 - Read, write and check off sticky notes that sync to your desktop, phone widgets and watch.
 - [Finder Jobs](https://mcp.finder.work) `https://mcp.finder.work/mcp`
   [![Finder Jobs MCP connector](https://glama.ai/mcp/connectors/work.finder/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/work.finder/jobs)
   🔓 - Job vacancies and salary stats for Russia, Kazakhstan, Belarus, Kyrgyzstan, Germany, France and 4 more countries.
