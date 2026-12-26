@@ -2646,6 +2646,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kabuken](https://kabuken.intellics.ai) `https://kabuken.intellics.ai/mcp`
   [![Kabuken MCP connector](https://glama.ai/mcp/connectors/io.github.Intellics-ai/kabuken/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Intellics-ai/kabuken)
   🔐 - Japanese listed-company financials, segments and shareholders from EDINET filings, each figure with its source filing.
+- [KaelOn](https://a2a.kaeloracle.xyz) `https://a2a.kaeloracle.xyz/mcp`
+  [![KaelOn MCP connector](https://glama.ai/mcp/connectors/xyz.kaeloracle/kaelon-flare-a2a/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.kaeloracle/kaelon-flare-a2a)
+  🔓 - Keyless pre-swap C11, Solana SPL/Token-2022, DEX slippage, and XRPL RLUSD scans across 9 chains.
 - [Kairos Signal](https://kairossignal.com) `https://kairossignal.com/mcp`
   [![Kairos Signal MCP connector](https://glama.ai/mcp/connectors/com.kairossignal/kairos-signal-63-layer-symplectic-neural-ode/badges/score.svg)](https://glama.ai/mcp/connectors/com.kairossignal/kairos-signal-63-layer-symplectic-neural-ode)
   🔓 - Query DePIN supply telemetry and network data with source, observation time, and verification links.
