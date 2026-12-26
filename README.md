@@ -249,6 +249,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Phase Router](https://router.phase.xyz) `https://mcp.ai.phase.xyz/mcp`
   [![Phase Router MCP connector](https://glama.ai/mcp/connectors/xyz.phase.ai/gateway/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.phase.ai/gateway)
   🔓 - Route chat and embeddings to 400+ models, quote prices and fetch signed receipts per call.
+- [PromptSpend](https://promptspend.com/mcp/) `https://promptspend.dev/mcp`
+  [![PromptSpend MCP connector](https://glama.ai/mcp/connectors/io.github.AndrewAvery7/promptspend/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AndrewAvery7/promptspend)
+  🔓 - LLM API prices with each vendor's page and last-checked date, workload cost estimates and cheaper-model lookups.
 - [Quietforge x402 Tools](https://quietforge-studio.pages.dev/docs-api/#mcp) `https://qf-api.quietforge-studio.workers.dev/mcp`
   [![Quietforge x402 Tools MCP connector](https://glama.ai/mcp/connectors/io.github.quietforgestudio/x402-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.quietforgestudio/x402-tools)
   🔓 - Search a health-probed directory of x402 APIs, probe one, and read aggregate 24h on-chain USDC settlement.
