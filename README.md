@@ -5855,6 +5855,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ProofCore](https://proofcore.org) `https://mcp.proofcore.org`
   [![ProofCore Notary MCP connector](https://glama.ai/mcp/connectors/org.proofcore.mcp/proof-core-notary/badges/score.svg)](https://glama.ai/mcp/connectors/org.proofcore.mcp/proof-core-notary)
   🔓 - Notarize AI outputs, audits and agreements on the TON blockchain, with nothing stored server-side.
+- [ProveRail](https://proverail.com/pair) `https://proverail.com/mcp`
+  [![ProveRail MCP connector](https://glama.ai/mcp/connectors/com.proverail/verifier/badges/score.svg)](https://glama.ai/mcp/connectors/com.proverail/verifier)
+  🔓 - Deterministic 3rd-party verifier and PII shield for AI quotes, invoices, and emails with SHA-256 seals.
 - [pwned.coffee](https://pwned.coffee/) `https://pwned.coffee/mcp`
   [![pwned.coffee MCP connector](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee/badges/score.svg)](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee)
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
