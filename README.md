@@ -1909,6 +1909,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NFC Tap Builder by Tap.Giving](https://tap.giving) `https://tap.giving/mcp`
   [![NFC Tap Builder by Tap.Giving MCP connector](https://glama.ai/mcp/connectors/giving.tap/nfc-tap-builder-by-tapgiving/badges/score.svg)](https://glama.ai/mcp/connectors/giving.tap/nfc-tap-builder-by-tapgiving)
   🔓 - Design and order NFC tap discs, plates, and tags for churches, with print-ready proofs from your logo.
+- [Noted Deals](https://noteddeals.com/connector) `https://noteddeals.com/mcp`
+  [![Noted Deals MCP connector](https://glama.ai/mcp/connectors/com.noteddeals/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.noteddeals/mcp)
+  🔓 - Search US online deals, posted price history, and specification-based buying guides.
 - [NotRobophobic Shop](https://notrobo.shop) `https://notrobo.shop/mcp/shop`
   [![NotRobophobic Shop MCP connector](https://glama.ai/mcp/connectors/shop.notrobo/shop/badges/score.svg)](https://glama.ai/mcp/connectors/shop.notrobo/shop)
   🔓 - Browse prints and merch about the nights machines beat us, build a basket and check out.
