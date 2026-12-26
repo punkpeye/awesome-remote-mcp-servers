@@ -4921,6 +4921,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Evlek](https://evlek.app/mcp) `https://evlek.app/api/mcp`
   [![Evlek MCP connector](https://glama.ai/mcp/connectors/app.evlek/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/app.evlek/mcp-server)
   🔓 - Search active Northern Cyprus sale and rental listings and compare asking prices by city and district.
+- [Fiche parcelle France (Sievara)](https://apify.com/sievara/fiche-faisabilite-parcelle) `https://mcp.apify.com/?tools=sievara/fiche-faisabilite-parcelle`
+  [![Fiche parcelle France (Sievara) MCP connector](https://glama.ai/mcp/connectors/fr.sievara/fiche-parcelle/badges/score.svg)](https://glama.ai/mcp/connectors/fr.sievara/fiche-parcelle)
+  🔐 - French land parcel report from an address: PLU zoning, easements, natural risks and DVF land prices.
 - [GetParcelData](https://getparceldata.com/mcp) `https://api.getparceldata.com/mcp`
   [![GetParcelData MCP connector](https://glama.ai/mcp/connectors/com.getparceldata/parcels/badges/score.svg)](https://glama.ai/mcp/connectors/com.getparceldata/parcels)
   🔓 - US parcel boundaries and assessor data by APN, point, radius or polygon. Coverage is free; lookups need an API key.
@@ -4978,6 +4981,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NebenkostenPro](https://nebenkostenpro.de/mcp) `https://nebenkostenpro.de/mcp`
   [![NebenkostenPro MCP connector](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten/badges/score.svg)](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten)
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
+- [Passoires thermiques France (Sievara)](https://apify.com/sievara/gisement-passoires-thermiques) `https://mcp.apify.com/?tools=sievara/gisement-passoires-thermiques`
+  [![Passoires thermiques France (Sievara) MCP connector](https://glama.ai/mcp/connectors/fr.sievara/passoires-thermiques/badges/score.svg)](https://glama.ai/mcp/connectors/fr.sievara/passoires-thermiques)
+  🔐 - French apartment buildings with the most F/G energy ratings per town, with condo registry data.
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
@@ -5081,6 +5087,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [Veille marchés publics France (Sievara)](https://apify.com/sievara/veille-marches-publics) `https://mcp.apify.com/?tools=sievara/veille-marches-publics`
+  [![Veille marchés publics France (Sievara) MCP connector](https://glama.ai/mcp/connectors/fr.sievara/veille-marches-publics/badges/score.svg)](https://glama.ai/mcp/connectors/fr.sievara/veille-marches-publics)
+  🔐 - French public tenders (BOAMP) filtered by keywords, area and deadline, with a short summary per tender.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
