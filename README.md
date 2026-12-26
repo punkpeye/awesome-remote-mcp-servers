@@ -6224,6 +6224,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AcesAPI](https://acesapi.com) `https://mcp.acesapi.com/mcp`
   [![AcesAPI MCP connector](https://glama.ai/mcp/connectors/io.github.noahowsh/acesapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.noahowsh/acesapi)
   🔓 - ATP and WTA tennis since 2007: sets, draws, rankings, head to head, surface Elo, sportsbook lines.
+- [PrognosX](https://prognosx.com/en/mcp) `https://prognosx.com/mcp`
+  [![PrognosX MCP connector](https://glama.ai/mcp/connectors/com.prognosx/prognosx/badges/score.svg)](https://glama.ai/mcp/connectors/com.prognosx/prognosx)
+  🔓 - Polymarket sports and prediction-market data & analytics: match prices, big-player money, live changes, and wallet records (11 tools).
 
 ### 🎧 <a name="support--service-management"></a>Support & Service Management
 
