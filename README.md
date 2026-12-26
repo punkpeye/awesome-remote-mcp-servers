@@ -542,6 +542,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nano Studio Pro](https://nanostudiopro.com) `https://nanostudiopro.com/api/mcp`
   [![Nano Studio Pro MCP connector](https://glama.ai/mcp/connectors/com.nanostudiopro/studiopro/badges/score.svg)](https://glama.ai/mcp/connectors/com.nanostudiopro/studiopro)
   🔐 - Find any photo or video you own by what is inside it; generate, restyle, cut out, and build sprite sheets.
+- [Nimbus AI Studio](https://nimbusaigc.com/canvas-mcp-server?utm_source=awesome_remote_mcp&utm_medium=github_list&utm_campaign=wave5_v122&utm_content=list_entry) `https://nimbusaigc.com/api/mcp`
+  [![Nimbus AI Studio Canvas MCP connector](https://glama.ai/mcp/connectors/io.github.backerjim366-maker/nimbus-canvas-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.backerjim366-maker/nimbus-canvas-mcp)
+  🔐 - OAuth 2.1 storyboard canvas for 90+ AI video, image, audio & 4K models with pre-spend quotes and pay-as-you-go billing.
 - [Numonic](https://www.numonic.ai/docs/api/mcp) `https://www.numonic.ai/mcp`
   [![Numonic MCP connector](https://glama.ai/mcp/connectors/ai.numonic/numonic/badges/score.svg)](https://glama.ai/mcp/connectors/ai.numonic/numonic)
   🔐 - Search, organize, and publish AI-generated images and video with provenance and lineage.
