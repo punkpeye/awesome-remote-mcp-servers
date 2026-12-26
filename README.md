@@ -1085,6 +1085,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Share Artifacts](https://shareartifacts.dev) `https://shareartifacts.dev/api/mcp`
   [![Share Artifacts MCP connector](https://glama.ai/mcp/connectors/io.github.arunai30/share-artifacts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arunai30/share-artifacts)
   🔐 - Publish and update static HTML reports, presentations, and explainers with controlled sharing.
+- [sharepa](https://sharepa.ai) `https://app.sharepa.ai/mcp`
+  [![sharepa MCP connector](https://glama.ai/mcp/connectors/ai.sharepa/sharepa/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sharepa/sharepa)
+  🔐 - Publish chat-built pages with your own domain, forms, calendar bookings, password and cookie-free stats.
 - [sitectrl](https://sitectrl.ai/mcp) `https://mcp.sitectrl.ai/mcp`
   [![sitectrl MCP connector](https://glama.ai/mcp/connectors/ai.sitectrl/sitectrl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sitectrl/sitectrl)
   🔓 - Describe a site and get it live with SSL, forms and analytics; OAuth to edit and manage it.
