@@ -6321,6 +6321,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Audiala](https://mcp.audiala.com/) `https://mcp.audiala.com/mcp`
   [![Audiala MCP connector](https://glama.ai/mcp/connectors/com.audiala/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.audiala/mcp)
   🔓 - Narrated audio guides for 45,000+ places in 1,900+ cities in 11 languages, with must-see lists.
+- [Autalo](https://autalo.com/en/car-rental-mcp/) `https://autalo.com/mcp`
+  [![Autalo MCP connector](https://glama.ai/mcp/connectors/com.autalo/car-rental/badges/score.svg)](https://glama.ai/mcp/connectors/com.autalo/car-rental)
+  🔓 - Compare live car rental prices in nine countries, check deposit and card rules, and get an Autalo booking link.
 - [Auto.dev](https://www.auto.dev/agents) `https://mcp.auto.dev/mcp`
   [![Auto.dev MCP connector](https://glama.ai/mcp/connectors/dev.auto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.auto/mcp)
   🔐 - Decode VINs, search US dealer listings, and look up specs, OEM build data, recalls, payments and taxes.
