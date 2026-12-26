@@ -1214,6 +1214,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [rows.page](https://rows.page) `https://rows.page/mcp`
   [![rows.page MCP connector](https://glama.ai/mcp/connectors/page.rows/rows/badges/score.svg)](https://glama.ai/mcp/connectors/page.rows/rows)
   🔓 - Push CSV, JSON or Parquet from an agent and get a link a human can explore with filters, SQL and charts.
+- [XLSlides](https://xlslides.com/think-cell-for-claude) `https://xlslides.com/mcp`
+  [![XLSlides MCP connector](https://glama.ai/mcp/connectors/com.xlslides/think-cell/badges/score.svg)](https://glama.ai/mcp/connectors/com.xlslides/think-cell)
+  🔐 - Create and update genuine think-cell charts in PowerPoint, using the think-cell on your own Windows PC.
 
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
