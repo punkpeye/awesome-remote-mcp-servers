@@ -477,6 +477,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CleanVector](https://cleanvector.ai/mcp) `https://cleanvector.ai/api/mcp`
   [![CleanVector MCP connector](https://glama.ai/mcp/connectors/ai.cleanvector/cleanvector/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cleanvector/cleanvector)
   🔓 - Generate SVG artwork and vectorize images; tools need a key.
+- [Colors.to](https://colors.to/developers) `https://colors.to/mcp`
+  [![Colors.to MCP connector](https://glama.ai/mcp/connectors/to.colors/colorsto/badges/score.svg)](https://glama.ai/mcp/connectors/to.colors/colorsto)
+  🔓 - Inspect colors, auto-fix WCAG 2.2/APCA contrast, build UI themes & OKLCH scales, and match Pantone, RAL & Tailwind.
 - [CropDen](https://cropden.com) `https://cropden.com/mcp`
   [![CropDen MCP connector](https://glama.ai/mcp/connectors/io.github.geektao1024/cropden/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.geektao1024/cropden)
   🔓 - Image sizes and safe zones for 14 social platforms; AI extend, upscale and background removal need a key.
