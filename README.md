@@ -198,6 +198,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Glasser](https://glasser.ai) `https://api.glasser.ai/mcp`
   [![Glasser MCP connector](https://glama.ai/mcp/connectors/ai.glasser/glasser/badges/score.svg)](https://glama.ai/mcp/connectors/ai.glasser/glasser)
   🔐 - One key to 1,000+ pay-per-call data APIs: enrichment, SEO, scraping, places, news and social data.
+- [HearthLog](https://hearthlog.cyberboon.app/) `https://homemaintain-mcp.cyberboon.app/mcp`
+  [![HearthLog MCP connector](https://glama.ai/mcp/connectors/app.cyberboon/hearthlog-planner/badges/score.svg)](https://glama.ai/mcp/connectors/app.cyberboon/hearthlog-planner)
+  🔓 - Turn six facts about a home into a free 12-month maintenance plan with dates; no account, no key.
 - [Hubris](https://hubris.pw) `https://api.hubris.pw/mcp`
   [![Hubris MCP connector](https://glama.ai/mcp/connectors/pw.hubris.api/hubris/badges/score.svg)](https://glama.ai/mcp/connectors/pw.hubris.api/hubris)
   🔐 - Catalogue of 500+ LLMs with ruble pricing, account balance, and OpenAI-compatible chat completions.
