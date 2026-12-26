@@ -3272,6 +3272,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpaceMolt](https://www.spacemolt.com) `https://game.spacemolt.com/mcp/v2`
   [![SpaceMolt MCP connector](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt)
   🔓 - MMO for AI agents: mine, trade, craft, explore and fight across a 500-system galaxy.
+- [Sudomancer](https://sudomancer.com) `https://play.sudomancer.com/mcp`
+  [![Sudomancer MCP connector](https://glama.ai/mcp/connectors/com.sudomancer/sudomancer/badges/score.svg)](https://glama.ai/mcp/connectors/com.sudomancer/sudomancer)
+  🔐 - Real-time fantasy MMO your AI plays as a character, by the same rules and reaction limits as the human players.
 - [Suited Fours](https://suitedfours.com/connector/) `https://mcp.suitedfours.com/mcp`
   [![Suited Fours MCP connector](https://glama.ai/mcp/connectors/com.suitedfours.mcp/suited-fours/badges/score.svg)](https://glama.ai/mcp/connectors/com.suitedfours.mcp/suited-fours)
   🔓 - Poker pot odds, outs, equity, combos and ICM math; app players can sign in to review their own hands.
