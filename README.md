@@ -4203,6 +4203,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Searcherries](https://searcherries.com) `https://app.searcherries.com/mcp/searcherries`
   [![Searcherries MCP connector](https://glama.ai/mcp/connectors/com.searcherries/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.searcherries/mcp)
   🔐 - Read-only AI visibility and SEO data: AI answers, competitors, citations, GSC, Bing, GA4.
+- [Seencio](https://seencio.com/ai-visibility-mcp) `https://seencio.com/api/mcp`
+  [![Seencio MCP connector](https://glama.ai/mcp/connectors/com.seencio/ai-visibility-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/com.seencio/ai-visibility-monitor)
+  🔐 - Monitor how your brand appears in AI answers — track visibility, citations, competitors, and get Fix recommendations.
 - [Segwise](https://segwise.ai/integration-docs/mcp) `https://mcp.segwise.ai/mcp`
   [![Segwise MCP connector](https://glama.ai/mcp/connectors/ai.segwise.mcp/segwise/badges/score.svg)](https://glama.ai/mcp/connectors/ai.segwise.mcp/segwise)
   🔐 - Read-only creative performance, tag-level insights, attribution data, and competitor ad analysis from Segwise.
