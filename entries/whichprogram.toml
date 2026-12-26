@@ -1,0 +1,10 @@
+name = "whichprogram"
+vendor = "whichprogram"
+endpoint = "https://www.whichprogram.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.whichprogram.com/mcp/help"
+category = "analytics"
+blurb = "Find affiliate programs by country or network and compare commissions, payout terms and cookie windows."
+official = true
+maintainer = false
