@@ -3350,6 +3350,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [P.R.O. Apple Health](https://proapp.uk/apple-health-mcp) `https://mcp.proapp.uk`
   [![P.R.O. Apple Health MCP connector](https://glama.ai/mcp/connectors/io.github.runwithfun/pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.runwithfun/pro)
   🔐 - Your Apple Health workouts, sleep, HRV and training plan in ChatGPT, Claude, Gemini and Grok. Free, from any device.
+- [PatientPrices](https://patientprices.com) `https://patientprices.com/mcp`
+  🔓 - Real 2026 NYC healthcare prices & CPT medical bill checker (no auth): out-of-pocket costs across 138K clinics, imaging centers, ASCs & all 48 NYC hospitals, 12.86M negotiated rates, and 63 plans.
 - [Peptide Library](https://peptidelibrary.app/developers/mcp) `https://peptidelibrary.app/mcp`
   [![Peptide Library MCP connector](https://glama.ai/mcp/connectors/app.peptidelibrary/peptide-library/badges/score.svg)](https://glama.ai/mcp/connectors/app.peptidelibrary/peptide-library)
   🔓 - Peptide research profiles with evidence by study type, comparisons, educational search and unit math.
