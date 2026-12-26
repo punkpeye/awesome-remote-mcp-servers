@@ -6471,6 +6471,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SafeResize](https://saferesize.com/ai) `https://saferesize.com/mcp`
   [![SafeResize MCP connector](https://glama.ai/mcp/connectors/com.saferesize/saferesize/badges/score.svg)](https://glama.ai/mcp/connectors/com.saferesize/saferesize)
   🔓 - Official passport, visa and ID photo rules for 110 documents in 60 countries, plus upload-rule checks.
+- [Sailing Vacations Europe](https://sailingvacationseurope.com/ai/) `https://sailingvacationseurope.com/mcp/`
+  [![Sailing Vacations Europe MCP connector](https://glama.ai/mcp/connectors/com.sailingvacationseurope/boat-vacations/badges/score.svg)](https://glama.ai/mcp/connectors/com.sailingvacationseurope/boat-vacations)
+  🔓 - Plan a boat vacation in Croatia, Greece or Italy: trip cost estimates, boat ideas and a draft enquiry.
 - [Salsa Vida](https://www.salsavida.com/developers/mcp/) `https://mcp.salsavida.com/mcp`
   [![Salsa Vida MCP connector](https://glama.ai/mcp/connectors/com.salsavida.mcp/salsa-vida/badges/score.svg)](https://glama.ai/mcp/connectors/com.salsavida.mcp/salsa-vida)
   🔓 - Find Salsa and Bachata events, locations and destination guides worldwide with dates and source links.
