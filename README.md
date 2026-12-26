@@ -2472,7 +2472,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Live and historical crypto derivatives data across venues: books, funding, candles and DQL screens.
 - [DeepLedger](https://deepledger.ai) `https://mcp.deepledger.ai/mcp`
   [![DeepLedger MCP connector](https://glama.ai/mcp/connectors/ai.deepledger/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deepledger/mcp)
-  🔐 - AI accountant for QuickBooks: record transactions, run reports, manage AR/AP and close the month.
+  🔐 - Accounting harness for AI: QuickBooks Online and Desktop, Xero, Bill.com and Stripe for reporting, with review built in.
 - [Dexra](https://dexra.dev) `https://api.dexra.dev/mcp`
   [![Dexra MCP connector](https://glama.ai/mcp/connectors/dev.dexra/dexra/badges/score.svg)](https://glama.ai/mcp/connectors/dev.dexra/dexra)
   🔓 - Solana token, launch, wallet, pool, perp and swap checks with ok/caution/avoid verdicts; USDC per call via x402.
