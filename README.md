@@ -2722,6 +2722,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Marian MCP connector](https://glama.ai/mcp/connectors/com.marianmortgage/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.marianmortgage/mcp)
   🔓 - Pre-launch US mortgage whose rate only goes down: explain it, compare it with refinancing, or join the waitlist.
 
+- [MarketGraphs Praxis](https://market-graphs.com/praxis) `https://mcp.market-graphs.com/mcp`
+  [![MarketGraphs Praxis MCP connector](https://glama.ai/mcp/connectors/com.market-graphs/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.market-graphs/mcp)
+  🔐 - Library of 6,295 academic systematic trading papers sortable by 91 variables, accessed via MCP for quants.
 - [MarketMaster](https://marketmaster.live/developers) `https://api.marketmaster.live/mcp`
   [![MarketMaster MCP connector](https://glama.ai/mcp/connectors/live.marketmaster/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/live.marketmaster/mcp)
   🔓 - Kalshi and Polymarket data: cross-venue matching, arbitrage after fees and whale trades; free key.
