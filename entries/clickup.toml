@@ -1,0 +1,9 @@
+name = "ClickUp"
+vendor = "ClickUp"
+endpoint = "https://mcp.clickup.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+category = "projects"
+blurb = "Tasks, documents, comments and time entries in ClickUp."
+official = true
