@@ -5908,6 +5908,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ZKStamp Proof-100](https://z-text.org/zkstamp-proof-100-shielded-proof-of-existence/) `https://proof.zketernity.app/mcp`
   [![ZKStamp Proof-100 MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100)
   🔓 - Shielded proof-of-existence timestamps on BitcoinZ via zk-SNARKs; stamping needs a free sign-up key.
+- [x402 Domain Trust](https://x402-domain-trust.onrender.com) `https://x402-domain-trust.onrender.com/mcp/`
+  [![x402-domain-trust-mcp MCP connector](https://glama.ai/mcp/connectors/com.onrender.x402-domain-trust/x402-domain-trust-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.onrender.x402-domain-trust/x402-domain-trust-mcp)
+  🔓 - Audit domain trust (DNSSEC, SPF/DMARC, SSL, URLhaus) and trace URL redirects with SSRF protection for AI agents.
   
 ### 📣 <a name="social-media"></a>Social Media
 
