@@ -169,6 +169,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CorpusIQ](https://www.corpusiq.io/mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-remote-mcp-servers) `https://mcp2.corpusiq.io/mcp`
   [![CorpusIQ MCP connector](https://glama.ai/mcp/connectors/io.corpusiq/multi-source-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.corpusiq/multi-source-mcp)
   🔓 - One MCP endpoint for 40+ business systems; tools list without a key, per-connector sign-in for cited answers.
+  - [Cuzmi](https://cuzmi.com/mcp) `https://app.cuzmi.com/mcp`
+  [![Cuzmi MCP connector](https://glama.ai/mcp/connectors/com.cuzmi/voice-receptionist/badges/score.svg)](https://glama.ai/mcp/connectors/com.cuzmi/voice-receptionist)
+  🔐 - 24/7 AI phone receptionist, multi-vertical booking engine, call transcript coaching, and 0%-fee Stripe invoicing.
 - [DDMarketer](https://www.ddmarketer.com) `https://www.ddmarketer.com/api/mcp`
   [![DDMarketer MCP connector](https://glama.ai/mcp/connectors/io.github.CodePhantom-1/ddmarketer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CodePhantom-1/ddmarketer-mcp)
   🔓 - Validated SaaS opportunities mined from real user complaints, scored 0-100 for intent; search and scores need no key.
