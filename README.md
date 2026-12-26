@@ -2544,6 +2544,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Foresee](https://go-foresee.com) `https://agents.go-foresee.com/mcp`
   [![Foresee MCP connector](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee)
   🔓 - Compare live home and auto insurance quotes from carriers' own sites.
+- [Fox Davidson](https://www.foxdavidson.co.uk/agent-tools/) `https://mcp.foxdavidson.co.uk/mcp`
+  [![Fox Davidson MCP connector](https://glama.ai/mcp/connectors/io.github.foxdavidson/property-mortgage-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.foxdavidson/property-mortgage-mcp)
+  🔓 - UK mortgage, bridging, commercial and development finance calculators, stamp duty and criteria for 40+ lenders.
 - [Fruit Stand](https://fruitstand.dev) `https://api.fruitstand.dev/mcp`
   [![Fruit Stand MCP connector](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns)
   🔓 - Historical return data for funds and tickers.
