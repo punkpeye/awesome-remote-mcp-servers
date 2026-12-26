@@ -4323,6 +4323,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
   [![Baromio MCP connector](https://glama.ai/mcp/connectors/io.baromio/baromio/badges/score.svg)](https://glama.ai/mcp/connectors/io.baromio/baromio)
   🔐 - Read uptime, incidents, SSL, domain expiry and Core Web Vitals; create, edit and pause monitors on paid plans.
+- [CleverQA](https://cleverqa.com/ai) `https://mcp.cleverqa.com/mcp`
+  [![CleverQA MCP connector](https://glama.ai/mcp/connectors/com.cleverqa.mcp/clever-qa/badges/score.svg)](https://glama.ai/mcp/connectors/com.cleverqa.mcp/clever-qa)
+  🔐 - Uptime, cron and crash monitoring you set up by telling your AI assistant what to watch.
 - [Cloudflare Observability](https://developers.cloudflare.com) `https://observability.mcp.cloudflare.com/mcp`
   🔐 - Query Workers logs, analytics, and error events.
 - [Codex Reset](https://codex-reset.com/developers) `https://codex-reset.com/mcp`
