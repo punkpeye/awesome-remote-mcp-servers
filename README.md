@@ -270,6 +270,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Store API](https://store-api.com/mcp-guide) `https://store-api.com/mcp`
   [![Store API MCP connector](https://glama.ai/mcp/connectors/com.store-api/store-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.store-api/store-api)
   🔓 - Ask 58 models, including GPT, Claude and Gemini, and generate images; calls need a prepaid key.
+- [Strale](https://strale.io?utm_source=awesome-remote-mcp-servers&utm_medium=listing&utm_campaign=distribution-t12) `https://api.strale.io/mcp?src=awesome-remote`
+  [![Strale MCP connector](https://glama.ai/mcp/connectors/io.github.strale-io/strale/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.strale-io/strale)
+  🔓 - Company records, EU VAT checks, sanctions and PEP screening, validators and web page reading; free tools need no key.
 - [Superpowers](https://superpowers.tools) `https://superpowers.tools/mcp`
   [![Superpowers MCP connector](https://glama.ai/mcp/connectors/tools.superpowers/superpowers/badges/score.svg)](https://glama.ai/mcp/connectors/tools.superpowers/superpowers)
   🔓 - LLMs, web search, scraping, media and business data with one key; compare providers; calls need a key.
