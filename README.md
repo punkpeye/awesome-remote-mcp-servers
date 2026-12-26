@@ -8,7 +8,7 @@
 
 <sup><a href="https://glama.ai/advertise">Ad</a></sup>
 
-A curated list of remote [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) servers — hosted endpoints you connect to over a URL. No install, no runtime, no local process.h
+A curated list of remote [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) servers — hosted endpoints you connect to over a URL. No install, no runtime, no local process.
 
 Looking for servers you run yourself? See [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers).
 
@@ -3104,6 +3104,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [x402-agent-data](https://x402-agent.majighufron.workers.dev) `https://x402-agent.majighufron.workers.dev/mcp`
   [![x402-agent-data MCP connector](https://glama.ai/mcp/connectors/io.github.AjiGhufron9999/x402-agent-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AjiGhufron9999/x402-agent-data)
   🔓 - On-chain data: ERC-20 reports, contract DD, pool depth and wallet activity; USDC per call via x402.
+- [x402apis.dev](https://x402apis.dev) `https://x402apis.dev/mcp`
+  [![x402apis.dev MCP connector](https://glama.ai/mcp/connectors/dev.x402apis/x402apisdev/badges/score.svg)](https://glama.ai/mcp/connectors/dev.x402apis/x402apisdev)
+  🔓 - Pay-per-call B2B company intelligence via x402 v2 on Base USDC: live DNS/MX/SPF/DMARC/RDAP domain trust ($0.01), SEC EDGAR snapshots ($0.02), and due-diligence dossiers ($0.025).
 - [YABA](https://yaba.day) `https://app.yaba.day/mcp`
   [![YABA MCP connector](https://glama.ai/mcp/connectors/day.yaba/yaba/badges/score.svg)](https://glama.ai/mcp/connectors/day.yaba/yaba)
   🔐 - Family budget for couples: read spending, budget pace, bills and balances; add or fix entries if allowed.
