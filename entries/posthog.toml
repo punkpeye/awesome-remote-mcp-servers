@@ -1,0 +1,9 @@
+name = "PostHog"
+vendor = "PostHog"
+endpoint = "https://mcp.posthog.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://posthog.com/docs/model-context-protocol"
+category = "analytics"
+blurb = "Insights, feature flags, experiments and errors in PostHog."
+official = true
