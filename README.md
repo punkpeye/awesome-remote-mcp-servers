@@ -5012,6 +5012,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Urban Game Theory — Consensus Builder](https://urbangametheory.xyz) `https://urbangametheory.xyz/mcp`
   [![Urban Game Theory MCP connector](https://glama.ai/mcp/connectors/xyz.urbangametheory/urban-game-theory/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.urbangametheory/urban-game-theory)
   🔓 - Inspect real parcels, draft and edit urban plans, compare alternatives, and share 2D/3D designs.
+- [US Pipeline.AI](https://uspipeline.ai/mcp) `https://uspipeline.ai/mcp`
+  [![US Pipeline.AI MCP connector](https://glama.ai/mcp/connectors/ai.uspipeline/construction-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/ai.uspipeline/construction-intelligence)
+  🔓 - Verify 2.74M+ U.S. contractors, 20.25M+ parcels, and 79.19M+ permits & code violations across 50 states + DC.
 - [What Property](https://www.whatproperty.co.uk/ai-assistants) `https://www.whatproperty.co.uk/mcp`
   [![What Property MCP connector](https://glama.ai/mcp/connectors/uk.co.whatproperty/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.whatproperty/mcp)
   🔐 - Find and score UK property deals for buy-to-let, HMO, flip, BRRR and SA, with comps, rents, yields and council rules.
@@ -5021,6 +5024,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zebu Data - Zillow Real Estate Data](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/zillow-property-data-scraper,delicious_zebu/zillow-property-details-scraper`
   [![Zebu Data - Zillow Real Estate Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/real-estate-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/real-estate-data)
   🔐 - Zillow listings and property details: price, Zestimate, rent estimate, history, schools, agents.
+
 ### 🚗 <a name="sales"></a>Sales
 
 - [Alion](https://alion.io/developers/agents) `https://alion.io/mcp`
