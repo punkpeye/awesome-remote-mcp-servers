@@ -5264,6 +5264,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BOZOS](https://bozos.si) `https://bozos.si/api/mcp`
   [![BOZOS MCP connector](https://glama.ai/mcp/connectors/si.bozos/bozos/badges/score.svg)](https://glama.ai/mcp/connectors/si.bozos/bozos)
   🔓 - Read webpages and PDFs, check exact quotations, and review citation batches with passages, offsets, and hashes.
+- [Brand Kit Extractor: Logo, Colors & Fonts from URL](https://apify.com/fluidfaith/brand-kit-extractor) `https://mcp.apify.com/?tools=fluidfaith/brand-kit-extractor`
+  [![Brand Kit Extractor: Logo, Colors & Fonts from URL MCP connector](https://glama.ai/mcp/connectors/io.github.faithdrivencreator/brand-kit-extractor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.faithdrivencreator/brand-kit-extractor)
+  🔐 - Website in: logo, icons, brand colors with roles and WCAG contrast, fonts and design tokens.
 - [Briefing Service](https://briefing-service.wholemind.workers.dev) `https://briefing-service.wholemind.workers.dev/mcp`
   [![Briefing Service MCP connector](https://glama.ai/mcp/connectors/io.github.jshelley/briefings/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jshelley/briefings)
   🔓 - Hourly briefings on AI, markets, sports and world news as JSON or e-ink pages; paid tools via x402.
