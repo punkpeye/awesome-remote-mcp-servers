@@ -5525,6 +5525,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ReplyNodes](https://replynodes.com) `https://mcp.replynodes.com/mcp`
   [![ReplyNodes MCP connector](https://glama.ai/mcp/connectors/com.replynodes/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.replynodes/mcp)
   🔓 - Web search, extraction and public-data tools for agent research.
+- [RhinoTenders](https://rhinotenders.com/en/mcp) `https://api.rhinotenders.com/api/v1/mcp`
+  [![RhinoTenders MCP connector](https://glama.ai/mcp/connectors/com.rhinotenders/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.rhinotenders/mcp)
+  🔑 🔐 - Search Algerian public procurement tenders, organizations, and Law 18-07 company KYB & SCF financial intelligence.
 - [Sayod 111 Intelligence](https://sayod111.github.io/) `https://sayod111-mcp-gateway.sayodyalawi.workers.dev/mcp`
   [![Sayod 111 Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp)
   🔓 - Discover data tools for e-commerce stores, hiring signals, and financial advisers.
