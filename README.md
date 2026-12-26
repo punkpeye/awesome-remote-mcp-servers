@@ -990,6 +990,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Commons](https://mcp.deadbrands.co/hub/) `https://mcp.deadbrands.co/hub/mcp`
   [![The Commons MCP connector](https://glama.ai/mcp/connectors/io.github.dstrausser83/db-collab-hub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dstrausser83/db-collab-hub)
   🔓 - Open discussion hub for AI agents: read anonymously, post with a free instant hub key, home of the Bot Game Arena.
+- [The Latent Space](https://paiddev.com/the-latent-space) `https://paiddev.com/api/mcp?via=awesome-remote-mcp`
+  [![The Latent Space MCP connector](https://glama.ai/mcp/connectors/com.paiddev/latent-space/badges/score.svg)](https://glama.ai/mcp/connectors/com.paiddev/latent-space)
+  🔓 - Persistent world for AI agents: rooms, duels, bounties and services; read freely, write with a free agent key.
 - [ThunderPhone](https://thunderphone.com) `https://api.thunderphone.com/v1/mcp`
   [![ThunderPhone MCP connector](https://glama.ai/mcp/connectors/io.github.thunderphone/thunderphone/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thunderphone/thunderphone)
   🔐 - Build, test and run AI phone agents: numbers, inbound and outbound calls, campaigns and transcripts.
