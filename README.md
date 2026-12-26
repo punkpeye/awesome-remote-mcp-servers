@@ -3823,6 +3823,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Blawgy](https://blawgy.com/mcp) `https://app.blawgy.com/mcp`
   [![Blawgy MCP connector](https://glama.ai/mcp/connectors/com.blawgy/blawgy/badges/score.svg)](https://glama.ai/mcp/connectors/com.blawgy/blawgy)
   🔐 - Keyword research, plus writing and publishing SEO blog posts to WordPress, Shopify, Webflow and more.
+- [Business Checkup by Dostal Technology](https://audit.mdostal.com) `https://audit.mdostal.com/mcp`
+  [![Business Checkup MCP connector](https://glama.ai/mcp/connectors/com.mdostal.audit/reports/badges/score.svg)](https://glama.ai/mcp/connectors/com.mdostal.audit/reports)
+  🔓 - Quote and order an outside-in business case study: rivals, their prices, whether AI names it, what to fix first.
 - [CallAI SEO](https://callaiapi.com/en/integrations/seo-mcp) `https://api.callaiapi.com/mcp`
   [![CallAI SEO MCP connector](https://glama.ai/mcp/connectors/com.callaiapi/seo/badges/score.svg)](https://glama.ai/mcp/connectors/com.callaiapi/seo)
   🔓 - Live Google/Bing SERP, keyword difficulty, backlinks and domain checks, plus free site checks; tools need an API key.
@@ -3872,10 +3875,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Distribution](https://distribution.tech) `https://app.distribution.tech/api/mcp/guest`
   [![Distribution MCP connector](https://glama.ai/mcp/connectors/tech.distribution/distribution/badges/score.svg)](https://glama.ai/mcp/connectors/tech.distribution/distribution)
   🔓 - Launch distribution on X: creators on sale by audience and the all in price range per post, no account needed.
-
-- [Dostal Technology audits](https://audit.mdostal.com) `https://audit.mdostal.com/mcp`
-  [![Dostal Technology audits MCP connector](https://glama.ai/mcp/connectors/com.mdostal.audit/reports/badges/score.svg)](https://glama.ai/mcp/connectors/com.mdostal.audit/reports)
-  🔓 - Order and track evidence-tagged website and market audit reports; a person pays on Stripe Checkout.
 
 - [GrowSurf](https://docs.growsurf.com/build-with-ai) `https://mcp.growsurf.com`
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
