@@ -6277,6 +6277,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [globalize.now](https://globalize.now) `https://api.globalize.now/mcp`
   [![globalize.now MCP connector](https://glama.ai/mcp/connectors/io.github.globalize-now/globalize/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.globalize-now/globalize)
   🔐 - Localize apps: translate locale files, set glossaries and connect GitHub repos.
+- [LiteI18n](https://litei18n.com/agents) `https://mcp.litei18n.com/mcp`
+  [![LiteI18n MCP connector](https://glama.ai/mcp/connectors/com.litei18n/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.litei18n/mcp)
+  🔐 - Manage app translations: find and create keys, draft and publish translations, and ship over-the-air releases.
 - [localization.one](https://localization.one/mcp/) `https://api.localization.one/mcp`
   [![localization.one MCP connector](https://glama.ai/mcp/connectors/one.localization.api/localizationone/badges/score.svg)](https://glama.ai/mcp/connectors/one.localization.api/localizationone)
   🔐 - Localize apps: create projects, add languages, import i18n files, add strings and export AI translations.
