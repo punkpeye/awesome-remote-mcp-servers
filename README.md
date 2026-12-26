@@ -6863,6 +6863,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Natal Compass](https://natalcompass.com/connect) `https://natalcompass.com/mcp`
   [![Natal Compass MCP connector](https://glama.ai/mcp/connectors/com.natalcompass/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.natalcompass/connector)
   🔓 - Birth charts, transits, moon phase, retrogrades, synastry and solar returns.
+- [Nightarot](https://nightarot.com) `https://nightarot.com/mcp`
+  [![Nightarot MCP connector](https://glama.ai/mcp/connectors/io.github.skorykh-work/nightarot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.skorykh-work/nightarot)
+  🔓 - Free tarot tools: draw cards, daily card, yes or no reading and card meanings.
 - [Opus Calculator](https://opuscalculator.com/agents/) `https://opuscalculator.com/mcp`
   [![Opus Calculator MCP connector](https://glama.ai/mcp/connectors/com.opuscalculator/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.opuscalculator/calculators)
   🔓 - Runs free calculators (loans, percentages, BMI, unit conversions) with exact decimals and returns the page to cite.
