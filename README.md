@@ -629,6 +629,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UXKIN](https://uxkin.com) `https://uxkin.com/mcp`
   [![UXKIN MCP connector](https://glama.ai/mcp/connectors/io.github.uxkin/uxkin/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.uxkin/uxkin)
   🔐 - Real iOS app screens, user journeys and website design systems for AI coding agents.
+- [Vela by Leefast](https://vela.leefast.com) `https://vela.leefast.com/mcp`
+  [![Vela by Leefast MCP connector](https://glama.ai/mcp/connectors/io.github.leefast-ai/vela/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leefast-ai/vela)
+  🔓 - Search 386+ React 19 and Tailwind v4 components, blocks, design tokens, and MIT standalone code templates.
 - [Verdict](https://verdict.allthepossibles.com) `https://verdict.allthepossibles.com/mcp`
   [![Verdict MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/verdict/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/verdict)
   🔓 - Six design-review tools that run before a design ships.
@@ -5310,6 +5313,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CityAlert](https://cityalert.live) `https://cityalert.live/.well-known/mcp`
   [![CityAlert MCP connector](https://glama.ai/mcp/connectors/live.cityalert/cityalert/badges/score.svg)](https://glama.ai/mcp/connectors/live.cityalert/cityalert)
   🔓 - Live public-safety incidents and safety news from 650+ official feeds; filter by city, region or bbox.
+- [Crawl by Leefast](https://crawl.leefast.com) `https://crawl.leefast.com/mcp`
+  [![Crawl by Leefast MCP connector](https://glama.ai/mcp/connectors/io.github.leefast-ai/crawl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leefast-ai/crawl)
+  🔓 - Convert public web pages to clean Markdown with token-savings analysis and same-origin site mapping.
 - [CrawlerData](https://crawlerdata.com) `https://api.crawlerdata.com/mcp`
   [![CrawlerData MCP connector](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp/badges/score.svg)](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp)
   🔐 - Google Search results with AI Overviews and their cited sources, plus News, Images, Local and Shopping data.
@@ -5685,6 +5691,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ATK Security Checks](https://atkvn.com/agent/) `https://atkvn.com/agent/mcp`
   [![ATK Security Checks MCP connector](https://glama.ai/mcp/connectors/com.atkvn/security-checks/badges/score.svg)](https://glama.ai/mcp/connectors/com.atkvn/security-checks)
   🔓 - Post-quantum TLS and certificate checks, Wazuh rules tested on a real manager, and a PHP2Shell CVE check.
+- [Audit by Leefast](https://audit.leefast.com) `https://audit.leefast.com/mcp`
+  [![Audit by Leefast MCP connector](https://glama.ai/mcp/connectors/io.github.leefast-ai/audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leefast-ai/audit)
+  🔓 - Run live Security Headers, Technical SEO, and GEO AI-readiness (robots.txt and llms.txt) audits on any URL.
 - [Auth Posture](https://auth-posture.rowb.app) `https://auth-posture.rowb.app/mcp`
   [![Auth Posture MCP connector](https://glama.ai/mcp/connectors/app.rowb.auth-posture/audit/badges/score.svg)](https://glama.ai/mcp/connectors/app.rowb.auth-posture/audit)
   🔓 - One-call domain audit: MX receiving, SPF/DMARC/DKIM spoofing protection, disposable-address risk.
