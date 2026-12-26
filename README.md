@@ -172,6 +172,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DDMarketer](https://www.ddmarketer.com) `https://www.ddmarketer.com/api/mcp`
   [![DDMarketer MCP connector](https://glama.ai/mcp/connectors/io.github.CodePhantom-1/ddmarketer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CodePhantom-1/ddmarketer-mcp)
   🔓 - Validated SaaS opportunities mined from real user complaints, scored 0-100 for intent; search and scores need no key.
+- [Depot](https://depot-sand.vercel.app) `https://depot-sand.vercel.app/v1/mcp`
+  [![Depot MCP connector](https://glama.ai/mcp/connectors/app.vercel.depot-sand/depot/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.depot-sand/depot)
+  🔑 - Agent supply endpoint: real Serper search; fetch/data/compute/verify/document mock; sandbox credit only.
 - [DexL Agents](https://agents.dexl.io) `https://agents.dexl.io/mcp`
   [![DexL Agents MCP connector](https://glama.ai/mcp/connectors/io.github.dexl-io/agents/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dexl-io/agents)
   🔓 - Pay-per-call chat models, text to speech, web search, on-chain reads and NLP tools in USDC via x402; browsing is free.
