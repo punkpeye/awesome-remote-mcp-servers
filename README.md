@@ -5884,6 +5884,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Solana Pulse](https://solana-pulse-gateway-1021990235790.us-central1.run.app) `https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp`
   [![Solana Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway)
   🔓 - Safety checks for AI agents on Solana: transaction preflight, intent matching and token safety verdicts.
+- [Spec72 Security Scanners](https://spec72.dev/security/) `https://spec72.dev/api/a2a/security-mcp`
+  [![Spec72 Security Scanners MCP connector](https://glama.ai/mcp/connectors/dev.spec72/spec72-security-scanners/badges/score.svg)](https://glama.ai/mcp/connectors/dev.spec72/spec72-security-scanners)
+  🔓 - Pre-flight security scans for MCP servers and agent skills, plus wallet and payment checks; pay per call via x402.
 - [TamingDNS](https://tamingdns.com/mcp) `https://tamingdns.com/mcp`
   [![TamingDNS MCP connector](https://glama.ai/mcp/connectors/com.tamingdns/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tamingdns/mcp)
   🔓 - Checks SPF, DKIM, DMARC, MX, MTA-STS, TLS-RPT, BIMI, DANE and DNSSEC, and analyses email headers.
