@@ -1681,6 +1681,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Aggregate](https://theaggregate.ai/mcp) `https://theaggregate.ai/mcp`
   [![The Aggregate MCP connector](https://glama.ai/mcp/connectors/ai.theaggregate/the-aggregate/badges/score.svg)](https://glama.ai/mcp/connectors/ai.theaggregate/the-aggregate)
   🔓 - LLM rankings fitted across public benchmarks: leaderboard, model profiles, comparisons and source-linked scores.
+- [Together AI (ShipOfficial)](https://shipofficial.dev/directory/together-ai/) `https://mcp.shipofficial.dev/together/mcp`
+  [![Together AI (ShipOfficial) MCP connector](https://glama.ai/mcp/connectors/dev.shipofficial/together/badges/score.svg)](https://glama.ai/mcp/connectors/dev.shipofficial/together)
+  🔓 - Unofficial Together AI server for models, fine-tunes, files, batches and chat completions.
 - [Toolbox](https://toolbox.allthepossibles.com) `https://toolbox.allthepossibles.com/mcp`
   [![Toolbox MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/toolbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/toolbox)
   🔓 - Thirteen small deterministic tools for agent builders, from CLAUDE.md lint to JWT decoding.
@@ -1808,6 +1811,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BidProwl](https://bidprowl.com/developers) `https://bidprowl.com/api/v1/mcp`
   [![BidProwl MCP connector](https://glama.ai/mcp/connectors/com.bidprowl/bidprowl/badges/score.svg)](https://glama.ai/mcp/connectors/com.bidprowl/bidprowl)
   🔓 - Search live US government surplus auctions from 26 sources, plus sold-price history and a deal score per lot.
+- [Billbee (ShipOfficial)](https://shipofficial.dev/guides/billbee-mcp-server/) `https://mcp.shipofficial.dev/billbee/mcp`
+  [![Billbee (ShipOfficial) MCP connector](https://glama.ai/mcp/connectors/dev.shipofficial/billbee/badges/score.svg)](https://glama.ai/mcp/connectors/dev.shipofficial/billbee)
+  🔓 - Unofficial Billbee server for orders, invoices, products, customers and shipments, read-only by default.
 - [BirkinBagStock](https://birkinbagstock.com) `https://birkinbagstock.com/mcp`
   [![BirkinBagStock MCP connector](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp)
   🔓 - Independent Hermès resale index: inventory, market prices, auction calendar and results.
@@ -1951,6 +1957,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PoloPan Fashion MCP](https://polopan.com) `https://mcp-server.polopan.com/mcp`
   [![PoloPan Fashion MCP connector](https://glama.ai/mcp/connectors/com.polopan.mcp-server/mcp-fashion/badges/score.svg)](https://glama.ai/mcp/connectors/com.polopan.mcp-server/mcp-fashion)
   🔓 - Shop fashion: break an outfit photo into items, get in-stock looks for an occasion and check out.
+- [Printful (ShipOfficial)](https://shipofficial.dev/guides/printful-mcp-server/) `https://mcp.shipofficial.dev/printful/mcp`
+  [![Printful (ShipOfficial) MCP connector](https://glama.ai/mcp/connectors/dev.shipofficial/printful/badges/score.svg)](https://glama.ai/mcp/connectors/dev.shipofficial/printful)
+  🔓 - Unofficial Printful server for catalog, store products, orders and cost estimates, read-only by default.
 - [ProductGuru](https://myproduct.guru/developers) `https://myproduct.guru/mcp`
   [![ProductGuru MCP connector](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup)
   🔓 - Look up a product by EAN or UPC barcode: name, brand, category, specs and official government recall notices.
@@ -2410,6 +2419,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Coldpine](https://coldpine.io/developers) `https://coldpine.io/api/mcp`
   [![Coldpine MCP connector](https://glama.ai/mcp/connectors/io.coldpine/congress-disclosures/badges/score.svg)](https://glama.ai/mcp/connectors/io.coldpine/congress-disclosures)
   🔓 - US congressional stock trades parsed from House and Senate STOCK Act filings: members, stocks, filings and filing lag.
+- [Column (ShipOfficial)](https://shipofficial.dev/directory/column/) `https://mcp.shipofficial.dev/column/mcp`
+  [![Column (ShipOfficial) MCP connector](https://glama.ai/mcp/connectors/dev.shipofficial/column/badges/score.svg)](https://glama.ai/mcp/connectors/dev.shipofficial/column)
+  🔓 - Unofficial Column server for bank accounts, transfers and counterparties, read-only by default.
 - [Compabase](https://compabase.com/mcp) `https://compabase.com/api/mcp`
   [![Compabase MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/compabase/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/compabase)
   🔓 - 3M+ Polish companies from KRS and CEIDG: financials, board members, rankings, tenders and public registries.
@@ -2538,6 +2550,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FLOPS Index](https://app.flopsindex.com/i/) `https://app.flopsindex.com/mcp`
   [![FLOPS Index MCP connector](https://glama.ai/mcp/connectors/com.flopsindex.app/flopsindex-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.flopsindex.app/flopsindex-mcp)
   🔓 - Indicative GPU rental reference prices (spot, on-demand, DePIN), refreshed every 6 hours, each with a verify URL.
+- [Flutterwave (ShipOfficial)](https://shipofficial.dev/directory/flutterwave/) `https://mcp.shipofficial.dev/flutterwave/mcp`
+  [![Flutterwave (ShipOfficial) MCP connector](https://glama.ai/mcp/connectors/dev.shipofficial/flutterwave/badges/score.svg)](https://glama.ai/mcp/connectors/dev.shipofficial/flutterwave)
+  🔓 - Unofficial Flutterwave server for transactions, refunds, settlements and transfers, read-only by default.
 - [FocusPulse](https://www.focuspulse.pro/mcp-docs.html) `https://mcp.focuspulse.pro/mcp`
   [![FocusPulse MCP connector](https://glama.ai/mcp/connectors/pro.focuspulse/focuspulse/badges/score.svg)](https://glama.ai/mcp/connectors/pro.focuspulse/focuspulse)
   🔓 - India and US news stories linked to listed companies, commodities and indices, with sources.
@@ -2613,6 +2628,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Intangible Asset Valuation](https://intangible-valuation.simonmak.com) `https://intangible-valuation.simonmak.com/api/mcp`
   [![Intangible Asset Valuation MCP connector](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/intangible-valuation/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/intangible-valuation)
   🔓 - 124+ deterministic formulas for IP, relief from royalty, MPEEM, purchase price allocation and impairment.
+- [Increase (ShipOfficial)](https://shipofficial.dev/directory/increase/) `https://mcp.shipofficial.dev/increase/mcp`
+  [![Increase (ShipOfficial) MCP connector](https://glama.ai/mcp/connectors/dev.shipofficial/increase/badges/score.svg)](https://glama.ai/mcp/connectors/dev.shipofficial/increase)
+  🔓 - Unofficial Increase server for accounts, transactions and ACH and wire transfers, read-only by default.
 - [Investboard](https://investboard.com/product/mcp) `https://app.investboard.com/mcp`
   [![Investboard MCP connector](https://glama.ai/mcp/connectors/com.investboard/investboard/badges/score.svg)](https://glama.ai/mcp/connectors/com.investboard/investboard)
   🔓 - Analyze holdings and fund overlap; two tools need no sign-in, while account tools require OAuth.
@@ -2870,6 +2888,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sector Pulse](https://sector-pulse.app) `https://sector-pulse.app/api/mcp`
   [![Sector Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse)
   🔓 - US sector rotation: 30 sector baskets ranked each session, with a daily record; history needs a key.
+- [sevDesk (ShipOfficial)](https://shipofficial.dev/guides/sevdesk-mcp-server/) `https://mcp.shipofficial.dev/sevdesk/mcp`
+  [![sevDesk (ShipOfficial) MCP connector](https://glama.ai/mcp/connectors/dev.shipofficial/sevdesk/badges/score.svg)](https://glama.ai/mcp/connectors/dev.shipofficial/sevdesk)
+  🔓 - Unofficial sevDesk server for invoices, contacts, vouchers and bank transactions, read-only by default.
 - [Sentio Connect](https://connect.sentio.xyz) `https://connect.sentio.xyz/v1/mcp`
   [![Sentio Connect MCP connector](https://glama.ai/mcp/connectors/xyz.sentio/connect/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.sentio/connect)
   🔐 - Wallet balances, token prices, portfolio value, DeFi positions and holding history across EVM chains and Sui.
