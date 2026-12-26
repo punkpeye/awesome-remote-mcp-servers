@@ -3389,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Easy Resumes](https://www.easy-resumes.com/mcp/) `https://nldpbxwszofkbzbmchrc.supabase.co/functions/v1/mcp`
+  [![Easy Resumes MCP connector](https://glama.ai/mcp/connectors/io.github.teeck111/easy-resumes-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.teeck111/easy-resumes-mcp)
+  🔐 - Read resume versions, create non-destructive tailored versions, and export LaTeX PDFs.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
