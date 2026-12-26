@@ -5601,6 +5601,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tollkit](https://tollkit.dev) `https://api.tollkit.dev/mcp`
   [![Tollkit MCP connector](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract)
   🔓 - Web pages and PDFs read in a real browser, token checks, SEC and US data; x402 pay-per-call, 3 free calls a day.
+- [ToolkitFun Document to Markdown](https://toolkit.fun/document-to-markdown) `https://toolkit.fun/mcp?mode=both`
+  [![ToolkitFun MCP connector](https://glama.ai/mcp/connectors/io.github.x2v-co/toolkit-fun/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.x2v-co/toolkit-fun)
+  🔐 🔑 - Convert PDF, Office docs (DOCX/PPTX/XLSX/EPUB/CSV), and public web URLs into clean LLM-ready Markdown, with Pro+ table/two-column reconstruction and scanned PDF OCR.
 - [ToolSnap](https://mcp.toolsnap.app) `https://mcp.toolsnap.app/mcp`
   [![ToolSnap MCP connector](https://glama.ai/mcp/connectors/app.toolsnap/toolsnap-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.toolsnap/toolsnap-mcp)
   🔓 - Deterministic page-to-text, PDF, CSV/JSON, sitemap and feed extraction; 36 of 47 tools free, x402 for the rest.
