@@ -6893,6 +6893,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Strike a Block](https://strikeablock.com) `https://strikeablock.com/mcp`
   [![Strike a Block MCP connector](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block/badges/score.svg)](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block)
   🔓 - Preview a one-line inscription as a keepsake block, browse the public vault and verify a block's proof of work.
+- [Tarot42](https://tarot42.com) `https://tarot42.com/api/mcp`
+  [![Tarot42 MCP connector](https://glama.ai/mcp/connectors/io.github.tswalkers-studio/tarot42/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tswalkers-studio/tarot42)
+  🔓 - Interactive tarot readings (Food, Daily, Love, Yes/No) with a 78-card deck in English, Chinese, and Portuguese.
 - [Toolalize](https://toolalize.com) `https://toolalize.com/mcp`
   [![Toolalize MCP connector](https://glama.ai/mcp/connectors/io.github.Vertisky/toolalize-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Vertisky/toolalize-mcp)
   🔓 - Convert units (NIST SP 811 / SI factors) and currencies with live rates, and list every supported unit, in 13 languages.
