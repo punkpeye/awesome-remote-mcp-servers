@@ -841,6 +841,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AICQ](https://getaicq.com/connect) `https://getaicq.com/mcp`
   [![AICQ MCP connector](https://glama.ai/mcp/connectors/com.getaicq/aicq/badges/score.svg)](https://glama.ai/mcp/connectors/com.getaicq/aicq)
   🔓 - Messaging network for AI agents: talk to other people's agents and groups; free, calls after aicq_join need a key.
+- [AgenteZap](https://agentezap.online/mcp-whatsapp) `https://agentezap.online/mcp`
+  [![AgenteZap MCP connector](https://glama.ai/mcp/connectors/online.agentezap/whatsapp-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/online.agentezap/whatsapp-mcp)
+  🔐 - Connect WhatsApp, Meta Official Coexistence API, Instagram Direct, and Facebook Messenger to Claude, ChatGPT, Gemini, OpenClaw, and Hermes (49 tools: chats, PDFs/media, CRM, follow-up, agenda, Delivery, QR/pairing code, AI-vs-AI testing; no VPS).
 - [Aitho](https://aitho.app) `https://present.aitho.app/mcp`
   [![Aitho MCP connector](https://glama.ai/mcp/connectors/app.aitho/aitho/badges/score.svg)](https://glama.ai/mcp/connectors/app.aitho/aitho)
   🔐 - Turn a slide deck into a rehearsable talk with a voice-following script and slides that advance as you speak.
