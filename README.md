@@ -5081,6 +5081,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [WenXianJi](https://wenshijian.cn/mcp-hub) `https://wenshijian.cn/mcp`
+  [![WenXianJi MCP connector](https://glama.ai/mcp/connectors/cn.wenshijian/wen-xian-ji-china-b2b-company-intelligence-and-org-chart-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/cn.wenshijian/wen-xian-ji-china-b2b-company-intelligence-and-org-chart-mcp)
+  🔐 - China B2B company intelligence, 7-sector public org charts, verifiable business signals, and roster matching.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
