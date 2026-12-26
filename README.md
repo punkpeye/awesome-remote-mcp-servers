@@ -2383,6 +2383,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BrinkerAdvisor Rates](https://mcp.brinkeradvisor.com/support) `https://mcp.brinkeradvisor.com/mcp`
   [![BrinkerAdvisor Rates MCP connector](https://glama.ai/mcp/connectors/com.brinkeradvisor.mcp/brinker-advisor-rates/badges/score.svg)](https://glama.ai/mcp/connectors/com.brinkeradvisor.mcp/brinker-advisor-rates)
   🔓 - Compare CD, money-market and Treasury rates from public records and build illustrative ladders.
+- [BTU Graph](https://btugraph.com) `https://btugraph.com/mcp`
+  [![BTU Graph MCP connector](https://glama.ai/mcp/connectors/com.btugraph/energy-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.btugraph/energy-directory)
+  🔓 - Search public energy companies, commodity exposures, filings, and sector graphs across global energy markets.
 - [Business Verify](https://mbiyepyh.gensparkclaw.com/docs) `https://mbiyepyh.gensparkclaw.com/mcp`
   [![Business Verify MCP connector](https://glama.ai/mcp/connectors/com.gensparkclaw.mbiyepyh/business-verify/badges/score.svg)](https://glama.ai/mcp/connectors/com.gensparkclaw.mbiyepyh/business-verify)
   🔑 - Check a US business's status, formation date and registered agent by name and state; $0.05 a call.
@@ -2768,6 +2771,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Octagon](https://octagonagents.com) `https://mcp.octagonagents.com/mcp`
   [![Octagon MCP connector](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon/badges/score.svg)](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon)
   🔐 - Private- and public-market financial research data.
+- [OilPriceAPI](https://www.oilpriceapi.com) `https://mcp.oilpriceapi.com/mcp`
+  [![OilPriceAPI MCP connector](https://glama.ai/mcp/connectors/io.github.OilpriceAPI/hosted-energy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.OilpriceAPI/hosted-energy)
+  🔓 - Query normalized energy market benchmarks, crude and gas signals, and futures curves; paid calls use an API key.
+- [OilPriceAPI Open Data Commons](https://data.oilpriceapi.com) `https://data.oilpriceapi.com/mcp`
+  [![OilPriceAPI Open Data Commons MCP connector](https://glama.ai/mcp/connectors/com.oilpriceapi/open-data-commons/badges/score.svg)](https://glama.ai/mcp/connectors/com.oilpriceapi/open-data-commons)
+  🔓 - Keyless open energy datasets, physical regime signals, and BTU Graph entity search over zero-egress R2 data.
 - [Open Economics](https://open-economics-data.knbf982hkn.chatgpt.site/en/mcp) `https://open-economics-data.knbf982hkn.chatgpt.site/api/mcp`
   [![Open Economics MCP connector](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics)
   🔓 - Find and query official Brazilian economic data with provenance.
@@ -3769,6 +3778,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UK Legislation Changes](https://uk-legal-changes.pages.dev) `https://uk-legal-changes.pages.dev/mcp`
   [![UK Legislation Changes MCP connector](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes)
   🔓 - Point-in-time amendment history for 506 UK legislation provisions across employment, equality, consumer and company law.
+- [VerifySanctions](https://verifysanctions.com) `https://verifysanctions.com/api/mcp`
+  [![VerifySanctions MCP connector](https://glama.ai/mcp/connectors/com.verifysanctions/ofac-screening/badges/score.svg)](https://glama.ai/mcp/connectors/com.verifysanctions/ofac-screening)
+  🔓 - Screen counterparties against OFAC SDN, Consolidated, and Trade CSL sanctions lists with freshness metadata.
 - [Vespper](https://www.vespper.com/) `https://mcp.vespper.com/mcp`
   [![Vespper MCP connector](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp)
   🔐 - Reads .docx files as HTML and writes edits back as native Word tracked changes.
@@ -4978,6 +4990,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NebenkostenPro](https://nebenkostenpro.de/mcp) `https://nebenkostenpro.de/mcp`
   [![NebenkostenPro MCP connector](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten/badges/score.svg)](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten)
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
+- [New England Town Watch](https://newenglandtownwatch.com) `https://newenglandtownwatch.com/api/mcp`
+  [![New England Town Watch MCP connector](https://glama.ai/mcp/connectors/com.newenglandtownwatch/municipal-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.newenglandtownwatch/municipal-data)
+  🔓 - Compare property tax rates, budgets, and fiscal filings across 1,528 New England towns in MA, CT, NH, VT, ME, RI.
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
@@ -5429,6 +5444,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MAC Address Lookup](https://mac.jasontally.com) `https://mac.jasontally.com/mcp`
   [![MAC Address Lookup MCP connector](https://glama.ai/mcp/connectors/com.jasontally.mac/mac-address-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.jasontally.mac/mac-address-lookup)
   🔓 - Find the organization behind a MAC address or OUI prefix in the complete IEEE MA-L, MA-M, MA-S, IAB, and CID registries.
+- [MachineShop.Directory](https://machineshop.directory) `https://machineshop.directory/api/mcp`
+  [![MachineShop.Directory MCP connector](https://glama.ai/mcp/connectors/directory.machineshop/cnc-sourcing/badges/score.svg)](https://glama.ai/mcp/connectors/directory.machineshop/cnc-sourcing)
+  🔓 - Search U.S. CNC machine shops by 5-axis, Swiss, EDM, AS9100, ITAR, SBA set-asides, and DLA defense sourcing.
 - [Maison de Talents](https://maisondetalents.com) `https://maisondetalents.com/api/mcp`
   [![Maison de Talents MCP connector](https://glama.ai/mcp/connectors/com.maisondetalents/maison-de-talents/badges/score.svg)](https://glama.ai/mcp/connectors/com.maisondetalents/maison-de-talents)
   🔓 - Search luxury, department-store and duty-free retail jobs in Korea, with salary benchmarks.
@@ -6516,6 +6534,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vedar](https://vedarai.ru/mcp) `https://vedarai.ru/api/mcp`
   [![Vedar MCP connector](https://glama.ai/mcp/connectors/ru.vedarai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ru.vedarai/mcp)
   🔓 - Kamchatka travel: live tours and availability, safety alerts, weather, stays and trip plans.
+- [VerifyCarrier](https://verifycarrier.com) `https://mcp.verifycarrier.com/mcp`
+  [![VerifyCarrier MCP connector](https://glama.ai/mcp/connectors/com.verifycarrier/fmcsa-vetting/badges/score.svg)](https://glama.ai/mcp/connectors/com.verifycarrier/fmcsa-vetting)
+  🔓 - Verify U.S. trucking carriers via FMCSA authority, safety ratings, insurance filings, and fleet inspection data.
 - [ViaFrei](https://viafrei.de) `https://mcp.viafrei.de/mcp`
   [![ViaFrei MCP connector](https://glama.ai/mcp/connectors/de.viafrei.mcp/via-frei/badges/score.svg)](https://glama.ai/mcp/connectors/de.viafrei.mcp/via-frei)
   🔓 - Germany's open mobility data: Autobahn traffic, DB trains, local transit, fuel, EV charging, parking and DWD warnings.
