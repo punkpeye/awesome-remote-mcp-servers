@@ -2314,6 +2314,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Polymarket & Kalshi Tracker](https://apify.com/kesar_chen/prediction-markets-tracker) `https://mcp.apify.com/?tools=kesar_chen/prediction-markets-tracker`
+  [![Polymarket & Kalshi Tracker MCP connector](https://glama.ai/mcp/connectors/io.github.ClaymanTwinkle/prediction-markets-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ClaymanTwinkle/prediction-markets-tracker)
+  🔐 - Track unified Polymarket and Kalshi prediction market odds, spreads, liquidity, volume and probability shifts.
+- [SEC EDGAR & Form 4 Insider Monitor](https://apify.com/kesar_chen/sec-edgar-filings-monitor) `https://mcp.apify.com/?tools=kesar_chen/sec-edgar-filings-monitor`
+  [![SEC EDGAR & Form 4 Insider Monitor MCP connector](https://glama.ai/mcp/connectors/io.github.ClaymanTwinkle/sec-edgar-filings-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ClaymanTwinkle/sec-edgar-filings-monitor)
+  🔐 - Monitor SEC 10-K/10-Q/8-K filings and Form 4 open-market insider purchases (Code P/S) with clean filing text.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -5117,6 +5123,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FERS: structural finite-element analysis](https://ferscloud.com/mcp) `https://ferscloud.com/api/mcp`
   [![FERS: structural finite-element analysis MCP connector](https://glama.ai/mcp/connectors/com.ferscloud/fers/badges/score.svg)](https://glama.ai/mcp/connectors/com.ferscloud/fers)
   🔐 - Builds and checks structural FE models (beams, frames, trusses, plates, Eurocode 3) that solve in your browser.
+- [Google Patents Monitor](https://apify.com/kesar_chen/google-patents-monitor) `https://mcp.apify.com/?tools=kesar_chen/google-patents-monitor`
+  [![Google Patents Monitor MCP connector](https://glama.ai/mcp/connectors/io.github.ClaymanTwinkle/google-patents-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ClaymanTwinkle/google-patents-monitor)
+  🔐 - Search US/EP/WO Google Patents with full Independent Claim 1, exact citation counts, legal status and PDF links.
 - [Ithy Research Library](https://ithy.com/connect) `https://ithy.com/mcp`
   [![Ithy Research Library MCP connector](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library/badges/score.svg)](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library)
   🔓 - Search and read public AI-assisted articles with source links and original/revision dates; no login or generation.
@@ -5246,9 +5255,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Apify Scraping Toolbox](https://apify.com/travelmonitorlab) `https://adagasolutions.lu/mcp`
   [![Adaga solutions — Data APIs Toolbox MCP connector](https://glama.ai/mcp/connectors/io.github.jeffreyturov-dev/adaga-solutions-toolbox/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jeffreyturov-dev/adaga-solutions-toolbox)
   🔓 - 13 pay-per-event data APIs: local AI-presence audits, Google Maps, TikTok, LinkedIn, reviews, fuel, AEO.
+- [App Store, Google Play & Steam Reviews + ASO](https://apify.com/kesar_chen/app-store-reviews-scraper) `https://mcp.apify.com/?tools=kesar_chen/app-store-reviews-scraper,kesar_chen/google-play-reviews-scraper,kesar_chen/steam-reviews-scraper,kesar_chen/aso-keyword-rank-tracker,kesar_chen/app-top-charts-tracker`
+  [![App Store, Google Play & Steam Reviews + ASO MCP connector](https://glama.ai/mcp/connectors/io.github.ClaymanTwinkle/app-store-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ClaymanTwinkle/app-store-intelligence)
+  🔐 - Pull App Store (184 stores, past 500 RSS cap), Google Play & Steam reviews, star histograms, ASO ranks and top charts.
 - [AppClap](https://app-clap.com) `https://mcp.app-clap.com/mcp`
   [![AppClap MCP connector](https://glama.ai/mcp/connectors/com.app-clap/appclap/badges/score.svg)](https://glama.ai/mcp/connectors/com.app-clap/appclap)
   🔓 - Search 8,600+ web apps by need, ranked purely by fit, with prices and features checked on each vendor's own site.
+- [Apple Podcasts & RSS Host Emails Monitor](https://apify.com/kesar_chen/apple-podcasts-monitor) `https://mcp.apify.com/?tools=kesar_chen/apple-podcasts-monitor`
+  [![Apple Podcasts & RSS Host Emails Monitor MCP connector](https://glama.ai/mcp/connectors/io.github.ClaymanTwinkle/apple-podcasts-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ClaymanTwinkle/apple-podcasts-monitor)
+  🔐 - Search Apple Podcasts & RSS feeds for direct host emails (filtering Acast/Anchor proxy aliases) and transcripts.
 - [AppPage.net](https://apppage.net/developers) `https://apppage.net/mcp`
   [![AppPage.net MCP connector](https://glama.ai/mcp/connectors/net.apppage/app-data/badges/score.svg)](https://glama.ai/mcp/connectors/net.apppage/app-data)
   🔓 - Google Play and App Store search, app details, reviews, charts and privacy labels; app websites with privacy pages.
