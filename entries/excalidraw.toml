@@ -1,0 +1,9 @@
+name = "Excalidraw"
+vendor = "Excalidraw"
+endpoint = "https://mcp.excalidraw.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/excalidraw/excalidraw-mcp"
+category = "design"
+blurb = "Draws hand-drawn style diagrams in the chat."
+official = true
