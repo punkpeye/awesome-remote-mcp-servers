@@ -5815,6 +5815,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Odile Gate MCP connector](https://glama.ai/mcp/connectors/com.odilelabs/gate/badges/score.svg)](https://glama.ai/mcp/connectors/com.odilelabs/gate)
   🔓 - Gateway for the API your AI agent calls: per-app keys, allowed calls, loop breaker, approvals and an audit log.
 - [OMG Security](https://security.getomg.dev/mcp-security) `https://security.getomg.dev/mcp`
+  [![OMG Security MCP connector](https://glama.ai/mcp/connectors/dev.getomg/security/badges/score.svg)](https://glama.ai/mcp/connectors/dev.getomg/security)
   🔓 - Real-time CVE, CISA KEV/EPSS triage, 52-ecosystem install-time malware detection, lockfile policy evaluation, and Fix-PR remediation.
 - [Onchain Diary](https://theonchaindiary.com) `https://theonchaindiary.com/api/mcp`
   [![Onchain Diary MCP connector](https://glama.ai/mcp/connectors/com.theonchaindiary/onchain-diary-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.theonchaindiary/onchain-diary-mcp-server)
