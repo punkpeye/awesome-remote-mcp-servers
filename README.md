@@ -252,6 +252,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Quietforge x402 Tools](https://quietforge-studio.pages.dev/docs-api/#mcp) `https://qf-api.quietforge-studio.workers.dev/mcp`
   [![Quietforge x402 Tools MCP connector](https://glama.ai/mcp/connectors/io.github.quietforgestudio/x402-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.quietforgestudio/x402-tools)
   🔓 - Search a health-probed directory of x402 APIs, probe one, and read aggregate 24h on-chain USDC settlement.
+- [QuSou](https://qusou.app/developers) `https://qusou.app/mcp`
+  [![QuSou MCP connector](https://glama.ai/mcp/connectors/app.qusou/telegram-search/badges/score.svg)](https://glama.ai/mcp/connectors/app.qusou/telegram-search)
+  🔓 - Search 625K+ public Telegram channels and 72M+ posts with 20 tools for trends, scam checks, leads and delta watch.
 - [QVeris](https://qveris.ai) `https://mcp.qveris.ai/mcp`
   [![QVeris MCP connector](https://glama.ai/mcp/connectors/io.github.QVerisAI/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.QVerisAI/mcp)
   🔐 - Find professional data services and tools, check what they cover, call them and audit usage.
