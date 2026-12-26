@@ -890,6 +890,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![formcarry MCP connector](https://glama.ai/mcp/connectors/com.formcarry.mcp/formcarry/badges/score.svg)](https://glama.ai/mcp/connectors/com.formcarry.mcp/formcarry)
   🔐 - Set up form handling for your site (email alerts, auto replies, webhooks) and query submissions.
 - [GramCrew](https://gramcrew.com) `https://mcp.gramcrew.com/mcp`
+  [![GramCrew MCP connector](https://glama.ai/mcp/connectors/com.gramcrew/gramcrew/badges/score.svg)](https://glama.ai/mcp/connectors/com.gramcrew/gramcrew)
   🔐 - Connect your Telegram accounts to Claude, ChatGPT, and other MCP AI tools with per-chat access control, Spaces, safety filters, and draft-first replies.
 - [Groundmail](https://groundmail.dev) `https://mcp.groundmail.dev/mcp`
   [![Groundmail MCP connector](https://glama.ai/mcp/connectors/io.github.Groundmail/groundmail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Groundmail/groundmail)
