@@ -771,6 +771,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lium](https://docs.lium.io/developers/mcp) `https://docs.lium.io/mcp`
   [![Lium MCP connector](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs)
   🔓 - Search and read the docs of Lium, a GPU rental marketplace: rent GPU pods by the second via CLI, SDK or REST API.
+- [M365 Tenant Lookup](https://tcp123.uk/tools/m365-tenant-lookup/) `https://tcp123.uk/mcp/m365-tenant-lookup`
+  [![M365 Tenant Lookup MCP connector](https://glama.ai/mcp/connectors/uk.tcp123/m365-tenant-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/uk.tcp123/m365-tenant-lookup)
+  🔓 - Find a domain's Microsoft 365 / Entra ID tenant ID and sign-in type, check M365 DNS records and write MSAL config.
 - [NetActuate](https://netactuate.com) `https://netactuate.com/mcp`
   [![NetActuate MCP connector](https://glama.ai/mcp/connectors/com.netactuate/net-actuate/badges/score.svg)](https://glama.ai/mcp/connectors/com.netactuate/net-actuate)
   🔓 - Read-only answers from NetActuate's published network data: data centers, compliance, exchanges, products and pricing.
@@ -5754,6 +5757,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Front Sentinel](https://frontsentinel.com/mcp) `https://frontsentinel.com/mcp`
   [![Front Sentinel MCP connector](https://glama.ai/mcp/connectors/com.frontsentinel/domain-security/badges/score.svg)](https://glama.ai/mcp/connectors/com.frontsentinel/domain-security)
   🔓 - Read-only dApp and website domain checks: registrar and registry locks, DNSSEC, CAA, SRI, SEAL DNS & Registrar controls.
+- [Go-Live Check](https://tcp123.uk/tools/go-live-check/) `https://tcp123.uk/mcp/go-live-check`
+  [![Go-Live Check MCP connector](https://glama.ai/mcp/connectors/uk.tcp123/go-live-check/badges/score.svg)](https://glama.ai/mcp/connectors/uk.tcp123/go-live-check)
+  🔓 - Score a website's launch readiness out of 100: HTTPS, security headers, CSP, DNSSEC, CAA, with paste-ready fixes.
 - [HallucC](https://aihcc.cloud) `https://aihcc.cloud/mcp`
   [![HallucC MCP connector](https://glama.ai/mcp/connectors/io.github.fredyee/hallucc/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fredyee/hallucc)
   🔓 - Claim-by-claim AI hallucination detection with sources, agent trajectory verification, and prompt-injection guard.
