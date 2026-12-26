@@ -3065,6 +3065,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WhereItGoes](https://whereitgoes.money/connect-ai) `https://api.whereitgoes.money/api/mcp`
   [![WhereItGoes MCP connector](https://glama.ai/mcp/connectors/money.whereitgoes/portfolio/badges/score.svg)](https://glama.ai/mcp/connectors/money.whereitgoes/portfolio)
   🔐 - Your own crypto portfolio across exchanges and wallets: holdings, history, FIFO P&L, fees and income. Read-only.
+- [WIMM.my](https://wimm.my/?utm_source=awesome-remote-mcp&utm_campaign=retailbox-pilot) `https://wimm.my/api/mcp`
+  [![WIMM.my MCP connector](https://glama.ai/mcp/connectors/my.wimm/wimm/badges/score.svg)](https://glama.ai/mcp/connectors/my.wimm/wimm)
+  🔐 - Multi-currency personal finance: import bank statements, search transactions, set budgets, break down spending.
 - [XFINLAB Intelligence](https://www.xfinlab.com/intelligence-api.html) `https://api.xfinlab.com/api/mcp`
   [![XFINLAB Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab)
    🔓 - Market events, FinBERT sentiment, technical analysis, and AI news intelligence feeds; tools need a free API key.
