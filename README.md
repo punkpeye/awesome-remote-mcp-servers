@@ -6579,6 +6579,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Atako](https://docs.atako.ai/developers/mcp/overview) `https://api.atako.ai/mcp`
   [![Atako MCP connector](https://glama.ai/mcp/connectors/ai.atako/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.atako/mcp)
   🔑 - Run your company's AI agents: chat, projects and kanban, files, integrations, email and webhooks.
+- [AtlasPad](https://atlaspad.ai) `https://atlaspad.ai/mcp`
+  [![AtlasPad MCP connector](https://glama.ai/mcp/connectors/ai.atlaspad/atlaspad/badges/score.svg)](https://glama.ai/mcp/connectors/ai.atlaspad/atlaspad)
+  🔐 - Shared visual workspace for AI agents with persistent boards, Mermaid diagrams, tables, and anchored decisions.
 - [BCD](https://bcd.snack-wrap.com) `https://bcd.snack-wrap.com/mcp`
   [![BCD MCP connector](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd/badges/score.svg)](https://glama.ai/mcp/connectors/com.snack-wrap.bcd/bcd)
   🔐 - Use your own Mac, Windows or Linux computer from ChatGPT or Claude: files, shell commands and documents.
