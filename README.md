@@ -260,7 +260,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search a registry of agent skills and MCP servers, run them for real with traces, and hire proven agents for USDC.
 - [RunAIAPI](https://runaiapi.com/mcp) `https://runaiapi.com/api/mcp`
   [![RunAIAPI MCP connector](https://glama.ai/mcp/connectors/com.runaiapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.runaiapi/mcp)
-  🔑 - Pay-as-you-go AI API for 47 chat, image, video and TTS models (Claude, Codex, Seedance, Kling) with 0% top-up fee.
+  🔓 - Free model & cost discovery; Bearer key runs 47 chat, image, video & TTS models (Claude, Seedance, Kling), 0% fee.
 - [ScorpTech x402 Tools](https://scorptech.it.com/api/x402/docs) `https://scorptech.it.com/api/x402/mcp`
   [![ScorpTech x402 Tools MCP connector](https://glama.ai/mcp/connectors/com.it.scorptech/x402/badges/score.svg)](https://glama.ai/mcp/connectors/com.it.scorptech/x402)
   🔓 - 1,012 pay-per-call tools: web data, SEO, security, OSINT, SEC filings and Solana/EVM lookups; USDC via x402.
