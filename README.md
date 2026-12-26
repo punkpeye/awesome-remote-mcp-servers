@@ -4754,6 +4754,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [send21](https://send21.io) `https://send21.io/mcp`
   [![send21 MCP connector](https://glama.ai/mcp/connectors/io.github.send21io/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.send21io/mcp)
   🔓 - Prepares non-custodial payment drafts and pay links; payer signs in their own wallet.
+- [Settle Watch](https://settlewatch.com) `https://api.settlewatch.com/mcp`
+  [![Settle Watch MCP connector](https://glama.ai/mcp/connectors/io.github.benmcalillycreative/settle-watch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benmcalillycreative/settle-watch)
+  🔓 - Check an x402, MPP or L402 seller before an agent pays: uptime, price against its listing, and payout-wallet proof.
 - [spendctl](https://spendctl.dev) `https://mcp.spendctl.dev/mcp`
   [![spendctl MCP connector](https://glama.ai/mcp/connectors/dev.spendctl/spendctl/badges/score.svg)](https://glama.ai/mcp/connectors/dev.spendctl/spendctl)
   🔓 - Login-free sandbox of the spendctl sidecar: budgets, allowlists, human approvals and receipts for mock x402/MPP APIs.
