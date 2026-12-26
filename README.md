@@ -4643,6 +4643,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StudioSphere Pulse](https://pulse.studiosphere.space) `https://mcp.studiosphere.space/mcp`
   [![StudioSphere Pulse MCP connector](https://glama.ai/mcp/connectors/space.studiosphere/pulse/badges/score.svg)](https://glama.ai/mcp/connectors/space.studiosphere/pulse)
   🔓 - Audio analysis for authorized public URLs: BPM, musical key, and waveform peaks.
+- [TeleQ TV](https://teleq.online/ai/) `https://relay.teleq.online/mcp`
+  [![TeleQ TV MCP connector](https://glama.ai/mcp/connectors/io.github.max4et/teleq/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.max4et/teleq)
+  🔐 - Show slides, recipes, dashboards, photos, maps, and videos on Android TV or a browser screen, with layout snapshots.
 - [TranscriptAPI](https://transcriptapi.io/mcp) `https://api.transcriptapi.io/mcp`
   [![TranscriptAPI MCP connector](https://glama.ai/mcp/connectors/io.transcriptapi/youtube-transcript/badges/score.svg)](https://glama.ai/mcp/connectors/io.transcriptapi/youtube-transcript)
   🔓 - YouTube transcripts with timestamps, plus video search, channel uploads and playlists. Calls need a free API key.
