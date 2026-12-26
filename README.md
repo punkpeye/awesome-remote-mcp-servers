@@ -4861,6 +4861,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stellary](https://stellary.co) `https://api.stellary.co/mcp`
   [![Stellary MCP connector](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management)
   🔐 - Project boards, a cockpit and governed agent missions.
+- [Tixio](https://tixio.io) `https://mcp.tixio.io/mcp`
+  [![Tixio MCP connector](https://glama.ai/mcp/connectors/io.tixio/tixio/badges/score.svg)](https://glama.ai/mcp/connectors/io.tixio/tixio)
+  🔐 - Find, create and update tasks, chat messages, CRM records and wiki pages in your Tixio workspace.
 - [TrackingTime](https://trackingtime.co) `https://mcp.trackingtime.co/mcp`
   [![TrackingTime MCP connector](https://glama.ai/mcp/connectors/io.github.TrackingTime/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TrackingTime/mcp-server)
   🔐 - Start and stop timers, log time and report on hours, projects, tasks and customers.
