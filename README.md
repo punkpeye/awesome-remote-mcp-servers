@@ -5117,6 +5117,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FERS: structural finite-element analysis](https://ferscloud.com/mcp) `https://ferscloud.com/api/mcp`
   [![FERS: structural finite-element analysis MCP connector](https://glama.ai/mcp/connectors/com.ferscloud/fers/badges/score.svg)](https://glama.ai/mcp/connectors/com.ferscloud/fers)
   🔐 - Builds and checks structural FE models (beams, frames, trusses, plates, Eurocode 3) that solve in your browser.
+- [Financial AI®](https://thefinancial.ai) `https://thefinancial.ai/api/finai-mcp`
+  [![Financial AI® MCP connector](https://glama.ai/mcp/connectors/ai.thefinancial/financial-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.thefinancial/financial-ai)
+  🔐 - Company research, proprietary forecasts, stock screens and strategy backtests across stocks, ETFs, options and crypto.
 - [Ithy Research Library](https://ithy.com/connect) `https://ithy.com/mcp`
   [![Ithy Research Library MCP connector](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library/badges/score.svg)](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library)
   🔓 - Search and read public AI-assisted articles with source links and original/revision dates; no login or generation.
