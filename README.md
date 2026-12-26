@@ -5601,6 +5601,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tollkit](https://tollkit.dev) `https://api.tollkit.dev/mcp`
   [![Tollkit MCP connector](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract)
   🔓 - Web pages and PDFs read in a real browser, token checks, SEC and US data; x402 pay-per-call, 3 free calls a day.
+- [ToolsIntel](https://toolsintel.com/ai-tool-pricing-index/) `https://toolsintel.com/mcp`
+  [![ToolsIntel MCP connector](https://glama.ai/mcp/connectors/com.toolsintel/toolsintel/badges/score.svg)](https://glama.ai/mcp/connectors/com.toolsintel/toolsintel)
+  🔓 - Search AI tools and software and get starting prices and pricing models from the ToolsIntel pricing index.
 - [ToolSnap](https://mcp.toolsnap.app) `https://mcp.toolsnap.app/mcp`
   [![ToolSnap MCP connector](https://glama.ai/mcp/connectors/app.toolsnap/toolsnap-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.toolsnap/toolsnap-mcp)
   🔓 - Deterministic page-to-text, PDF, CSV/JSON, sitemap and feed extraction; 36 of 47 tools free, x402 for the rest.
