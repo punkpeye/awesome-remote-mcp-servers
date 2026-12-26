@@ -4768,6 +4768,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stripe](https://stripe.com) `https://mcp.stripe.com`
   [![Stripe MCP connector](https://glama.ai/mcp/connectors/com.stripe/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.stripe/mcp)
   🔐 - Manage Stripe customers, products, prices, invoices, and payments.
+- [Swap Ripper](https://swapripper.com) `https://swapripper.com/mcp`
+  [![Swap Ripper MCP connector](https://glama.ai/mcp/connectors/io.github.swapripper/swap-ripper/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.swapripper/swap-ripper)
+  🔓 - Capped cross-chain AI agent payments and x402 wallet refueling across 25+ chains (0.2% fee, free test: true mode).
 - [Teppi](https://teppi.xyz) `https://api.teppi.xyz/mcp`
   [![Teppi MCP connector](https://glama.ai/mcp/connectors/xyz.teppi/teppi/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.teppi/teppi)
   🔓 - Before paying an x402 endpoint or MCP server, read what paying it delivered: checked, signed, reproducible.
