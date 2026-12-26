@@ -2449,6 +2449,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DFX Intelligence](https://dfxintel.com/agents) `https://exchange-production-9123.up.railway.app/mcp/core?c=dir-awremote`
   [![DFX Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.Capital-W-Holdings/us-property-parcel-real-estate-debt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Capital-W-Holdings/us-property-parcel-real-estate-debt)
   🔓 - Private credit for agents: BDC lenders, borrowers, marks, spreads and maturities, cited to SEC filings.
+- [DHI-AI: Bursa Malaysia Company Data](https://my-mcp.dhi-ai.com/account/docs) `https://my-mcp.dhi-ai.com/mcp`
+  [![DHI-AI: Bursa Malaysia Company Data MCP connector](https://glama.ai/mcp/connectors/com.dhi-ai/bursa-malaysia-announcements/badges/score.svg)](https://glama.ai/mcp/connectors/com.dhi-ai/bursa-malaysia-announcements)
+  🔐 - Bursa Malaysia (KLSE) listed companies: announcements and their full text, company profiles, PATAMI, audit opinions, PN17 status and director changes.
 - [DokladBot](https://dokladbot.cz/funkce/ai-asistent) `https://dokladbot.cz/api/mcp`
   [![DokladBot MCP connector](https://glama.ai/mcp/connectors/cz.dokladbot/dokladbot/badges/score.svg)](https://glama.ai/mcp/connectors/cz.dokladbot/dokladbot)
   🔐 - Czech accounting for freelancers: invoices, VAT summaries, tax deadlines, bank transactions and data box envelopes.
