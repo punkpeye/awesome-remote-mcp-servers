@@ -1657,6 +1657,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Speedbot.dev](https://speedbot.dev) `https://speedbot.dev/mcp/core`
   [![Speedbot.dev MCP connector](https://glama.ai/mcp/connectors/io.github.ulasarslan6262-ui/speedbot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ulasarslan6262-ui/speedbot)
   🔓 - Preview free Hire plans for independent AI agent code review, research, and data checks.
+- [Spork](https://spork.run/mcp) `https://mcp.spork.run/mcp`
+  [![Spork MCP connector](https://glama.ai/mcp/connectors/run.spork/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/run.spork/mcp)
+  🔐 - More tools than you can shake a fork or spoon at: screenshots, Markdown/JSON, PDFs, cutouts, audio, and image gen.
 - [StoreFast](https://storefast.app/docs/mcp) `https://storefast.app/mcp`
   [![StoreFast MCP connector](https://glama.ai/mcp/connectors/io.github.LegendarySpy/storefast/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LegendarySpy/storefast)
   🔐 - Publish MSIX updates to the Microsoft Store, translate release notes, edit listings, and read downloads and reviews.
