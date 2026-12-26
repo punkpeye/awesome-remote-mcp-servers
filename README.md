@@ -2314,6 +2314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [FilingFeed](https://filingfeed.pulauberapi.workers.dev) `https://filingfeed.pulauberapi.workers.dev/mcp`
+  [![FilingFeed MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/filingfeed-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/filingfeed-x402)
+  🔓 - Structured SEC EDGAR filings (10-K/10-Q/8-K/Form 4), normalized US-GAAP XBRL financials, and US Federal Register regulatory search ($0.002–$0.003 via x402 Base USDC or prepaid USDC key).
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -5661,6 +5664,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
+- [AgentGuard](https://agentguard.pulauberapi.workers.dev) `https://agentguard.pulauberapi.workers.dev/mcp`
+  [![AgentGuard MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentguard-x402)
+  🔓 - MCP tool-poisoning & rug-pull scanner, x402 payment auditor, webpage prompt-injection sanitizer, and A2A handoff QA ($0.001–$0.005 via x402 Base USDC or prepaid USDC key).
+- [AgentProof](https://agentproof.pulauberapi.workers.dev) `https://agentproof.pulauberapi.workers.dev/mcp`
+  [![AgentProof MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentproof-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentproof-x402)
+  🔓 - Ed25519 cryptographic web attestation, A2A JSON notary receipts, and signed URL diff oracle ($0.002–$0.005 via x402 Base USDC).
 - [attest](https://attest.rta.lat) `https://attest.rta.lat/mcp`
   [![attest MCP connector](https://glama.ai/mcp/connectors/io.github.mrpkk/attest/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mrpkk/attest)
   🔓 - Verifies AI agent artifacts against JSON Schema and catches positional prompt injection.
@@ -5832,6 +5841,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Phishunt](https://phishunt.io) `https://mcp.phishunt.io/`
   [![Phishunt MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/phishunt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/phishunt)
   🔓 - Public phishing-domain feed: check a domain, search detections by brand, and pivot on campaigns and certs.
+- [PkgShield](https://pkgshield.pulauberapi.workers.dev) `https://pkgshield.pulauberapi.workers.dev/mcp`
+  [![PkgShield MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/pkgshield-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/pkgshield-x402)
+  🔓 - Pre-install npm & PyPI supply-chain auditor: Google OSV CVEs & malware advisories, typosquatting detection, and install-hook analysis ($0.001–$0.003 via x402 Base USDC or prepaid USDC key).
 - [Preflight](https://preflight.allthepossibles.com) `https://preflight.allthepossibles.com/mcp`
   [![Preflight MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/preflight/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/preflight)
   🔓 - Scans an MCP server for security gaps before your agent connects.
