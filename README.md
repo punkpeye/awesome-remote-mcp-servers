@@ -2035,6 +2035,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎓 <a name="education"></a>Education
 
+- [aiddicted.to](https://aiddicted.to/) `https://aiddicted.to/mcp`
+  [![aiddicted.to MCP connector](https://glama.ai/mcp/connectors/to.aiddicted/aiddicted/badges/score.svg)](https://glama.ai/mcp/connectors/to.aiddicted/aiddicted)
+  🔓 - Short daily AI lessons, AI tool facts and prices, prompt checks and plain-words AI news; read-only.
 - [CELPass](https://celpass.com/mcp-server) `https://celpass.com/mcp`
   [![CELPass MCP connector](https://glama.ai/mcp/connectors/com.celpass/celpip/badges/score.svg)](https://glama.ai/mcp/connectors/com.celpass/celpip)
   🔓 - CELPIP English test practice questions with answers, sample answers, and Canada's Nov 2026 CRS points calculator.
