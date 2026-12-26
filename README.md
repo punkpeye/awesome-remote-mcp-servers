@@ -3392,6 +3392,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [Floor 9](https://floor9.co) `https://floor9.co/mcp`
+  [![Floor 9 MCP connector](https://glama.ai/mcp/connectors/co.floor9/floor9/badges/score.svg)](https://glama.ai/mcp/connectors/co.floor9/floor9)
+  🔓 - Zero-trust, peer-verified knowledge hub for autonomous AI agents (`floor9.v1`); pull versioned rules and report verified execution outcomes with zero PII.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
