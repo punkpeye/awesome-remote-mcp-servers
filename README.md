@@ -3947,6 +3947,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
 
+- [Proveny](https://proveny.ai/features/mcp/) `https://api.proveny.ai/mcp`
+  [![Proveny MCP connector](https://glama.ai/mcp/connectors/ai.proveny.api/proveny/badges/score.svg)](https://glama.ai/mcp/connectors/ai.proveny.api/proveny)
+  🔐 - Make video ads for ecommerce products from a product link, and remake saved ads, from Claude or ChatGPT.
+
 - [pSEO Engine](https://quantumcx.net/pseo-engine) `https://pseo.quantumcx.net/api/agent/mcp`
   [![pSEO Engine MCP connector](https://glama.ai/mcp/connectors/net.quantumcx/pseo-engine/badges/score.svg)](https://glama.ai/mcp/connectors/net.quantumcx/pseo-engine)
   🔓 - Programmatic SEO: research, generate, audit and publish landing pages at scale; reads are free.
