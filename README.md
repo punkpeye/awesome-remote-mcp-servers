@@ -471,6 +471,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [betterimage.io](https://betterimage.io/mcp) `https://betterimage.io/mcp`
   [![betterimage.io MCP connector](https://glama.ai/mcp/connectors/io.betterimage/betterimage/badges/score.svg)](https://glama.ai/mcp/connectors/io.betterimage/betterimage)
   🔓 - Social cards and OG images from designed templates or any page URL, plus link-preview checks.
+- [VideoBGRemover](https://videobgremover.pro) `https://videobgremover.pro/mcp`
+  [![VideoBGRemover MCP connector](https://glama.ai/mcp/connectors/pro.videobgremover/videobgremover/badges/score.svg)](https://glama.ai/mcp/connectors/pro.videobgremover/videobgremover)
+  🔓 - Estimate AI video background removal credits, diagnose transparent WebM/PNG alpha workflows, and plan AI video privacy blur presets.
 - [Canva](https://canva.com) `https://mcp.canva.com/mcp`
   [![Canva MCP connector](https://glama.ai/mcp/connectors/com.canva.mcp/canva/badges/score.svg)](https://glama.ai/mcp/connectors/com.canva.mcp/canva)
   🔐 - Create, edit, and export Canva designs.
