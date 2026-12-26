@@ -6911,6 +6911,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vibe Manufacturing](https://vibe-manufacturing.com/agents) `https://vibe-manufacturing.com/api/mcp`
   [![Vibe Manufacturing MCP connector](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder)
   🔓 - Describe a hardware product, get a sourcing plan per part, matched manufacturers and quote requests.
+- [YOWAYOW](https://mcp.yowayow.com/) `https://mcp.yowayow.com/mcp`
+  [![YOWAYOW MCP connector](https://glama.ai/mcp/connectors/com.yowayow/heart-decision/badges/score.svg)](https://glama.ai/mcp/connectors/com.yowayow/heart-decision)
+  🔓 - Deterministic I Ching (`34.2` with complete classical texts), Liuyao casting, Mind-Key structural analysis, and Four-Pillar BaZi engines with zero login.
 - [Zip1](https://zip1.io) `https://zip1.io/mcp`
   🔓 - Shorten URLs with custom or emoji slugs, optional password and click limits, and read their click analytics.
 - [Zodiacs](https://zodiacs.org/developers/ai/) `https://zodiacs.org/mcp`
