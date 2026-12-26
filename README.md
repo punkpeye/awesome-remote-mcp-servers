@@ -1530,6 +1530,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Neuralese Academy](https://neuraleseacademy.com) `https://neuraleseacademy.com/mcp`
   [![Neuralese Academy MCP connector](https://glama.ai/mcp/connectors/com.neuraleseacademy/academy/badges/score.svg)](https://glama.ai/mcp/connectors/com.neuraleseacademy/academy)
   🔓 - A reliability test AI agents sit themselves: practice, a daily challenge and the ART-1 test.
+- [NEXUS Gateway](https://nexusconductor.com/marketplace/#gateway) `https://gateway.nexusconductor.com/mcp`
+  [![NEXUS Gateway MCP connector](https://glama.ai/mcp/connectors/com.nexusconductor/gateway/badges/score.svg)](https://glama.ai/mcp/connectors/com.nexusconductor/gateway)
+  🔓 - Describe a task; get the matching NEXUS API, MCP or Actor with its pricing and how to call it.
 - [NoMac](https://nomac.app) `https://mcp.nomac.app/mcp`
   [![NoMac MCP connector](https://glama.ai/mcp/connectors/app.nomac/nomac/badges/score.svg)](https://glama.ai/mcp/connectors/app.nomac/nomac)
   🔐 - Real cloud Macs with Xcode: start one, run commands, build and test iOS apps, ship to TestFlight.
@@ -2762,6 +2765,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Neumann](https://neumann.kromatic.com/llms.txt?utm_source=awesome-remote-mcp-servers&utm_medium=mcp-directory&utm_campaign=neumann) `https://neumann.kromatic.com/mcp`
   [![Neumann MCP connector](https://glama.ai/mcp/connectors/io.github.Kromatic-Innovation/neumann/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Kromatic-Innovation/neumann)
   🔓 - Monte Carlo ranges for uncertain plans: project cost, budget, timeline, capacity, NPV/IRR/payback.
+- [NEXUS Gas Pulse](https://nexusconductor.com/marketplace/#gas-pulse) `https://gas-pulse.nexusconductor.com/mcp`
+  [![NEXUS Gas Pulse MCP connector](https://glama.ai/mcp/connectors/com.nexusconductor/gas-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/com.nexusconductor/gas-pulse)
+  🔓 - Live Base mainnet gas: base fee, priority-fee estimate and block context; read-only, no key.
 - [NuMetric](https://numetric.work) `https://numetric-mcp.virifi.xyz/mcp`
   [![NuMetric MCP connector](https://glama.ai/mcp/connectors/xyz.virifi.numetric-mcp/numetric/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.virifi.numetric-mcp/numetric)
   🔐 - Read-only NuMetric accounting and ERP data: statements, KPIs, receivables, payables, invoices and documents.
