@@ -4212,6 +4212,11 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [seodata.dev](https://www.seodata.dev/mcp) `https://mcp.seodata.dev/mcp`
   [![seodata.dev MCP connector](https://glama.ai/mcp/connectors/dev.seodata/keywords/badges/score.svg)](https://glama.ai/mcp/connectors/dev.seodata/keywords)
   🔓 - Google search volume, CPC, competition and similar keywords for 50+ countries.
+
+- [seopop](https://seopop.io) `https://seopop.io/mcp`
+  [![seopop MCP connector](https://glama.ai/mcp/connectors/io.github.seopop/seo-pop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.seopop/seo-pop)
+  🔐 - SEO and AI search: site audits, keywords, backlinks, rank tracking, AI mentions and Google Maps rank grids.
+
 - [SEO·AEO·GEO](https://seoaeogeo.app/agents) `https://seoaeogeo.app/mcp`
   [![SEO·AEO·GEO MCP connector](https://glama.ai/mcp/connectors/app.seoaeogeo/seo-aeo-geo/badges/score.svg)](https://glama.ai/mcp/connectors/app.seoaeogeo/seo-aeo-geo)
   🔓 - Audit a URL for SEO, AEO and GEO: AI crawler access, schema and extractability, with ranked code fixes; free preview.
