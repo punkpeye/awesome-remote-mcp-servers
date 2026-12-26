@@ -1,0 +1,9 @@
+name = "LangChain Docs"
+vendor = "LangChain"
+endpoint = "https://docs.langchain.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://docs.langchain.com/use-these-docs"
+category = "docs"
+blurb = "Searches the LangChain, LangGraph and LangSmith documentation."
+official = true

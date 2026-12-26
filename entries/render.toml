@@ -1,0 +1,9 @@
+name = "Render"
+vendor = "Render"
+endpoint = "https://mcp.render.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://render.com/docs/mcp-server"
+category = "cloud"
+blurb = "Services, databases, metrics and logs on Render."
+official = true

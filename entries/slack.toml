@@ -1,0 +1,9 @@
+name = "Slack"
+vendor = "Slack"
+endpoint = "https://mcp.slack.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.slack.dev/ai/slack-mcp-server/"
+category = "messages"
+blurb = "Searches messages and files and posts to channels in Slack."
+official = true

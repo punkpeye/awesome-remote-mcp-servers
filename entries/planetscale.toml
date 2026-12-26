@@ -1,0 +1,9 @@
+name = "PlanetScale"
+vendor = "PlanetScale"
+endpoint = "https://mcp.pscale.dev/mcp/planetscale"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://planetscale.com/docs/mcp-server"
+category = "cloud"
+blurb = "Schemas, queries and Insights for PlanetScale databases."
+official = true

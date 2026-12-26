@@ -1,0 +1,9 @@
+name = "trivago Hotels"
+vendor = "trivago"
+endpoint = "https://mcp.trivago.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://mcp.trivago.com/docs"
+category = "search"
+blurb = "Compares hotel prices from many booking sites."
+official = true

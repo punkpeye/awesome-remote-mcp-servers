@@ -1,0 +1,64 @@
+name: Add a server
+description: Suggest a hosted remote MCP server (if you cannot open a PR)
+title: "Add: "
+labels: [add-server]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: vendor
+    attributes:
+      label: Vendor (who runs the server)
+    validations:
+      required: true
+  - type: input
+    id: endpoint
+    attributes:
+      label: Endpoint
+      placeholder: https://mcp.example.com/mcp
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Transport
+      options: [streamable-http, sse]
+    validations:
+      required: true
+  - type: dropdown
+    id: auth
+    attributes:
+      label: Login
+      options: [oauth, api-key, none]
+    validations:
+      required: true
+  - type: input
+    id: docs_url
+    attributes:
+      label: The vendor's documentation page for this server
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [code, docs, cloud, monitoring, projects, messages, design, business, analytics, search]
+    validations:
+      required: true
+  - type: input
+    id: blurb
+    attributes:
+      label: What an agent can do with it (one sentence, at most 140 characters)
+    validations:
+      required: true
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Properties
+      options:
+        - label: The vendor of the product runs this server (official).
+        - label: I work for the vendor or run this server.

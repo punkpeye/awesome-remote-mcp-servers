@@ -1,0 +1,9 @@
+name = "Wix"
+vendor = "Wix"
+endpoint = "https://mcp.wix.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp"
+category = "design"
+blurb = "Searches the Wix documentation and makes API calls on Wix sites."
+official = true

@@ -1,0 +1,9 @@
+name = "Stripe"
+vendor = "Stripe"
+endpoint = "https://mcp.stripe.com"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.stripe.com/mcp"
+category = "business"
+blurb = "Customers, payments, subscriptions and invoices in Stripe, and its documentation."
+official = true

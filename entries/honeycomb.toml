@@ -1,0 +1,9 @@
+name = "Honeycomb"
+vendor = "Honeycomb"
+endpoint = "https://mcp.honeycomb.io/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.honeycomb.io/integrations/mcp/configuration-guide"
+category = "monitoring"
+blurb = "Queries, boards and traces in Honeycomb."
+official = true

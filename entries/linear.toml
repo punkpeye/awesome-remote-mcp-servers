@@ -1,0 +1,9 @@
+name = "Linear"
+vendor = "Linear"
+endpoint = "https://mcp.linear.app/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://linear.app/docs/mcp"
+category = "projects"
+blurb = "Finds, creates and updates issues, projects and documents in Linear."
+official = true

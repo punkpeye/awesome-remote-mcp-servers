@@ -1,0 +1,9 @@
+name = "PayPal"
+vendor = "PayPal"
+endpoint = "https://mcp.paypal.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developer.paypal.com/ai-tools/mcp-server"
+category = "business"
+blurb = "Creates and looks up invoices and orders in PayPal."
+official = true

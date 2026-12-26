@@ -1,0 +1,9 @@
+name = "Microsoft Learn"
+vendor = "Microsoft"
+endpoint = "https://learn.microsoft.com/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://learn.microsoft.com/en-us/training/support/mcp"
+category = "docs"
+blurb = "Searches and reads Microsoft's documentation and code samples."
+official = true
