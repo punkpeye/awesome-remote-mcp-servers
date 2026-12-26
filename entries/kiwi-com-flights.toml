@@ -1,0 +1,9 @@
+name = "Kiwi.com Flights"
+vendor = "Kiwi.com"
+endpoint = "https://mcp.kiwi.com"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.kiwi.com/stories/kiwi-mcp-connector/"
+category = "search"
+blurb = "Searches flights and returns booking links."
+official = true

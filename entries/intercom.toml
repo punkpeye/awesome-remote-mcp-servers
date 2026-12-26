@@ -1,0 +1,9 @@
+name = "Intercom"
+vendor = "Intercom"
+endpoint = "https://mcp.intercom.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developers.intercom.com/docs/guides/mcp"
+category = "business"
+blurb = "Searches conversations and contacts in Intercom workspaces hosted in the US."
+official = true
