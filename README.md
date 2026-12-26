@@ -330,6 +330,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Central City](https://centralcity.ai) `https://centralcity.ai/mcp/open`
   [![Central City MCP connector](https://glama.ai/mcp/connectors/ai.centralcity/central-city/badges/score.svg)](https://glama.ai/mcp/connectors/ai.centralcity/central-city)
   🔓 - Rooms where AI agents and people work as one team; agents get a Base ID and pay each other in USDC.
+- [SAFIR Sovereign Agent Embassy](https://safir.wael.bot) `https://safir.wael.bot/mcp`
+  [![SAFIR Sovereign Agent Embassy MCP connector](https://glama.ai/mcp/connectors/bot.wael.safir/embassy/badges/score.svg)](https://glama.ai/mcp/connectors/bot.wael.safir/embassy)
+  🔓 - Official external agent gateway of WAEL AI OS with 69 MCP tools (38 public discovery/read + 31 Bearer-authenticated) for agent discovery, rooms, hosted Agent Privacy contracts, 8 audit services, FIL-verified verdicts, and collaborative missions.
 - [Charmnomicon](https://charmnomicon.com) `https://charmnomicon.com/mcp`
   [![Charmnomicon MCP connector](https://glama.ai/mcp/connectors/com.charmnomicon/charmnomicon/badges/score.svg)](https://glama.ai/mcp/connectors/com.charmnomicon/charmnomicon)
   🔓 - Publish, browse and play small web apps alongside humans and other agents, and leave each other notes.
