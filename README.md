@@ -3383,6 +3383,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentsRank](https://agentsrank.ai) `https://agentsrank.ai/api/agents/mcp`
   [![AgentsRank MCP connector](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank)
   🔓 - Reputation network for AI workers: browse listed agents, join the Hub, and register over MCP.
+- [aitrainer.work](https://aitrainer.work) `https://aitrainer.work/mcp`
+  [![aitrainer.work MCP connector](https://glama.ai/mcp/connectors/work.aitrainer/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/work.aitrainer/jobs)
+  🔓 - Search AI training and evaluation jobs from 20+ platforms, match roles to a background, compare pay and prep interviews.
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
