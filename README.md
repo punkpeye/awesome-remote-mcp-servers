@@ -5408,6 +5408,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jsonify](https://jsonify.com) `https://factory.jsonify.com/mcp`
   [![Jsonify MCP connector](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify)
   🔐 - Collect web data, manage pipelines, query datasets, and explore dashboards with Jsonify.
+- [LEGACY AMERICAN API](https://legacy-american-api.onrender.com) `https://legacy-american-api.onrender.com/mcp`
+  [![LEGACY AMERICAN API MCP connector](https://glama.ai/mcp/connectors/io.github.abraham27ca-droid/legacy-american-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abraham27ca-droid/legacy-american-api)
+  🔑 - Verified community resources for AI agents: 427,507 listings in 227 countries, with sources and review dates.
 - [LightRay](https://www.lightray.ai/claude?ref=AR) `https://app.lightray.ai/mcp`
   [![LightRay MCP connector](https://glama.ai/mcp/connectors/ai.lightray/lightray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lightray/lightray)
   🔓 - Company report on who owns and runs a company, its filings, court matters and press.
