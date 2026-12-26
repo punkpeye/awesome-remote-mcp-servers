@@ -4536,6 +4536,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Animate old family photos and ancestor portraits into short lifelike videos.
 - [invideo](https://invideo.io) `https://mcp.invideo.io/mcp`
   🔓 - Generate and edit videos from a prompt.
+- [Jiguang AI Media](https://vi.91jiguang.com/developers/docs#mcp) `https://vi.91jiguang.com/api/mcp`
+  [![Jiguang AI Media MCP connector](https://glama.ai/mcp/connectors/io.github.tk-jiguang/ai-media/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tk-jiguang/ai-media)
+  🔓 - Generate images and videos with Seedance, Kling, Veo, Wan, Grok, GPT-Image and Nano Banana via one API key.
 - [Kelpo](https://kelpo.app) `https://kelpo.app/api/mcp`
   [![Kelpo MCP connector](https://glama.ai/mcp/connectors/app.kelpo/kelpo/badges/score.svg)](https://glama.ai/mcp/connectors/app.kelpo/kelpo)
   🔐 - Create vertical UGC-style videos with AI actors or your own photo and voice, with automatic Shorts-style editing.
