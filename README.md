@@ -4414,6 +4414,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RunVouch](https://runvouch.com) `https://api.runvouch.com/mcp`
   [![RunVouch MCP connector](https://glama.ai/mcp/connectors/com.runvouch/runvouch/badges/score.svg)](https://glama.ai/mcp/connectors/com.runvouch/runvouch)
   🔓 - Find out why an unattended run stalled or failed and read tamper-evident proof; needs a free key.
+- [SaaS Pricing & Changelog Diff Radar](https://apify.com/geetesh-gupta/saas-change-radar-mcp) `https://geetesh-gupta--saas-change-radar-mcp.apify.actor/mcp`
+  [![SaaS Pricing & Changelog Diff Radar MCP connector](https://glama.ai/mcp/connectors/io.github.geetesh-gupta/saas-change-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.geetesh-gupta/saas-change-radar-mcp)
+  🔑 - Track SaaS pricing pages, changelogs, and legal terms with deterministic section diffs and currency extraction.
 - [Sentry](https://sentry.io) `https://mcp.sentry.dev/mcp`
   [![Sentry MCP connector](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry)
   🔐 - Investigate Sentry issues, events, and releases, and run Seer root-cause analysis.
@@ -5432,6 +5435,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Maison de Talents](https://maisondetalents.com) `https://maisondetalents.com/api/mcp`
   [![Maison de Talents MCP connector](https://glama.ai/mcp/connectors/com.maisondetalents/maison-de-talents/badges/score.svg)](https://glama.ai/mcp/connectors/com.maisondetalents/maison-de-talents)
   🔓 - Search luxury, department-store and duty-free retail jobs in Korea, with salary benchmarks.
+- [Marketplace & App Store Intel](https://apify.com/geetesh-gupta/marketplace-intel-mcp) `https://geetesh-gupta--marketplace-intel-mcp.apify.actor/mcp`
+  [![Marketplace & App Store Intel MCP connector](https://glama.ai/mcp/connectors/io.github.geetesh-gupta/marketplace-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.geetesh-gupta/marketplace-intel-mcp)
+  🔑 - Query JetBrains, Atlassian, Chrome Web Store, and Shopify app marketplaces with competitive weakness scores.
 - [MemeStack](https://memestack.ai/mcp-server) `https://mcp.memestack.ai/mcp`
   [![MemeStack MCP connector](https://glama.ai/mcp/connectors/ai.memestack/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.memestack/mcp)
   🔓 - Search memes, charts, infographics and screenshots by meaning, in-image text or similarity; paid tools use x402/L402.
@@ -5736,6 +5742,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Domain Intelligence](https://oti-labs.com/mcp-server) `https://oti-labs.com/mcp`
   [![Domain Intelligence MCP connector](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence)
   🔓 - WHOIS/RDAP, DNS, SSL, live subdomains with IPs and SPF/DMARC/DKIM for any domain; 1,000 free lookups a month.
+- [Domain Security & Stack Posture](https://apify.com/geetesh-gupta/domain-posture-mcp) `https://geetesh-gupta--domain-posture-mcp.apify.actor/mcp`
+  [![Domain Security & Stack Posture MCP connector](https://glama.ai/mcp/connectors/io.github.geetesh-gupta/domain-posture-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.geetesh-gupta/domain-posture-mcp)
+  🔑 - Audit domain DNS, TLS, HTTP security headers, /llms.txt compliance, AI bot rules, and tech stack.
 - [DomainCanary](https://domaincanary.com/guides/check-your-domain-from-chatgpt-or-claude) `https://domaincanary.com/mcp`
   [![DomainCanary MCP connector](https://glama.ai/mcp/connectors/com.domaincanary/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.domaincanary/mcp)
   🔓 - Check a domain's DMARC, SPF and DKIM, build an SPF record, explain bounces, read DMARC reports.
@@ -5823,6 +5832,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OrionCMD Checks](https://orioncmd.com) `https://api.orioncmd.com/mcp`
   [![OrionCMD Checks MCP connector](https://glama.ai/mcp/connectors/com.orioncmd.api/checks/badges/score.svg)](https://glama.ai/mcp/connectors/com.orioncmd.api/checks)
   🔓 - Domain threat checks, a 30-day domain watch, and TLS, DNS/email-auth and expiry checks; paid per call in USDC via x402.
+- [OSS Supply-Chain & CVE Risk Auditor](https://apify.com/geetesh-gupta/supply-chain-risk-mcp) `https://geetesh-gupta--supply-chain-risk-mcp.apify.actor/mcp`
+  [![OSS Supply-Chain & CVE Risk Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.geetesh-gupta/supply-chain-risk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.geetesh-gupta/supply-chain-risk-mcp)
+  🔑 - Audit npm, PyPI, and crates.io packages or manifests against live OSV.dev CVEs and typosquat signals.
 - [PatchLabs](https://patchlabs.dev/docs/mcp) `https://api.patchlabs.dev/mcp`
   [![PatchLabs MCP connector](https://glama.ai/mcp/connectors/dev.patchlabs/patchlabs/badges/score.svg)](https://glama.ai/mcp/connectors/dev.patchlabs/patchlabs)
   🔓 - Security checks for apps built with Lovable, Supabase or Bolt: RLS and headers free, app checks with an API key.
@@ -5858,6 +5870,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [pwned.coffee](https://pwned.coffee/) `https://pwned.coffee/mcp`
   [![pwned.coffee MCP connector](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee/badges/score.svg)](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee)
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
+- [SaaS Trust Center & TPRM Watcher](https://apify.com/geetesh-gupta/tprm-trust-watcher-mcp) `https://geetesh-gupta--tprm-trust-watcher-mcp.apify.actor/mcp`
+  [![SaaS Trust Center & TPRM Watcher MCP connector](https://glama.ai/mcp/connectors/io.github.geetesh-gupta/tprm-trust-watcher-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.geetesh-gupta/tprm-trust-watcher-mcp)
+  🔑 - Inspect Vanta, Drata, SafeBase, and OneTrust trust centers for SOC2/ISO badges and subprocessors.
 - [satledger](https://satledger.org) `https://api.satledger.org/mcp`
   [![satledger MCP connector](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt)
   🔓 - RFC 3161 timestamp over a digest you supply; USDC per call over x402, no account, verifies offline.
