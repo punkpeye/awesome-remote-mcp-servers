@@ -3927,6 +3927,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Distribution MCP connector](https://glama.ai/mcp/connectors/tech.distribution/distribution/badges/score.svg)](https://glama.ai/mcp/connectors/tech.distribution/distribution)
   🔓 - Launch distribution on X: creators on sale by audience and the all in price range per post, no account needed.
 
+- [Goose Tools](https://goosetools.app) `https://goosetools.app/mcp`
+  [![Goose Tools MCP connector](https://glama.ai/mcp/connectors/io.github.goose-tools/goose-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.goose-tools/goose-tools)
+  🔓 - Check any site for what keeps it out of Google and AI answers, plus security headers and exposed keys.
+
 - [GrowSurf](https://docs.growsurf.com/build-with-ai) `https://mcp.growsurf.com`
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
