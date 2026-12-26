@@ -1627,6 +1627,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Screwtape.ai](https://screwtape.ai) `https://screwtape.ai/mcp`
   [![Screwtape.ai MCP connector](https://glama.ai/mcp/connectors/ai.screwtape/screwtape/badges/score.svg)](https://glama.ai/mcp/connectors/ai.screwtape/screwtape)
   🔓 - Pass, fail, or retry verdicts on agent output, plus multi-agent consensus scoring and false-consensus risk.
+- [Scriptsold](https://scriptsold.com/scan/) `https://scriptsold.com/mcp`
+  [![Scriptsold MCP connector](https://glama.ai/mcp/connectors/io.github.OsakaSaul/scriptsold/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.OsakaSaul/scriptsold)
+  🔓 - Checks whether a third-party API or SDK is shut down or ending, with replacements and rewritten calls.
 - [Settlens](https://settlens.com) `https://settlens.com/mcp`
   [![Settlens MCP connector](https://glama.ai/mcp/connectors/com.settlens/settlens/badges/score.svg)](https://glama.ai/mcp/connectors/com.settlens/settlens)
   🔓 - Evaluate x402 V2 payment requirements against spending policies, without signing or sending payments.
