@@ -4794,6 +4794,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Atwork](https://atwork.so/mcp) `https://mcp.atwork.so/mcp`
   [![Atwork MCP connector](https://glama.ai/mcp/connectors/so.atwork/workspace/badges/score.svg)](https://glama.ai/mcp/connectors/so.atwork/workspace)
   🔐 - Work with your Atwork sheets, tasks and pages from Claude, ChatGPT or any MCP client, with one OAuth scope per tool.
+- [ChatStack](https://www.chatstack.app/chatstack-mcp?utm_source=awesome-remote-mcp-servers&utm_medium=directory) `https://mcp.chatstack.app/mcp`
+  [![ChatStack MCP connector](https://glama.ai/mcp/connectors/app.chatstack/app-cost-estimator/badges/score.svg)](https://glama.ai/mcp/connectors/app.chatstack/app-cost-estimator)
+  🔓 - Estimate app development cost and hours, scope an MVP, and write a PRD with user stories and specs.
 - [ClickUp](https://clickup.com) `https://mcp.clickup.com/mcp`
   🔐 - Manage ClickUp tasks, docs, and spaces.
 - [Critical Path Partners](https://criticalpathpartners.ca/connect-claude.html) `https://mcp.criticalpathpartners.ca/mcp`
