@@ -3317,6 +3317,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Blocks](https://blocks.zone/ai) `https://blocks.zone/api/mcp`
   [![Blocks MCP connector](https://glama.ai/mcp/connectors/zone.blocks/blocks/badges/score.svg)](https://glama.ai/mcp/connectors/zone.blocks/blocks)
   🔐 - Plan and review cycling and running: training calendar, synced rides, sleep and HRV.
+- [China Med Voyage](https://www.chinamedvoyage.com/en/mcp-server/) `https://www.chinamedvoyage.com/mcp`
+  [![China Med Voyage MCP connector](https://glama.ai/mcp/connectors/com.chinamedvoyage/hospital-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.chinamedvoyage/hospital-directory)
+  🔓 - Search 108 verified Chinese hospitals by city, specialty and insurance direct billing; read-only, no API key.
 - [CI Treasure Hunt](https://citreasurehunt.com/agents) `https://citreasurehunt.com/api/mcp`
   [![CI Treasure Hunt MCP connector](https://glama.ai/mcp/connectors/com.citreasurehunt/ci-treasure-hunt/badges/score.svg)](https://glama.ai/mcp/connectors/com.citreasurehunt/ci-treasure-hunt)
   🔓 - Search Contact Improvisation dance events, teachers, venues and local communities worldwide.
