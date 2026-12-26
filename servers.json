@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 77,
+  "count": 78,
   "servers": [
     {
       "slug": "ai-k-stock-data",
@@ -914,6 +914,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "peeve",
+      "name": "Peeve",
+      "vendor": "Peeve",
+      "endpoint": "https://mcp.peeve.ai/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://docs.peeve.ai/mcp/overview",
+      "category": "business",
+      "blurb": "Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "planetscale",
