@@ -1799,6 +1799,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Athenrai](https://athenrai.com) `https://mcp.athenrai.com/mcp`
   [![Athenrai MCP connector](https://glama.ai/mcp/connectors/com.athenrai/offers/badges/score.svg)](https://glama.ai/mcp/connectors/com.athenrai/offers)
   🔓 - Live retailer promotions and codes read daily from each store's own site, with the quote, source URL and time seen.
+- [AutoDispo](https://autodispo.app/en/mcp-server) `https://api.autodispo.app/mcp`
+  [![AutoDispo MCP connector](https://glama.ai/mcp/connectors/app.autodispo/autodispo-mrp/badges/score.svg)](https://glama.ai/mcp/connectors/app.autodispo/autodispo-mrp)
+  🔓 🔐 🔑 - Demand forecasts, reorder points and order proposals; tool calls need OAuth or an API key.
 - [Avahit](https://avahit.com) `https://avahit.com/api/mcp`
   [![Avahit MCP connector](https://glama.ai/mcp/connectors/com.avahit/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.avahit/catalog)
   🔓 - Search products from brand stores with prices re-checked daily, find alternatives and read price history.
