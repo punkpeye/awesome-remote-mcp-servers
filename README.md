@@ -115,6 +115,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 * 🧰 - [Other Tools & Integrations](#other-tools--integrations)
 
 ### 🔗 <a name="aggregators"></a>Aggregators
+- [SSMCP](https://ssmcp.lmm.best) `https://ssmcp.lmm.best/mcp`
+  🔐 - Self-hostable MCP gateway and CLI ([GitHub](https://github.com/LIghtJUNction/ssmcp)) exposing selected files, commands, and local MCP services across devices as one permissioned filesystem tree (`/_users/<owner>/<device>/...`), with LAN-first file transfers, relay fallback, and Linux FUSE (`mcpfs`) support.
 - [7Maps](https://7it.co.il/7maps/) `https://7it.co.il/7maps/mcp`
   [![7Maps MCP connector](https://glama.ai/mcp/connectors/io.github.XLSV777/7maps/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.XLSV777/7maps)
   🔓 - Daily map of 22,000+ public MCP servers: status, tool risk, changes and routing to a tool; pay per call via x402.
