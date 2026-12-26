@@ -1865,6 +1865,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hark Tech](https://harktech.co.uk/for-ai-assistants.html) `https://harktech.co.uk/mcp`
   [![Hark Tech MCP connector](https://glama.ai/mcp/connectors/uk.co.harktech/quotes/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.harktech/quotes)
   🔓 - Price your own STL, 3MF or STEP file, or a Printables/Thingiverse model, for UK 3D printing and get a checkout link.
+- [Hit Compass — Amazon Niche Intent](https://mobfish.ai) `https://intent.mobfish.ai/mcp`
+  [![Hit Compass MCP connector](https://glama.ai/mcp/connectors/io.github.mobfish-ai/amazon-niche-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mobfish-ai/amazon-niche-intent-mcp)
+  🔓 - What Amazon buyers actually search, per sub-niche: free public word face (delayed, aggregated Brand Analytics search terms, no key) with best/median ranks and weeks seen; the paid weekly decision brief is a separate product.
 - [HLN Apparel](https://www.hlnapparel.com) `https://www.hlnapparel.com/api/mcp`
   [![HLN Apparel MCP connector](https://glama.ai/mcp/connectors/com.hlnapparel/clothing-manufacturer/badges/score.svg)](https://glama.ai/mcp/connectors/com.hlnapparel/clothing-manufacturer)
   🔓 - Clothing factory data: garment categories, MOQ, lead times, US HS duty lookup, GSM conversion and quote requests.
