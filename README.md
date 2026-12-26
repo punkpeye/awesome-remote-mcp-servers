@@ -2182,6 +2182,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FileFleet](https://filefleet.io/ai-assistants/) `https://mcp.filefleet.io/mcp`
   [![FileFleet MCP connector](https://glama.ai/mcp/connectors/io.filefleet/filefleet/badges/score.svg)](https://glama.ai/mcp/connectors/io.filefleet/filefleet)
   🔓 - Passport, visa and exam upload rules with official sources, file checks, and links that fix files to fit.
+- [FilePost](https://filepost.dev) `https://filepost.dev/mcp`
+  [![FilePost MCP connector](https://glama.ai/mcp/connectors/dev.filepost/file-post/badges/score.svg)](https://glama.ai/mcp/connectors/dev.filepost/file-post)
+  🔐 - Upload files and get instant public CDN URLs via multipart, base64, or URL upload up to 500 MB.
 - [Link in Seconds](https://linkinseconds.com/docs/mcp) `https://linkinseconds.com/api/mcp`
   [![Link in Seconds MCP connector](https://glama.ai/mcp/connectors/com.linkinseconds/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkinseconds/mcp)
   🔓 - Upload a file and get a shareable link that never expires, plus view stats. Using the tools needs a free API key.
