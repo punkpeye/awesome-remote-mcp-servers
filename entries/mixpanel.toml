@@ -1,0 +1,9 @@
+name = "Mixpanel"
+vendor = "Mixpanel"
+endpoint = "https://mcp.mixpanel.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.mixpanel.com/docs/mcp"
+category = "analytics"
+blurb = "Queries events, funnels and retention in Mixpanel."
+official = true

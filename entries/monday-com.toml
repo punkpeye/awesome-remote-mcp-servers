@@ -1,0 +1,9 @@
+name = "monday.com"
+vendor = "monday.com"
+endpoint = "https://mcp.monday.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/mondaycom/mcp"
+category = "projects"
+blurb = "Boards, items, updates and documents in monday.com."
+official = true
