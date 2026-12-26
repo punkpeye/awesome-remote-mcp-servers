@@ -1,0 +1,9 @@
+name = "Webflow"
+vendor = "Webflow"
+endpoint = "https://mcp.webflow.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developers.webflow.com/mcp/reference/getting-started"
+category = "design"
+blurb = "Pages, components, styles and CMS items on a Webflow site."
+official = true

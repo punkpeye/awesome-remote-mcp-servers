@@ -1,0 +1,9 @@
+name = "Vercel"
+vendor = "Vercel"
+endpoint = "https://mcp.vercel.com"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://vercel.com/docs/agent-resources/vercel-mcp"
+category = "cloud"
+blurb = "Projects, deployments, logs and web analytics on Vercel, and its documentation."
+official = true
