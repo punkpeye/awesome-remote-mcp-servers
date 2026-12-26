@@ -1977,6 +1977,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shortlist Price Index](https://shortlist-mcp.vercel.app) `https://shortlist-mcp.vercel.app/mcp`
   [![Shortlist Price Index MCP connector](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index)
   🔓 - Software entry prices and true 3-year cost for web hosting, SEO tools, cloud backup, antivirus and more.
+- [SIIL Ostomy Fit & Store](https://www.siilostomy.com/agents.md) `https://mcp.siilostomy.com/mcp`
+  [![SIIL Ostomy Fit & Store MCP connector](https://glama.ai/mcp/connectors/com.siilostomy/store/badges/score.svg)](https://glama.ai/mcp/connectors/com.siilostomy/store)
+  🔓 - Read-only adaptive ostomy clothing catalog, sizing fit guidance, and checkout links across 20 languages.
 - [Sofala](https://sofala.market) `https://sofala.market/mcp`
   [![Sofala MCP connector](https://glama.ai/mcp/connectors/market.sofala/sofala/badges/score.svg)](https://glama.ai/mcp/connectors/market.sofala/sofala)
   🔐 - Marketplace for goods, collectibles, real estate and services: list from a photo, search, message, offer, close deals.
@@ -3368,6 +3371,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Reps: Gym Workout Log (repsworkout.com)](https://repsworkout.com/connect?utm_source=awesome-remote) `https://api.repsworkout.com/mcp`
   [![Reps MCP connector](https://glama.ai/mcp/connectors/com.repsworkout/reps/badges/score.svg)](https://glama.ai/mcp/connectors/com.repsworkout/reps)
   🔐 - Read your gym log (workouts, PRs, lift progress, routines, plan) and save routines and plans you approve.
+- [SIIL Ostomy Guides](https://www.siilostomy.com/agents.md) `https://mcp.siilostomy.com/content-mcp/mcp`
+  [![SIIL Ostomy Guides MCP connector](https://glama.ai/mcp/connectors/com.siilostomy/guides/badges/score.svg)](https://glama.ai/mcp/connectors/com.siilostomy/guides)
+  🔓 - Search and read 3,324+ practical ostomy daily-life, sleep, swim, travel, and recovery guides in 20 languages.
 - [Splyt](https://splyt.fit/developers) `https://splyt.fit/mcp`
   [![Splyt MCP connector](https://glama.ai/mcp/connectors/fit.splyt/splyt/badges/score.svg)](https://glama.ai/mcp/connectors/fit.splyt/splyt)
   🔐 - Read your own Splyt workouts, personal records, training plan, habits and sleep (read-only).
