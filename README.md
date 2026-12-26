@@ -3794,6 +3794,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Adsap MCP connector](https://glama.ai/mcp/connectors/ai.adsap/adsap/badges/score.svg)](https://glama.ai/mcp/connectors/ai.adsap/adsap)
   🔐 - Meta and Google Ads automation: launch ads in bulk and preview every change first.
 
+- [AdsRanger](https://adsranger.com/en/ai-connector) `https://mcp.adsranger.com/`
+  [![AdsRanger MCP connector](https://glama.ai/mcp/connectors/io.github.ramsharef1/adsranger/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ramsharef1/adsranger)
+  🔐 - Arabic-first ad analyst for MENA agencies: Google Ads results, alerts, COD profit and Arabic copy checks.
+
 - [AdsTurbo](https://adsturbo.ai) `https://adsturbo.ai/klian/novartapi/mcp`
   [![AdsTurbo MCP connector](https://glama.ai/mcp/connectors/io.github.AdsTurbo/adsturbo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AdsTurbo/adsturbo)
   🔓 - Clone a winning ad around your product, make AI-actor and product videos, and translate them with lip sync.
