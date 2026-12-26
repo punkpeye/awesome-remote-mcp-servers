@@ -2204,6 +2204,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💰 <a name="finance"></a>Finance
 
+- [Memecoin API](https://github.com/blixtrade/memecoin-mcp-server) (`https://api.memecoinapi.com/mcp`) - Remote Streamable HTTP MCP server for Solana, pump.fun and multi-chain memecoin research: launches, safety scores, holders, bundles, dev history and wallet PnL.
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
   🔓 - UK CIS calculators: deductions, filing deadlines, late return penalties, gross payment test and verification.
