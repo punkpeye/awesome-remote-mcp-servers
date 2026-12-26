@@ -4185,6 +4185,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Rumoro](https://rumoro.dev/) `https://mcp.rumoro.dev/mcp`
   [![Rumoro MCP connector](https://glama.ai/mcp/connectors/dev.rumoro/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.rumoro/mcp)
   🔓 - Track brand, competitor and topic mentions across 16 sources, scored for relevance and intent; tools need sign-in.
+- [Runner](https://www.runtheworld.ai) `https://app.runtheworld.ai/api/mcp`
+  [![Runner MCP connector](https://glama.ai/mcp/connectors/io.github.runtheworldai/runner/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.runtheworldai/runner)
+  🔐 - Business Super Intelligence: see traffic, ads, deals and revenue for the products your Runner account can see, then draft posts, follow-ups and CRM updates.
 - [SaaSCity](https://saascity.io/mcp) `https://saascity.io/api/mcp`
   [![SaaSCity MCP connector](https://glama.ai/mcp/connectors/io.saascity/saascity/badges/score.svg)](https://glama.ai/mcp/connectors/io.saascity/saascity)
   🔓 - Audit a homepage before launch, pick launch directories by DR, link type and price, and list on SaaSCity.
