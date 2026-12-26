@@ -1811,6 +1811,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BirkinBagStock](https://birkinbagstock.com) `https://birkinbagstock.com/mcp`
   [![BirkinBagStock MCP connector](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp)
   🔓 - Independent Hermès resale index: inventory, market prices, auction calendar and results.
+- [Bulk Product Photo Editor](https://mcp.kensenzhao.com/servers/bulk-product-photo-editor) `https://kensenzhao--bulk-product-photo-editor.apify.actor/mcp`
+  [![Bulk Product Photo Editor MCP connector](https://glama.ai/mcp/connectors/io.github.kensenzhao/bulk-product-photo-editor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kensenzhao/bulk-product-photo-editor)
+  🔑 - Generate Amazon white-bg, Shopify WebP, and localized product photos with pixel lock, QC, ZIP packs, and CSV export.
 - [Cambridge China Bridge](https://camchinabridge.co.uk) `https://camchinabridge.co.uk/mcp`
   [![Cambridge China Bridge MCP connector](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing)
   🔓 - UK import duty, landed cost, anti-dumping and UK compliance checks for goods from China, plus CNY and freight planning.
@@ -2449,6 +2452,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DFX Intelligence](https://dfxintel.com/agents) `https://exchange-production-9123.up.railway.app/mcp/core?c=dir-awremote`
   [![DFX Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.Capital-W-Holdings/us-property-parcel-real-estate-debt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Capital-W-Holdings/us-property-parcel-real-estate-debt)
   🔓 - Private credit for agents: BDC lenders, borrowers, marks, spreads and maturities, cited to SEC filings.
+- [Doc & Invoice OCR JSON](https://mcp.kensenzhao.com/servers/doc-invoice-ocr-json) `https://kensenzhao--doc-invoice-ocr-json.apify.actor/mcp`
+  [![Doc & Invoice OCR JSON MCP connector](https://glama.ai/mcp/connectors/io.github.kensenzhao/doc-invoice-ocr-json/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kensenzhao/doc-invoice-ocr-json)
+  🔑 - Extract PDFs and invoices via ZUGFeRD XML or OCR into verified JSON, RAG Markdown, and flat CSVs with IBAN checks.
 - [DokladBot](https://dokladbot.cz/funkce/ai-asistent) `https://dokladbot.cz/api/mcp`
   [![DokladBot MCP connector](https://glama.ai/mcp/connectors/cz.dokladbot/dokladbot/badges/score.svg)](https://glama.ai/mcp/connectors/cz.dokladbot/dokladbot)
   🔐 - Czech accounting for freelancers: invoices, VAT summaries, tax deadlines, bank transactions and data box envelopes.
@@ -4459,6 +4465,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Audexum](https://audexum.com/integrations/mcp) `https://audexum.com/mcp`
   [![Audexum MCP connector](https://glama.ai/mcp/connectors/com.audexum/audexum/badges/score.svg)](https://glama.ai/mcp/connectors/com.audexum/audexum)
   🔐 - Text to speech in 30+ languages as MP3 links, audio transcription, and YouTube transcripts.
+- [Audio & Video Transcriber](https://mcp.kensenzhao.com/servers/podcast-audio-transcriber) `https://kensenzhao--podcast-audio-transcriber.apify.actor/mcp`
+  [![Audio & Video Transcriber MCP connector](https://glama.ai/mcp/connectors/io.github.kensenzhao/podcast-audio-transcriber/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kensenzhao/podcast-audio-transcriber)
+  🔑 - Transcribe audio, video, and podcast RSS feeds with speaker diarization, word timestamps, SRT/VTT, and meeting notes.
 - [AvatarSay](https://avatarsay.com/mcp) `https://avatarsay.com/mcp`
   [![AvatarSay MCP connector](https://glama.ai/mcp/connectors/com.avatarsay/avatar-say/badges/score.svg)](https://glama.ai/mcp/connectors/com.avatarsay/avatar-say)
   🔓 - Generate fictional character portraits and lip-synced talking MP4 videos from text in 8 styles and 8 voices.
@@ -5255,6 +5264,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [arkerah](https://arkerah.com/connect-ai-assistant) `https://app.arkerah.com/api/mcp`
   [![arkerah MCP connector](https://glama.ai/mcp/connectors/com.arkerah/arkerah/badges/score.svg)](https://glama.ai/mcp/connectors/com.arkerah/arkerah)
   🔐 - Search your own ranked corporate job matches in five European countries and see why a job is hidden.
+- [B2B Site Profiler](https://mcp.kensenzhao.com/servers/b2b-site-profiler) `https://kensenzhao--b2b-site-profiler.apify.actor/mcp`
+  [![B2B Site Profiler MCP connector](https://glama.ai/mcp/connectors/io.github.kensenzhao/b2b-site-profiler/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kensenzhao/b2b-site-profiler)
+  🔑 - Profile B2B domains for tech stack, MX email provider, EU VAT IDs, German Impressum metadata, and contact links.
 - [BeaconMFG](https://beacon-mfg.pages.dev) `https://beacon-mfg.pages.dev/mcp`
   [![BeaconMFG MCP connector](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp)
   🔓 - Search 210k+ Chinese suppliers and service firms by name, city or GB/T 4754 industry; keyless.
