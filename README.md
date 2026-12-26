@@ -3377,6 +3377,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vlada Health](https://www.vladahealth.com/data-access) `https://mcp-secure.vladahealth.com/mcp`
   [![Vlada Health MCP connector](https://glama.ai/mcp/connectors/io.github.btenner84/vlada/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.btenner84/vlada)
   🔐 - US healthcare data: hospital and payer prices, Medicare Advantage, Medicaid, providers and drugs, each with its source.
+- [Welltrainer](https://welltrainer.com.br/chatgpt-para-personal-trainer/) `https://api.welltrainer.com.br/mcp`
+  [![Welltrainer MCP connector](https://glama.ai/mcp/connectors/br.com.welltrainer/personal-trainer/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.welltrainer/personal-trainer)
+  🔐 - For personal trainers in Brazil: manage clients, workouts, assessments, diets, calendar, messages and billing.
 
 ### 💼 <a name="jobs--careers"></a>Jobs & Careers
 
