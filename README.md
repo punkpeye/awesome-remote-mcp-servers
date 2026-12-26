@@ -6309,6 +6309,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AirFreightPrice](https://airfreightprice.com) `https://mcp.airfreightprice.com/mcp`
   [![AirFreightPrice MCP connector](https://glama.ai/mcp/connectors/com.airfreightprice/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.airfreightprice/mcp)
   🔓 - Air cargo routes, airports and carriers with dated Freightos Air Index rates; submit quote requests.
+- [AlgoTrips](https://algotrips.com) `https://api.algotrips.com/mcp`
+  [![AlgoTrips MCP connector](https://glama.ai/mcp/connectors/com.algotrips/algotrips/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrips/algotrips)
+  🔐 - Plans multi-city trips with live flight, hotel, activity and transfer prices; booking on algotrips.com.
 - [Alice Flights](https://mcp.alice.co.il) `https://mcp.alice.co.il/mcp`
   [![Alice Flights MCP connector](https://glama.ai/mcp/connectors/il.co.alice/flights/badges/score.svg)](https://glama.ai/mcp/connectors/il.co.alice/flights)
   🔐 - Search worldwide flights via Israeli travel app Alice, with English and Hebrew results.
