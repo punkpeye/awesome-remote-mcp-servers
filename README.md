@@ -768,6 +768,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [kad.dev](https://kad.dev) `https://kad.dev/mcp`
   [![kad.dev MCP connector](https://glama.ai/mcp/connectors/dev.kad/kaddev/badges/score.svg)](https://glama.ai/mcp/connectors/dev.kad/kaddev)
   🔐 - Deploy and run web apps from an agent: live URL per commit, managed Postgres, S3 storage, logs, rollback.
+- [LazyFrog](https://lazyfrog.dev) `https://mcp.lazyfrog.dev/mcp`
+  [![LazyFrog MCP connector](https://glama.ai/mcp/connectors/dev.lazyfrog/lazyfrog/badges/score.svg)](https://glama.ai/mcp/connectors/dev.lazyfrog/lazyfrog)
+  🔐 - Build, deploy and manage web apps from your AI: live preview, PostgreSQL, your domain, undo.
 - [Lium](https://docs.lium.io/developers/mcp) `https://docs.lium.io/mcp`
   [![Lium MCP connector](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs)
   🔓 - Search and read the docs of Lium, a GPU rental marketplace: rent GPU pods by the second via CLI, SDK or REST API.
