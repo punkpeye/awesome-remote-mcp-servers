@@ -4492,6 +4492,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CrateWire](https://cratewire.com) `https://cratewire.com/mcp`
   [![CrateWire MCP connector](https://glama.ai/mcp/connectors/com.cratewire/cratewire/badges/score.svg)](https://glama.ai/mcp/connectors/com.cratewire/cratewire)
   🔐 - Find the tracks DJs play in Instagram, TikTok and set links; follow DJs, scan link lists and read your Radar.
+- [Creative Studio](https://creativesagents.com) `https://creativesagents.com/mcp`
+  [![Creative Studio MCP connector](https://glama.ai/mcp/connectors/com.creativesagents/creative-studio/badges/score.svg)](https://glama.ai/mcp/connectors/com.creativesagents/creative-studio)
+  🔐 - Generate AI images, videos, voiceovers, music, and edits across 78 models and 52 tools inside Claude and ChatGPT.
 - [Cucutime](https://cucutime.org/developers) `https://cucutime.org/mcp`
   [![Cucutime MCP connector](https://glama.ai/mcp/connectors/org.cucutime/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/org.cucutime/mcp)
   🔓 - Kids-song ideas, name song pages and CucuTime YouTube catalog search; an optional key adds AI songs for adult apps.
