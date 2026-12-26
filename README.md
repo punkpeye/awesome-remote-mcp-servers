@@ -3117,6 +3117,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Track shop prices over time: snapshot pages, keep a watch list, and get alerts when a target price is hit.
 
 - [Cubicle](https://cubicle.algotrada.com) `https://cubicle.algotrada.com/deck/api/mcp`
+- [530aFinder](https://530afinder.com) `https://530afinder.com/api/mcp` - 🔓 Free U.S. IRC §530A Trump Account, Form 4547 $1,000 federal pilot, 11 donor gifts, 30+ employer matches, and 530A vs 529 calculator.
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
 
