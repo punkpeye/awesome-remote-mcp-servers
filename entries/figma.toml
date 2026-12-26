@@ -1,0 +1,9 @@
+name = "Figma"
+vendor = "Figma"
+endpoint = "https://mcp.figma.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/"
+category = "design"
+blurb = "Reads designs for code and writes designs to Figma, from clients in its catalog."
+official = true

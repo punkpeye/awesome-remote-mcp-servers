@@ -1,0 +1,9 @@
+name = "Google Developer Knowledge"
+vendor = "Google"
+endpoint = "https://developerknowledge.googleapis.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://developers.google.com/knowledge/mcp"
+category = "docs"
+blurb = "Searches Google's documentation for Cloud, Firebase, Android and Maps."
+official = true

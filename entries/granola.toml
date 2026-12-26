@@ -1,0 +1,9 @@
+name = "Granola"
+vendor = "Granola"
+endpoint = "https://mcp.granola.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+category = "messages"
+blurb = "Searches your meeting notes and transcripts in Granola."
+official = true

@@ -1,0 +1,9 @@
+name = "Firecrawl"
+vendor = "Firecrawl"
+endpoint = "https://mcp.firecrawl.dev/v2/mcp-oauth"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.firecrawl.dev/mcp-server"
+category = "search"
+blurb = "Searches, scrapes and crawls websites into clean text."
+official = true
