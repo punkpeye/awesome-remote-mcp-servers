@@ -5697,6 +5697,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ChainK9](https://api.chaink9.com) `https://api.chaink9.com/mcp`
   [![ChainK9 MCP connector](https://glama.ai/mcp/connectors/com.chaink9/chaink9/badges/score.svg)](https://glama.ai/mcp/connectors/com.chaink9/chaink9)
   🔓 - Tests tokens on BNB Chain, Ethereum, Base and Arc for honeypots and hidden taxes by trading on a fork; paid via x402.
+- [Chiaro](https://chiarohq.com/mcp) `https://mcp.chiarohq.com/mcp`
+  [![Chiaro MCP connector](https://glama.ai/mcp/connectors/com.chiarohq/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.chiarohq/mcp)
+  🔐 - Run SOC 2 readiness and evidence collection in your AI tool, with independent audits by Y Assurance PLLC.
 - [CRAForge](https://craforge.eu) `https://craforge.eu/mcp`
   [![CRAForge MCP connector](https://glama.ai/mcp/connectors/eu.craforge/craforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/eu.craforge/craforge-mcp)
   🔓 - EU Cyber Resilience Act SBOM validator (CycloneDX, SPDX, BSI TR-03183-2 v2.1.0), ENISA EUVD, and CSAF VEX tools.
