@@ -3358,7 +3358,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Peptide research from 28 source-grounded dossiers and ~2,000 cited studies, trials and FDA labels.
 - [Phi Longevity PRISM](https://philongevity.com/for-agents) `https://philongevity.com/mcp?src=awesome`
   [![Phi Longevity PRISM MCP connector](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-prism/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-prism)
-  🔓 - Guideline-cited lab-results analysis for chronic conditions; flags missing or overdue tests with citations.
+  🔓 - No-records helper: how to get records out of each hospital's portal, visit prep, and guideline-cited lab explanations.
+- [Phi Longevity PRISM: your records](https://philongevity.com/blog/connect-your-medical-records-to-claude) `https://phi-owner-connector-bblwxa6cvq-uc.a.run.app/mcp`
+  [![Phi Longevity PRISM: your records MCP connector](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-my-records/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-my-records)
+  🔐 - Your medical records from every doctor (MyChart, Oracle Health, uploads) in your own Claude, ChatGPT or Grok.
 - [Povver](https://povver.ai) `https://mcp.povver.ai/mcp`
   [![Povver MCP connector](https://glama.ai/mcp/connectors/ai.povver/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/ai.povver/mcp-server)
   🔐 - Your strength-training data: workout history, per-lift trends, muscle-group volume and routines.
