@@ -1311,6 +1311,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cherry Notes](https://cherrynotes.app) `https://api.cherrynotes.app/mcp`
   [![Cherry Notes MCP connector](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes/badges/score.svg)](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes)
   🔐 - Capture features, ideas and tasks on your phone; your AI coding agent picks them up and ships them.
+- [Citation Doctor](https://jv-door-citation.antoinetx.workers.dev) `https://mcp.twodollarshelf.com/mcp`
+  [![Citation Doctor MCP connector](https://glama.ai/mcp/connectors/io.github.CatfishOteil/citation-doctor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CatfishOteil/citation-doctor)
+  🔓 - Checks every URL in a document and classifies each live / moved / dead / blocked / unreachable.
 - [Cloudflare Docs](https://developers.cloudflare.com) `https://docs.mcp.cloudflare.com/mcp`
 - [CodeRifts](https://coderifts.com) `https://app.coderifts.com/mcp`
   [![CodeRifts MCP connector](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance)
