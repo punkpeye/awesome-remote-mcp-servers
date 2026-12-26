@@ -2792,6 +2792,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Paidnice](https://www.paidnice.com/mcp) `https://api.paidnice.com/mcp`
   [![Paidnice MCP connector](https://glama.ai/mcp/connectors/com.paidnice/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.paidnice/mcp)
   🔐 - Read customer replies, contacts, invoices and notes from Paidnice accounts receivable for Xero and QuickBooks Online.
+- [PaintBid](https://zhukovskyi.space/apps/paintbid/) `https://mcp.zhukovskyi.space/paintbid/mcp`
+  [![PaintBid MCP connector](https://glama.ai/mcp/connectors/space.zhukovskyi.mcp/paint-bid-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/space.zhukovskyi.mcp/paint-bid-mcp-server)
+  🔓 - Painting estimates from the PaintBid iOS/Android app: paint gallons for rooms with doors and windows deducted, pails vs cans, labor hours and a cost-plus bid.
 - [PayGuard](https://api.youraitools.co/payguard/) `https://api.youraitools.co/payguard/mcp`
   [![PayGuard MCP connector](https://glama.ai/mcp/connectors/co.youraitools/payguard/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/payguard)
   🔓 - Checks crypto addresses against the US Treasury OFAC SDN list; free yes/no preview, entity details paid via x402.
