@@ -5655,6 +5655,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔒 <a name="security"></a>Security
 
+- [SignerScan](https://signerscan.com/docs/mcp) `https://mcp.signerscan.com/mcp`
+  [![SignerScan MCP connector](https://glama.ai/mcp/connectors/com.signerscan.mcp/signer-scan/badges/score.svg)](https://glama.ai/mcp/connectors/com.signerscan.mcp/signer-scan)
+  🔐 - Real-time multi-chain EVM governance, proxy upgrade, Safe multisig, timelock, centralization risk, and USDT/USDC stablecoin blacklist observatory across Ethereum, Arbitrum, Optimism, Base, and Polygon (OAuth 2.1, 18 tools).
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
