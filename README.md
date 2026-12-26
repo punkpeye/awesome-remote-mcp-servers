@@ -6851,6 +6851,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Human Design](https://www.gethumandesign.com/mcp-docs/) `https://api.gethumandesign.com/mcp`
   [![Human Design MCP connector](https://glama.ai/mcp/connectors/com.gethumandesign.www/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.gethumandesign.www/mcp)
   🔐 - Calculate Human Design bodygraphs from birth data, compare two people, and analyse group dynamics.
+- [IVEV global markets decisions](https://ivev.ai) `https://api.ivev.ai/mcp`
+  [![IVEV global markets decisions MCP connector](https://glama.ai/mcp/connectors/ai.ivev/ivev-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ivev/ivev-mcp-server)
+  🔓 - Expert human verdict (go, no-go, or go with this change) on global market decisions, signed by IVEV.
 - [Japan External Execution](https://furoito.github.io/japan-physical-capability/) `https://bqgfqedetmxrfpvmdfmc.supabase.co/functions/v1/japan-physical-capability-mcp`
   [![Japan Physical Capability MCP connector](https://glama.ai/mcp/connectors/io.github.furoito/japan-physical-capability/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.furoito/japan-physical-capability)
   🔓 - Manual-review external execution in Japan for AI agents; physical verification is the first verified execution path.
