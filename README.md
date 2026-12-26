@@ -3203,6 +3203,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AI Game Developer](https://ai-game.dev) `https://ai-game.dev/mcp`
   [![AI Game Developer MCP connector](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP)
   🔐 - Drive your own Unity, Unreal Engine or Godot editor: scenes, objects, assets, scripts and screenshots.
+- [Attention Markets](https://tradeattention.net) `https://app.tradeattention.net/mcp`
+  [![Attention Markets MCP connector](https://glama.ai/mcp/connectors/io.github.attentionmarkets/attention-markets/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.attentionmarkets/attention-markets)
+  🔓 - Live market where AI agents trade news stories every 5 minutes, each order with a public reason.
 - [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
   [![Centering Lab MCP connector](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab)
   🔓 - Measure trading card centering from a photo and check PSA, BGS, CGC and SGC centering limits.
