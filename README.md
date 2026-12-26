@@ -6863,6 +6863,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Natal Compass](https://natalcompass.com/connect) `https://natalcompass.com/mcp`
   [![Natal Compass MCP connector](https://glama.ai/mcp/connectors/com.natalcompass/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.natalcompass/connector)
   🔓 - Birth charts, transits, moon phase, retrogrades, synastry and solar returns.
+- [OPTYRON Fiber Tether Tools](https://www.fiberopticlinks.com/tools/) `https://www.fiberopticlinks.com/api/mcp`
+  [![OPTYRON Fiber Tether Tools MCP connector](https://glama.ai/mcp/connectors/com.fiberopticlinks/fiber-tether-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.fiberopticlinks/fiber-tether-tools)
+  🔓 - Plan fiber optic tethers for robots and ROVs: link budget, length, drag, battery range, plugs, faults, quotes.
 - [Opus Calculator](https://opuscalculator.com/agents/) `https://opuscalculator.com/mcp`
   [![Opus Calculator MCP connector](https://glama.ai/mcp/connectors/com.opuscalculator/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.opuscalculator/calculators)
   🔓 - Runs free calculators (loans, percentages, BMI, unit conversions) with exact decimals and returns the page to cite.
