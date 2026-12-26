@@ -1805,6 +1805,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BestPrice](https://www.bestprice.gr/) `https://mcp.bestprice.gr/mcp`
   [![BestPrice MCP connector](https://glama.ai/mcp/connectors/gr.bestprice/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/gr.bestprice/mcp)
   🔓 - Search Greek products, compare store offers with shipping and check price history; read-only, no key.
+- [BFSG-Radar](https://bfsgradar.de/tools) `https://bfsgradar.de/mcp`
+  [![BFSG-Radar MCP connector](https://glama.ai/mcp/connectors/de.bfsgradar/shop-checks/badges/score.svg)](https://glama.ai/mcp/connectors/de.bfsgradar/shop-checks)
+  🔓 - Check online shops for EU withdrawal buttons, imprint, GPSR data and WCAG accessibility, mainly for Germany.
 - [BidProwl](https://bidprowl.com/developers) `https://bidprowl.com/api/v1/mcp`
   [![BidProwl MCP connector](https://glama.ai/mcp/connectors/com.bidprowl/bidprowl/badges/score.svg)](https://glama.ai/mcp/connectors/com.bidprowl/bidprowl)
   🔓 - Search live US government surplus auctions from 26 sources, plus sold-price history and a deal score per lot.
