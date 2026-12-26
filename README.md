@@ -2464,6 +2464,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CVR Lookup](https://cvrlookup.dk/mcp) `https://cvrlookup.dk/api/mcp`
   [![CVR Lookup MCP connector](https://glama.ai/mcp/connectors/dk.cvrlookup/cvr-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/dk.cvrlookup/cvr-lookup)
   🔓 - Danish company register: lookups, name search and annual-report financials; data needs a free key.
+- [CZB News](https://news.czb.com/en/api) `https://news.czb.com/mcp`
+  [![CZB News MCP connector](https://glama.ai/mcp/connectors/io.github.czblabs/czb-news/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.czblabs/czb-news)
+  🔓 - Crypto briefs, articles, glossary, a crypto theft database and on-chain alerts by CZB News.
 - [DearmasTrader](https://dearmastrader.com) `https://app.dearmastrader.com/api/mcp`
   [![DearmasTrader MCP connector](https://glama.ai/mcp/connectors/com.dearmastrader/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dearmastrader/mcp)
   🔐 - Run DCA and grid crypto bots on Binance, Bybit, MEXC, OKX and Bitget and backtest them on years of history.
