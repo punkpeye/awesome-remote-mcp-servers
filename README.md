@@ -5552,6 +5552,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shapers](https://shapers.si) `https://mcp.shapers.si/mcp`
   [![Shapers MCP connector](https://glama.ai/mcp/connectors/si.shapers/shapers/badges/score.svg)](https://glama.ai/mcp/connectors/si.shapers/shapers)
   🔓 - Search engineers and researchers by public work (GitHub, Hugging Face, patents, papers, NASA, IETF); OAuth/key/x402.
+- [SpecBridge](https://nsnbridge.com/developers) `https://nsnbridge.com/mcp`
+  [![SpecBridge MCP connector](https://glama.ai/mcp/connectors/com.nsnbridge/specbridge-industrial-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nsnbridge/specbridge-industrial-mcp)
+  🔓 - Cross-reference 103k OEM parts to DoD/NATO NSNs, CAGE dossiers, BOM cost risk, and open SAM.gov bids.
 - [StarProof](https://starproof.bigfloppy.net) `https://starproof.bigfloppy.net/mcp`
   [![StarProof MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof)
   🔓 - Scores whether a GitHub repo's stars are real: zero forks, hype topics, velocity and more, with evidence.
