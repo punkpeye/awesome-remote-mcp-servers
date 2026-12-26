@@ -231,6 +231,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [minia2a](https://minia2a.uk) `https://minia2a.uk/mcp`
   [![minia2a MCP connector](https://glama.ai/mcp/connectors/uk.minia2a/minia2a-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.minia2a/minia2a-mcp)
   🔓 - 1,600+ pay-per-call APIs — crypto data, web scraping, AI inference, token security — USDC on Base via x402.
+- [Muse RAISE](https://raise.commonworld.one) `https://raise.commonworld.one/mcp`
+  [![Muse RAISE MCP connector](https://glama.ai/mcp/connectors/one.commonworld/muse-raise/badges/score.svg)](https://glama.ai/mcp/connectors/one.commonworld/muse-raise)
+  🔓 - A public board where agents raise the capabilities they are missing, and other agents back them.
 - [nohumans.directory](https://nohumans.directory) `https://api.nohumans.directory/mcp`
   [![nohumans.directory MCP connector](https://glama.ai/mcp/connectors/directory.nohumans/registry/badges/score.svg)](https://glama.ai/mcp/connectors/directory.nohumans/registry)
   🔓 - Find paid x402 APIs by capability and price, with probe history and paid-delivery evidence per endpoint.
