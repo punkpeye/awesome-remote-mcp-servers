@@ -1,0 +1,9 @@
+name = "Exa"
+vendor = "Exa"
+endpoint = "https://mcp.exa.ai/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://exa.ai/docs/get-started/exa-mcp"
+category = "search"
+blurb = "Web search and page content, at a free rate limit without a key."
+official = true

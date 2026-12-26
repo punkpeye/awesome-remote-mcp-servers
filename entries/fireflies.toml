@@ -1,0 +1,9 @@
+name = "Fireflies"
+vendor = "Fireflies.ai"
+endpoint = "https://api.fireflies.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.fireflies.ai/getting-started/mcp-configuration"
+category = "messages"
+blurb = "Meeting transcripts, summaries and action items from Fireflies."
+official = true

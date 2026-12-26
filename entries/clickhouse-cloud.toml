@@ -1,0 +1,9 @@
+name = "ClickHouse Cloud"
+vendor = "ClickHouse"
+endpoint = "https://mcp.clickhouse.cloud/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://clickhouse.com/docs/products/cloud/features/ai-ml/mcp/remote-mcp"
+category = "cloud"
+blurb = "Queries, schemas and service details in ClickHouse Cloud."
+official = true

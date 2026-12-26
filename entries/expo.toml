@@ -1,0 +1,9 @@
+name = "Expo"
+vendor = "Expo"
+endpoint = "https://mcp.expo.dev/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.expo.dev/mcp/"
+category = "cloud"
+blurb = "Documentation, builds and workflows for Expo and React Native apps."
+official = true

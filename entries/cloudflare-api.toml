@@ -1,0 +1,9 @@
+name = "Cloudflare API"
+vendor = "Cloudflare"
+endpoint = "https://mcp.cloudflare.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/cloudflare/mcp"
+category = "cloud"
+blurb = "Workers, DNS and the rest of the Cloudflare API."
+official = true

@@ -1,0 +1,9 @@
+name = "MotherDuck"
+vendor = "MotherDuck"
+endpoint = "https://api.motherduck.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://motherduck.com/docs/sql-reference/mcp/"
+category = "cloud"
+blurb = "SQL over databases in MotherDuck."
+official = true

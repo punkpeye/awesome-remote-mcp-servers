@@ -1,0 +1,9 @@
+name = "GitLab"
+vendor = "GitLab"
+endpoint = "https://gitlab.com/api/v4/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.gitlab.com/user/model_context_protocol/mcp_server/"
+category = "code"
+blurb = "Issues and merge requests on GitLab.com."
+official = true

@@ -1,0 +1,9 @@
+name = "Open Targets"
+vendor = "Open Targets"
+endpoint = "https://mcp.platform.opentargets.org/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/opentargets/platform-mcp"
+category = "search"
+blurb = "Queries targets, diseases, drugs and variants, and the links between targets and diseases."
+official = true

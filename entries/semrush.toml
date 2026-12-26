@@ -1,0 +1,9 @@
+name = "Semrush"
+vendor = "Semrush"
+endpoint = "https://mcp.semrush.com/v2/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developer.semrush.com/api/v3/introduction/semrush-mcp/"
+category = "analytics"
+blurb = "Keyword, traffic, backlink and competitor data from Semrush."
+official = true

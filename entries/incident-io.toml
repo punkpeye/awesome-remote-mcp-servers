@@ -1,0 +1,9 @@
+name = "incident.io"
+vendor = "incident.io"
+endpoint = "https://mcp.incident.io/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.incident.io/ai/remote-mcp"
+category = "monitoring"
+blurb = "Incidents, alerts and on-call schedules in incident.io."
+official = true

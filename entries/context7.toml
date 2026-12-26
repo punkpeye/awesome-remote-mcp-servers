@@ -1,0 +1,9 @@
+name = "Context7"
+vendor = "Upstash"
+endpoint = "https://mcp.context7.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://context7.com/docs/resources/all-clients"
+category = "docs"
+blurb = "Current documentation and code examples for a library, by version."
+official = true
