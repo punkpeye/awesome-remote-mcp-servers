@@ -3390,6 +3390,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
 
+- [Greenhouse Jobs Scraper & Global Careers](https://apify.com/spiky_closet/greenhouse-jobs-scraper) `https://spiky-closet--greenhouse-jobs-scraper.apify.actor/mcp`
+  [![Greenhouse Jobs Scraper MCP connector](https://glama.ai/mcp/connectors/io.github.yun87457-web/greenhouse-jobs-scraper-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yun87457-web/greenhouse-jobs-scraper-mcp)
+  🔑 - Search 191K+ live jobs across 5,642 US & EU Greenhouse boards (2h refresh) with multi-zone USD salaries, `?questions=true`, `?gh_jid=`, 29 MB `/offices` streaming, official LinkedIn/YC/SEC metadata, and Cross-ATS fallback.
+
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
