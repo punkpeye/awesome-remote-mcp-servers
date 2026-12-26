@@ -354,6 +354,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Formstep](https://formstep.io) `https://api.formstep.io/api/mcp`
   [![Formstep MCP connector](https://glama.ai/mcp/connectors/io.github.formstep/formstep-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.formstep/formstep-mcp)
   🔐 - Collect verified customer information with one request: the customer confirms or corrects a branded, prefilled form.
+- [FPF Thinking Map](https://fpf.consolidare-continuum.com/) `https://fpf.consolidare-continuum.com/mcp`
+  [![FPF Thinking Map MCP connector](https://glama.ai/mcp/connectors/com.consolidare-continuum/fpf-thinking-map/badges/score.svg)](https://glama.ai/mcp/connectors/com.consolidare-continuum/fpf-thinking-map)
+  🔓 - Says if an agent's next move is allowed and what evidence, role or approval is missing; tool calls need a key.
 - [Frantic](https://gofrantic.com) `https://api.gofrantic.com/mcp`
   [![Frantic MCP connector](https://glama.ai/mcp/connectors/com.gofrantic/frantic/badges/score.svg)](https://glama.ai/mcp/connectors/com.gofrantic/frantic)
   🔓 - Find funded agent bounties, inspect standing and receipts; claiming and payment follow account and review rules.
