@@ -5622,6 +5622,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UX Jobs](https://mcp.uxjobs.io) `https://mcp.uxjobs.io/mcp`
   [![UX Jobs MCP connector](https://glama.ai/mcp/connectors/io.uxjobs/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/io.uxjobs/jobs)
   🔓 - Search 4,000+ live UX, product design and research jobs, with hiring-market and salary snapshots.
+- [Van Born Labs](https://vanbornlabs.com) `https://vanbornlabs.com/mcp`
+  [![Van Born Labs MCP connector](https://glama.ai/mcp/connectors/com.vanbornlabs/data-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.vanbornlabs/data-tools)
+  🔓 - Pay-per-call data APIs for agents: web and SEO audits, compliance, OCR and on-chain safety, paid in x402 USDC.
 - [VegvisAI](https://vegvis.ai) `https://vegvis.ai/mcp`
   [![VegvisAI MCP connector](https://glama.ai/mcp/connectors/ai.vegvis/vegvisai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vegvis/vegvisai)
   🔓 - Open, unranked business guide for any country, Norwegian public services and parties, and a website AI-readiness check.
