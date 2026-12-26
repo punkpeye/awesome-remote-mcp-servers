@@ -5691,6 +5691,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AuthiChain](https://authichain.com/x402) `https://authichain.com/mcp`
   [![AuthiChain MCP connector](https://glama.ai/mcp/connectors/com.authichain/authichain/badges/score.svg)](https://glama.ai/mcp/connectors/com.authichain/authichain)
   🔓 - Free tools for signed-record verify and EU DPP readiness; paid seal verify is $0.05 USDC on Base via x402.
+- [BashGuard x402](https://bashguard.psyverse.fun) `https://bashguard.psyverse.fun/mcp`
+  [![BashGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/bashguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/bashguard-x402)
+  🔓 - Deterministic sub-5ms coding-agent Bash firewall auditing Base64/$IFS obfuscation, curl-pipe RCE, and .env leaks for Claude Code PreToolUse hooks; paid per call via x402.
 - [CertScore.ai MCP Light](https://certscore.ai/mcp/light) `https://mcp.certscore.ai/mcp/light`
   [![CertScore.ai MCP Light MCP connector](https://glama.ai/mcp/connectors/ai.certscore/mcp-light/badges/score.svg)](https://glama.ai/mcp/connectors/ai.certscore/mcp-light)
   🔓 - Four tools scan public websites for cookie, tracker, consent, policy, and HTTPS/TLS risk signals.
