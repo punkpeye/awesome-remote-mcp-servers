@@ -2185,6 +2185,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Link in Seconds](https://linkinseconds.com/docs/mcp) `https://linkinseconds.com/api/mcp`
   [![Link in Seconds MCP connector](https://glama.ai/mcp/connectors/com.linkinseconds/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkinseconds/mcp)
   🔓 - Upload a file and get a shareable link that never expires, plus view stats. Using the tools needs a free API key.
+- [NDEVR OWL](https://ndevr.org/mcp/) `https://ndevr.org/api/owl/mcp`
+  [![NDEVR OWL MCP connector](https://glama.ai/mcp/connectors/org.ndevr/owl/badges/score.svg)](https://glama.ai/mcp/connectors/org.ndevr/owl)
+  🔐 - Search, read and organize encrypted OWL files and prepare unsent email drafts in OWL Mail.
 - [Playbook](https://dev.playbook.com/docs/guides/mcp/) `https://mcp.playbook.com/mcp`
   [![Playbook MCP connector](https://glama.ai/mcp/connectors/com.playbook/playbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.playbook/playbook)
   🔐 - Media backend: search, organize, upload, and share creative files and folders.
