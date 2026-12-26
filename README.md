@@ -3857,6 +3857,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AskWatch Google Search Console MCP connector](https://glama.ai/mcp/connectors/ai.askwatch/gsc/badges/score.svg)](https://glama.ai/mcp/connectors/ai.askwatch/gsc)
   🔓 - Read-only Google Search Console: traffic changes, CTR gaps, cannibalization, URL inspection; tools need a free account.
 
+- [AutoAgency](https://autoagencia.io/developers) `https://autoagencia.io/api/public/mcp`
+  [![AutoAgency MCP connector](https://glama.ai/mcp/connectors/io.autoagencia/autoagencia/badges/score.svg)](https://glama.ai/mcp/connectors/io.autoagencia/autoagencia)
+  🔐 - Ad results across Google, Meta and TikTok, CRM, customer chats and invoices; spending or publishing needs a yes.
+
 - [BacklinkMCP](https://backlinkmcp.com/mcp-server-for-seo) `https://backlinkmcp.com/api/mcp`
   [![BacklinkMCP MCP connector](https://glama.ai/mcp/connectors/io.github.johnsmalls22-rgb/backlinkmcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.johnsmalls22-rgb/backlinkmcp-server)
   🔓 - Domain authority, top linking domains, link-gap prospects and AI-answer visibility checks from a domain-level index.
