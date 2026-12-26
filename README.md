@@ -2559,6 +2559,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gemral Edge](https://www.gemral.com/edge) `https://mcp.gemral.com/mcp`
   [![Gemral Edge MCP connector](https://glama.ai/mcp/connectors/io.github.gemral-edge/gemral-edge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gemral-edge/gemral-edge)
   🔐 - Point-in-time US public records: federal contracts, congressional and insider trades, lobbying, tied to tickers.
+- [GERO Verify](https://www.gero.uz/verify/) `https://www.gero.uz/api/mcp`
+  [![GERO Verify MCP connector](https://glama.ai/mcp/connectors/uz.gero.www/verify/badges/score.svg)](https://glama.ai/mcp/connectors/uz.gero.www/verify)
+  🔓 - Exact checks of invoices, AI token bills, duplicate charges, loan payments and APR; 378 known finance-library bugs.
 - [Glacier Planner](https://planner.glacierfinancial.ca/developers) `https://planner.glacierfinancial.ca/calculate/mcp`
   [![Glacier Planner MCP connector](https://glama.ai/mcp/connectors/io.github.marcpineault/glacier-planner-calculator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.marcpineault/glacier-planner-calculator)
   🔓 - Free Canadian retirement projection plus one what-if for one or two adults; no account required, not personal advice.
