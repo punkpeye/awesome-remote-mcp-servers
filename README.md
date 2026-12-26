@@ -4492,6 +4492,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CrateWire](https://cratewire.com) `https://cratewire.com/mcp`
   [![CrateWire MCP connector](https://glama.ai/mcp/connectors/com.cratewire/cratewire/badges/score.svg)](https://glama.ai/mcp/connectors/com.cratewire/cratewire)
   🔐 - Find the tracks DJs play in Instagram, TikTok and set links; follow DJs, scan link lists and read your Radar.
+- [Creator Toolkit](https://mcpize.com/mcp/creator-toolkit) `https://creator-toolkit.mcpize.run/mcp`
+  [![Creator Toolkit MCP connector](https://glama.ai/mcp/connectors/io.github.youngrae-debug/creator-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.youngrae-debug/creator-toolkit)
+  🔓 - Pre-publish QA gate for short-form creators: media QC, caption QC, safe zones, hooks.
 - [Cucutime](https://cucutime.org/developers) `https://cucutime.org/mcp`
   [![Cucutime MCP connector](https://glama.ai/mcp/connectors/org.cucutime/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/org.cucutime/mcp)
   🔓 - Kids-song ideas, name song pages and CucuTime YouTube catalog search; an optional key adds AI songs for adult apps.
