@@ -2009,6 +2009,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vouchernaut](https://vouchernaut.com/mcp) `https://vouchernaut.com/mcp`
   [![Vouchernaut MCP connector](https://glama.ai/mcp/connectors/com.vouchernaut/deals/badges/score.svg)](https://glama.ai/mcp/connectors/com.vouchernaut/deals)
   🔓 - 13 read-only UK tools for discount codes, product prices/drops, phone/SIM deals, events, parking, software and polls.
+- [VPNSmith Offers](https://www.vpnsmith.com/en/tools/vpn-price-tracker) `https://www.vpnsmith.com/mcp`
+  [![VPNSmith Offers MCP connector](https://glama.ai/mcp/connectors/com.vpnsmith/vpn-offers/badges/score.svg)](https://glama.ai/mcp/connectors/com.vpnsmith/vpn-offers)
+  🔓 - Current NordVPN, Surfshark and Proton VPN prices read daily from each official pricing page, with billing term and read date.
 - [VRAMGlass](https://vramglass.com/mcp) `https://mcp.vramglass.com/mcp`
   [![VRAMGlass MCP connector](https://glama.ai/mcp/connectors/com.vramglass/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vramglass/mcp)
   🔐 - GPU, AI workstation and DDR4/DDR5 asking prices on eBay, Xianyu and Amazon Japan, plus which local LLMs fit which GPU.
