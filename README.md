@@ -5748,6 +5748,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fencer Intel](https://intel.fencer.dev) `https://intel.fencer.dev/mcp`
   [![Fencer Intel MCP connector](https://glama.ai/mcp/connectors/dev.fencer/intel/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fencer/intel)
   🔓 - Search a free merged vulnerability feed, get one CVE, list a live feed, or check a lockfile.
+- [FindThatDude](https://findthatdude.org/mcp) `https://findthatdude.org/api/mcp`
+  [![FindThatDude MCP connector](https://glama.ai/mcp/connectors/org.findthatdude/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/org.findthatdude/mcp)
+  🔓 - Consumer dating-safety and lawful OSINT triage (6 strict Draft-07 tools): 15-signal catfish scoring, consent-gated 13-platform handle checks, phone patterns, FTC/IC3 scam-chat scans, and 50-state official `.gov` court links.
 - [Forge](https://forge.magery.ai) `https://forge.magery.ai/mcp`
   [![Forge MCP connector](https://glama.ai/mcp/connectors/ai.magery.forge/forge-magery/badges/score.svg)](https://glama.ai/mcp/connectors/ai.magery.forge/forge-magery)
   🔓 - Security audits of shipped code, in plain English.
