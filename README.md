@@ -2777,6 +2777,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OpenFinance](https://openfinance.tech/agents) `https://api.openfinance.tech/agent/mcp`
   [![OpenFinance MCP connector](https://glama.ai/mcp/connectors/tech.openfinance/trading/badges/score.svg)](https://glama.ai/mcp/connectors/tech.openfinance/trading)
   🔐 - Easy trading for AI agents: crypto and stock perps, Polymarket, swaps, bridges and token launches.
+- [OpenPIT](https://openpit.ridireresearch.com/) `https://api.ridireresearch.com/mcp`
+  [![OpenPIT MCP connector](https://glama.ai/mcp/connectors/io.github.ridireresearch/openpit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ridireresearch/openpit)
+  🔓 🔑 - 35+ yr Point-in-Time SEC & global equity data, survivorship-free indices, 76 quant tools and ML Parquet.
 - [OptimistFi](https://optimistfi.com/mcp) `https://mcp.optimistfi.com/mcp`
   [![OptimistFi MCP connector](https://glama.ai/mcp/connectors/com.optimistfi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.optimistfi/mcp)
   🔓 - Perpetual futures on 40 venues, 21 prop firms' rules and prices, and SEC-sourced theses on 6,100+ US stocks.
