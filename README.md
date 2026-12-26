@@ -5408,6 +5408,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jsonify](https://jsonify.com) `https://factory.jsonify.com/mcp`
   [![Jsonify MCP connector](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify)
   🔐 - Collect web data, manage pipelines, query datasets, and explore dashboards with Jsonify.
+- [KPort](https://kport.ai) `https://kport.ai/mcp`
+  [![KPort MCP connector](https://glama.ai/mcp/connectors/ai.kport/kport/badges/score.svg)](https://glama.ai/mcp/connectors/ai.kport/kport)
+  🔓 - Korea's official services and public data: weather, transit, clinics, real-estate prices, payroll/tax, business checks.
 - [LightRay](https://www.lightray.ai/claude?ref=AR) `https://app.lightray.ai/mcp`
   [![LightRay MCP connector](https://glama.ai/mcp/connectors/ai.lightray/lightray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lightray/lightray)
   🔓 - Company report on who owns and runs a company, its filings, court matters and press.
