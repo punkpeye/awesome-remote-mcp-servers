@@ -2661,6 +2661,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Konverter Pro](https://konverter-pro.de) `https://konverter-pro.de/api/v1/mcp`
   [![Konverter Pro MCP connector](https://glama.ai/mcp/connectors/de.konverter-pro/konverter-pro/badges/score.svg)](https://glama.ai/mcp/connectors/de.konverter-pro/konverter-pro)
   🔓 - German bank statements and PayPal, SumUp or Stripe reports to verified DATEV, Lexware or MT940 files; pay per job.
+- [Kresmion](https://kresmion.com/developers) `https://kresmion.com/api/mcp`
+  [![Kresmion MCP connector](https://glama.ai/mcp/connectors/com.kresmion/kresmion/badges/score.svg)](https://glama.ai/mcp/connectors/com.kresmion/kresmion)
+  🔐 - SEC filings and financials with accession links, insider and House trades, macro, crypto and Polymarket data.
 - [Kristo Intelligence](https://kristo-intelligence-api.onrender.com) `https://kristo-intelligence-api.onrender.com/mcp`
   🔓 - DeFi trading signals and market intelligence on Base; x402 pay-per-call in USDC.
 - [Kultranz](https://kultranz.com/pages/api-docs/) `https://api.kultranz.com/mcp`
