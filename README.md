@@ -4320,6 +4320,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
+- [Axis Agent Tools](https://github.com/AxisTools/axis-agent-tools) `https://mcp.apify.com/?tools=coppery_pochard/axis-agent-tools`
+  [![Axis Agent Tools MCP connector](https://glama.ai/mcp/connectors/io.github.LeakLive/axis-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LeakLive/axis-agent-tools)
+  🔑 - Pay-per-event email verification and FDA/CPSC recall new items; only new results charged, duplicates removed.
+
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
   [![Baromio MCP connector](https://glama.ai/mcp/connectors/io.baromio/baromio/badges/score.svg)](https://glama.ai/mcp/connectors/io.baromio/baromio)
   🔐 - Read uptime, incidents, SSL, domain expiry and Core Web Vitals; create, edit and pause monitors on paid plans.
