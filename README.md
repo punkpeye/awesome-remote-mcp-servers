@@ -5504,6 +5504,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PubRecords](https://mcp-pubrecords-production.up.railway.app) `https://mcp-pubrecords-production.up.railway.app/mcp/`
   [![PubRecords MCP connector](https://glama.ai/mcp/connectors/io.github.bch1212/pubrecords/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bch1212/pubrecords)
   🔓 - Search US company filings, SEC reports, federal court cases, spending awards, licenses, and entity records.
+- [PVL Search](https://preventativevaluelabs.com/docs/api) `https://preventativevaluelabs.com/api/mcp` [![PVL Search MCP connector](https://glama.ai/mcp/connectors/com.preventativevaluelabs/pvl-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.preventativevaluelabs/pvl-search) 🔑 - Zero-tracking links-first web search & Markdown MCP server with a free $5 key.
 - [QRCode.Pub tools](https://qrcode.pub/qr-code-api#mcp) `https://qrcode.pub/mcp`
   [![QRCode.Pub tools MCP connector](https://glama.ai/mcp/connectors/pub.qrcode/tools/badges/score.svg)](https://glama.ai/mcp/connectors/pub.qrcode/tools)
   🔓 - Free QR code images plus pay-per-call page-to-Markdown, page metadata and file hosting, in USDC via x402.
