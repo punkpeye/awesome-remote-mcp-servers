@@ -3371,6 +3371,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Splyt](https://splyt.fit/developers) `https://splyt.fit/mcp`
   [![Splyt MCP connector](https://glama.ai/mcp/connectors/fit.splyt/splyt/badges/score.svg)](https://glama.ai/mcp/connectors/fit.splyt/splyt)
   🔐 - Read your own Splyt workouts, personal records, training plan, habits and sleep (read-only).
+- [Surfacing Feelings](https://surfacingapp.com/mcp.html) `https://surfacing-mcp.knightdevelopers.com/mcp`
+  [![Surfacing Feelings MCP connector](https://glama.ai/mcp/connectors/com.surfacingapp/feelings/badges/score.svg)](https://glama.ai/mcp/connectors/com.surfacingapp/feelings)
+  🔓 - 833 feeling words and 537 body sensations to help people name what they feel; read-only, stores nothing.
 - [Trainzilla](https://trainzilla.app/solutions/ai-agent) `https://api.tzilla.live/mcp`
   [![Trainzilla MCP connector](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp)
   🔐 - For personal trainers: manage clients, workout and diet plans, check-ins, habits, sessions and billing.
