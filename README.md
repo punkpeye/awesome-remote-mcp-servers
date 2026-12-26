@@ -1853,6 +1853,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
+- [FindMyBedding](https://findmybedding.com) `https://findmybedding.com/mcp`
+  [![FindMyBedding MCP connector](https://glama.ai/mcp/connectors/com.findmybedding/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.findmybedding/search)
+  🔓 - Find sheets, duvet covers and other bedding on AliExpress priced for your country, convert bed sizes between countries and read bedding guides.
 - [gaisho](https://gaisho.co) `https://mcp.gaisho.co/mcp`
   [![gaisho MCP connector](https://glama.ai/mcp/connectors/co.gaisho/gaisho/badges/score.svg)](https://glama.ai/mcp/connectors/co.gaisho/gaisho)
   🔐 - Shopping data for AI agents: product search, price ranges, price checks and seller vetting across US online stores.
@@ -1880,6 +1883,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [JENNi Shop Local](https://shop.jennipro.com) `https://shop.jennipro.com/mcp`
   [![JENNi Shop Local MCP connector](https://glama.ai/mcp/connectors/com.jennipro.shop/shop-local/badges/score.svg)](https://glama.ai/mcp/connectors/com.jennipro.shop/shop-local)
   🔓 - Search live US local retail store inventory by ZIP code, check same-day delivery options, and start guest checkouts.
+- [Judaica Finder](https://judaicafinder.com) `https://judaicafinder.com/mcp`
+  [![Judaica Finder MCP connector](https://glama.ai/mcp/connectors/com.judaicafinder/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.judaicafinder/search)
+  🔓 - Find Judaica and Jewish gifts on AliExpress priced for your country, with honest material labels, and read holiday guides and blessings.
 - [Lupamundo](https://lupamundo.com) `https://lupamundo.com/mcp`
   [![Lupamundo MCP connector](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo/badges/score.svg)](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo)
   🔓 - Spanish buying guides for Mexico and Latin America: dated prices in pesos, sources and picks with partner links.
@@ -1901,6 +1907,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MostExpensiveWatches](https://mostexpensivewatches.net) `https://mostexpensivewatches.net/mcp`
   [![MostExpensiveWatches MCP connector](https://glama.ai/mcp/connectors/net.mostexpensivewatches/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.mostexpensivewatches/mcp)
   🔓 - Search luxury-watch listings, reference data, sourced auction records, market estimates and upcoming auctions.
+- [NailDupe](https://naildupe.com) `https://naildupe.com/mcp`
+  [![NailDupe MCP connector](https://glama.ai/mcp/connectors/com.naildupe/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.naildupe/search)
+  🔓 - Find gel polish, press-on nails and other nail products on AliExpress priced for your country and read nail guides.
 - [NaKus](https://www.nakus.sk/mcp) `https://www.nakus.sk/api/mcp`
   [![NaKus MCP connector](https://glama.ai/mcp/connectors/sk.nakus/na-kus-unit-price/badges/score.svg)](https://glama.ai/mcp/connectors/sk.nakus/na-kus-unit-price)
   🔓 - Slovak landed unit prices (€/piece, €/kg, €/wash) with nakus.sk buy_url — no Heureka.
