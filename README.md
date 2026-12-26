@@ -5513,6 +5513,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ragfeed](https://ragfeed.de/claude) `https://api.ragfeed.de/mcp`
   [![Ragfeed MCP connector](https://glama.ai/mcp/connectors/io.github.LeifAlbrand/ragfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LeifAlbrand/ragfeed)
   🔐 - Web pages, PDFs and search results as LLM-ready Markdown or vector-DB chunks; Firecrawl-compatible API.
+- [RankShark](https://rankshark.pro/agents) `https://rankshark.pro/mcp`
+  [![RankShark MCP connector](https://glama.ai/mcp/connectors/pro.rankshark/rankshark/badges/score.svg)](https://glama.ai/mcp/connectors/pro.rankshark/rankshark)
+  🔓 - Search, rank and compare AI tools, models, agents and MCP servers by public evidence, with alternatives.
 - [ReadGZH](https://readgzh.site) `https://api.readgzh.site/mcp-server`
   [![ReadGZH MCP connector](https://glama.ai/mcp/connectors/io.github.sweesama/readgzh/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sweesama/readgzh)
   🔓 - Read public WeChat Official Account articles as Markdown and search previously cached articles.
