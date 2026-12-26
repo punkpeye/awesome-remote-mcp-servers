@@ -6507,6 +6507,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TripWays](https://tripways.com/mcp/) `https://mcp.tripways.com/mcp`
   [![TripWays MCP connector](https://glama.ai/mcp/connectors/com.tripways/tours/badges/score.svg)](https://glama.ai/mcp/connectors/com.tripways/tours)
   🔓 - Tours, day trips and activities in 120 countries: live dates, seats and group prices, with TripWays checkout links.
+- [Tiketix](https://tiketix.ru) `https://tiketix.ru/mcp`
+  [![Tiketix MCP connector](https://glama.ai/mcp/connectors/ru.tiketix/russia-trains/badges/score.svg)](https://glama.ai/mcp/connectors/ru.tiketix/russia-trains)
+  🔓 - Book Russian trains (RZD) end-to-end in chat: real seats, card/SBP payment, PDF tickets, refunds.
 - [Trvlrr](https://trvlrr.app/assistants) `https://trvlrr.app/mcp`
   [![Trvlrr MCP connector](https://glama.ai/mcp/connectors/app.trvlrr/trvlrr/badges/score.svg)](https://glama.ai/mcp/connectors/app.trvlrr/trvlrr)
   🔐 - Personal travel journal: trips, flights, stays, stats and photo search; import trips and add bookings.
