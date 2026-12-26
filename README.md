@@ -1094,6 +1094,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sitelas](https://sitelas.com) `https://sitelas.com/api/mcp`
   [![Sitelas MCP connector](https://glama.ai/mcp/connectors/com.sitelas/sitelas/badges/score.svg)](https://glama.ai/mcp/connectors/com.sitelas/sitelas)
   🔐 - Build a website from a template, preview it, publish on approval, then edit it and read its form messages.
+- [Slipway CMS](https://www.slipway.site) `https://app.slipway.site/mcp`
+  [![Slipway CMS MCP connector](https://glama.ai/mcp/connectors/site.slipway/cms/badges/score.svg)](https://glama.ai/mcp/connectors/site.slipway/cms)
+  🔐 - Build and edit websites with pages, components, collections and texts, saved as drafts a person publishes.
 - [SmartCompanion](https://www.smartcompanion.app/en/mcp/) `https://admin.smartcompanion.app/mcp`
   [![SmartCompanion MCP connector](https://glama.ai/mcp/connectors/app.smartcompanion/audioguide/badges/score.svg)](https://glama.ai/mcp/connectors/app.smartcompanion/audioguide)
   🔐 - Create and edit museum audioguide apps: stations, tours, texts in several languages, images, audio and app design.
