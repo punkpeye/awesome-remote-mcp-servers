@@ -3152,6 +3152,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gaplessly](https://gaplessly.com/docs/mcp) `https://gaplessly.com/api/mcp`
   [![Gaplessly MCP connector](https://glama.ai/mcp/connectors/com.gaplessly/booking/badges/score.svg)](https://glama.ai/mcp/connectors/com.gaplessly/booking)
   🔓 - Live appointment and table times at salons, clinics and restaurants on Gaplessly, with a link to book.
+- [Gginiplan](https://gginiplan.kr/mcp) `https://gginiplan.kr/api/mcp`
+  [![Gginiplan MCP connector](https://glama.ai/mcp/connectors/io.github.choiseongjun/gginiplan-nutrition/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.choiseongjun/gginiplan-nutrition)
+  🔓 - Official nutrition facts for Korean franchise menus and low-sugar, high-protein foods from Korean brand stores.
 - [HeyYumi](https://heyyumi.ai) `https://mcp.heyyumi.ai/mcp`
   [![HeyYumi MCP connector](https://glama.ai/mcp/connectors/ai.heyyumi/heyyumi/badges/score.svg)](https://glama.ai/mcp/connectors/ai.heyyumi/heyyumi)
   🔐 - Search verified Korean restaurants and bars by filters, then request a table booking in chat.
