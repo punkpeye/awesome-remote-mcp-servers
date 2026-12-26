@@ -5081,6 +5081,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [vitelnk](https://vitelnk.com/docs/ai-assistants) `https://vitelnk.com/mcp`
+  [![vitelnk MCP connector](https://glama.ai/mcp/connectors/com.vitelnk/vitelnk/badges/score.svg)](https://glama.ai/mcp/connectors/com.vitelnk/vitelnk)
+  🔑 - Make tracked video share links and see who watched, how far, and what viewers sent back.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
