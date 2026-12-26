@@ -4149,6 +4149,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Quelta](https://quelta.ai/mcp-server/) `https://quelta.ai/mcp`
   [![Quelta MCP connector](https://glama.ai/mcp/connectors/ai.quelta/quelta/badges/score.svg)](https://glama.ai/mcp/connectors/ai.quelta/quelta)
   🔐 - Score short vertical video ads by link: first 3 seconds, issues with timecodes and fixes.
+- [RankConsole](https://rankconsole.ai) `https://rankconsole.ai/mcp`
+  [![RankConsole MCP connector](https://glama.ai/mcp/connectors/ai.rankconsole/rankconsole/badges/score.svg)](https://glama.ai/mcp/connectors/ai.rankconsole/rankconsole)
+  🔐 - Rankings in Google, Maps and AI answers with competitors, gaps and the fix for each gap.
 - [Ranklogs](https://ranklogs.com/mcp) `https://mcp.ranklogs.com/mcp`
   [![Ranklogs MCP connector](https://glama.ai/mcp/connectors/com.ranklogs/ranklogs/badges/score.svg)](https://glama.ai/mcp/connectors/com.ranklogs/ranklogs)
   🔐 - Rank tracking, site audits, backlinks, keyword research and AI search visibility for your sites, in plain English.
