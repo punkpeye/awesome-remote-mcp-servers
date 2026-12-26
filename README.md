@@ -6215,6 +6215,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Turnale](https://www.turnale.app) `https://mcp.turnale.app`
   [![Turnale MCP connector](https://glama.ai/mcp/connectors/app.turnale/turnale/badges/score.svg)](https://glama.ai/mcp/connectors/app.turnale/turnale)
   🔓 - Run recreational racket-sport tournaments: draws, schedules, live standings and dropouts.
+- [VolleyLens](https://volleylens.com) `https://volleylens.com/mcp`
+  [![VolleyLens MCP connector](https://glama.ai/mcp/connectors/com.volleylens/volley-lens/badges/score.svg)](https://glama.ai/mcp/connectors/com.volleylens/volley-lens)
+  🔐 - Look up any US club-volleyball team, player, club or event, or run your own tournament, from Claude or ChatGPT.
 - [WCS Points](https://wcspoints.com) `https://wcspoints.com/mcp`
   [![WCS Points MCP connector](https://glama.ai/mcp/connectors/com.wcspoints/wsdc-points/badges/score.svg)](https://glama.ai/mcp/connectors/com.wcspoints/wsdc-points)
   🔓 - West Coast Swing WSDC points registry: dancer divisions, points, results, finals partners and the rules.
