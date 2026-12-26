@@ -6908,6 +6908,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ValorAI MCP](https://www.tryvalor.ai) `https://www.tryvalor.ai/mcp/public`
   [![ValorAI MCP connector](https://glama.ai/mcp/connectors/io.github.jchacker5/valor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jchacker5/valor-mcp)
   🔓 - Free, read-only VA disability help: claims Q&A with VA.gov sources, BDD checklist, rating math.
+- [VENORSEN](https://www.venorsen.com/) `https://mcp.venorsen.com/mcp`
+  [![VENORSEN MCP connector](https://glama.ai/mcp/connectors/com.venorsen/laser-chucks/badges/score.svg)](https://glama.ai/mcp/connectors/com.venorsen/laser-chucks)
+  🔓 - Pneumatic laser tube chuck sizing (5-850 mm), CAD/PDF spec indexes, troubleshooting FAQs, and RFQ drafts.
 - [Vibe Manufacturing](https://vibe-manufacturing.com/agents) `https://vibe-manufacturing.com/api/mcp`
   [![Vibe Manufacturing MCP connector](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder)
   🔓 - Describe a hardware product, get a sourcing plan per part, matched manufacturers and quote requests.
