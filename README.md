@@ -6893,6 +6893,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Strike a Block](https://strikeablock.com) `https://strikeablock.com/mcp`
   [![Strike a Block MCP connector](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block/badges/score.svg)](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block)
   🔓 - Preview a one-line inscription as a keepsake block, browse the public vault and verify a block's proof of work.
+- [Tali](https://taliwedding.com/features/build-with-ai) `https://taliwedding.com/api/mcp`
+  [![Tali MCP connector](https://glama.ai/mcp/connectors/com.taliwedding/tali/badges/score.svg)](https://glama.ai/mcp/connectors/com.taliwedding/tali)
+  🔐 🔑 - Build and manage wedding websites with live RSVP, designs, custom HTML, guest lists and program flows.
 - [Toolalize](https://toolalize.com) `https://toolalize.com/mcp`
   [![Toolalize MCP connector](https://glama.ai/mcp/connectors/io.github.Vertisky/toolalize-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Vertisky/toolalize-mcp)
   🔓 - Convert units (NIST SP 811 / SI factors) and currencies with live rates, and list every supported unit, in 13 languages.
