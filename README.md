@@ -4278,7 +4278,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Generate QR codes, list saved codes, and read scan analytics by time, device and approximate location.
 - [TPSClear](https://tpsclear.co.uk/mcp) `https://tpsclear.co.uk/api/mcp`
   [![TPSClear MCP connector](https://glama.ai/mcp/connectors/uk.co.tpsclear/tpsclear/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.tpsclear/tpsclear)
-  🔐 - Screen phone numbers against the UK TPS and CTPS and Australian Do Not Call registers, and find dead mobiles.
+  🔓 - Screen numbers against the UK TPS and CTPS and Australia's do-not-call register, find dead mobiles; needs an account.
 - [Tracetify](https://tracetify.com/mcp) `https://tracetify.com/api/mcp`
   [![Tracetify MCP connector](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp)
   🔓 - Find competitors, trace how they grew from dated public sources, and see their ads; tools need an account.
