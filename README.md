@@ -2368,6 +2368,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BillWatch](https://getbillwatchdog.com) `https://getbillwatchdog.com/mcp`
   [![BillWatch MCP connector](https://glama.ai/mcp/connectors/com.getbillwatchdog/billwatch/badges/score.svg)](https://glama.ai/mcp/connectors/com.getbillwatchdog/billwatch)
   🔓 - Search current US streaming and VPN plan prices and price history, with links to each provider.
+- [Bitcoin Holding Difficulty Index](https://hollandparkcap.com/holding-difficulty-index) `https://mcp.hollandparkcap.com/mcp`
+  [![Bitcoin Holding Difficulty Index MCP connector](https://glama.ai/mcp/connectors/com.hollandparkcap.mcp/bitcoin-holding-difficulty-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.hollandparkcap.mcp/bitcoin-holding-difficulty-index)
+  🔓 - Live 0-100 score of how hard it is to hold bitcoin from 22 on-chain and market factors, with history since 2013.
 - [BitcoinYield](https://bitcoinyield.co/docs) `https://bitcoinyield.co/api/mcp`
   [![BitcoinYield MCP connector](https://glama.ai/mcp/connectors/co.bitcoinyield/yields/badges/score.svg)](https://glama.ai/mcp/connectors/co.bitcoinyield/yields)
   🔓 - Live yields for BTC, ETH, stablecoins and 60+ assets across DeFi and CeFi, risk-ranked with an A-D grade each.
