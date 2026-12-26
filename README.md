@@ -3485,6 +3485,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Eremos Thai Bible](https://bible.eremosapp.com) `https://mcp.eremosapp.com/mcp`
   [![Eremos Thai Bible MCP connector](https://glama.ai/mcp/connectors/com.eremosapp/bible/badges/score.svg)](https://glama.ai/mcp/connectors/com.eremosapp/bible)
   🔓 - Read and search the CC0 Thai Bible draft, with verse references and published translation decision notes.
+- [Feason Context](https://www.feason.com/mcp) `https://www.feason.com/api/mcp`
+  [![Feason Context MCP connector](https://glama.ai/mcp/connectors/io.github.Feason-com/context/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Feason-com/context)
+  🔐 - Source-grounded Christian evidence for AI agents, with provenance, tradition attribution, and citation verification.
 - [FeedNest](https://www.feednest.com) `https://mcp.feednest.com`
   [![FeedNest MCP connector](https://glama.ai/mcp/connectors/com.feednest.mcp/feed-nest/badges/score.svg)](https://glama.ai/mcp/connectors/com.feednest.mcp/feed-nest)
   🔐 - Read and search your RSS feeds and articles, plus save, tag, highlight and add notes on paid plans; OAuth sign-in.
