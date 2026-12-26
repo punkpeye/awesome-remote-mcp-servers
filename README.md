@@ -222,6 +222,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcp.market](https://mcp.market) `https://gw.mcp.market/mcp`
   [![mcp.market gateway MCP connector](https://glama.ai/mcp/connectors/market.mcp/gateway/badges/score.svg)](https://glama.ai/mcp/connectors/market.mcp/gateway)
   🔓 - Search 33,000+ MCP servers by job, with a safety grade and reviews on each, then call any of them here.
+- [MCPifex](https://mcpifex.com/manage-with-ai) `https://mcp.mcpifex.com/manage`
+  [![MCPifex MCP connector](https://glama.ai/mcp/connectors/com.mcpifex.mcp/mcpifex/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpifex.mcp/mcpifex)
+  🔐 - Manage hosted MCP servers on MCPifex: add catalog or custom remote MCPs, API keys, per-key tools and usage.
 - [MEDIAPRONET](https://mediapronet.com/mcp) `https://mediapronet.com/api/mcp`
   [![MEDIAPRONET MCP connector](https://glama.ai/mcp/connectors/com.mediapronet/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.mediapronet/directory)
   🔓 - Directory of 240+ newly launched startups and web tools: keyword search, alternatives, categories and Site of the Day.
