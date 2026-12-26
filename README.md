@@ -5718,6 +5718,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datakoot Security Intel](https://datakoot.com/security-intel) `https://security.datakoot.com/mcp`
   [![Datakoot Security Intel MCP connector](https://glama.ai/mcp/connectors/com.datakoot/cve-vulnerability-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.datakoot/cve-vulnerability-lookup)
   🔓 - CVE lookups with CISA KEV and EPSS exploit scores, plus OSV package vulnerabilities and package.json audits.
+- [Deadfall Security](https://deadfallbench-portal.vercel.app/) `https://deadfallbench-portal.vercel.app/api/mcp`
+  [![Deadfall Security MCP connector](https://glama.ai/mcp/connectors/si.ghostpinelabs/deadfall-security/badges/score.svg)](https://glama.ai/mcp/connectors/si.ghostpinelabs/deadfall-security)
+  🔓 - Strict-ZDR active-defense cybersecurity MCP: 4 closed-weight 35B models, 13 public benchmarks (0.83% InjecAgent ASR, 0.00% CAVR), 14 Ed25519 certs, and live gateway health.
 - [DechoNet](https://dechonet.com/mcp) `https://dechonet.com/mcp`
   [![DechoNet MCP connector](https://glama.ai/mcp/connectors/com.dechonet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dechonet/mcp)
   🔓 - Phishing-link checks opened like a Korean phone, plus DNS, TLS, headers, email auth and domain history.
