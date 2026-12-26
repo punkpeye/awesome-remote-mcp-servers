@@ -1293,6 +1293,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Breakwire](https://breakwire.org) `https://breakwire.org/mcp?ref=awesome-remote-mcp`
   [![Breakwire MCP connector](https://glama.ai/mcp/connectors/org.breakwire/breakwire/badges/score.svg)](https://glama.ai/mcp/connectors/org.breakwire/breakwire)
   🔓 - Look up an API, SDK or MCP error; get the source-linked breaking change, deprecation or advisory and its fix.
+- [Bullet Docs](https://docs.bullet.xyz) `https://docs.bullet.xyz/~gitbook/mcp`
+  [![Bullet Docs MCP connector](https://glama.ai/mcp/connectors/io.github.bulletxyz/bullet-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bulletxyz/bullet-docs)
+  🔓 - Search and read Bullet DEX protocol docs, Trading API specs, Rust SDK, and MCP guides.
 - [CacheBoost](https://www.cache-boost.com/support/mcp/overview) `https://api.cache-boost.com/mcp`
   [![CacheBoost MCP connector](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost/badges/score.svg)](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost)
   🔑 - Warm CDN and reverse-proxy caches from 12 regions after a deploy or purge, then read the run's hit/miss stats.
@@ -2383,6 +2386,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BrinkerAdvisor Rates](https://mcp.brinkeradvisor.com/support) `https://mcp.brinkeradvisor.com/mcp`
   [![BrinkerAdvisor Rates MCP connector](https://glama.ai/mcp/connectors/com.brinkeradvisor.mcp/brinker-advisor-rates/badges/score.svg)](https://glama.ai/mcp/connectors/com.brinkeradvisor.mcp/brinker-advisor-rates)
   🔓 - Compare CD, money-market and Treasury rates from public records and build illustrative ladders.
+- [Bullet Bot](https://www.bullet.xyz/bots) `https://mcp.bullet.xyz`
+  [![Bullet Bot MCP connector](https://glama.ai/mcp/connectors/io.github.bulletxyz/bullet-bot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bulletxyz/bullet-bot)
+  🔐 - Automated perpetual futures trading on Bullet DEX with paper trading, strategies, and OAuth 2.1.
 - [Business Verify](https://mbiyepyh.gensparkclaw.com/docs) `https://mbiyepyh.gensparkclaw.com/mcp`
   [![Business Verify MCP connector](https://glama.ai/mcp/connectors/com.gensparkclaw.mbiyepyh/business-verify/badges/score.svg)](https://glama.ai/mcp/connectors/com.gensparkclaw.mbiyepyh/business-verify)
   🔑 - Check a US business's status, formation date and registered agent by name and state; $0.05 a call.
