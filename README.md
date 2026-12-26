@@ -4826,6 +4826,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kaiku](https://kaiku.tech/en/docs/mcp) `https://mcp.kaiku.tech/mcp`
   [![Kaiku MCP connector](https://glama.ai/mcp/connectors/tech.kaiku.mcp/kaiku/badges/score.svg)](https://glama.ai/mcp/connectors/tech.kaiku.mcp/kaiku)
   🔓 - Issue tracker with a wiki for people and AI agents: search, file and update issues, comment, read and write pages.
+- [Kalaaf](https://kalaaf.online) `https://api.kalaaf.online/mcp`
+  [![Kalaaf MCP connector](https://glama.ai/mcp/connectors/online.kalaaf/kalaaf/badges/score.svg)](https://glama.ai/mcp/connectors/online.kalaaf/kalaaf)
+  🔐 - Project management for Persian- and English-speaking teams: projects, tasks, contracts, finance.
 - [Laraue Boards](https://boards.laraue.com) `https://boards.laraue.com/boards-mcp/mcp`
   [![Laraue Boards MCP connector](https://glama.ai/mcp/connectors/com.laraue/boards/badges/score.svg)](https://glama.ai/mcp/connectors/com.laraue/boards)
   🔑 - List, view, create, edit, and move issues in your Laraue Boards organization.
