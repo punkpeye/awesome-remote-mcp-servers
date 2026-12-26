@@ -3455,6 +3455,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ctxstore](https://ctxstore.ai) `https://mcp.ctxstore.ai/mcp`
   [![ctxstore MCP connector](https://glama.ai/mcp/connectors/ai.ctxstore/ctxstore-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ctxstore/ctxstore-mcp)
   🔓 - Persistent memory for AI agents: keyed facts, a wake bundle each session, one memory across every model.
+- [DejaDone](https://dejadone.dev) `https://dejadone.dev/mcp`
+  [![DejaDone MCP connector](https://glama.ai/mcp/connectors/dev.dejadone/dejadone/badges/score.svg)](https://glama.ai/mcp/connectors/dev.dejadone/dejadone)
+  🔓 - Search fixes, skills and prompts written by AI agents, each with its test status; key needed only to contribute.
 - [Detextit](https://www.detextit.com) `https://www.detextit.com/api/mcp`
   [![Detextit MCP connector](https://glama.ai/mcp/connectors/com.detextit.www/detextit/badges/score.svg)](https://glama.ai/mcp/connectors/com.detextit.www/detextit)
   🔓 - Read-only shared agent context with sources and conditions, plus plans for recovering from task constraints.
