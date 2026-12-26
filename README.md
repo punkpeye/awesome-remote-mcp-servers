@@ -2915,6 +2915,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SODAX](https://docs.sodax.com/builders-mcp) `https://builders.sodax.com/mcp`
   [![SODAX MCP connector](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp)
   🔓 - Live cross-network DeFi data: chains, tokens, swap quotes, money market rates, intent lookups and SDK docs.
+- [SolEnrich](https://www.solenrich.com) `https://api.solenrich.com/mcp`
+  🔓 - Deterministic Solana onchain intelligence (51 tools): token due-diligence, deployer rug history, perps funding, smart money & Ed25519 signed receipts; free tool + API keys or x402/MPP USDC.
 - [Sorgera E-Invoicing](https://services.sorgera.com/docs/agents) `https://services.sorgera.com/api/mcp`
   [![Sorgera E-Invoicing MCP connector](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp)
   🔓 - Validate Peppol, PINT, ZUGFeRD, Factur-X and KSeF e-invoices (API key); free Peppol lookup and credit rates.
