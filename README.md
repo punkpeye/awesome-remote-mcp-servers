@@ -6408,6 +6408,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HemmaBo](https://www.hemmabo.com) `https://www.hemmabo.com/mcp`
   [![HemmaBo MCP connector](https://glama.ai/mcp/connectors/com.hemmabo/hemmabo-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.hemmabo/hemmabo-mcp-server)
   🔓 - Vacation rental software: find a host's own booking site, check availability, verify the host-signed stay offer.
+- [Hotels and Pets](https://www.hotelsandpets.com/mcp/) `https://www.hotelsandpets.com/mcp`
+  [![Hotels and Pets MCP connector](https://glama.ai/mcp/connectors/com.hotelsandpets/pet-friendly-hotels/badges/score.svg)](https://glama.ai/mcp/connectors/com.hotelsandpets/pet-friendly-hotels)
+  🔓 - Pet friendly US hotels by pet fee, weight limit, pets per room and cat rule, with town and chain summaries.
 - [Jet Tracker](https://jettracker.com.br/desenvolvedores) `https://jettracker.com.br/api/mcp`
   [![Jet Tracker MCP connector](https://glama.ai/mcp/connectors/br.com.jettracker/jet-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.jettracker/jet-tracker)
   🔐 - Brazilian business aviation: each aircraft's real owner, flights, base and maintenance signals.
