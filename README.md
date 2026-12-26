@@ -1122,6 +1122,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Manage Wix sites, business data, and bookings.
 
 ### 👤 <a name="crm"></a>CRM
+- [API Keg CRM Cleanse](https://crm-cleanse.apikeg.com) `https://crm-cleanse.apikeg.com/mcp`
+  [![API Keg CRM Cleanse MCP connector](https://glama.ai/mcp/connectors/com.apikeg/crm-cleanse/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/crm-cleanse)
+  🔓 - Validate phones across 245 territories, normalize names and deduplicate up to 500 CRM contacts; paid calls use a key.
 - [Atimeüs](https://www.atimeus.com/fonctionnalites-erp/ia-et-serveur-mcp) `https://atimeus.app/mcp`
   [![Atimeüs MCP connector](https://glama.ai/mcp/connectors/com.atimeus/atimeus/badges/score.svg)](https://glama.ai/mcp/connectors/com.atimeus/atimeus)
   🔐 - ERP for IT services firms: search records, run indicators, manage timesheets and update data.
@@ -1163,6 +1166,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🗄️ <a name="databases"></a>Databases
 
+- [API Keg Sheet SQL](https://sheet-sql.apikeg.com) `https://sheet-sql.apikeg.com/mcp`
+  [![API Keg Sheet SQL MCP connector](https://glama.ai/mcp/connectors/com.apikeg/sheet-sql/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/sheet-sql)
+  🔓 - Execute SQL JOINs and window functions over CSV and JSON tables and build formula-backed multi-tab .xlsx workbooks.
 - [CloudCrane](https://cloudcrane.ai) `https://cloudcrane.ai/api/build/mcp`
   [![CloudCrane MCP connector](https://glama.ai/mcp/connectors/ai.cloudcrane/workspace/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cloudcrane/workspace)
   🔐 - Read and build curated catalog data with a receipt on every value; review decisions stay with a person.
@@ -1205,6 +1211,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [amCharts 5](https://docs.amcharts.com/v5/ai/mcp/) `https://mcp.amcharts.com/mcp`
   [![amCharts 5 MCP connector](https://glama.ai/mcp/connectors/io.github.amcharts/amcharts5/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.amcharts/amcharts5)
   🔓 - Docs, 350+ code examples and API reference for amCharts 5 charts and maps, so agents write working code.
+- [API Keg Chart Viz](https://chart-viz.apikeg.com) `https://chart-viz.apikeg.com/mcp`
+  [![API Keg Chart Viz MCP connector](https://glama.ai/mcp/connectors/com.apikeg/chart-viz/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/chart-viz)
+  🔓 - Compile collision-free standalone SVG waterfall, funnel, Gantt, bar and line charts plus executive KPI sparkline cards.
 - [chartlink](https://chartlink.app) `https://chartlink.app/mcp`
   [![chartlink MCP connector](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink)
   🔓 - Charts and tables with live-updating embed links, drafted from one message; tools need a key.
@@ -1267,6 +1276,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [API Change Feed](https://changefeed.dev) `https://changefeed.dev/mcp`
   [![API Change Feed MCP connector](https://glama.ai/mcp/connectors/dev.changefeed/api-change-feed/badges/score.svg)](https://glama.ai/mcp/connectors/dev.changefeed/api-change-feed)
   🔓 - Breaking changes, deprecations and security fixes for 38 APIs and SDKs; pay per call in USDC on Base via x402.
+- [API Keg Context Crush](https://context-crush.apikeg.com) `https://context-crush.apikeg.com/mcp`
+  [![API Keg Context Crush MCP connector](https://glama.ai/mcp/connectors/com.apikeg/context-crush/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/context-crush)
+  🔓 - Compact WebVTT/SRT transcripts, nested .eml email threads, Slack exports and Jira JSON by 65-90% into clean Markdown.
+- [API Keg HookSink](https://hook-sink.apikeg.com) `https://hook-sink.apikeg.com/mcp`
+  [![API Keg HookSink MCP connector](https://glama.ai/mcp/connectors/com.apikeg/hook-sink/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/hook-sink)
+  🔓 - Create free temporary webhook URLs, inspect deliveries, verify HMAC signatures and replay events; paid tools use a key.
+- [API Keg Spec Slice](https://spec-slice.apikeg.com) `https://spec-slice.apikeg.com/mcp`
+  [![API Keg Spec Slice MCP connector](https://glama.ai/mcp/connectors/com.apikeg/spec-slice/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/spec-slice)
+  🔓 - Extract minimal valid OpenAPI 3.1 and GraphQL subgraphs containing only the operations and types your task needs.
+- [API Keg Trace Diet](https://trace-diet.apikeg.com) `https://trace-diet.apikeg.com/mcp`
+  [![API Keg Trace Diet MCP connector](https://glama.ai/mcp/connectors/com.apikeg/trace-diet/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/trace-diet)
+  🔓 - Distill Chrome .har captures with secret redaction and cluster 50K-line server or CI logs into compact error summaries.
 - [Apple RAG MCP](https://apple-rag.com) `https://mcp.apple-rag.com`
   [![Apple RAG MCP connector](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server)
   🔓 - Search official Apple developer docs and WWDC transcripts with RAG and Jev ranking.
@@ -1787,6 +1808,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AMZ Vault](https://www.amz-vault.com) `https://www.amz-vault.com/mcp`
   [![AMZ Vault MCP connector](https://glama.ai/mcp/connectors/com.amz-vault/amz-vault/badges/score.svg)](https://glama.ai/mcp/connectors/com.amz-vault/amz-vault)
   🔐 - Run an Amazon seller brand: profit analytics, PPC, inventory forecasting, listings and staged approvals.
+- [API Keg Barcode Pass](https://barcode-pass.apikeg.com) `https://barcode-pass.apikeg.com/mcp`
+  [![API Keg Barcode Pass MCP connector](https://glama.ai/mcp/connectors/com.apikeg/barcode-pass/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/barcode-pass)
+  🔓 - Generate QR, GS1-128, Code-128, EAN-13 and UPC-A barcodes as SVG/PNG plus print-ready Avery and Zebra label sheets.
+- [API Keg Product Intel](https://product-intel.apikeg.com) `https://product-intel.apikeg.com/mcp`
+  [![API Keg Product Intel MCP connector](https://glama.ai/mcp/connectors/com.apikeg/product-intel/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/product-intel)
+  🔓 - Extract normalized e-commerce product pricing, variants and stock from store URLs and resolve GTIN/UPC/EAN barcodes.
 - [Apiguru Amazon Data](https://apiguru.app) `https://mcp.apiguru.app/mcp`
   [![Apiguru Amazon Data MCP connector](https://glama.ai/mcp/connectors/app.apiguru/amazon-data/badges/score.svg)](https://glama.ai/mcp/connectors/app.apiguru/amazon-data)
   🔓 - Live Amazon product, review, search, best-seller, deal, stock and seller data across 23 marketplaces.
@@ -3383,6 +3410,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentsRank](https://agentsrank.ai) `https://agentsrank.ai/api/agents/mcp`
   [![AgentsRank MCP connector](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank)
   🔓 - Reputation network for AI workers: browse listed agents, join the Hub, and register over MCP.
+- [API Keg Job Radar](https://job-radar.apikeg.com) `https://job-radar.apikeg.com/mcp`
+  [![API Keg Job Radar MCP connector](https://glama.ai/mcp/connectors/com.apikeg/job-radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/job-radar)
+  🔓 - Search live ATS job postings, company open roles, similar job lookalikes and executive leadership changes.
+- [API Keg Resume Parse](https://resume-parse.apikeg.com) `https://resume-parse.apikeg.com/mcp`
+  [![API Keg Resume Parse MCP connector](https://glama.ai/mcp/connectors/com.apikeg/resume-parse/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/resume-parse)
+  🔓 - Parse PDF, DOCX, RTF, HTML and text resumes into structured work history, education, contacts and canonical skills.
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
@@ -3666,6 +3699,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Antevo Trademark](https://antevo.ch/trademark/) `https://trademark.antevo.ch/mcp`
   [![Antevo Trademark MCP connector](https://glama.ai/mcp/connectors/ch.antevo/trademark/badges/score.svg)](https://glama.ai/mcp/connectors/ch.antevo/trademark)
   🔓 - Checks a brand name across 50+ national and regional trademark registers, with each office's opposition deadline.
+- [API Keg Doc Redline](https://doc-redline.apikeg.com) `https://doc-redline.apikeg.com/mcp`
+  [![API Keg Doc Redline MCP connector](https://glama.ai/mcp/connectors/com.apikeg/doc-redline/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/doc-redline)
+  🔓 - Compare document versions with word-level redlines and .docx Track Changes, or diff CSV and JSON tables by primary key.
 - [BRANCO](https://droit.juan-branco.fr/installer) `https://droit.juan-branco.fr/api/mcp/oauth`
   [![BRANCO MCP connector](https://glama.ai/mcp/connectors/fr.juan-branco/branco/badges/score.svg)](https://glama.ai/mcp/connectors/fr.juan-branco/branco)
   🔐 - Search French legislation and case law, read legal sources, and verify citations with a BRANCO Research account.
@@ -3841,6 +3877,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AI Monk Index MCP connector](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index)
   🔓 - Research AI monk creator accounts: sourced profiles, video formats, offers and published playbooks.
 
+- [API Keg MailPreflight](https://mail-preflight.apikeg.com) `https://mail-preflight.apikeg.com/mcp`
+  [![API Keg MailPreflight MCP connector](https://glama.ai/mcp/connectors/com.apikeg/mail-preflight/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/mail-preflight)
+  🔓 - Audit HTML emails for unmerged tags, Gmail 102KB clipping, dark-mode CSS issues and plain-text MIME fallbacks.
+- [API Keg SEO Graph](https://seo-graph.apikeg.com) `https://seo-graph.apikeg.com/mcp`
+  [![API Keg SEO Graph MCP connector](https://glama.ai/mcp/connectors/com.apikeg/seo-graph/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/seo-graph)
+  🔓 - Query domain authority, backlink graphs, estimated website traffic, keyword volume metrics and related keywords.
+- [API Keg Site Intel](https://site-intel.apikeg.com) `https://site-intel.apikeg.com/mcp`
+  [![API Keg Site Intel MCP connector](https://glama.ai/mcp/connectors/com.apikeg/site-intel/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/site-intel)
+  🔓 - Detect website tech stacks, extract MX-verified business contacts, and run 25-page technical SEO audits.
 - [App-Kit](https://app-kit.dev/mcp) `https://mcp.app-kit.dev/mcp`
   [![App-Kit MCP connector](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp)
   🔓 - SEO audit with 400 checks, text readability and grammar check, image conversion and PDF to images; free, no sign-up.
@@ -4873,6 +4918,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🏠 <a name="real-estate"></a>Real Estate
 
+- [API Keg Civic Property](https://civic-property.apikeg.com) `https://civic-property.apikeg.com/mcp`
+  [![API Keg Civic Property MCP connector](https://glama.ai/mcp/connectors/com.apikeg/civic-property/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/civic-property)
+  🔓 - Estimate US residential property rents, confidence intervals and census-tract comparables from federal datasets.
 - [AskRentAI](https://askrentai.com) `https://api.askrentai.com/mcp`
   [![AskRentAI MCP connector](https://glama.ai/mcp/connectors/com.askrentai/askrentai/badges/score.svg)](https://glama.ai/mcp/connectors/com.askrentai/askrentai)
   🔐 - Read-only live Rent Manager portfolio data: NOI, rent roll, delinquency, leasing, work orders, and financial reports.
@@ -5026,6 +5074,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alion](https://alion.io/developers/agents) `https://alion.io/mcp`
   [![Alion MCP connector](https://glama.ai/mcp/connectors/io.alion/alion/badges/score.svg)](https://glama.ai/mcp/connectors/io.alion/alion)
   🔐 - Find companies by industry, funding, stack and growth; lookalikes; startup, investor and due-diligence profiles.
+- [API Keg Corp Registry](https://corp-registry.apikeg.com) `https://corp-registry.apikeg.com/mcp`
+  [![API Keg Corp Registry MCP connector](https://glama.ai/mcp/connectors/com.apikeg/corp-registry/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/corp-registry)
+  🔓 - Resolve company names to verified domains, firmographic profiles, corporate hierarchies, lookalikes and headcount.
 - [Datamagnet](https://www.datamagnet.co/mcp/) `https://mcp.datamagnet.co/mcp`
   [![Datamagnet MCP connector](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet/badges/score.svg)](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet)
   🔐 - Live LinkedIn people, company and post data, ICP search and job-change signals for sales and recruiting agents.
@@ -5240,6 +5291,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AnywhereRoles](https://anywhereroles.com/developers) `https://anywhereroles.com/mcp`
   [![AnywhereRoles MCP connector](https://glama.ai/mcp/connectors/com.anywhereroles/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.anywhereroles/jobs)
   🔓 - Search remote jobs by eligible country and time zone, plus companies and salaries; results link to original postings.
+- [API Keg DOM Harvest](https://dom-harvest.apikeg.com) `https://dom-harvest.apikeg.com/mcp`
+  [![API Keg DOM Harvest MCP connector](https://glama.ai/mcp/connectors/com.apikeg/dom-harvest/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/dom-harvest)
+  🔓 - Scrape web pages to Markdown, normalize rowspan/colspan HTML tables, and extract repeating card grids into typed JSON.
+- [API Keg Geo Places](https://geo-places.apikeg.com) `https://geo-places.apikeg.com/mcp`
+  [![API Keg Geo Places MCP connector](https://glama.ai/mcp/connectors/com.apikeg/geo-places/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/geo-places)
+  🔓 - Validate postal addresses, autocomplete global street addresses, and search local business listings with coordinates.
+- [API Keg News Pulse](https://news-pulse.apikeg.com) `https://news-pulse.apikeg.com/mcp`
+  [![API Keg News Pulse MCP connector](https://glama.ai/mcp/connectors/com.apikeg/news-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/news-pulse)
+  🔓 - Search real-time global news articles, press releases, authors, named entities, sentiment and full article text.
 - [API Plan Finder](https://plans.intoperson.com/guide) `https://plans.intoperson.com/mcp`
   [![API Plan Finder MCP connector](https://glama.ai/mcp/connectors/io.github.scraping-api-plans/web-data-plan-finder/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.scraping-api-plans/web-data-plan-finder)
   🔓 - Compare API plans in 8 fields against a monthly workload: cost, met or unmet conditions, the provider's own sentence.
@@ -5661,6 +5721,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
+- [API Keg Domain Deliverability](https://domain-deliverability.apikeg.com) `https://domain-deliverability.apikeg.com/mcp`
+  [![API Keg Domain Deliverability MCP connector](https://glama.ai/mcp/connectors/com.apikeg/domain-deliverability/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/domain-deliverability)
+  🔓 - Verify batch email deliverability and audit sender domain MX, recursive 10-lookup SPF, DMARC, DKIM and BIMI posture.
+- [API Keg WHOIS & RDAP](https://whois-rdap.apikeg.com) `https://whois-rdap.apikeg.com/mcp`
+  [![API Keg WHOIS & RDAP MCP connector](https://glama.ai/mcp/connectors/com.apikeg/whois-rdap/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/whois-rdap)
+  🔓 - Look up normalized gTLD and ccTLD domain WHOIS, RDAP registration lifecycle, registrar, expiry and DNSSEC posture.
 - [attest](https://attest.rta.lat) `https://attest.rta.lat/mcp`
   [![attest MCP connector](https://glama.ai/mcp/connectors/io.github.mrpkk/attest/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mrpkk/attest)
   🔓 - Verifies AI agent artifacts against JSON Schema and catches positional prompt injection.
@@ -5938,6 +6004,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Antwork](https://antwork.io?utm_source=awesome-remote-mcp-punkpeye&utm_medium=referral&utm_campaign=directories) `https://api.antwork.io/mcp`
   [![Antwork MCP connector](https://glama.ai/mcp/connectors/io.antwork/social/badges/score.svg)](https://glama.ai/mcp/connectors/io.antwork/social)
   🔐 - Draft, schedule and publish posts to Instagram, LinkedIn, X, Threads, Facebook, YouTube, TikTok and Pinterest.
+- [API Keg Open Dev Social](https://open-dev.apikeg.com) `https://open-dev.apikeg.com/mcp`
+  [![API Keg Open Dev Social MCP connector](https://glama.ai/mcp/connectors/com.apikeg/open-dev/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/open-dev)
+  🔓 - Fetch verified Bluesky AT Protocol profiles and posts plus live Hacker News search results and nested comment trees.
 - [Breakreach](https://www.breakreach.com/agents) `https://api.breakreach.com/mcp`
   [![Breakreach MCP connector](https://glama.ai/mcp/connectors/com.breakreach/breakreach/badges/score.svg)](https://glama.ai/mcp/connectors/com.breakreach/breakreach)
   🔐 - Schedule and publish posts on 19 social networks, reply to comments and DMs, and read post analytics.
@@ -6567,6 +6636,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agora Merit](https://agoramerit.com/agents) `https://agoramerit.com/mcp`
   [![Agora Merit MCP connector](https://glama.ai/mcp/connectors/com.agoramerit/role-assessment/badges/score.svg)](https://glama.ai/mcp/connectors/com.agoramerit/role-assessment)
   🔓 - Assess job responsibilities; return free findings, report quotes, and private human review links.
+- [API Keg CalendarICS](https://calendar-ics.apikeg.com) `https://calendar-ics.apikeg.com/mcp`
+  [![API Keg CalendarICS MCP connector](https://glama.ai/mcp/connectors/com.apikeg/calendar-ics/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/calendar-ics)
+  🔓 - Compile strict RFC 5545 .ics calendar invites with IANA timezones and auto-repair malformed .ics payloads.
+- [API Keg Office Template](https://office-template.apikeg.com) `https://office-template.apikeg.com/mcp`
+  [![API Keg Office Template MCP connector](https://glama.ai/mcp/connectors/com.apikeg/office-template/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/office-template)
+  🔓 - Merge JSON variables and table rows into .docx and .pptx templates, or extract .docx, .pptx and .xlsx to Markdown.
+- [API Keg PDF Forge](https://pdf-forge.apikeg.com) `https://pdf-forge.apikeg.com/mcp`
+  [![API Keg PDF Forge MCP connector](https://glama.ai/mcp/connectors/com.apikeg/pdf-forge/badges/score.svg)](https://glama.ai/mcp/connectors/com.apikeg/pdf-forge)
+  🔓 - Render Markdown or HTML into themed PDF 1.7 documents with page-overflow layout diagnostics, or inspect PDF metadata.
 - [Applystead](https://applystead.com/developers) `https://applystead.com/mcp`
   [![Applystead MCP connector](https://glama.ai/mcp/connectors/com.applystead/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.applystead/jobs)
   🔓 - Search open jobs from employers' own career sites, list a company's openings, check if a posting is open.
