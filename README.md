@@ -1841,6 +1841,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dolphin Industrial Parts](https://dolphinindustrialparts.com/for-ai-agents/) `https://dolphinindustrialparts.com/agent/mcp`
   [![Dolphin Industrial Parts MCP connector](https://glama.ai/mcp/connectors/com.dolphinindustrialparts/parts/badges/score.svg)](https://glama.ai/mcp/connectors/com.dolphinindustrialparts/parts)
   🔓 - Look up OEM brands, models and part numbers for compatible marine and industrial spare parts; read-only, no prices.
+- [EDI Supply-Chain Bridge](https://apify.com/recallradar-hq/edi-supply-chain-bridge) `https://mcp.apify.com/?actors=recallradar-hq/edi-supply-chain-bridge`
+  [![EDI Supply-Chain Bridge MCP connector](https://glama.ai/mcp/connectors/io.github.Maffiay/edi-supply-chain-bridge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Maffiay/edi-supply-chain-bridge-mcp)
+  🔐 - Bi-directional ANSI X12 (850/856/810/997) and UN/EDIFACT parser, chargeback auditor and 856/810 document compiler.
 - [eglise.shop](https://eglise.shop) `https://eglise-shop-mcp.padbor.workers.dev/mcp`
   [![eglise.shop MCP connector](https://glama.ai/mcp/connectors/shop.eglise/librairie/badges/score.svg)](https://glama.ai/mcp/connectors/shop.eglise/librairie)
   🔓 - Search ~5,500 Christian books (FR/EN), get prices, build a cart and get a secure checkout link.
@@ -1880,6 +1883,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [JENNi Shop Local](https://shop.jennipro.com) `https://shop.jennipro.com/mcp`
   [![JENNi Shop Local MCP connector](https://glama.ai/mcp/connectors/com.jennipro.shop/shop-local/badges/score.svg)](https://glama.ai/mcp/connectors/com.jennipro.shop/shop-local)
   🔓 - Search live US local retail store inventory by ZIP code, check same-day delivery options, and start guest checkouts.
+- [Label & DocuForge](https://apify.com/recallradar-hq/label-docuforge-zpl-pdf) `https://mcp.apify.com/?actors=recallradar-hq/label-docuforge-zpl-pdf`
+  [![Label & DocuForge MCP connector](https://glama.ai/mcp/connectors/io.github.Maffiay/label-docuforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Maffiay/label-docuforge-mcp)
+  🔐 - Offline Zebra ZPL II to 4x6 PDF/PNG renderer, Mod-10 GS1-128/SSCC-18 carton labels and batch AcroForm PDF filler.
 - [Lupamundo](https://lupamundo.com) `https://lupamundo.com/mcp`
   [![Lupamundo MCP connector](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo/badges/score.svg)](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo)
   🔓 - Spanish buying guides for Mexico and Latin America: dated prices in pesos, sources and picks with partner links.
@@ -1997,6 +2003,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Undercart](https://undercart.co/docs/mcp) `https://undercart.co/api/mcp`
   [![Undercart MCP connector](https://glama.ai/mcp/connectors/co.undercart/undercart/badges/score.svg)](https://glama.ai/mcp/connectors/co.undercart/undercart)
   🔐 - Research Shopify brands: revenue estimates, installed apps, live ads and captured marketing emails.
+- [US FDA & CPSC Recall Monitor](https://apify.com/recallradar-hq/recall-radar-us-gov-monitor) `https://mcp.apify.com/?actors=recallradar-hq/recall-radar-us-gov-monitor`
+  [![US FDA & CPSC Recall Monitor MCP connector](https://glama.ai/mcp/connectors/io.github.Maffiay/us-cpsc-fda-recall-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Maffiay/us-cpsc-fda-recall-mcp)
+  🔐 - Live US FDA (openFDA food, drug, device) and CPSC product recall screening with UPC/EAN matching and 100-SKU checks.
 - [Usilitel Signala](https://usilitel-signala.ru/) `https://mcp.usilitel-signala.ru/mcp`
   [![Usilitel Signala MCP connector](https://glama.ai/mcp/connectors/io.github.ostrovit201/usilitel-signala/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ostrovit201/usilitel-signala)
   🔓 - Cellular signal boosters in Russia: catalog search, live prices and stock, equipment picks and order links.
