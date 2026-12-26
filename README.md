@@ -6112,6 +6112,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Taplio](https://taplio.com/taplio-linkedin-mcp) `https://mcp.taplio.com/`
   [![Taplio MCP connector](https://glama.ai/mcp/connectors/io.github.TaplioOfficial/taplio-linkedin-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TaplioOfficial/taplio-linkedin-mcp)
   🔐 - Write, schedule and analyze LinkedIn posts, find inspiration, comment, like and connect via Taplio.
+- [TeleFast](https://telefast.org/mcp?lang=en) `https://api.telefast.org/mcp`
+  [![TeleFast MCP connector](https://glama.ai/mcp/connectors/io.github.songjian/telefast-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.songjian/telefast-mcp)
+  🔓 - Analytics, ad due diligence, fake-sub risk and ban radars for 1.4M+ public Telegram channels; free API key for tools.
 - [The Citadel](https://thecitadelapp.com) `https://thecitadelapp.com/api/mcp`
   [![The Citadel MCP connector](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel/badges/score.svg)](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel)
   🔓 - 6-dimension dating profile and lead photo rubrics, profile readiness scoring, and service status diagnostics.
