@@ -4754,6 +4754,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [send21](https://send21.io) `https://send21.io/mcp`
   [![send21 MCP connector](https://glama.ai/mcp/connectors/io.github.send21io/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.send21io/mcp)
   🔓 - Prepares non-custodial payment drafts and pay links; payer signs in their own wallet.
+- [SGPayNowQR](https://developers.sgpaynowqr.com) `https://developers.sgpaynowqr.com/api/mcp`
+  [![SGPayNowQR MCP connector](https://glama.ai/mcp/connectors/io.github.alexhalfborg/sgpaynowqr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.alexhalfborg/sgpaynowqr)
+  🔓 - Generate EMVCo-compliant Singapore PayNow QR codes for UEN, mobile and VPA targets; generating needs a free API key.
 - [spendctl](https://spendctl.dev) `https://mcp.spendctl.dev/mcp`
   [![spendctl MCP connector](https://glama.ai/mcp/connectors/dev.spendctl/spendctl/badges/score.svg)](https://glama.ai/mcp/connectors/dev.spendctl/spendctl)
   🔓 - Login-free sandbox of the spendctl sidecar: budgets, allowlists, human approvals and receipts for mock x402/MPP APIs.
