@@ -2647,7 +2647,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Kema Invoice MCP connector](https://glama.ai/mcp/connectors/com.kema-studio/invoice/badges/score.svg)](https://glama.ai/mcp/connectors/com.kema-studio/invoice)
   🔐 - Compliant French e-invoicing for freelancers: create, issue, certify and track invoices, quotes and deposits.
 - [Klamingo](https://api.klamingo.dev) `https://api.klamingo.dev/mcp`
-  [![Klamingo MCP connector](https://glama.ai/mcp/connectors/io.github.deepg16/klamingo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.deepg16/klamingo)
+  [![Klamingo MCP connector](https://glama.ai/mcp/connectors/dev.klamingo/klamingo/badges/score.svg)](https://glama.ai/mcp/connectors/dev.klamingo/klamingo)
   🔐 - Dual-time U.S. macro, Treasury TGA, Fed FOMC, EIA energy, CFTC COT, and SEC 8-K events with SHA-256 provenance.
 - [Knoww](https://knoww.app) `https://mcp.knoww.app/mcp`
   [![Knoww MCP connector](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww/badges/score.svg)](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww)
