@@ -4444,6 +4444,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [aiboom](https://aiboom.ai/) `https://aiboom.ai/mcp`
+  [![aiboom MCP connector](https://glama.ai/mcp/connectors/ai.aiboom/aiboom/badges/score.svg)](https://glama.ai/mcp/connectors/ai.aiboom/aiboom)
+  🔐 - Generate AI videos, images, and music across 56 media models with quote-protected credit billing.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
