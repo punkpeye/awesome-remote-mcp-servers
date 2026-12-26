@@ -3368,6 +3368,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Reps: Gym Workout Log (repsworkout.com)](https://repsworkout.com/connect?utm_source=awesome-remote) `https://api.repsworkout.com/mcp`
   [![Reps MCP connector](https://glama.ai/mcp/connectors/com.repsworkout/reps/badges/score.svg)](https://glama.ai/mcp/connectors/com.repsworkout/reps)
   🔐 - Read your gym log (workouts, PRs, lift progress, routines, plan) and save routines and plans you approve.
+- [Sears William: U.S. Healthcare Costs](https://searswilliam.com/) `https://searswilliam.com/mcp`
+  [![Sears William Healthcare Costs MCP connector](https://glama.ai/mcp/connectors/com.searswilliam/healthcare-costs/badges/score.svg)](https://glama.ai/mcp/connectors/com.searswilliam/healthcare-costs)
+  🔓 - 20 read-only tools for U.S. healthcare costs: drug prices, Medicare, hospital bills and Marketplace plans.
 - [Splyt](https://splyt.fit/developers) `https://splyt.fit/mcp`
   [![Splyt MCP connector](https://glama.ai/mcp/connectors/fit.splyt/splyt/badges/score.svg)](https://glama.ai/mcp/connectors/fit.splyt/splyt)
   🔐 - Read your own Splyt workouts, personal records, training plan, habits and sleep (read-only).
