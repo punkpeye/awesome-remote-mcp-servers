@@ -5744,7 +5744,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Ransomware leak-site claims by company or domain, plus IOC, CVE and ransomware group intel; paid per call via x402.
 - [EdgeScope](https://edge-compliance-node.org) `https://edge-compliance-node.org/mcp`
   [![EdgeScope MCP connector](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar/badges/score.svg)](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar)
-  🔓 - Certificate Transparency inventory and watches, TLS and website evidence, and a script drift demo.
+  🔓 - Keyless PCI DSS 4.0.1 (6.4.3/11.6.1) checkout script & header audit MCP (15 free/day) with Ed25519 signed receipts.
 - [Fencer Intel](https://intel.fencer.dev) `https://intel.fencer.dev/mcp`
   [![Fencer Intel MCP connector](https://glama.ai/mcp/connectors/dev.fencer/intel/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fencer/intel)
   🔓 - Search a free merged vulnerability feed, get one CVE, list a live feed, or check a lockfile.
