@@ -1915,6 +1915,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nuira](https://nuira.ai) `https://api.nuira.ai/mcp`
   [![Nuira MCP connector](https://glama.ai/mcp/connectors/ai.nuira/nuira/badges/score.svg)](https://glama.ai/mcp/connectors/ai.nuira/nuira)
   🔐 - Profit-aware ecommerce analytics for Shopify brands: revenue, margin, ad spend, ROAS and ranked growth recommendations.
+- [Oakspan Supply](https://www.oakspansupply.com/developers/) `https://www.oakspansupply.com/mcp/`
+  [![Oakspan Supply MCP connector](https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp)
+  🔓 - Search 214k+ MRO SKUs, price live UPS/LTL freight to US ZIPs, run 12 engineering tools, and build checkout links.
 - [Oferoo.eu](https://oferoo.eu/agents) `https://oferoo.eu/mcp`
   [![Oferoo.eu MCP connector](https://glama.ai/mcp/connectors/eu.oferoo/supermarket-prices/badges/score.svg)](https://glama.ai/mcp/connectors/eu.oferoo/supermarket-prices)
   🔓 - Supermarket prices from 20+ European countries, matched by barcode, with source and daily proof; free trial key or x402.
