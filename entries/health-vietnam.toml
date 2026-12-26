@@ -1,0 +1,10 @@
+name = "Health Vietnam"
+vendor = "Health Vietnam"
+endpoint = "https://healthvietnam.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/healthvietnam/healthvietnam.com"
+category = "search"
+blurb = "Searches evidence-based medical guides, runs 60 clinical calculators, and queries 134,700+ Vietnam facilities with Zero-PHI."
+official = true
+maintainer = false
