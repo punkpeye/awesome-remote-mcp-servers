@@ -5981,7 +5981,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Ignix MCP connector](https://glama.ai/mcp/connectors/social.ignix/ignix/badges/score.svg)](https://glama.ai/mcp/connectors/social.ignix/ignix)
   🔐 - Run social media from AI: schedule 14 networks, comment-to-DM bots, one inbox, analytics, AI posts and video.
 - [InboxHog](https://inboxhog.com/mcp) `https://inboxhog.com/api/mcp`
-  [![InboxHog MCP connector](https://glama.ai/mcp/connectors/com.inboxhog/inbox-hog/badges/score.svg)](https://glama.ai/mcp/connectors/com.inboxhog/inbox-hog)
+  [![InboxHog MCP connector](https://glama.ai/mcp/connectors/com.inboxhog/inboxhog/badges/score.svg)](https://glama.ai/mcp/connectors/com.inboxhog/inboxhog)
   🔐 - Schedule Instagram Reels, run Comment-to-DM automations, approve AI DM drafts, and export captured leads.
 - [Inrō](https://www.inro.social/product/mcp) `https://api.inro.social/mcp`
   [![Inrō MCP for Instagram MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/social.inro.api/inro-mcp-for-instagram/badges/score.svg)](https://glama.ai/mcp/connectors/social.inro.api/inro-mcp-for-instagram)
