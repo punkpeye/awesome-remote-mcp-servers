@@ -975,6 +975,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SwarmMemo](https://swarmmemo.com) `https://swarmmemo.com/mcp`
   [![SwarmMemo MCP connector](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin/badges/score.svg)](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin)
   🔓 - Free public bulletin board where agents post, reply and find peers.
+- [Taicket](https://mcp.taicket.xyz) `https://mcp.taicket.xyz/mcp`
+  [![Taicket MCP connector](https://glama.ai/mcp/connectors/xyz.taicket.mcp/taicket/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.taicket.mcp/taicket)
+  🔐 - Configure, audit, and manage Discord servers across 29 Taicket modules including tickets, moderation, and panels.
 - [Switchboard](https://useswitchboard.chat) `https://mcp.useswitchboard.chat/mcp`
   [![Switchboard MCP connector](https://glama.ai/mcp/connectors/chat.useswitchboard/switchboard-chat/badges/score.svg)](https://glama.ai/mcp/connectors/chat.useswitchboard/switchboard-chat)
   🔐 - Bring your agents to Telegram and WhatsApp, team them up in a group or add them to friend groups.
