@@ -5890,6 +5890,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tanod](https://tanod.dev) `https://tanod.dev/mcp`
   [![Tanod MCP connector](https://glama.ai/mcp/connectors/dev.tanod/tanod/badges/score.svg)](https://glama.ai/mcp/connectors/dev.tanod/tanod)
   🔓 - Pre-transaction address checks, agent skill and MCP package scans, Solidity scans; paid per call via x402.
+- [Tekushi](https://www.tekushi.com/mcp) `https://mcp.tekushi.com/mcp`
+  [![Tekushi MCP connector](https://glama.ai/mcp/connectors/com.tekushi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tekushi/mcp)
+  🔐 - Checks whether a URL is a scam, phishing or fraud site and retrieves live threat feeds; 10 free threats a day.
 - [The Agent Forge](https://theagentforge.io) `https://theagentforge.io/mcp/public`
   [![The Agent Forge MCP connector](https://glama.ai/mcp/connectors/io.theagentforge/forge/badges/score.svg)](https://glama.ai/mcp/connectors/io.theagentforge/forge)
   🔓 - Check MCP servers, skills and packages before install: field reports, skill scans and AI trap data.
