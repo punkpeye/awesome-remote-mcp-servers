@@ -3119,6 +3119,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cubicle](https://cubicle.algotrada.com) `https://cubicle.algotrada.com/deck/api/mcp`
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
+- [Zeitgeist SEC EDGAR & XBRL RAG](https://yangzhiyiniubi2--zeitgeist-rapidapi-gateway-api.us-east.modal.run/) `https://yangzhiyiniubi2--zeitgeist-rapidapi-gateway-api.us-east.modal.run/mcp`
+  [![Zeitgeist SEC EDGAR & XBRL RAG MCP connector](https://glama.ai/mcp/servers/yy3350008-lgtm/apify-b2b-rag-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/yy3350008-lgtm/apify-b2b-rag-mcp-server)
+  🔓 - Extract official US SEC EDGAR 10-K, 10-Q, and 8-K filings, normalized US-GAAP XBRL financial ratios, and Item-aware Markdown chunks for equity research agents.
 
 ### 🍽️ <a name="food--dining"></a>Food & Dining
 
