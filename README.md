@@ -2571,6 +2571,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gloom](https://gloom.sh/docs/mcp) `https://api.gloom.sh/mcp`
   [![Gloom MCP connector](https://glama.ai/mcp/connectors/sh.gloom.api/gloom-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/sh.gloom.api/gloom-mcp)
   🔐 - US stock research: real-time quotes, financials, options flow, SEC filings, 13F, macro and news; tools need a paid plan.
+- [GoldLeaks](https://www.goldleaks.com/en-gb/gold-price-widget) `https://www.goldleaks.com/api/mcp`
+  [![GoldLeaks MCP connector](https://glama.ai/mcp/connectors/io.github.BeatsBeatsBeats30/goldleaks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.BeatsBeatsBeats30/goldleaks)
+  🔓 - Gold and silver spot price in EUR, CHF and GBP, metal value by fineness, and a price check for bullion offers.
 - [GrantIQ](https://mcp.grantiq.us) `https://mcp.grantiq.us/mcp/`
   [![GrantIQ MCP connector](https://glama.ai/mcp/connectors/io.github.bch1212/mcp-grantiq/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bch1212/mcp-grantiq)
   🔓 - Search Grants.gov opportunities, SAM.gov contracts, agencies, deadlines, matches, and federal award history.
