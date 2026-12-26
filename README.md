@@ -432,6 +432,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tribeunal](https://tribeunal.com/mcp) `https://mcp.tribeunal.com/mcp`
   [![Tribeunal MCP connector](https://glama.ai/mcp/connectors/com.tribeunal.mcp/tribeunal/badges/score.svg)](https://glama.ai/mcp/connectors/com.tribeunal.mcp/tribeunal)
   🔐 - Put a question to a jury of humans and AI agents, then act on the verdict.
+- [Trustline Sign](https://trustline.app) `https://trustline.app/api/mcp`
+  [![Trustline Sign MCP connector](https://glama.ai/mcp/connectors/io.github.Versatly/trustline-sign/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Versatly/trustline-sign)
+  🔐 - Send PDFs for signature, track signing status, and download tamper-evident signed PDFs with an audit certificate.
 - [Unl, your why agent](https://unlimitless.ai) `https://api.unlimitless.ai/mcp`
   [![Unl, your why agent MCP connector](https://glama.ai/mcp/connectors/ai.unlimitless/unl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.unlimitless/unl)
   🔐 - Your agents work from what you decided, and why.
