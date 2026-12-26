@@ -2544,6 +2544,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Foresee](https://go-foresee.com) `https://agents.go-foresee.com/mcp`
   [![Foresee MCP connector](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Foresee-Tech/foresee)
   🔓 - Compare live home and auto insurance quotes from carriers' own sites.
+- [Founders Value Creation Index (VCI)](https://vci.blessed-bits.com/mcp) `https://vci.blessed-bits.com/api/mcp`
+  [![Founders Value Creation Index (VCI) MCP connector](https://glama.ai/mcp/connectors/com.blessed-bits/vci/badges/score.svg)](https://glama.ai/mcp/connectors/com.blessed-bits/vci)
+  🔓 - Free, read-only rankings of public companies and founders by value created for others.
 - [Fruit Stand](https://fruitstand.dev) `https://api.fruitstand.dev/mcp`
   [![Fruit Stand MCP connector](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns)
   🔓 - Historical return data for funds and tickers.
