@@ -498,6 +498,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Framevine](https://framevine.com/integrations) `https://mcp.framevine.com/mcp`
   [![Framevine MCP connector](https://glama.ai/mcp/connectors/com.framevine/framevine/badges/score.svg)](https://glama.ai/mcp/connectors/com.framevine/framevine)
   🔐 - Generate, extend and edit AI videos and images, then assemble them on a timeline.
+- [Goodesign AI](https://www.goodesign.io/mcp) `https://www.goodesign.io/api/mcp`
+  [![Goodesign AI MCP connector](https://glama.ai/mcp/connectors/io.goodesign/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.goodesign/mcp)
+  🔐 - AI virtual staging, interior redesign across 34 architectural styles, photo enhancement, and product scenes.
 - [Gradients Studio](https://www.gradients.studio/mcp) `https://www.gradients.studio/mcp`
   [![Gradients Studio MCP connector](https://glama.ai/mcp/connectors/studio.gradients/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/studio.gradients/mcp)
   🔓 - Renders gradient backgrounds with real grain, pixel and dither finishes; free previews, a key only for sized exports.
