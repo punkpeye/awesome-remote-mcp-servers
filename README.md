@@ -4858,6 +4858,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pizza Developer](https://pizzadeveloper.com) `https://pizzadeveloper.com/api/mcp`
   [![Pizza Developer MCP connector](https://glama.ai/mcp/connectors/com.pizzadeveloper/pizzadeveloper/badges/score.svg)](https://glama.ai/mcp/connectors/com.pizzadeveloper/pizzadeveloper)
   🔐 - Work management for AI agents: plan Ideas, Batches and Works, keep context, ship Deliveries.
+- [ProofTask](https://prooftask.com/developers#remote-mcp) `https://prooftask.com/mcp`
+  [![ProofTask MCP connector](https://glama.ai/mcp/connectors/com.prooftask/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.prooftask/mcp)
+  🔐 - Agree on acceptance criteria, submit evidence for a delivery and verify the client's decision on that version.
 - [Stellary](https://stellary.co) `https://api.stellary.co/mcp`
   [![Stellary MCP connector](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management)
   🔐 - Project boards, a cockpit and governed agent missions.
