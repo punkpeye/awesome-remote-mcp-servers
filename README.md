@@ -1264,6 +1264,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AISkills402](https://aiskills402.com) `https://mcp.aiskills402.com/mcp`
   [![AISkills402 MCP connector](https://glama.ai/mcp/connectors/com.aiskills402/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aiskills402/mcp)
   🔓 - Search tested agent skill files (SKILL.md) and read their cards for free; buy a file once with x402 in USDC on Base.
+- [Aniron](https://aniron.ai/docs/mcp?utm_source=awesome-remote) `https://mcp.aniron.ai/mcp`
+  [![Aniron MCP connector](https://glama.ai/mcp/connectors/io.github.enyalabs/aniron-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.enyalabs/aniron-mcp)
+  🔓 - Browse Aniron's AI model catalog and prices, estimate request cost, and check your credit balance.
 - [API Change Feed](https://changefeed.dev) `https://changefeed.dev/mcp`
   [![API Change Feed MCP connector](https://glama.ai/mcp/connectors/dev.changefeed/api-change-feed/badges/score.svg)](https://glama.ai/mcp/connectors/dev.changefeed/api-change-feed)
   🔓 - Breaking changes, deprecations and security fixes for 38 APIs and SDKs; pay per call in USDC on Base via x402.
