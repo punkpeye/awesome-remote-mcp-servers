@@ -4188,6 +4188,21 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SaaSCity](https://saascity.io/mcp) `https://saascity.io/api/mcp`
   [![SaaSCity MCP connector](https://glama.ai/mcp/connectors/io.saascity/saascity/badges/score.svg)](https://glama.ai/mcp/connectors/io.saascity/saascity)
   🔓 - Audit a homepage before launch, pick launch directories by DR, link type and price, and list on SaaSCity.
+- [SaveYourClicks Google Ads](https://saveyourclicks.com/mcp/google-ads/) `https://saveyourclicks.com/mcp/gads?via=awesome-remote`
+  [![SaveYourClicks Google Ads MCP connector](https://glama.ai/mcp/connectors/com.saveyourclicks/google-ads/badges/score.svg)](https://glama.ai/mcp/connectors/com.saveyourclicks/google-ads)
+  🔐 - Google Ads reports across MCC accounts, with budget, bid, pause and negative keyword changes you confirm first.
+- [SaveYourClicks Google Analytics 4](https://saveyourclicks.com/mcp/google-analytics/) `https://saveyourclicks.com/mcp/ga4?via=awesome-remote`
+  [![SaveYourClicks Google Analytics 4 MCP connector](https://glama.ai/mcp/connectors/com.saveyourclicks/google-analytics/badges/score.svg)](https://glama.ai/mcp/connectors/com.saveyourclicks/google-analytics)
+  🔐 - Google Analytics 4 reports, funnels, cohorts and real-time data, plus a free ChatGPT visibility check.
+- [SaveYourClicks Google Analytics 4 (full access)](https://saveyourclicks.com/mcp/google-analytics/) `https://saveyourclicks.com/mcp/ga4-full?via=awesome-remote`
+  [![SaveYourClicks Google Analytics 4 (full access) MCP connector](https://glama.ai/mcp/connectors/com.saveyourclicks/google-analytics-full/badges/score.svg)](https://glama.ai/mcp/connectors/com.saveyourclicks/google-analytics-full)
+  🔐 - Google Analytics 4 with writes you confirm: key events, custom dimensions and data streams, plus all GA4 reports.
+- [SaveYourClicks Google Search Console](https://saveyourclicks.com/mcp/google-search-console/) `https://saveyourclicks.com/mcp/gsc?via=awesome-remote`
+  [![SaveYourClicks Google Search Console MCP connector](https://glama.ai/mcp/connectors/com.saveyourclicks/google-search-console/badges/score.svg)](https://glama.ai/mcp/connectors/com.saveyourclicks/google-search-console)
+  🔐 - Read-only Google Search Console: performance, URL Inspection, AI Overviews data and a free ChatGPT visibility check.
+- [SaveYourClicks Google Search Console (full access)](https://saveyourclicks.com/mcp/google-search-console/) `https://saveyourclicks.com/mcp/gsc-full?via=awesome-remote`
+  [![SaveYourClicks Google Search Console (full access) MCP connector](https://glama.ai/mcp/connectors/com.saveyourclicks/google-search-console-full/badges/score.svg)](https://glama.ai/mcp/connectors/com.saveyourclicks/google-search-console-full)
+  🔐 - Google Search Console with writes you confirm: submit sitemaps and add properties, plus all read-only reports.
 - [Say It Again](https://sayitagain.ai/docs/api) `https://app.sayitagain.ai/mcp`
   [![Say It Again MCP connector](https://glama.ai/mcp/connectors/ai.sayitagain/sayitagain/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sayitagain/sayitagain)
   🔐 - Read a store's product page, write 3 scripts and make an AI UGC video with a generated presenter.
