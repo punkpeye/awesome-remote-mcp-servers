@@ -6312,6 +6312,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Alice Flights](https://mcp.alice.co.il) `https://mcp.alice.co.il/mcp`
   [![Alice Flights MCP connector](https://glama.ai/mcp/connectors/il.co.alice/flights/badges/score.svg)](https://glama.ai/mcp/connectors/il.co.alice/flights)
   🔐 - Search worldwide flights via Israeli travel app Alice, with English and Hebrew results.
+- [Angelos Routing](https://enaxia.com/docs/) `https://mcp.enaxia.com/mcp`
+  [![Angelos Routing MCP connector](https://glama.ai/mcp/connectors/io.github.enaxia/angelos-routing/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.enaxia/angelos-routing)
+  🔐 - Plan delivery routes for one or more vans in the UAE, with time windows, capacity and driver shifts.
 - [Arclight Events](https://arclight.events/mcp) `https://arclight.events/api/mcp`
   [![Arclight Events MCP connector](https://glama.ai/mcp/connectors/events.arclight/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/events.arclight/mcp)
   🔓 - Upcoming events in 50 metros: AI and tech meetups, hackathons, conferences and concerts.
