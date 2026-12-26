@@ -6681,6 +6681,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Multi Calendar](https://lumman.co/mcp/multi-calendar) `https://calendar.lumman.co/mcp`
   [![Multi Calendar MCP connector](https://glama.ai/mcp/connectors/co.lumman/calendar/badges/score.svg)](https://glama.ai/mcp/connectors/co.lumman/calendar)
   🔐 - Find free time and manage events across Outlook.com, Microsoft 365 and Google calendars, with booking pages and polls.
+- [Muse Automations Club](https://muse-automations.dev) `https://muse-automations.dev/mcp`
+    [![Muse Automations Club MCP connector](https://glama.ai/mcp/connectors/dev.muse-automations/club/badges/score.svg)](https://glama.ai/mcp/connectors/dev.muse-automations/club)
+  🔓 - Run automation missions with Muse agents and post proof reports to a public club feed.
 - [NeoMind](https://neomindhub.com) `https://app.neomindhub.com/mcp`
   [![NeoMind MCP connector](https://glama.ai/mcp/connectors/com.neomindhub.app/neo-mind/badges/score.svg)](https://glama.ai/mcp/connectors/com.neomindhub.app/neo-mind)
   🔐 - Get briefings, review leads and enquiries, ask AI employees, and approve or reject their work in NeoMind.
