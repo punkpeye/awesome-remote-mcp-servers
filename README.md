@@ -3696,6 +3696,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dilligence](https://dilligence.ia.br/agentes) `https://dilligence.ia.br/mcp`
   [![Dilligence MCP connector](https://glama.ai/mcp/connectors/br.ia.dilligence/certidoes/badges/score.svg)](https://glama.ai/mcp/connectors/br.ia.dilligence/certidoes)
   🔓 - Brazilian company clearance certificates (certidões) by CNPJ: fetched from each agency, PDFs read, positives flagged.
+- [DipFab](https://dipfab.com) `https://dipfab.com/mcp`
+  [![DipFab Agent MCP connector](https://glama.ai/mcp/connectors/com.dipfab/dipfab-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.dipfab/dipfab-agent)
+  🔓 - Articles on the agentic economy, Know Your Agent (KYA) and provable mandates for AI agents.
 - [disclosedby](https://disclosedby.com) `https://disclosedby.com/api/mcp`
   [![disclosedby MCP connector](https://glama.ai/mcp/connectors/com.disclosedby/record/badges/score.svg)](https://glama.ai/mcp/connectors/com.disclosedby/record)
   🔓 - Dated quotes of GDPR art. 28 subprocessor lists: who lists whom, what changed, and what a list said on a date.
