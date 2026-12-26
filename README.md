@@ -5983,6 +5983,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Inrō](https://www.inro.social/product/mcp) `https://api.inro.social/mcp`
   [![Inrō MCP for Instagram MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/social.inro.api/inro-mcp-for-instagram/badges/score.svg)](https://glama.ai/mcp/connectors/social.inro.api/inro-mcp-for-instagram)
   🔐 - Run Instagram DMs, comments, comment-to-DM automations, campaigns and analytics from your AI assistant.
+- [Instagram Audience Quality](https://listingrail.com/tools/instagram-audience-quality-score/) `https://mcp.apify.com/?tools=benthepythondev/instagram-audience-quality-score`
+  [![Instagram Audience Quality MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/instagram-audience-quality/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/instagram-audience-quality)
+  🔐 - Audit a public Instagram account's audience: fake-follower share, 0-100 score, A-F grade and reasons.
 - [Klyf](https://klyf.ai) `https://klyf.ai/api/mcp`
   [![Klyf MCP connector](https://glama.ai/mcp/connectors/ai.klyf/klyf/badges/score.svg)](https://glama.ai/mcp/connectors/ai.klyf/klyf)
   🔐 - Read your YouTube analytics, audience and comments, and decide what to fix and what to make next.
