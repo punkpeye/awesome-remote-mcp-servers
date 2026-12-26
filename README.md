@@ -4373,7 +4373,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lowdown](https://lowdown-proxy.vercel.app) `https://lowdown-proxy.vercel.app/mcp`
   [![Lowdown MCP connector](https://glama.ai/mcp/connectors/io.github.PetShopBros/lowdown-proxy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PetShopBros/lowdown-proxy)
   🔓 - Dated facts about public MCP servers: daily connectivity checks, tool definition changes, Registry and package status.
-- [MCPulse](https://getmcpulse.com) `https://api.getmcpulse.com/mcp`
+- [MCP Tool Watch](https://hexagramworks.com/) `https://watch.hexagramworks.com/mcp`
+    [![MCP Tool Watch MCP connector](https://glama.ai/mcp/connectors/com.hexagramworks/mcp-tool-watch/badges/score.svg)](https://glama.ai/mcp/connectors/com.hexagramworks/mcp-tool-watch)
+    🔓 - Daily change history of 1,000 public MCP servers' tool definitions, with diffs via x402.
+   - [MCPulse](https://getmcpulse.com) `https://api.getmcpulse.com/mcp`
   [![MCPulse MCP connector](https://glama.ai/mcp/connectors/com.getmcpulse.api/mcpulse/badges/score.svg)](https://glama.ai/mcp/connectors/com.getmcpulse.api/mcpulse)
   🔐 - Query your own MCP server's tool calls, first-call success, retries, empty results, and schema cost.
 - [measuremy.site](https://measuremy.site) `https://a.measuremy.site/mcp`
