@@ -6160,6 +6160,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Coach MCP](https://www.iamcoach.ai/mcp) `https://mcp.iamcoach.ai`
   [![Coach MCP connector](https://glama.ai/mcp/connectors/ai.iamcoach.mcp/coach-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.iamcoach.mcp/coach-mcp)
   🔐 - Read your endurance training data, recovery metrics and plan, and move workouts or log injuries from your assistant.
+- [EuroStandings](https://www.eurostandings.com) `https://www.eurostandings.com/mcp`
+  [![EuroStandings MCP connector](https://glama.ai/mcp/connectors/com.eurostandings/eurostandings/badges/score.svg)](https://glama.ai/mcp/connectors/com.eurostandings/eurostandings)
+  🔓 - Live European football standings, official federation tiebreakers, UEFA 5-year coefficients, 30-year archives, and Monte Carlo projections across 10 non-PL competitions.
 - [FootballGPT](https://footballgpt.co/chatgpt) `https://footballgpt.co/api/mcp/stream`
   [![FootballGPT MCP connector](https://glama.ai/mcp/connectors/co.footballgpt/footballgpt/badges/score.svg)](https://glama.ai/mcp/connectors/co.footballgpt/footballgpt)
   🔐 - Football coaching advice, session plans and animated practices, using your FootballGPT coaching profile.
