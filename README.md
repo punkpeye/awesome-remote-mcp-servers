@@ -1305,6 +1305,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Carrick](https://carrick.tools) `https://api.carrick.tools/mcp`
   [![Carrick MCP connector](https://glama.ai/mcp/connectors/io.github.carrick-tools/carrick/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.carrick-tools/carrick)
   🔐 - Indexes TypeScript codebases across services and repositories so agents search functions by intent rather than name.
+- [CatchBox MCP](https://catchbox.samsbench.com) `https://catchbox.samsbench.com/mcp`
+  [![CatchBox MCP connector](https://glama.ai/mcp/connectors/io.github.samsbench/catchbox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.samsbench/catchbox-mcp)
+  🔓 - Remote HTTP webhook capture, mock responses, and HMAC-SHA256 signing testbench for coding agents.
 - [Ceraph React Native MCP](https://ceraph.dev) `https://mcp.ceraph.dev/mcp`
   [![Ceraph React Native MCP connector](https://glama.ai/mcp/connectors/dev.ceraph.mcp/ceraph-react-native-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ceraph.mcp/ceraph-react-native-mcp)
   🔐 - Let your coding agent test React Native and Expo apps end-to-end on iOS and Android devices, simulators and emulators.
@@ -2485,6 +2488,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Eagle Virtual](https://eaglevirtual.com/mcp) `https://mcp.eaglevirtual.com/mcp`
   [![Eagle Virtual MCP connector](https://glama.ai/mcp/connectors/com.eaglevirtual/stablecoin-freeze-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/com.eaglevirtual/stablecoin-freeze-tracker)
   🔓 - Check any wallet against the dated on-chain record of USDT and USDC blacklistings, freezes and seizures.
+- [EDGAR-Delta](https://edgar.samsbench.com) `https://edgar.samsbench.com/mcp`
+  [![EDGAR-Delta MCP connector](https://glama.ai/mcp/connectors/io.github.samsbench/edgar-delta-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.samsbench/edgar-delta-mcp)
+  🔓 - Structured SEC Form 8-K cyber breaches, Exhibit 10.1 material contracts, restatements, and Schedule 13D.
 - [Edgrapi](https://edgrapi.com) `https://api.edgrapi.com/mcp`
   [![Edgrapi MCP connector](https://glama.ai/mcp/connectors/io.github.paperandbeyond23-gif/edgrapi-skills/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.paperandbeyond23-gif/edgrapi-skills)
   🔓 - SEC EDGAR filings as JSON: Form 4 insider trades, 8-K, 13F, 13D/G stakes, XBRL; data tools need a free key.
