@@ -2699,6 +2699,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Livermore](https://livermore.club/en/mcp) `https://livermore.club/mcp`
   [![Livermore MCP connector](https://glama.ai/mcp/connectors/io.github.AAAZZZR/livermore/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AAAZZZR/livermore)
   🔓 - US insider trades, 13F, 13D/G, Form 144, Congress trades, financials and shorts from SEC filings, plus Taiwan stocks.
+- [Loan Dominator](https://www.loandominator.com) `https://www.loandominator.com/mcp`
+  [![Loan Dominator MCP connector](https://glama.ai/mcp/connectors/com.loandominator/dscr-quotes/badges/score.svg)](https://glama.ai/mcp/connectors/com.loandominator/dscr-quotes)
+  🔓 - Indicative business-purpose DSCR loan quotes for real estate investors and their AI agents.
 - [Loophole Tape](https://api.loopholetape.com) `https://api.loopholetape.com/mcp`
   [![Loophole Tape MCP connector](https://glama.ai/mcp/connectors/io.github.gosadu/loophole-tape/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gosadu/loophole-tape)
   🔓 - pump.fun launch-risk checks and Robinhood Chain launch data; free tools, paid ones settle per call via x402.
