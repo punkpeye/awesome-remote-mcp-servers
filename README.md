@@ -5129,8 +5129,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LaTeX-Agent](https://latex-agent.sun-praise.com) `https://latex-agent.sun-praise.com/mcp`
   [![LaTeX-Agent MCP connector](https://glama.ai/mcp/connectors/com.sun-praise.latex-agent/la-te-x-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.sun-praise.latex-agent/la-te-x-agent)
   🔑 - Write and compile LaTeX without local TeX: async compile to real PDFs, error fixes, synctex and a paper library.
-- [Lenz Fact-Check](https://lenz.io/integrations/mcp-server) `https://lenz.io/mcp`
-  [![Lenz Fact-Check MCP connector](https://glama.ai/mcp/connectors/io.lenz/fact-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.lenz/fact-check)
+- [Lenz](https://lenz.io/integrations/mcp-server) `https://lenz.io/mcp`
+  [![Lenz MCP connector](https://glama.ai/mcp/connectors/io.lenz/fact-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.lenz/fact-check)
   🔐 - Checks the factual claims in a text against independent sources: a quick verdict, or a deep check with sources.
 - [Machine Schema](https://machineschema.com/developers) `https://machineschema.com/mcp`
   [![Machine Schema MCP connector](https://glama.ai/mcp/connectors/com.machineschema/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.machineschema/mcp)
