@@ -1261,6 +1261,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AiLinkAny](https://ailinkany.com) `https://mcp.ailinkany.com/mcp`
   [![AiLinkAny MCP connector](https://glama.ai/mcp/connectors/io.github.zhangduochuan/ailinkany/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhangduochuan/ailinkany)
   🔐 - Control authorized Windows PCs: files, shell, apps and task status; computer execution needs a subscription.
+- [Aimartex](https://www.aimartex.com/ai-assistants) `https://www.aimartex.com/mcp`
+  [![Aimartex MCP connector](https://glama.ai/mcp/connectors/io.github.sagar-sbw/aimartex/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sagar-sbw/aimartex)
+  🔓 - Search 3M public AI models, datasets and MCP servers with licence and business-use status for each.
 - [AISkills402](https://aiskills402.com) `https://mcp.aiskills402.com/mcp`
   [![AISkills402 MCP connector](https://glama.ai/mcp/connectors/com.aiskills402/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aiskills402/mcp)
   🔓 - Search tested agent skill files (SKILL.md) and read their cards for free; buy a file once with x402 in USDC on Base.
