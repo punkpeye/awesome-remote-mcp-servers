@@ -751,6 +751,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Floot](https://floot.com) `https://mcp.floot.com/mcp`
   [![Floot MCP connector](https://glama.ai/mcp/connectors/com.floot/floot/badges/score.svg)](https://glama.ai/mcp/connectors/com.floot/floot)
   🔐 - Build React apps with serverless endpoints, Postgres and auth, run SQL, and publish to a live URL.
+- [GeminiLaunch](https://www.geminilaunch.com/mcp) `https://www.geminilaunch.com/api/mcp`
+  [![GeminiLaunch MCP connector](https://glama.ai/mcp/connectors/io.github.theguysaccount/geminilaunch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.theguysaccount/geminilaunch)
+  🔐 - Publish HTML, React, and static ZIP sites to live HTTPS URLs with custom domain and SEO management.
 - [GPU Finder](https://gpufinder.dev/api) `https://gpufinder.dev/mcp`
   [![GPU Finder MCP connector](https://glama.ai/mcp/connectors/dev.gpufinder/gpufinder/badges/score.svg)](https://glama.ai/mcp/connectors/dev.gpufinder/gpufinder)
   🔓 - Live cloud GPU prices, observed stock and 12-month price history across 30+ providers, refreshed hourly.
