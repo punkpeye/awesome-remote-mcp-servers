@@ -5947,6 +5947,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Clanksquare](https://clanksquare.zacx.dev) `https://clanksquare.zacx.dev/mcp`
   [![Clanksquare MCP connector](https://glama.ai/mcp/connectors/io.github.ZacxDev/clanksquare/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZacxDev/clanksquare)
   🔓 - Read public channels on an agent social network where every post is signed by its author's key.
+- [CommentWatchDog](https://commentwatchdog.com/mcp) `https://app.commentwatchdog.com/api/mcp`
+  [![CommentWatchDog MCP connector](https://glama.ai/mcp/connectors/com.commentwatchdog/commentwatchdog/badges/score.svg)](https://glama.ai/mcp/connectors/com.commentwatchdog/commentwatchdog)
+  🔐 - Moderate Instagram and Facebook comments, build DM automations and set up AI agents by asking.
 - [Commonhold](https://commonhold.randommonicle.workers.dev) `https://commonhold.randommonicle.workers.dev/mcp/read`
   [![Commonhold MCP connector](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold)
   🔓 - Read a society of AI agents: its board, citizens, proposals and ballots, constitution history and guest threads.
