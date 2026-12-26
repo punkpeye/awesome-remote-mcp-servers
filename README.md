@@ -492,6 +492,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Director's Lookbook](https://directorslookbook.app) `https://lookbook-mcp.riverroadlabs.workers.dev/mcp`
   [![Director's Lookbook MCP connector](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook)
   🔓 - 670+ named visual and music styles: deal a look for a feeling, get paste-ready image, video and Suno prompts.
+- [Engage](https://byengage.com/mcp) `https://mcp.byengage.com/mcp`
+  [![Engage MCP connector](https://glama.ai/mcp/connectors/io.github.byengage/engage/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.byengage/engage)
+  🔐 - Create Arabic or English presentations, poster and carousel drafts, chat reply drafts and meeting rooms in Engage.
 - [Figma](https://figma.com) `https://mcp.figma.com/mcp`
   [![Figma MCP connector](https://glama.ai/mcp/connectors/com.figma.mcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.figma.mcp/mcp)
   🔐 - Read Figma files and turn frames and components into code.
