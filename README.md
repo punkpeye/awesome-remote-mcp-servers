@@ -5186,6 +5186,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SNEWPapers](https://snewpapers.com/connect) `https://mcp.snewpapers.com/mcp`
   [![SNEWPapers MCP connector](https://glama.ai/mcp/connectors/com.snewpapers/research/badges/score.svg)](https://glama.ai/mcp/connectors/com.snewpapers/research)
   🔐 - Search and cite newspaper articles extracted from Library of Congress scans, 1736-1963; subscription required.
+- [Vigi-Sky FR](https://vigi-sky.fr/mcp/documentation) `https://vigi-sky.fr/mcp`
+  [![Vigi-Sky FR MCP connector](https://glama.ai/mcp/connectors/fr.vigi-sky/vigisky/badges/score.svg)](https://glama.ai/mcp/connectors/fr.vigi-sky/vigisky)
+  🔓 - French & European astronomy MCP (29 tools, no auth): 325 FR/BE/CH cities ISS & Starlink SGP4, NOAA aurora France, JPL DE421 2027 eclipse & sky-light check.
 - [Vuntum](https://vuntum.com) `https://vuntum.com/mcp`
   [![Vuntum MCP connector](https://glama.ai/mcp/connectors/com.vuntum/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vuntum/mcp)
   🔓 - Sourced, dated data on consumer robots and physical AI: specs, prices, evidence levels.
