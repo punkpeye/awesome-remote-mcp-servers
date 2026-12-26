@@ -6684,6 +6684,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NeoMind](https://neomindhub.com) `https://app.neomindhub.com/mcp`
   [![NeoMind MCP connector](https://glama.ai/mcp/connectors/com.neomindhub.app/neo-mind/badges/score.svg)](https://glama.ai/mcp/connectors/com.neomindhub.app/neo-mind)
   🔐 - Get briefings, review leads and enquiries, ask AI employees, and approve or reject their work in NeoMind.
+- [NestSolver](https://nestsolver.com/mcp) `https://mcp.nestsolver.com`
+  [![NestSolver MCP connector](https://glama.ai/mcp/connectors/com.nestsolver/nestsolver/badges/score.svg)](https://glama.ai/mcp/connectors/com.nestsolver/nestsolver)
+  🔐 - Cut lists for bars and sheets, true-shape nesting from DXF/SVG, and pallet and truck load plans for shops.
 - [NoClick](https://www.noclick.com/mcp) `https://api.noclick.io/mcp`
   [![NoClick MCP connector](https://glama.ai/mcp/connectors/io.github.noclickapp/noclick/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.noclickapp/noclick)
   🔐 - Build, run, and monitor workflows and background AI agents across connected apps.
