@@ -3720,6 +3720,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [klaro.legal](https://klaro.legal/en-us/embed-widget) `https://klaro.legal/api/mcp`
   [![klaro.legal MCP connector](https://glama.ai/mcp/connectors/legal.klaro/document-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/legal.klaro/document-explainer)
   🔓 - Explains contracts, official letters and tax assessments clause by clause in plain language; not legal advice.
+- [Lawyer Letter Bridge](https://zhiweiks.com/en/) `https://fq.zhiweiks.com/mcp`
+  [![Lawyer Letter Bridge MCP connector](https://glama.ai/mcp/connectors/com.zhiweiks/lawyer-letter/badges/score.svg)](https://glama.ai/mcp/connectors/com.zhiweiks/lawyer-letter)
+  🔓 - Fixed-price demand letters (律师函) from a licensed Chinese law firm: quote, order, and lawyer-answered Q&A. No auth required.
+
 - [Lebanese Legislation](https://lebaneselegislation.com/ai/) `https://lebaneselegislation.com/mcp`
   [![Lebanese Legislation MCP connector](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp)
   🔓 - Lebanese laws, articles, court rulings and Official Gazette issues since 1904, in Arabic and French, verbatim.
