@@ -5878,6 +5878,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sitelemetry](https://sitelemetry.com/mcp-guide) `https://sitelemetry.com/mcp`
   [![Sitelemetry MCP connector](https://glama.ai/mcp/connectors/com.sitelemetry/sitelemetry/badges/score.svg)](https://glama.ai/mcp/connectors/com.sitelemetry/sitelemetry)
   🔐 - Audit sites you own for security, SEO, AI readiness, accessibility, performance and integrations.
+- [SiteReady](https://siteready.marginnotes.me/) `https://siteready.marginnotes.me/mcp`
+  [![SiteReady MCP connector](https://glama.ai/mcp/connectors/me.marginnotes.siteready/siteready/badges/score.svg)](https://glama.ai/mcp/connectors/me.marginnotes.siteready/siteready)
+  🔓 - Website launch audit: TLS, security headers, redirects, SPF/DMARC and AI-crawler access.
 - [SniffPup](https://sniffpup.com/docs/mcp) `https://sniffpup.com/api/mcp`
   [![SniffPup MCP connector](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup)
   🔓 - Passive scan of a live site you own for leaked API keys, exposed .env and .git files, open Supabase tables and headers.
