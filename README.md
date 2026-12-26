@@ -1137,6 +1137,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Connections](https://studio.connections.icu/connect) `https://studio.connections.icu/v1/mcp`
   [![Connections MCP connector](https://glama.ai/mcp/connectors/icu.connections/connections/badges/score.svg)](https://glama.ai/mcp/connectors/icu.connections/connections)
   🔐 - Manage contacts, host and ticket events, post marketplace deals, and keep notes and memory.
+- [Deskwise](https://deskwise.co/developers) `https://deskwise.co/api/mcp`
+  [![Deskwise MCP connector](https://glama.ai/mcp/connectors/co.deskwise/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.deskwise/mcp)
+  🔐 - Business operations for service businesses: find open times and book, reschedule or cancel, manage customers, follow up no-shows, and send invoices and payment links, with a signed receipt for each action.
 - [DOS AI](https://dosai.pro/en) `https://dosai.pro/api/mcp`
   [![DOS AI MCP connector](https://glama.ai/mcp/connectors/pro.dosai/dos-ai/badges/score.svg)](https://glama.ai/mcp/connectors/pro.dosai/dos-ai)
   🔓 - Run WhatsApp and Telegram AI assistants: projects, prompts, leads, chats and analytics; API key for calls.
