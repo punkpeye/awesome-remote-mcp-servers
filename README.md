@@ -6336,6 +6336,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CheapCarRent search](https://cheapcarent.com) `https://cheapcarent.com/mcp`
   [![CheapCarRent search MCP connector](https://glama.ai/mcp/connectors/com.cheapcarent/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.cheapcarent/search)
   🔓 - Search car rental offers by city or airport and dates, with live prices and a link to each offer.
+- [Chill-a-Ton](https://chillaton.com/submit#mcp) `https://mcp.chillaton.com/mcp`
+  [![Chill-a-Ton MCP connector](https://glama.ai/mcp/connectors/com.chillaton/chillaton/badges/score.svg)](https://glama.ai/mcp/connectors/com.chillaton/chillaton)
+  🔓 - Search open retreats, residencies, hacker houses and fellowships for builders and creators, or submit a new program.
 - [China Footnotes](https://chinafootnotes.com) `https://chinafootnotes.com/mcp`
   [![China Footnotes MCP connector](https://glama.ai/mcp/connectors/com.chinafootnotes/china-footnotes/badges/score.svg)](https://glama.ai/mcp/connectors/com.chinafootnotes/china-footnotes)
   🔓 - Sourced, dated travel facts for first-time visitors to China: hours, tickets, booking and passport notes.
