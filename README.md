@@ -4742,7 +4742,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Manage Paddle products, prices, subscriptions, and transactions.
 - [Paxiom](https://paxiom.org) `https://api.paxiom.org/mcp`
   [![Paxiom MCP connector](https://glama.ai/mcp/connectors/io.github.k-luecke/paxiom-receipts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.k-luecke/paxiom-receipts)
-  🔓 - Verify, issue, and explain Ed25519 proof-bound receipts and preflight x402 APIs before payment.
+  🔓 - Hardware-attested AMD SEV-SNP prompt-injection firewall, verified compute, Ed25519 receipts, and x402 preflight.
 - [PayPal](https://paypal.com) `https://mcp.paypal.com/mcp`
   🔐 - Create and manage PayPal invoices, orders, and payments.
 - [PayRail Radar](https://payrail-radar.vercel.app) `https://payrail-radar.vercel.app/mcp`
