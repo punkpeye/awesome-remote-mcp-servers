@@ -6828,6 +6828,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dollea Salon](https://www.dollea.de/agents/?language=en) `https://www.dollea.de/mcp/salon`
   [![Dollea Salon MCP connector](https://glama.ai/mcp/connectors/de.dollea/salon/badges/score.svg)](https://glama.ai/mcp/connectors/de.dollea/salon)
   🔓 - Public beauty service catalog and slots in Munich; OAuth for booking and private appointments.
+- [ERUX Astrology](https://erux.ai/developers/mcp) `https://api.erux.ai/mcp`
+  [![ERUX Astrology MCP connector](https://glama.ai/mcp/connectors/io.github.akashagl92/erux-astrology/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.akashagl92/erux-astrology)
+  🔓 - Swiss Ephemeris Hybrid (Vedic & Western) birth/mundane charts, Vimshottari Dashas, transits, and Vedic yogas.
 - [FindingSteel Steel Sections](https://www.findingsteel.com/) `https://www.findingsteel.com/mcp/`
   [![FindingSteel Steel Sections MCP connector](https://glama.ai/mcp/connectors/io.github.cdaily1995-create/findingsteel-steel-sections/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cdaily1995-create/findingsteel-steel-sections)
   🔓 - Query GB/T steel section properties and calculate theoretical steel weight for 143 Chinese profiles.
