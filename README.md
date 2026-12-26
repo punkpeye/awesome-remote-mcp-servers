@@ -6528,6 +6528,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [What's Up In](https://whatsupin.ai/agents/) `https://whatsupin.ai/mcp`
   [![What's Up In MCP connector](https://glama.ai/mcp/connectors/ai.whatsupin/events/badges/score.svg)](https://glama.ai/mcp/connectors/ai.whatsupin/events)
   🔓 - Upcoming local events in 14 US cities by date, topic, neighborhood or artist, each linked to its source.
+- [XEKTA](https://www.xekta.com) `https://mcp.xekta.com/mcp`
+  [![XEKTA MCP connector](https://glama.ai/mcp/connectors/com.xekta/xekta/badges/score.svg)](https://glama.ai/mcp/connectors/com.xekta/xekta)
+  🔐 - Book hotels and flights worldwide, and order food from local shops. The buyer approves every order.
 - [Your Next Tours](https://yournext.tours/ai-assistant-integration/) `https://api.yournext.tours/api/mcp/guide`
   [![Your Next Tours MCP connector](https://glama.ai/mcp/connectors/tours.yournext/guide/badges/score.svg)](https://glama.ai/mcp/connectors/tours.yournext/guide)
   🔐 - Tour guide workspace: turn a PDF or web page into a tour program, open trips, add guests and edit your site.
