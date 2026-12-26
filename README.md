@@ -596,6 +596,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ScoreLook](https://scorelook.fr/scorelook-mcp) `https://scorelook.fr/mcp`
   [![ScoreLook MCP connector](https://glama.ai/mcp/connectors/fr.scorelook/capucine/badges/score.svg)](https://glama.ai/mcp/connectors/fr.scorelook/capucine)
   🔓 - French AI stylist: sourced outfit answers, piece hubs, shopping criteria and weather looks.
+- [Seedance 2.0 AI](https://www.seedance2ai.io/mcp) `https://www.seedance2ai.io/api/mcp`
+  [![Seedance 2.0 AI MCP connector](https://glama.ai/mcp/connectors/io.seedance2ai/seedance-20-ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.seedance2ai/seedance-20-ai)
+  🔐 - Generate and upscale AI videos and images with Seedance, Kling, Nano Banana, GPT Image and Seedream on prepaid credits.
 - [Shapeweld](https://shapeweld.com/developers) `https://shapeweld.com/mcp`
   [![Shapeweld MCP connector](https://glama.ai/mcp/connectors/io.github.shapeweld/shapeweld/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shapeweld/shapeweld)
   🔓 - Convert 3D files between FBX, GLB, OBJ, STL, PLY, DAE, USDZ and 3MF and get a download and viewer link.
