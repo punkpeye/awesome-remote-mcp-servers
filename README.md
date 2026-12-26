@@ -5260,7 +5260,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search 210k+ Chinese suppliers and service firms by name, city or GB/T 4754 industry; keyless.
 - [BOIM](https://boim.io) `https://boim.io/api/mcp`
   [![BOIM MCP connector](https://glama.ai/mcp/connectors/io.boim/vendors/badges/score.svg)](https://glama.ai/mcp/connectors/io.boim/vendors)
-  🔓 - Find Korean businesses by region and industry, public-procurement vendors and live public bids.
+  🔓 - Find Korean businesses by region and industry, self-registered vendor cards and traditional markets.
 - [BOZOS](https://bozos.si) `https://bozos.si/api/mcp`
   [![BOZOS MCP connector](https://glama.ai/mcp/connectors/si.bozos/bozos/badges/score.svg)](https://glama.ai/mcp/connectors/si.bozos/bozos)
   🔓 - Read webpages and PDFs, check exact quotations, and review citation batches with passages, offsets, and hashes.
