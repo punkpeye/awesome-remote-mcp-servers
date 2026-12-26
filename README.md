@@ -1258,6 +1258,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AI Design Blueprint](https://aidesignblueprint.com) `https://aidesignblueprint.com/mcp`
   [![AI Design Blueprint MCP connector](https://glama.ai/mcp/connectors/com.aidesignblueprint/blueprint/badges/score.svg)](https://glama.ai/mcp/connectors/com.aidesignblueprint/blueprint)
   🔓 - Search 10 design principles, examples and guides; spec and UI validators on paid plans.
+- [AI Review Ready model check](https://aireviewready.in/agents/) `https://aireviewready.in/mcp`
+  [![AI Review Ready model check MCP connector](https://glama.ai/mcp/connectors/in.aireviewready/models/badges/score.svg)](https://glama.ai/mcp/connectors/in.aireviewready/models)
+  🔓 - Check if an OpenAI, Claude or Gemini model ID is shut down or retiring, with date, replacement and official source.
 - [AiLinkAny](https://ailinkany.com) `https://mcp.ailinkany.com/mcp`
   [![AiLinkAny MCP connector](https://glama.ai/mcp/connectors/io.github.zhangduochuan/ailinkany/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhangduochuan/ailinkany)
   🔐 - Control authorized Windows PCs: files, shell, apps and task status; computer execution needs a subscription.
