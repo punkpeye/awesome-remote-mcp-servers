@@ -5656,6 +5656,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ### 🔒 <a name="security"></a>Security
 
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
+- [MacGuardian AI](https://macguardian.baseguard402.xyz) 🔓 - `https://macguardian.baseguard402.xyz/mcp` - Stateless MCP config and clipboard security scanner that detects and decodes invisible Unicode Tag prompt-smuggling (`U+E0000..U+E007F`), BiDi overrides, ClickFix `base64|zsh` terminal droppers, and wildcard-exposed `0.0.0.0` local LLM ports.
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
