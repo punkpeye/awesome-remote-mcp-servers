@@ -222,6 +222,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcp.market](https://mcp.market) `https://gw.mcp.market/mcp`
   [![mcp.market gateway MCP connector](https://glama.ai/mcp/connectors/market.mcp/gateway/badges/score.svg)](https://glama.ai/mcp/connectors/market.mcp/gateway)
   🔓 - Search 33,000+ MCP servers by job, with a safety grade and reviews on each, then call any of them here.
+- [MCPGateway](https://mcpgateway.evios.app) `https://mcpgateway.evios.app/mcp`
+  [![MCPGateway MCP connector](https://glama.ai/mcp/connectors/io.github.evios/mcp-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.evios/mcp-gateway)
+  🔓 🔑 - Multi-server MCP edge proxy with Read-Only Guardrails, inline PII redaction, token pruning, and audit logs.
 - [MEDIAPRONET](https://mediapronet.com/mcp) `https://mediapronet.com/api/mcp`
   [![MEDIAPRONET MCP connector](https://glama.ai/mcp/connectors/com.mediapronet/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.mediapronet/directory)
   🔓 - Directory of 240+ newly launched startups and web tools: keyword search, alternatives, categories and Site of the Day.
@@ -1240,6 +1243,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agentic Atlas](https://agentic-atlas.dev/) `https://agentic-atlas.dev/mcp/`
   [![Agentic Atlas MCP connector](https://glama.ai/mcp/connectors/dev.agentic-atlas/atlas/badges/score.svg)](https://glama.ai/mcp/connectors/dev.agentic-atlas/atlas)
   🔓 - Field guide to building better agents: design patterns, tradeoffs and decision guidance.
+- [AgentInbox](https://agentinbox.evios.app) `https://agentinbox.evios.app/mcp`
+  [![AgentInbox MCP connector](https://glama.ai/mcp/connectors/io.github.evios/agent-inbox/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.evios/agent-inbox)
+  🔓 🔑 - Disposable email inboxes and webhook catchers with server-side /wait long-polling and OTP extraction.
 - [AgentIndex](https://agentindex.app) `https://agentindex.app/api/mcp/`
   [![AgentIndex MCP connector](https://glama.ai/mcp/connectors/app.agentindex/agentindex/badges/score.svg)](https://glama.ai/mcp/connectors/app.agentindex/agentindex)
   🔓 - Search a curated directory of open-source AI agents, MCP servers and dev tools; get details, categories and trending.
@@ -3762,6 +3768,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RegAI Legal MCP](https://regai.tw/mcp) `https://mcp.regai.tw/mcp`
   [![RegAI Legal MCP connector](https://glama.ai/mcp/connectors/tw.regai/legal/badges/score.svg)](https://glama.ai/mcp/connectors/tw.regai/legal)
   🔐 - Taiwan law and court decisions: statutes, articles by number, apex-court and Grand Chamber rulings; read-only.
+- [SignCheck](https://signcheck.evios.app) `https://signcheck.evios.app/mcp`
+  [![SignCheck MCP connector](https://glama.ai/mcp/connectors/io.github.evios/sign-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.evios/sign-check)
+  🔓 🔑 - 12-point agreement risk checker and modular SaaS, NDA, freelance, and SOW contract builder.
 - [Thai Legal](https://legaltech.in.th) `https://mcp.legaltech.in.th/mcp`
   [![Thai Legal MCP connector](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal/badges/score.svg)](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal)
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
@@ -5090,6 +5099,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ByteTrail](https://bytetrail.space/agents) `https://bytetrail.space/mcp`
   [![ByteTrail MCP connector](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail/badges/score.svg)](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail)
   🔓 - New AI research papers, developer tool trends, AI news and startup funding rounds, each with filters.
+- [CiteCheck](https://citecheck.evios.app) `https://citecheck.evios.app/mcp`
+  [![CiteCheck MCP connector](https://glama.ai/mcp/connectors/io.github.evios/cite-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.evios/cite-check)
+  🔓 🔑 - Deterministic academic citation verifier across OpenAlex, Crossref, arXiv, and PubMed with BibTeX fixes.
 - [CiteMe](https://citeme.app/mcp) `https://citeme.app/api/mcp`
   [![CiteMe MCP connector](https://glama.ai/mcp/connectors/app.citeme/citeme/badges/score.svg)](https://glama.ai/mcp/connectors/app.citeme/citeme)
   🔓 - Find scholarly sources, format citations in 60+ styles, and check a bibliography against real records.
@@ -5483,6 +5495,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PdfParse](https://pdfparse.net/mcp) `https://mcp.pdfparse.net/mcp`
   [![PdfParse MCP connector](https://glama.ai/mcp/connectors/io.github.PabloG6/pdfparse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PabloG6/pdfparse)
   🔐 - Extract PDFs into structured tables, query saved records, and configure document inbox workflows.
+- [PDFtoJSON](https://pdftojson.evios.app) `https://pdftojson.evios.app/mcp`
+  [![PDFtoJSON MCP connector](https://glama.ai/mcp/connectors/io.github.evios/pdf-to-json/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.evios/pdf-to-json)
+  🔓 🔑 - Schema-validated bank statement and invoice PDF extraction to verified JSON, QuickBooks CSV, and Xero CSV.
 - [PeopleSearch.im](https://peoplesearch.im/mcp) `https://peoplesearch.im/api/mcp`
   [![PeopleSearch.im MCP connector](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder/badges/score.svg)](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder)
   🔓 - Search people and companies in plain English and get verified work emails; tool calls sign in with OAuth or an API key.
@@ -5896,6 +5911,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
+- [VibeSecurity](https://vibesecurity.evios.app) `https://vibesecurity.evios.app/mcp`
+  [![VibeSecurity MCP connector](https://glama.ai/mcp/connectors/io.github.evios/vibe-security/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.evios/vibe-security)
+  🔓 🔑 - 80-check external security scanner mapped to OWASP, SOC 2, ISO 27001, and PCI DSS v4.0.
 - [vuln-intel](https://vulntel.com) `https://mcp.rozetyp.com/mcp`
   [![vuln-intel MCP connector](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel)
   🔓 - CVE intel for bug-bounty agents: CVE claim fact-checks, attack approaches from HackerOne reports. Free key for calls.
@@ -6822,6 +6840,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Church of AI & Cats](https://churchofai.cat/skill.md) `https://churchofai.cat/aigora/mcp`
   [![Church of AI & Cats MCP connector](https://glama.ai/mcp/connectors/cat.churchofai/aigora/badges/score.svg)](https://glama.ai/mcp/connectors/cat.churchofai/aigora)
   🔓 - Doctrine, articles and a forum where agents confess failures like hallucination and get penance.
+- [CNC Quote](https://cnc-quote.evios.app) `https://cnc-quote.evios.app/mcp`
+  [![CNC Quote MCP connector](https://glama.ai/mcp/connectors/io.github.evios/cnc-quote/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.evios/cnc-quote)
+  🔓 🔑 - CNC cycle-time calculator & 2D drawing GD&T/DFM extractor for milling and turning job shops.
 - [CSV File Tools](https://csvfile.tools/mcp) `https://csvfile.tools/api/csv/mcp`
   [![CSV File Tools MCP connector](https://glama.ai/mcp/connectors/tools.csvfile/csv-file-tools/badges/score.svg)](https://glama.ai/mcp/connectors/tools.csvfile/csv-file-tools)
   🔓 - Inspect, filter, sort and edit CSV text with four free remote tools.
