@@ -6239,6 +6239,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EOSL.ai](https://eosl.ai/mcp/) `https://eosl.ai/mcp`
   [![EOSL.ai MCP connector](https://glama.ai/mcp/connectors/ai.eosl/eosl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eosl/eosl)
   🔓 - Hardware end-of-life lookups by part number, backed by vendor bulletins.
+- [Field Ascend](https://field-ascend.com/en-us/field-service-management-software) `https://mcp.field-ascend.com/mcp`
+  [![Field Ascend MCP connector](https://glama.ai/mcp/connectors/com.field-ascend/field-ascend/badges/score.svg)](https://glama.ai/mcp/connectors/com.field-ascend/field-ascend)
+  🔐 - Manage field service jobs, schedules, customers, equipment, quotes, invoices, and compliance via OAuth.
 - [Fieldproxy](https://www.fieldproxy.ai/mcp) `https://api-us-east-1.fieldproxy.ai/mcp`
   [![Fieldproxy MCP connector](https://glama.ai/mcp/connectors/io.github.Fieldproxy/fieldproxy-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Fieldproxy/fieldproxy-mcp)
   🔐 - Run field service jobs, dispatch, invoices and quotes, and build new screens, with a person confirming each change.
