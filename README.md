@@ -3392,6 +3392,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [UltraNaut](https://ultranaut.ai/docs) `https://app.ultranaut.ai/api/mcp`
+  [![UltraNaut MCP connector](https://glama.ai/mcp/connectors/ai.ultranaut/ultranaut/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ultranaut/ultranaut)
+  🔐 - Pre-read email, scanned PDF, photo, and cloud file work memory with DuckDB SQL over OAuth 2.1 MCP.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
