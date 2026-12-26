@@ -3941,6 +3941,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
 - [PPCDraft](https://ppcdraft.com) `https://ppcdraft.com/mcp`
+  [![PPCDraft MCP connector](https://glama.ai/mcp/connectors/io.github.xxrenzhe/ppcdraft-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xxrenzhe/ppcdraft-mcp)
   🔐 - Checks Google Search ads in all your accounts every night, and drafts changes that go live only when you press Apply.
 
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
