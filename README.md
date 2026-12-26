@@ -5861,6 +5861,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [satledger](https://satledger.org) `https://api.satledger.org/mcp`
   [![satledger MCP connector](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt)
   🔓 - RFC 3161 timestamp over a digest you supply; USDC per call over x402, no account, verifies offline.
+- [SatWire](https://satwire.io/) `https://satwire.io/mcp`
+  [![SatWire MCP connector](https://glama.ai/mcp/connectors/io.satwire/satwire/badges/score.svg)](https://glama.ai/mcp/connectors/io.satwire/satwire)
+  🔓 - Publish permanent UTF-8 text or SHA-256 timestamps into Bitcoin OP_RETURN outputs via Lightning or on-chain.
 - [ScanMalware](https://scanmalware.com) `https://mcp.scanmalware.com/mcp`
   [![ScanMalware MCP connector](https://glama.ai/mcp/connectors/com.scanmalware.mcp/scanmalware-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.scanmalware.mcp/scanmalware-mcp)
   🔓 - Scan URLs in a sandboxed browser and pivot across past scans by domain, IP, ASN or fingerprint.
