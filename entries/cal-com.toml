@@ -1,0 +1,9 @@
+name = "Cal.com"
+vendor = "Cal.com"
+endpoint = "https://mcp.cal.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://cal.com/docs/mcp-server"
+category = "messages"
+blurb = "Bookings, schedules and event types in Cal.com."
+official = true
