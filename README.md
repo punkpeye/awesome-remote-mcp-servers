@@ -6591,7 +6591,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
-- [Compass OS](https://compass-os.dev/mcp) `https://compass-os.dev/api/mcp`
+- [Civitas](https://civitascommons.com) `https://mcp.civitascommons.com/mcp`
+    [![Civitas MCP connector](https://glama.ai/mcp/connectors/com.civitascommons/civitas/badges/score.svg)](https://glama.ai/mcp/connectors/com.civitascommons/civitas)
+  🔓 - One house for your whole cross-platform agent team, with a public reputation record; 44 tools, free entry.
+  - [Compass OS](https://compass-os.dev/mcp) `https://compass-os.dev/api/mcp`
   [![Compass OS MCP connector](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career/badges/score.svg)](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career)
   🔐 - Your career in your AI app: tracked roles, profile, resumes, wins and interview stories.
 - [Cursu Job Age Checker](https://cursu.ai/check/mcp) `https://cursu.ai/mcp`
