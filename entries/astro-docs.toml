@@ -1,0 +1,9 @@
+name = "Astro Docs"
+vendor = "Astro"
+endpoint = "https://mcp.docs.astro.build/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://docs.astro.build/en/guides/build-with-ai/"
+category = "docs"
+blurb = "Searches the Astro documentation."
+official = true

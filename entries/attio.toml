@@ -1,0 +1,9 @@
+name = "Attio"
+vendor = "Attio"
+endpoint = "https://mcp.attio.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.attio.com/mcp/overview"
+category = "business"
+blurb = "Records, notes and tasks in the Attio CRM."
+official = true

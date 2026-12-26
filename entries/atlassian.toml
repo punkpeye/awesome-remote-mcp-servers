@@ -1,0 +1,9 @@
+name = "Atlassian"
+vendor = "Atlassian"
+endpoint = "https://mcp.atlassian.com/v2/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/atlassian/atlassian-mcp-server"
+category = "projects"
+blurb = "Jira, Confluence, Bitbucket and Compass on Atlassian Cloud."
+official = true
