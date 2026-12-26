@@ -716,6 +716,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ankra](https://docs.ankra.ai/platform/mcp-server) `https://platform.ankra.app/api/v1/mcp`
   [![Ankra MCP connector](https://glama.ai/mcp/connectors/ai.ankra/platform/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ankra/platform)
   🔐 - Deploy and operate Kubernetes: build or import clusters, ship apps, read logs and metrics, and triage CVEs.
+- [AW3 Host](https://aw3.host/mcp) `https://app.aw3.host/api/mcp`
+  [![AW3 Host MCP connector](https://glama.ai/mcp/connectors/io.github.aw3-technology/aw3/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aw3-technology/aw3)
+  🔐 - Deploy, roll back, shift traffic and track cost across AWS, GCP, Azure, Vercel and 13 more clouds.
 - [briq](https://briq.cloud) `https://api.briq.cloud/mcp`
   [![briq MCP connector](https://glama.ai/mcp/connectors/cloud.briq/briq/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.briq/briq)
   🔐 - Give an agent a sandbox to run code in, Postgres, Redis or any Docker image, each on a microVM that sleeps when idle.
