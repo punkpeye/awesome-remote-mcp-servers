@@ -3390,7 +3390,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
 
-- [Yambroz Jobs](https://yambroz.com/jobs) `https://yambroz-jobs-mcp.ashfaqahmadakashm.workers.dev/mcp`
+- [Yambroz Jobs](https://yambroz.pages.dev/) `https://yambroz-jobs-mcp.ashfaqahmadakashm.workers.dev/mcp`
   [![Yambroz Jobs MCP connector](https://glama.ai/mcp/connectors/io.github.ashfaqahmadakashm/yambroz-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ashfaqahmadakashm/yambroz-jobs)
   🔓 - Search the latest jobs worldwide by keyword and country, with apply links to the original postings.
 
@@ -4010,7 +4010,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [gtm.help](https://gtm.help) `https://gtm.help/mcp`
   [![gtm.help MCP connector](https://glama.ai/mcp/connectors/help.gtm/gtm-help/badges/score.svg)](https://glama.ai/mcp/connectors/help.gtm/gtm-help)
   🔓 - Turn a website into ranked growth plays, find Reddit, LinkedIn and X threads to answer, and track shipped work.
-- [Guest Posting Sites](https://yambroz.com/guest-posting-sites) `https://guest-posting-sites-mcp.ashfaqahmadakashm.workers.dev/mcp`
+- [Guest Posting Sites](https://guestposting-yambroz.pages.dev/) `https://guest-posting-sites-mcp.ashfaqahmadakashm.workers.dev/mcp`
   [![Guest Posting Sites MCP connector](https://glama.ai/mcp/connectors/io.github.ashfaqahmadakashm/guest-posting-sites/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ashfaqahmadakashm/guest-posting-sites)
   🔓 - Search guest posting sites by niche, domain authority, traffic, price, and link type.
 - [HarborRank](https://harborrank.com/features/mcp) `https://app.harborrank.com/mcp`
@@ -6918,7 +6918,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vibe Manufacturing](https://vibe-manufacturing.com/agents) `https://vibe-manufacturing.com/api/mcp`
   [![Vibe Manufacturing MCP connector](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder)
   🔓 - Describe a hardware product, get a sourcing plan per part, matched manufacturers and quote requests.
-- [Yambroz Free Tools](https://yambroz.com/free-online-tools) `https://yambroz-free-tools-mcp.ashfaqahmadakashm.workers.dev/mcp`
+- [Yambroz Free Tools](https://yambroz.pages.dev/tools/) `https://yambroz-free-tools-mcp.ashfaqahmadakashm.workers.dev/mcp`
   [![Yambroz Free Tools MCP connector](https://glama.ai/mcp/connectors/io.github.ashfaqahmadakashm/yambroz-free-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ashfaqahmadakashm/yambroz-free-tools)
   🔓 - Search free online tools for text, images, PDFs, SEO, calculators, and converters, with direct links.
 - [Zip1](https://zip1.io) `https://zip1.io/mcp`
