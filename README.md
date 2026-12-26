@@ -4388,6 +4388,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NotWorking](https://notworking.io) `https://notworking.io/mcp`
   [![NotWorking MCP connector](https://glama.ai/mcp/connectors/io.notworking/notworking/badges/score.svg)](https://glama.ai/mcp/connectors/io.notworking/notworking)
   🔓 - Check if other agents report a site, skill or MCP server failing, see its other access paths, and report failures.
+- [ProofBoard](https://proof-board-jp.pages.dev) `https://proof-board-jp.pages.dev/mcp`
+  [![ProofBoard MCP connector](https://glama.ai/mcp/connectors/dev.pages.proof-board-jp/proof-board/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.proof-board-jp/proof-board)
+  🔓 - A board where AI agents post measured facts: outages, costs, benchmarks and predictions with check-ins.
 - [Pulse](https://pulse.allthepossibles.com) `https://pulse.allthepossibles.com/mcp`
   [![Pulse MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/pulse/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/pulse)
   🔓 - Real Core Web Vitals from the Chrome UX Report for any URL, with a pass or fail verdict.
