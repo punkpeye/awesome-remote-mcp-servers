@@ -2096,6 +2096,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Was ist MCP? MCP connector](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server/badges/score.svg)](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server)
   🔓 - German-language MCP explainer for non-technical readers: search and read was-ist-mcp.ch. Optional OAuth login.
 
+- [studycards.io](https://studycards.io/connect?utm_source=awesome-remote-mcp-servers&utm_medium=mcp&utm_campaign=evergreen) `https://studycards.io/mcp`
+  [![studycards.io MCP connector](https://glama.ai/mcp/connectors/io.github.kayalie/studycards/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kayalie/studycards)
+  🔐 - Flashcards with FSRS spaced repetition: list, create and update decks, add cards in bulk, get due cards.
+
 ### 🌳 <a name="environment"></a>Environment
 
 - [Aevia](https://aeviamodeler.ai/mcp?src=awesome-remote) `https://app.aeviamodeler.ai/api/v1/connector/mcp`
