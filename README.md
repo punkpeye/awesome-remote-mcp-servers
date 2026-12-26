@@ -850,6 +850,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Atendio](https://atendio.co/conecta-tu-claude) `https://atendio.co/api/mcp`
   [![Atendio MCP connector](https://glama.ai/mcp/connectors/co.atendio/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.atendio/mcp)
   🔐 - Read WhatsApp conversations and analytics, and manage the rules of a business's AI WhatsApp assistant.
+- [Atmet Chat](https://atmet.app/en/whatsapp-mcp) `https://mcp.atmet.app/mcp`
+  [![Atmet Chat MCP connector](https://glama.ai/mcp/connectors/app.atmet/whatsapp/badges/score.svg)](https://glama.ai/mcp/connectors/app.atmet/whatsapp)
+  🔐 - Read, reply to and label a business's WhatsApp chats, send approved templates and run campaigns, asking before sending.
 - [BumbleBox](https://bumblebox.ai/integrations) `https://api.bumblebox.ai/api/mcp`
   [![BumbleBox MCP connector](https://glama.ai/mcp/connectors/ai.bumblebox/mail/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bumblebox/mail)
   🔓 - Search, triage and draft replies across Gmail, Outlook and IMAP mailboxes; sending only at the level you set.
