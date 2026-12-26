@@ -6381,6 +6381,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FMCSA Carrier Intelligence](https://kmcto.github.io/fmcsa-carrier-intelligence/) `https://fmcsa-mcp-843680657471.us-central1.run.app/mcp`
   [![FMCSA Carrier Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.KMCTO/fmcsa-carrier-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.KMCTO/fmcsa-carrier-intelligence)
   🔓 - Vet US motor carriers by USDOT number: authority, insurance, safety history and identity links; pay per call via x402.
+- [FoxAway](https://getfoxaway.com/?utm_source=github_punkpeye&utm_medium=directory&utm_campaign=mcp_listing) `https://getfoxaway.com/mcp`
+  [![FoxAway MCP connector](https://glama.ai/mcp/connectors/com.getfoxaway/foxaway/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfoxaway/foxaway)
+  🔓 - Cheap flights worldwide: fares by date or month, price calendars, deals below usual prices and price alerts.
 - [FrontDesko](https://frontdesko.app) `https://mcp.frontdesko.app/mcp`
   [![FrontDesko MCP connector](https://glama.ai/mcp/connectors/io.github.anmols/frontdesko-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.anmols/frontdesko-mcp)
   🔓 - Hotel PMS pricing and plan comparisons, OTA-commission savings math and docs search.
