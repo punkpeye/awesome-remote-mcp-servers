@@ -3690,6 +3690,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Court Rules](https://www.courtrules.app) `https://mcp.courtrules.app/mcp`
   [![Court Rules MCP connector](https://glama.ai/mcp/connectors/app.courtrules/court-rules/badges/score.svg)](https://glama.ai/mcp/connectors/app.courtrules/court-rules)
   🔓 - US judge filing rules, court holidays and enforcement data; free samples, OAuth for full access.
+- [Custolog Custody Laws](https://custolog.com/developers/) `https://custolog.com/mcp`
+  [![Custolog Custody Laws MCP connector](https://glama.ai/mcp/connectors/com.custolog/custody-laws/badges/score.svg)](https://glama.ai/mcp/connectors/com.custolog/custody-laws)
+  🔓 - Child custody laws for US states and Canadian provinces with statutes and sources, plus custody schedule math.
 - [Datakoot Regulatory Intel](https://datakoot.com/regulatory-intel) `https://regulatory.datakoot.com/mcp`
   [![Datakoot Regulatory Intel MCP connector](https://glama.ai/mcp/connectors/com.datakoot/federal-register-rules/badges/score.svg)](https://glama.ai/mcp/connectors/com.datakoot/federal-register-rules)
   🔓 - Federal Register rules, proposed rules, notices and executive orders, searchable by agency and term.
