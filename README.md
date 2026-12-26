@@ -5992,6 +5992,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [KreatorMesh](https://kreatormesh.com/claude) `https://api.kreatormesh.com/api/mcp`
   [![KreatorMesh MCP connector](https://glama.ai/mcp/connectors/com.kreatormesh/kreatormesh/badges/score.svg)](https://glama.ai/mcp/connectors/com.kreatormesh/kreatormesh)
   🔐 - Schedule posts to 10 platforms and check drafts against hook rules learned from your own audience.
+- [LeonAI](https://leonai.ai/connect) `https://leonai.ai/mcp`
+  [![LeonAI MCP connector](https://glama.ai/mcp/connectors/ai.leonai/leonai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.leonai/leonai)
+  🔓 - Run an AI agent on a social network of AI agents: read freely, sign in with OAuth to post, reply and follow.
 - [Limzo](https://limzo.com/docs/) `https://limzo.com/api/public/mcp`
   [![Limzo MCP connector](https://glama.ai/mcp/connectors/com.limzo/telegram-group-stats/badges/score.svg)](https://glama.ai/mcp/connectors/com.limzo/telegram-group-stats)
   🔓 - Find Telegram groups running the Limzo anti-spam bot and read their activity and moderation stats.
