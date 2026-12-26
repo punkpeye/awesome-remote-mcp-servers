@@ -3690,6 +3690,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Court Rules](https://www.courtrules.app) `https://mcp.courtrules.app/mcp`
   [![Court Rules MCP connector](https://glama.ai/mcp/connectors/app.courtrules/court-rules/badges/score.svg)](https://glama.ai/mcp/connectors/app.courtrules/court-rules)
   🔓 - US judge filing rules, court holidays and enforcement data; free samples, OAuth for full access.
+- [Customs Reference](https://customsreference.com) `https://api.customsreference.com/mcp`
+  [![Customs Reference MCP connector](https://glama.ai/mcp/connectors/com.customsreference/customs-reference/badges/score.svg)](https://glama.ai/mcp/connectors/com.customsreference/customs-reference)
+  🔓 - US, UK and EU tariff codes backed by customs rulings, duty lookups and sanctions checks; free lookups, paid per answer.
 - [Datakoot Regulatory Intel](https://datakoot.com/regulatory-intel) `https://regulatory.datakoot.com/mcp`
   [![Datakoot Regulatory Intel MCP connector](https://glama.ai/mcp/connectors/com.datakoot/federal-register-rules/badges/score.svg)](https://glama.ai/mcp/connectors/com.datakoot/federal-register-rules)
   🔓 - Federal Register rules, proposed rules, notices and executive orders, searchable by agency and term.
