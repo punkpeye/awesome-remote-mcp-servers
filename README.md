@@ -2792,6 +2792,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Paidnice](https://www.paidnice.com/mcp) `https://api.paidnice.com/mcp`
   [![Paidnice MCP connector](https://glama.ai/mcp/connectors/com.paidnice/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.paidnice/mcp)
   🔐 - Read customer replies, contacts, invoices and notes from Paidnice accounts receivable for Xero and QuickBooks Online.
+- [Pay-per-call data feeds](https://claude.ai/artifact/A5uLLvfKnb9nFXANKowZHs) `https://strawberryking.synology.me/mcp`
+  [![Pay-per-call data feeds MCP connector](https://glama.ai/mcp/connectors/io.github.wdhens/paid-data-feeds/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wdhens/paid-data-feeds)
+  🔓 - EU/NL power prices, crypto/DeFi, CVE and package risk, FX; 5 free answers, then x402 USDC.
 - [PayGuard](https://api.youraitools.co/payguard/) `https://api.youraitools.co/payguard/mcp`
   [![PayGuard MCP connector](https://glama.ai/mcp/connectors/co.youraitools/payguard/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/payguard)
   🔓 - Checks crypto addresses against the US Treasury OFAC SDN list; free yes/no preview, entity details paid via x402.
