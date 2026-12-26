@@ -5319,6 +5319,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datacircle](https://datacircle.dev) `https://api.datacircle.dev/mcp`
   [![Datacircle MCP connector](https://glama.ai/mcp/connectors/dev.datacircle/datacircle/badges/score.svg)](https://glama.ai/mcp/connectors/dev.datacircle/datacircle)
   🔓 - Find the best GTM APIs: list every API, see who is best for each, search every plan. Free, no key.
+- [Deeplist](https://deeplist.tech) `https://deeplist.tech/api/mcp`
+  [![Deeplist MCP connector: tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/io.github.timtt/deeplist/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.timtt/deeplist)
+  🔐 - Search European deep tech companies, investors and funding rounds; aggregate counts by country, field and stage.
 - [Desearch](https://desearch.ai) `https://mcp.desearch.ai/mcp`
   [![Desearch MCP connector](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch)
   🔓 - AI search, X search and web search for AI agents; tool discovery is open, search calls need a Desearch API key.
