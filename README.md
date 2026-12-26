@@ -2050,6 +2050,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DesarrolloMCP](https://desarrollomcp.com/servidor-mcp) `https://desarrollomcp.com/mcp`
   [![DesarrolloMCP MCP connector](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp)
   🔓 - Spanish-language MCP course: search and read lessons and articles; optional OAuth sign-in for your progress.
+- [Draw the System](https://drawthesystem.com/?utm_source=awesome-mcp-servers&utm_medium=directory&utm_campaign=awesome-mcp-servers) `https://mcp.drawthesystem.com/mcp`
+  [![Draw the System MCP connector](https://glama.ai/mcp/connectors/io.github.Holojerm/drawthesystem/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Holojerm/drawthesystem)
+  🔐 - Your own AI agent runs a timed system-design mock interview on a live canvas, then grades it.
 - [FRCEM Mentor](https://www.frcementor.com/blog/frcem-practice-questions-claude-chatgpt) `https://www.frcementor.com/mcp`
   [![FRCEM Mentor MCP connector](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor/badges/score.svg)](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor)
   🔓 - FRCEM Final SBA exam practice for UK emergency medicine doctors: free questions marked with explanations and references.
