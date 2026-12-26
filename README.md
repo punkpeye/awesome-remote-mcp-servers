@@ -1190,6 +1190,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Speak To Your Database](https://speaktoyourdatabase.com) `https://speaktoyourdatabase.com/mcp`
   [![Speak To Your Database MCP connector](https://glama.ai/mcp/connectors/com.speaktoyourdatabase/styd/badges/score.svg)](https://glama.ai/mcp/connectors/com.speaktoyourdatabase/styd)
   🔐 - Ask your Odoo, PostgreSQL or MySQL data in plain words and get real numbers, computed read-only from your data.
+- [SQLazy-MCP-WEB](https://www.sqlazy.com/) `https://www.sqlazy.com/mcp`
+  [![SQLazy-MCP-WEB MCP connector](https://glama.ai/mcp/connectors/com.sqlazy/sqlazy-mcp-web/badges/score.svg)](https://glama.ai/mcp/connectors/com.sqlazy/sqlazy-mcp-web)
+  🔓 - Turn plain-language requests or legacy SQL into debuggable SQLazy scripts, compiled to readable, hallucination-free SQL.
 - [Supabase](https://supabase.com) `https://mcp.supabase.com/mcp`
   [![Supabase MCP connector](https://glama.ai/mcp/connectors/com.supabase/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.supabase/mcp)
   🔐 - Manage Supabase projects, run SQL, and inspect schemas.
