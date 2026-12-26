@@ -1,0 +1,10 @@
+name = "FirstSales"
+vendor = "FirstSales"
+endpoint = "https://firstsales.io/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://firstsales.io/developers"
+category = "business"
+blurb = "Validates email addresses, checks domain DNS, DKIM and age, and spam-scores subject lines and email copy."
+official = true
+maintainer = false
