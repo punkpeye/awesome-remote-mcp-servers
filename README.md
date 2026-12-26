@@ -6857,6 +6857,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LifeVerse Product Discovery](https://lifeverse.gufreelancer.com/mcp) `https://lifeverse.gufreelancer.com/api/mcp?source=mcp-directory`
   [![LifeVerse Product Discovery MCP connector](https://glama.ai/mcp/connectors/com.gufreelancer.lifeverse/public-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.gufreelancer.lifeverse/public-catalog)
   🔓 - Discover, search and recommend eleven ready-to-use LifeVerse AI products and interactive experiences.
+- [Lunonis Astrology](https://lunonis.com/developers/mcp) `https://lunonis.com/mcp`
+  [![Lunonis Astrology MCP connector](https://glama.ai/mcp/connectors/com.lunonis/astrology/badges/score.svg)](https://glama.ai/mcp/connectors/com.lunonis/astrology)
+  🔓 - Natal charts, synastry and birth-place search, calculated from an ephemeris.
 - [Muslim Prayer Reminder MCP](https://tareq7.github.io/muslim-prayer-mcp/) `https://muslim-prayer-mcp.najetareqz.workers.dev/mcp`
   [![Muslim Prayer Reminder MCP connector](https://glama.ai/mcp/connectors/io.github.tareq7/muslim-prayer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tareq7/muslim-prayer-mcp)
   🔓 - Computes Muslim prayer times by location and regional method, with daily timetables and next-prayer countdowns.
@@ -6893,6 +6896,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Strike a Block](https://strikeablock.com) `https://strikeablock.com/mcp`
   [![Strike a Block MCP connector](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block/badges/score.svg)](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block)
   🔓 - Preview a one-line inscription as a keepsake block, browse the public vault and verify a block's proof of work.
+- [Synastia Compatibility](https://synastia.com/developers/mcp) `https://synastia.com/mcp`
+  [![Synastia Compatibility MCP connector](https://glama.ai/mcp/connectors/com.synastia/compatibility/badges/score.svg)](https://glama.ai/mcp/connectors/com.synastia/compatibility)
+  🔓 - Compares two birth charts: score, four dimensions and the strongest aspects.
 - [Toolalize](https://toolalize.com) `https://toolalize.com/mcp`
   [![Toolalize MCP connector](https://glama.ai/mcp/connectors/io.github.Vertisky/toolalize-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Vertisky/toolalize-mcp)
   🔓 - Convert units (NIST SP 811 / SI factors) and currencies with live rates, and list every supported unit, in 13 languages.
