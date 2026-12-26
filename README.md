@@ -5775,6 +5775,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ISMS Copilot](https://www.ismscopilot.com/mcp?ref=awesome-remote) `https://account.ismscopilot.com/v1/account/mcp`
   [![ISMS Copilot MCP connector](https://glama.ai/mcp/connectors/io.github.tristanroth1/ismscopilot-account/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tristanroth1/ismscopilot-account)
   🔐 - The compliance specialist your AI calls: ISO 27001, SOC 2, GDPR, NIS 2, DORA and more.
+- [isonyma](https://isonyma.com/mcp) `https://api.isonyma.com/mcp`
+  [![isonyma MCP connector](https://glama.ai/mcp/connectors/com.isonyma/isonyma/badges/score.svg)](https://glama.ai/mcp/connectors/com.isonyma/isonyma)
+  🔓 - Detects account farms abusing free credits in AI apps: 4 docs tools keyless, all 11 with a free key.
 - [Jid](https://jid.com/agents) `https://jid.com/mcp`
   [![Jid MCP connector](https://glama.ai/mcp/connectors/com.jid/jid/badges/score.svg)](https://glama.ai/mcp/connectors/com.jid/jid)
   🔓 - Checks a business against US registries, sanctions and its domain before an agent pays or signs, with signed receipts.
