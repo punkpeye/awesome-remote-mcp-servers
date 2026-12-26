@@ -2425,6 +2425,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Conduit EDGAR](https://router.pipavia.com) `https://conduit-filings-fundamentals.nrupalakolkar.workers.dev/mcp`
   [![Conduit EDGAR MCP connector](https://glama.ai/mcp/connectors/org.aimlds/edgar/badges/score.svg)](https://glama.ai/mcp/connectors/org.aimlds/edgar)
   🔐 - SEC EDGAR filings and fundamentals for agents under governed, receipted access; analysis only, never financial advisory.
+- [ContextAPI Business Calendar](https://contextapi.dev/products/calendar/) `https://api.contextapi.dev/calendar/mcp`
+  [![ContextAPI Business Calendar MCP connector](https://glama.ai/mcp/connectors/io.github.javier-design117/contextapi-calendar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.javier-design117/contextapi-calendar)
+  🔑 - Cross-border business-day arithmetic, 150+ holiday calendars, ISDA financial rolls, and SLA deadlines.
+- [ContextAPI EU VAT Triangulation](https://contextapi.dev/products/vat/) `https://api.contextapi.dev/vat/mcp`
+  [![ContextAPI EU VAT Triangulation MCP connector](https://glama.ai/mcp/connectors/io.github.javier-design117/contextapi-vat/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.javier-design117/contextapi-vat)
+  🔑 - Deterministic EU VAT triangulation (Art. 141/36a) and live EU VIES checks with syntax fallback and SHA-256 receipts.
 - [CortexCloud](https://api.cortexcloud.org) `https://api.cortexcloud.org/mcp`
   [![CortexCloud MCP connector](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud)
   🔓 - Pay-per-call on-chain data: token balances, NFTs, tx history, wallet intel, token risk, whale alerts.
