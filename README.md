@@ -5243,6 +5243,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [API Plan Finder](https://plans.intoperson.com/guide) `https://plans.intoperson.com/mcp`
   [![API Plan Finder MCP connector](https://glama.ai/mcp/connectors/io.github.scraping-api-plans/web-data-plan-finder/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.scraping-api-plans/web-data-plan-finder)
   🔓 - Compare API plans in 8 fields against a monthly workload: cost, met or unmet conditions, the provider's own sentence.
+- [APIKami Labs](https://apikami.com) `https://api.apikami.com/mcp`
+  [![APIKami 40-Tool Data & Intelligence MCP connector](https://glama.ai/mcp/connectors/dev.workers.justsayit10000.apikami-api/apikami-40-tool-data-and-intelligence-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.justsayit10000.apikami-api/apikami-40-tool-data-and-intelligence-mcp)
+  🔓 - 40 HTTP-first official-source data and intelligence tools across B2B, DevSecOps, GovCon, and AI research.
 - [Apify Scraping Toolbox](https://apify.com/travelmonitorlab) `https://adagasolutions.lu/mcp`
   [![Adaga solutions — Data APIs Toolbox MCP connector](https://glama.ai/mcp/connectors/io.github.jeffreyturov-dev/adaga-solutions-toolbox/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jeffreyturov-dev/adaga-solutions-toolbox)
   🔓 - 13 pay-per-event data APIs: local AI-presence audits, Google Maps, TikTok, LinkedIn, reviews, fuel, AEO.
