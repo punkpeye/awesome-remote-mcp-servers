@@ -5676,6 +5676,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgenticRail](https://agenticrail.nz/docs/) `https://mcp.agenticrail.nz/`
   [![AgenticRail MCP connector](https://glama.ai/mcp/connectors/nz.agenticrail/gate/badges/score.svg)](https://glama.ai/mcp/connectors/nz.agenticrail/gate)
   🔓 - Gate for AI agent steps: ALLOW or DENY before a step runs, sealed into signed receipts that verify offline.
+- [Agent Risk Tools](https://x402-endpoints.agenttools-52465f.workers.dev/llms.txt) `https://x402-endpoints.agenttools-52465f.workers.dev/mcp`
+  [![Agent Risk Tools MCP connector](https://glama.ai/mcp/connectors/dev.workers.agenttools-52465f.x402-endpoints/agent-risk-tools/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.agenttools-52465f.x402-endpoints/agent-risk-tools)
+  🔓 - Crypto risk checks for agents: address, token, scam, contract and tx safety; x402 USDC on Base.
 - [APIR Agent Verification](https://apir.ai/developers) `https://apir.ai/api/mcp`
   [![APIR Agent Verification MCP connector](https://glama.ai/mcp/connectors/ai.apir/verify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.apir/verify)
   🔓 - Verify an AI agent's signed credential and the human mandate behind it; keys are public for offline checks.
