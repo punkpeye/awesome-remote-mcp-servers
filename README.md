@@ -6321,6 +6321,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Audiala](https://mcp.audiala.com/) `https://mcp.audiala.com/mcp`
   [![Audiala MCP connector](https://glama.ai/mcp/connectors/com.audiala/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.audiala/mcp)
   🔓 - Narrated audio guides for 45,000+ places in 1,900+ cities in 11 languages, with must-see lists.
+- [Aurum Transfers](https://aurum-transfers.com/ai) `https://aurum-transfers.com/mcp`
+  [![Aurum Transfers MCP connector](https://glama.ai/mcp/connectors/com.aurum-transfers/aurum-transfers/badges/score.svg)](https://glama.ai/mcp/connectors/com.aurum-transfers/aurum-transfers)
+  🔓 - Compare airport transfers, lounges, tours, stays, eSIMs and 288 guidebooks, with tracked booking links.
 - [Auto.dev](https://www.auto.dev/agents) `https://mcp.auto.dev/mcp`
   [![Auto.dev MCP connector](https://glama.ai/mcp/connectors/dev.auto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.auto/mcp)
   🔐 - Decode VINs, search US dealer listings, and look up specs, OEM build data, recalls, payments and taxes.
