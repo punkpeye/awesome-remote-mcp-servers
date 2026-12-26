@@ -2556,9 +2556,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GasNow](https://gasnow.tools/mcp.html) `https://mcp.gasnow.tools/mcp`
   [![GasNow MCP connector](https://glama.ai/mcp/connectors/io.github.j0n777/gasnow/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.j0n777/gasnow)
   🔓 - Live gas prices, Bitcoin fees, USD cost to send USDT on 12 networks, exchange withdrawal fees.
-- [Gemral Edge](https://www.gemral.com/edge) `https://mcp.gemral.com/mcp`
+- [Gemral Edge](https://www.gemral.com/edge/connect?ref=edge_mcp) `https://mcp.gemral.com/mcp`
   [![Gemral Edge MCP connector](https://glama.ai/mcp/connectors/io.github.gemral-edge/gemral-edge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gemral-edge/gemral-edge)
-  🔐 - Point-in-time US public records: federal contracts, congressional and insider trades, lobbying, tied to tickers.
+  🔐 - Point-in-time fund data: Feed 1 (government contracts & disclosures) and Feed 2 (AI-infrastructure footprint).
 - [Glacier Planner](https://planner.glacierfinancial.ca/developers) `https://planner.glacierfinancial.ca/calculate/mcp`
   [![Glacier Planner MCP connector](https://glama.ai/mcp/connectors/io.github.marcpineault/glacier-planner-calculator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.marcpineault/glacier-planner-calculator)
   🔓 - Free Canadian retirement projection plus one what-if for one or two adults; no account required, not personal advice.
