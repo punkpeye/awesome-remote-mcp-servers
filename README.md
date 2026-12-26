@@ -1832,6 +1832,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Coupossum](https://coupossum.com) `https://coupossum.com/mcp`
   [![Coupossum MCP connector](https://glama.ai/mcp/connectors/com.coupossum/coupossum/badges/score.svg)](https://glama.ai/mcp/connectors/com.coupossum/coupossum)
   🔓 - Find current coupon codes, deals and products on sale from thousands of online stores, with end dates and countries.
+- [Datanest Stores](https://datanest-stores.com) `https://datanest-stores.com/mcp`
+  [![Datanest Stores MCP connector](https://glama.ai/mcp/connectors/dev.pages.datanest-stores/store/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.datanest-stores/store)
+  🔓 - Search, preview and buy digital developer products from Datanest Stores via Stripe Checkout.
 - [datawebot](https://www.datawebot.com) `https://mcp.datawebot.com/mcp`
   [![datawebot MCP connector](https://glama.ai/mcp/connectors/com.datawebot/datawebot/badges/score.svg)](https://glama.ai/mcp/connectors/com.datawebot/datawebot)
   🔐 - Product search across online shops worldwide, with every seller's price and a direct link to the product page.
