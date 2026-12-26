@@ -2092,6 +2092,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Szkoły PL (szkoly-mcp)](https://szkoly.compabase.com) `https://szkoly.compabase.com/mcp`
   [![Szkoły PL (szkoly-mcp) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/szkoly-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/szkoly-mcp)
   🔓 - Polish schools and kindergartens from the official register, with per-school exam and matura results vs averages.
+- [USMLEX](https://usmlex.com/free-widgets) `https://usmlex.com/api/mcp`
+  [![USMLEX MCP connector](https://glama.ai/mcp/connectors/com.usmlex/usmle-board-prep/badges/score.svg)](https://glama.ai/mcp/connectors/com.usmlex/usmle-board-prep)
+  🔓 - USMLE Step 1, Step 2 CK & Step 3 NBME lab values, 22-specialty score predictor, daily vignette & CCS checklists.
 - [Was ist MCP?](https://was-ist-mcp.ch) `https://mcp.was-ist-mcp.ch/mcp`
   [![Was ist MCP? MCP connector](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server/badges/score.svg)](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server)
   🔓 - German-language MCP explainer for non-technical readers: search and read was-ist-mcp.ch. Optional OAuth login.
