@@ -5486,6 +5486,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PeopleSearch.im](https://peoplesearch.im/mcp) `https://peoplesearch.im/api/mcp`
   [![PeopleSearch.im MCP connector](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder/badges/score.svg)](https://glama.ai/mcp/connectors/im.peoplesearch/email-finder)
   🔓 - Search people and companies in plain English and get verified work emails; tool calls sign in with OAuth or an API key.
+- [Poliaris Scrapers](https://poliaris.com/mcp/) `https://mcp.apify.com/?tools=gobeno77/google-maps-places,gobeno77/youtube-scraper,gobeno77/google-search-results,gobeno77/google-ads-transparency,gobeno77/instagram-posts-scraper`
+  [![Poliaris Scrapers MCP connector](https://glama.ai/mcp/connectors/io.github.gobeno/scrapers/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gobeno/scrapers)
+  🔐 - Google Maps businesses, YouTube videos, Google results with AI Overviews, Google ads and Instagram posts.
 - [Pollar News](https://mcp.pollar.news/) `https://mcp.pollar.news/mcp`
   [![Pollar News MCP connector](https://glama.ai/mcp/connectors/news.pollar/pollar-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.pollar/pollar-news)
   🔓 - Independent European news in four languages: search with sources, explainers with maps, briefs and live stories.
