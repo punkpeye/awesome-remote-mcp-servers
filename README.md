@@ -3323,6 +3323,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ClinX](https://clinx.org/data/assistants/) `https://clinx.org/mcp`
   [![ClinX MCP connector](https://glama.ai/mcp/connectors/org.clinx/clinx/badges/score.svg)](https://glama.ai/mcp/connectors/org.clinx/clinx)
   🔓 - Read-only public records on the 340B drug program and federally funded health centers, each with its official link.
+- [Dubai STI Test Timing](https://dubai-sti-mcp.pages.dev/) `https://dubai-sti-mcp.pages.dev/mcp`
+  [![Dubai STI Test Timing MCP connector](https://glama.ai/mcp/connectors/io.github.W3torch1/dubai-sti-test-timing/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.W3torch1/dubai-sti-test-timing)
+  🔓 - STI/HIV test window periods, HIV PEP 72-hour check and CDC/WHO-sourced sexual health answers (Dubai).
 - [GLP-1 Buyer Guide Prices](https://glp1buyerguide.com) `https://prices.glp1buyerguide.com/mcp`
   [![GLP-1 Buyer Guide Prices MCP connector](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices)
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
