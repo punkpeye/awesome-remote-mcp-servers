@@ -4957,6 +4957,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kolmo Construction](https://www.kolmo.io/developers) `https://www.kolmo.io/mcp`
   [![Kolmo Construction MCP connector](https://glama.ai/mcp/connectors/io.kolmo/kolmo-construction/badges/score.svg)](https://glama.ai/mcp/connectors/io.kolmo/kolmo-construction)
   🔓 - WA permit rules for 80+ cities, parcel zoning, contractor license checks and Seattle cost estimates.
+- [Korzy](https://korzy.co/docs/mcp/) `https://api.korzy.co/mcp`
+  [![Korzy MCP connector](https://glama.ai/mcp/connectors/co.korzy/korzy/badges/score.svg)](https://glama.ai/mcp/connectors/co.korzy/korzy)
+  🔐 - US parcel records and owners plus nearby utilities, power, flood, wetlands and logistics, by address or point.
 - [Kranli](https://kranli.ch) `https://kranli.ch/mcp`
   [![Kranli MCP connector](https://glama.ai/mcp/connectors/ch.kranli/permis-construire/badges/score.svg)](https://glama.ai/mcp/connectors/ch.kranli/permis-construire)
   🔓 - Search Swiss building permit applications by municipality and trade, with official source links.
