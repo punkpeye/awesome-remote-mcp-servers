@@ -2562,6 +2562,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Glacier Planner](https://planner.glacierfinancial.ca/developers) `https://planner.glacierfinancial.ca/calculate/mcp`
   [![Glacier Planner MCP connector](https://glama.ai/mcp/connectors/io.github.marcpineault/glacier-planner-calculator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.marcpineault/glacier-planner-calculator)
   🔓 - Free Canadian retirement projection plus one what-if for one or two adults; no account required, not personal advice.
+- [Global Earnings API](https://globalearningsapi.com/docs/mcp) `https://api.globalearningsapi.com/mcp`
+  [![Global Earnings API MCP connector](https://glama.ai/mcp/connectors/com.globalearningsapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.globalearningsapi/mcp)
+  🔑 - Corporate earnings calendars, historical EPS back to 1972, consensus estimates and surprises across 68 exchanges.
 - [Global FinReg](https://www.globalfinreg.com) `https://api2.globalfinreg.com/mcp`
   [![Global FinReg MCP connector](https://glama.ai/mcp/connectors/com.globalfinreg/lei/badges/score.svg)](https://glama.ai/mcp/connectors/com.globalfinreg/lei)
   🔓 - Look up LEIs in the global LEI register; renew, transfer and register LEIs with a Global FinReg account.
