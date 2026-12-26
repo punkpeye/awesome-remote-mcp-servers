@@ -2065,6 +2065,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Laplace’s Mini World](https://world.lapla.si/en/api/) `https://world.lapla.si/mcp`
   [![Laplace’s Mini World MCP connector](https://glama.ai/mcp/connectors/io.github.Keith-CY/laplace-mini-world-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Keith-CY/laplace-mini-world-mcp)
   🔓 - Find and open 100+ interactive 3D science models live in the chat, in Chinese and English; read-only.
+- [MiloPrep](https://www.miloprep.com/about#official-channels) `https://www.miloprep.com/mcp`
+  [![MiloPrep MCP connector](https://glama.ai/mcp/connectors/com.miloprep.www/miloprep/badges/score.svg)](https://glama.ai/mcp/connectors/com.miloprep.www/miloprep)
+  🔓 - Verified exam blueprints, 552 FAQs, and sample MCQs for CFA, FRM, CMA, CIA, CAIA, EA, CFP, and CPA exams.
 - [Moshid](https://moshid.com/connector) `https://moshid.com/api/mcp`
   [![Moshid MCP connector](https://glama.ai/mcp/connectors/com.moshid/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.moshid/mcp)
   🔐 - Arabic AI-at-work guides and Claude skills: search the catalog, read guides, install skills, get one next step.
