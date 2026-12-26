@@ -6549,6 +6549,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🏢 <a name="workplace--productivity"></a>Workplace & Productivity
 
+- [8D Problem Solving](https://8d-problem-solving.com/) `https://8d-problem-solving.com/mcp`
+  [![8D Problem Solving MCP connector](https://glama.ai/mcp/connectors/com.8d-problem-solving/8d-problem-solving/badges/score.svg)](https://glama.ai/mcp/connectors/com.8d-problem-solving/8d-problem-solving)
+  🔓 - Coaches root cause analysis with the 8D method: 5 Whys, fishbone, Is / Is Not, Pareto and 8D report.
 - [Account Executive Jobs](https://accountexecutivejobs.com) `https://mcp.accountexecutivejobs.com/mcp`
   [![Account Executive Jobs MCP connector](https://glama.ai/mcp/connectors/com.accountexecutivejobs/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.accountexecutivejobs/mcp)
   🔐 - Search sales and account executive jobs and apply, or manage your company's job posts and applicants.
