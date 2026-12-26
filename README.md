@@ -2329,6 +2329,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Autoview](https://autoview.com/) `https://api.autoview.com/mcp/`
   [![Autoview MCP connector](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp)
   🔓 - Trade across 22+ exchanges and brokers; dry-run by default, live trading on Kraken and Crypto.com.
+- [AyudasPilot](https://ayudaspilot.com/mcp) `https://ayudaspilot.com/api/mcp`
+  [![AyudasPilot MCP connector](https://glama.ai/mcp/connectors/com.ayudaspilot/subvenciones/badges/score.svg)](https://glama.ai/mcp/connectors/com.ayudaspilot/subvenciones)
+  🔓 - Spanish public grants from the official BDNS database: open calls by region, sector and deadline, and past awards.
 - [BankRegReports](https://www.bankregreports.com/mcp/) `https://api.bankregreports.com/api/mcp/`
   [![BankRegReports MCP connector](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports/badges/score.svg)](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports)
   🔓 - US bank and credit union data from call reports, UBPR, FDIC, NCUA and SEC filings: profiles, peers and screens.
