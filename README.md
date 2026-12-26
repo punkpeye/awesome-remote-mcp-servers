@@ -2690,6 +2690,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LiquidVision](https://liquidvision.app) `https://liquidvision.app/mcp`
   [![LiquidVision MCP connector](https://glama.ai/mcp/connectors/app.liquidvision/derivatives/badges/score.svg)](https://glama.ai/mcp/connectors/app.liquidvision/derivatives)
   🔓 - Crypto derivatives across 13 venues: open interest, funding, liquidations, Hyperliquid whale positions.
+- [LiquiLens](https://liquilens.in) `https://api.liquilens.in/mcp`
+  [![LiquiLens MCP connector](https://glama.ai/mcp/connectors/io.github.beepboop2025/liquilens/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.beepboop2025/liquilens)
+  🔓 - 28 tools for dated, source-linked Indian/US lender counterparty evidence; free tier, paid Analyst/Desk plans.
 - [Liqwall](https://liqwall.com) `https://liqwall.com/mcp`
   [![Liqwall MCP connector](https://glama.ai/mcp/connectors/com.liqwall/market-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.liqwall/market-data)
   🔓 - Crypto liquidation maps by price on Hyperliquid and large exchanges, liquidations, funding, OI, Fear and Greed.
@@ -2870,6 +2873,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sector Pulse](https://sector-pulse.app) `https://sector-pulse.app/api/mcp`
   [![Sector Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse)
   🔓 - US sector rotation: 30 sector baskets ranked each session, with a daily record; history needs a key.
+- [Seiche](https://seiche.info) `https://api.seiche.info/mcp`
+  [![Seiche MCP connector](https://glama.ai/mcp/connectors/io.github.beepboop2025/seiche/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.beepboop2025/seiche)
+  🔓 - 8 free AGPL tools for source-dated USD funding and money-market evidence: SOFR/EFFR, repo, ON RRP, FX rates.
 - [Sentio Connect](https://connect.sentio.xyz) `https://connect.sentio.xyz/v1/mcp`
   [![Sentio Connect MCP connector](https://glama.ai/mcp/connectors/xyz.sentio/connect/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.sentio/connect)
   🔐 - Wallet balances, token prices, portfolio value, DeFi positions and holding history across EVM chains and Sui.
@@ -3023,6 +3029,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Trust Check](https://trust-check.gm-tools.workers.dev) `https://trust-check.gm-tools.workers.dev/mcp`
   [![Trust Check MCP connector](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check)
   🔓 - Safety check for a Base token or address before you trade or pay it; USDC per call via x402.
+- [Undertow](https://liquilens-undertow.com) `https://api.seiche.info/undertow/mcp`
+  [![Undertow MCP connector](https://glama.ai/mcp/connectors/io.github.beepboop2025/undertow/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.beepboop2025/undertow)
+  🔓 - 17 tools for BTC/ETH exit-cost and liquidity evidence by venue and size; free tier, Agent $99/mo.
 - [Unlock Pulse](https://billibo6.github.io/unlockpulse/ai.html) `https://unlockpulse-mcp.unlockpulse.workers.dev/mcp`
   [![Unlock Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse)
   🔓 - Token unlock calendar for the next 60 days, rated by size vs circulating supply, with past-unlock price history.
