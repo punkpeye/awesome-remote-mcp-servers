@@ -578,6 +578,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ProfessionalHeadshot.io](https://professionalheadshot.io) `https://professionalheadshot.io/api/mcp`
   [![ProfessionalHeadshot.io MCP connector](https://glama.ai/mcp/connectors/io.professionalheadshot/professionalheadshot/badges/score.svg)](https://glama.ai/mcp/connectors/io.professionalheadshot/professionalheadshot)
   🔓 - Official LinkedIn, Slack and GitHub profile photo specs with sources, headshot style guides and a free headshot audit.
+- [Pulse](https://pulse-live.xyz/agents) `https://mcp.pulse-live.xyz/mcp`
+  [![Pulse MCP connector](https://glama.ai/mcp/connectors/xyz.pulse-live/pulse/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.pulse-live/pulse)
+  🔓 - Live Israel events: theatre, cinema, concerts — search, prices, availability, reviews, booking links. Discovery is public; tools/call uses a free self-serve API key (minted instantly, no signup).
 - [QR Branding](https://qr-branding.com) `https://qr-branding.com/mcp`
   [![QR Branding MCP connector](https://glama.ai/mcp/connectors/io.github.quartzondev/qr-branding/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.quartzondev/qr-branding)
   🔓 - Branded QR codes (manual, AI-styled, 118 templates, Wi-Fi/vCard/geo), each decoded server-side before it is returned.
