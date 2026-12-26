@@ -4921,6 +4921,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Evlek](https://evlek.app/mcp) `https://evlek.app/api/mcp`
   [![Evlek MCP connector](https://glama.ai/mcp/connectors/app.evlek/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/app.evlek/mcp-server)
   🔓 - Search active Northern Cyprus sale and rental listings and compare asking prices by city and district.
+- [Fact Lease](https://github.com/factlot/factlease-mcp) `https://factlease.com/mcp`
+  [![Fact Lease MCP connector](https://glama.ai/mcp/connectors/com.factlease/factlease/badges/score.svg)](https://glama.ai/mcp/connectors/com.factlease/factlease)
+  🔓 - Dated Greater Houston and San Antonio commercial asking-rent observations, medians, and source-cited suite searches.
 - [GetParcelData](https://getparceldata.com/mcp) `https://api.getparceldata.com/mcp`
   [![GetParcelData MCP connector](https://glama.ai/mcp/connectors/com.getparceldata/parcels/badges/score.svg)](https://glama.ai/mcp/connectors/com.getparceldata/parcels)
   🔓 - US parcel boundaries and assessor data by APN, point, radius or polygon. Coverage is free; lookups need an API key.
