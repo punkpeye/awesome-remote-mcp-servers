@@ -1312,6 +1312,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Cherry Notes MCP connector](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes/badges/score.svg)](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes)
   🔐 - Capture features, ideas and tasks on your phone; your AI coding agent picks them up and ships them.
 - [Cloudflare Docs](https://developers.cloudflare.com) `https://docs.mcp.cloudflare.com/mcp`
+- [CodePDF](https://codepdf.dev/mcp) `https://mcp.codepdf.dev`
+  [![CodePDF MCP connector](https://glama.ai/mcp/connectors/dev.codepdf/codepdf/badges/score.svg)](https://glama.ai/mcp/connectors/dev.codepdf/codepdf)
+  🔓 - Create multi-page PDF templates, JSON Schema, and runnable code for 23 PDF libraries across 8 languages.
 - [CodeRifts](https://coderifts.com) `https://app.coderifts.com/mcp`
   [![CodeRifts MCP connector](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance)
   🔓 - Only a granted change can proceed: preflight a contract change, verify a receipt, or read a past decision.
