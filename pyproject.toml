@@ -1,0 +1,33 @@
+[project]
+name = "awesome-remote-mcp-servers"
+version = "0.1.0"
+description = "A curated list of hosted remote MCP servers, each endpoint probed weekly against the MCP spec."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.7",
+  "mypy==2.4.1",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+strict = true
+files = ["scripts", "tests"]
+mypy_path = "scripts"

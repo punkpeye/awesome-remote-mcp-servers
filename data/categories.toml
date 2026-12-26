@@ -1,0 +1,50 @@
+# Category ids in README order. Every entry uses one of these ids.
+[[category]]
+id = "code"
+title = "Code and Repositories"
+intro = "Repositories, builds and API clients."
+
+[[category]]
+id = "docs"
+title = "Documentation"
+intro = "Search a vendor's or framework's current documentation. None of these needs a login."
+
+[[category]]
+id = "cloud"
+title = "Cloud and Databases"
+intro = "Deploy apps and work with databases in your own accounts."
+
+[[category]]
+id = "monitoring"
+title = "Monitoring and Incidents"
+intro = "Errors, logs, traces, on-call schedules and incidents."
+
+[[category]]
+id = "projects"
+title = "Project Work and Notes"
+intro = "Issues, tasks, boards and pages."
+
+[[category]]
+id = "messages"
+title = "Files, Meetings and Messages"
+intro = "Chat, mail, calendars, meeting notes and shared files."
+
+[[category]]
+id = "design"
+title = "Design and Websites"
+intro = "Design files, whiteboards, diagrams and site builders."
+
+[[category]]
+id = "business"
+title = "Sales, Support and Payments"
+intro = "Customer records, conversations and money. Check what a tool may change before you connect it."
+
+[[category]]
+id = "analytics"
+title = "Product and Marketing Data"
+intro = "Usage, experiments and search traffic."
+
+[[category]]
+id = "search"
+title = "Search, Research and Travel"
+intro = "The web, models, papers, flights and hotels."
