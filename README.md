@@ -3517,6 +3517,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [knowsme](https://knowsme.dev) `https://mcp.knowsme.dev/mcp`
   [![knowsme MCP connector](https://glama.ai/mcp/connectors/dev.knowsme.mcp/knowsme/badges/score.svg)](https://glama.ai/mcp/connectors/dev.knowsme.mcp/knowsme)
   🔐 - One memory for you and your AI agents: your notes, rules and projects follow you across machines, AI apps and agents.
+- [Listlis](https://listlis.com/connect/) `https://mcp.listlis.com/mcp`
+  [![Listlis MCP connector](https://glama.ai/mcp/connectors/com.listlis/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.listlis/mcp)
+  🔐 - Read, search, create and reorganize items in your Listlis outlines, including due dates, to-dos and Markdown import.
 - [Lochless](https://lochless.io) `https://api.lochless.io/mcp`
   [![Lochless MCP connector](https://glama.ai/mcp/connectors/io.lochless/lochless/badges/score.svg)](https://glama.ai/mcp/connectors/io.lochless/lochless)
   🔐 - Every match, not the top 10: searches your documents and returns each relevant one, with quotes.
@@ -4604,6 +4607,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RaoMusic](https://www.raomusic.com/plugin) `https://www.raomusic.com/api/mcp`
   [![RaoMusic MCP connector](https://glama.ai/mcp/connectors/io.github.raomusic/raomusic/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.raomusic/raomusic)
   🔐 - Generate full songs with vocals, instrumentals and sound effects from text, quoted in credits first.
+- [Reducer](https://reducerai.com/how-it-works/) `https://mcp.reducerai.com/mcp`
+  [![Reducer MCP connector](https://glama.ai/mcp/connectors/com.reducerai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.reducerai/mcp)
+  🔐 - Push text or web pages into your private Reducer podcast feed, then compile and publish episodes as audio.
 - [Revid](https://www.revid.ai/mcp) `https://www.revid.ai/api/mcp`
   [![Revid MCP connector](https://glama.ai/mcp/connectors/ai.revid/revid/badges/score.svg)](https://glama.ai/mcp/connectors/ai.revid/revid)
   🔐 - Research what goes viral, make finished short-form videos and post them to TikTok, YouTube, Instagram and X.
