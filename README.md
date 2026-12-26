@@ -3927,6 +3927,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Distribution MCP connector](https://glama.ai/mcp/connectors/tech.distribution/distribution/badges/score.svg)](https://glama.ai/mcp/connectors/tech.distribution/distribution)
   🔓 - Launch distribution on X: creators on sale by audience and the all in price range per post, no account needed.
 
+- [Dostal Technology audits](https://audit.mdostal.com) `https://audit.mdostal.com/mcp`
+  [![Dostal Technology audits MCP connector](https://glama.ai/mcp/connectors/com.mdostal.audit/reports/badges/score.svg)](https://glama.ai/mcp/connectors/com.mdostal.audit/reports)
+  🔓 - Order and track evidence-tagged website and market audit reports; a person pays on Stripe Checkout.
+
 - [GrowSurf](https://docs.growsurf.com/build-with-ai) `https://mcp.growsurf.com`
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
