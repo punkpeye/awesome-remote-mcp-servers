@@ -2806,6 +2806,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Polish Company Financials (Compabase)](https://compabase.com/docs/mcp/) `https://compabase.com/api/mcp/financials`
   [![Polish Company Financials (Compabase) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials)
   🔓 - Financial statements of Polish companies (KRS): revenue, profit, assets, industry rankings and sector benchmarks.
+- [Polymarket & Kalshi Prediction Markets & Arbitrage MCP](https://maffiay.github.io/polymarket-kalshi-arbitrage-mcp/) `https://mcp.apify.com/?actors=recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage`
+  [![Polymarket & Kalshi Prediction Markets & Arbitrage MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/polymarket-and-kalshi-prediction-markets-and-arbitrage-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/polymarket-and-kalshi-prediction-markets-and-arbitrage-mcp)
+  🔐 - Live Polymarket and Kalshi prediction market odds, 24h movers, orderbook liquidity snapshots, and fee-adjusted cross-venue spread analytics.
 - [PredixLab](https://predixlab.com) `https://api.predixlab.com/mcp/`
   [![PredixLab MCP connector](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab)
   🔐 - Daily US stock signals, screeners and options analysis over MCP. Read-only.
