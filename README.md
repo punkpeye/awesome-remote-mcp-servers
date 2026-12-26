@@ -2144,8 +2144,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Gridbert MCP connector](https://glama.ai/mcp/connectors/at.gridbert/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/at.gridbert/mcp)
   🔐 - Austrian household electricity: compare tariffs, validate invoices, and analyze smart meter load profiles.
 - [GridHub](https://grid-hub.app/developers) `https://api.grid-hub.app/mcp`
-  [![GridHub MCP connector](https://glama.ai/mcp/connectors/io.github.jalcodev/gridhub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jalcodev/gridhub)
-  🔓 - Electricity prices and demand for 25 US, EU, GB and AU grid zones; free samples, then key or x402.
+  [![GridHub MCP connector](https://glama.ai/mcp/connectors/app.grid-hub/gridhub/badges/score.svg)](https://glama.ai/mcp/connectors/app.grid-hub/gridhub)
+  🔓 - Electricity prices for 25 grids, golf weather and US, UK and EU sanctions checks; free samples, then key or x402.
 - [Korea Ocean Leisure](https://korea-ocean-mcp.picks-site.workers.dev/) `https://korea-ocean-mcp.picks-site.workers.dev/mcp`
   [![Korea Ocean Leisure MCP connector](https://glama.ai/mcp/connectors/io.github.sean-park-funda/korea-ocean-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sean-park-funda/korea-ocean-mcp)
   🔓 - Korean tide times for 42 stations plus fishing, mudflat, beach, surf and scuba forecasts.
