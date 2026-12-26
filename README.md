@@ -6588,6 +6588,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [brifta](https://brifta.ai/mcp-meeting-notes/) `https://app.brifta.ai/mcp`
   [![brifta MCP connector](https://glama.ai/mcp/connectors/ai.brifta.app/brifta/badges/score.svg)](https://glama.ai/mcp/connectors/ai.brifta.app/brifta)
   🔐 - Search local Windows meeting summaries, transcripts, voice notes, and calendar from Claude or ChatGPT.
+- [CalMCP](https://calmcp.aren-farkhehpur.workers.dev) `https://calmcp.aren-farkhehpur.workers.dev/mcp`
+  🔓 - Self-hosted Calendly alternative and scheduling remote MCP server on Cloudflare Workers + D1 with instant `.ics` calendar invites.
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
