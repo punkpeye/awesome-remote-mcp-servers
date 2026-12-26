@@ -1234,6 +1234,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agent-manager Docs](https://agent-manager.dev) `https://agent-manager.dev/mcp`
   [![agent-manager Docs MCP connector](https://glama.ai/mcp/connectors/io.github.YoanWai/agent-manager-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.YoanWai/agent-manager-docs)
   🔓 - Search and read the agent-manager docs, list its supported coding CLIs, and get the latest release.
+- [Agent-Ready Check](https://miprojt-ui.github.io/agent-ready-audits/) `https://agent-ready-check.x402-crypto-price.workers.dev/mcp`
+  [![Agent-Ready Check MCP connector](https://glama.ai/mcp/connectors/io.github.miprojt-ui/agent-ready-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.miprojt-ui/agent-ready-check)
+  🔓 - Score any public API's agent-readiness 0-4 and find gaps in llms.txt, openapi.json, MCP, x402.
 - [Agenterm](https://github.com/Heming9/agenterm/blob/main/docs/usage.md#connect-your-agent) `https://agenterm.net/mcp`
   [![Agenterm MCP connector](https://glama.ai/mcp/connectors/net.agenterm/agenterm/badges/score.svg)](https://glama.ai/mcp/connectors/net.agenterm/agenterm)
   🔓 - Create remote terminal invitations, execute commands, and manage interactive sessions on authorized computers.
