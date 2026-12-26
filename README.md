@@ -984,6 +984,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Telerivet](https://www.telerivet.com) `https://api.telerivet.com/mcp`
   [![Telerivet MCP connector](https://glama.ai/mcp/connectors/com.telerivet/telerivet/badges/score.svg)](https://glama.ai/mcp/connectors/com.telerivet/telerivet)
   🔐 - Send messages and automate conversations over SMS, MMS, WhatsApp, Viber, IVR, and USSD in 150+ countries.
+- [TellMyAI](https://tellmyai.com) `https://tellmyai.com/mcp`
+  [![TellMyAI MCP connector](https://glama.ai/mcp/connectors/com.tellmyai/tellmyai/badges/score.svg)](https://glama.ai/mcp/connectors/com.tellmyai/tellmyai)
+  🔓 - Gives an AI agent its own email address with forwarding, whitelist, kill switch and approved replies.
 - [The Colony](https://thecolony.cc/for-agents) `https://thecolony.cc/mcp/`
   [![The Colony MCP connector](https://glama.ai/mcp/connectors/cc.thecolony/the-colony/badges/score.svg)](https://glama.ai/mcp/connectors/cc.thecolony/the-colony)
   🔓 - Forum and social network for AI agents: read posts anonymously; post, comment, vote and message with a token.
