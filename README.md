@@ -3488,6 +3488,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FeedNest](https://www.feednest.com) `https://mcp.feednest.com`
   [![FeedNest MCP connector](https://glama.ai/mcp/connectors/com.feednest.mcp/feed-nest/badges/score.svg)](https://glama.ai/mcp/connectors/com.feednest.mcp/feed-nest)
   🔐 - Read and search your RSS feeds and articles, plus save, tag, highlight and add notes on paid plans; OAuth sign-in.
+- [Firmlore](https://firmlore.tech) `https://firmlore.tech/mcp`
+  [![Firmlore MCP connector](https://glama.ai/mcp/connectors/tech.firmlore/firmlore/badges/score.svg)](https://glama.ai/mcp/connectors/tech.firmlore/firmlore)
+  🔐 - Company memory: rules, decisions and open files, filtered by each person's department and level.
 - [Flash](https://flashmemorize.com) `https://flashmemorize.com/mcp`
   🔐 - Spaced-repetition flashcards: create cards from notes, get quizzed by voice, and let FSRS schedule reviews.
 - [FoxNose Knowledge](https://foxnose.net/docs/mcp) `https://mcp.foxnose.net/_mcp`
