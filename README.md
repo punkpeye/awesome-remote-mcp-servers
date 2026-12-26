@@ -4318,6 +4318,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
+- [AliveHook](https://alivehook.com/ai-agents) `https://alivehook.com/mcp`
+  [![AliveHook MCP connector](https://glama.ai/mcp/connectors/com.alivehook/alivehook/badges/score.svg)](https://glama.ai/mcp/connectors/com.alivehook/alivehook)
+  🔐 - Cron, heartbeat and uptime monitoring: find failed or missed runs, read pings and alerts, create and pause monitors.
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
