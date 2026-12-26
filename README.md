@@ -6471,6 +6471,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SafeResize](https://saferesize.com/ai) `https://saferesize.com/mcp`
   [![SafeResize MCP connector](https://glama.ai/mcp/connectors/com.saferesize/saferesize/badges/score.svg)](https://glama.ai/mcp/connectors/com.saferesize/saferesize)
   🔓 - Official passport, visa and ID photo rules for 110 documents in 60 countries, plus upload-rule checks.
+- [Sailplan.net](https://sailplan.net/ai) `https://sailplan.net/mcp/oauth`
+  [![Sailplan.net MCP connector](https://glama.ai/mcp/connectors/net.sailplan/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.sailplan/mcp)
+  🔐 - Sailing planner MCP: 13.9k+ marinas, 35.5k+ bays, shelter, weather, polars & GPX video export.
 - [Salsa Vida](https://www.salsavida.com/developers/mcp/) `https://mcp.salsavida.com/mcp`
   [![Salsa Vida MCP connector](https://glama.ai/mcp/connectors/com.salsavida.mcp/salsa-vida/badges/score.svg)](https://glama.ai/mcp/connectors/com.salsavida.mcp/salsa-vida)
   🔓 - Find Salsa and Bachata events, locations and destination guides worldwide with dates and source links.
