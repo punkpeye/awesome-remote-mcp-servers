@@ -4432,6 +4432,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Uptimepage](https://uptimepage.dev/mcp-server) `https://mcp.uptimepage.dev/mcp`
   [![Uptimepage MCP connector](https://glama.ai/mcp/connectors/dev.uptimepage/uptimepage/badges/score.svg)](https://glama.ai/mcp/connectors/dev.uptimepage/uptimepage)
   🔓 - Read monitors and incidents, run checks, create monitors and status pages, post incident updates. Calls need OAuth.
+- [Vigil](https://puzaricloud.in/docs/mcp) `https://puzaricloud.in/mcp`
+  [![Vigil MCP connector](https://glama.ai/mcp/connectors/in.puzaricloud/vigil/badges/score.svg)](https://glama.ai/mcp/connectors/in.puzaricloud/vigil)
+  🔐 - Uptime and server monitoring: incidents, monitors, servers, logs, errors and traces; acknowledge incidents.
 - [Visual Sentinel](https://visualsentinel.com/mcp) `https://visualsentinel.com/api/mcp`
   [![Visual Sentinel MCP connector](https://glama.ai/mcp/connectors/com.visualsentinel/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.visualsentinel/mcp-server)
   🔐 - Manage website monitors, incidents, status pages and visual checks; uptime, SSL, DNS and content in one place.
