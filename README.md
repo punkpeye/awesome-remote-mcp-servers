@@ -5332,8 +5332,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![EffectHub MCP connector](https://glama.ai/mcp/connectors/net.effecthub/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/net.effecthub/catalog)
   🔓 - Search, compare and find alternatives among 3,000+ AI tools, with pricing, liveness and Effect and Trust scores.
 - [EveryInfra](https://everyinfra.com/en) `https://api.everyinfra.com/mcp`
-  [![EveryInfra MCP connector](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra)
-  🔓 - Structured data from 90 platforms, incl. RedNote, Douyin, TikTok and Amazon, plus web search; API key for tool calls.
+  [![EveryInfra MCP connector](https://glama.ai/mcp/connectors/com.everyinfra/everyinfra/badges/score.svg)](https://glama.ai/mcp/connectors/com.everyinfra/everyinfra)
+  🔓 - Structured data from 121 platforms, incl. RedNote, Douyin, TikTok and Amazon, plus web search; API key for tool calls.
 - [Exa](https://exa.ai) `https://mcp.exa.ai/mcp`
   [![Exa MCP connector](https://glama.ai/mcp/connectors/ai.exa/exa/badges/score.svg)](https://glama.ai/mcp/connectors/ai.exa/exa)
   🔓 - Neural web search that returns full page contents.
