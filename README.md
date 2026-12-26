@@ -3756,6 +3756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PRIMAMCP](https://mcp.planitprima.com) `https://mcp.planitprima.com/mcp`
   [![PRIMAMCP MCP connector](https://glama.ai/mcp/connectors/io.github.PLANIT-TECH/primamcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PLANIT-TECH/primamcp)
   🔐 - German and EU law: statutes, court decisions, EU acts and legislative materials, with verified citations.
+- [Proofline ADA Title II PDF Accessibility MCP](https://github.com/proofline-software/proofline-ada-pdf-mcp) `https://mcp.prooflinesoftware.com/mcp`
+  [![Proofline ADA Title II PDF Accessibility MCP connector](https://glama.ai/mcp/connectors/io.github.proofline-software/proofline-ada-pdf/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.proofline-software/proofline-ada-pdf)
+  🔓 - DOJ ADA Title II (WCAG 2.1 AA / PDF/UA) PDF accessibility inspection, municipal link scan, and 28 CFR §35.201(a) triage.
 - [Redra](https://redra.ai) `https://mcp.redra.ai/mcp`
   [![Redra MCP connector](https://glama.ai/mcp/connectors/io.github.sacrosaunt/redra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sacrosaunt/redra)
   🔓 - Searches current US class-action settlements by company, state, deadline and proof needed, with official claim links.
