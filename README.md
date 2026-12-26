@@ -5272,6 +5272,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BRONTIR](https://brontir.com) `https://research.brontir.com/api/mcp`
   [![BRONTIR MCP connector](https://glama.ai/mcp/connectors/com.brontir.research/brontir/badges/score.svg)](https://glama.ai/mcp/connectors/com.brontir.research/brontir)
   🔐 - Web research across search, Reddit, YouTube, reviews and ad libraries, with line-numbered citations.
+- [CAGELookup](https://cagelookup.com/cage-code-api/) `https://cagelookup.com/mcp`
+  [![CAGELookup MCP connector](https://glama.ai/mcp/connectors/com.cagelookup/sam-cage-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.cagelookup/sam-cage-lookup)
+  🔓 - Look up US federal contractors by CAGE code or UEI and check SAM.gov exclusions; free tier.
 - [Callejear France](https://callejear.fr/mcp/) `https://callejear.fr/api/mcp`
   [![Callejear France MCP connector](https://glama.ai/mcp/connectors/com.callejear/france/badges/score.svg)](https://glama.ai/mcp/connectors/com.callejear/france)
   🔓 - Search French streets and compare IRIS-level amenities and commune-level risk codes; read-only.
