@@ -702,6 +702,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![ViewportWitness MCP connector](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness)
   🔓 - Paid browser QA across three viewports: screenshots, accessibility checks and baseline diffs.
 
+- [Web Page Viewer for AI Agents](https://apify.com/jinn-apps/page-viewer-mcp) `https://jinn-apps--page-viewer-mcp.apify.actor/mcp`
+  [![Web Page Viewer for AI Agents MCP connector](https://glama.ai/mcp/connectors/io.github.Dima2023/page-viewer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Dima2023/page-viewer-mcp)
+  🔑 - Open a public web page in a real browser: read its text, take a screenshot or save a PDF.
+
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
