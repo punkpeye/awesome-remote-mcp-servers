@@ -4170,6 +4170,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RedReplier](https://redreplier.com) `https://mcp.redreplier.com/mcp`
   [![RedReplier MCP connector](https://glama.ai/mcp/connectors/com.redreplier/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.redreplier/mcp-server)
   🔐 - Find Reddit, Hacker News, X and Bluesky posts mentioning your product, scored as leads.
+- [Remote Builders](https://remotebuilders.io/mcp/) `https://mcp.remotebuilders.io/mcp`
+  [![Remote Builders MCP connector](https://glama.ai/mcp/connectors/io.remotebuilders/remote-builders/badges/score.svg)](https://glama.ai/mcp/connectors/io.remotebuilders/remote-builders)
+  🔓 - Draft verified founder profiles, query CC BY 4.0 Index datasets, submit vendor facts and quote sponsorships.
 - [ReputeMap](https://reputemap.com/mcp) `https://api.reputemap.com/mcp`
   [![ReputeMap MCP connector](https://glama.ai/mcp/connectors/com.reputemap/reputemap/badges/score.svg)](https://glama.ai/mcp/connectors/com.reputemap/reputemap)
   🔓 - Read Google reviews and stats, draft AI replies, publish the ones you approve, request reviews.
