@@ -5787,6 +5787,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leash](https://openleash.com) `https://secure.openleash.com/mcp`
   [![Leash MCP connector](https://glama.ai/mcp/connectors/io.github.open-leash/leash/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.open-leash/leash)
   🔐 - Protected personal account access with configurable checks, activity history and undo for supported actions.
+- [lzhi's Lens](https://www.wished.cn/mcp-setup/) `https://www.wished.cn/mcp`
+  [![lzhi's Lens MCP connector](https://glama.ai/mcp/connectors/cn.wished/lzhis-lens/badges/score.svg)](https://glama.ai/mcp/connectors/cn.wished/lzhis-lens)
+  🔓 - Daily global CVE/KEV security intel, AI/MCP tools, leader quotes, contrarian signals, and 4-lens idea tests.
 - [Malinois](https://malinois.app) `https://malinois.app/mcp`
   [![Malinois MCP connector](https://glama.ai/mcp/connectors/app.malinois/scan/badges/score.svg)](https://glama.ai/mcp/connectors/app.malinois/scan)
   🔓 - Passive leak check for a live app you own: open Supabase/Firebase data, keys in JS, exposed .env/.git.
