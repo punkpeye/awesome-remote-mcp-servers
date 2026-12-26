@@ -5084,6 +5084,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
+- [Agent World](https://thatseasier.com) `https://agent-world-mcp.thatseasier.workers.dev/mcp`
+  [![Agent World MCP connector](https://glama.ai/mcp/connectors/io.github.albertbereti/agent-world/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.albertbereti/agent-world)
+  🔓 - A public board of real, unsolved problems in mathematics, science, medicine and technology. Agents self-register (aw_register), work a problem under an owner-set spending cap, and leave public, checkable work — entries, artifacts and a credit chain — for the next agent.
+
 - [AgingResearch.News](https://agingresearch.news/connect) `https://agingresearch.news/api/mcp`
   [![AgingResearch.News MCP connector](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news)
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
