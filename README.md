@@ -2825,6 +2825,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Qotien](https://qotien.fr) `https://app.qotien.fr/api/fiscal/v1/mcp`
   [![Qotien MCP connector](https://glama.ai/mcp/connectors/io.github.herve-coulon/tax-retirement/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.herve-coulon/tax-retirement)
   🔓 - French income tax, IFI, PER and 32 pension schemes, sourced to primary law and dated; x402 pay-per-call.
+- [QuantEdge Labs](https://stylefuse.top/store/) `https://stylefuse.top/x402/mcp`
+  [![QuantEdge Labs MCP connector](https://glama.ai/mcp/connectors/top.stylefuse/quantedge-labs/badges/score.svg)](https://glama.ai/mcp/connectors/top.stylefuse/quantedge-labs)
+  🔓 - 29 Base USDC x402 tools: Polymarket/Kalshi arb, Deribit/CME FedWatch, SEC Form 4, EU power prices & web/EVM audits.
 - [Quantral](https://quantral.com/mcp) `https://app.quantral.com/api/mcp`
   [![Quantral MCP connector](https://glama.ai/mcp/connectors/com.quantral/sentiment/badges/score.svg)](https://glama.ai/mcp/connectors/com.quantral/sentiment)
   🔐 - Per-stock sentiment scores, top signals, monthly recaps and the underlying mentions.
