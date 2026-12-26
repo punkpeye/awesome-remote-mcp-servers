@@ -3389,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [HappyCluster](https://www.happycluster.xyz/developers) `https://www.happycluster.xyz/api/mcp`
+  [![HappyCluster MCP connector](https://glama.ai/mcp/connectors/io.github.David-IChunLin/happycluster-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.David-IChunLin/happycluster-jobs)
+  🔓 - Search live architecture, interior, and BIM studio jobs grounded in 4,000+ built portfolios and salary medians.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
