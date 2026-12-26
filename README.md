@@ -1621,6 +1621,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Runx](https://runx.ai) `https://api.runx.ai/mcp`
   [![Runx MCP connector](https://glama.ai/mcp/connectors/ai.runx/runx/badges/score.svg)](https://glama.ai/mcp/connectors/ai.runx/runx)
   🔓 - Search the skill catalog and inspect a skill's manifest, authority, and install command.
+- [Rustyard](https://rustyard.store/agents/) `https://api.rustyard.store/mcp`
+  [![Rustyard MCP connector](https://glama.ai/mcp/connectors/io.github.rustyardorg/rustyard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rustyardorg/rustyard)
+  🔓 - Searches about 370 open-source Rust apps and finds the Rust alternative to a program you already use.
 - [Sato Hub](https://satohub.ai/mcp) `https://satohub.ai/api/mcp`
   [![Sato Hub MCP connector](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents/badges/score.svg)](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents)
   🔓 - Search a scored index of crypto-agent tooling, then preflight a repo, package, endpoint or token.
