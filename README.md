@@ -4098,6 +4098,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Miraqo](https://miraqo.io) `https://app.miraqo.io/mcp`
   [![Miraqo MCP connector](https://glama.ai/mcp/connectors/io.github.deleteweb/seo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.deleteweb/seo)
   🔐 - Rankings, audits, backlinks, Search Console and AI visibility for your Miraqo SEO projects.
+- [MonkeyFace](https://monkeyface.co/mcp) `https://monkeyface.co/mcp`
+  [![MonkeyFace MCP connector](https://glama.ai/mcp/connectors/io.github.thekidon/monkeyface-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thekidon/monkeyface-mcp)
+  🔓 - Gives blind AI agents live App Store & Play data (650K+): est. revenue, gaps & open opportunities.
 - [Nitrosend](https://nitrosend.com) `https://api.nitrosend.com/mcp`
   [![Nitrosend MCP connector](https://glama.ai/mcp/connectors/com.nitrosend/nitrosend/badges/score.svg)](https://glama.ai/mcp/connectors/com.nitrosend/nitrosend)
   🔐 - Draft campaigns and flows, manage audiences, send tests, and inspect results in your Nitrosend account.
