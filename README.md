@@ -688,7 +688,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [Saffron Browser](https://saffronbrowser.com) `https://mcp.saffronbrowser.com/v1/mcp`
   [![Saffron Browser MCP connector](https://glama.ai/mcp/connectors/com.saffronbrowser/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.saffronbrowser/mcp)
-  🔑 - Hosted browser automation returning Markdown, PNG screenshots, and Ed25519-signed receipts over Streamable HTTP.
+  🔐 - Hosted browser automation returning Markdown, PNG screenshots, and Ed25519-signed receipts over Streamable HTTP.
 
 - [screenshot.com.ar](https://screenshot.com.ar) `https://screenshot.com.ar/mcp`
   [![screenshot.com.ar MCP connector](https://glama.ai/mcp/connectors/ar.com.screenshot/screenshot/badges/score.svg)](https://glama.ai/mcp/connectors/ar.com.screenshot/screenshot)
