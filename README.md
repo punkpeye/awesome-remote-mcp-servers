@@ -2828,6 +2828,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Quantral](https://quantral.com/mcp) `https://app.quantral.com/api/mcp`
   [![Quantral MCP connector](https://glama.ai/mcp/connectors/com.quantral/sentiment/badges/score.svg)](https://glama.ai/mcp/connectors/com.quantral/sentiment)
   🔐 - Per-stock sentiment scores, top signals, monthly recaps and the underlying mentions.
+- [Quantus Cloud](https://www.quantus.kr/mcp) `https://vibe-api.quantus.kr/mcp/cloud`
+  [![Quantus Cloud MCP connector](https://glama.ai/mcp/connectors/io.github.STOA-company/quantus-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.STOA-company/quantus-cloud)
+  🔐 - Korean and US stock backtesting, financial and factor data, and human-confirmed order cards.
 - [Quidli Connect](https://connect.quid.li) `https://mcp.connect.quid.li`
   🔓 - Resolve social handles to EVM and Solana wallets, score onchain reputation and send USDC.
 - [Radicado Uno](https://radicadouno.co/mcp) `https://mcp.radicadouno.co/mcp`
