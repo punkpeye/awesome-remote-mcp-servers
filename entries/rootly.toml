@@ -1,0 +1,9 @@
+name = "Rootly"
+vendor = "Rootly"
+endpoint = "https://mcp.rootly.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.rootly.com/integrations/mcp-server"
+category = "monitoring"
+blurb = "Incidents, alerts and on-call shifts in Rootly."
+official = true
