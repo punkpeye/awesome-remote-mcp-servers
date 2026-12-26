@@ -4820,6 +4820,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hamloy](https://hamloy.com) `https://hamloy.com/mcp`
   [![Hamloy MCP connector](https://glama.ai/mcp/connectors/com.hamloy/hamloy/badges/score.svg)](https://glama.ai/mcp/connectors/com.hamloy/hamloy)
   🔐 - See what every coding agent is on, yours and your team's, and coordinate them all on one shared plan.
+- [Jira & Confluence How-To](https://puzaricloud.in/apps/ask-ai/) `https://puzaricloud.in/atlassian/mcp`
+  [![Jira & Confluence How-To MCP connector](https://glama.ai/mcp/connectors/in.puzaricloud/atlassian-apps/badges/score.svg)](https://glama.ai/mcp/connectors/in.puzaricloud/atlassian-apps)
+  🔓 - How-to answers for Jira Cloud, Confluence Cloud and JSM with official Atlassian docs, plus an offline JQL explainer.
 - [Joxo](https://joxo.ai) `https://joxo.ai/api/mcp`
   [![Joxo MCP connector](https://glama.ai/mcp/connectors/ai.joxo/joxo/badges/score.svg)](https://glama.ai/mcp/connectors/ai.joxo/joxo)
   🔐 - Shared tasks, handoffs and decisions for your team and its AI coding agents.
