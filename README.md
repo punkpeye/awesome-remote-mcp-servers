@@ -2083,6 +2083,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Talkfirst](https://talkfirst.io/?utm_source=awesome-remote-mcp&utm_medium=catalog) `https://mcp.talkfirst.io/mcp`
   [![Talkfirst MCP connector](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.talkfirst/talkfirst)
   🔐 - Speaking practice in English, Polish, Lithuanian and Czech (beta): pronunciation, voice chats, quizzes, audio lessons.
+- [TrumpetRank](https://trumpetrank.com/mcp/) `https://trumpetrank.com/mcp`
+  [![TrumpetRank MCP connector](https://glama.ai/mcp/connectors/com.trumpetrank/trumpetrank/badges/score.svg)](https://glama.ai/mcp/connectors/com.trumpetrank/trumpetrank)
+  🔓 - Search 550+ trumpet exercises (Arban, Clarke, Charlier, scales) and look up Bb trumpet valve fingerings.
 - [Underlayer](https://underlayerhq.com/docs/mcp) `https://underlayerhq.com/api/mcp`
   [![Underlayer MCP connector](https://glama.ai/mcp/connectors/com.underlayerhq/underlayer/badges/score.svg)](https://glama.ai/mcp/connectors/com.underlayerhq/underlayer)
   🔐 - Build, publish and track in-product training courses: screens, learners, completions, certificates and SCORM export.
