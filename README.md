@@ -6285,6 +6285,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [OBD Vault](https://obd-vault.com) `https://mcp.obd-vault.com/mcp`
+  [![OBD Vault MCP connector](https://glama.ai/mcp/connectors/io.github.bahdanhal/obd-vault/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bahdanhal/obd-vault)
+  🔐 - Read your vehicles' OBD-II scans, fault codes, telemetry, and recorded trips stored in OBD Vault.
 - [Seoulpin](https://seoulpin.com/booking-help/) `https://seoulpin.com/mcp`
   [![Seoulpin MCP connector](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge/badges/score.svg)](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge)
   🔓 - Free Seoul local guide, open pharmacy finder, live Naver itinerary checker, and Korean booking concierge.
