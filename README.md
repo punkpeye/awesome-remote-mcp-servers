@@ -2203,6 +2203,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Browse, search, move and share files in your own S3-compatible buckets (AWS S3, MinIO, IDrive e2).
 
 ### 💰 <a name="finance"></a>Finance
+- [sovereignalphasignals/sovereign-alpha-mcp](https://github.com/sovereignalphasignals/sovereign-alpha-mcp) - Remote MCP server for paid prediction-market consensus signals via x402 on Base (USDC): current consensus, open markets, and resolved track record. No API key; payment verified on-chain before data is released.
 
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
