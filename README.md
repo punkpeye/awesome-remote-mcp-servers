@@ -5384,6 +5384,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HirePulse - Jobs, Ads, SEO & AliExpress Data](https://apify.com/hirepulse) `https://mcp.apify.com/?tools=hirepulse/aliexpress-search-scraper,hirepulse/google-ads-transparency-scraper,hirepulse/company-intent-radar,hirepulse/google-jobs-scraper,hirepulse/ats-job-pulse,hirepulse/keyword-search-volume,hirepulse/domain-seo-overview,hirepulse/youtube-transcript-scraper`
   [![HirePulse - Jobs, Ads, SEO & AliExpress Data MCP connector](https://glama.ai/mcp/connectors/io.github.edtool79-collab/hirepulse-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.edtool79-collab/hirepulse-tools)
   🔐 - Google Jobs, company job boards, ads, SEO, keywords, YouTube transcripts and AliExpress search, pay per result.
+- [HN-Radar](https://r7ai.xyz/hn) `https://r7ai.xyz/hn/api/mcp`
+  [![HN-Radar MCP connector](https://glama.ai/mcp/connectors/io.github.R7lab/hn-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.R7lab/hn-radar)
+  🔓 - Zero-key Hacker News feeds, Algolia full-text search, flattened comment trees, and structured Who Is Hiring job leads.
 - [Horizon](https://horizon.alchemylab.sh/developers) `https://horizon.alchemylab.sh/api/mcp`
   [![Horizon MCP connector](https://glama.ai/mcp/connectors/sh.alchemylab.horizon/briefing/badges/score.svg)](https://glama.ai/mcp/connectors/sh.alchemylab.horizon/briefing)
   🔓 - Daily AI briefing, AI regulation tracker (EU AI Act, US federal & state, UK), regional lenses and search.
