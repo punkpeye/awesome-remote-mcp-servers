@@ -6,6 +6,7 @@ Add the endpoint to your client and use it. These servers answered our probe wit
 
 | Server | What it does | Endpoint | Protocol versions | Health |
 | --- | --- | --- | --- | --- |
+| [AI K-Stock Data](https://aikstockdata.com/en/mcp) | Reads settled KOSPI, KOSDAQ and KONEX daily prices, DART filing receipt times, post-filing price paths and earnings. | `https://mcp.aikstockdata.com/mcp` | not visible without a login | unchecked |
 | [Astro Docs](https://docs.astro.build/en/guides/build-with-ai/) | Searches the Astro documentation. | `https://mcp.docs.astro.build/mcp` | 2025-06-18 | ok |
 | [AWS Knowledge](https://awslabs.github.io/mcp/servers/aws-knowledge-mcp-server) | AWS documentation, API references, release notes and regional availability. | `https://knowledge-mcp.global.api.aws` | 2025-03-26 | ok |
 | [Cloudflare Docs](https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/) | Searches the Cloudflare developer documentation. | `https://docs.mcp.cloudflare.com/mcp` | 2026-07-28 | ok |

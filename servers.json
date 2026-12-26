@@ -1,7 +1,23 @@
 {
   "checked": "2026-12-23",
-  "count": 76,
+  "count": 77,
   "servers": [
+    {
+      "slug": "ai-k-stock-data",
+      "name": "AI K-Stock Data",
+      "vendor": "SB Co., Ltd.",
+      "endpoint": "https://mcp.aikstockdata.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://aikstockdata.com/en/mcp",
+      "category": "search",
+      "blurb": "Reads settled KOSPI, KOSDAQ and KONEX daily prices, DART filing receipt times, post-filing price paths and earnings.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
     {
       "slug": "airtable",
       "name": "Airtable",
