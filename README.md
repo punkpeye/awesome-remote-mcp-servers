@@ -2329,6 +2329,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Autoview](https://autoview.com/) `https://api.autoview.com/mcp/`
   [![Autoview MCP connector](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp)
   🔓 - Trade across 22+ exchanges and brokers; dry-run by default, live trading on Kraken and Crypto.com.
+- [AwardDocket](https://awarddocket.paran.app/mcp) `https://awarddocket.paran.app/mcp`
+  [![AwardDocket MCP connector](https://glama.ai/mcp/connectors/app.paran.awarddocket/awarddocket/badges/score.svg)](https://glama.ai/mcp/connectors/app.paran.awarddocket/awarddocket)
+  🔓 - Search U.S. federal procurement contracts, prime contractors, and expiring recompetes from USAspending.gov.
 - [BankRegReports](https://www.bankregreports.com/mcp/) `https://api.bankregreports.com/api/mcp/`
   [![BankRegReports MCP connector](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports/badges/score.svg)](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports)
   🔓 - US bank and credit union data from call reports, UBPR, FDIC, NCUA and SEC filings: profiles, peers and screens.
@@ -2520,6 +2523,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fi-Plan](https://www.fi-plan.in) `https://www.fi-plan.in/mcp`
   [![Fi-Plan MCP connector](https://glama.ai/mcp/connectors/in.fi-plan/fi-plan/badges/score.svg)](https://glama.ai/mcp/connectors/in.fi-plan/fi-plan)
   🔓 - Financial simulator for Indian salaries: loans, taxes, SIPs, and 50-year FIRE plans.
+- [FilingDocket](https://filingdocket.paran.app/mcp) `https://filingdocket.paran.app/mcp`
+  [![FilingDocket MCP connector](https://glama.ai/mcp/connectors/app.paran.filingdocket/filingdocket/badges/score.svg)](https://glama.ai/mcp/connectors/app.paran.filingdocket/filingdocket)
+  🔓 - Search U.S. SEC EDGAR Form 8-K material events, Form 4 disclosures, and issuer filings with archive links.
 - [Financial Evidence](https://beepboop2025.github.io/financial-evidence-skills/) `https://liquilens.in/mcp/financial-evidence`
   [![Financial Evidence MCP connector](https://glama.ai/mcp/connectors/io.github.beepboop2025/financial-evidence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.beepboop2025/financial-evidence)
   🔓 - Route and retrieve cited funding, bank-risk and market-liquidity evidence, preserving source dates and missingness.
@@ -3317,6 +3323,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Blocks](https://blocks.zone/ai) `https://blocks.zone/api/mcp`
   [![Blocks MCP connector](https://glama.ai/mcp/connectors/zone.blocks/blocks/badges/score.svg)](https://glama.ai/mcp/connectors/zone.blocks/blocks)
   🔐 - Plan and review cycling and running: training calendar, synced rides, sleep and HRV.
+- [CareDocket](https://caredocket.paran.app/mcp) `https://caredocket.paran.app/mcp`
+  [![CareDocket MCP connector](https://glama.ai/mcp/connectors/app.paran.caredocket/caredocket/badges/score.svg)](https://glama.ai/mcp/connectors/app.paran.caredocket/caredocket)
+  🔓 - Benchmark 5,400+ U.S. CMS Medicare hospitals by star ratings, safety watch alerts, mortality, and state metrics.
 - [CI Treasure Hunt](https://citreasurehunt.com/agents) `https://citreasurehunt.com/api/mcp`
   [![CI Treasure Hunt MCP connector](https://glama.ai/mcp/connectors/com.citreasurehunt/ci-treasure-hunt/badges/score.svg)](https://glama.ai/mcp/connectors/com.citreasurehunt/ci-treasure-hunt)
   🔓 - Search Contact Improvisation dance events, teachers, venues and local communities worldwide.
@@ -3765,6 +3774,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Thai Legal](https://legaltech.in.th) `https://mcp.legaltech.in.th/mcp`
   [![Thai Legal MCP connector](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal/badges/score.svg)](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal)
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
+- [TradeDocket](https://tradedocket.paran.app/mcp) `https://tradedocket.paran.app/mcp`
+  [![TradeDocket MCP connector](https://glama.ai/mcp/connectors/app.paran.tradedocket/tradedocket/badges/score.svg)](https://glama.ai/mcp/connectors/app.paran.tradedocket/tradedocket)
+  🔓 - Screen corporate counterparties against U.S. OFAC SDN, BIS Entity List, and export controls from ITA CSL.
 
 - [UK Legislation Changes](https://uk-legal-changes.pages.dev) `https://uk-legal-changes.pages.dev/mcp`
   [![UK Legislation Changes MCP connector](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes)
@@ -5093,6 +5105,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CiteMe](https://citeme.app/mcp) `https://citeme.app/api/mcp`
   [![CiteMe MCP connector](https://glama.ai/mcp/connectors/app.citeme/citeme/badges/score.svg)](https://glama.ai/mcp/connectors/app.citeme/citeme)
   🔓 - Find scholarly sources, format citations in 60+ styles, and check a bibliography against real records.
+- [ClearDocket](https://cleardocket.paran.app/mcp) `https://cleardocket.paran.app/mcp`
+  [![ClearDocket MCP connector](https://glama.ai/mcp/connectors/app.paran.cleardocket/cleardocket/badges/score.svg)](https://glama.ai/mcp/connectors/app.paran.cleardocket/cleardocket)
+  🔓 - Query U.S. FDA 510(k) device clearances, Class I–III recalls, enforcement actions, and MAUDE adverse-event trends.
 - [ComputeFinder](https://computefinder.net/) `https://computefinder.net/mcp`
   [![ComputeFinder MCP connector](https://glama.ai/mcp/connectors/net.computefinder/compute-finder/badges/score.svg)](https://glama.ai/mcp/connectors/net.computefinder/compute-finder)
   🔓 - Evidence-led compute directory: providers, programmes and site records as dated MCP resources; no prices or rankings.
