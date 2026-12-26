@@ -294,6 +294,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ToolRouter](https://toolrouter.com) `https://api.toolrouter.com/mcp`
   [![ToolRouter MCP connector](https://glama.ai/mcp/connectors/io.github.Humanleap/toolrouter/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Humanleap/toolrouter)
   🔓 - Discover tools for research, media and connected accounts; paid operations need account access.
+- [Tools Hub](https://tools-hub.sweetai.work) `https://tools-hub.sweetai.work/mcp`
+  [![Tools Hub MCP connector](https://glama.ai/mcp/connectors/work.sweetai/sweettools/badges/score.svg)](https://glama.ai/mcp/connectors/work.sweetai/sweettools)
+  🔓 - Search, compare and get recommendations from a directory of 17,700+ AI and software tools.
 - [ToolsMonk](https://toolsmonk.com) `https://toolsmonk.com/api/mcp`
   [![ToolsMonk MCP connector](https://glama.ai/mcp/connectors/com.toolsmonk/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.toolsmonk/catalog)
   🔓 - Find the right one of 255 free browser-based PDF, image, text and SEO tools by describing the task.
