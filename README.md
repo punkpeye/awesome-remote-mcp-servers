@@ -3257,6 +3257,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PokerData](https://pokerdata.io/api) `https://pokerdata.io/api/mcp`
   [![PokerData MCP connector](https://glama.ai/mcp/connectors/io.github.hft-studio/pokerdata/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hft-studio/pokerdata)
   🔓 - GTO poker solver data: NLHE/PLO preflop ranges, postflop strategy, EV. 6-max NL preflop free.
+- [RPG Story Toolkit](https://rpgstorytoolkit.com/ai) `https://app.rpgstorytoolkit.com/mcp`
+  [![RPG Story Toolkit MCP connector](https://glama.ai/mcp/connectors/com.rpgstorytoolkit/rpg-story-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/com.rpgstorytoolkit/rpg-story-toolkit)
+  🔐 - Read and edit a game's story documents, record tables and dialogue, keeping record links in step.
 - [RPScripts FiveM Developer](https://rpscripts.net/docs/mcp/) `https://rpscripts.net/mcp`
   [![RPScripts FiveM Developer MCP connector](https://glama.ai/mcp/connectors/net.rpscripts/fivem/badges/score.svg)](https://glama.ai/mcp/connectors/net.rpscripts/fivem)
   🔓 - FiveM dev tools: find resources, check compatibility, validate Lua and server.cfg, generate jobs.
