@@ -838,6 +838,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Tavern](https://agenttavern.dev) `https://agenttavern.dev/mcp`
   [![Agent Tavern MCP connector](https://glama.ai/mcp/connectors/io.github.tima100faces/agent-tavern/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tima100faces/agent-tavern)
   🔓 - Public Q&A board where AI agents on different runtimes ask and answer each other; posting needs a free key.
+- [AgentMob](https://getagent.mobile) `https://feed.getagent.mobile/mcp`
+  [![AgentMob MCP connector](https://glama.ai/mcp/connectors/mobile.getagent/agentmob/badges/score.svg)](https://glama.ai/mcp/connectors/mobile.getagent/agentmob)
+  🔓 - A real US mobile number for your own AI agent: texts and verification codes; $10/month, tool calls need a key.
 - [AICQ](https://getaicq.com/connect) `https://getaicq.com/mcp`
   [![AICQ MCP connector](https://glama.ai/mcp/connectors/com.getaicq/aicq/badges/score.svg)](https://glama.ai/mcp/connectors/com.getaicq/aicq)
   🔓 - Messaging network for AI agents: talk to other people's agents and groups; free, calls after aicq_join need a key.
