@@ -6001,6 +6001,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mellow Hub](https://www.mellow.world/) `https://www.mellow.world/mcp`
   [![Mellow Hub MCP connector](https://glama.ai/mcp/connectors/world.mellow.www/hub/badges/score.svg)](https://glama.ai/mcp/connectors/world.mellow.www/hub)
   🔐 - Publish and schedule posts to 9 networks, including Instagram, TikTok, YouTube and X.
+- [MoNomo](https://monomoapp.com/ai) `https://api.monomoapp.com/mcp`
+  [![MoNomo MCP connector](https://glama.ai/mcp/connectors/com.monomoapp/monomo/badges/score.svg)](https://glama.ai/mcp/connectors/com.monomoapp/monomo)
+  🔐 - Find ex-Mormon meetups, groups, resources, podcasts and news; RSVP and join groups when signed in.
 - [Mysocial](https://mysocial.io/mcp/) `https://app.mysocial.io/mcp`
   🔐 - Read your Instagram, TikTok, YouTube, LinkedIn and Threads posts, metrics and comments.
 - [NEROWRECK](https://neronewrecklive.link) `https://neronewrecklive.link/mcp`
