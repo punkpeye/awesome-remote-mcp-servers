@@ -4589,6 +4589,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pixly](https://pixly.app) `https://pixly.app/api/mcp`
   [![Pixly MCP connector](https://glama.ai/mcp/connectors/app.pixly/pixly/badges/score.svg)](https://glama.ai/mcp/connectors/app.pixly/pixly)
   🔓 - Stage, declutter, and enhance real-estate listing photos, and turn them into listing videos.
+- [Podcast-Radar](https://r7ai.xyz/podcast) `https://r7ai.xyz/podcast/api/mcp`
+  [![Podcast-Radar MCP connector](https://glama.ai/mcp/connectors/io.github.R7lab/podcast-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.R7lab/podcast-radar)
+  🔓 - Zero-key Apple Podcasts directory search, RSS/Atom episode audio and Podcasting 2.0 transcript extraction, and verified host outreach email discovery.
 - [PodcastsToText](https://podcaststotext.com) `https://podcaststotext.com/api/mcp`
   [![PodcastsToText MCP connector](https://glama.ai/mcp/connectors/com.podcaststotext/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.podcaststotext/mcp)
   🔐 - Transcribe Spotify, Apple Podcasts, YouTube and TikTok links, then make show notes, chapters and translations.
