@@ -6684,6 +6684,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NeoMind](https://neomindhub.com) `https://app.neomindhub.com/mcp`
   [![NeoMind MCP connector](https://glama.ai/mcp/connectors/com.neomindhub.app/neo-mind/badges/score.svg)](https://glama.ai/mcp/connectors/com.neomindhub.app/neo-mind)
   🔐 - Get briefings, review leads and enquiries, ask AI employees, and approve or reject their work in NeoMind.
+- [Nimbly](https://hellonimbly.com/mcp/) `https://mcp.hellonimbly.com/mcp`
+  [![Nimbly MCP connector](https://glama.ai/mcp/connectors/com.hellonimbly/nimbly/badges/score.svg)](https://glama.ai/mcp/connectors/com.hellonimbly/nimbly)
+  🔐 - Retail operations for store chains: read and act on sites, audits, issues, schedules, people, assets and learning with your own Nimbly permissions.
+- [Nimbly Echo](https://gonimbly.ai/echo/mcp/) `https://admin.gonimbly.ai/mcp`
+  [![Nimbly Echo MCP connector](https://glama.ai/mcp/connectors/ai.gonimbly/echo/badges/score.svg)](https://glama.ai/mcp/connectors/ai.gonimbly/echo)
+  🔐 - Read-only store conversation analytics: recording coverage, sales metrics, promos, scripts and lost sales per store.
 - [NoClick](https://www.noclick.com/mcp) `https://api.noclick.io/mcp`
   [![NoClick MCP connector](https://glama.ai/mcp/connectors/io.github.noclickapp/noclick/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.noclickapp/noclick)
   🔐 - Build, run, and monitor workflows and background AI agents across connected apps.
