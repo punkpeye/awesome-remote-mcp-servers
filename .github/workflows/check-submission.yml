@@ -144,7 +144,9 @@ jobs:
                   return { ok: true, auth: /resource_metadata|Bearer/i.test(wa) ? '🔐' : '🔑', status: res.status };
                 }
                 const text = (await res.text()).slice(0, 20000);
-                const payload = text.includes('data:')
+                const contentType = res.headers.get('content-type') || '';
+                const isSse = contentType.includes('text/event-stream') || /^data:/m.test(text);
+                const payload = isSse
                   ? text.split('\n').filter(l => l.startsWith('data:')).map(l => l.slice(5).trim()).join('')
                   : text;
                 let json = null;
