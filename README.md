@@ -4495,6 +4495,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cucutime](https://cucutime.org/developers) `https://cucutime.org/mcp`
   [![Cucutime MCP connector](https://glama.ai/mcp/connectors/org.cucutime/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/org.cucutime/mcp)
   🔓 - Kids-song ideas, name song pages and CucuTime YouTube catalog search; an optional key adds AI songs for adult apps.
+- [Cuecaps](https://cuecaps.com/ai-assistants) `https://cuecaps.com/mcp`
+  [![Cuecaps MCP connector](https://glama.ai/mcp/connectors/io.github.Pantheonn3D/cuecaps-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Pantheonn3D/cuecaps-mcp)
+  🔓 - Studio links for animated word-by-word captions and automatic cuts on Shorts, TikTok and Reels.
 - [CutClip.one](https://www.cutclip.one) `https://cutclip.one/api/mcp`
   [![CutClip.one MCP connector](https://glama.ai/mcp/connectors/one.cutclip/cutclip/badges/score.svg)](https://glama.ai/mcp/connectors/one.cutclip/cutclip)
   🔓 - AI video editor: plan scenes, cut a multi-track timeline, generate shots and music, render MP4s; tools need a key.
