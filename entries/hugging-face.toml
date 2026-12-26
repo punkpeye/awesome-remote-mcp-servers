@@ -1,0 +1,9 @@
+name = "Hugging Face"
+vendor = "Hugging Face"
+endpoint = "https://huggingface.co/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://huggingface.co/docs/hub/agents-mcp"
+category = "search"
+blurb = "Searches models, datasets, papers and Spaces on the Hugging Face Hub."
+official = true

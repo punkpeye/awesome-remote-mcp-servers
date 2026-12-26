@@ -1,0 +1,9 @@
+name = "HubSpot"
+vendor = "HubSpot"
+endpoint = "https://mcp.hubspot.com"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developers.hubspot.com/ai-tools/mcp"
+category = "business"
+blurb = "Contacts, companies, deals and tickets in the HubSpot CRM."
+official = true
