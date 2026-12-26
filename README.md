@@ -4536,6 +4536,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Animate old family photos and ancestor portraits into short lifelike videos.
 - [invideo](https://invideo.io) `https://mcp.invideo.io/mcp`
   🔓 - Generate and edit videos from a prompt.
+- [Katto](https://katto.tech) `https://mcp.katto.tech/mcp`
+  [![Katto MCP connector](https://glama.ai/mcp/connectors/io.github.miracleweasel/katto-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.miracleweasel/katto-mcp)
+  🔐 - Turn long videos, podcasts and whole Twitch or Kick lives into scored, captioned 9:16 clips.
 - [Kelpo](https://kelpo.app) `https://kelpo.app/api/mcp`
   [![Kelpo MCP connector](https://glama.ai/mcp/connectors/app.kelpo/kelpo/badges/score.svg)](https://glama.ai/mcp/connectors/app.kelpo/kelpo)
   🔐 - Create vertical UGC-style videos with AI actors or your own photo and voice, with automatic Shorts-style editing.
@@ -4545,8 +4548,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kleo](https://kleooai.com) `https://mcp.kleooai.com/mcp`
   [![Kleo MCP connector](https://glama.ai/mcp/connectors/com.kleooai/kleo/badges/score.svg)](https://glama.ai/mcp/connectors/com.kleooai/kleo)
   🔐 - Narrated 4K 60 fps films from a brief, realistic or animated, with every shot generated.
-- [Katto](https://katto.tech) `https://mcp.katto.tech/mcp`
-  🔐 - Turn long videos, podcasts and Twitch VODs into scored, captioned, vertical 9:16 clips.
 - [Kling AI MCP Server by useapi.net](https://useapi.net/docs/api-kling-v1/mcp) `https://api.useapi.net/v1/kling/mcp`
   [![Kling AI MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/kling/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/kling)
   🔐 - Kling 4.0, v3 and Omni video, avatars, lip-sync and images on your own Kling account. Not affiliated with Kuaishou.
