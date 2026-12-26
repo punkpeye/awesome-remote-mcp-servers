@@ -4682,6 +4682,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VideoGen](https://videogen.io/videogen-mcp) `https://mcp.videogen.io/mcp`
   [![VideoGen MCP connector](https://glama.ai/mcp/connectors/io.github.dg314/videogen/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dg314/videogen)
   🔐 - Create videos from scripts and storyboards, manage projects, and export finished videos.
+- [VideoPromptMaker](https://videopromptmaker.com/mcp/) `https://videopromptmaker.com/api/mcp` 🔓 - Structured AI video storyboarding, camera-physics choreography, motion templates, and model-ready prompts for Sora 2, Veo 3.1, Runway Gen-4.5, Kling 4.5, and Seedance 2.0 across 23 read-only tools.
 - [VidFare](https://vidfare.com/mcp/) `https://mcp.vidfare.com/mcp`
   [![VidFare MCP connector](https://glama.ai/mcp/connectors/com.vidfare/vidfare/badges/score.svg)](https://glama.ai/mcp/connectors/com.vidfare/vidfare)
   🔓 - Compare AI video prices per second, estimate clip costs, find cheapest options, and browse deals across 9 models.
