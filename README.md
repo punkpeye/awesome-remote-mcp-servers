@@ -1145,6 +1145,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Manage bookings, customers, memberships, loyalty, invoices, and WhatsApp messaging; API key or OAuth for calls.
 - [HubSpot](https://hubspot.com) `https://mcp.hubspot.com/anthropic`
   🔐 - Query and update HubSpot CRM contacts, companies, and deals.
+- [IntroLink](https://introlink.ai) `https://app.introlink.ai/mcp`
+  [![IntroLink MCP connector](https://glama.ai/mcp/connectors/ai.introlink/introlink/badges/score.svg)](https://glama.ai/mcp/connectors/ai.introlink/introlink)
+  🔐 - Find who can introduce you to a person or company through people you already know, and draft the ask.
 - [Oria CRM](https://realoria.com/crm/mcp) `https://realoria.com/api/mcp`
   [![Oria CRM MCP connector](https://glama.ai/mcp/connectors/com.realoria/crm/badges/score.svg)](https://glama.ai/mcp/connectors/com.realoria/crm)
   🔐 - Read pipeline, contacts, properties, viewings and auctions for a Romanian real-estate agency's CRM.
