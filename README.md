@@ -6085,6 +6085,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sociality MCP](https://sociality.io/mcp) `https://api.sociality.io/mcp`
   [![Sociality MCP connector](https://glama.ai/mcp/connectors/io.sociality/sociality-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.sociality/sociality-mcp)
   🔐 - Analyze social account performance, published posts, and competitors across six social networks.
+- [SocialPilot](https://www.socialpilot.co/mcp-server) `https://mcp.socialpilot.co/mcp`
+  [![SocialPilot MCP connector](https://glama.ai/mcp/connectors/co.socialpilot/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.socialpilot/mcp)
+  🔐 - Create, schedule, and analyze posts across all your social media accounts.
 - [SocialRobot](https://socialrobot.io/mcp) `https://socialrobot.io/api/mcp`
   [![SocialRobot MCP connector](https://glama.ai/mcp/connectors/io.socialrobot/socialrobot-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.socialrobot/socialrobot-mcp)
   🔓 - Schedule and analyze posts on 9 platforms, including Instagram, LinkedIn, X and TikTok; tools need OAuth.
