@@ -4724,6 +4724,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Checkout Page](https://checkoutpage.com) `https://mcp.checkoutpage.com`
   [![Checkout Page MCP connector](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page/badges/score.svg)](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page)
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
+- [Deposio](https://deposio.fr/mcp-server/) `https://deposio.fr/mcp`
+  [![Deposio MCP connector](https://glama.ai/mcp/connectors/fr.deposio/deposio/badges/score.svg)](https://glama.ai/mcp/connectors/fr.deposio/deposio)
+  🔐 - Create, capture and release card pre-authorized rental and booking security deposits in France.
 - [Dodo Payments](https://dodopayments.com) `https://mcp.dodopayments.com/mcp`
   🔐 - Manage Dodo Payments products, subscriptions, and payouts.
 - [I Am Wallet](https://proof.zketernity.app/agent/llms.txt) `https://proof.zketernity.app/agent/mcp`
