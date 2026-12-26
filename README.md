@@ -1880,6 +1880,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [JENNi Shop Local](https://shop.jennipro.com) `https://shop.jennipro.com/mcp`
   [![JENNi Shop Local MCP connector](https://glama.ai/mcp/connectors/com.jennipro.shop/shop-local/badges/score.svg)](https://glama.ai/mcp/connectors/com.jennipro.shop/shop-local)
   🔓 - Search live US local retail store inventory by ZIP code, check same-day delivery options, and start guest checkouts.
+- [KorDataFeed Naver Shopping](https://kordatafeed.com) `https://api.kordatafeed.com/mcp`
+  [![KorDataFeed Naver Shopping MCP connector](https://glama.ai/mcp/connectors/io.github.Ailxxx/naver-shopping-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ailxxx/naver-shopping-mcp-server)
+  🔓 🔑 - Real-time South Korea Naver Shopping rankings, Coupang parity, SmartStore variant stock, 7-tier NPay & hidden coupons.
 - [Lupamundo](https://lupamundo.com) `https://lupamundo.com/mcp`
   [![Lupamundo MCP connector](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo/badges/score.svg)](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo)
   🔓 - Spanish buying guides for Mexico and Latin America: dated prices in pesos, sources and picks with partner links.
