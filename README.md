@@ -3389,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+  - [FirstCall for Buyers](https://firstcall.danca.world/brand) `https://firstcall.danca.world/connect/mcp`
+   [![FirstCall for Buyers MCP connector](https://glama.ai/mcp/connectors/world.danca.firstcall/firstcall-for-buyers/badges/score.svg)](https://glama.ai/mcp/connectors/world.danca.firstcall/firstcall-for-buyers)
+🔐 - Find creators by verified record and post casting briefs.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
