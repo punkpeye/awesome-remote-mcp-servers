@@ -2281,6 +2281,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AIStrategyMiner](https://aistrategyminer.com/en/docs/ai/connect) `https://aistrategyminer.com/mcp`
   [![AIStrategyMiner MCP connector](https://glama.ai/mcp/connectors/com.aistrategyminer/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aistrategyminer/mcp)
   🔓 - Draft and validate trading strategy flows from templates, then open them in a visual no-code Strategy Builder.
+- [AlgoEdge Research](https://algoedgeresearch.com) `https://algoedgeresearch.com/mcp`
+  [![AlgoEdge Research MCP connector](https://glama.ai/mcp/connectors/com.algoedgeresearch/algo-edge-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.algoedgeresearch/algo-edge-research)
+  🔓 - Quant research: expected moves and IV rank for ~90 ETFs, plus live strategy stances with hash-checked records.
 - [Algolab MCP](https://algolab.vn/mcp) `https://mcp.algolab.vn/free`
   [![Algolab MCP connector](https://glama.ai/mcp/connectors/vn.algolab/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/vn.algolab/mcp)
   🔓 - Vietnam stock market data: prices, financials, broker research, macro indicators and a VN-Index forecast.
