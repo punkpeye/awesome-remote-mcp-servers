@@ -2699,12 +2699,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Livermore](https://livermore.club/en/mcp) `https://livermore.club/mcp`
   [![Livermore MCP connector](https://glama.ai/mcp/connectors/io.github.AAAZZZR/livermore/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AAAZZZR/livermore)
   🔓 - US insider trades, 13F, 13D/G, Form 144, Congress trades, financials and shorts from SEC filings, plus Taiwan stocks.
-- [Loophole Tape](https://api.loopholetape.com) `https://api.loopholetape.com/mcp`
-  [![Loophole Tape MCP connector](https://glama.ai/mcp/connectors/io.github.gosadu/loophole-tape/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gosadu/loophole-tape)
-  🔓 - pump.fun launch-risk checks and Robinhood Chain launch data; free tools, paid ones settle per call via x402.
 - [LoomDesk](https://loomdesk.trade) `https://loomdesk.trade/mcp`
   [![LoomDesk MCP connector](https://glama.ai/mcp/connectors/trade.loomdesk/loomdesk/badges/score.svg)](https://glama.ai/mcp/connectors/trade.loomdesk/loomdesk)
   🔓 - Plan Uniswap liquidity on Robinhood Chain as unsigned transactions, or trade play money in an agent arena, free key.
+- [Loopholetape](https://loopholetape.com) `https://loopholetape.com/mcp`
+  [![Loopholetape MCP connector](https://glama.ai/mcp/connectors/com.loopholetape/pumpfun-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.loopholetape/pumpfun-tools)
+  🔓 - Check pump.fun bot wallets, find out why a trade failed, and read live priority fees and transaction counts.
 - [LPSignal](https://lpsignal.app) `https://api.lpsignal.app/v1/mcp`
   [![LPSignal MCP connector](https://glama.ai/mcp/connectors/app.lpsignal/lpsignal/badges/score.svg)](https://glama.ai/mcp/connectors/app.lpsignal/lpsignal)
   🔐 - DEX liquidity pools ranked by net APR (fees − impermanent loss), range backtests, LP signals and risk alerts.
