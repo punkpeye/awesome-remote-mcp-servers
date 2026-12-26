@@ -6435,6 +6435,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Motor Yearbook](https://motoryearbook.com) `https://motoryearbook.com/mcp`
   [![Motor Yearbook MCP connector](https://glama.ai/mcp/connectors/com.motoryearbook/motor-yearbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.motoryearbook/motor-yearbook)
   🔓 - Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs.
+- [Movie Scene Map](https://moviescenemap.com/data/) `https://moviescenemap.com/mcp`
+  [![Movie Scene Map MCP connector](https://glama.ai/mcp/connectors/com.moviescenemap/filming-locations/badges/score.svg)](https://glama.ai/mcp/connectors/com.moviescenemap/filming-locations)
+  🔓 - Where films and series were filmed and where games, anime and manga are set, with the source of every place.
 - [Mubboo Flights Search](https://mubboo.flights/mcp) `https://mubboo.flights/api/mcp`
   [![Mubboo Flights Search MCP connector](https://glama.ai/mcp/connectors/flights.mubboo/flight-search/badges/score.svg)](https://glama.ai/mcp/connectors/flights.mubboo/flight-search)
   🔓 - Prepare flight searches with less setup: find airports, validate trip details and create comparison links.
