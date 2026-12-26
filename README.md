@@ -4900,6 +4900,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CoworkingView](https://coworkingview.com/en/mcp) `https://mcp.coworkingview.com/mcp`
   [![CoworkingView MCP connector](https://glama.ai/mcp/connectors/com.coworkingview/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.coworkingview/mcp)
   🔓 - Search coworking spaces and private offices in 62 cities, with published prices and market rates.
+- [Dinoplan](https://dinoplan.com/en/claude/) `https://mcp.dinoplan.com/mcp`
+  [![Dinoplan MCP connector](https://glama.ai/mcp/connectors/com.dinoplan/floor-plans/badges/score.svg)](https://glama.ai/mcp/connectors/com.dinoplan/floor-plans)
+  🔐 - Draw and edit home floor plans: rooms, doors, windows, area per room, 3D, and PNG, PDF or FML (Funda) export.
 - [Dominick Prevete: Instant DSCR Term Sheet](https://dominickprevete.com/instant-term-sheet) `https://dominickprevete.com/api/mcp/pricing`
   [![Dominick Prevete: Instant DSCR Term Sheet MCP connector](https://glama.ai/mcp/connectors/com.dominickprevete/instant-term-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.dominickprevete/instant-term-sheet)
   🔓 - Written DSCR term sheets by email for business-purpose loans on 1-4 unit US investment property.
