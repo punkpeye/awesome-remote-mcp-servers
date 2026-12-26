@@ -4531,6 +4531,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Image Metadata Inspector](https://metadataremoverai.com) `https://metadataremoverai.com/mcp`
   [![Image Metadata Inspector MCP connector](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector/badges/score.svg)](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector)
   🔓 - Read EXIF, GPS, XMP, C2PA and AI-generator metadata from a public image or video URL.
+- [Imagnica](https://imagnica.com/docs/mcp) `https://mcp.imagnica.com/mcp`
+  [![Imagnica MCP connector](https://glama.ai/mcp/connectors/com.imagnica/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.imagnica/mcp)
+  🔐 - Turn XML-lite act scripts into narrated 2D animated films: write acts with narration, choreography, music and sound cues; inspect rendered frames and request edits.
 - [Incarn](https://www.incarn.co/developers) `https://api.incarn.co/mcp`
   [![Incarn MCP connector](https://glama.ai/mcp/connectors/co.incarn/photo-animation/badges/score.svg)](https://glama.ai/mcp/connectors/co.incarn/photo-animation)
   🔓 - Animate old family photos and ancestor portraits into short lifelike videos.
