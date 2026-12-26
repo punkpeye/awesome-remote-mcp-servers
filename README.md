@@ -3119,6 +3119,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cubicle](https://cubicle.algotrada.com) `https://cubicle.algotrada.com/deck/api/mcp`
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
+- [XRPC](https://xrpc.sh) `https://xrpc.sh/mcp`
+  [![XRPC MCP connector](https://glama.ai/mcp/connectors/sh.xrpc/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/sh.xrpc/mcp)
+  🔓 - Zero-KYC multi-chain blockchain RPC & Bot Suite across 15 networks (Ethereum Archive, Base, Arbitrum, Optimism, Polygon, BSC, Avalanche, Bitcoin Esplora, Monero, Lightning) with 21 tools, 250k free credits without email, and autonomous L402/x402 top-ups.
 
 ### 🍽️ <a name="food--dining"></a>Food & Dining
 
