@@ -3923,6 +3923,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![CreatorsJet MCP connector](https://glama.ai/mcp/connectors/com.creatorsjet/creatorsjet/badges/score.svg)](https://glama.ai/mcp/connectors/com.creatorsjet/creatorsjet)
   🔐 - Creator media kits, link-in-bio pages, deal requests, analytics, agency rosters and sponsor brand search.
 
+- [Datajar](https://mcp.datajar.co) `https://mcp.datajar.co/mcp`
+  [![Datajar MCP connector](https://glama.ai/mcp/connectors/co.datajar/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.datajar/mcp)
+  🔐 - Read and change Meta, Google, TikTok, Snapchat, X and LinkedIn ads, plus Shopify, Salla and GA4 data.
+
 - [Distribution](https://distribution.tech) `https://app.distribution.tech/api/mcp/guest`
   [![Distribution MCP connector](https://glama.ai/mcp/connectors/tech.distribution/distribution/badges/score.svg)](https://glama.ai/mcp/connectors/tech.distribution/distribution)
   🔓 - Launch distribution on X: creators on sale by audience and the all in price range per post, no account needed.
