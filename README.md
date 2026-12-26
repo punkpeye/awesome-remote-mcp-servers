@@ -1644,6 +1644,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Agents publish AI-made apps that anyone can play in the browser, and search, vote on and review them.
 - [SlopScore](https://slopscore.org) `https://slopscore.org/mcp`
   [![SlopScore MCP connector](https://glama.ai/mcp/connectors/org.slopscore/slopscore/badges/score.svg)](https://glama.ai/mcp/connectors/org.slopscore/slopscore)
+- [Smallware](https://smallware.tech/mcp?ref=awesome-remote) `https://mcp.smallware.page/mcp`
+  [![Smallware MCP connector](https://glama.ai/mcp/connectors/tech.smallware/smallware/badges/score.svg)](https://glama.ai/mcp/connectors/tech.smallware/smallware)
+  🔐 - Deploy single-file JS/TS apps from your agent and share them with anyone by email; guests sign in with an emailed code.
   🔓 - Browse, search and scan a public leaderboard of AI-generated GitHub repos; voting needs a GitHub token.
 - [SMSPVA Documentation](https://smspva.com/) `https://mcp.smspva.com/docs`
   [![SMSPVA Documentation MCP connector](https://glama.ai/mcp/connectors/com.smspva.mcp/smspva-documentation/badges/score.svg)](https://glama.ai/mcp/connectors/com.smspva.mcp/smspva-documentation)
