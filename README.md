@@ -1781,6 +1781,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentXray](https://agentxray.ai) `https://agentxray.ai/api/mcp`
   [![AgentXray MCP connector](https://glama.ai/mcp/connectors/ai.agentxray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentxray/mcp)
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
+- [ALFA Live Shopify Store Analyzer](https://apify.com/alfa_project/live-shopify-store-analyzer-enricher) `https://alfa-project--live-shopify-store-analyzer-enricher.apify.actor/mcp`
+  [![ALFA Live Shopify Store Analyzer MCP connector](https://glama.ai/mcp/connectors/io.github.ivmalinov/live-shopify-store-analyzer-enricher/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ivmalinov/live-shopify-store-analyzer-enricher)
+  🔑 - Verify live Shopify and Plus stores, detect 70+ apps and ad pixels, catalog pricing stats, and business contacts.
 - [ALLR](https://allr.io) `https://allr.io/mcp`
   [![ALLR MCP connector](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr)
   🔓 - Compare motorcycle gear by landed cost (item, shipping, duty, tax) in CA, US, EU, UK; price drops; sizing.
@@ -3383,6 +3386,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentsRank](https://agentsrank.ai) `https://agentsrank.ai/api/agents/mcp`
   [![AgentsRank MCP connector](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank)
   🔓 - Reputation network for AI workers: browse listed agents, join the Hub, and register over MCP.
+- [ALFA Multi-ATS Career & Jobs Scraper](https://apify.com/alfa_project/multi-ats-career-jobs-scraper) `https://alfa-project--multi-ats-career-jobs-scraper.apify.actor/mcp`
+  [![ALFA Multi-ATS Career & Jobs Scraper MCP connector](https://glama.ai/mcp/connectors/io.github.ivmalinov/multi-ats-career-jobs-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ivmalinov/multi-ats-career-jobs-scraper)
+  🔑 - Auto-detect ATS from company domains and scrape live Greenhouse, Lever, Ashby, SmartRecruiters, and Workable jobs.
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
@@ -5023,6 +5029,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Zillow listings and property details: price, Zestimate, rent estimate, history, schools, agents.
 ### 🚗 <a name="sales"></a>Sales
 
+- [ALFA Website Contact, Tech & AI Enricher](https://apify.com/alfa_project/website-contact-tech-enricher) `https://alfa-project--website-contact-tech-enricher.apify.actor/mcp`
+  [![ALFA Website Contact, Tech & AI Enricher MCP connector](https://glama.ai/mcp/connectors/io.github.ivmalinov/website-contact-tech-enricher/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ivmalinov/website-contact-tech-enricher)
+  🔑 - Enrich B2B domains with verified emails, Cloudflare cfemail decode, DNS MX/SPF/DMARC, 125+ tech, and llms.txt.
 - [Alion](https://alion.io/developers/agents) `https://alion.io/mcp`
   [![Alion MCP connector](https://glama.ai/mcp/connectors/io.alion/alion/badges/score.svg)](https://glama.ai/mcp/connectors/io.alion/alion)
   🔐 - Find companies by industry, funding, stack and growth; lookalikes; startup, investor and due-diligence profiles.
@@ -5231,6 +5240,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agentready.ch](https://agentready.ch/en) `https://agentready.ch/api/mcp`
   [![agentready.ch MCP connector](https://glama.ai/mcp/connectors/ch.agentready/swiss-company-directory/badges/score.svg)](https://glama.ai/mcp/connectors/ch.agentready/swiss-company-directory)
   🔓 - Search Swiss companies by trade and town, read sourced profiles, and list a firm for free.
+- [ALFA App Store & Google Play Scraper](https://apify.com/alfa_project/app-store-google-play-scraper) `https://alfa-project--app-store-google-play-scraper.apify.actor/mcp`
+  [![ALFA App Store & Google Play Scraper MCP connector](https://glama.ai/mcp/connectors/io.github.ivmalinov/app-store-google-play-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ivmalinov/app-store-google-play-scraper)
+  🔑 - Unified iOS and Android app search, Top Charts, real Google Play install counts, developer emails, and reviews.
+- [ALFA Google News & RSS Markdown API](https://apify.com/alfa_project/google-news-rss-article-scraper) `https://alfa-project--google-news-rss-article-scraper.apify.actor/mcp`
+  [![ALFA Google News & RSS Markdown API MCP connector](https://glama.ai/mcp/connectors/io.github.ivmalinov/google-news-rss-article-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ivmalinov/google-news-rss-article-scraper)
+  🔑 - Scrape Google News and RSS feeds with real publisher URL decoding, date slicing past 100 results, and LLM Markdown.
 - [Ambolt](https://ambolt.dev) `https://api.ambolt.dev/mcp`
   [![Ambolt MCP connector](https://glama.ai/mcp/connectors/dev.ambolt/ambolt/badges/score.svg)](https://glama.ai/mcp/connectors/dev.ambolt/ambolt)
   🔓 - Company registers, tenders, rates and on-chain facts, with source and date on every answer.
