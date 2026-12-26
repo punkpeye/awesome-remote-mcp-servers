@@ -2798,6 +2798,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [pdata](https://pdata.world/agents) `https://api.pdata.world/mcp`
   [![pdata MCP connector](https://glama.ai/mcp/connectors/world.pdata/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/world.pdata/mcp)
   🔓 - Prices, 24h volume, movers and results for prediction markets on Polymarket, Kalshi and six more venues.
+- [Pervyschet](https://pervyschet.ru) `https://pervyschet.ru/mcp`
+  [![Pervyschet MCP connector](https://glama.ai/mcp/connectors/ru.pervyschet/pervyschet/badges/score.svg)](https://glama.ai/mcp/connectors/ru.pervyschet/pervyschet)
+  🔓 - Russian finance: RKO tariffs, bank deposits, CBR rates, sport insurance, debit cards and microloans.
 - [Plaid](https://plaid.com) `https://api.dashboard.plaid.com/mcp/sse`
   🔑 - Query Plaid dashboard data for connected financial accounts.
 - [PMWallets](https://pmwallets.com/ai-agents) `https://api.pmwallets.com/mcp`
