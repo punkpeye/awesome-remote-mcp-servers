@@ -3374,6 +3374,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Trainzilla](https://trainzilla.app/solutions/ai-agent) `https://api.tzilla.live/mcp`
   [![Trainzilla MCP connector](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp)
   🔐 - For personal trainers: manage clients, workout and diet plans, check-ins, habits, sessions and billing.
+- [Trama](https://tramasalud.uy/desarrolladores) `https://tramasalud.uy/mcp`
+  [![Trama MCP connector](https://glama.ai/mcp/connectors/io.github.eduair94/trama/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eduair94/trama)
+  🔓 - Mental health in Uruguay: help lines, services, benefits, rights and research, with sources (texts in Spanish).
 - [Vlada Health](https://www.vladahealth.com/data-access) `https://mcp-secure.vladahealth.com/mcp`
   [![Vlada Health MCP connector](https://glama.ai/mcp/connectors/io.github.btenner84/vlada/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.btenner84/vlada)
   🔐 - US healthcare data: hospital and payer prices, Medicare Advantage, Medicaid, providers and drugs, each with its source.
