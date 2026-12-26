@@ -4771,6 +4771,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Teppi](https://teppi.xyz) `https://api.teppi.xyz/mcp`
   [![Teppi MCP connector](https://glama.ai/mcp/connectors/xyz.teppi/teppi/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.teppi/teppi)
   🔓 - Before paying an x402 endpoint or MCP server, read what paying it delivered: checked, signed, reproducible.
+- [TrustStile](https://masstask.com) `https://trust-api-production-e5d50853.up.railway.app/mcp`
+  [![TrustStile MCP connector](https://glama.ai/mcp/connectors/io.github.bklee-droid/truststile/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bklee-droid/truststile)
+  🔓 - Checks an x402 payee before an agent pays: sanctions lists, payTo swaps, 1-2 hop exposure and mixer contracts.
 - [Veyra](https://veyra.money) `https://veyra.money/api/mcp`
   [![Veyra MCP connector](https://glama.ai/mcp/connectors/money.veyra/veyra/badges/score.svg)](https://glama.ai/mcp/connectors/money.veyra/veyra)
   🔓 - Non-custodial USDC agent wallets on Base with spending caps and human approval; tools need a token.
