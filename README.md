@@ -539,6 +539,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Muro Paint Colors](https://usemuro.com/en/developers) `https://mcp.usemuro.com/mcp`
   [![Muro Paint Colors MCP connector](https://glama.ai/mcp/connectors/com.usemuro/paint-colors/badges/score.svg)](https://glama.ai/mcp/connectors/com.usemuro/paint-colors)
   🔓 - Search 51,000 real paint colors from 35 brands, look up codes and find cross-brand equivalents.
+- [Nano Banana 3 Generator](https://nanobanana3generator.com/mcp) `https://nanobanana3generator.com/api/mcp`
+  [![Nano Banana 3 Generator MCP connector](https://glama.ai/mcp/connectors/io.github.ShuanggeAI/nanobanana3-generator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ShuanggeAI/nanobanana3-generator)
+  🔓 - Discover transparent PNG, 8K upscaling, layer splitter, and sticker tools, 30 image prompt recipes, and credit costs by resolution.
 - [Nano Studio Pro](https://nanostudiopro.com) `https://nanostudiopro.com/api/mcp`
   [![Nano Studio Pro MCP connector](https://glama.ai/mcp/connectors/com.nanostudiopro/studiopro/badges/score.svg)](https://glama.ai/mcp/connectors/com.nanostudiopro/studiopro)
   🔐 - Find any photo or video you own by what is inside it; generate, restyle, cut out, and build sprite sheets.
