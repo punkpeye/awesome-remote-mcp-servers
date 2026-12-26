@@ -3927,6 +3927,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Distribution MCP connector](https://glama.ai/mcp/connectors/tech.distribution/distribution/badges/score.svg)](https://glama.ai/mcp/connectors/tech.distribution/distribution)
   🔓 - Launch distribution on X: creators on sale by audience and the all in price range per post, no account needed.
 
+- [Email Prices](https://emailprices.com/agents) `https://emailprices.com/mcp`
+  [![Email Prices MCP connector](https://glama.ai/mcp/connectors/com.emailprices/prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.emailprices/prices)
+  🔓 - Prices of 22 email marketing platforms at any list size, read daily from each platform's own pricing page.
+
 - [GrowSurf](https://docs.growsurf.com/build-with-ai) `https://mcp.growsurf.com`
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
