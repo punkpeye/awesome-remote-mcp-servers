@@ -1434,6 +1434,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GreatWait](https://greatwait.dev/) `https://api.greatwait.dev/mcp`
   [![GreatWait MCP connector](https://glama.ai/mcp/connectors/dev.greatwait/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.greatwait/mcp)
   🔐 - Schedule one-off or recurring HTTPS callbacks, inspect delivery history, and cancel scheduled work.
+- [GuGuData.io](https://gugudata.io/mcp/) `https://mcp.gugudata.io/mcp`
+  [![GuGuData.io MCP connector](https://glama.ai/mcp/connectors/io.gugudata/gugudata-io/badges/score.svg)](https://glama.ai/mcp/connectors/io.gugudata/gugudata-io)
+  🔐 - Access 57+ production APIs for document conversion, OCR, web scraping, education, and global data.
 - [Gydmation](https://gydmation.com/mcp-server) `https://gydmation-relay.gydmationai.workers.dev/mcp`
   [![Gydmation MCP connector](https://glama.ai/mcp/connectors/io.github.hacrootechnologies/gydmation/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hacrootechnologies/gydmation)
   🔐 - Build, check and fix n8n workflows: 1,100+ node definitions, curated templates and a validator.
@@ -2586,6 +2589,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Guard Radar](https://guard-radar.pages.dev/check) `https://guard-radar.pages.dev/mcp`
   [![Guard Radar MCP connector](https://glama.ai/mcp/connectors/dev.pages.guard-radar/guard/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.guard-radar/guard)
   🔓 - Token safety verdicts, Aave and Morpho liquidation risk for any wallet, and verdict-gated swaps on EVM and Solana.
+- [GuGuData.AI](https://www.gugudata.ai/document) `https://mcp.gugudata.ai/mcp`
+  [![GuGuData.AI MCP connector](https://glama.ai/mcp/connectors/ai.gugudata/gugudata-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.gugudata/gugudata-ai)
+  🔐 - Japan NTA corporate & invoice checks, OFAC/BIS/UN sanctions screening, SEC EDGAR, and exchange calendars.
 - [HesapNokta](https://www.hesapnokta.com) `https://www.hesapnokta.com/mcp`
   [![HesapNokta MCP connector](https://glama.ai/mcp/connectors/io.github.omercebeci/hesapnokta/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omercebeci/hesapnokta)
   🔓 - Turkish salary, severance, tax, rent, loan, exam and date calculators using current official rates.
