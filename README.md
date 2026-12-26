@@ -2261,6 +2261,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgenticBooks](https://www.agenticbooks.ai) `https://mcp.agenticbooks.ai/mcp`
   [![AgenticBooks MCP connector](https://glama.ai/mcp/connectors/ai.agenticbooks.mcp/agentic-books/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agenticbooks.mcp/agentic-books)
   🔐 - Double-entry startup books from live bank and billing feeds: P&L, balances, transaction review, period close.
+- [AgentShield](https://agentshield.live) `https://agentshield.live/mcp`
+  [![AgentShield MCP connector](https://glama.ai/mcp/connectors/live.agentshield/facts/badges/score.svg)](https://glama.ai/mcp/connectors/live.agentshield/facts)
+  🔓 - Deterministic compliance checks for AI agents: 24 country business registers, EU VAT (VIES), sanctions and EN 16931 e-invoices (XRechnung/ZUGFeRD); x402 USDC, Ed25519 receipts. Optional x402 extension payment-identifier, required false. The same id and the same request within 15 minutes returns the stored answer and the same receipt, with no second payment. A /watch id stays available until that observation ends. The same id with a different request is 409 and is not charged. Without an id, the call is unchanged. /einvoice-build and /einvoice-convert do not store the generated file. Receipt photos and uploaded input files are not stored.
 - [Agentum](https://agentum.asimplek.cloud) `https://agentum.asimplek.cloud/mcp`
   [![Agentum MCP connector](https://glama.ai/mcp/connectors/io.github.Algiras/agentum-entity-resolver/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Algiras/agentum-entity-resolver)
   🔓 - Company registry lookup, EU VAT, sanctions, vendor KYB, IBAN and wallet checks; 5 free calls/day, then x402.
