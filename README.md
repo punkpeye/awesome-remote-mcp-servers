@@ -2185,6 +2185,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Link in Seconds](https://linkinseconds.com/docs/mcp) `https://linkinseconds.com/api/mcp`
   [![Link in Seconds MCP connector](https://glama.ai/mcp/connectors/com.linkinseconds/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkinseconds/mcp)
   🔓 - Upload a file and get a shareable link that never expires, plus view stats. Using the tools needs a free API key.
+- [Multi Drive](https://lumman.co/mcp/multi-drive) `https://drive.lumman.co/mcp`
+  [![Multi Drive MCP connector](https://glama.ai/mcp/connectors/co.lumman/drive/badges/score.svg)](https://glama.ai/mcp/connectors/co.lumman/drive)
+  🔐 - Finds, reads and organises files across several Google Drive™, OneDrive and Dropbox accounts at once.
 - [Playbook](https://dev.playbook.com/docs/guides/mcp/) `https://mcp.playbook.com/mcp`
   [![Playbook MCP connector](https://glama.ai/mcp/connectors/com.playbook/playbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.playbook/playbook)
   🔐 - Media backend: search, organize, upload, and share creative files and folders.
