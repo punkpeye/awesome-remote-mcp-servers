@@ -6200,6 +6200,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Realtime Sports API](https://www.realtimesportsapi.com/docs/mcp?utm_source=awesome-remote-mcp-servers) `https://www.realtimesportsapi.com/api/mcp`
   [![Realtime Sports API MCP connector](https://glama.ai/mcp/connectors/io.github.ahunter135/realtime-sports-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ahunter135/realtime-sports-api)
   🔓 - Live scores, play-by-play, schedules and odds for NFL, NCAA football, NBA, MLB, NHL and soccer; calls need a free key.
+- [Sinyal](https://getsinyal.com/en/sinyal-pro/#mcp) `https://app.getsinyal.com/mcp`
+  [![Sinyal MCP connector](https://glama.ai/mcp/connectors/com.getsinyal/sinyal/badges/score.svg)](https://glama.ai/mcp/connectors/com.getsinyal/sinyal)
+  🔐 - Football match analysis: daily bulletin, match evidence with risk notes and model track record (paid plan).
 - [Slabline](https://slabline.ai) `https://slabline.ai/mcp`
   [![Slabline MCP connector](https://glama.ai/mcp/connectors/ai.slabline/slabline/badges/score.svg)](https://glama.ai/mcp/connectors/ai.slabline/slabline)
   🔓 - Current market value of graded sports cards and Pokémon/TCG slabs by grade, from real recorded sales.
