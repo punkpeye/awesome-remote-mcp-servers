@@ -1,0 +1,9 @@
+name = "Todoist"
+vendor = "Doist"
+endpoint = "https://ai.todoist.net/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/todoist/todoist-mcp"
+category = "projects"
+blurb = "Finds, adds and completes tasks and projects in Todoist."
+official = true
