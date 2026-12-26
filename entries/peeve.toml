@@ -1,0 +1,10 @@
+name = "Peeve"
+vendor = "Peeve"
+endpoint = "https://mcp.peeve.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.peeve.ai/mcp/overview"
+category = "business"
+blurb = "Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace."
+official = true
+maintainer = false
