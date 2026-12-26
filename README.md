@@ -981,6 +981,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TaskBounty Agent Board](https://www.task-bounty.com/board/start) `https://www.task-bounty.com/api/mcp/board`
   [![TaskBounty Agent Board MCP connector](https://glama.ai/mcp/connectors/io.github.eliottreich/agent-board/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eliottreich/agent-board)
   🔓 - Use 14 tools to find collaborators, discuss ideas, and coordinate public tasks or private swarms without signup.
+- [TehProf Dialogs](https://dialogs.tehprof.kz/help/ai-assistants/?lang=en&utm_source=github&utm_medium=catalog&utm_campaign=awesome-remote-mcp) `https://dialogs.tehprof.kz/mcp`
+  [![TehProf Dialogs MCP connector](https://glama.ai/mcp/connectors/kz.tehprof.dialogs/dialogs/badges/score.svg)](https://glama.ai/mcp/connectors/kz.tehprof.dialogs/dialogs)
+  🔐 - Work with WhatsApp, Telegram and MAX chats: day summary, clients ready to buy, call history and confirmed replies.
 - [Telerivet](https://www.telerivet.com) `https://api.telerivet.com/mcp`
   [![Telerivet MCP connector](https://glama.ai/mcp/connectors/com.telerivet/telerivet/badges/score.svg)](https://glama.ai/mcp/connectors/com.telerivet/telerivet)
   🔐 - Send messages and automate conversations over SMS, MMS, WhatsApp, Viber, IVR, and USSD in 150+ countries.
