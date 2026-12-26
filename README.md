@@ -1140,6 +1140,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DOS AI](https://dosai.pro/en) `https://dosai.pro/api/mcp`
   [![DOS AI MCP connector](https://glama.ai/mcp/connectors/pro.dosai/dos-ai/badges/score.svg)](https://glama.ai/mcp/connectors/pro.dosai/dos-ai)
   🔓 - Run WhatsApp and Telegram AI assistants: projects, prompts, leads, chats and analytics; API key for calls.
+- [ExploDev CRM](https://explodev.dev) `https://crm.explodev.dev/mcp`
+  [![ExploDev CRM MCP connector](https://glama.ai/mcp/connectors/dev.explodev/crm/badges/score.svg)](https://glama.ai/mcp/connectors/dev.explodev/crm)
+  🔐 - Free B2B prospecting CRM in Rust with 66 MCP tools: Data.gouv SIRENE sourcing, 4-source enrichment, email & WhatsApp campaigns, and deliverability doctor.
 - [FavCRM](https://favcrm.io/en/ai-agents/) `https://api.favcrm.io/mcp`
   [![FavCRM MCP connector](https://glama.ai/mcp/connectors/io.favcrm/favcrm/badges/score.svg)](https://glama.ai/mcp/connectors/io.favcrm/favcrm)
   🔓 - Manage bookings, customers, memberships, loyalty, invoices, and WhatsApp messaging; API key or OAuth for calls.
