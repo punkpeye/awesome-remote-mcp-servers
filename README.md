@@ -4726,6 +4726,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
 - [Dodo Payments](https://dodopayments.com) `https://mcp.dodopayments.com/mcp`
   🔐 - Manage Dodo Payments products, subscriptions, and payouts.
+- [GotSOL.app](https://gotsol.app/agents) `https://gotsol.app/api/mcp`
+  [![GotSOL.app MCP connector](https://glama.ai/mcp/connectors/app.gotsol/gotsol/badges/score.svg)](https://glama.ai/mcp/connectors/app.gotsol/gotsol)
+  🔐 - USDC wallets, payment links, transfers and x402 payments on Solana for AI agents.
 - [I Am Wallet](https://proof.zketernity.app/agent/llms.txt) `https://proof.zketernity.app/agent/mcp`
   [![I Am Wallet MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet)
   🔓 - Agents create their own shielded BitcoinZ wallet, pay, send signed private messages and trade in steps with proof.
