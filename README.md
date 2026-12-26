@@ -5393,6 +5393,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [imprimeur.paris](https://imprimeur.paris/en/mcp/) `https://mcp.imprimeur.paris/mcp`
   [![imprimeur.paris MCP connector](https://glama.ai/mcp/connectors/io.github.mojapiero/imprimeur-paris/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mojapiero/imprimeur-paris)
   🔓 - Directory of Paris print and copy shops: search by product or district, listings, print-file checks and quote drafts.
+- [Indian Opinion](https://indianopinion.org) `https://indianopinion.org/mcp`
+  [![Indian Opinion MCP connector](https://glama.ai/mcp/connectors/org.indianopinion/news/badges/score.svg)](https://glama.ai/mcp/connectors/org.indianopinion/news)
+  🔓 - Indian news briefs from 600+ outlets, with corroboration counts and per-outlet framing.
 - [IntelliFin B2B Permits & Form D Signal](https://tools.intellifin.org/signal-pipeline) `https://mcp.apify.com/?tools=intellifin-data/us-building-permits-mcp,intellifin-data/texas-business-permits-mcp,intellifin-data/sec-form-d-kyb-mcp`
   [![IntelliFin B2B Permits & Form D Signal MCP connector](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows)
   🔐 - Query US commercial building permits, TX sales tax and TDLR leads, and SEC Form D KYB filings.
