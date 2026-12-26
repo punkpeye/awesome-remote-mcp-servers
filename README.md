@@ -5429,6 +5429,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MAC Address Lookup](https://mac.jasontally.com) `https://mac.jasontally.com/mcp`
   [![MAC Address Lookup MCP connector](https://glama.ai/mcp/connectors/com.jasontally.mac/mac-address-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.jasontally.mac/mac-address-lookup)
   🔓 - Find the organization behind a MAC address or OUI prefix in the complete IEEE MA-L, MA-M, MA-S, IAB, and CID registries.
+- [Magpie](https://www.cameronsutcliff.com/magpie/api) `https://www.cameronsutcliff.com/api/mcp`
+  [![Magpie MCP connector](https://glama.ai/mcp/connectors/com.cameronsutcliff/magpie/badges/score.svg)](https://glama.ai/mcp/connectors/com.cameronsutcliff/magpie)
+  🔓 - Read daily code-ranked AI briefings, local hardware model rankings, and primary-source CVE and policy registers.
 - [Maison de Talents](https://maisondetalents.com) `https://maisondetalents.com/api/mcp`
   [![Maison de Talents MCP connector](https://glama.ai/mcp/connectors/com.maisondetalents/maison-de-talents/badges/score.svg)](https://glama.ai/mcp/connectors/com.maisondetalents/maison-de-talents)
   🔓 - Search luxury, department-store and duty-free retail jobs in Korea, with salary benchmarks.
