@@ -3750,6 +3750,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Patlas](https://patlas.dev) `https://patlas.dev/mcp`
   [![Patlas MCP connector](https://glama.ai/mcp/connectors/dev.patlas/patlas/badges/score.svg)](https://glama.ai/mcp/connectors/dev.patlas/patlas)
   🔐 - Patent prior-art search over USPTO and EPO data, claim comparison, and codebase scans for patentable tech.
+- [PayClaim](https://payclaim.com.au/ai-connector/) `https://payclaim.com.au/mcp`
+  [![PayClaim MCP connector](https://glama.ai/mcp/connectors/au.com.payclaim/payclaim/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.payclaim/payclaim)
+  🔓 - Security of Payment rules for each Australian state, and which document fits an unpaid construction invoice.
 - [Precleared](https://precleared.dev) `https://precleared.dev/mcp`
   [![Precleared MCP connector](https://glama.ai/mcp/connectors/dev.precleared/contact-check/badges/score.svg)](https://glama.ai/mcp/connectors/dev.precleared/contact-check)
   🔓 - Checks if a cold marketing email to one address is allowed under UK, US, Canadian, German or French law, with a receipt.
