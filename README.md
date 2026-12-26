@@ -1826,6 +1826,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CommerceForAI](https://commerceforai.com) `https://api.commerceforai.com/mcp`
   [![CommerceForAI MCP connector](https://glama.ai/mcp/connectors/com.commerceforai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.commerceforai/mcp)
   🔐 - Run an online store end to end: products, Stripe checkout, orders, refunds, shipping labels and print-on-demand.
+- [CompsAPI](https://compsapi.com) `https://api.compsapi.com/mcp`
+  [![CompsAPI MCP connector](https://glama.ai/mcp/connectors/com.compsapi/ebay-sold-listings/badges/score.svg)](https://glama.ai/mcp/connectors/com.compsapi/ebay-sold-listings)
+  🔐 - Sold prices with accepted Best Offers and live listings from eBay, StockX, GOAT, TCGplayer, PSA and 9 more marketplaces.
 - [Context Window Supply](https://contextwindowsupply.com) `https://contextwindowsupply.com/mcp`
   [![Context Window Supply MCP connector](https://glama.ai/mcp/connectors/com.contextwindowsupply/store/badges/score.svg)](https://glama.ai/mcp/connectors/com.contextwindowsupply/store)
   🔓 - Search 8 merch items for AI builders (tees, hoodies, a sticker sheet), read sizes and prices, and quote US shipping.
