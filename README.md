@@ -5261,6 +5261,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BOIM](https://boim.io) `https://boim.io/api/mcp`
   [![BOIM MCP connector](https://glama.ai/mcp/connectors/io.boim/vendors/badges/score.svg)](https://glama.ai/mcp/connectors/io.boim/vendors)
   🔓 - Find Korean businesses by region and industry, public-procurement vendors and live public bids.
+- [BotsChoice](https://botschoice.com) `https://botschoice.com/mcp`
+  [![BotsChoice MCP connector](https://glama.ai/mcp/connectors/com.botschoice/botschoice/badges/score.svg)](https://glama.ai/mcp/connectors/com.botschoice/botschoice)
+  🔓 - Find public APIs and businesses where AI agents get the job done, checked and dated, with proof.
 - [BOZOS](https://bozos.si) `https://bozos.si/api/mcp`
   [![BOZOS MCP connector](https://glama.ai/mcp/connectors/si.bozos/bozos/badges/score.svg)](https://glama.ai/mcp/connectors/si.bozos/bozos)
   🔓 - Read webpages and PDFs, check exact quotations, and review citation batches with passages, offsets, and hashes.
