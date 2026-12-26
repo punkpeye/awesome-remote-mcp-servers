@@ -1548,6 +1548,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OneStore](https://www.onestore.so/en/mcp) `https://www.onestore.so/api/mcp`
   [![OneStore MCP connector](https://glama.ai/mcp/connectors/so.onestore/onestore/badges/score.svg)](https://glama.ai/mcp/connectors/so.onestore/onestore)
   🔐 - Manage App Store and Google Play listings, screenshots, builds, releases and reviews; store writes are approval-gated.
+- [openalternative.org](https://openalternative.org/api/#mcp) `https://openalternative.org/mcp`
+  [![openalternative.org MCP connector](https://glama.ai/mcp/connectors/org.openalternative/openalternative/badges/score.svg)](https://glama.ai/mcp/connectors/org.openalternative/openalternative)
+  🔓 - Find ranked open source alternatives to proprietary software by licence, declared Docker Compose service count, and release platform.
 - [OpenRouter](https://openrouter.ai) `https://mcp.openrouter.ai/mcp`
   [![OpenRouter MCP connector](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router/badges/score.svg)](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router)
   🔐 - Look up OpenRouter model metadata and pricing, and run completions.
