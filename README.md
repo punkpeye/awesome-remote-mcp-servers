@@ -5727,6 +5727,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dexmond](https://dexmond.com/integrations.html) `https://api.dexmond.com/v1/mcp`
   [![Dexmond MCP connector](https://glama.ai/mcp/connectors/com.dexmond/dexmond-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dexmond/dexmond-mcp)
   🔑 - EU-hosted DevSecOps & AI security tools: DLP, prompt guard, MCP audit, SQL/RLS, malware & PQ proof receipts.
+- [DID.is](https://did.is/developers#mcp) `https://did.is/mcp`
+  [![DID.is MCP connector](https://glama.ai/mcp/connectors/is.did/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/is.did/mcp)
+  🔓 - Resolve W3C DIDs, verify signed credentials, inspect MCP and A2A endpoints, and check agent delegation policies.
 - [disclose.io Lookup](https://lookup.disclose.io/guide/mcp) `https://lookup.disclose.io/mcp`
   [![disclose.io Lookup MCP connector](https://glama.ai/mcp/connectors/io.github.disclose/lookup-disclose-io/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.disclose/lookup-disclose-io)
   🔓 - Find the security contact or vulnerability disclosure policy for a domain, package, repository or app.
