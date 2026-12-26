@@ -4282,6 +4282,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [twelvebit](https://twelvebit.app/mcp) `https://twelvebit.app/api/mcp`
   [![twelvebit MCP connector](https://glama.ai/mcp/connectors/app.twelvebit/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/app.twelvebit/analytics)
   🔐 - Web and revenue analytics: traffic, goals, funnels, visitor journeys and revenue by source.
+- [UGC Scale](https://ugcscale.app/ai) `https://ugcscale.app/mcp`
+  [![UGC Scale MCP connector](https://glama.ai/mcp/connectors/app.ugcscale/ugc-scale/badges/score.svg)](https://glama.ai/mcp/connectors/app.ugcscale/ugc-scale)
+  🔐 - UGC agency for consumer apps: plans, case studies and view benchmarks, plus a brand's results, videos and requests.
 - [UGCfy AI](https://ugcfy.ai/mcp) `https://ugcfy.ai/api/mcp`
   [![UGCfy AI MCP connector](https://glama.ai/mcp/connectors/ai.ugcfy/ugcfy-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ugcfy/ugcfy-mcp)
   🔓 - Break down a TikTok or Reels ad and rewrite it for your product, plus UGC hooks, scripts and CPM.
