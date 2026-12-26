@@ -4679,6 +4679,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VideoBGRemover](https://videobgremover.net/mcp) `https://videobgremover.net/api/mcp`
   [![VideoBGRemover MCP connector](https://glama.ai/mcp/connectors/net.videobgremover/video-background-remover/badges/score.svg)](https://glama.ai/mcp/connectors/net.videobgremover/video-background-remover)
   🔐 - Remove video backgrounds, track processing tasks, and download transparent WebM with source audio.
+- [VideoClipper](https://videoclipper.co/developers) `https://videoclipper.co/api/mcp`
+  [![VideoClipper MCP connector](https://glama.ai/mcp/connectors/io.github.SunInBeta/videoclipper-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SunInBeta/videoclipper-mcp)
+  🔓 - Cut timestamp-accurate YouTube, Twitch, and Kick clips, render 9:16 vertical Shorts with auto captions, and detect AI highlights (open discovery; paid Creator Pass required for cloud rendering, not a free MCP).
 - [VideoGen](https://videogen.io/videogen-mcp) `https://mcp.videogen.io/mcp`
   [![VideoGen MCP connector](https://glama.ai/mcp/connectors/io.github.dg314/videogen/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dg314/videogen)
   🔐 - Create videos from scripts and storyboards, manage projects, and export finished videos.
