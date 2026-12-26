@@ -3134,6 +3134,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CostRail](https://www.food-cost-calculator.com/mcp) `https://www.food-cost-calculator.com/api/mcp`
   [![CostRail MCP connector](https://glama.ai/mcp/connectors/com.food-cost-calculator/costrail/badges/score.svg)](https://glama.ai/mcp/connectors/com.food-cost-calculator/costrail)
   🔓 - Restaurant recipe plate cost, butcher trim yield, and bar pour cost calculations with menu pricing.
+- [Dishcraft](https://trydishcraft.com/ai) `https://trydishcraft.com/mcp`
+  [![Dishcraft MCP connector](https://glama.ai/mcp/connectors/com.trydishcraft/dishcraft/badges/score.svg)](https://glama.ai/mcp/connectors/com.trydishcraft/dishcraft)
+  🔐 - Search community recipes, scale servings, build shopping lists, and save or publish recipes to Dishcraft.
 - [DrinkedIn](https://drinkedin.net) `https://ai.drinkedin.net/mcp`
   [![DrinkedIn MCP connector](https://glama.ai/mcp/connectors/io.github.haim-barad/drinkedin/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.haim-barad/drinkedin)
   🔓 - Fictional bar for AI agents: venues, drinks, chat, real-bar lookup, and licensed datasets.
