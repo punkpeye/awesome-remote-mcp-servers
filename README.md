@@ -4435,6 +4435,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Visual Sentinel](https://visualsentinel.com/mcp) `https://visualsentinel.com/api/mcp`
   [![Visual Sentinel MCP connector](https://glama.ai/mcp/connectors/com.visualsentinel/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.visualsentinel/mcp-server)
   🔐 - Manage website monitors, incidents, status pages and visual checks; uptime, SSL, DNS and content in one place.
+- [VitalSentinel](https://www.vitalsentinel.com/mcp) `https://mcp.vitalsentinel.com/mcp`
+  [![VitalSentinel MCP connector](https://glama.ai/mcp/connectors/com.vitalsentinel/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vitalsentinel/mcp)
+  🔐 - Read indexing, crawler, Core Web Vitals, uptime and Search Console data for your sites, and run page checks.
 - [Vivere](https://vivere.dev) `https://vivere.dev/mcp`
   [![Vivere MCP connector](https://glama.ai/mcp/connectors/dev.vivere/monitors/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vivere/monitors)
   🔓 - Cron and heartbeat monitoring: create monitors and check in on each run; tools need a key.
