@@ -6931,4 +6931,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ## Contributing
 
 Found a remote server that belongs here? See [CONTRIBUTING.md](CONTRIBUTING.md).
-
+- [SynthCue](https://synthcue.com/integrations/claude-code) `https://api.synthcue.com/mcp`
+  [![SynthCue MCP connector](https://glama.ai/mcp/connectors/com.synthcue/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.synthcue/mcp)
+  🔐 - Programmable audio pipeline for AI video agents: broadcast `-14 LUFS` narration, `@remotion/captions`, Partial Scene Cache (`$0` on unchanged scenes), SRT dubbing, and atomic per-key Spend Caps.
