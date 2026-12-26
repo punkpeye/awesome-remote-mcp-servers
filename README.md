@@ -6342,6 +6342,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Déstaire](https://destaire.com) `https://destaire.com/mcp`
   [![Déstaire MCP connector](https://glama.ai/mcp/connectors/com.destaire/destaire/badges/score.svg)](https://glama.ai/mcp/connectors/com.destaire/destaire)
   🔓 - A curated guide to exceptional hotels and private stays, with editorial content and city guides.
+- [Direct Hotels](https://www.direct-hotels.com/mcp) `https://www.direct-hotels.com/api/mcp`
+  [![Direct Hotels MCP connector](https://glama.ai/mcp/connectors/com.direct-hotels/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.direct-hotels/directory)
+  🔓 - Search 425,000+ hotels worldwide and get each hotel's own booking link, with no OTA in between.
 - [Doorfarer](https://doorfarer.com) `https://doorfarer.com/mcp`
   [![Doorfarer MCP connector](https://glama.ai/mcp/connectors/com.doorfarer/doorfarer/badges/score.svg)](https://glama.ai/mcp/connectors/com.doorfarer/doorfarer)
   🔓 - Door-to-door trip search: compares every reachable airport including the ground leg, with price calendars.
