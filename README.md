@@ -2941,7 +2941,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Taiwan ETF data in English: full holdings, holding changes, distributions, fund size, mutual funds.
 - [Taiwan Futures](https://cubelv.com/en/mcp/taiwan-futures/) `https://app-api.cubelv.com/mcp/taiwan-futures`
   [![Taiwan Futures MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-futures/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-futures)
-  🔐 - Taiwan futures and options in English: TAIFEX settlement prices, open interest, option chains, VIX.
+  🔐 - Taiwan futures and options in English: TAIFEX prices, open interest, option chains, VIX.
 - [Taiwan Gold Price](https://cubelv.com/en/mcp/taiwan-gold-price/) `https://app-api.cubelv.com/mcp/taiwan-gold-price`
   [![Taiwan Gold Price MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gold-price/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gold-price)
   🔓 - Gold price in Taiwan per gram, qian, tael and ounce, the value of your gold, history and alerts.
@@ -2971,7 +2971,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Taiwan single stock and ETF futures compared with the stock price: gap, margin and history.
 - [Taiwan Stocks](https://cubelv.com/en/mcp/taiwan-stocks/) `https://app-api.cubelv.com/mcp/taiwan-stocks`
   [![Taiwan Stocks MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stocks/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stocks)
-  🔐 - Taiwan stock data in English: closing prices, flows, filings, revenue, dividends, screens, alerts.
+  🔐 - Taiwan stock data in English: prices, flows, filings, revenue, dividends, screens, alerts.
 - [Tapetide](https://tapetide.com/mcp) `https://mcp.tapetide.com/mcp`
   [![Tapetide MCP connector](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp)
   🔐 - Indian stock market research: NSE and BSE quotes, financials, 326-ratio screener, FII/DII flows, options and filings.
