@@ -1741,6 +1741,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [web3ctx](https://web3ctx.scarai.xyz) `https://mcp.scarai.xyz/mcp`
   [![web3ctx MCP connector](https://glama.ai/mcp/connectors/io.github.FarseenSh/web3ctx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.FarseenSh/web3ctx)
   🔓 - Version-true web3 context: validated integration recipes, EIPs, ABIs and contract addresses.
+- [Webhook Studio](https://webhook-studio.com/docs/mcp) `https://webhook-studio.com/mcp`
+  [![Webhook Studio MCP connector](https://glama.ai/mcp/connectors/com.webhook-studio/webhooks/badges/score.svg)](https://glama.ai/mcp/connectors/com.webhook-studio/webhooks)
+  🔓 - Capture webhooks with no account and replay them to your handler. With a free account, get types from real traffic.
 - [Webhook Toolkit](https://webhook-toolkit.com) `https://webhook-toolkit.com/mcp`
   [![Webhook Toolkit MCP connector](https://glama.ai/mcp/connectors/io.github.THE-KIPDEV/webhook-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.THE-KIPDEV/webhook-toolkit)
   🔓 - Capture, read and replay webhook deliveries, and sign or verify webhook signatures.
