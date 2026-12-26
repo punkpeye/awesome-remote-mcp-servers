@@ -5905,6 +5905,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [withHuman](https://withhuman.ai) `https://app.withhuman.ai/api/mcp/v1`
   [![withHuman MCP connector](https://glama.ai/mcp/connectors/ai.withhuman/withhuman/badges/score.svg)](https://glama.ai/mcp/connectors/ai.withhuman/withhuman)
   🔐 - Configure approval pipelines, escalation paths and teams that decide which agent tool calls need a human.
+- [Wpcare WordPress Malware Scan](https://wpcarerescue.com/en/wordpress-malware-scanner-online/) `https://wpcarerescue.com/mcp`
+  [![Wpcare WordPress Malware Scan MCP connector](https://glama.ai/mcp/connectors/com.wpcarerescue/hacked-wordpress-malware-scan/badges/score.svg)](https://glama.ai/mcp/connectors/com.wpcarerescue/hacked-wordpress-malware-scan)
+  🔓 - External scan of a public WordPress site as desktop visitor, Google mobile visitor and Googlebot: hidden redirects, SEO spam cloaking, obfuscated scripts.
 - [ZKStamp Proof-100](https://z-text.org/zkstamp-proof-100-shielded-proof-of-existence/) `https://proof.zketernity.app/mcp`
   [![ZKStamp Proof-100 MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/proof100)
   🔓 - Shielded proof-of-existence timestamps on BitcoinZ via zk-SNARKs; stamping needs a free sign-up key.
