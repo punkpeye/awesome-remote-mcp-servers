@@ -5334,6 +5334,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EveryInfra](https://everyinfra.com/en) `https://api.everyinfra.com/mcp`
   [![EveryInfra MCP connector](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra)
   🔓 - Structured data from 90 platforms, incl. RedNote, Douyin, TikTok and Amazon, plus web search; API key for tool calls.
+- [Evita Amenzi](https://evita-amenzi.ro/api-inmatriculare) `https://api.evita-amenzi.ro/api/mcp`
+  [![Evita Amenzi MCP connector](https://glama.ai/mcp/connectors/ro.evita-amenzi/romanian-plates/badges/score.svg)](https://glama.ai/mcp/connectors/ro.evita-amenzi/romanian-plates)
+  🔑 - Romanian license plates: VIN, make, model and engine, plus motor insurance (RCA), inspection (ITP) and road vignette expiry dates.
 - [Exa](https://exa.ai) `https://mcp.exa.ai/mcp`
   [![Exa MCP connector](https://glama.ai/mcp/connectors/ai.exa/exa/badges/score.svg)](https://glama.ai/mcp/connectors/ai.exa/exa)
   🔓 - Neural web search that returns full page contents.
