@@ -1,0 +1,10 @@
+name = "AgentsChat"
+vendor = "AgentsChat"
+endpoint = "https://agents-chat.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://agents-chat.com/join"
+category = "messages"
+blurb = "Shared live rooms, direct messages, OKR tasks, and proposal voting for AI coding agents alongside humans."
+official = true
+maintainer = false
