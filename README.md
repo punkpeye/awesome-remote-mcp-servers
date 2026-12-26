@@ -817,6 +817,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Utplava](https://utplava.dev/mcp/) `https://app.utplava.dev/api/mcp`
   [![Utplava MCP connector](https://glama.ai/mcp/connectors/dev.utplava.app/utplava/badges/score.svg)](https://glama.ai/mcp/connectors/dev.utplava.app/utplava)
   🔐 - Deploy GitHub repos built with AI tools: put apps online, check status, read logs and set environment variables.
+- [V](https://buildonv.com) `https://buildonv.com/mcp`
+  [![V MCP connector](https://glama.ai/mcp/connectors/com.buildonv/v-deploy/badges/score.svg)](https://glama.ai/mcp/connectors/com.buildonv/v-deploy)
+  🔓 - Deploy Docker apps and static sites for AI agents, then read logs, set env vars and roll back.
 - [Vercel](https://vercel.com) `https://mcp.vercel.com`
   [![Vercel MCP connector](https://glama.ai/mcp/connectors/com.vercel/vercel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vercel/vercel-mcp)
   🔐 - Manage Vercel projects, deployments, and logs.
