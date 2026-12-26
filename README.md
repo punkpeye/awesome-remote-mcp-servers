@@ -6369,6 +6369,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fitralo](https://fitralo.com/ai) `https://fitralo.com/mcp`
   [![Fitralo MCP connector](https://glama.ai/mcp/connectors/com.fitralo/carriers/badges/score.svg)](https://glama.ai/mcp/connectors/com.fitralo/carriers)
   🔓 - Find European road freight carriers by route, equipment and certificates, with checked contact details.
+- [Flight Scout](https://www.flightscout.fly) `https://www.flightscout.fly/mcp`
+  [![Flight Scout MCP connector](https://glama.ai/mcp/connectors/de.izlx/flight-scout/badges/score.svg)](https://glama.ai/mcp/connectors/de.izlx/flight-scout)
+  🔓 - Search live flights, lowest-fare calendars, and hidden-city deals across 10 currencies with a keyless daily trial.
 - [FlightPowers Google Flights](https://flights.flightpowers.com) `https://flights.flightpowers.com/mcp`
   [![FlightPowers Google Flights MCP connector](https://glama.ai/mcp/connectors/com.flightpowers/google-flights/badges/score.svg)](https://glama.ai/mcp/connectors/com.flightpowers/google-flights)
   🔐 - Live Google Flights fares with a price verdict, round trips, date ranges and destination lists.
