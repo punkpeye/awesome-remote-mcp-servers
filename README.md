@@ -1023,6 +1023,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Benchlight](https://benchlight.dev/) `https://benchlight.dev/mcp`
   [![Benchlight MCP connector](https://glama.ai/mcp/connectors/dev.benchlight/benchlight/badges/score.svg)](https://glama.ai/mcp/connectors/dev.benchlight/benchlight)
   🔐 - Make small business websites in your chat, save them as private drafts and publish one free on benchlight.page.
+- [blasa](https://blasa.shop/ai-agents/) `https://blasa.shop/mcp`
+  [![blasa MCP connector](https://glama.ai/mcp/connectors/shop.blasa/blasa/badges/score.svg)](https://glama.ai/mcp/connectors/shop.blasa/blasa)
+  🔓 - Create a free website for a local business from its Google Maps listing, written from its real Google reviews.
 - [btlabs Core](https://btlabs.dev) `https://btlabs.dev/api/mcp`
   [![btlabs Core MCP connector](https://glama.ai/mcp/connectors/dev.btlabs/core/badges/score.svg)](https://glama.ai/mcp/connectors/dev.btlabs/core)
   🔐 - Manage a btlabs Core site: pages, posts, media, menus, redirects and AI-discovery settings.
