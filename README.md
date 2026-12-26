@@ -4069,6 +4069,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Loomaly](https://loomaly.com) `https://loomaly.com/mcp`
   [![Loomaly MCP connector](https://glama.ai/mcp/connectors/com.loomaly/loomaly/badges/score.svg)](https://glama.ai/mcp/connectors/com.loomaly/loomaly)
   🔐 - SEO audit of every page: a ranked fix list, a fix prompt for your framework, and a re-check once the fix is live.
+- [Loomark](https://loomark.co/en/mcp) `https://app.loomark.co/api/mcp`
+  [![Loomark MCP connector](https://glama.ai/mcp/connectors/co.loomark/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.loomark/mcp)
+  🔐 - Ad spend, ROAS, conversions, store profit and tracking across Google Ads, Meta, GA4, Shopify and WooCommerce.
 - [Mador](https://mador.ai) `https://mador.ai/api/mcp`
   [![Mador MCP connector](https://glama.ai/mcp/connectors/ai.mador/mador/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mador/mador)
   🔐 - Read-only access to a Mador account: how often AI assistants name a business, and who else they name.
