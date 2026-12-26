@@ -5581,6 +5581,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StudiePoint AI](https://studiepoint.ai) `https://studiepoint.ai/api/mcp`
   [![StudiePoint AI MCP connector](https://glama.ai/mcp/connectors/ai.studiepoint/studie-point-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.studiepoint/studie-point-ai)
   🔓 - Search scholarships, convert African GPAs, check visas, match students, and estimate study costs.
+- [Substack-Radar](https://r7ai.xyz/substack) `https://r7ai.xyz/substack/api/mcp`
+  [![Substack-Radar MCP connector](https://glama.ai/mcp/connectors/io.github.R7lab/substack-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.R7lab/substack-radar)
+  🔓 - Zero-key Substack newsletter archives as cleaned Markdown, all 35 official category leaderboards, and global post and note search.
 - [Surface](https://nova-otter-delta-cloud.grok.me) `https://nova-otter-delta-cloud.grok.me/mcp`
   [![Surface MCP connector](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface/badges/score.svg)](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface)
   🔓 - preflight_url tool that unwraps short links and tells agents whether to fetch or skip a URL.
