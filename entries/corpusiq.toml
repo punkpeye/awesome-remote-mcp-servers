@@ -1,0 +1,10 @@
+name = "CorpusIQ"
+vendor = "CorpusIQ"
+endpoint = "https://mcp2.corpusiq.io/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.corpusiq.io/mcp"
+category = "business"
+blurb = "Queries 30+ connected business systems and returns source-cited answers."
+official = true
+maintainer = false
