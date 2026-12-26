@@ -2128,6 +2128,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Digital-Simon EMS](https://umweltsicherheit.org/mcp) `https://mcp.umweltsicherheit.org/mcp`
   [![Digital-Simon EMS MCP connector](https://glama.ai/mcp/connectors/org.umweltsicherheit.mcp/digital-simon-ems/badges/score.svg)](https://glama.ai/mcp/connectors/org.umweltsicherheit.mcp/digital-simon-ems)
   🔑 - Device list, live readings and history for PV, storage and meters; switching only with explicit approval.
+- [EarthBrowser](https://earthbrowser.com/agents) `https://earthbrowser.com/mcp`
+  [![EarthBrowser MCP connector](https://glama.ai/mcp/connectors/com.earthbrowser/earth/badges/score.svg)](https://glama.ai/mcp/connectors/com.earthbrowser/earth)
+  🔓 - Live weather, airports, quakes, storms, wildfires, tides, lightning, US hail/storm history, and 3D globe links.
 - [echorune](https://echorune.net) `https://echorune.net/mcp`
   [![echorune MCP connector](https://glama.ai/mcp/connectors/io.github.luoshu-echorune/echorune-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luoshu-echorune/echorune-radar)
   🔓 - Current weather, a two-hour rain curve and a rain-radar map drawn as text.
