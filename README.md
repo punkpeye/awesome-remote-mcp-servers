@@ -1811,6 +1811,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BirkinBagStock](https://birkinbagstock.com) `https://birkinbagstock.com/mcp`
   [![BirkinBagStock MCP connector](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp)
   🔓 - Independent Hermès resale index: inventory, market prices, auction calendar and results.
+- [Buysli](https://buysli.ru/mcp-info/) `https://buysli.ru/mcp`
+  [![Buysli MCP connector](https://glama.ai/mcp/connectors/ru.buysli/buysli/badges/score.svg)](https://glama.ai/mcp/connectors/ru.buysli/buysli)
+  🔓 - Cross-border shopping and customs duty calculator for ordering goods from China, US, and Europe to Russia.
 - [Cambridge China Bridge](https://camchinabridge.co.uk) `https://camchinabridge.co.uk/mcp`
   [![Cambridge China Bridge MCP connector](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing)
   🔓 - UK import duty, landed cost, anti-dumping and UK compliance checks for goods from China, plus CNY and freight planning.
@@ -2053,6 +2056,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FRCEM Mentor](https://www.frcementor.com/blog/frcem-practice-questions-claude-chatgpt) `https://www.frcementor.com/mcp`
   [![FRCEM Mentor MCP connector](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor/badges/score.svg)](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor)
   🔓 - FRCEM Final SBA exam practice for UK emergency medicine doctors: free questions marked with explanations and references.
+- [Fulfek](https://fulfek.ru/mcp-info/) `https://fulfek.ru/mcp`
+  [![Fulfek MCP connector](https://glama.ai/mcp/connectors/ru.fulfek/fulfek/badges/score.svg)](https://glama.ai/mcp/connectors/ru.fulfek/fulfek)
+  🔓 - Academic writing guide, GOST formatting checks, and university thesis planning for Russian students.
 - [GraphChinese](https://graphchinese.com/?utm_source=awesome-remote-mcp-servers&utm_medium=listing&utm_campaign=mcp-directory) `https://graphchinese.com/mcp`
   [![GraphChinese MCP connector](https://glama.ai/mcp/connectors/com.graphchinese/chinese-dictionary-grammar/badges/score.svg)](https://glama.ai/mcp/connectors/com.graphchinese/chinese-dictionary-grammar)
   🔓 - Chinese dictionary and grammar: word lookup, text segmentation with HSK level, 195 grammar points.
@@ -2092,6 +2098,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Szkoły PL (szkoly-mcp)](https://szkoly.compabase.com) `https://szkoly.compabase.com/mcp`
   [![Szkoły PL (szkoly-mcp) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/szkoly-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/szkoly-mcp)
   🔓 - Polish schools and kindergartens from the official register, with per-school exam and matura results vs averages.
+- [Vuzli](https://vuzli.ru/mcp-info/) `https://vuzli.ru/mcp`
+  [![Vuzli MCP connector](https://glama.ai/mcp/connectors/ru.vuzli/vuzli/badges/score.svg)](https://glama.ai/mcp/connectors/ru.vuzli/vuzli)
+  🔓 - Russian university admissions catalog: compare EGE passing scores, tuition fees, and deadlines.
 - [Was ist MCP?](https://was-ist-mcp.ch) `https://mcp.was-ist-mcp.ch/mcp`
   [![Was ist MCP? MCP connector](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server/badges/score.svg)](https://glama.ai/mcp/connectors/ch.was-ist-mcp.mcp/was-ist-mcp-demo-server)
   🔓 - German-language MCP explainer for non-technical readers: search and read was-ist-mcp.ch. Optional OAuth login.
@@ -3389,6 +3398,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [NaimSpot](https://naimspot.ru/mcp-info/) `https://naimspot.ru/mcp`
+  [![NaimSpot MCP connector](https://glama.ai/mcp/connectors/ru.naimspot/naimspot/badges/score.svg)](https://glama.ai/mcp/connectors/ru.naimspot/naimspot)
+  🔓 - Verified Russian job openings and shift-work vacancies aggregated across direct employers.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -3720,6 +3732,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [klaro.legal](https://klaro.legal/en-us/embed-widget) `https://klaro.legal/api/mcp`
   [![klaro.legal MCP connector](https://glama.ai/mcp/connectors/legal.klaro/document-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/legal.klaro/document-explainer)
   🔓 - Explains contracts, official letters and tax assessments clause by clause in plain language; not legal advice.
+- [LakiTender](https://lakitender.ru/instrumenty) `https://lakitender.ru/mcp`
+  [![LakiTender MCP connector](https://glama.ai/mcp/connectors/ru.lakitender/lakitender/badges/score.svg)](https://glama.ai/mcp/connectors/ru.lakitender/lakitender)
+  🔓 - Search Russian public tenders (44-FZ / 223-FZ), check procurement rules, and calculate bid security.
 - [Lebanese Legislation](https://lebaneselegislation.com/ai/) `https://lebaneselegislation.com/mcp`
   [![Lebanese Legislation MCP connector](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lebaneselegislation/mcp)
   🔓 - Lebanese laws, articles, court rulings and Official Gazette issues since 1904, in Arabic and French, verbatim.
@@ -4954,6 +4969,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Isto Intents](https://istointents.com/assistants/) `https://istointents.com/mcp`
   [![Isto Intents MCP connector](https://glama.ai/mcp/connectors/com.istointents/intents/badges/score.svg)](https://glama.ai/mcp/connectors/com.istointents/intents)
   🔓 - Private standing purchase intents: a portal watches used-car and home listings (SK/CZ), notifies you.
+- [Klyuchgrad](https://klyuchgrad.ru/mcp-info/) `https://klyuchgrad.ru/mcp`
+  [![Klyuchgrad MCP connector](https://glama.ai/mcp/connectors/ru.klyuchgrad/klyuchgrad/badges/score.svg)](https://glama.ai/mcp/connectors/ru.klyuchgrad/klyuchgrad)
+  🔓 - Compare Russian new-build residential complexes, developer reliability, prices, and delivery timelines.
 - [Kolmo Construction](https://www.kolmo.io/developers) `https://www.kolmo.io/mcp`
   [![Kolmo Construction MCP connector](https://glama.ai/mcp/connectors/io.kolmo/kolmo-construction/badges/score.svg)](https://glama.ai/mcp/connectors/io.kolmo/kolmo-construction)
   🔓 - WA permit rules for 80+ cities, parcel zoning, contractor license checks and Seattle cost estimates.
