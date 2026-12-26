@@ -1073,6 +1073,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LetX](https://letx.app/mcp/) `https://api.letx.app/mcp`
   [![LetX MCP connector](https://glama.ai/mcp/connectors/app.letx/letx/badges/score.svg)](https://glama.ai/mcp/connectors/app.letx/letx)
   🔐 - Write LaTeX from 1,000+ journal, thesis and CV templates and compile to PDF with the build log.
+- [Libretto](https://librettocms.com/agents) `https://librettocms.com/api/mcp`
+  [![Libretto MCP connector](https://glama.ai/mcp/connectors/io.github.InnestiDigital/libretto/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.InnestiDigital/libretto)
+  🔐 - Agent-first CMS for W3C DTCG websites and CMYK PDF/X-4 print canvases with 8 tools, previews and undo.
 - [Manulyx](https://manulyx.com/connectors) `https://manulyx.com/api/mcp`
   [![Manulyx MCP connector](https://glama.ai/mcp/connectors/com.manulyx/manulyx/badges/score.svg)](https://glama.ai/mcp/connectors/com.manulyx/manulyx)
   🔐 - Online LaTeX editor: start papers in journal templates, edit, cite by DOI and compile to PDF.
