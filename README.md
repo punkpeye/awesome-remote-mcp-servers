@@ -5895,6 +5895,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Check MCP servers, skills and packages before install: field reports, skill scans and AI trap data.
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
+- [Valid8](https://quicksilveralgo.com/valid8) `https://quicksilveralgo.com/mcp`
+ [![Valid8 MCP connector](https://glama.ai/mcp/connectors/io.github.TyFuGotchu/valid8/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TyFuGotchu/valid8)
+  🔓 - Neutral live health checks and check-before-paying for ERC-8004 AI agents on Base (free MCP reads; never holds funds).
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
 - [vuln-intel](https://vulntel.com) `https://mcp.rozetyp.com/mcp`
   [![vuln-intel MCP connector](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel)
