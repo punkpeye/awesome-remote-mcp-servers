@@ -6265,6 +6265,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SavantCat Answers](https://savantcat.cn/mcp/) `https://savantcat.cn/mcp`
   [![SavantCat Answers MCP connector](https://glama.ai/mcp/connectors/cn.savantcat/answers/badges/score.svg)](https://glama.ai/mcp/connectors/cn.savantcat/answers)
   🔓 - China's GB/T 47746-2026 AI customer-service standard: clause Q&A, self-check list and filing rules.
+- [Squid Support](https://squidsupport.ai/docs/reference/settings-ai-apps/) `https://mcp.squidsupport.ai/mcp`
+  [![Squid Support MCP connector](https://glama.ai/mcp/connectors/ai.squidsupport/squid-support/badges/score.svg)](https://glama.ai/mcp/connectors/ai.squidsupport/squid-support)
+  🔐 - Look up and, with change access, update data in a Squid Support workspace, the AI helpdesk for Shopify stores.
 - [WorkWing](https://www.workwing.io/developers) `https://api.workwing.io/mcp`
   [![WorkWing MCP connector](https://glama.ai/mcp/connectors/io.workwing/workwing/badges/score.svg)](https://glama.ai/mcp/connectors/io.workwing/workwing)
   🔐 - Field service jobs: find customers and engineers, read the schedule, create and book jobs, and add notes.
