@@ -4134,6 +4134,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Postbox Services Email Tools](https://postboxservices.com/mcp/) `https://mcp.postboxservices.com/mcp`
   [![Postbox Services MCP connector](https://glama.ai/mcp/connectors/com.postboxservices/postbox-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.postboxservices/postbox-tools)
   🔓 - Live email checks: 24 blacklists, spoofing/BEC grade, URL redirect tracing, full email spam tests, domain age and WHOIS.
+- [Programmable Contact](https://programmable.contact/integrations/mcp) `https://programmable.contact/api/mcp`
+  [![Programmable Contact MCP connector](https://glama.ai/mcp/connectors/contact.programmable/programmable-contact/badges/score.svg)](https://glama.ai/mcp/connectors/contact.programmable/programmable-contact)
+  🔑 - Consent-first email audience: find contacts, check consent, read reports, and draft campaigns a person sends.
 - [Proxy](https://useproxy.dev) `https://mcp.useproxy.dev/mcp`
   [![Proxy MCP connector](https://glama.ai/mcp/connectors/dev.useproxy/proxy/badges/score.svg)](https://glama.ai/mcp/connectors/dev.useproxy/proxy)
   🔐 - Search Meta, Google, LinkedIn and TikTok ad libraries for competitor ads, creatives and transcripts.
