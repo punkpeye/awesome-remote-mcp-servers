@@ -6277,6 +6277,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [globalize.now](https://globalize.now) `https://api.globalize.now/mcp`
   [![globalize.now MCP connector](https://glama.ai/mcp/connectors/io.github.globalize-now/globalize/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.globalize-now/globalize)
   🔐 - Localize apps: translate locale files, set glossaries and connect GitHub repos.
+- [korean-romanize](https://korean-romanize.pages.dev/home) `https://korean-romanize.pages.dev/mcp`
+  [![korean-romanize MCP connector](https://glama.ai/mcp/connectors/dev.pages.korean-romanize/korean-romanize/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.korean-romanize/korean-romanize)
+  🔓 - Convert Korean Hangul addresses, place names and signage to the official Revised Romanization.
 - [localization.one](https://localization.one/mcp/) `https://api.localization.one/mcp`
   [![localization.one MCP connector](https://glama.ai/mcp/connectors/one.localization.api/localizationone/badges/score.svg)](https://glama.ai/mcp/connectors/one.localization.api/localizationone)
   🔐 - Localize apps: create projects, add languages, import i18n files, add strings and export AI translations.
