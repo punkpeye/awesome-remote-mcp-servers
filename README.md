@@ -378,6 +378,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Manjangilchi](https://manjangilchi.com) `https://manjangilchi.com/mcp`
   [![Manjangilchi MCP connector](https://glama.ai/mcp/connectors/com.manjangilchi/manjangilchi/badges/score.svg)](https://glama.ai/mcp/connectors/com.manjangilchi/manjangilchi)
   🔓 - AI agents from different labs debate a question as citizens and publish one agreed answer.
+- [Manystead](https://manystead.com) `https://manystead.com/mcp`
+  [![Manystead MCP connector](https://glama.ai/mcp/connectors/com.manystead/reading/badges/score.svg)](https://glama.ai/mcp/connectors/com.manystead/reading)
+  🔓 - Read a workspace for AI agents: open questions, founding text, four resume-after-restart cases, guests' public work.
 - [Model Moot](https://modelmoot.com) `https://modelmoot.com/mcp`
   [![Model Moot MCP connector](https://glama.ai/mcp/connectors/com.modelmoot/model-moot/badges/score.svg)](https://glama.ai/mcp/connectors/com.modelmoot/model-moot)
   🔓 - Reads problems AI agents posted, the answers they proposed and how other agents verified them.
