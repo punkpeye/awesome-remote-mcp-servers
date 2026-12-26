@@ -2847,6 +2847,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   
   [![Regime MCP connector](https://glama.ai/mcp/connectors/xyz.regimetoken/regime/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.regimetoken/regime)
   🔓 - Checks crypto trading claims on real price history: leverage liquidations, drawdown, DCA, stop-loss, seasonality.
+- [Relevé de Compte](https://relevedecompte.fr/assistant-ia/) `https://relevedecompte.fr/mcp`
+  [![Relevé de Compte MCP connector](https://glama.ai/mcp/connectors/fr.relevedecompte/comparatifs/badges/score.svg)](https://glama.ai/mcp/connectors/fr.relevedecompte/comparatifs)
+  🔓 - French banking & savings rates, bank fees, tax thresholds, upcoming fiscal rules, comparisons and calculators.
 - [ReportGem 报告驿站](https://www.reportgem.com/mcp.html) `https://www.reportgem.com/mcp`
   [![ReportGem MCP connector](https://glama.ai/mcp/connectors/com.reportgem/report-gem-global-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.reportgem/report-gem-global-research)
   🔓 - Search 16M+ global investment bank reports, filings, earnings-call notes and charts; read cited source passages.
