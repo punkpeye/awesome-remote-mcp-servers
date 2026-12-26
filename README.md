@@ -6191,6 +6191,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PinnFeed](https://pinnfeed.io/docs/mcp) `https://pinnfeed.io/mcp`
   [![PinnFeed MCP connector](https://glama.ai/mcp/connectors/io.github.pinnfeed/odds/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pinnfeed/odds)
   🔓 - Live and prematch Pinnacle odds, no-vig fair prices, price drops and closing lines; calls need a free API key.
+- [ProStandings](https://www.prostandings.com) `https://www.prostandings.com/mcp`
+  [![ProStandings MCP connector](https://glama.ai/mcp/connectors/com.prostandings/prostandings/badges/score.svg)](https://glama.ai/mcp/connectors/com.prostandings/prostandings)
+  🔓 - Live NFL, NBA, MLB & NHL standings across 124 franchises with official multi-team tiebreakers, magic numbers, reverse draft order, and archives since 1946.
 - [Race Results](https://raceresultsapp.com/mcp-server) `https://raceresultsapp.com/mcp`
   [![Race Results MCP connector](https://glama.ai/mcp/connectors/io.github.manuelescrig/raceresults-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.manuelescrig/raceresults-mcp)
   🔓 - MotoGP, Moto2 and Moto3 standings, race results, calendar and session times, rider profiles, live timing and news.
