@@ -1814,6 +1814,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cambridge China Bridge](https://camchinabridge.co.uk) `https://camchinabridge.co.uk/mcp`
   [![Cambridge China Bridge MCP connector](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing)
   🔓 - UK import duty, landed cost, anti-dumping and UK compliance checks for goods from China, plus CNY and freight planning.
+- [CartMavo Coupons](https://cartmavo.com) `https://mcp.cartmavo.com/mcp`
+  [![CartMavo Coupons MCP connector](https://glama.ai/mcp/connectors/com.cartmavo/coupons/badges/score.svg)](https://glama.ai/mcp/connectors/com.cartmavo/coupons)
+  🔓 - Coupon codes tested at real US store checkouts, with last-tested dates; compare stores and check a code.
 - [CartViral](https://cartviral.com/mcp) `https://app.cartviral.com/mcp`
   [![CartViral MCP connector](https://glama.ai/mcp/connectors/com.cartviral/cartviral/badges/score.svg)](https://glama.ai/mcp/connectors/com.cartviral/cartviral)
   🔐 - Import store products, generate TikTok and Reels product clips, get download links, join brand affiliate offers.
