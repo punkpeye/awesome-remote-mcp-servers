@@ -2134,6 +2134,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Elecz](https://elecz.com) `https://elecz.com/mcp`
   [![Elecz MCP connector](https://glama.ai/mcp/connectors/com.elecz/elecz/badges/score.svg)](https://glama.ai/mcp/connectors/com.elecz/elecz)
   🔓 - Real-time electricity prices, cheapest hours and contract comparison across 40+ countries and 100+ market zones.
+- [EUDR GeoJSON Compliance Validator](https://apify.com/nathanmyers/eudr-geojson-compliance-validator) `https://mcp.apify.com/?tools=nathanmyers/eudr-geojson-compliance-validator`
+  [![EUDR GeoJSON Compliance Validator MCP connector](https://glama.ai/mcp/connectors/io.github.NatanMyers/eudr-geojson-compliance-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.NatanMyers/eudr-geojson-compliance-mcp)
+  🔐 - Validate EU Deforestation Regulation TRACES GeoJSON polygons, topology, and compliance readiness.
 - [FindEnergyRates](https://findenergyrates.com) `https://findenergyrates.com/mcp`
   [![FindEnergyRates MCP connector](https://glama.ai/mcp/connectors/com.findenergyrates/electricity-rates/badges/score.svg)](https://glama.ai/mcp/connectors/com.findenergyrates/electricity-rates)
   🔐 - Live US retail electricity plans and price-to-compare rates by utility or ZIP; free key by email.
@@ -5108,6 +5111,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Electronics Architect](https://electronics-architect.com/developers) `https://electronics-architect.com/mcp`
   [![Electronics Architect MCP connector](https://glama.ai/mcp/connectors/com.electronics-architect/electronics-architect/badges/score.svg)](https://glama.ai/mcp/connectors/com.electronics-architect/electronics-architect)
   🔐 - Solves DC/DC power trees with real parts: each rail's current, efficiency, dissipation and tolerance corners.
+- [EU CTIS Clinical Trials](https://apify.com/nathanmyers/eu-ctis-clinical-trials) `https://mcp.apify.com/?tools=nathanmyers/eu-ctis-clinical-trials`
+  [![EU CTIS Clinical Trials MCP connector](https://glama.ai/mcp/connectors/io.github.NatanMyers/eu-ctis-clinical-trials-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.NatanMyers/eu-ctis-clinical-trials-mcp)
+  🔐 - Search and retrieve public European Union CTIS clinical trials, sponsors, conditions, and trial status.
 - [FateTell](https://fatetell.com/mcp) `https://mcp.fatetell.com/mcp`
   [![FateTell MCP connector](https://glama.ai/mcp/connectors/com.fatetell/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fatetell/mcp)
   🔓 - Chinese astrology computed by FateTell's own BaZi engine: cast charts, check the Chinese almanac, open saved charts.
@@ -5396,6 +5402,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [IntelliFin B2B Permits & Form D Signal](https://tools.intellifin.org/signal-pipeline) `https://mcp.apify.com/?tools=intellifin-data/us-building-permits-mcp,intellifin-data/texas-business-permits-mcp,intellifin-data/sec-form-d-kyb-mcp`
   [![IntelliFin B2B Permits & Form D Signal MCP connector](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows)
   🔐 - Query US commercial building permits, TX sales tax and TDLR leads, and SEC Form D KYB filings.
+- [Israel Government Tenders & Companies KYB](https://natanmyers.github.io/apify-mcp-portfolio/) `https://mcp.apify.com/?tools=nathanmyers/israel-gov-tenders-api,nathanmyers/israel-companies-kyb-api`
+  [![Israel Government Tenders & Companies KYB MCP connector](https://glama.ai/mcp/connectors/io.github.NatanMyers/israel-tenders-kyb-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.NatanMyers/israel-tenders-kyb-mcp)
+  🔐 - Search Israeli government tenders (mr.gov.il) and run Companies Registrar KYB checks (data.gov.il).
 - [JobsPipe](https://docs.jobspipe.dev/ai-agents/mcp) `https://mcp.jobspipe.dev/mcp`
   [![JobsPipe MCP connector score](https://glama.ai/mcp/connectors/dev.jobspipe/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.jobspipe/mcp)
   🔐 - Search live jobs from 30+ boards and ATS feeds, read full postings, and save searches to catch new matches.
@@ -5697,6 +5706,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ChainK9](https://api.chaink9.com) `https://api.chaink9.com/mcp`
   [![ChainK9 MCP connector](https://glama.ai/mcp/connectors/com.chaink9/chaink9/badges/score.svg)](https://glama.ai/mcp/connectors/com.chaink9/chaink9)
   🔓 - Tests tokens on BNB Chain, Ethereum, Base and Arc for honeypots and hidden taxes by trading on a fork; paid via x402.
+- [Cloud & AI Crawler IP Lookup](https://apify.com/nathanmyers/cloud-ai-crawler-ip-lookup) `https://mcp.apify.com/?tools=nathanmyers/cloud-ai-crawler-ip-lookup`
+  [![Cloud & AI Crawler IP Lookup MCP connector](https://glama.ai/mcp/connectors/io.github.NatanMyers/cloud-ai-crawler-ip-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.NatanMyers/cloud-ai-crawler-ip-mcp)
+  🔐 - Identify cloud provider and AI crawler IP ranges with ASN, provider, and bot verification lookup.
 - [CRAForge](https://craforge.eu) `https://craforge.eu/mcp`
   [![CRAForge MCP connector](https://glama.ai/mcp/connectors/eu.craforge/craforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/eu.craforge/craforge-mcp)
   🔓 - EU Cyber Resilience Act SBOM validator (CycloneDX, SPDX, BSI TR-03183-2 v2.1.0), ENISA EUVD, and CSAF VEX tools.
