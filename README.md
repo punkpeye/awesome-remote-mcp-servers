@@ -4086,6 +4086,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Maqui Analytics](https://somosmaqui.com/) `https://app.somosmaqui.com/api/mcp`
   [![Maqui Analytics MCP connector](https://glama.ai/mcp/connectors/io.github.luis-fuentes/maqui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luis-fuentes/maqui)
   🔐 - Read-only marketing analytics for client accounts, with a public synthetic demo via approved OAuth clients.
+- [MediaOS](https://mediabuyingos.com/mcp/) `https://app.mediabuyingos.com/api/mcp`
+  [![MediaOS MCP connector](https://glama.ai/mcp/connectors/com.mediabuyingos.app/media-os-facebook-meta-ads-and-cpa-tracker-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mediabuyingos.app/media-os-facebook-meta-ads-and-cpa-tracker-mcp)
+  🔐 - Automate Meta Ads with per-account mobile SOCKS5 IP rotation, 2-phase launches, and Keitaro/Skro CPA attribution.
 - [Mencoro](https://mencoro.com) `https://api.mencoro.com/mcp`
   [![Mencoro MCP connector](https://glama.ai/mcp/connectors/com.mencoro/mencoro/badges/score.svg)](https://glama.ai/mcp/connectors/com.mencoro/mencoro)
   🔐 - Track brand rank, mentions, sentiment and Share of Voice in ChatGPT, Perplexity and Google AI answers.
