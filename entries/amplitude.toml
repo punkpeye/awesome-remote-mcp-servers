@@ -1,0 +1,9 @@
+name = "Amplitude"
+vendor = "Amplitude"
+endpoint = "https://mcp.amplitude.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://amplitude.com/docs/amplitude-ai/amplitude-mcp"
+category = "analytics"
+blurb = "Queries and creates charts, dashboards and cohorts in Amplitude."
+official = true

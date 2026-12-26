@@ -1,0 +1,9 @@
+name = "Asana"
+vendor = "Asana"
+endpoint = "https://mcp.asana.com/v2/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developers.asana.com/docs/using-asanas-mcp-server"
+category = "projects"
+blurb = "Tasks, projects and status updates in Asana."
+official = true

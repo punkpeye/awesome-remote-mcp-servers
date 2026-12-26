@@ -1,0 +1,9 @@
+name = "Buildkite"
+vendor = "Buildkite"
+endpoint = "https://mcp.buildkite.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://buildkite.com/docs/apis/mcp-server"
+category = "code"
+blurb = "Build status, logs and test failures from Buildkite pipelines."
+official = true

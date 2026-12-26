@@ -1,0 +1,9 @@
+name = "Canva"
+vendor = "Canva"
+endpoint = "https://mcp.canva.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.canva.dev/docs/apps/mcp/"
+category = "design"
+blurb = "Creates, finds, edits and exports designs in Canva."
+official = true

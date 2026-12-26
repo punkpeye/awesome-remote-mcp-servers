@@ -1,0 +1,9 @@
+name = "Apify"
+vendor = "Apify"
+endpoint = "https://mcp.apify.com"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.apify.com/mcp"
+category = "search"
+blurb = "Runs tools from the Apify Store and returns their data."
+official = true

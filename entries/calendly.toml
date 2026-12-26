@@ -1,0 +1,9 @@
+name = "Calendly"
+vendor = "Calendly"
+endpoint = "https://mcp.calendly.com"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developer.calendly.com/docs/mcp/calendly-mcp-server"
+category = "messages"
+blurb = "Event types, availability and meetings in Calendly."
+official = true
