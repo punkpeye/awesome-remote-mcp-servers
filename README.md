@@ -6250,6 +6250,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Write, organize, measure and restyle a HelpCenter.io help center: articles, categories, analytics and design.
 - [Intercom](https://intercom.com) `https://mcp.intercom.com/mcp`
   🔐 - Search Intercom conversations, contacts, and help-center articles.
+-   [ManyInbox](https://getmanyinbox.com) `https://app.getmanyinbox.com/api/mcp`
+    [![ManyInbox MCP connector](https://glama.ai/mcp/connectors/com.getmanyinbox/manyinbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.getmanyinbox/manyinbox)
+    🔑 - One support inbox for any email address across all your projects; draft replies and send only with approval.
 - [NexTool MCP for GLPI](https://nextoolsolutions.com/mcp) `https://mcp.nextoolsolutions.com/mcp`
   [![NexTool MCP for GLPI MCP connector](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi/badges/score.svg)](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi)
   🔐 - Search, create and update GLPI tickets, ITIL problems and changes, assets and knowledge base.
