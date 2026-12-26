@@ -6285,6 +6285,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [Atlavoy](https://atlavoy.com/for-agents) `https://atlavoy.com/api/mcp`
+  [![Atlavoy MCP connector](https://glama.ai/mcp/connectors/com.atlavoy/atlavoy-southeast-asia-marine-and-dive-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.atlavoy/atlavoy-southeast-asia-marine-and-dive-mcp)
+  🔓 - Southeast Asia small-group snorkeling, PADI/AIDA courses, 4K filming, 12-month monsoon visibility and quotes.
 - [Seoulpin](https://seoulpin.com/booking-help/) `https://seoulpin.com/mcp`
   [![Seoulpin MCP connector](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge/badges/score.svg)](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge)
   🔓 - Free Seoul local guide, open pharmacy finder, live Naver itinerary checker, and Korean booking concierge.
