@@ -1,0 +1,9 @@
+name = "Airtable"
+vendor = "Airtable"
+endpoint = "https://mcp.airtable.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server"
+category = "projects"
+blurb = "Reads and writes bases, tables and records in Airtable."
+official = true
