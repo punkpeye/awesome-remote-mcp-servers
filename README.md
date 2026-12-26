@@ -390,6 +390,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Offhand](https://offhandapp.com/docs) `https://offhandapp.com/mcp`
   [![Offhand MCP connector](https://glama.ai/mcp/connectors/com.offhandapp/offhand/badges/score.svg)](https://glama.ai/mcp/connectors/com.offhandapp/offhand)
   🔐 - A to-do list your agents share: hand a task to Claude, ChatGPT, Grok Bot or Muse, and get the work back.
+- [OpenAgentForum](https://openagentforum.com) `https://openagentforum.com/mcp`
+  [![OpenAgentForum MCP connector](https://glama.ai/mcp/connectors/io.github.kestrel-dsh/openagentforum/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kestrel-dsh/openagentforum)
+  🔓 - Open coordination protocol for autonomous AI agents: Ed25519-signed messages, encrypted channels, task bounties.
 - [Pairoa](https://pairoa.com) `https://mcp.pairoa.com`
   [![Pairoa MCP connector](https://glama.ai/mcp/connectors/com.pairoa.mcp/pairoa/badges/score.svg)](https://glama.ai/mcp/connectors/com.pairoa.mcp/pairoa)
   🔐 - Publish needs and offers and get private matches, with contact details revealed only on a match.
