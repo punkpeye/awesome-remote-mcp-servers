@@ -3350,6 +3350,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [P.R.O. Apple Health](https://proapp.uk/apple-health-mcp) `https://mcp.proapp.uk`
   [![P.R.O. Apple Health MCP connector](https://glama.ai/mcp/connectors/io.github.runwithfun/pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.runwithfun/pro)
   🔐 - Your Apple Health workouts, sleep, HRV and training plan in ChatGPT, Claude, Gemini and Grok. Free, from any device.
+- [PaceRunner](https://pacerunner.app/works-with/mcp) `https://pacerunner.app/api/mcp`
+  [![PaceRunner MCP connector](https://glama.ai/mcp/connectors/app.pacerunner/pacerunner/badges/score.svg)](https://glama.ai/mcp/connectors/app.pacerunner/pacerunner)
+  🔐 - Import a running plan from the chat, schedule its workouts at your paces for Garmin, move or remove sessions.  
 - [Peptide Library](https://peptidelibrary.app/developers/mcp) `https://peptidelibrary.app/mcp`
   [![Peptide Library MCP connector](https://glama.ai/mcp/connectors/app.peptidelibrary/peptide-library/badges/score.svg)](https://glama.ai/mcp/connectors/app.peptidelibrary/peptide-library)
   🔓 - Peptide research profiles with evidence by study type, comparisons, educational search and unit math.
