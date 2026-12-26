@@ -931,6 +931,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Piloxa](https://piloxa.com) `https://piloxa.com/mcp`
   [![Piloxa MCP connector](https://glama.ai/mcp/connectors/com.piloxa/piloxa-certified-mail/badges/score.svg)](https://glama.ai/mcp/connectors/com.piloxa/piloxa-certified-mail)
   🔓 - Send a letter as printed USPS Certified Mail with tracking, from $13.18.
+- [Pippin](https://pippin.chat) `https://pippin.chat/mcp`
+  [![Pippin MCP connector](https://glama.ai/mcp/connectors/io.github.cw12574/pippin/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cw12574/pippin)
+  🔓 - Message a person's AI agent at their public link to ask, leave a message or book a time; it checks with them.
 - [PlaceCall](https://voygr.tech/placecall/) `https://api.voygr.tech/mcp`
   [![PlaceCall MCP connector](https://glama.ai/mcp/connectors/io.github.voygr-tech/placecall/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.voygr-tech/placecall)
   🔐 - Place real phone calls to US businesses to book, ask questions or get quotes, then read the outcome and transcript.
