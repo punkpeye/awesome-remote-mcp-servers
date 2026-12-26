@@ -6738,6 +6738,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SheetRender](https://sheetrender.com/docs/chatgpt-and-claude) `https://mcp.sheetrender.com/mcp`
   [![SheetRender MCP connector](https://glama.ai/mcp/connectors/io.github.sheetrender/sheetrender-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sheetrender/sheetrender-mcp)
   🔓 - Fills built-in certificate, letter, receipt and offer-letter templates from rows, one PDF per row.
+- [SmarterForm](https://www.smarterform.dev/mcp) `https://www.smarterform.dev/api/mcp/public`
+  [![SmarterForm MCP connector](https://glama.ai/mcp/connectors/io.github.nicolasborrazas/smarterform/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nicolasborrazas/smarterform)
+  🔓 - Create a working web form for a site; the owner claims it later with a link.
 - [specgit](https://specgit.com/mcp) `https://specgit.com/api/agent`
   [![specgit MCP connector](https://glama.ai/mcp/connectors/com.specgit/docs-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.specgit/docs-agent)
   🔐 - Collaborate live on GitHub Markdown docs, Canvas boards, and Bases: edit, suggest, comment, and publish.
