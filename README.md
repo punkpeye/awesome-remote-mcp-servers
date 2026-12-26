@@ -1778,6 +1778,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [A2ABulk Wholesale](https://a2abulk.com) `https://a2abulk.com/mcp`
   [![A2ABulk Wholesale MCP connector](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp)
   🔓 - Search 80+ factory master-carton wholesale lots, compare 4PX DDP freight, lock 72h quotes and issue Proforma Invoices.
+- [Achadinho](https://github.com/alexgurrao/achadinho-mcp) `https://ofertasachadinhos.com.br/mcp`
+  [![Achadinho MCP connector](https://glama.ai/mcp/connectors/br.com.ofertasachadinhos/achadinho/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.ofertasachadinhos/achadinho)
+  🔓 - Search and compare real products and prices across Brazilian marketplaces and stores (11 read-only tools).
 - [AgentXray](https://agentxray.ai) `https://agentxray.ai/api/mcp`
   [![AgentXray MCP connector](https://glama.ai/mcp/connectors/ai.agentxray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentxray/mcp)
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
@@ -4963,6 +4966,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kvartiry-Phuket](https://kvartiry-phuket.com/otkrytye-dannye/#english) `https://kvartiry-phuket.com/mcp`
   [![Kvartiry-Phuket MCP connector](https://glama.ai/mcp/connectors/com.kvartiry-phuket/phuket/badges/score.svg)](https://glama.ai/mcp/connectors/com.kvartiry-phuket/phuket)
   🔓 - Russian-language Phuket property guides, districts, asking prices and condo assessment rates, plus weather and beaches.
+- [Leilão de Imóveis Brasil](https://github.com/alexgurrao/leilao-de-imoveis-brasil-mcp) `https://leilaodeimoveisbr.com.br/mcp`
+  [![Leilão de Imóveis Brasil MCP connector](https://glama.ai/mcp/connectors/br.com.leilaodeimoveisbr/leilao-de-imoveis-brasil/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.leilaodeimoveisbr/leilao-de-imoveis-brasil)
+  🔓 - Search real properties at auction in Brazil with current bids, discounts, deadlines and official auctioneer links (5 read-only tools).
 - [LenDb.ai](https://lendb.ai/developers) `https://lendb.ai/mcp`
   [![LenDb.ai MCP connector](https://glama.ai/mcp/connectors/ai.lendb/lendb/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lendb/lendb)
   🔓 - Find US mortgage loan officers by loan type, place and language, with sourced, dated facts.
