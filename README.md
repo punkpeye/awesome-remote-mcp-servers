@@ -681,6 +681,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Monito](https://www.monito.dev/docs/mcp) `https://www.monito.dev/api/mcp`
   [![Monito MCP connector](https://glama.ai/mcp/connectors/dev.monito/monito/badges/score.svg)](https://glama.ai/mcp/connectors/dev.monito/monito)
   🔐 - Tests a web app in a real browser from plain English; returns pass, fail or cannot verify with screenshots and logs.
+- [ogcut](https://ogcut.rjdp.space) `https://ogcut.rjdp.space/mcp`
+  [![ogcut MCP connector](https://glama.ai/mcp/connectors/space.rjdp/ogcut/badges/score.svg)](https://glama.ai/mcp/connectors/space.rjdp/ogcut)
+  🔓 - Screenshot a page, make 1200x630 OG images and check link previews; an API key unlocks the tools.
 
 - [pilotfish](https://pilotfish.gai.ventures) `https://pilotfish-be.gai.ventures/mcp`
   [![pilotfish MCP connector](https://glama.ai/mcp/connectors/io.github.gAI-ventures/pilotfish-managed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gAI-ventures/pilotfish-managed)
