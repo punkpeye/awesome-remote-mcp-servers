@@ -2585,7 +2585,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Token safety verdicts, Aave and Morpho liquidation risk for any wallet, and verdict-gated swaps on EVM and Solana.
 - [Guhang A-Share Intraday Feature MCP](https://guhang123.com/mcp-guide) `https://guhang123.com/mcp`
   [![Guhang MCP connector](https://glama.ai/mcp/connectors/com.guhang123/guhang/badges/score.svg)](https://glama.ai/mcp/connectors/com.guhang123/guhang)
-  🔐 - Read-only A-share intraday feature layer: 50 tools, 8 packs, seal lifecycle, sentiment and market data.
+  🔐 - Read-only A-share intraday feature layer: 55 tools, 10 packs, seal lifecycle, sentiment and market data.
 - [HesapNokta](https://www.hesapnokta.com) `https://www.hesapnokta.com/mcp`
   [![HesapNokta MCP connector](https://glama.ai/mcp/connectors/io.github.omercebeci/hesapnokta/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omercebeci/hesapnokta)
   🔓 - Turkish salary, severance, tax, rent, loan, exam and date calculators using current official rates.
