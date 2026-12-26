@@ -1886,6 +1886,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Make Parts Now](https://makepartsnow.com/developers) `https://makepartsnow.com/mcp`
   [![Make Parts Now MCP connector](https://glama.ai/mcp/connectors/com.makepartsnow/manufacturing/badges/score.svg)](https://glama.ai/mcp/connectors/com.makepartsnow/manufacturing)
   🔓 - Quote and order custom 3D printed and CNC machined parts from CAD files: SLS, FDM, aluminum and brass, US shipping.
+- [Master AI Labs Store](https://masterailabs.com/store) `https://masterailabs.com/api/mcp`
+  [![Master AI Labs Store MCP connector](https://glama.ai/mcp/connectors/com.masterailabs/store/badges/score.svg)](https://glama.ai/mcp/connectors/com.masterailabs/store)
+  🔓 - Read-only facts of a small US store: services, prices, sourcing terms and how to pay in USDC. A person reviews requests.
 - [McClipFace](https://mcclipface.com) `https://mcclipface.com/mcp`
   [![McClipFace MCP connector](https://glama.ai/mcp/connectors/co.getclippy/clippy/badges/score.svg)](https://glama.ai/mcp/connectors/co.getclippy/clippy)
   🔓 - Free coupon code lookup for AI assistants. Finds live promo codes for 1,300+ online stores before checkout.
