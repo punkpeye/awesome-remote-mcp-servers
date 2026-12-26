@@ -5334,6 +5334,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EveryInfra](https://everyinfra.com/en) `https://api.everyinfra.com/mcp`
   [![EveryInfra MCP connector](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra)
   🔓 - Structured data from 90 platforms, incl. RedNote, Douyin, TikTok and Amazon, plus web search; API key for tool calls.
+- [Evita Multe](https://evita-multe.it/en/italian-license-plate-api) `https://api.evita-multe.it/mcp`
+  [![Evita Multe MCP connector](https://glama.ai/mcp/connectors/it.evita-multe/italian-plates/badges/score.svg)](https://glama.ai/mcp/connectors/it.evita-multe/italian-plates)
+  🔑 - Italian license plates: motor insurance status, inspection history with mileage, Euro class, road tax and VIN data.
 - [Exa](https://exa.ai) `https://mcp.exa.ai/mcp`
   [![Exa MCP connector](https://glama.ai/mcp/connectors/ai.exa/exa/badges/score.svg)](https://glama.ai/mcp/connectors/ai.exa/exa)
   🔓 - Neural web search that returns full page contents.
