@@ -3966,6 +3966,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Deeplead](https://www.deeplead.io) `https://www.deeplead.io/api/mcp`
   [![Deeplead MCP connector](https://glama.ai/mcp/connectors/io.deeplead/deeplead/badges/score.svg)](https://glama.ai/mcp/connectors/io.deeplead/deeplead)
   🔓 - Search local businesses, companies and people, and find their decision makers with verified emails and phone numbers.
+- [DotRelay](https://dotrelay.app) `https://api.dotrelay.app/mcp`
+  [![DotRelay MCP connector](https://glama.ai/mcp/connectors/app.dotrelay/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/app.dotrelay/analytics)
+  🔑 - Query cookie-less edge analytics, AI search traffic, conversion funnels, and Meta CAPI / TikTok relay health.
 - [DripRaven](https://dripraven.com) `https://app.dripraven.com/mcp`
   [![DripRaven MCP connector](https://glama.ai/mcp/connectors/com.dripraven/dripraven/badges/score.svg)](https://glama.ai/mcp/connectors/com.dripraven/dripraven)
   🔐 - WhatsApp Business campaigns: import and segment contacts, schedule broadcasts and track delivery.
