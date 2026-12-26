@@ -2016,6 +2016,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![work-access-tools MCP connector](https://glama.ai/mcp/connectors/dev.workers.bfurrow26.work-access-platform/work-access-tools/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.bfurrow26.work-access-platform/work-access-tools)
   🔓 - Verified product categorization for Shopify/Google taxonomies, package checks and locks; free tier, no signup.
 
+- [Yanba Tea](https://shop.aimore.biz) `https://shop.aimore.biz/api/mcp`
+  [![Yanba Tea MCP connector](https://glama.ai/mcp/connectors/biz.aimore.shop/yanba-tea/badges/score.svg)](https://glama.ai/mcp/connectors/biz.aimore.shop/yanba-tea)
+  🔓 - Browse 44 Chinese teas with US delivered pricing and buy with x402 USDC on Base; ships to the US only.
+
 - [X402 Git](https://x402git.com) `https://x402git.com/api/mcp`
   [![X402 Git MCP connector](https://glama.ai/mcp/connectors/com.x402git/git-x402/badges/score.svg)](https://glama.ai/mcp/connectors/com.x402git/git-x402)
   🔓 - Search private git repos and agent skills for sale, read each free manifest, then buy with USDC over x402.
