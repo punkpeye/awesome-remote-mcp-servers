@@ -6151,6 +6151,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ball Ranks](https://ballranks.com) `https://ballranks.com/api/mcp`
   [![Ball Ranks MCP connector](https://glama.ai/mcp/connectors/io.github.Ollynov/ball-ranks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ollynov/ball-ranks)
   🔓 - NFL and NBA fantasy rankings and player projections, with weekly NFL and season-long data.
+- [BallBall](https://ballball.app/connector/) `https://ballball.app/api/mcp`
+  [![BallBall MCP connector](https://glama.ai/mcp/connectors/app.ballball/padel/badges/score.svg)](https://glama.ai/mcp/connectors/app.ballball/padel)
+  🔓 - Open padel games to join, tournaments and padel clubs in London, Barcelona, Dubai and more.
 - [BankrollSZN](https://bankrollszn.com/ai) `https://bankrollszn.com/api/mcp`
   [![BankrollSZN MCP connector](https://glama.ai/mcp/connectors/com.bankrollszn/bankrollszn/badges/score.svg)](https://glama.ai/mcp/connectors/com.bankrollszn/bankrollszn)
   🔐 - DFS projections, ownership, lineup optimizers and model picks for NFL, MLB, NBA, NHL, PGA and MMA.
