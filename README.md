@@ -3389,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Founderbasen](https://founderbasen.dk/ai-assistent/) `https://founderbasen.dk/mcp/`
+  [![Founderbasen MCP connector](https://glama.ai/mcp/connectors/dk.founderbasen/founderbasen/badges/score.svg)](https://glama.ai/mcp/connectors/dk.founderbasen/founderbasen)
+  🔐 - Find a co-founder or business partner in the Nordics: search founders, see matches, read and send messages.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
