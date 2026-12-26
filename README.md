@@ -5423,6 +5423,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Loker Dollar Jobs](https://lokerdollar.com/en/developers) `https://mcp.lokerdollar.com/mcp`
   [![Loker Dollar Jobs MCP connector](https://glama.ai/mcp/connectors/com.lokerdollar/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.lokerdollar/jobs)
   🔓 - Search remote and Indonesia-friendly jobs and read job details, free with no sign-up.
+- [LONG Events](https://long.events/docs/mcp) `https://long.events/functions/v1/mcp-server/mcp`
+  [![LONG Events MCP connector](https://glama.ai/mcp/connectors/events.long/long-events/badges/score.svg)](https://glama.ai/mcp/connectors/events.long/long-events)
+  🔓 🔑 - Search events, conference weeks, venues, and artist schedules with an API key or x402.
 - [looot](https://looot.ai) `https://api.looot.ai/mcp`
   [![looot MCP connector](https://glama.ai/mcp/connectors/ai.looot/looot/badges/score.svg)](https://glama.ai/mcp/connectors/ai.looot/looot)
   🔐 - Search, price and run 2,500+ data endpoints from 90+ providers with one key and a prepaid balance.
