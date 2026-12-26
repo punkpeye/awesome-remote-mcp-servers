@@ -2725,6 +2725,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MarketMaster](https://marketmaster.live/developers) `https://api.marketmaster.live/mcp`
   [![MarketMaster MCP connector](https://glama.ai/mcp/connectors/live.marketmaster/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/live.marketmaster/mcp)
   🔓 - Kalshi and Polymarket data: cross-venue matching, arbitrage after fees and whale trades; free key.
+- [MarketSince](https://marketsince.com/api/) `https://marketsince.com/mcp`
+  [![MarketSince MCP connector](https://glama.ai/mcp/connectors/com.marketsince/marketsince/badges/score.svg)](https://glama.ai/mcp/connectors/com.marketsince/marketsince)
+  🔓 - Read-only US economic & market history (1774–2026): inflation calculator, Fed/Treasury rates, commodities, 6,216 SEC EDGAR companies & valuations, 1928–1961 NYSE stocks, CFPB credit card agreements, and the Affordability Index. No API key required.
 - [Mestre Prático & NutriPreço](https://mestrepratico.com.br/developers) `https://mestrepratico.com.br/mcp/v1`
   [![Mestre Prático MCP connector](https://glama.ai/mcp/connectors/io.github.arthursantosmedia-stack/mestrepratico-brazil-prices-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arthursantosmedia-stack/mestrepratico-brazil-prices-mcp)
   🔓 - Sovereign Brazilian real-economy price & regulatory oracle (ANP fuels, CMED medicines, DIEESE food basket).
