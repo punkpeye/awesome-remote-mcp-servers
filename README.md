@@ -2873,6 +2873,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sentio Connect](https://connect.sentio.xyz) `https://connect.sentio.xyz/v1/mcp`
   [![Sentio Connect MCP connector](https://glama.ai/mcp/connectors/xyz.sentio/connect/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.sentio/connect)
   🔐 - Wallet balances, token prices, portfolio value, DeFi positions and holding history across EVM chains and Sui.
+- [Shield](https://shieldfinancial.com/en/mcp) `https://api.shieldfinancial.com/mcp`
+  [![Shield MCP connector](https://glama.ai/mcp/connectors/com.shieldfinancial/shield/badges/score.svg)](https://glama.ai/mcp/connectors/com.shieldfinancial/shield)
+  🔐 - View balances and transactions, manage payment links and cancel unsent payments, but never send money.
 - [Shingou](https://shingou.io) `https://api.shingou.io/mcp`
   [![Shingou MCP connector](https://glama.ai/mcp/connectors/io.shingou/sentiment/badges/score.svg)](https://glama.ai/mcp/connectors/io.shingou/sentiment)
   🔓 - Hourly news sentiment and market events for 30 crypto pairs, with source links and hashed history; free key.
