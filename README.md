@@ -6825,6 +6825,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CSV File Tools](https://csvfile.tools/mcp) `https://csvfile.tools/api/csv/mcp`
   [![CSV File Tools MCP connector](https://glama.ai/mcp/connectors/tools.csvfile/csv-file-tools/badges/score.svg)](https://glama.ai/mcp/connectors/tools.csvfile/csv-file-tools)
   🔓 - Inspect, filter, sort and edit CSV text with four free remote tools.
+- [CyberTaoist](https://cybertaoist.com) `https://cybertaoist.com/api/mcp`
+  [![CyberTaoist MCP connector](https://glama.ai/mcp/connectors/io.github.zhangmiao111111/cybertaoist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhangmiao111111/cybertaoist-mcp)
+  🔓 - Chinese lunar calendar, 24 solar terms (1900-2050), True Solar Time, and BaZi Four Pillars calculations.
 - [Dollea Salon](https://www.dollea.de/agents/?language=en) `https://www.dollea.de/mcp/salon`
   [![Dollea Salon MCP connector](https://glama.ai/mcp/connectors/de.dollea/salon/badges/score.svg)](https://glama.ai/mcp/connectors/de.dollea/salon)
   🔓 - Public beauty service catalog and slots in Munich; OAuth for booking and private appointments.
