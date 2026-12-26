@@ -1621,6 +1621,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Runx](https://runx.ai) `https://api.runx.ai/mcp`
   [![Runx MCP connector](https://glama.ai/mcp/connectors/ai.runx/runx/badges/score.svg)](https://glama.ai/mcp/connectors/ai.runx/runx)
   🔓 - Search the skill catalog and inspect a skill's manifest, authority, and install command.
+- [SandboxAPIs](https://sandboxapis.dev/docs/mcp) `https://api.sandboxapis.dev/mcp`
+  [![SandboxAPIs MCP connector](https://glama.ai/mcp/connectors/dev.sandboxapis.api/sandbox-apis/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sandboxapis.api/sandbox-apis)
+  🔓 - Read simulated, read-only GitHub, GitLab, Jira and Linear data for one fake org, and get pinned snapshot hosts.
 - [Sato Hub](https://satohub.ai/mcp) `https://satohub.ai/api/mcp`
   [![Sato Hub MCP connector](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents/badges/score.svg)](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents)
   🔓 - Search a scored index of crypto-agent tooling, then preflight a repo, package, endpoint or token.
