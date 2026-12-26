@@ -5035,6 +5035,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ficiel](https://ficiel.io/mcp/) `https://bridge.ficiel.io/mcp`
   [![Ficiel MCP connector](https://glama.ai/mcp/connectors/io.ficiel/ficiel/badges/score.svg)](https://glama.ai/mcp/connectors/io.ficiel/ficiel)
   🔐 - Read and search Instagram, WhatsApp and LinkedIn DMs, find prospects left unanswered, prepare follow-ups you approve.
+- [FirstVendorIn](https://firstvendorin.com/new-business-data) `https://firstvendorin.com/mcp`
+  [![FirstVendorIn MCP connector](https://glama.ai/mcp/connectors/com.firstvendorin/new-business-counts/badges/score.svg)](https://glama.ai/mcp/connectors/com.firstvendorin/new-business-counts)
+  🔓 - Counts of newly opened businesses, moves, build-outs and inspection warnings by US city or ZIP code.
 - [GetSales](https://getsales.io/blog/outreach-mcp-server/) `https://mcp2.getsales.io/mcp/public`
   [![GetSales MCP connector](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.getsales/outreach-mcp)
   🔐 - Drive a GetSales workspace: tables, people, companies, enrichment, workflows, inbox, tasks, signals.
