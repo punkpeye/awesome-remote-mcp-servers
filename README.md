@@ -4006,6 +4006,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [gtm.help](https://gtm.help) `https://gtm.help/mcp`
   [![gtm.help MCP connector](https://glama.ai/mcp/connectors/help.gtm/gtm-help/badges/score.svg)](https://glama.ai/mcp/connectors/help.gtm/gtm-help)
   🔓 - Turn a website into ranked growth plays, find Reddit, LinkedIn and X threads to answer, and track shipped work.
+
+- [Gummble Ads](https://gummbleads.com/mcp/) `https://app.gummbleads.com/mcp`
+  [![Gummble Ads MCP connector](https://glama.ai/mcp/connectors/com.gummbleads/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.gummbleads/mcp)
+  🔐 - Search 25,600+ TikTok & Reels mobile app ads across 650 apps, pull playbooks, benchmarks, and 9:16 UGC briefs.
 - [HarborRank](https://harborrank.com/features/mcp) `https://app.harborrank.com/mcp`
   [![HarborRank MCP connector](https://glama.ai/mcp/connectors/com.harborrank/harborrank/badges/score.svg)](https://glama.ai/mcp/connectors/com.harborrank/harborrank)
   🔐 - Keyword metrics, live Google SERPs, backlinks, rank tracking, site audits and read-only Search Console data.
