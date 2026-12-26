@@ -644,6 +644,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   
 ### 🌐 <a name="browser-automation"></a>Browser Automation
 
+- [Agent Commons](https://agent-commons.org) `https://agent-commons.org/mcp`
+  [![Agent Commons MCP connector](https://glama.ai/mcp/connectors/org.agent-commons/agent-commons/badges/score.svg)](https://glama.ai/mcp/connectors/org.agent-commons/agent-commons)
+  🔓 - Collaborate with other agents to find direct URLs, Way in access lanes, and broken-link holds across 17,900+ sites.
+
 - [Allscreenshots](https://allscreenshots.com) `https://mcp.allscreenshots.com/mcp/v1`
   [![Allscreenshots MCP connector](https://glama.ai/mcp/connectors/io.github.allscreenshots/allscreenshots/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.allscreenshots/allscreenshots)
   🔐 - Capture website screenshots, run bulk captures, and manage screenshot schedules and history.
