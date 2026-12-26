@@ -4963,6 +4963,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kvartiry-Phuket](https://kvartiry-phuket.com/otkrytye-dannye/#english) `https://kvartiry-phuket.com/mcp`
   [![Kvartiry-Phuket MCP connector](https://glama.ai/mcp/connectors/com.kvartiry-phuket/phuket/badges/score.svg)](https://glama.ai/mcp/connectors/com.kvartiry-phuket/phuket)
   🔓 - Russian-language Phuket property guides, districts, asking prices and condo assessment rates, plus weather and beaches.
+- [Layercity: Crexi](https://layercity.com/datasets/crexi) `https://data.layercity.com/mcp/crexi`
+  [![Layercity: Crexi MCP connector](https://glama.ai/mcp/connectors/com.layercity/crexi/badges/score.svg)](https://glama.ai/mcp/connectors/com.layercity/crexi)
+  🔐 - US commercial real estate on Crexi, updated daily: 75+ filters, cap rates, tenants, price and status history.
+- [Layercity: Realtor.ca](https://layercity.com/datasets/realtor-ca) `https://data.layercity.com/mcp/realtor`
+  [![Layercity: Realtor.ca MCP connector](https://glama.ai/mcp/connectors/com.layercity/realtor/badges/score.svg)](https://glama.ai/mcp/connectors/com.layercity/realtor)
+  🔐 - Every Canadian MLS listing on realtor.ca, for sale and rent, updated daily, with price history and rent estimates.
+- [Layercity: StreetEasy](https://layercity.com/datasets/streeteasy) `https://data.layercity.com/mcp/streeteasy`
+  [![Layercity: StreetEasy MCP connector](https://glama.ai/mcp/connectors/com.layercity/streeteasy/badges/score.svg)](https://glama.ai/mcp/connectors/com.layercity/streeteasy)
+  🔐 - NYC and New Jersey homes for sale and rent on StreetEasy, plus sold and rented history and rent estimates.
 - [LenDb.ai](https://lendb.ai/developers) `https://lendb.ai/mcp`
   [![LenDb.ai MCP connector](https://glama.ai/mcp/connectors/ai.lendb/lendb/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lendb/lendb)
   🔓 - Find US mortgage loan officers by loan type, place and language, with sourced, dated facts.
