@@ -1,0 +1,9 @@
+name = "Mermaid Chart"
+vendor = "Mermaid Chart"
+endpoint = "https://mcp.mermaid.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://mermaid.ai/docs/ai/mcp-server"
+category = "design"
+blurb = "Checks and renders Mermaid diagrams and saves them to an account."
+official = true

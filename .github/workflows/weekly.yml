@@ -1,0 +1,55 @@
+name: Weekly health
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: develop
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+      - name: Check entries
+        id: check
+        run: |
+          code=0
+          python scripts/health.py --report report.md || code=$?
+          [ -f report.md ] || code=${code/#1/2}
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Fail when crashed
+        if: steps.check.outputs.code != '0' && steps.check.outputs.code != '1'
+        run: exit 1
+      - name: Commit health data
+        run: |
+          python scripts/render.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/health.json README.md servers.json docs
+          if ! git diff --cached --quiet; then
+            git commit -m "Update weekly health data"
+            git push origin HEAD:develop
+          fi
+      - name: Update the Endpoint health issue
+        run: |
+          number=$(gh issue list --state open --author app/github-actions --search "Endpoint health in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file report.md
+          elif [ "${{ steps.check.outputs.code }}" = 1 ]; then
+            gh issue create --title "Endpoint health" --body-file report.md
+          fi

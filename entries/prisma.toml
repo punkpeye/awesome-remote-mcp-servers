@@ -1,0 +1,9 @@
+name = "Prisma"
+vendor = "Prisma"
+endpoint = "https://mcp.prisma.io/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.prisma.io/docs/ai/tools/mcp-server"
+category = "cloud"
+blurb = "Creates and manages Prisma's hosted databases."
+official = true

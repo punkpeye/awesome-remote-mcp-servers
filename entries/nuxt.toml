@@ -1,0 +1,9 @@
+name = "Nuxt"
+vendor = "Nuxt"
+endpoint = "https://nuxt.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://nuxt.com/docs/4.x/guide/ai/mcp"
+category = "docs"
+blurb = "Documentation, blog posts, modules and deployment guides for Nuxt."
+official = true

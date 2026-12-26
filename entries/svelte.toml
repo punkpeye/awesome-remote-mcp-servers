@@ -1,0 +1,9 @@
+name = "Svelte"
+vendor = "Svelte"
+endpoint = "https://mcp.svelte.dev/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://svelte.dev/docs/ai/remote-setup"
+category = "docs"
+blurb = "Documentation for Svelte and SvelteKit, and checks of Svelte code."
+official = true

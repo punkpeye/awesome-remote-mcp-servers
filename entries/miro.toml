@@ -1,0 +1,9 @@
+name = "Miro"
+vendor = "Miro"
+endpoint = "https://mcp.miro.com/"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developers.miro.com/docs/mcp-intro"
+category = "design"
+blurb = "Reads Miro boards and adds diagrams to them."
+official = true

@@ -1,0 +1,9 @@
+name = "Langfuse"
+vendor = "Langfuse"
+endpoint = "https://cloud.langfuse.com/api/public/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://langfuse.com/docs/api-and-data-platform/features/mcp-server"
+category = "monitoring"
+blurb = "Prompts, traces, scores, datasets and experiments in Langfuse projects hosted in the EU."
+official = true

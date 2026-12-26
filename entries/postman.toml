@@ -1,0 +1,9 @@
+name = "Postman"
+vendor = "Postman"
+endpoint = "https://mcp.postman.com/minimal"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/postmanlabs/postman-mcp-server"
+category = "code"
+blurb = "Collections, environments and API specifications in Postman, with the small set of tools."
+official = true

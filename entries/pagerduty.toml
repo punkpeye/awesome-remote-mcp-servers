@@ -1,0 +1,9 @@
+name = "PagerDuty"
+vendor = "PagerDuty"
+endpoint = "https://mcp.pagerduty.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server"
+category = "monitoring"
+blurb = "Incidents, services and on-call schedules in PagerDuty."
+official = true

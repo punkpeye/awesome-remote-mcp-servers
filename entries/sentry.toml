@@ -1,0 +1,9 @@
+name = "Sentry"
+vendor = "Sentry"
+endpoint = "https://mcp.sentry.dev/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.sentry.io/ai/mcp/"
+category = "monitoring"
+blurb = "Issues, errors and projects in Sentry."
+official = true

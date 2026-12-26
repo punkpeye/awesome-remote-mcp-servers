@@ -1,0 +1,9 @@
+name = "Supabase"
+vendor = "Supabase"
+endpoint = "https://mcp.supabase.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://supabase.com/docs/guides/ai-tools/mcp"
+category = "cloud"
+blurb = "Projects, tables, migrations, edge functions and logs in Supabase."
+official = true

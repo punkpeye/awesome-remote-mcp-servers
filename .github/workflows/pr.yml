@@ -1,0 +1,58 @@
+name: PR
+
+on:
+  pull_request:
+    branches: [develop]
+
+permissions:
+  contents: read
+
+jobs:
+  entry:
+    runs-on: ubuntu-latest
+    outputs:
+      code: ${{ steps.changes.outputs.code }}
+    env:
+      BASE: origin/${{ github.base_ref }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+      - id: changes
+        run: python scripts/pr_check.py --base "$BASE" --outputs "$GITHUB_OUTPUT"
+      - name: Check the changed files
+        run: python scripts/pr_check.py --base "$BASE"
+      - name: Probe the endpoint (advisory)
+        if: steps.changes.outputs.entries != ''
+        continue-on-error: true
+        env:
+          ENTRIES: ${{ steps.changes.outputs.entries }}
+        run: |
+          # shellcheck disable=SC2086
+          python scripts/health.py $ENTRIES
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Lint the rendered README
+        run: python scripts/render.py && npx awesome-lint@2.3.0
+
+  code:
+    needs: entry
+    if: needs.entry.outputs.code == 'true'
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.15"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: uv sync --locked
+      - run: uv run ruff check . && uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run pytest
+      - run: uv run python scripts/validate.py

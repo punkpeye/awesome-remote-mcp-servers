@@ -1,0 +1,9 @@
+name = "Notion"
+vendor = "Notion"
+endpoint = "https://mcp.notion.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+category = "projects"
+blurb = "Searches, reads and edits pages and databases in a Notion workspace."
+official = true

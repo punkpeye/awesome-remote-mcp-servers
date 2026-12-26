@@ -1,0 +1,9 @@
+name = "Resend"
+vendor = "Resend"
+endpoint = "https://mcp.resend.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://resend.com/docs/mcp-server"
+category = "messages"
+blurb = "Sends email and manages domains, contacts and broadcasts in Resend."
+official = true

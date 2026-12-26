@@ -1,0 +1,9 @@
+name = "GitHub"
+vendor = "GitHub"
+endpoint = "https://api.githubcopilot.com/mcp/"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/github/github-mcp-server"
+category = "code"
+blurb = "Repositories, issues, pull requests, Actions and code security on GitHub."
+official = true
