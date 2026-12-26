@@ -2179,6 +2179,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Box](https://box.com) `https://mcp.box.com/`
   [![Box MCP connector](https://glama.ai/mcp/connectors/com.box.mcp/box/badges/score.svg)](https://glama.ai/mcp/connectors/com.box.mcp/box)
   🔐 - Search, read, and manage files stored in Box.
+- [Doc-to-LLM Parser](https://apify.com/apiflow-studio/doc-to-llm-parser) `https://mcp.apify.com?tools=apiflow-studio/doc-to-llm-parser`
+  [![Doc-to-LLM Parser MCP connector](https://glama.ai/mcp/connectors/io.github.rz-apiflow-studio/doc-to-llm-parser/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rz-apiflow-studio/doc-to-llm-parser)
+  🔐 - Parse PDF, DOCX, PPTX, XLSX, CSV, and HTML into clean LLM-ready Markdown, JSON tables, and RAG chunks.
 - [FileFleet](https://filefleet.io/ai-assistants/) `https://mcp.filefleet.io/mcp`
   [![FileFleet MCP connector](https://glama.ai/mcp/connectors/io.filefleet/filefleet/badges/score.svg)](https://glama.ai/mcp/connectors/io.filefleet/filefleet)
   🔓 - Passport, visa and exam upload rules with official sources, file checks, and links that fix files to fit.
@@ -4531,6 +4534,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Image Metadata Inspector](https://metadataremoverai.com) `https://metadataremoverai.com/mcp`
   [![Image Metadata Inspector MCP connector](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector/badges/score.svg)](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector)
   🔓 - Read EXIF, GPS, XMP, C2PA and AI-generator metadata from a public image or video URL.
+- [Image OCR](https://apify.com/apiflow-studio/image-ocr-mcp) `https://mcp.apify.com?tools=apiflow-studio/image-ocr-mcp`
+  [![Image OCR MCP connector](https://glama.ai/mcp/connectors/io.github.rz-apiflow-studio/image-ocr-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rz-apiflow-studio/image-ocr-mcp)
+  🔐 - Multi-language Tesseract 5 image OCR, QR/barcode decoding, and structured receipt/invoice JSON extraction with optional Gemini AI mode.
 - [Incarn](https://www.incarn.co/developers) `https://api.incarn.co/mcp`
   [![Incarn MCP connector](https://glama.ai/mcp/connectors/co.incarn/photo-animation/badges/score.svg)](https://glama.ai/mcp/connectors/co.incarn/photo-animation)
   🔓 - Animate old family photos and ancestor portraits into short lifelike videos.
@@ -5733,6 +5739,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DnsGuard](https://dnsguard.mike-tusa.workers.dev/) `https://dnsguard.mike-tusa.workers.dev/mcp`
   [![DnsGuard MCP connector](https://glama.ai/mcp/connectors/dev.workers.mike-tusa.dnsguard/dnsguard/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.mike-tusa.dnsguard/dnsguard)
   🔓 - Checks a domain's SPF, DKIM, DMARC, BIMI, MX, MTA-STS and TLS-RPT, with a 0–100 score and fixes.
+- [Domain Intel](https://apify.com/apiflow-studio/domain-intel-mcp) `https://mcp.apify.com?tools=apiflow-studio/domain-intel-mcp`
+  [![Domain Intel MCP connector](https://glama.ai/mcp/connectors/io.github.rz-apiflow-studio/domain-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rz-apiflow-studio/domain-intel-mcp)
+  🔐 - Protocol-native bulk DNS, SPF, Top-15 DKIM, DMARC, BIMI, MTA-STS, SSL/TLS, and IANA RDAP security auditor.
 - [Domain Intelligence](https://oti-labs.com/mcp-server) `https://oti-labs.com/mcp`
   [![Domain Intelligence MCP connector](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence)
   🔓 - WHOIS/RDAP, DNS, SSL, live subdomains with IPs and SPF/DMARC/DKIM for any domain; 1,000 free lookups a month.
