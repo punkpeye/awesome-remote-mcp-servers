@@ -4667,6 +4667,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Upstream.so](https://upstream.so/mcp/) `https://studio.upstream.so/mcp`
   [![Upstream.so MCP connector](https://glama.ai/mcp/connectors/so.upstream.studio/upstreamso/badges/score.svg)](https://glama.ai/mcp/connectors/so.upstream.studio/upstreamso)
   🔐 - Manage 24/7 live channels, pre-recorded broadcasts, media, playlists, schedules, and multistreaming from AI assistants.
+- [UseFlowAPI](https://useflowapi.com/mcp) `https://useflowapi.com/mcp`
+  [![UseFlowAPI MCP connector](https://glama.ai/mcp/connectors/io.github.opusnewbee-pixel/flowapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.opusnewbee-pixel/flowapi)
+  🔑 - Generate AI images and videos across 26+ live models (Nano Banana 3, FLUX 3.1, HappyWan, Seedance 2.5, Kling 4.0, Veo 3.1) with flat USD pricing, $0 test keys, and 100% automatic failure refunds.
 - [Uttera](https://uttera.ai) `https://mcp.uttera.ai/mcp`
   [![Uttera MCP connector](https://glama.ai/mcp/connectors/ai.uttera/uttera/badges/score.svg)](https://glama.ai/mcp/connectors/ai.uttera/uttera)
   🔐 - Transcribe and summarise recordings, and generate speech in 30 languages, sound effects and music.
