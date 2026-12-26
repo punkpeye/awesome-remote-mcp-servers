@@ -1311,6 +1311,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cherry Notes](https://cherrynotes.app) `https://api.cherrynotes.app/mcp`
   [![Cherry Notes MCP connector](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes/badges/score.svg)](https://glama.ai/mcp/connectors/app.cherrynotes/cherry-notes)
   🔐 - Capture features, ideas and tasks on your phone; your AI coding agent picks them up and ships them.
+- [ClaudeSOS](https://claudesos.com/mcp/) `https://claudesos.com/api/mcp`
+  [![ClaudeSOS MCP connector](https://glama.ai/mcp/connectors/com.claudesos/claude-sos/badges/score.svg)](https://glama.ai/mcp/connectors/com.claudesos/claude-sos)
+  🔓 - Search and read 22 Anthropic Claude & Claude Code anti-ban, KYC, Apple refund, and 403 error guides.
 - [Cloudflare Docs](https://developers.cloudflare.com) `https://docs.mcp.cloudflare.com/mcp`
 - [CodeRifts](https://coderifts.com) `https://app.coderifts.com/mcp`
   [![CodeRifts MCP connector](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.coderifts/api-governance)
