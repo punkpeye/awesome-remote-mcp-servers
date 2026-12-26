@@ -5522,6 +5522,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Recall Kitchen](https://recallkitchen.com/docs) `https://app.recallkitchen.com/mcp`
   [![Recall Kitchen MCP connector](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen/badges/score.svg)](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen)
   🔓 - Search US and Canadian government recall notices by keyword, UPC, product name, make and model, or photo.
+- [Regesto](https://regesto.feraldaemon.com/agents/) `https://regesto.feraldaemon.com/mcp`
+  [![Regesto MCP connector](https://glama.ai/mcp/connectors/com.feraldaemon.regesto/eu-tender-guarantees/badges/score.svg)](https://glama.ai/mcp/connectors/com.feraldaemon.regesto/eu-tender-guarantees)
+  🔓 - Quote- and bbox-verified PDF extraction on any schema (10 free docs), plus free EU tender guarantees.
 - [ReplyNodes](https://replynodes.com) `https://mcp.replynodes.com/mcp`
   [![ReplyNodes MCP connector](https://glama.ai/mcp/connectors/com.replynodes/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.replynodes/mcp)
   🔓 - Web search, extraction and public-data tools for agent research.
