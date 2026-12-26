@@ -686,6 +686,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![pilotfish MCP connector](https://glama.ai/mcp/connectors/io.github.gAI-ventures/pilotfish-managed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gAI-ventures/pilotfish-managed)
   🔐 - Run whole web tasks in a cloud browser signed in with your saved logins; returns answers, files and replays.
 
+- [Saffron Browser](https://saffronbrowser.com) `https://mcp.saffronbrowser.com/v1/mcp`
+  [![Saffron Browser MCP connector](https://glama.ai/mcp/connectors/com.saffronbrowser/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.saffronbrowser/mcp)
+  🔑 - Hosted browser automation returning Markdown, PNG screenshots, and Ed25519-signed receipts over Streamable HTTP.
+
 - [screenshot.com.ar](https://screenshot.com.ar) `https://screenshot.com.ar/mcp`
   [![screenshot.com.ar MCP connector](https://glama.ai/mcp/connectors/ar.com.screenshot/screenshot/badges/score.svg)](https://glama.ai/mcp/connectors/ar.com.screenshot/screenshot)
   🔐 - Read any public page as clean markdown or capture it as an image in real Chrome; free tier, plans in ARS.
