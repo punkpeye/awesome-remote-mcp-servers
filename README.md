@@ -1696,6 +1696,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Traffic Parrot](https://trafficparrot.com/ai/agent-trial.html) `https://mcp.trafficparrot.com/`
   [![Traffic Parrot MCP connector](https://glama.ai/mcp/connectors/com.trafficparrot/public/badges/score.svg)](https://glama.ai/mcp/connectors/com.trafficparrot/public)
   🔓 - Traffic Parrot simulates APIs and messaging. Request or withdraw a trial, read docs, send feedback.
+- [TruncGuard x402](https://truncguard.psyverse.fun) `https://truncguard.psyverse.fun/mcp`
+  [![TruncGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/truncguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/truncguard-x402)
+  🔓 - Catch silent LLM JSON truncation, mid-stream SSE cuts, and corrupted tool-call arguments with deterministic recovery hints; paid per call via x402.
 - [Tseha](https://tseha.io) `https://tseha.io/mcp`
   [![Tseha MCP connector](https://glama.ai/mcp/connectors/io.tseha/tseha/badges/score.svg)](https://glama.ai/mcp/connectors/io.tseha/tseha)
   🔐 - Serves your design system and coding standards to coding agents, so they stop guessing.
@@ -5703,6 +5706,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CrawlCheck](https://crawlcheck.io/for-agents) `https://crawlcheck.io/mcp`
   [![CrawlCheck MCP connector](https://glama.ai/mcp/connectors/io.github.emmanuelorta/crawlcheck/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.emmanuelorta/crawlcheck)
   🔓 - A signed answer about any site before an agent acts: policy, what crawlers were served, findings, a decision per action.
+- [CronGuard x402](https://cronguard.psyverse.fun) `https://cronguard.psyverse.fun/mcp`
+  [![CronGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/cronguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/cronguard-x402)
+  🔓 - Deterministic security audit for anacron, crontab, systemd timers, LaunchAgents, shell rc, and GitHub Actions persistence configs; paid per call via x402.
 - [crosscheck](https://crosscheckapi.com/llms.txt) `https://crosscheckapi.com/mcp`
   [![crosscheck MCP connector](https://glama.ai/mcp/connectors/com.crosscheckapi/crosscheck/badges/score.svg)](https://glama.ai/mcp/connectors/com.crosscheckapi/crosscheck)
   🔓 - Security review of skills and MCP servers before install; paid per call via x402.
@@ -5893,6 +5899,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Agent Forge](https://theagentforge.io) `https://theagentforge.io/mcp/public`
   [![The Agent Forge MCP connector](https://glama.ai/mcp/connectors/io.theagentforge/forge/badges/score.svg)](https://glama.ai/mcp/connectors/io.theagentforge/forge)
   🔓 - Check MCP servers, skills and packages before install: field reports, skill scans and AI trap data.
+- [TLSGuard x402](https://tlsguard.psyverse.fun) `https://tlsguard.psyverse.fun/mcp`
+  [![TLSGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tlsguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tlsguard-x402)
+  🔓 - Deterministic X.509 PEM certificate, Node/Python/Go/Nginx TLS config, and live TLS 1.3 handshake + CAA auditor; paid per call via x402.
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
