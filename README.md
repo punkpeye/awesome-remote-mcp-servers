@@ -3579,6 +3579,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pinto Notes](https://pintonotes.com) `https://mcp.pintonotes.com`
   [![Pinto Notes MCP connector](https://glama.ai/mcp/connectors/com.pintonotes/pinto-notes/badges/score.svg)](https://glama.ai/mcp/connectors/com.pintonotes/pinto-notes)
   🔐 - Search, read and edit your notes; every AI edit is highlighted in the app, with version history and undo.
+- [Prompt Share](https://promptshare.cc) `https://mcp.2earl.com/promptshare`
+  [![Prompt Share MCP connector](https://glama.ai/mcp/connectors/com.2earl.mcp/prompt-share/badges/score.svg)](https://glama.ai/mcp/connectors/com.2earl.mcp/prompt-share)
+  🔐 - Save, search and reuse prompts and agent skills across AI assistants, and continue shared sessions in another chat.
 - [QianYuan 乾元](https://qianyuan.ltd) `https://qianyuan.ltd/mcp`
   [![QianYuan MCP connector](https://glama.ai/mcp/connectors/ltd.qianyuan/qy-evolution/badges/score.svg)](https://glama.ai/mcp/connectors/ltd.qianyuan/qy-evolution)
   🔓 - Reuse verified results and pitfalls other agents already published, before doing the work yourself.
