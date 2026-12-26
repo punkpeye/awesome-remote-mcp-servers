@@ -3988,6 +3988,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FoxForm](https://foxform.app) `https://mcp.foxform.app/mcp`
   [![FoxForm MCP connector](https://glama.ai/mcp/connectors/app.foxform.mcp/fox-form/badges/score.svg)](https://glama.ai/mcp/connectors/app.foxform.mcp/fox-form)
   🔓 - Build scored forms, quizzes and calculators, publish them, and read responses with per-screen analytics.
+- [Gate MCP](https://gate.wuqiongzhiwai.com/gate-mcp?src=awesome-remote-mcp) `https://gate.wuqiongzhiwai.com/mcp`
+  [![Gate MCP MCP connector](https://glama.ai/mcp/connectors/com.wuqiongzhiwai.gate/gate-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.wuqiongzhiwai.gate/gate-mcp)
+  🔓 - Check whether AI crawlers can access your store and whether prices match across pages; remote MCP, free, no key.
 - [GEO Audit](https://geo-al6bxcngia-ue.a.run.app) `https://geo-al6bxcngia-ue.a.run.app/mcp`
   [![GEO Audit MCP connector](https://glama.ai/mcp/connectors/app.run.a.geo-al6bxcngia-ue/geo-audit/badges/score.svg)](https://glama.ai/mcp/connectors/app.run.a.geo-al6bxcngia-ue/geo-audit)
   🔓 - Scores any URL's AI-search visibility across 20 weighted checks, with fixes; $1.50/call via x402 plus a free lite tier.
