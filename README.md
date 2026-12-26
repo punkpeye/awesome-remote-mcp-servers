@@ -2836,6 +2836,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Radikabunavi](https://radikabunavi.com/mcp-service) `https://radikabunavi.com/mcp`
   [![Radikabunavi MCP connector](https://glama.ai/mcp/connectors/com.radikabunavi/japan-stock-edinet/badges/score.svg)](https://glama.ai/mcp/connectors/com.radikabunavi/japan-stock-edinet)
   🔐 - Japanese listed-company data from EDINET and TDnet: financials, 6-axis score, ideal price, DCF, screening.
+- [Rate-API](https://rate-api.com/ai) `https://rate-api.com/mcp/oauth`
+  [![Rate-API MCP connector](https://glama.ai/mcp/connectors/com.rate-api/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.rate-api/mcp)
+  🔐 - Exchange rates for 160+ currencies: latest, conversion, past dates, time series, crypto, metals and stock closes.
 - [RateSonar](https://ratesonar.com) `https://api.ratesonar.com/mcp`
   [![RateSonar MCP connector](https://glama.ai/mcp/connectors/com.ratesonar/rates/badges/score.svg)](https://glama.ai/mcp/connectors/com.ratesonar/rates)
   🔓 - Daily dated record of advertised Australian bank and lender rates: compare, history, rate changes and RBA curves.
