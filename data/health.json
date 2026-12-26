@@ -1,0 +1,304 @@
+{
+  "checked": "2026-12-23",
+  "entries": {
+    "airtable": {
+      "state": "auth-required"
+    },
+    "amplitude": {
+      "state": "auth-required"
+    },
+    "apify": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "asana": {
+      "state": "auth-required"
+    },
+    "astro-docs": {
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "state": "ok"
+    },
+    "atlassian": {
+      "state": "auth-required"
+    },
+    "attio": {
+      "state": "auth-required"
+    },
+    "aws-knowledge": {
+      "era": "legacy",
+      "protocol": [
+        "2025-03-26"
+      ],
+      "state": "ok"
+    },
+    "axiom": {
+      "state": "auth-required"
+    },
+    "box": {
+      "state": "auth-required"
+    },
+    "buildkite": {
+      "state": "auth-required"
+    },
+    "cal-com": {
+      "state": "auth-required"
+    },
+    "calendly": {
+      "state": "auth-required"
+    },
+    "canva": {
+      "state": "auth-required"
+    },
+    "clickhouse-cloud": {
+      "state": "auth-required"
+    },
+    "clickup": {
+      "state": "auth-required"
+    },
+    "cloudflare-api": {
+      "state": "auth-required"
+    },
+    "cloudflare-docs": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "consensus": {
+      "state": "auth-required"
+    },
+    "context7": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "datadog": {
+      "state": "auth-required"
+    },
+    "deepwiki": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "dropbox": {
+      "state": "auth-required"
+    },
+    "exa": {
+      "era": "legacy",
+      "protocol": [
+        "2025-11-25"
+      ],
+      "state": "ok"
+    },
+    "excalidraw": {
+      "era": "legacy",
+      "protocol": [
+        "2025-11-25"
+      ],
+      "state": "ok"
+    },
+    "expo": {
+      "state": "auth-required"
+    },
+    "figma": {
+      "state": "auth-required"
+    },
+    "firecrawl": {
+      "state": "auth-required"
+    },
+    "fireflies": {
+      "state": "auth-required"
+    },
+    "github": {
+      "state": "auth-required"
+    },
+    "gitlab": {
+      "state": "auth-required"
+    },
+    "google-developer-knowledge": {
+      "era": "legacy",
+      "protocol": [
+        "2025-11-25"
+      ],
+      "state": "ok"
+    },
+    "granola": {
+      "state": "auth-required"
+    },
+    "honeycomb": {
+      "state": "auth-required"
+    },
+    "hubspot": {
+      "state": "auth-required"
+    },
+    "hugging-face": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "incident-io": {
+      "state": "auth-required"
+    },
+    "intercom": {
+      "state": "auth-required"
+    },
+    "kiwi-com-flights": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "langchain-docs": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "langfuse": {
+      "state": "auth-required"
+    },
+    "linear": {
+      "state": "auth-required"
+    },
+    "mermaid-chart": {
+      "state": "auth-required"
+    },
+    "microsoft-learn": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "miro": {
+      "state": "auth-required"
+    },
+    "mixpanel": {
+      "state": "auth-required"
+    },
+    "monday-com": {
+      "state": "auth-required"
+    },
+    "motherduck": {
+      "state": "auth-required"
+    },
+    "neon": {
+      "state": "auth-required"
+    },
+    "notion": {
+      "state": "auth-required"
+    },
+    "nuxt": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ],
+      "state": "ok"
+    },
+    "open-targets": {
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "state": "ok"
+    },
+    "pagerduty": {
+      "state": "auth-required"
+    },
+    "paypal": {
+      "state": "auth-required"
+    },
+    "planetscale": {
+      "state": "auth-required"
+    },
+    "posthog": {
+      "state": "auth-required"
+    },
+    "postman": {
+      "state": "auth-required"
+    },
+    "prisma": {
+      "state": "auth-required"
+    },
+    "railway": {
+      "state": "auth-required"
+    },
+    "render": {
+      "state": "auth-required"
+    },
+    "resend": {
+      "state": "auth-required"
+    },
+    "rootly": {
+      "state": "auth-required"
+    },
+    "semrush": {
+      "state": "auth-required"
+    },
+    "sentry": {
+      "state": "auth-required"
+    },
+    "slack": {
+      "state": "auth-required"
+    },
+    "square": {
+      "state": "auth-required"
+    },
+    "stripe": {
+      "state": "auth-required"
+    },
+    "supabase": {
+      "state": "auth-required"
+    },
+    "svelte": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "tavily": {
+      "state": "auth-required"
+    },
+    "tinybird": {
+      "state": "auth-required"
+    },
+    "todoist": {
+      "state": "auth-required"
+    },
+    "trivago-hotels": {
+      "era": "legacy",
+      "protocol": [
+        "2025-11-25"
+      ],
+      "state": "ok"
+    },
+    "vercel": {
+      "state": "auth-required"
+    },
+    "webflow": {
+      "state": "auth-required"
+    },
+    "wix": {
+      "state": "auth-required"
+    }
+  }
+}
