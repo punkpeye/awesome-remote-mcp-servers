@@ -6913,6 +6913,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Describe a hardware product, get a sourcing plan per part, matched manufacturers and quote requests.
 - [Zip1](https://zip1.io) `https://zip1.io/mcp`
   🔓 - Shorten URLs with custom or emoji slugs, optional password and click limits, and read their click analytics.
+- [InterestRateHistory](https://www.interestratehistory.com) `https://www.interestratehistory.com/mcp`
+  [![InterestRateHistory MCP connector](https://glama.ai/mcp/connectors/com.interestratehistory/interestratehistory/badges/score.svg)](https://glama.ai/mcp/connectors/com.interestratehistory/interestratehistory)
+  🔓 - Historical U.S. mortgage rates (30Y & 15Y PMMS), Treasury par & TIPS yield curves, FOMC policy decisions, SOFR/EFFR benchmarks, CPI-U inflation, and mortgage/real-rate calculators (1947–present).
 - [Zodiacs](https://zodiacs.org/developers/ai/) `https://zodiacs.org/mcp`
   [![Zodiacs MCP connector](https://glama.ai/mcp/connectors/io.github.zodiacs-org/zodiacs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zodiacs-org/zodiacs)
   🔓 - Explore your birth chart, compatibility, horoscopes and the sky on days that matter.
