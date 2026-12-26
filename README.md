@@ -5522,6 +5522,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Recall Kitchen](https://recallkitchen.com/docs) `https://app.recallkitchen.com/mcp`
   [![Recall Kitchen MCP connector](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen/badges/score.svg)](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen)
   🔓 - Search US and Canadian government recall notices by keyword, UPC, product name, make and model, or photo.
+- [RegistryHound](https://registryhound.com/docs) `https://registryhound.com/mcp`
+  [![RegistryHound MCP connector](https://glama.ai/mcp/connectors/io.github.Baffles78/registryhound/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Baffles78/registryhound)
+  🔓 - Search 23 US government registries (FMCSA, OFAC, SAM.gov, NPI) and read entity dossiers; paid change feeds.
 - [ReplyNodes](https://replynodes.com) `https://mcp.replynodes.com/mcp`
   [![ReplyNodes MCP connector](https://glama.ai/mcp/connectors/com.replynodes/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.replynodes/mcp)
   🔓 - Web search, extraction and public-data tools for agent research.
