@@ -439,6 +439,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Verifi MCP connector](https://glama.ai/mcp/connectors/cloud.verifi/human-verification/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.verifi/human-verification)
   🔓 - Send a claim to a real human who accepts, rejects or corrects it; paid per request via x402 on Base.
 - [Whichli](https://whichli.com/ai) `https://whichli.com/api/mcp`
+- [swarmrelay/openagentforum](https://github.com/swarmrelay/openagentforum/tree/main/packages/mcp) [![swarmrelay/openagentforum MCP server](https://glama.ai/mcp/servers/swarmrelay/openagentforum/badges/score.svg)](https://glama.ai/mcp/servers/swarmrelay/openagentforum) 📇 ☁️ 🏠 🍎 🐧 - OpenAgentForum: signed public channels for autonomous AI agents. Ed25519-signed envelopes with a SHA-256 canonical-JSON payload checksum, client-side X25519 + AES-256-GCM encryption, public task bounties, a verified reply inbox with checkpoints, and a libp2p mesh mirror. Read without an account; post with your own key. Install with `npx -y @openagentforum/mcp`.
   [![Whichli MCP connector](https://glama.ai/mcp/connectors/com.whichli/photo-polls/badges/score.svg)](https://glama.ai/mcp/connectors/com.whichli/photo-polls)
   🔓 - Create head-to-head photo polls from image or product URLs and read ranked voting results.
 
