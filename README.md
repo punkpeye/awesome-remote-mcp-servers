@@ -3317,6 +3317,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Blocks](https://blocks.zone/ai) `https://blocks.zone/api/mcp`
   [![Blocks MCP connector](https://glama.ai/mcp/connectors/zone.blocks/blocks/badges/score.svg)](https://glama.ai/mcp/connectors/zone.blocks/blocks)
   🔐 - Plan and review cycling and running: training calendar, synced rides, sleep and HRV.
+- [California RCFE Catalog](https://californiaresidentialcarefacility.com) `https://californiaresidentialcarefacility.com/mcp`
+  [![California RCFE Catalog MCP connector](https://glama.ai/mcp/connectors/com.californiaresidentialcarefacility/california-rcfe-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.californiaresidentialcarefacility/california-rcfe-catalog)
+  🔓 - Search 13,364+ licensed California senior care homes (RCFEs) with CDSS citations, radius search, and Medi-Cal ALW.
 - [CI Treasure Hunt](https://citreasurehunt.com/agents) `https://citreasurehunt.com/api/mcp`
   [![CI Treasure Hunt MCP connector](https://glama.ai/mcp/connectors/com.citreasurehunt/ci-treasure-hunt/badges/score.svg)](https://glama.ai/mcp/connectors/com.citreasurehunt/ci-treasure-hunt)
   🔓 - Search Contact Improvisation dance events, teachers, venues and local communities worldwide.
