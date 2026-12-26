@@ -6234,7 +6234,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Canopy by Copp Oak MCP connector](https://glama.ai/mcp/connectors/com.coppoak/canopy/badges/score.svg)](https://glama.ai/mcp/connectors/com.coppoak/canopy)
   🔓 - Book local HVAC and plumbing services: check bookable shops, see live availability, and book, reschedule or cancel.
 - [CXRove](https://www.cxrove.com) `https://app.cxrove.com/api/mcp`
-  [![CXRove MCP connector](https://glama.ai/mcp/connectors/com.cxrove.app/cxrove/badges/score.svg)](https://glama.ai/mcp/connectors/com.cxrove.app/cxrove)
+  [![CXRove MCP connector](https://glama.ai/mcp/connectors/io.github.amitcis-droid/cxrove-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.amitcis-droid/cxrove-mcp)
   🔐 - Manage 24/7 AI voice receptionists, phone numbers, approved knowledge bases, call logs, transcripts, and outbound follow-ups.
 - [DevReply](https://devreply.com) `https://api.devreply.com/mcp`
   [![DevReply MCP connector](https://glama.ai/mcp/connectors/com.devreply/devreply/badges/score.svg)](https://glama.ai/mcp/connectors/com.devreply/devreply)
