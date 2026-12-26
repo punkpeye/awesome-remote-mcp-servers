@@ -1434,6 +1434,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GreatWait](https://greatwait.dev/) `https://api.greatwait.dev/mcp`
   [![GreatWait MCP connector](https://glama.ai/mcp/connectors/dev.greatwait/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.greatwait/mcp)
   🔐 - Schedule one-off or recurring HTTPS callbacks, inspect delivery history, and cancel scheduled work.
+- [Guestpass](https://guest.tenuo.ai) `https://guest.tenuo.ai/mcp`
+  [![Guestpass MCP connector](https://glama.ai/mcp/connectors/io.github.tenuo-ai/guestpass/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tenuo-ai/guestpass)
+  🔐 - Turn any machine into a temporary, task-scoped MCP server over OAuth for approved files, commands, and local tools.
 - [Gydmation](https://gydmation.com/mcp-server) `https://gydmation-relay.gydmationai.workers.dev/mcp`
   [![Gydmation MCP connector](https://glama.ai/mcp/connectors/io.github.hacrootechnologies/gydmation/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hacrootechnologies/gydmation)
   🔐 - Build, check and fix n8n workflows: 1,100+ node definitions, curated templates and a validator.
