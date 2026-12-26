@@ -6115,6 +6115,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Citadel](https://thecitadelapp.com) `https://thecitadelapp.com/api/mcp`
   [![The Citadel MCP connector](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel/badges/score.svg)](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel)
   🔓 - 6-dimension dating profile and lead photo rubrics, profile readiness scoring, and service status diagnostics.
+- [TokElements](https://tokelements.com/integrations) `https://tokelements.com/api/mcp`
+  [![TokElements MCP connector](https://glama.ai/mcp/connectors/com.tokelements/tokelements/badges/score.svg)](https://glama.ai/mcp/connectors/com.tokelements/tokelements)
+  🔐 - Build, edit, and place live TikTok LIVE overlays, gift alerts, goal bars, and custom HTML/CSS/JS widgets for OBS & LIVE Studio.
 - [TubeGrade](https://www.tubegrade.com/mcp/) `https://api.tubegrade.com/mcp`
   [![TubeGrade MCP connector](https://glama.ai/mcp/connectors/com.tubegrade/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tubegrade/mcp)
   🔐 - YouTube research: channel and video stats, transcripts, outlier videos, viral title formats and competitor tracking.
