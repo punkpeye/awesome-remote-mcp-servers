@@ -1,0 +1,9 @@
+name = "Neon"
+vendor = "Neon"
+endpoint = "https://mcp.neon.tech/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://neon.com/docs/ai/neon-mcp-server"
+category = "cloud"
+blurb = "Projects, branches and SQL in Neon's serverless PostgreSQL."
+official = true
