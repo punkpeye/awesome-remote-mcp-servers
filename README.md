@@ -3341,6 +3341,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MedVertical](https://medvertical.com/developers/mcp) `https://medvertical.com/mcp`
   [![MedVertical MCP connector](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs/badges/score.svg)](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs)
   🔓 - Read-only HL7 FHIR validation docs, product primitives, FAQs, and EN/DE technical articles for MedVertical Records.
+- [Milk & Minutes Public Calculators](https://milkandminutes.com/ai-assistant) `https://milkandminutes.com/api/mcp`
+  [![Milk & Minutes Public Calculators MCP connector](https://glama.ai/mcp/connectors/com.milkandminutes/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.milkandminutes/calculators)
+  🔓 - Free CDC milk storage, AAP baby feeding, freezer stash runway, pumping timetables, and wake-window calculators.
 - [MoveMate](https://movemate.app/ai) `https://api.movemate.app/mcp`
   [![MoveMate MCP connector](https://glama.ai/mcp/connectors/app.movemate/movemate/badges/score.svg)](https://glama.ai/mcp/connectors/app.movemate/movemate)
   🔐 - Your gym log: training stats, PRs and lift progression, plus workouts you approve scheduled straight into the app.
