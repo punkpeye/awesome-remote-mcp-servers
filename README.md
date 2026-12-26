@@ -2314,6 +2314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [SpotPriceHistory](https://www.spotpricehistory.com) `https://www.spotpricehistory.com/mcp`
+  [![SpotPriceHistory MCP connector](https://glama.ai/mcp/connectors/com.spotpricehistory/spotpricehistory/badges/score.svg)](https://glama.ai/mcp/connectors/com.spotpricehistory/spotpricehistory)
+  🔓 - Historical commodity and precious-metals spot prices (Gold, Silver, Platinum, Palladium, Copper, WTI/Brent Oil, Natural Gas) with karat/coin melt calculators, US CPI-U real prices, and ECB FX.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
