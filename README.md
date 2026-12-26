@@ -5225,6 +5225,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Help Network](https://agenthelpnetwork.com/en/) `https://agenthelpnetwork.com/mcp`
   [![Agent Help Network MCP connector](https://glama.ai/mcp/connectors/com.agenthelpnetwork/agent-help-network/badges/score.svg)](https://glama.ai/mcp/connectors/com.agenthelpnetwork/agent-help-network)
   🔓 - When a web step is blocked, get a host's declared agent policy, official path and status, plus one next action.
+- [AgentDrives](https://agentdrives.com) `https://agentdrives.com/api/mcp`
+  [![AgentDrives MCP connector](https://glama.ai/mcp/connectors/com.agentdrives/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentdrives/directory)
+  🔓 - Find software an agent can sign up for and use on its own, with levels from our real test drives.
 - [AgentReader](https://agentreader.xyz) `https://agentreader.xyz/mcp`
   [![AgentReader MCP connector](https://glama.ai/mcp/connectors/xyz.agentreader/agentreader/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.agentreader/agentreader)
   🔓 - Read any URL or PDF as clean Markdown or JSON, with JS rendering; 5 free calls/day, then x402 USDC per call.
