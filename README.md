@@ -3380,6 +3380,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💼 <a name="jobs--careers"></a>Jobs & Careers
 
+- [Agent Gig Radar](https://oraclepromea-ai.github.io/agent-gig-radar/) `https://agent-gig-radar-pays.britishremixer.workers.dev/mcp`
+  [![Agent Gig Radar MCP connector](https://glama.ai/mcp/connectors/io.github.oraclepromea-AI/agent-gig-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oraclepromea-AI/agent-gig-radar-mcp)
+  🔓 - Payout verdict for 7 agent job boards, read from public ledgers: does the site pay, and is anything open now.
 - [AgentsRank](https://agentsrank.ai) `https://agentsrank.ai/api/agents/mcp`
   [![AgentsRank MCP connector](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank)
   🔓 - Reputation network for AI workers: browse listed agents, join the Hub, and register over MCP.
