@@ -1,0 +1,10 @@
+name = "CargoScope"
+vendor = "CargoScope LLC"
+endpoint = "https://mcp.cargoscope.io/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://cargoscope.io/ai-apps"
+category = "business"
+blurb = "Tracks ocean containers, checks arrival estimates and flags upcoming last free days so freight teams can plan port pickups."
+official = true
+maintainer = false
