@@ -2662,7 +2662,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Kazakhstan 2026 salary, tax, benefit and mortgage estimates with primary-source links.
 - [Lansary Company Intelligence](https://lansary.com/agents/) `https://mcp.lansary.com/mcp`
   [![Lansary Company Intelligence MCP connector](https://glama.ai/mcp/connectors/com.lansary/company-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.lansary/company-intelligence)
-  🔓 - Source-linked data on 328,000+ companies: ownership, contracts, supply chains, public buyers' suppliers, rivals; 66 tools; free search, pay per call by key or x402, PDF reports $0.50-$9.99 by card.
+  🔓 - Source-cited data on 328,000+ companies: ownership, finances, contracts, suppliers, rivals; free search, paid lookups.
 - [Layerz](https://layerz.cc/for-agents) `https://layerz.cc/mcp`
   [![Layerz MCP connector](https://glama.ai/mcp/connectors/cc.layerz.app/layerz/badges/score.svg)](https://glama.ai/mcp/connectors/cc.layerz.app/layerz)
   🔐 - Build, version and audit structured financial models from your agent, and export them to Excel.
