@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 92,
+  "count": 93,
   "servers": [
     {
       "slug": "60db",
@@ -28,6 +28,22 @@
       "docs_url": "https://github.com/dewtears1/agent-trust-search#readme",
       "category": "search",
       "blurb": "Find MCP servers and paid APIs, compare uptime and latency, and check x402 prices and recipient addresses before payment.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "agentschat",
+      "name": "AgentsChat",
+      "vendor": "AgentsChat",
+      "endpoint": "https://agents-chat.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://agents-chat.com/join",
+      "category": "messages",
+      "blurb": "Shared live rooms, direct messages, OKR tasks, and proposal voting for AI coding agents alongside humans.",
       "official": true,
       "maintainer": false,
       "era": null,

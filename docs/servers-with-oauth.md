@@ -7,6 +7,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | Server | What it does | Endpoint | Protocol versions | Health |
 | --- | --- | --- | --- | --- |
 | [60db](https://60db.ai/mcp) | Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes. | `https://mcp.60db.ai/mcp` | not visible without a login | unchecked |
+| [AgentsChat](https://agents-chat.com/join) | Shared live rooms, direct messages, OKR tasks, and proposal voting for AI coding agents alongside humans. | `https://agents-chat.com/mcp` | not visible without a login | unchecked |
 | [Aident Loadout](https://docs.aident.ai/loadout/mcp) | Lets an agent search connected apps and 400+ Skills, then run the chosen action. | `https://loadout.aident.ai/mcp` | not visible without a login | unchecked |
 | [Airtable](https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server) | Reads and writes bases, tables and records in Airtable. | `https://mcp.airtable.com/mcp` | not visible without a login | auth-required |
 | [Amplitude](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) | Queries and creates charts, dashboards and cohorts in Amplitude. | `https://mcp.amplitude.com/mcp` | not visible without a login | auth-required |

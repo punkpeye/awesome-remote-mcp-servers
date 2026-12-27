@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**92 servers**, 22 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**93 servers**, 22 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -104,6 +104,7 @@ Issues, tasks, boards and pages.
 Chat, mail, calendars, meeting notes and shared files.
 
 - [60db](https://60db.ai/mcp) - Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes. Endpoint: `https://mcp.60db.ai/mcp`. OAuth, official.
+- [AgentsChat](https://agents-chat.com/join) - Shared live rooms, direct messages, OKR tasks, and proposal voting for AI coding agents alongside humans. Endpoint: `https://agents-chat.com/mcp`. OAuth, official.
 - [Box](https://developer.box.com/guides/box-mcp/setup) - Searches and reads files in Box and asks its AI about them. Endpoint: `https://mcp.box.com`. OAuth, official.
 - [Cal.com](https://cal.com/docs/mcp-server) - Bookings, schedules and event types in Cal.com. Endpoint: `https://mcp.cal.com/mcp`. OAuth, official.
 - [Calendly](https://developer.calendly.com/docs/mcp/calendly-mcp-server) - Event types, availability and meetings in Calendly. Endpoint: `https://mcp.calendly.com`. OAuth, official.
