@@ -2113,6 +2113,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Boncourant](https://boncourant.fr/agents?utm_source=awesome_mcp&utm_medium=directory&utm_campaign=fr_geo_launch) `https://boncourant.fr/mcp`
   [![Boncourant MCP connector](https://glama.ai/mcp/connectors/fr.boncourant/boncourant/badges/score.svg)](https://glama.ai/mcp/connectors/fr.boncourant/boncourant)
   🔓 - French electricity bill and contract audits, tariff and subscribed-power checks, with versioned, cited methods.
+- [Cascade Conditions](https://cascadeconditions.com/agents) `https://cascadeconditions.com/mcp`
+  [![Cascade Conditions MCP connector](https://glama.ai/mcp/connectors/com.cascadeconditions/cascade-conditions/badges/score.svg)](https://glama.ai/mcp/connectors/com.cascadeconditions/cascade-conditions)
+  🔓 - Live PNW & Cascade snowpack, mountain weather, NWAC avalanche bulletins, pass roads, and 369+ WA ski tour GPX routes.
 - [Cigo Aircare & Carsafe](https://cigo-mcp-system-wzoy.onrender.com/docs) `https://cigo-mcp-system-wzoy.onrender.com/mcp/`
   [![Cigo Aircare & Carsafe MCP connector](https://glama.ai/mcp/connectors/com.onrender.cigo-mcp-system-wzoy/cigo-aircare-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.onrender.cigo-mcp-system-wzoy/cigo-aircare-mcp)
   🔓 - HVAC filter specifications and power comparisons, vehicle cabin filter matching, and regional air-quality guidance.
