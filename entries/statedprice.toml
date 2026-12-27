@@ -1,0 +1,10 @@
+name = "StatedPrice"
+vendor = "StatedPrice"
+endpoint = "https://statedprice.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://statedprice.com/for-agents"
+category = "business"
+blurb = "Compares phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth and starts guest checkout."
+official = true
+maintainer = false
