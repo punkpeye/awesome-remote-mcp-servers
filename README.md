@@ -895,7 +895,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [I Hate Licking Envelopes](https://ihatelickingenvelopes.com) `https://ihatelickingenvelopes.com/mcp`
   [![I Hate Licking Envelopes MCP connector](https://glama.ai/mcp/connectors/com.ihatelickingenvelopes/mail/badges/score.svg)](https://glama.ai/mcp/connectors/com.ihatelickingenvelopes/mail)
   🔓 - Print and mail USPS letters and Certified Mail from chat; watermarked preview and pay link, US addresses.
-(https://inboxmcp.ai) `https://app.inboxmcp.ai/mcp`
+- [inboxmcp](https://inboxmcp.ai) `https://app.inboxmcp.ai/mcp`
   [![inboxmcp MCP connector](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp)
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
 - [Mailbox MCP](https://mailbox-mcp.com) `https://mcp.mailbox-mcp.com/db/mcp`
