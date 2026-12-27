@@ -23,6 +23,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [ClickHouse Cloud](https://clickhouse.com/docs/products/cloud/features/ai-ml/mcp/remote-mcp) | Queries, schemas and service details in ClickHouse Cloud. | `https://mcp.clickhouse.cloud/mcp` | not visible without a login | auth-required |
 | [ClickUp](https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server) | Tasks, documents, comments and time entries in ClickUp. | `https://mcp.clickup.com/mcp` | not visible without a login | auth-required |
 | [Cloudflare API](https://github.com/cloudflare/mcp) | Workers, DNS and the rest of the Cloudflare API. | `https://mcp.cloudflare.com/mcp` | not visible without a login | auth-required |
+| [Coherta](https://github.com/Coherta/cursor) | Review B2B sales campaigns, inspect lead lists and compare LinkedIn post engagement. | `https://mcp.coherta.com/mcp` | not visible without a login | unchecked |
 | [Consensus](https://docs.consensus.app/consensus-mcp) | Searches peer-reviewed papers and other scholarly articles. | `https://mcp.consensus.app/mcp` | not visible without a login | auth-required |
 | [CorpusIQ](https://www.corpusiq.io/mcp) | Queries 30+ connected business systems and returns source-cited answers. | `https://mcp2.corpusiq.io/mcp` | not visible without a login | unchecked |
 | [Datadog](https://docs.datadoghq.com/mcp_server/setup/) | Logs, metrics, traces, monitors and incidents in Datadog. | `https://mcp.datadoghq.com/v1/mcp` | not visible without a login | auth-required |

@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 90,
+  "count": 91,
   "servers": [
     {
       "slug": "60db",
@@ -361,6 +361,22 @@
         "2026-07-28"
       ],
       "health": "ok"
+    },
+    {
+      "slug": "coherta",
+      "name": "Coherta",
+      "vendor": "Coherta",
+      "endpoint": "https://mcp.coherta.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://github.com/Coherta/cursor",
+      "category": "business",
+      "blurb": "Review B2B sales campaigns, inspect lead lists and compare LinkedIn post engagement.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "consensus",
