@@ -4930,6 +4930,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GlaziersEdge Knowledge](https://glazing-mcp.glazingkb.workers.dev/) `https://glazing-mcp.glazingkb.workers.dev/mcp`
   [![GlaziersEdge Knowledge MCP connector](https://glama.ai/mcp/connectors/io.github.shanethelion/glazing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shanethelion/glazing-mcp)
   🔓 - US commercial glass and glazing reference: code topics, IGU performance data, glass and framing or-equals, budgets.
+- [Global Housing Sentinel](https://globalhousingsentinel.com/agent) `https://globalhousingsentinel.com/mcp`
+  [![Global Housing Sentinel MCP connector](https://glama.ai/mcp/connectors/io.github.SheldonZhuang/global-housing-sentinel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SheldonZhuang/global-housing-sentinel)
+  🔑 - Housing market data and cycle signals for 177 cities across mainland China and 110 global markets.
 - [GUTHMANN® Berlin Real Estate](https://guthmann.estate/en/market-intelligence/) `https://mcp.guthmann.estate/mcp`
   [![GUTHMANN® Berlin Real Estate MCP connector](https://glama.ai/mcp/connectors/estate.guthmann/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/estate.guthmann/mcp)
   🔓 - Berlin real estate: market prices down to neighbourhood level, socio-demographics, macro data and listings.
