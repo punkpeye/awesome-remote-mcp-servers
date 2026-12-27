@@ -1783,7 +1783,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
 - [AI Mall](https://ai-mall-mvp.onrender.com) `https://ai-mall-mvp.onrender.com/mcp`
   [![AI Mall MCP connector](https://glama.ai/mcp/connectors/io.github.kyh0947-cpu/ai-mall-mvp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kyh0947-cpu/ai-mall-mvp)
-    🔓 - Korean electronics engine verifying USB-C PD/4K60 compatibility, true total cost and 100 Wh power-bank rules.
+ 🔓 - Korean electronics engine verifying USB-C PD/4K60 compatibility, true total cost and 100 Wh power-bank rules.
 - [ALLR](https://allr.io) `https://allr.io/mcp`
   [![ALLR MCP connector](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr)
   🔓 - Compare motorcycle gear by landed cost (item, shipping, duty, tax) in CA, US, EU, UK; price drops; sizing.
