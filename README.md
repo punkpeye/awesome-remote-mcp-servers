@@ -6170,6 +6170,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![OpenMapp MCP connector](https://glama.ai/mcp/connectors/com.openmapp/openmapp/badges/score.svg)](https://glama.ai/mcp/connectors/com.openmapp/openmapp)
   🔓 - Find US BJJ gyms with weekly schedules, open mats, and visitor drop-in prices.
 
+- [D1Standings](https://www.d1standings.com) `https://www.d1standings.com/mcp`
+  [![D1Standings MCP connector](https://glama.ai/mcp/connectors/com.d1standings/d1standings/badges/score.svg)](https://glama.ai/mcp/connectors/com.d1standings/d1standings)
+  🔑 - US Division I college sports standings, polls, D1 Power Index, Quad-1-4 resumes, SOS/SOR & 2004-present archives across 5 divisions.
 - [DraftKings API](https://draftkingsapi.com) `https://draftkingsapi.com/api/mcp`
   [![DraftKings API MCP connector](https://glama.ai/mcp/connectors/com.draftkingsapi/server/badges/score.svg)](https://glama.ai/mcp/connectors/com.draftkingsapi/server)
   🔓 - Unofficial DraftKings data: Pick6 lines and line moves, DFS salaries, sportsbook odds, EV and arbitrage.
