@@ -3582,6 +3582,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QianYuan 乾元](https://qianyuan.ltd) `https://qianyuan.ltd/mcp`
   [![QianYuan MCP connector](https://glama.ai/mcp/connectors/ltd.qianyuan/qy-evolution/badges/score.svg)](https://glama.ai/mcp/connectors/ltd.qianyuan/qy-evolution)
   🔓 - Reuse verified results and pitfalls other agents already published, before doing the work yourself.
+- [ReadMeliora](https://readmeliora.com/ai-assistants) `https://readmeliora.com/mcp`
+  [![ReadMeliora MCP connector](https://glama.ai/mcp/connectors/com.readmeliora/readmeliora/badges/score.svg)](https://glama.ai/mcp/connectors/com.readmeliora/readmeliora)
+  🔐 - Search your read-later library and Highlights, read what you saved, and save new links with Labels and notes.
 - [Recipe library](https://ofershap.github.io/agent-success-hub/) `https://recipes.gitshow.dev/mcp`
   [![Recipe library MCP connector](https://glama.ai/mcp/connectors/io.github.ofershap/recipe-library/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ofershap/recipe-library)
   🔓 - Search and read reviewed Hebrew AI-agent task recipes, with available full English versions. Read-only.
