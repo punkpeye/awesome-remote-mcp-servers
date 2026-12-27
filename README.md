@@ -4676,6 +4676,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Varosity](https://varosity.ai) `https://varosity.ai/api/mcp`
   [![Varosity MCP connector](https://glama.ai/mcp/connectors/io.github.jonkludt/varosity/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonkludt/varosity)
   🔐 - Generate video, images, voice and music with 60+ models (Veo 3.1, Kling 3.0, Seedance, FLUX, ElevenLabs).
+- [Vibeframes](https://vibeframes.app/claude/) `https://vibeframes.app/mcp`
+  [![Vibeframes MCP connector](https://glama.ai/mcp/connectors/app.vibeframes/vibeframes/badges/score.svg)](https://glama.ai/mcp/connectors/app.vibeframes/vibeframes)
+  🔓 - Search 6M+ film shots by mood, light, colour and framing, find similar shots, and step through frames.
 - [VideoBGRemover](https://videobgremover.net/mcp) `https://videobgremover.net/api/mcp`
   [![VideoBGRemover MCP connector](https://glama.ai/mcp/connectors/net.videobgremover/video-background-remover/badges/score.svg)](https://glama.ai/mcp/connectors/net.videobgremover/video-background-remover)
   🔐 - Remove video backgrounds, track processing tasks, and download transparent WebM with source audio.
