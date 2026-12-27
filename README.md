@@ -2728,6 +2728,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mestre Prático & NutriPreço](https://mestrepratico.com.br/developers) `https://mestrepratico.com.br/mcp/v1`
   [![Mestre Prático MCP connector](https://glama.ai/mcp/connectors/io.github.arthursantosmedia-stack/mestrepratico-brazil-prices-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arthursantosmedia-stack/mestrepratico-brazil-prices-mcp)
   🔓 - Sovereign Brazilian real-economy price & regulatory oracle (ANP fuels, CMED medicines, DIEESE food basket).
+- [MetaFox Crypto Intelligence](https://metafox.dev/x402/docs) `https://metafox.dev/x402/mcp`
+  [![MetaFox Crypto Intelligence MCP connector](https://glama.ai/mcp/connectors/dev.metafox/x402-crypto-intel/badges/score.svg)](https://glama.ai/mcp/connectors/dev.metafox/x402-crypto-intel)
+  🔓 - Solana and EVM token rug audits, Polymarket arbitrage scanner, and ChopShield market regime via x402.
 - [MetricDuck](https://www.metricduck.com) `https://mcp.metricduck.com/mcp`
   [![MetricDuck MCP connector](https://glama.ai/mcp/connectors/com.metricduck/financial-analysis/badges/score.svg)](https://glama.ai/mcp/connectors/com.metricduck/financial-analysis)
   🔓 - SEC filing data for AI agents: financials, screening, every figure traceable; tool calls need a free sign-in.
