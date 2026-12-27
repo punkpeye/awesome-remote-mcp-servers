@@ -1,0 +1,9 @@
+name = "Aident Loadout"
+vendor = "Aident AI"
+endpoint = "https://loadout.aident.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.aident.ai/loadout/mcp"
+category = "search"
+blurb = "Lets an agent search connected apps and 400+ Skills, then run the chosen action."
+official = true
