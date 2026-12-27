@@ -3109,8 +3109,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Family budget for couples: read spending, budget pace, bills and balances; add or fix entries if allowed.
 
 - [x402 Weather Agent](https://x402-weather-agent.onrender.com) `https://x402-weather-agent.onrender.com/mcp`
-- [![x402 Weather Agent MCP connector](https://glama.ai/mcp/connectors/io.github.pedieth/x402-weather-agent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pedieth/x402-weather-agent)
-- 🔓 - Weather and Polymarket temperature-market data for AI agents; paid briefings settle over x402 in USDC.
+  [![x402 Weather Agent MCP connector](https://glama.ai/mcp/connectors/io.github.pedieth/x402-weather-agent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pedieth/x402-weather-agent)
+  🔓 - Weather and Polymarket temperature-market data for AI agents; paid briefings settle over x402 in USDC.
+  
 - [Zolva](https://zolvaagent.app/docs/mcp) `https://zolvaagent.app/mcp`
   [![Zolva MCP connector](https://glama.ai/mcp/connectors/app.zolvaagent/zolva/badges/score.svg)](https://glama.ai/mcp/connectors/app.zolvaagent/zolva)
   🔓 - Trading agents on Robinhood Chain: each hourly buy, sell or hold with its reason, plus stock token and crypto prices.
