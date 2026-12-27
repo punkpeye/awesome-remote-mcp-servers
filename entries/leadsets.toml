@@ -1,0 +1,10 @@
+name = "Leadsets"
+vendor = "Leadsets"
+endpoint = "https://mcp.leadsets.ai"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.leadsets.ai/docs/mcp"
+category = "business"
+blurb = "Searches B2B people and companies, enriches records, verifies work emails and scrapes public company pages."
+official = true
+maintainer = false
