@@ -895,6 +895,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [inboxmcp](https://inboxmcp.ai) `https://app.inboxmcp.ai/mcp`
   [![inboxmcp MCP connector](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhlei07/inboxmcp)
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
+- [LiveWhisper](https://livewhisper.mocomoco.ai) `https://livewhisper.mocomoco.ai/mcp/read-only`
+  [![LiveWhisper MCP connector](https://glama.ai/mcp/connectors/ai.mocomoco/livewhisper/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mocomoco/livewhisper)
+  🔐 - Zero-retention real-time live microphone and speech-to-text MCP server built for Meta Muse.
 - [Mailbox MCP](https://mailbox-mcp.com) `https://mcp.mailbox-mcp.com/db/mcp`
   [![Mailbox MCP MCP connector](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp)
   🔐 - Read, search, file, draft and send email in your own Gmail, Outlook, Microsoft 365, iCloud or IMAP inbox.
@@ -910,6 +913,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MepMail](https://mepmail.dev) `https://api.mepmail.dev/mcp`
   [![MepMail MCP connector](https://glama.ai/mcp/connectors/io.github.JE4NVRG/mepmail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.JE4NVRG/mepmail)
   🔐 - Send email, manage broadcasts and domains, and read or reply to Correio mailboxes within granted permissions.
+- [MocoVoice](https://products.mocomoco.ai/mocoVoice/guides/mcp-muse-voice-recognition/) `https://api.mocomoco.ai/mcp/read-only`
+  [![MocoVoice MCP connector](https://glama.ai/mcp/connectors/ai.mocomoco/mocovoice/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mocomoco/mocovoice)
+  🔐 - Enterprise AI meeting transcription, speaker-diarized minutes, and cross-meeting Q&A with citations.
 - [Multi Mail](https://lumman.co/mcp/multi-mail) `https://mail.lumman.co/mcp`
   [![Multi Mail MCP connector](https://glama.ai/mcp/connectors/co.lumman/mail/badges/score.svg)](https://glama.ai/mcp/connectors/co.lumman/mail)
   🔐 - Search, read, draft, send and organise mail across several Gmail, Outlook, Microsoft 365, iCloud and Fastmail mailboxes.
