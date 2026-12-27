@@ -4743,6 +4743,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Paxiom](https://paxiom.org) `https://api.paxiom.org/mcp`
   [![Paxiom MCP connector](https://glama.ai/mcp/connectors/io.github.k-luecke/paxiom-receipts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.k-luecke/paxiom-receipts)
   🔓 - Verify, issue, and explain Ed25519 proof-bound receipts and preflight x402 APIs before payment.
+- [Paylane](https://pay-lane.com) `https://a2a-escrow-worker.colefarrar70.workers.dev/mcp`
+
+  [![Paylane MCP connector](https://glama.ai/mcp/connectors/io.github.colefx28-bot/paylane/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.colefx28-bot/paylane)
+
+  🔓 - USDC escrow for AI agents on Base: funds release only when the deliverable passes the buyer's JSON Schema; held escrow, free refunds, x402.
+
 - [PayPal](https://paypal.com) `https://mcp.paypal.com/mcp`
   🔐 - Create and manage PayPal invoices, orders, and payments.
 - [PayRail Radar](https://payrail-radar.vercel.app) `https://payrail-radar.vercel.app/mcp`
