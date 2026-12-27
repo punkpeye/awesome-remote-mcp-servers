@@ -1,0 +1,10 @@
+name = "Bitpont"
+vendor = "Bitpont"
+endpoint = "https://www.bitpont.com/api/v1/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/"
+category = "business"
+blurb = "Looks up tokens by network, compares swap and bridge quotes and finds lending markets. Transactions require wallet approval."
+official = true
+maintainer = false
