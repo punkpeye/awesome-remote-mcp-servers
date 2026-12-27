@@ -18,6 +18,7 @@ Add the endpoint to your client and use it. These servers answered our probe wit
 | [Hugging Face](https://huggingface.co/docs/hub/agents-mcp) | Searches models, datasets, papers and Spaces on the Hugging Face Hub. | `https://huggingface.co/mcp` | 2026-07-28 | ok |
 | [Kiwi.com Flights](https://www.kiwi.com/stories/kiwi-mcp-connector/) | Searches flights and returns booking links. | `https://mcp.kiwi.com` | 2026-07-28 | ok |
 | [LangChain Docs](https://docs.langchain.com/use-these-docs) | Searches the LangChain, LangGraph and LangSmith documentation. | `https://docs.langchain.com/mcp` | 2026-07-28 | ok |
+| [Magent](https://magentlab.com/docs/mcp) | Runs cited clinical calculators and looks up ICD-10-CM, RxNorm and LOINC codes, paid per call with x402. | `https://api.magentlab.com/mcp` | not visible without a login | unchecked |
 | [Microsoft Learn](https://learn.microsoft.com/en-us/training/support/mcp) | Searches and reads Microsoft's documentation and code samples. | `https://learn.microsoft.com/api/mcp` | 2026-07-28 | ok |
 | [Nuxt](https://nuxt.com/docs/4.x/guide/ai/mcp) | Documentation, blog posts, modules and deployment guides for Nuxt. | `https://nuxt.com/mcp` | 2026-07-28, 2025-11-25, 2025-06-18, 2025-03-26 | ok |
 | [Open Targets](https://github.com/opentargets/platform-mcp) | Queries targets, diseases, drugs and variants, and the links between targets and diseases. | `https://mcp.platform.opentargets.org/mcp` | 2025-06-18 | ok |

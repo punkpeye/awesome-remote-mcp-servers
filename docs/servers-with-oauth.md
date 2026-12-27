@@ -6,6 +6,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 
 | Server | What it does | Endpoint | Protocol versions | Health |
 | --- | --- | --- | --- | --- |
+| [60db](https://60db.ai/mcp) | Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes. | `https://mcp.60db.ai/mcp` | not visible without a login | unchecked |
 | [Airtable](https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server) | Reads and writes bases, tables and records in Airtable. | `https://mcp.airtable.com/mcp` | not visible without a login | auth-required |
 | [Amplitude](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) | Queries and creates charts, dashboards and cohorts in Amplitude. | `https://mcp.amplitude.com/mcp` | not visible without a login | auth-required |
 | [Apify](https://docs.apify.com/mcp) | Runs tools from the Apify Store and returns their data. | `https://mcp.apify.com` | 2026-07-28 | ok |

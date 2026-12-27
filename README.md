@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**82 servers**, 17 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**84 servers**, 18 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -102,6 +102,7 @@ Issues, tasks, boards and pages.
 
 Chat, mail, calendars, meeting notes and shared files.
 
+- [60db](https://60db.ai/mcp) - Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes. Endpoint: `https://mcp.60db.ai/mcp`. OAuth, official.
 - [Box](https://developer.box.com/guides/box-mcp/setup) - Searches and reads files in Box and asks its AI about them. Endpoint: `https://mcp.box.com`. OAuth, official.
 - [Cal.com](https://cal.com/docs/mcp-server) - Bookings, schedules and event types in Cal.com. Endpoint: `https://mcp.cal.com/mcp`. OAuth, official.
 - [Calendly](https://developer.calendly.com/docs/mcp/calendly-mcp-server) - Event types, availability and meetings in Calendly. Endpoint: `https://mcp.calendly.com`. OAuth, official.
@@ -159,6 +160,7 @@ The web, models, papers, flights and hotels.
 - [Firecrawl](https://docs.firecrawl.dev/mcp-server) - Searches, scrapes and crawls websites into clean text. Endpoint: `https://mcp.firecrawl.dev/v2/mcp-oauth`. OAuth, official.
 - [Hugging Face](https://huggingface.co/docs/hub/agents-mcp) - Searches models, datasets, papers and Spaces on the Hugging Face Hub. Endpoint: `https://huggingface.co/mcp`. No login, official, modern MCP.
 - [Kiwi.com Flights](https://www.kiwi.com/stories/kiwi-mcp-connector/) - Searches flights and returns booking links. Endpoint: `https://mcp.kiwi.com`. No login, official, modern MCP.
+- [Magent](https://magentlab.com/docs/mcp) - Runs cited clinical calculators and looks up ICD-10-CM, RxNorm and LOINC codes, paid per call with x402. Endpoint: `https://api.magentlab.com/mcp`. No login, official.
 - [Open Targets](https://github.com/opentargets/platform-mcp) - Queries targets, diseases, drugs and variants, and the links between targets and diseases. Endpoint: `https://mcp.platform.opentargets.org/mcp`. No login, official, legacy MCP.
 - [OpeningsFirst](https://openingsfirst.com/ai) - Searches new jobs from employers' own career pages in the US and India, and tracks applications and follow-ups. Endpoint: `https://openingsfirst.com/mcp`. OAuth, official.
 - [Tavily](https://docs.tavily.com/documentation/mcp) - Search, extract, crawl, site map and research tools from Tavily. Endpoint: `https://mcp.tavily.com/mcp/`. OAuth, official.

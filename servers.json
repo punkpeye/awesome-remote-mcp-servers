@@ -1,7 +1,23 @@
 {
   "checked": "2026-12-23",
-  "count": 82,
+  "count": 84,
   "servers": [
+    {
+      "slug": "60db",
+      "name": "60db",
+      "vendor": "60db",
+      "endpoint": "https://mcp.60db.ai/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://60db.ai/mcp",
+      "category": "messages",
+      "blurb": "Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
     {
       "slug": "ai-k-stock-data",
       "name": "AI K-Stock Data",
@@ -756,6 +772,22 @@
       "docs_url": "https://docs.linkedcamp.com/mcp/overview",
       "category": "business",
       "blurb": "Lets an assistant build campaigns and sequences, handle the unified inbox, manage leads, and pull reports in LinkedCamp.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "magent",
+      "name": "Magent",
+      "vendor": "Magent",
+      "endpoint": "https://api.magentlab.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://magentlab.com/docs/mcp",
+      "category": "search",
+      "blurb": "Runs cited clinical calculators and looks up ICD-10-CM, RxNorm and LOINC codes, paid per call with x402.",
       "official": true,
       "maintainer": false,
       "era": null,
