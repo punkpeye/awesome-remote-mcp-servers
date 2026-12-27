@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**93 servers**, 22 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**94 servers**, 23 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -167,6 +167,7 @@ The web, models, papers, flights and hotels.
 - [Consensus](https://docs.consensus.app/consensus-mcp) - Searches peer-reviewed papers and other scholarly articles. Endpoint: `https://mcp.consensus.app/mcp`. OAuth, official.
 - [Exa](https://exa.ai/docs/get-started/exa-mcp) - Web search and page content, at a free rate limit without a key. Endpoint: `https://mcp.exa.ai/mcp`. No login, official, legacy MCP.
 - [Firecrawl](https://docs.firecrawl.dev/mcp-server) - Searches, scrapes and crawls websites into clean text. Endpoint: `https://mcp.firecrawl.dev/v2/mcp-oauth`. OAuth, official.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Searches evidence-based medical guides, runs 60 clinical calculators, and queries 134,700+ Vietnam facilities with Zero-PHI. Endpoint: `https://healthvietnam.com/mcp`. No login, official.
 - [Hugging Face](https://huggingface.co/docs/hub/agents-mcp) - Searches models, datasets, papers and Spaces on the Hugging Face Hub. Endpoint: `https://huggingface.co/mcp`. No login, official, modern MCP.
 - [Kiwi.com Flights](https://www.kiwi.com/stories/kiwi-mcp-connector/) - Searches flights and returns booking links. Endpoint: `https://mcp.kiwi.com`. No login, official, modern MCP.
 - [Magent](https://magentlab.com/docs/mcp) - Runs cited clinical calculators and looks up ICD-10-CM, RxNorm and LOINC codes, paid per call with x402. Endpoint: `https://api.magentlab.com/mcp`. No login, official.

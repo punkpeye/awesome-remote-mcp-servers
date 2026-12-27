@@ -17,6 +17,7 @@ Add the endpoint to your client and use it. These servers answered our probe wit
 | [Excalidraw](https://github.com/excalidraw/excalidraw-mcp) | Draws hand-drawn style diagrams in the chat. | `https://mcp.excalidraw.com/mcp` | 2025-11-25 | ok |
 | [FirstSales](https://firstsales.io/developers) | Validates email addresses, checks domain DNS, DKIM and age, and spam-scores subject lines and email copy. | `https://firstsales.io/mcp` | not visible without a login | unchecked |
 | [Google Developer Knowledge](https://developers.google.com/knowledge/mcp) | Searches Google's documentation for Cloud, Firebase, Android and Maps. | `https://developerknowledge.googleapis.com/mcp` | 2025-11-25 | ok |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Searches evidence-based medical guides, runs 60 clinical calculators, and queries 134,700+ Vietnam facilities with Zero-PHI. | `https://healthvietnam.com/mcp` | not visible without a login | unchecked |
 | [Hugging Face](https://huggingface.co/docs/hub/agents-mcp) | Searches models, datasets, papers and Spaces on the Hugging Face Hub. | `https://huggingface.co/mcp` | 2026-07-28 | ok |
 | [Kiwi.com Flights](https://www.kiwi.com/stories/kiwi-mcp-connector/) | Searches flights and returns booking links. | `https://mcp.kiwi.com` | 2026-07-28 | ok |
 | [LangChain Docs](https://docs.langchain.com/use-these-docs) | Searches the LangChain, LangGraph and LangSmith documentation. | `https://docs.langchain.com/mcp` | 2026-07-28 | ok |

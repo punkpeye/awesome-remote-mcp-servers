@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 93,
+  "count": 94,
   "servers": [
     {
       "slug": "60db",
@@ -691,6 +691,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "health-vietnam",
+      "name": "Health Vietnam",
+      "vendor": "Health Vietnam",
+      "endpoint": "https://healthvietnam.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://github.com/healthvietnam/healthvietnam.com",
+      "category": "search",
+      "blurb": "Searches evidence-based medical guides, runs 60 clinical calculators, and queries 134,700+ Vietnam facilities with Zero-PHI.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "honeycomb",
