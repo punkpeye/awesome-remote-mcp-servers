@@ -3392,6 +3392,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [Psionic](https://psionic.sh/mcp/) `https://cloud.psionic.sh/mcp`
+  [![Psionic Memory MCP connector](https://glama.ai/mcp/connectors/sh.psionic.cloud/psionic-memory/badges/score.svg)](https://glama.ai/mcp/connectors/sh.psionic.cloud/psionic-memory)
+  🔐 - Persistent long-term memory for AI agents (retain, recall, search, reflect, forget, strategies) over Streamable HTTP MCP with isolated per-key vaults and free starter tier.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
