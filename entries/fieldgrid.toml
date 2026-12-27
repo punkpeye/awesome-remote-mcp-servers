@@ -1,0 +1,10 @@
+name = "FieldGrid"
+vendor = "FieldGrid"
+endpoint = "https://fg-api.viewcourier.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/fieldgridapi/fieldgrid-mcp"
+category = "search"
+blurb = "18 read-only web data tools: App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, and Bluesky."
+official = true
+maintainer = false
