@@ -4318,6 +4318,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
+- [12happy website check](https://www.12hpy.com/mcp?utm_source=awesome-remote-mcp-servers&utm_medium=listing&utm_campaign=hosted-mcp) `https://mcp.12hpy.com/v1`
+  [![12happy website check MCP connector](https://glama.ai/mcp/connectors/io.github.12happyhq/12happy-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.12happyhq/12happy-check)
+  🔓 - Check whether a website is up from Amsterdam, New York and Tel Aviv, with status code, response time and SSL days left.
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
