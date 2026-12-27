@@ -2610,7 +2610,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hunter Killer](https://hunterkiller.io/for-agents) `https://agents.hunterkiller.io/mcp`
   [![Hunter Killer MCP connector](https://glama.ai/mcp/connectors/io.hunterkiller.agents/hunter-killer/badges/score.svg)](https://glama.ai/mcp/connectors/io.hunterkiller.agents/hunter-killer)
   🔐 - Liquidation walls, snapshot age, evidence labels and a public record for crypto perpetual pairs.
-- [HyperTape](https://hypertape.tgharbor.fyi) `https://hypertape.tgharbor.fyi/mcp`
+- [HyperTape](https://copy.tgharbor.fyi/mcp/) `https://hypertape.tgharbor.fyi/mcp`
+  [![HyperTape MCP connector](https://glama.ai/mcp/connectors/io.github.ivanEremeev00/hypertape/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ivanEremeev00/hypertape)
   🔓 - Read-only Hyperliquid perpetuals analytics: wallet positions, copyability scoring (HFT/scalper vs swing filter), fills, top OI/volume markets, funding extremes, and live mid prices.
 - [Intangible Asset Valuation](https://intangible-valuation.simonmak.com) `https://intangible-valuation.simonmak.com/api/mcp`
   [![Intangible Asset Valuation MCP connector](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/intangible-valuation/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.simonplmak-cloud/intangible-valuation)
