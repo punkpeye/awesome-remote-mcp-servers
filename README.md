@@ -6435,6 +6435,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Motor Yearbook](https://motoryearbook.com) `https://motoryearbook.com/mcp`
   [![Motor Yearbook MCP connector](https://glama.ai/mcp/connectors/com.motoryearbook/motor-yearbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.motoryearbook/motor-yearbook)
   🔓 - Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs.
+- [MTS Mobile Truck Repair Service](https://mtstruckservice.com/ai-apps) `https://mtstruckservice.com/mcp`
+  [![MTS Mobile Truck Repair Service MCP connector](https://glama.ai/mcp/connectors/com.mtstruckservice/mts-mobile-truck-repair/badges/score.svg)](https://glama.ai/mcp/connectors/com.mtstruckservice/mts-mobile-truck-repair)
+  🔓 - Mobile truck repair, tire and towing help by location, plus fault codes, reefer alarms and truck stops.
+- [MTS Truck Repair](https://findtrucksservice.com/ai-app/) `https://findtrucksservice.com/mcp`
+  [![MTS Truck Repair MCP connector](https://glama.ai/mcp/connectors/com.findtrucksservice/mts-truck-repair/badges/score.svg)](https://glama.ai/mcp/connectors/com.findtrucksservice/mts-truck-repair)
+  🔓 - Find truck shops and truck stops in the US and Canada; look up engine, ABS and transmission codes and reefer alarms.
 - [Mubboo Flights Search](https://mubboo.flights/mcp) `https://mubboo.flights/api/mcp`
   [![Mubboo Flights Search MCP connector](https://glama.ai/mcp/connectors/flights.mubboo/flight-search/badges/score.svg)](https://glama.ai/mcp/connectors/flights.mubboo/flight-search)
   🔓 - Prepare flight searches with less setup: find airports, validate trip details and create comparison links.
@@ -6507,6 +6513,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TripWays](https://tripways.com/mcp/) `https://mcp.tripways.com/mcp`
   [![TripWays MCP connector](https://glama.ai/mcp/connectors/com.tripways/tours/badges/score.svg)](https://glama.ai/mcp/connectors/com.tripways/tours)
   🔓 - Tours, day trips and activities in 120 countries: live dates, seats and group prices, with TripWays checkout links.
+- [Truck Repair Directory](https://truckrepairdirectory.com/developers/) `https://truckrepairdirectory.com/mcp`
+  [![Truck Repair Directory MCP connector](https://glama.ai/mcp/connectors/com.truckrepairdirectory/truck-repair-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.truckrepairdirectory/truck-repair-directory)
+  🔓 - Find truck repair, tire and towing shops in the US and Canada by city, ZIP or interstate exit.
 - [Trvlrr](https://trvlrr.app/assistants) `https://trvlrr.app/mcp`
   [![Trvlrr MCP connector](https://glama.ai/mcp/connectors/app.trvlrr/trvlrr/badges/score.svg)](https://glama.ai/mcp/connectors/app.trvlrr/trvlrr)
   🔐 - Personal travel journal: trips, flights, stays, stats and photo search; import trips and add bookings.
