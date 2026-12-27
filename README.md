@@ -2926,22 +2926,22 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Read-only bank, brokerage and crypto accounts: balances, transactions, holdings and connection health.
 - [Taiwan Day Trading](https://cubelv.com/en/mcp/taiwan-day-trading/) `https://app-api.cubelv.com/mcp/taiwan-day-trading`
   [![Taiwan Day Trading MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-day-trading/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-day-trading)
-  🔐 - Taiwan day trading lookup: eligible stocks, disposition measures, restrictions and break-even cost.
+  🔓 - Taiwan day trading lookup: eligible stocks, disposition measures, restrictions and break-even cost.
 - [Taiwan Dividends](https://cubelv.com/en/mcp/taiwan-dividends/) `https://app-api.cubelv.com/mcp/taiwan-dividends`
   [![Taiwan Dividends MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-dividends/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-dividends)
-  🔐 - Taiwan ex-dividend and payment dates: dividend per share, last day to buy, and reminders.
+  🔓 - Taiwan ex-dividend and payment dates: dividend per share, last day to buy, and reminders.
 - [Taiwan Earnings Calendar](https://cubelv.com/en/mcp/taiwan-earnings-calendar/) `https://app-api.cubelv.com/mcp/taiwan-earnings-calendar`
   [![Taiwan Earnings Calendar MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-earnings-calendar/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-earnings-calendar)
-  🔐 - Earnings, investor conference and shareholder meeting dates for Taiwan stocks.
+  🔓 - Earnings, investor conference and shareholder meeting dates for Taiwan stocks.
 - [Taiwan Economy](https://cubelv.com/en/mcp/taiwan-economy/) `https://app-api.cubelv.com/mcp/taiwan-economy`
   [![Taiwan Economy MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-economy/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-economy)
   🔓 - Taiwan economic data in English: CPI, business cycle signals, rates, release calendars, NTD rates.
 - [Taiwan ETFs](https://cubelv.com/en/mcp/taiwan-etfs/) `https://app-api.cubelv.com/mcp/taiwan-etfs`
   [![Taiwan ETFs MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-etfs/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-etfs)
-  🔐 - Taiwan ETF data in English: full holdings, holding changes, distributions, fund size, mutual funds.
+  🔓 - Taiwan ETF data in English: full holdings, holding changes, distributions, fund size, mutual funds.
 - [Taiwan Futures](https://cubelv.com/en/mcp/taiwan-futures/) `https://app-api.cubelv.com/mcp/taiwan-futures`
   [![Taiwan Futures MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-futures/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-futures)
-  🔐 - Taiwan futures and options in English: TAIFEX settlement prices, open interest, option chains, VIX.
+  🔓 - Taiwan futures and options in English: TAIFEX settlement prices, open interest, option chains, VIX.
 - [Taiwan Gold Price](https://cubelv.com/en/mcp/taiwan-gold-price/) `https://app-api.cubelv.com/mcp/taiwan-gold-price`
   [![Taiwan Gold Price MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gold-price/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-gold-price)
   🔓 - Gold price in Taiwan per gram, qian, tael and ounce, the value of your gold, history and alerts.
@@ -2953,25 +2953,25 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Unofficial access to Taiwan Stock Exchange and Futures Exchange open data: stock, ETF and futures snapshots, live quotes and 275 datasets.
 - [Taiwan Market Recap](https://cubelv.com/en/mcp/taiwan-market-recap/) `https://app-api.cubelv.com/mcp/taiwan-market-recap`
   [![Taiwan Market Recap MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-market-recap/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-market-recap)
-  🔐 - Daily Taiwan stock market recap: TAIEX move, stocks and sectors behind it, breadth, turnover.
+  🔓 - Daily Taiwan stock market recap: TAIEX move, stocks and sectors behind it, breadth, turnover.
 - [Taiwan Market Themes](https://cubelv.com/en/mcp/taiwan-market-themes/) `https://app-api.cubelv.com/mcp/taiwan-market-themes`
   [![Taiwan Market Themes MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-market-themes/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-market-themes)
-  🔐 - Taiwan's strongest industries and concept stock themes each day, with member stocks.
+  🔓 - Taiwan's strongest industries and concept stock themes each day, with member stocks.
 - [Taiwan Options](https://cubelv.com/en/mcp/taiwan-options/) `https://app-api.cubelv.com/mcp/taiwan-options`
   [![Taiwan Options MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-options/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-options)
-  🔐 - Taiwan index support, resistance, volatility and expected range from TAIEX options.
+  🔓 - Taiwan index support, resistance, volatility and expected range from TAIEX options.
 - [Taiwan Portfolio](https://cubelv.com/en/mcp/taiwan-portfolio/) `https://app-api.cubelv.com/mcp/taiwan-portfolio`
   [![Taiwan Portfolio MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-portfolio/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-portfolio)
-  🔐 - Track Taiwan stock and ETF holdings with cost and profit, and paper trade with virtual money.
+  🔓 - Track Taiwan stock and ETF holdings with cost and profit, and paper trade with virtual money.
 - [Taiwan Receipt Lottery](https://cubelv.com/en/mcp/taiwan-receipt-lottery/) `https://app-api.cubelv.com/mcp/taiwan-receipt-lottery`
   [![Taiwan Receipt Lottery MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-receipt-lottery/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-receipt-lottery)
   🔓 - Taiwan receipt lottery in English: winning numbers, receipt checks, prize amounts, claim periods.
 - [Taiwan Stock Futures](https://cubelv.com/en/mcp/taiwan-stock-futures/) `https://app-api.cubelv.com/mcp/taiwan-stock-futures`
   [![Taiwan Stock Futures MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stock-futures/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stock-futures)
-  🔐 - Taiwan single stock and ETF futures compared with the stock price: gap, margin and history.
+  🔓 - Taiwan single stock and ETF futures compared with the stock price: gap, margin and history.
 - [Taiwan Stocks](https://cubelv.com/en/mcp/taiwan-stocks/) `https://app-api.cubelv.com/mcp/taiwan-stocks`
   [![Taiwan Stocks MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stocks/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-stocks)
-  🔐 - Taiwan stock data in English: closing prices, flows, filings, revenue, dividends, screens, alerts.
+  🔓 - Taiwan stock data in English: closing prices, flows, filings, revenue, dividends, screens, alerts.
 - [Tapetide](https://tapetide.com/mcp) `https://mcp.tapetide.com/mcp`
   [![Tapetide MCP connector](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tapetide/stock-research-mcp)
   🔐 - Indian stock market research: NSE and BSE quotes, financials, 326-ratio screener, FII/DII flows, options and filings.
