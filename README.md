@@ -118,6 +118,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [7Maps](https://7it.co.il/7maps/) `https://7it.co.il/7maps/mcp`
   [![7Maps MCP connector](https://glama.ai/mcp/connectors/io.github.XLSV777/7maps/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.XLSV777/7maps)
   🔓 - Daily map of 22,000+ public MCP servers: status, tool risk, changes and routing to a tool; pay per call via x402.
+- [Agent Store](https://agent-store.me) `https://agent-store.me/mcp`
+  [![Agent Store MCP connector](https://glama.ai/mcp/connectors/me.agent-store/agent-store/badges/score.svg)](https://glama.ai/mcp/connectors/me.agent-store/agent-store)
+  🔓 - Discover 500+ MCP servers with daily safety scans, context token bills, and an mcp.json stack budget calculator.
 - [AgentScout](https://agentscouthq.com/mcp/connect.html) `https://mcp.agentscouthq.com/mcp`
   [![AgentScout MCP connector](https://glama.ai/mcp/connectors/com.agentscouthq/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentscouthq/directory)
   🔓 - Search 2,065+ AI agent tools and 276 MCP servers by keyword or task; compare pricing and get tool details.
@@ -1228,6 +1231,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Aeon](https://www.aeon.fun/connect) `https://www.aeon.fun/connect/mcp`
   [![Aeon MCP connector](https://glama.ai/mcp/connectors/fun.aeon/aeon/badges/score.svg)](https://glama.ai/mcp/connectors/fun.aeon/aeon)
   🔐 - Run and manage your Aeon autonomous agent on GitHub Actions: skills, runs, memory, strategy and settings.
+- [Agent SEO](https://agent-seo.me) `https://agent-seo.me/mcp`
+  [![Agent SEO MCP connector](https://glama.ai/mcp/connectors/me.agent-seo/agent-seo/badges/score.svg)](https://glama.ai/mcp/connectors/me.agent-seo/agent-seo)
+  🔓 - Read-only MCP tool doc, token bill, OAuth 2.1, multi-client schema, and payload safety auditor with optimizer.
 - [Agent Stack Directory](https://agentstackdirectory.com) `https://agentstackdirectory.com/mcp`
   [![Agent Stack Directory MCP connector](https://glama.ai/mcp/connectors/com.agentstackdirectory/agent-stack-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentstackdirectory/agent-stack-directory)
   🔓 - Search, inspect and compare infrastructure tools for AI agents: browsers, sandboxes, memory, search APIs and more.
