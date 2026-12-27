@@ -6018,6 +6018,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OwlStat](https://owlstat.io/instagram-mcp/) `https://mcp.owlstat.io/mcp`
   [![OwlStat MCP connector](https://glama.ai/mcp/connectors/io.owlstat/owlstat/badges/score.svg)](https://glama.ai/mcp/connectors/io.owlstat/owlstat)
   🔐 - Instagram and TikTok analytics across many accounts: reach, views, saves, shares, competitors and reports.
+- [Pestopost](https://pestopost.com) `https://pestopost.com/mcp`
+  [![Pestopost MCP connector](https://glama.ai/mcp/connectors/com.pestopost/social-media-scheduler/badges/score.svg)](https://glama.ai/mcp/connectors/com.pestopost/social-media-scheduler)
+  🔐 - Draft and schedule social posts from your assistant, then approve the whole batch on one page.
 - [Pith](https://pith.day/connect/mcp) `https://pith.day/api/mcp`
   [![Pith MCP connector](https://glama.ai/mcp/connectors/day.pith/pith-instagram-publishing/badges/score.svg)](https://glama.ai/mcp/connectors/day.pith/pith-instagram-publishing)
   🔐 - Publish your photo and caption to Instagram, and review and approve daily AI story drafts.
