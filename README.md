@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**87 servers**, 20 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**88 servers**, 21 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -151,6 +151,7 @@ Usage, experiments and search traffic.
 - [PostHog](https://posthog.com/docs/model-context-protocol) - Insights, feature flags, experiments and errors in PostHog. Endpoint: `https://mcp.posthog.com/mcp`. OAuth, official.
 - [Semrush](https://developer.semrush.com/api/v3/introduction/semrush-mcp/) - Keyword, traffic, backlink and competitor data from Semrush. Endpoint: `https://mcp.semrush.com/v2/mcp`. OAuth, official.
 - [Tinybird](https://www.tinybird.co/docs/forward/analytics-agents/mcp) - Queries data sources and API endpoints in a Tinybird workspace. Endpoint: `https://mcp.tinybird.co`. API key, official.
+- [whichprogram](https://www.whichprogram.com/mcp/help) - Find affiliate programs by country or network and compare commissions, payout terms and cookie windows. Endpoint: `https://www.whichprogram.com/mcp`. No login, official.
 
 ## Search, Research and Travel
 

@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 87,
+  "count": 88,
   "servers": [
     {
       "slug": "60db",
@@ -1414,6 +1414,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "whichprogram",
+      "name": "whichprogram",
+      "vendor": "whichprogram",
+      "endpoint": "https://www.whichprogram.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://www.whichprogram.com/mcp/help",
+      "category": "analytics",
+      "blurb": "Find affiliate programs by country or network and compare commissions, payout terms and cookie windows.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "wix",
