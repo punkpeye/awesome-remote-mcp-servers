@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 85,
+  "count": 86,
   "servers": [
     {
       "slug": "60db",
@@ -1170,6 +1170,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "safecli",
+      "name": "SafeCLI",
+      "vendor": "SafeCLI",
+      "endpoint": "https://safecli.org/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://safecli.org/docs/agents",
+      "category": "monitoring",
+      "blurb": "Checks public DNS, website entry and sign-in links for a hostname. Private monitoring requires owner authorization through OAuth.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "semrush",

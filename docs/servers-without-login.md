@@ -23,5 +23,6 @@ Add the endpoint to your client and use it. These servers answered our probe wit
 | [Microsoft Learn](https://learn.microsoft.com/en-us/training/support/mcp) | Searches and reads Microsoft's documentation and code samples. | `https://learn.microsoft.com/api/mcp` | 2026-07-28 | ok |
 | [Nuxt](https://nuxt.com/docs/4.x/guide/ai/mcp) | Documentation, blog posts, modules and deployment guides for Nuxt. | `https://nuxt.com/mcp` | 2026-07-28, 2025-11-25, 2025-06-18, 2025-03-26 | ok |
 | [Open Targets](https://github.com/opentargets/platform-mcp) | Queries targets, diseases, drugs and variants, and the links between targets and diseases. | `https://mcp.platform.opentargets.org/mcp` | 2025-06-18 | ok |
+| [SafeCLI](https://safecli.org/docs/agents) | Checks public DNS, website entry and sign-in links for a hostname. Private monitoring requires owner authorization through OAuth. | `https://safecli.org/mcp` | not visible without a login | unchecked |
 | [Svelte](https://svelte.dev/docs/ai/remote-setup) | Documentation for Svelte and SvelteKit, and checks of Svelte code. | `https://mcp.svelte.dev/mcp` | 2026-07-28 | ok |
 | [trivago Hotels](https://mcp.trivago.com/docs) | Compares hotel prices from many booking sites. | `https://mcp.trivago.com/mcp` | 2025-11-25 | ok |

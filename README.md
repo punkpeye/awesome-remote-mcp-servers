@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**85 servers**, 19 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**86 servers**, 20 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -83,6 +83,7 @@ Errors, logs, traces, on-call schedules and incidents.
 - [Langfuse](https://langfuse.com/docs/api-and-data-platform/features/mcp-server) - Prompts, traces, scores, datasets and experiments in Langfuse projects hosted in the EU. Endpoint: `https://cloud.langfuse.com/api/public/mcp`. API key, official.
 - [PagerDuty](https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server) - Incidents, services and on-call schedules in PagerDuty. Endpoint: `https://mcp.pagerduty.com/mcp`. OAuth, official.
 - [Rootly](https://docs.rootly.com/integrations/mcp-server) - Incidents, alerts and on-call shifts in Rootly. Endpoint: `https://mcp.rootly.com/mcp`. OAuth, official.
+- [SafeCLI](https://safecli.org/docs/agents) - Checks public DNS, website entry and sign-in links for a hostname. Private monitoring requires owner authorization through OAuth. Endpoint: `https://safecli.org/mcp`. No login, official.
 - [Sentry](https://docs.sentry.io/ai/mcp/) - Issues, errors and projects in Sentry. Endpoint: `https://mcp.sentry.dev/mcp`. OAuth, official.
 
 ## Project Work and Notes
