@@ -4498,6 +4498,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CutClip.one](https://www.cutclip.one) `https://cutclip.one/api/mcp`
   [![CutClip.one MCP connector](https://glama.ai/mcp/connectors/one.cutclip/cutclip/badges/score.svg)](https://glama.ai/mcp/connectors/one.cutclip/cutclip)
   🔓 - AI video editor: plan scenes, cut a multi-track timeline, generate shots and music, render MP4s; tools need a key.
+- [CutSpec](https://cutspec.dev) `https://api.cutspec.dev/mcp`
+  [![CutSpec MCP connector](https://glama.ai/mcp/connectors/dev.cutspec/cutspec/badges/score.svg)](https://glama.ai/mcp/connectors/dev.cutspec/cutspec)
+  🔐 - Edit videos declaratively with Timeline JSON, 0-credit media perception, dynamic captions and video localization.
 - [CWI Discovery Engine](https://github.com/CumulativeWebInc/cwi-learn) `https://cwi-machine-data.hp-ace.workers.dev/mcp`
   [![CWI Discovery Engine MCP connector](https://glama.ai/mcp/connectors/io.github.CumulativeWebInc/cwi-discovery-engine/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CumulativeWebInc/cwi-discovery-engine)
   🔓 - Machine-readable catalog of the Cumulative Web Inc label: track search, sync briefs, live Radio 365, playlist pitching.
