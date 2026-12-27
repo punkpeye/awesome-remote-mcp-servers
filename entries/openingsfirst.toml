@@ -1,0 +1,9 @@
+name = "OpeningsFirst"
+vendor = "OpeningsFirst"
+endpoint = "https://openingsfirst.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://openingsfirst.com/ai"
+category = "search"
+blurb = "Searches new jobs from employers' own career pages in the US and India, and tracks applications and follow-ups."
+official = true
