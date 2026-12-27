@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 86,
+  "count": 87,
   "servers": [
     {
       "slug": "60db",
@@ -1037,6 +1037,22 @@
       "docs_url": "https://docs.peeve.ai/mcp/overview",
       "category": "business",
       "blurb": "Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "pinnfeed",
+      "name": "PinnFeed",
+      "vendor": "PinnFeed",
+      "endpoint": "https://pinnfeed.io/mcp",
+      "transport": "streamable-http",
+      "auth": "api-key",
+      "docs_url": "https://pinnfeed.io/docs/mcp",
+      "category": "analytics",
+      "blurb": "Reads live and prematch Pinnacle odds, no-vig fair prices, drops and closing lines.",
       "official": true,
       "maintainer": false,
       "era": null,
