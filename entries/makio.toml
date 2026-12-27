@@ -1,0 +1,10 @@
+name = "Makio"
+vendor = "Makio"
+endpoint = "https://makio.cl/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://makio.cl/desarrolladores/mcp"
+category = "design"
+blurb = "Designs parts from measurements, quotes 3D files and prepares 3D print orders delivered in Chile."
+official = true
+maintainer = false
