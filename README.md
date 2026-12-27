@@ -315,6 +315,13 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zapier](https://zapier.com) `https://mcp.zapier.com/api/mcp/mcp`
   [![Zapier MCP connector](https://glama.ai/mcp/connectors/com.zapier.mcp/zapier/badges/score.svg)](https://glama.ai/mcp/connectors/com.zapier.mcp/zapier)
   🔐 - Run your Zapier actions across thousands of connected apps as MCP tools.
+- [Fixlane Security](https://fixlane.poparecon.com/) `https://fixlane.poparecon.com/mcp`
+  [![Fixlane MCP connector](https://glama.ai/mcp/connectors/io.github.lightsmite/fixlane/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lightsmite/fixlane)
+  Public read-only MCP server checking developer software and CVEs against known exploited security incidents with reviewed fix procedures.
+- [Jobrona](https://app.jobrona.com/chatgpt-claude) `https://app.jobrona.com/mcp`
+  [![Jobrona MCP connector](https://glama.ai/mcp/connectors/com.jobrona/jobrona/badges/score.svg)](https://glama.ai/mcp/connectors/com.jobrona/jobrona)
+  Remote MCP server (44 tools; 5 zero-auth + 39 OAuth 2.1) for searching 8M+ live ATS jobs, matching resumes, salary benchmarks, and automated applications.
+
 
 ### 🤝 <a name="agreements--coordination"></a>Agreements & Coordination
 
