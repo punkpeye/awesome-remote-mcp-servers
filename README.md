@@ -1328,6 +1328,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CompatLab](https://compatlab.me/) `https://compatlab.me/mcp`
   [![CompatLab MCP connector](https://glama.ai/mcp/connectors/io.github.siddiksawani/compatlab/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.siddiksawani/compatlab)
   🔓 - Read recorded npm loading results across pinned Node.js, Bun and Deno versions, with coverage and report links.
+- [Composer](https://www.usecomposer.com) `https://mcp.usecomposer.com`
+  [![Composer MCP connector](https://glama.ai/mcp/connectors/io.github.OliverGrabner/composer/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.OliverGrabner/composer)
+  🔐 - Your coding agent draws your codebase as an architecture diagram and updates it after each task.
 - [ComputeFirst](https://computefirst.net) `https://computefirst.net/mcp`
   [![ComputeFirst MCP connector](https://glama.ai/mcp/connectors/io.github.321zz321/computefirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.321zz321/computefirst)
   🔓 - Versioned deterministic tools for math, CSV and JSON, dates, text, hashing, identifiers and units; no key.
