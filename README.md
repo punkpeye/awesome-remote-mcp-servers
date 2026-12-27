@@ -6645,6 +6645,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FynePDF](https://fynepdf.com/developers/docs/mcp) `https://api.fynepdf.com/mcp`
   [![FynePDF MCP connector](https://glama.ai/mcp/connectors/com.fynepdf/fynepdf/badges/score.svg)](https://glama.ai/mcp/connectors/com.fynepdf/fynepdf)
   🔓 - Compress, merge, split, convert, OCR, redact, sign and create PDFs, and ask cited questions; tools need a sign-in.
+- [GRAF](https://rec.2brain.pro/help/mcp) `https://rec.2brain.pro/mcp`
+  [![GRAF MCP connector](https://glama.ai/mcp/connectors/pro.2brain.rec/graf/badges/score.svg)](https://glama.ai/mcp/connectors/pro.2brain.rec/graf)
+  🔐 - Read-only OAuth 2.1 access to GRAF meeting summaries, speaker-attributed transcripts, and cross-meeting search.
 - [hedwigAI](https://mcp.hedwigai.com) `https://mcp.hedwigai.com`
   [![hedwigAI MCP connector](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai/badges/score.svg)](https://glama.ai/mcp/connectors/com.hedwigai/hedwigai)
   🔐 - Workbooks that research themselves: buyer lists, weekly reports and KPI trackers, every claim cited and kept current.
