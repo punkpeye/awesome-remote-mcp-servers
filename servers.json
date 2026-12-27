@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 96,
+  "count": 97,
   "servers": [
     {
       "slug": "60db",
@@ -757,6 +757,22 @@
         "2026-07-28"
       ],
       "health": "ok"
+    },
+    {
+      "slug": "improvado-mcp",
+      "name": "Improvado MCP",
+      "vendor": "Improvado",
+      "endpoint": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://improvado.io/docs-section-topic/improvado-mcp",
+      "category": "analytics",
+      "blurb": "Queries connected marketing data to compare campaign spend and conversions across ad platforms.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "incident-io",

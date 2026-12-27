@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**96 servers**, 24 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**97 servers**, 24 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -150,6 +150,7 @@ Customer records, conversations and money. Check what a tool may change before y
 Usage, experiments and search traffic.
 
 - [Amplitude](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) - Queries and creates charts, dashboards and cohorts in Amplitude. Endpoint: `https://mcp.amplitude.com/mcp`. OAuth, official.
+- [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) - Queries connected marketing data to compare campaign spend and conversions across ad platforms. Endpoint: `https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/`. OAuth, official.
 - [Mixpanel](https://docs.mixpanel.com/docs/mcp) - Queries events, funnels and retention in Mixpanel. Endpoint: `https://mcp.mixpanel.com/mcp`. OAuth, official.
 - [PinnFeed](https://pinnfeed.io/docs/mcp) - Reads live and prematch Pinnacle odds, no-vig fair prices, drops and closing lines. Endpoint: `https://pinnfeed.io/mcp`. API key, official.
 - [PostHog](https://posthog.com/docs/model-context-protocol) - Insights, feature flags, experiments and errors in PostHog. Endpoint: `https://mcp.posthog.com/mcp`. OAuth, official.
