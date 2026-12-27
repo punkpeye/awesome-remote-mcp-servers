@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 94,
+  "count": 95,
   "servers": [
     {
       "slug": "60db",
@@ -1478,6 +1478,22 @@
         "2025-11-25"
       ],
       "health": "ok"
+    },
+    {
+      "slug": "unhidea",
+      "name": "Unhidea",
+      "vendor": "Unhidea",
+      "endpoint": "https://mcp.unhidea.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://unhidea.com/en/mcp",
+      "category": "search",
+      "blurb": "Read-only institutional equity research commentary, cross-bank briefings, U.S. Congress trades, and live market desks.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "vercel",

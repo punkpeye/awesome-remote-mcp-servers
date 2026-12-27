@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**94 servers**, 23 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**95 servers**, 23 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -175,6 +175,7 @@ The web, models, papers, flights and hotels.
 - [OpeningsFirst](https://openingsfirst.com/ai) - Searches new jobs from employers' own career pages in the US and India, and tracks applications and follow-ups. Endpoint: `https://openingsfirst.com/mcp`. OAuth, official.
 - [Tavily](https://docs.tavily.com/documentation/mcp) - Search, extract, crawl, site map and research tools from Tavily. Endpoint: `https://mcp.tavily.com/mcp/`. OAuth, official.
 - [trivago Hotels](https://mcp.trivago.com/docs) - Compares hotel prices from many booking sites. Endpoint: `https://mcp.trivago.com/mcp`. No login, official, legacy MCP.
+- [Unhidea](https://unhidea.com/en/mcp) - Read-only institutional equity research commentary, cross-bank briefings, U.S. Congress trades, and live market desks. Endpoint: `https://mcp.unhidea.com/mcp`. OAuth, official.
 
 ## For AI Agents
 
