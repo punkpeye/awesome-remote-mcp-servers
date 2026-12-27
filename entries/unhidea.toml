@@ -1,0 +1,9 @@
+name = "Unhidea"
+vendor = "Unhidea"
+endpoint = "https://mcp.unhidea.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://unhidea.com/en/mcp"
+category = "search"
+blurb = "Read-only institutional equity research commentary, cross-bank briefings, U.S. Congress trades, and live market desks."
+official = true
