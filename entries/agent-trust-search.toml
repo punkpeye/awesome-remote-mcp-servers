@@ -1,0 +1,10 @@
+name = "Agent Trust Search"
+vendor = "LLORM"
+endpoint = "https://trust.llorm.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/dewtears1/agent-trust-search#readme"
+category = "search"
+blurb = "Find MCP servers and paid APIs, compare uptime and latency, and check x402 prices and recipient addresses before payment."
+official = true
+maintainer = false
