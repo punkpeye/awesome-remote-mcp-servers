@@ -5961,7 +5961,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Draft and schedule posts to X, Telegram channels, Bluesky, Mastodon and Discord, with human approval.
 - [Feedkeeping](https://feedkeeping.com/ai-agents) `https://feedkeeping.com/mcp`
   [![Feedkeeping MCP connector](https://glama.ai/mcp/connectors/com.feedkeeping/feedkeeping/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedkeeping/feedkeeping)
-  🔐 - Draft and schedule posts on 12 networks and read results; publishing waits for the owner's approval by default.
+  🔐 - Draft and schedule posts on 8 networks and read results; publishing waits for the owner's approval by default.
 - [flayr](https://flayr.social/docs/ai-assistants?utm_source=awesome-remote-mcp&utm_medium=directory&utm_campaign=listings-1029) `https://flayr.social/api/mcp`
   [![flayr MCP connector](https://glama.ai/mcp/connectors/social.flayr/flayr/badges/score.svg)](https://glama.ai/mcp/connectors/social.flayr/flayr)
   🔓 - Draft, schedule and publish posts to 13 social platforms and read analytics; tool calls use OAuth or an API key.
