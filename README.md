@@ -6094,6 +6094,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sociro](https://sociro.com/mcp) `https://mcp.sociro.com/mcp`
   [![Sociro MCP connector](https://glama.ai/mcp/connectors/com.sociro.mcp/sociro-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sociro.mcp/sociro-mcp)
   🔐 - Schedule, publish, edit and cancel social posts, and plan a week of posts with an AI planner you approve.
+- [SosoAPI](https://sosoapi.ai/) `https://sosoapi.ai`
+  [![SosoAPI MCP connector](https://glama.ai/mcp/connectors/ai.sosoapi/sosoapi/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sosoapi/sosoapi)
+  🔐 - Draft, schedule, and publish social posts across Threads, Instagram, Facebook, YouTube, and X.
 - [Statiko](https://statiko.io/product/mcp) `https://mcp.statiko.io/mcp`
   [![Statiko MCP connector](https://glama.ai/mcp/connectors/io.statiko.mcp/statiko/badges/score.svg)](https://glama.ai/mcp/connectors/io.statiko.mcp/statiko)
   🔓 - Trending topics, channel metrics and post history from public Telegram; tools need OAuth.
