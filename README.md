@@ -5663,7 +5663,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Search security events from the news by place, point and radius, category and date.
 - [AISMOND](https://www.aismond.com/mcp) `https://api.aismond.com/api/mcp`
   [![AISMOND MCP connector](https://glama.ai/mcp/connectors/com.aismond/aismond-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aismond/aismond-mcp)
-  🔑 - External attack surface management, OSINT app vetting, CISA KEV advisories, and non-destructive port scans.
+  🔓 - External attack surface management, OSINT app vetting, CISA KEV advisories, and non-destructive port scans.
 - [attest](https://attest.rta.lat) `https://attest.rta.lat/mcp`
   [![attest MCP connector](https://glama.ai/mcp/connectors/io.github.mrpkk/attest/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mrpkk/attest)
   🔓 - Verifies AI agent artifacts against JSON Schema and catches positional prompt injection.
