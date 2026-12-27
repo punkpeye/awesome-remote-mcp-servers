@@ -14,6 +14,7 @@ Add the endpoint to your client and use it. These servers answered our probe wit
 | [DeepWiki](https://docs.devin.ai/work-with-devin/deepwiki-mcp) | Reads generated wikis of public GitHub repositories and answers questions about them. | `https://mcp.deepwiki.com/mcp` | 2026-07-28 | ok |
 | [Exa](https://exa.ai/docs/get-started/exa-mcp) | Web search and page content, at a free rate limit without a key. | `https://mcp.exa.ai/mcp` | 2025-11-25 | ok |
 | [Excalidraw](https://github.com/excalidraw/excalidraw-mcp) | Draws hand-drawn style diagrams in the chat. | `https://mcp.excalidraw.com/mcp` | 2025-11-25 | ok |
+| [FirstSales](https://firstsales.io/developers) | Validates email addresses, checks domain DNS, DKIM and age, and spam-scores subject lines and email copy. | `https://firstsales.io/mcp` | not visible without a login | unchecked |
 | [Google Developer Knowledge](https://developers.google.com/knowledge/mcp) | Searches Google's documentation for Cloud, Firebase, Android and Maps. | `https://developerknowledge.googleapis.com/mcp` | 2025-11-25 | ok |
 | [Hugging Face](https://huggingface.co/docs/hub/agents-mcp) | Searches models, datasets, papers and Spaces on the Hugging Face Hub. | `https://huggingface.co/mcp` | 2026-07-28 | ok |
 | [Kiwi.com Flights](https://www.kiwi.com/stories/kiwi-mcp-connector/) | Searches flights and returns booking links. | `https://mcp.kiwi.com` | 2026-07-28 | ok |

@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 84,
+  "count": 85,
   "servers": [
     {
       "slug": "60db",
@@ -529,6 +529,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "firstsales",
+      "name": "FirstSales",
+      "vendor": "FirstSales",
+      "endpoint": "https://firstsales.io/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://firstsales.io/developers",
+      "category": "business",
+      "blurb": "Validates email addresses, checks domain DNS, DKIM and age, and spam-scores subject lines and email copy.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "github",
