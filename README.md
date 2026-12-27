@@ -4480,6 +4480,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ChatCut](https://chatcut.io) `https://api.chatcut.io/api/external-mcp/mcp`
   [![ChatCut MCP connector](https://glama.ai/mcp/connectors/io.chatcut/chatcut/badges/score.svg)](https://glama.ai/mcp/connectors/io.chatcut/chatcut)
   🔐 - Edit your own videos from chat: cut footage, add captions and motion graphics, and export an editable timeline.
+- [Cherry API](https://api.cherry.ai/integrations/mcp) `https://api.cherry.ai/mcp`
+  [![Cherry API MCP connector](https://glama.ai/mcp/connectors/ai.cherry/cherry-api/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cherry/cherry-api)
+  🔑 - Remote MCP server for $0.01 images, $0.01/s LTX video, $0.03/s synced audio-video, and 262k chat.
 - [CLIPCLIPER](https://clipcliper.com/mcp) `https://clipcliper.com/mcp`
   [![CLIPCLIPER MCP connector](https://glama.ai/mcp/connectors/com.clipcliper/clipcliper/badges/score.svg)](https://glama.ai/mcp/connectors/com.clipcliper/clipcliper)
   🔓 - Timestamped transcripts, chapters and clip ideas from YouTube, Twitch, Kick or TikTok links.
