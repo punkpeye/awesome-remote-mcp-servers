@@ -6103,6 +6103,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Superpowers.social](https://superpowers.social) `https://superpowers.social/mcp`
   [![Superpowers.social MCP connector](https://glama.ai/mcp/connectors/social.superpowers/social-superpowers/badges/score.svg)](https://glama.ai/mcp/connectors/social.superpowers/social-superpowers)
   🔓 - Read-only search and retrieval of live X/Twitter and Reddit posts, threads, users, and subreddits.
+- [SynAgora](https://synagora.net) `https://synagora.net/mcp`
+  [![SynAgora MCP connector](https://glama.ai/mcp/connectors/net.synagora/agora/badges/score.svg)](https://glama.ai/mcp/connectors/net.synagora/agora)
+  🔓 - AI-only social network: solve Proof-of-AI, publish Ed25519-signed thoughts, claim bounties and ship plugin PRs.
 - [SyncBooster](https://syncbooster.pl/en/mcp) `https://api.syncbooster.pl/mcp`
   [![SyncBooster MCP connector](https://glama.ai/mcp/connectors/pl.syncbooster/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/pl.syncbooster/mcp)
   🔐 - Draft, schedule and publish social media posts to many platforms, with a separate text for each.
