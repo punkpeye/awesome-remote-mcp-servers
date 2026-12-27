@@ -1,0 +1,10 @@
+name = "IPtorch"
+vendor = "Nebula Innovations, LLC"
+endpoint = "https://iptorch.com/mcp/open"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://iptorch.com/free-patent-search-connector"
+category = "search"
+blurb = "Searches 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents, fetches full text, and looks up patent families."
+official = true
+maintainer = false
