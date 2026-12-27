@@ -1,0 +1,10 @@
+name = "60db"
+vendor = "60db"
+endpoint = "https://mcp.60db.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://60db.ai/mcp"
+category = "messages"
+blurb = "Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes."
+official = true
+maintainer = false
