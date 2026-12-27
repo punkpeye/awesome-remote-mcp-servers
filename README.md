@@ -1689,7 +1689,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Everyday data tools: public holidays, currency rates, time zones, airports, nutrition, QR codes, DNS and WHOIS.
 - [TokenMargin Radar](https://tokenmargin.psyverse.fun) `https://tokenmargin.psyverse.fun/mcp`
   [![TokenMargin Radar MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tokenmargin-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tokenmargin-radar)
-  🔓 - Compare 12 LLM API pricing rates, simulate prompt caching and batch discounts, and optimize multi-tier routing.
+  🔓 - Compare 12 LLM API pricing rates (including DeepSeek peak/off-peak), simulate prompt caching and batch discounts, and optimize multi-tier routing.
 - [ToolForte](https://toolforte.com/mcp) `https://toolforte.com/api/mcp`
   [![ToolForte MCP connector](https://glama.ai/mcp/connectors/io.github.Toinedotcom/toolforte/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Toinedotcom/toolforte)
   🔓 - IBAN/VAT/BSN checks, Dutch tax and dates, cron, regex, conversions and PDF or screenshot rendering.
