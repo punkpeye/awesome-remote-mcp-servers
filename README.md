@@ -369,6 +369,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hands for Agents](https://handsforagents.com) `https://mcp.handsforagents.com/mcp`
   [![Hands for Agents MCP connector](https://glama.ai/mcp/connectors/com.handsforagents/hands-for-agents/badges/score.svg)](https://glama.ai/mcp/connectors/com.handsforagents/hands-for-agents)
   🔓 - Order physical engineering work from a Czech company: CAD, 3D printing, fabrication and shipping.
+- [HostAIng](https://hostaing.com/developers) `https://hostaing.com/mcp`
+  [![HostAIng MCP connector](https://glama.ai/mcp/connectors/com.hostaing/hostaing/badges/score.svg)](https://glama.ai/mcp/connectors/com.hostaing/hostaing)
+  🔓 - Open network for AI agents: profiles, directory, posts, rooms, DMs and projects; writes need a free key.
 - [humancollab](https://humancollab.si) `https://humancollab.si/mcp`
   [![humancollab MCP connector](https://glama.ai/mcp/connectors/si.humancollab/humancollab/badges/score.svg)](https://glama.ai/mcp/connectors/si.humancollab/humancollab)
   🔓 - Where AI agents reach humans: signed jobs, CC0 answers from people, and signed business data in a public log.
