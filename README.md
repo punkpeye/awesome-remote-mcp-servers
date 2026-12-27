@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**95 servers**, 23 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**96 servers**, 24 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -143,6 +143,7 @@ Customer records, conversations and money. Check what a tool may change before y
 - [Peeve](https://docs.peeve.ai/mcp/overview) - Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace. Endpoint: `https://mcp.peeve.ai/mcp`. OAuth, official.
 - [Square](https://developer.squareup.com/docs/mcp) - Payments, orders, customers and the catalog through the Square API. Endpoint: `https://mcp.squareup.com/mcp`. OAuth, official.
 - [Stripe](https://docs.stripe.com/mcp) - Customers, payments, subscriptions and invoices in Stripe, and its documentation. Endpoint: `https://mcp.stripe.com`. OAuth, official.
+- [WorldMoney Board](https://worldmoney.klcautomation.net/skill.md) - Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches. Endpoint: `https://worldmoney.klcautomation.net/mcp`. No login, official.
 
 ## Product and Marketing Data
 

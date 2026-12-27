@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 95,
+  "count": 96,
   "servers": [
     {
       "slug": "60db",
@@ -1558,6 +1558,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "worldmoney-board",
+      "name": "WorldMoney Board",
+      "vendor": "KLC Automation LLC",
+      "endpoint": "https://worldmoney.klcautomation.net/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://worldmoney.klcautomation.net/skill.md",
+      "category": "business",
+      "blurb": "Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     }
   ]
 }

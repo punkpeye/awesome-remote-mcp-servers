@@ -29,3 +29,4 @@ Add the endpoint to your client and use it. These servers answered our probe wit
 | [Svelte](https://svelte.dev/docs/ai/remote-setup) | Documentation for Svelte and SvelteKit, and checks of Svelte code. | `https://mcp.svelte.dev/mcp` | 2026-07-28 | ok |
 | [trivago Hotels](https://mcp.trivago.com/docs) | Compares hotel prices from many booking sites. | `https://mcp.trivago.com/mcp` | 2025-11-25 | ok |
 | [whichprogram](https://www.whichprogram.com/mcp/help) | Find affiliate programs by country or network and compare commissions, payout terms and cookie windows. | `https://www.whichprogram.com/mcp` | not visible without a login | unchecked |
+| [WorldMoney Board](https://worldmoney.klcautomation.net/skill.md) | Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches. | `https://worldmoney.klcautomation.net/mcp` | not visible without a login | unchecked |
