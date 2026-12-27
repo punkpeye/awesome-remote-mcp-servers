@@ -1,0 +1,10 @@
+name = "Coherta"
+vendor = "Coherta"
+endpoint = "https://mcp.coherta.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/Coherta/cursor"
+category = "business"
+blurb = "Review B2B sales campaigns, inspect lead lists and compare LinkedIn post engagement."
+official = true
+maintainer = false
