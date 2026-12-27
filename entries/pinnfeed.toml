@@ -1,0 +1,10 @@
+name = "PinnFeed"
+vendor = "PinnFeed"
+endpoint = "https://pinnfeed.io/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://pinnfeed.io/docs/mcp"
+category = "analytics"
+blurb = "Reads live and prematch Pinnacle odds, no-vig fair prices, drops and closing lines."
+official = true
+maintainer = false
