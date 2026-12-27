@@ -2640,6 +2640,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jithox E-Invoice](https://jithox.com/mcp/einvoice) `https://mcp.jithox.com/mcp`
   [![Jithox E-Invoice MCP connector](https://glama.ai/mcp/connectors/com.jithox/einvoice-readiness/badges/score.svg)](https://glama.ai/mcp/connectors/com.jithox/einvoice-readiness)
   🔓 - Read-only EU e-invoice checks: invoice structure, VAT format, VIES and Peppol lookup; tools need OAuth.
+- [Jiwon Biseo (Korea Grants & Benefits)](https://unicupcompany.com/services/jiwon-biseo) `https://jiwon-mcp-109240962161.asia-northeast3.run.app/mcp`
+  [![Jiwon Biseo (Korea Grants & Benefits) MCP connector](https://glama.ai/mcp/connectors/com.unicupcompany/jiwon-biseo/badges/score.svg)](https://glama.ai/mcp/connectors/com.unicupcompany/jiwon-biseo)
+  🔓 - Search Korean government grants and benefits, check eligibility and list deadlines from official data.
 - [Jornalo](https://jornalo.com/en/mcp) `https://jornalo.com/api/mcp`
   [![Jornalo MCP connector](https://glama.ai/mcp/connectors/com.jornalo/journal/badges/score.svg)](https://glama.ai/mcp/connectors/com.jornalo/journal)
   🔐 - Futures trading journal: performance, setups, prop-firm drawdown risk, trade tagging and chart screenshots.
