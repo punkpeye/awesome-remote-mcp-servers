@@ -2205,6 +2205,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ### 💰 <a name="finance"></a>Finance
 
 - [Signal Intelligence 10-in-1 Hub](https://signal-api-hub.vercel.app) `https://signal-api-hub.vercel.app/api/mcp`
+[![Signal Intelligence Hub MCP connector](https://glama.ai/mcp/connectors/app.vercel.signal-api-hub/signal-intelligence-hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.signal-api-hub/signal-intelligence-hub)
   🔓 - 10 live x402 v2 Base USDC ($0.005–$0.05) market & intelligence tools: Solana/EVM token risk (RugCheck), Hyperliquid funding APR, Polymarket odds, US SEC EDGAR filings, EU/UK/US public tenders, CISA CVEs, JSON-LD/SSL audits & composite due diligence.
 
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
