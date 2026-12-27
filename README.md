@@ -4051,6 +4051,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lekta](https://lekta.dev) `https://lekta.dev/mcp`
   [![Lekta MCP connector](https://glama.ai/mcp/connectors/dev.lekta/lektadev/badges/score.svg)](https://glama.ai/mcp/connectors/dev.lekta/lektadev)
   🔓 - Audit a site's visibility in AI answer engines (AEO/GEO).
+- [Limi](https://trylimi.com) `https://trylimi.com/mcp`
+  [![Limi MCP connector](https://glama.ai/mcp/connectors/com.trylimi/limi/badges/score.svg)](https://glama.ai/mcp/connectors/com.trylimi/limi)
+  🔐 - AI-native marketing suite for photos, videos and ads, with all top image, video and audio models at 0% markup.
+
 - [Limurse](https://limurse.ai/developers/mcp) `https://api.limurse.ai/mcp`
   [![Limurse MCP connector](https://glama.ai/mcp/connectors/ai.limurse/limurse/badges/score.svg)](https://glama.ai/mcp/connectors/ai.limurse/limurse)
   🔐 - Find bookable creators, benchmark market rates and draft campaign briefs; read-only, booking happens on Limurse.
