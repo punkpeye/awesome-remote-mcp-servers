@@ -530,6 +530,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MiroMiro](https://miromiro.app/api/mcp) `https://miromiro.app/mcp`
   [![MiroMiro MCP connector](https://glama.ai/mcp/connectors/app.miromiro/miromiro/badges/score.svg)](https://glama.ai/mcp/connectors/app.miromiro/miromiro)
   🔐 - Rebuild any website section as Elementor, Shopify Liquid or Tailwind/React code, plus brand tokens and assets.
+- [MNKI](https://mnki.ai/docs/mcp) `https://mcp.mnki.ai/mcp`
+  [![MNKI MCP connector](https://glama.ai/mcp/connectors/ai.mnki.mcp/mnki-architecture-and-cad-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mnki.mcp/mnki-architecture-and-cad-mcp-server)
+  🔐 - AI architectural rendering, 3D building sandbox, sun studies, LightLab lighting simulation, CAD/DXF exports, and client presentations.
 - [Mobbin](https://mobbin.com/mcp) `https://api.mobbin.com/mcp`
   [![Mobbin MCP connector](https://glama.ai/mcp/connectors/com.mobbin/mobbin/badges/score.svg)](https://glama.ai/mcp/connectors/com.mobbin/mobbin)
   🔐 - Search real app UI screens, multi-step user flows, and website sections for design references.
