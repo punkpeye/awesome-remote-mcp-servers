@@ -2803,6 +2803,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PMWallets](https://pmwallets.com/ai-agents) `https://api.pmwallets.com/mcp`
   [![PMWallets MCP connector](https://glama.ai/mcp/connectors/io.github.polymarketwallets/pmwallets/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.polymarketwallets/pmwallets)
   🔐 - Polymarket traders ranked by realized PnL, with their records, live fills and past trades as daily files.
+- [Poetsc Market Intelligence](https://poetsc.github.io/apify-ai-quant-kyb-workflows/mcp.html) `https://textpurify.com/mcp`
+  [![Poetsc Market Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.poetsc/quant-hiring-seo-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.poetsc/quant-hiring-seo-mcp)
+  🔓 - 17 read-only tools for equities/13F, US options GEX, Polymarket, tennis Elo, ATS hiring, KYB & SEO (Apify key).
 - [Polish Company Financials (Compabase)](https://compabase.com/docs/mcp/) `https://compabase.com/api/mcp/financials`
   [![Polish Company Financials (Compabase) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials)
   🔓 - Financial statements of Polish companies (KRS): revenue, profit, assets, industry rankings and sector benchmarks.
