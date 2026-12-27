@@ -1,0 +1,10 @@
+name = "LinkedCamp"
+vendor = "LinkedCamp"
+endpoint = "https://mcp.linkedcamp.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.linkedcamp.com/mcp/overview"
+category = "business"
+blurb = "Lets an assistant build campaigns and sequences, handle the unified inbox, manage leads, and pull reports in LinkedCamp."
+official = true
+maintainer = false
