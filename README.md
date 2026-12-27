@@ -5655,6 +5655,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔒 <a name="security"></a>Security
 
+- [Commit Guardian](https://commit-guardian.onrender.com) `https://commit-guardian.onrender.com/mcp`
+  [![Commit Guardian MCP connector](https://glama.ai/mcp/connectors/io.github.madiyarmoldakhmet-ai/commit-guardian/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.madiyarmoldakhmet-ai/commit-guardian)
+  🔓 - Run 14 deterministic SAST, taint, secret, CVE & git-history scanners on code snippets with Proof-Carrying Self-Heal.
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
