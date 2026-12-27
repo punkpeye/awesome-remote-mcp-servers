@@ -2182,6 +2182,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FileFleet](https://filefleet.io/ai-assistants/) `https://mcp.filefleet.io/mcp`
   [![FileFleet MCP connector](https://glama.ai/mcp/connectors/io.filefleet/filefleet/badges/score.svg)](https://glama.ai/mcp/connectors/io.filefleet/filefleet)
   🔓 - Passport, visa and exam upload rules with official sources, file checks, and links that fix files to fit.
+- [Freedom Agentic Storage](https://freedom.com.im) `https://api.freedom.com.im/mcp`
+  [![Freedom Agentic Storage MCP connector](https://glama.ai/mcp/connectors/im.com.freedom.api/freedom-agentic-storage/badges/score.svg)](https://glama.ai/mcp/connectors/im.com.freedom.api/freedom-agentic-storage)
+  🔐 - Persistent working storage for AI agents with 5 GB free, files up to 2 GB, HTTP 206 byte-range video streaming, append-only JSONL memory, and $0 egress.
 - [Link in Seconds](https://linkinseconds.com/docs/mcp) `https://linkinseconds.com/api/mcp`
   [![Link in Seconds MCP connector](https://glama.ai/mcp/connectors/com.linkinseconds/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkinseconds/mcp)
   🔓 - Upload a file and get a shareable link that never expires, plus view stats. Using the tools needs a free API key.
