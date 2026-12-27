@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 89,
+  "count": 90,
   "servers": [
     {
       "slug": "60db",
@@ -12,6 +12,22 @@
       "docs_url": "https://60db.ai/mcp",
       "category": "messages",
       "blurb": "Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "agent-trust-search",
+      "name": "Agent Trust Search",
+      "vendor": "LLORM",
+      "endpoint": "https://trust.llorm.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://github.com/dewtears1/agent-trust-search#readme",
+      "category": "search",
+      "blurb": "Find MCP servers and paid APIs, compare uptime and latency, and check x402 prices and recipient addresses before payment.",
       "official": true,
       "maintainer": false,
       "era": null,
