@@ -788,6 +788,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Porkbun](https://porkbun.com/mcp) `https://mcp.porkbun.com/mcp`
   [![Porkbun MCP connector](https://glama.ai/mcp/connectors/com.porkbun/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.porkbun/mcp)
   🔐 - Manage domains, DNS, nameservers, DNSSEC, URL forwarding and static site deploys on your Porkbun account.
+- [QuickPod](https://www.quickpod.io/ai-agents) `https://mcp.quickpod.io/mcp`
+  [![QuickPod MCP connector](https://glama.ai/mcp/connectors/io.quickpod/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.quickpod/mcp)
+  🔐 - Rent GPU and CPU machines by the hour: search offers, start pods, read logs and stop them within a set budget.
 - [Render](https://render.com) `https://mcp.render.com/mcp`
   🔐 - Deploy and inspect Render services, databases, and logs.
 - [rentgpu.link](https://rentgpu.link/agents) `https://rentgpu.link/mcp`
