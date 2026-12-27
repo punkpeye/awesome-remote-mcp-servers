@@ -4444,6 +4444,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [AIVoiceDB](https://aivoicedb.com/mcp) `https://aivoicedb.com/mcp`
+  [![AIVoiceDB MCP connector](https://glama.ai/mcp/connectors/io.github.aivoicedb/aivoicedb/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aivoicedb/aivoicedb)
+  🔓 - Look up ElevenLabs voice IDs, find replacements for ones expiring December 31, 2026, and compare speaking rates.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
