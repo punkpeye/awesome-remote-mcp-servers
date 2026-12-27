@@ -5053,6 +5053,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MailBeast.ai](https://mailbeast.ai) `https://mcp.mailbeast.ai/mcp`
   [![MailBeast.ai MCP connector](https://glama.ai/mcp/connectors/ai.mailbeast/mailbeast/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mailbeast/mailbeast)
   🔐 - Cold email outreach: campaigns with A/B sequences, leads, mailboxes and warmup, reply inbox and campaign analytics.
+- [Outlevo](https://developers.outlevo.com/mcp.html) `https://api.outlevo.com/mcp`
+  [![Outlevo MCP connector](https://glama.ai/mcp/connectors/com.outlevo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.outlevo/mcp)
+  🔐 - B2B outbound: find and research companies, build campaigns, draft emails, read replies and booked meetings.
+- [Outlevo company profiles](https://outlevo.com/companies/) `https://api.outlevo.com/mcp/companies`
+  [![Outlevo company profiles MCP connector](https://glama.ai/mcp/connectors/com.outlevo/companies/badges/score.svg)](https://glama.ai/mcp/connectors/com.outlevo/companies)
+  🔓 - Find B2B companies for a need, read profiles sourced from their own sites, and book a meeting with them.
 - [Pinpoint dealership sales tools](https://usepinpoint.ai/resources/api/) `https://usepinpoint.ai/api/mcp`
   [![Pinpoint dealership sales tools MCP connector](https://glama.ai/mcp/connectors/ai.usepinpoint/pinpoint-dealership-sales-tools/badges/score.svg)](https://glama.ai/mcp/connectors/ai.usepinpoint/pinpoint-dealership-sales-tools)
   🔓 - Car dealership sales tools from Pinpoint, the sales intelligence platform for car dealerships.
