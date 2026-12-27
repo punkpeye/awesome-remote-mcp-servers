@@ -4580,6 +4580,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MomentClip](https://momentclip.com) `https://momentclip.com/mcp`
   [![MomentClip MCP connector](https://glama.ai/mcp/connectors/com.momentclip/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.momentclip/mcp)
   🔐 - Find moments in YouTube videos by what's said or shown, ask cited questions and export clips and transcripts.
+- [Mondniles Effects](https://mondniles.com/en/mcp-video-effects) `https://api.mondniles.com/mcp/effects`
+  [![Mondniles Effects MCP connector](https://glama.ai/mcp/connectors/com.mondniles/effects/badges/score.svg)](https://glama.ai/mcp/connectors/com.mondniles/effects)
+  🔐 - Apply ready-made effects such as datamosh, CRT and lidar scan to your own video and get the finished file.
 - [Mureka MCP Server by useapi.net](https://useapi.net/docs/api-mureka-v1/mcp) `https://api.useapi.net/v1/mureka/mcp`
   [![Mureka MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/mureka/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/mureka)
   🔐 - Mureka songs in your own voice, stems, sheet music and speech on your Mureka account. Not affiliated with Mureka.
