@@ -1,0 +1,10 @@
+name = "Improvado MCP"
+vendor = "Improvado"
+endpoint = "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://improvado.io/docs-section-topic/improvado-mcp"
+category = "analytics"
+blurb = "Queries connected marketing data to compare campaign spend and conversions across ad platforms."
+official = true
+maintainer = false
