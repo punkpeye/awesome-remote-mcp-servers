@@ -891,7 +891,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Set up form handling for your site (email alerts, auto replies, webhooks) and query submissions.
 - [GramCrew](https://gramcrew.com) `https://mcp.gramcrew.com/mcp`
   [![GramCrew MCP connector](https://glama.ai/mcp/connectors/com.gramcrew/gramcrew/badges/score.svg)](https://glama.ai/mcp/connectors/com.gramcrew/gramcrew)
-  🔐 - Connect your Telegram accounts to Claude, ChatGPT, and other MCP AI tools with per-chat access control, Spaces, safety filters, and draft-first replies.
+  🔐 - Multi-account Telegram MCP connector that lets AI tools such as Claude and ChatGPT read the chats you pick and draft replies.
 - [Groundmail](https://groundmail.dev) `https://mcp.groundmail.dev/mcp`
   [![Groundmail MCP connector](https://glama.ai/mcp/connectors/io.github.Groundmail/groundmail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Groundmail/groundmail)
   🔐 - Send transactional email, check delivery, and set up sending domains, templates and webhooks.
