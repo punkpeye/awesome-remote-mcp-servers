@@ -19,6 +19,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [Cal.com](https://cal.com/docs/mcp-server) | Bookings, schedules and event types in Cal.com. | `https://mcp.cal.com/mcp` | not visible without a login | auth-required |
 | [Calendly](https://developer.calendly.com/docs/mcp/calendly-mcp-server) | Event types, availability and meetings in Calendly. | `https://mcp.calendly.com` | not visible without a login | auth-required |
 | [Canva](https://www.canva.dev/docs/apps/mcp/) | Creates, finds, edits and exports designs in Canva. | `https://mcp.canva.com/mcp` | not visible without a login | auth-required |
+| [CargoScope](https://cargoscope.io/ai-apps) | Tracks ocean containers, checks arrival estimates and flags upcoming last free days so freight teams can plan port pickups. | `https://mcp.cargoscope.io/mcp` | not visible without a login | unchecked |
 | [ClickHouse Cloud](https://clickhouse.com/docs/products/cloud/features/ai-ml/mcp/remote-mcp) | Queries, schemas and service details in ClickHouse Cloud. | `https://mcp.clickhouse.cloud/mcp` | not visible without a login | auth-required |
 | [ClickUp](https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server) | Tasks, documents, comments and time entries in ClickUp. | `https://mcp.clickup.com/mcp` | not visible without a login | auth-required |
 | [Cloudflare API](https://github.com/cloudflare/mcp) | Workers, DNS and the rest of the Cloudflare API. | `https://mcp.cloudflare.com/mcp` | not visible without a login | auth-required |
