@@ -5337,6 +5337,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Exa](https://exa.ai) `https://mcp.exa.ai/mcp`
   [![Exa MCP connector](https://glama.ai/mcp/connectors/ai.exa/exa/badges/score.svg)](https://glama.ai/mcp/connectors/ai.exa/exa)
   🔓 - Neural web search that returns full page contents.
+- [FieldGrid](https://fieldgrid-mcp.pages.dev) `https://fg-api.viewcourier.com/mcp`
+  [![FieldGrid MCP connector](https://glama.ai/mcp/connectors/io.github.fieldgridapi/fieldgrid-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fieldgridapi/fieldgrid-mcp)
+  🔓 - App Store, Play Store, Shopify, Chrome Web Store, Bluesky, YC, HN & ATS jobs data (18 read-only tools).
 - [file2markdown](https://www.file2markdown.ai) `https://mcp.file2markdown.ai/mcp`
   [![file2markdown MCP connector](https://glama.ai/mcp/connectors/ai.file2markdown/file2markdown/badges/score.svg)](https://glama.ai/mcp/connectors/ai.file2markdown/file2markdown)
   🔓 - Convert PDFs, Office files and web pages to clean Markdown by URL or base64; 5 free a day, Pro key for more.
