@@ -1208,6 +1208,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [chartlink](https://chartlink.app) `https://chartlink.app/mcp`
   [![chartlink MCP connector](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oscarleoo/chartlink)
   🔓 - Charts and tables with live-updating embed links, drafted from one message; tools need a key.
+- [ChartReel](https://chartreel.pages.dev) `https://mcp.apify.com/?actors=ninjanobody/chartreel-data-video-api`
+  [![ChartReel MCP connector](https://glama.ai/mcp/connectors/com.getclausediff/chartreel/badges/score.svg)](https://glama.ai/mcp/connectors/com.getclausediff/chartreel)
+  🔐 - Render deterministic 1080p 30fps financial and data-video MP4 clips and vector PNG charts from JSON specs.
 - [ngx-json-render UI](https://ngx-json-render.vercel.app) `https://ngx-json-render.vercel.app/mcp`
   [![ngx-json-render UI MCP connector](https://glama.ai/mcp/connectors/io.github.shteynu/ngx-json-render-ui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shteynu/ngx-json-render-ui)
   🔓 - Renders dashboards, forms and tables as Angular Material components inline in the chat (MCP App).
@@ -3675,6 +3678,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Claim Done](https://claimdone.com.au/connect-your-ai-assistant/) `https://claimdone.com.au/mcp`
   [![Claim Done MCP connector](https://glama.ai/mcp/connectors/au.com.claimdone/claimdone/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.claimdone/claimdone)
   🔓 - Drafts Australian letters of demand, tribunal applications and notices, and returns a payment link. Not a law firm.
+- [ClauseDiff](https://getclausediff.com) `https://mcp.apify.com/?actors=ninjanobody/clausediff`
+  [![ClauseDiff MCP connector](https://glama.ai/mcp/connectors/com.getclausediff/clausediff/badges/score.svg)](https://glama.ai/mcp/connectors/com.getclausediff/clausediff)
+  🔐 - Track SaaS and vendor Terms, Privacy, DPA and subprocessor diffs with SHA-256 proofs and SOC 2 control mapping.
 - [ClevSec EU compliance](https://clevsec.one/mcp/) `https://mcp.clevsec.one/mcp`
   [![ClevSec EU compliance MCP connector](https://glama.ai/mcp/connectors/one.clevsec/eu-compliance/badges/score.svg)](https://glama.ai/mcp/connectors/one.clevsec/eu-compliance)
   🔓 - Rule-based NIS2, DORA, GDPR and Cyber Resilience Act checks, with the legal sources for every answer.
