@@ -4315,6 +4315,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zebu Data - Customer Reviews](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/google-maps-store-review-scraper,delicious_zebu/yelp-reviews-scraper,delicious_zebu/tripadvisor-review-collector,delicious_zebu/ebay-product-reviews-scraper-with-advanced-filters,delicious_zebu/naver-shopping-reviews-scraper,delicious_zebu/coupang-reviews-scraper`
   [![Zebu Data - Customer Reviews MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews)
   🔐 - Reviews from Google Maps, Yelp, TripAdvisor, eBay, Naver and Coupang, with ratings and dates.
+- [GEO Citation X-Ray](https://maoxunxing.com/ai/geo-health-check/) `https://maoxunxing.com/ai/api/mcp/`
+  🔓 - Live AI recommendation X-Ray & GEO fixer for Shopify stores and SaaS apps: sends real HTTP probes with OAI-SearchBot, ChatGPT-User, PerplexityBot & Claude-SearchBot UAs to catch silent WAF 403/429 blocks, runs live Perplexity buyer-prompt citation checks exposing winning competitors and exact cited URLs, and generates drop-in Schema/Liquid/robots.txt fixes.
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
