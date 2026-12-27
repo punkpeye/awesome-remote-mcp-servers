@@ -5453,6 +5453,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [No Stairs Please](https://nostairsplease.com) `https://nostairsplease.com/mcp`
   [![No Stairs Please MCP connector](https://glama.ai/mcp/connectors/com.nostairsplease/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nostairsplease/mcp)
   🔓 - Search 4,300+ under-400-capacity North American live music venues, booking contacts, and tour routing.
+- [NoticeDeck SAM.gov Tracker](https://noticedeck.pages.dev/mcp) `https://noticedeck.pages.dev/mcp`
+- [![NoticeDeck SAM.gov Tracker MCP connector](https://glama.ai/mcp/connectors/dev.pages.noticedeck/notice-deck-samgov-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.noticedeck/notice-deck-samgov-tracker)
+  🔓 - Read-only SAM.gov federal contract search, closing-soon small-business set-asides (DLA spare parts removed), and USAspending.gov NAICS award benchmarks.
 - [Octocrawl](https://octocrawl.dev/?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://mcp.octocrawl.dev/mcp`
   [![Octocrawl MCP connector](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl)
   🔓 - Scrape pages to Markdown with an evidence record and map a site's URLs; blocked pages are reported, not hidden.
