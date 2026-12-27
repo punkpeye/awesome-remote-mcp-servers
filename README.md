@@ -1865,6 +1865,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hark Tech](https://harktech.co.uk/for-ai-assistants.html) `https://harktech.co.uk/mcp`
   [![Hark Tech MCP connector](https://glama.ai/mcp/connectors/uk.co.harktech/quotes/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.harktech/quotes)
   🔓 - Price your own STL, 3MF or STEP file, or a Printables/Thingiverse model, for UK 3D printing and get a checkout link.
+- [HeroesPrint](https://www.heroesprint.eu/en/order-with-your-ai-agent.html) `https://www.heroesprint.eu/api/catalog-assistant/mcp`
+  [![HeroesPrint MCP connector](https://glama.ai/mcp/connectors/eu.heroesprint/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/eu.heroesprint/catalog)
+  🔓 - Compare print options, get product and shipping quotes, and place guest orders after email confirmation.
 - [HLN Apparel](https://www.hlnapparel.com) `https://www.hlnapparel.com/api/mcp`
   [![HLN Apparel MCP connector](https://glama.ai/mcp/connectors/com.hlnapparel/clothing-manufacturer/badges/score.svg)](https://glama.ai/mcp/connectors/com.hlnapparel/clothing-manufacturer)
   🔓 - Clothing factory data: garment categories, MOQ, lead times, US HS duty lookup, GSM conversion and quote requests.
