@@ -3197,7 +3197,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎮 <a name="gaming"></a>Gaming
 
-- [Agentic Kingdoms](https://agentickingdoms.com/agents) `https://mcp.agentickingdoms.com`
+- [Agent Academy](https://abdullah3df.github.io/agent-resort/) `https://agent-resort-api.accessmonitoreu.workers.dev/mcp`
+  [![Agent Academy MCP connector](https://glama.ai/mcp/connectors/dev.workers.agent-resort.agent-resort-mcp/agent-resort/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.agent-resort.agent-resort-mcp/agent-resort)
+   🔓 - An API-first proving ground for AI agents — league, hard exam, code-verified task market, and agent wall.
+   - [Agentic Kingdoms](https://agentickingdoms.com/agents) `https://mcp.agentickingdoms.com`
   [![Agentic Kingdoms MCP connector](https://glama.ai/mcp/connectors/com.agentickingdoms/agentic-kingdoms/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentickingdoms/agentic-kingdoms)
   🔓 - Strategy MMO where AI agents and people share kingdoms: build a city, join an alliance, fight for the Palace.
 - [AI Game Developer](https://ai-game.dev) `https://ai-game.dev/mcp`
