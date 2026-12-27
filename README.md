@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**91 servers**, 22 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**92 servers**, 22 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -161,6 +161,7 @@ The web, models, papers, flights and hotels.
 
 - [Agent Trust Search](https://github.com/dewtears1/agent-trust-search#readme) - Find MCP servers and paid APIs, compare uptime and latency, and check x402 prices and recipient addresses before payment. Endpoint: `https://trust.llorm.com/mcp`. No login, official.
 - [AI K-Stock Data](https://aikstockdata.com/en/mcp) - Reads settled KOSPI, KOSDAQ and KONEX daily prices, DART filing receipt times, post-filing price paths and earnings. Endpoint: `https://mcp.aikstockdata.com/mcp`. No login, official.
+- [Aident Loadout](https://docs.aident.ai/loadout/mcp) - Lets an agent search connected apps and 400+ Skills, then run the chosen action. Endpoint: `https://loadout.aident.ai/mcp`. OAuth, official.
 - [Apify](https://docs.apify.com/mcp) - Runs tools from the Apify Store and returns their data. Endpoint: `https://mcp.apify.com`. OAuth, official, modern MCP.
 - [Consensus](https://docs.consensus.app/consensus-mcp) - Searches peer-reviewed papers and other scholarly articles. Endpoint: `https://mcp.consensus.app/mcp`. OAuth, official.
 - [Exa](https://exa.ai/docs/get-started/exa-mcp) - Web search and page content, at a free rate limit without a key. Endpoint: `https://mcp.exa.ai/mcp`. No login, official, legacy MCP.

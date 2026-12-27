@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 91,
+  "count": 92,
   "servers": [
     {
       "slug": "60db",
@@ -44,6 +44,22 @@
       "docs_url": "https://aikstockdata.com/en/mcp",
       "category": "search",
       "blurb": "Reads settled KOSPI, KOSDAQ and KONEX daily prices, DART filing receipt times, post-filing price paths and earnings.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "aident-loadout",
+      "name": "Aident Loadout",
+      "vendor": "Aident AI",
+      "endpoint": "https://loadout.aident.ai/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://docs.aident.ai/loadout/mcp",
+      "category": "search",
+      "blurb": "Lets an agent search connected apps and 400+ Skills, then run the chosen action.",
       "official": true,
       "maintainer": false,
       "era": null,
