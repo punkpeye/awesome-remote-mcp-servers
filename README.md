@@ -2526,6 +2526,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FinancialFilings](https://financialfilings.com/mcp/) `https://mcp.financialfilings.com/mcp`
   [![FinancialFilings MCP connector](https://glama.ai/mcp/connectors/eu.financialreports/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/eu.financialreports/mcp-server)
   🔐 - Regulatory filings, XBRL financials and company data from securities regulators in about 60 markets.
+- [FinForge MCP](https://apify.com/juicy_attic/finforge-mcp) `https://juicy-attic--finforge-mcp.apify.actor/mcp`
+  [![FinForge MCP connector](https://glama.ai/mcp/connectors/io.github.maudie0308/finforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.maudie0308/finforge-mcp)
+  🔑 - Run ECB FX conversions, World Bank macro queries, OHLCV backtests, SaaS modeling, and financial ID checks.
 - [Firmoscop](https://firmoscop.ro/developers) `https://firmoscop.ro/mcp`
   [![Firmoscop MCP connector](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CristianFagarasan/firmoscop)
   🔐 - Romanian companies from official registries: search, risk verdict by tax ID with cited sources, and prospect lists.
@@ -4212,6 +4215,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [seodata.dev](https://www.seodata.dev/mcp) `https://mcp.seodata.dev/mcp`
   [![seodata.dev MCP connector](https://glama.ai/mcp/connectors/dev.seodata/keywords/badges/score.svg)](https://glama.ai/mcp/connectors/dev.seodata/keywords)
   🔓 - Google search volume, CPC, competition and similar keywords for 50+ countries.
+- [SEOForge MCP](https://apify.com/juicy_attic/seoforge-mcp) `https://juicy-attic--seoforge-mcp.apify.actor/mcp`
+  [![SEOForge MCP connector](https://glama.ai/mcp/connectors/io.github.maudie0308/seoforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.maudie0308/seoforge-mcp)
+  🔑 - Audit GEO and AI search readiness, email DNS deliverability, TLS security headers, and broken links.
 - [SEO·AEO·GEO](https://seoaeogeo.app/agents) `https://seoaeogeo.app/mcp`
   [![SEO·AEO·GEO MCP connector](https://glama.ai/mcp/connectors/app.seoaeogeo/seo-aeo-geo/badges/score.svg)](https://glama.ai/mcp/connectors/app.seoaeogeo/seo-aeo-geo)
   🔓 - Audit a URL for SEO, AEO and GEO: AI crawler access, schema and extractability, with ranked code fixes; free preview.
@@ -4531,6 +4537,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Image Metadata Inspector](https://metadataremoverai.com) `https://metadataremoverai.com/mcp`
   [![Image Metadata Inspector MCP connector](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector/badges/score.svg)](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector)
   🔓 - Read EXIF, GPS, XMP, C2PA and AI-generator metadata from a public image or video URL.
+- [ImageForge MCP](https://apify.com/juicy_attic/imageforge-mcp) `https://juicy-attic--imageforge-mcp.apify.actor/mcp`
+  [![ImageForge MCP connector](https://glama.ai/mcp/connectors/io.github.maudie0308/imageforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.maudie0308/imageforge-mcp)
+  🔑 - Convert, resize, watermark, and inspect images, and generate Open Graph cards, QR codes, and barcodes.
 - [Incarn](https://www.incarn.co/developers) `https://api.incarn.co/mcp`
   [![Incarn MCP connector](https://glama.ai/mcp/connectors/co.incarn/photo-animation/badges/score.svg)](https://glama.ai/mcp/connectors/co.incarn/photo-animation)
   🔓 - Animate old family photos and ancestor portraits into short lifelike videos.
@@ -5319,6 +5328,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Datacircle](https://datacircle.dev) `https://api.datacircle.dev/mcp`
   [![Datacircle MCP connector](https://glama.ai/mcp/connectors/dev.datacircle/datacircle/badges/score.svg)](https://glama.ai/mcp/connectors/dev.datacircle/datacircle)
   🔓 - Find the best GTM APIs: list every API, see who is best for each, search every plan. Free, no key.
+- [DataForge MCP](https://apify.com/juicy_attic/dataforge-mcp) `https://juicy-attic--dataforge-mcp.apify.actor/mcp`
+  [![DataForge MCP connector](https://glama.ai/mcp/connectors/io.github.maudie0308/dataforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.maudie0308/dataforge-mcp)
+  🔑 - Extract PDF text and tables, transform CSV/Excel/JSON datasets, parse RSS feeds, and discover sitemaps.
 - [Desearch](https://desearch.ai) `https://mcp.desearch.ai/mcp`
   [![Desearch MCP connector](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch)
   🔓 - AI search, X search and web search for AI agents; tool discovery is open, search calls need a Desearch API key.
@@ -6600,6 +6612,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Deoochform](https://deoochform.com) `https://deoochform.com/api/mcp/v2`
   [![Deoochform MCP connector](https://glama.ai/mcp/connectors/io.github.musaib001/deooch-forms/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musaib001/deooch-forms)
   🔐 - Create forms, read submissions and build invitations.
+- [DocForge MCP](https://apify.com/juicy_attic/docforge-mcp) `https://juicy-attic--docforge-mcp.apify.actor/mcp`
+  [![DocForge MCP connector](https://glama.ai/mcp/connectors/io.github.maudie0308/docforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.maudie0308/docforge-mcp)
+  🔑 - Generate formatted Excel workbooks, Word DOCX reports, themed PDFs, SVG charts, and reconciled tables.
 - [Doconda](https://doconda.com) `https://api.eu.doconda.com/mcp`
   [![Doconda MCP connector](https://glama.ai/mcp/connectors/com.doconda/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.doconda/mcp)
   🔐 - Create, review and edit editable Word, PowerPoint, Excel and PDF files from any AI agent.
