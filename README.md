@@ -6450,6 +6450,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NomadPoint Travel Facts](https://nomadpoint.app/llms.txt) `https://gxhdcvoveufbkthhendf.supabase.co/functions/v1/mcp-public`
   [![NomadPoint Travel Facts MCP connector](https://glama.ai/mcp/connectors/app.nomadpoint/travel-facts/badges/score.svg)](https://glama.ai/mcp/connectors/app.nomadpoint/travel-facts)
   🔓 - Visa rules for any passport, Schengen 90/180 day counts, and itinerary links a traveller saves for free.
+- [NPC Radar](https://npc-radar-718.web.app/ai) `https://npc-radar-718.web.app/mcp`
+  [![NPC Radar MCP connector](https://glama.ai/mcp/connectors/io.github.ajeetm-oss/npc-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ajeetm-oss/npc-radar)
+  🔓 - Northern California backroad drive planner: best nearby road and time, surface grip, traffic, cyclists, Caltrans/CHP hazards, route audits.
 - [OctoTrip](https://octotrip.app) `https://mcp.octotrip.app/rental-cars/mcp`
   [![OctoTrip MCP connector](https://glama.ai/mcp/connectors/app.octotrip/rental-cars/badges/score.svg)](https://glama.ai/mcp/connectors/app.octotrip/rental-cars)
   🔓 - Search and compare rental cars with real-time pricing across providers worldwide.
