@@ -6154,6 +6154,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BankrollSZN](https://bankrollszn.com/ai) `https://bankrollszn.com/api/mcp`
   [![BankrollSZN MCP connector](https://glama.ai/mcp/connectors/com.bankrollszn/bankrollszn/badges/score.svg)](https://glama.ai/mcp/connectors/com.bankrollszn/bankrollszn)
   🔐 - DFS projections, ownership, lineup optimizers and model picks for NFL, MLB, NBA, NHL, PGA and MMA.
+- [Calendarts Darts](https://calendarts.com/darts-api/mcp) `https://api.calendarts.com/mcp`
+  [![Calendarts Darts MCP connector](https://glama.ai/mcp/connectors/com.calendarts/darts/badges/score.svg)](https://glama.ai/mcp/connectors/com.calendarts/darts)
+  🔓 - Darts results since 1992, statistics, single darts, rankings and win chances; calls need a free API key.
 - [Cast the Water](https://castthewater.com) `https://castthewater.com/mcp`
   [![Cast the Water MCP connector](https://glama.ai/mcp/connectors/com.castthewater/cast-the-water/badges/score.svg)](https://glama.ai/mcp/connectors/com.castthewater/cast-the-water)
   🔓 - Read-only fish stocking, waters and conditions data for US lakes from Cast the Water.
