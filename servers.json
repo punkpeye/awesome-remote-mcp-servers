@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 79,
+  "count": 82,
   "servers": [
     {
       "slug": "ai-k-stock-data",
@@ -715,6 +715,22 @@
       "health": "auth-required"
     },
     {
+      "slug": "leadsets",
+      "name": "Leadsets",
+      "vendor": "Leadsets",
+      "endpoint": "https://mcp.leadsets.ai",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://www.leadsets.ai/docs/mcp",
+      "category": "business",
+      "blurb": "Searches B2B people and companies, enriches records, verifies work emails and scrapes public company pages.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "linear",
       "name": "Linear",
       "vendor": "Linear",
@@ -729,6 +745,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "linkedcamp",
+      "name": "LinkedCamp",
+      "vendor": "LinkedCamp",
+      "endpoint": "https://mcp.linkedcamp.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://docs.linkedcamp.com/mcp/overview",
+      "category": "business",
+      "blurb": "Lets an assistant build campaigns and sequences, handle the unified inbox, manage leads, and pull reports in LinkedCamp.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "mermaid-chart",
@@ -898,6 +930,22 @@
         "2025-06-18"
       ],
       "health": "ok"
+    },
+    {
+      "slug": "openingsfirst",
+      "name": "OpeningsFirst",
+      "vendor": "OpeningsFirst",
+      "endpoint": "https://openingsfirst.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://openingsfirst.com/ai",
+      "category": "search",
+      "blurb": "Searches new jobs from employers' own career pages in the US and India, and tracks applications and follow-ups.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "pagerduty",

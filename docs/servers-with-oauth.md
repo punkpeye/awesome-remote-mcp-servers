@@ -36,7 +36,9 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [HubSpot](https://developers.hubspot.com/ai-tools/mcp) | Contacts, companies, deals and tickets in the HubSpot CRM. | `https://mcp.hubspot.com` | not visible without a login | auth-required |
 | [incident.io](https://docs.incident.io/ai/remote-mcp) | Incidents, alerts and on-call schedules in incident.io. | `https://mcp.incident.io/mcp` | not visible without a login | auth-required |
 | [Intercom](https://developers.intercom.com/docs/guides/mcp) | Searches conversations and contacts in Intercom workspaces hosted in the US. | `https://mcp.intercom.com/mcp` | not visible without a login | auth-required |
+| [Leadsets](https://www.leadsets.ai/docs/mcp) | Searches B2B people and companies, enriches records, verifies work emails and scrapes public company pages. | `https://mcp.leadsets.ai` | not visible without a login | unchecked |
 | [Linear](https://linear.app/docs/mcp) | Finds, creates and updates issues, projects and documents in Linear. | `https://mcp.linear.app/mcp` | not visible without a login | auth-required |
+| [LinkedCamp](https://docs.linkedcamp.com/mcp/overview) | Lets an assistant build campaigns and sequences, handle the unified inbox, manage leads, and pull reports in LinkedCamp. | `https://mcp.linkedcamp.com/mcp` | not visible without a login | unchecked |
 | [Mermaid Chart](https://mermaid.ai/docs/ai/mcp-server) | Checks and renders Mermaid diagrams and saves them to an account. | `https://mcp.mermaid.ai/mcp` | not visible without a login | auth-required |
 | [Miro](https://developers.miro.com/docs/mcp-intro) | Reads Miro boards and adds diagrams to them. | `https://mcp.miro.com/` | not visible without a login | auth-required |
 | [Mixpanel](https://docs.mixpanel.com/docs/mcp) | Queries events, funnels and retention in Mixpanel. | `https://mcp.mixpanel.com/mcp` | not visible without a login | auth-required |
@@ -44,6 +46,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [MotherDuck](https://motherduck.com/docs/sql-reference/mcp/) | SQL over databases in MotherDuck. | `https://api.motherduck.com/mcp` | not visible without a login | auth-required |
 | [Neon](https://neon.com/docs/ai/neon-mcp-server) | Projects, branches and SQL in Neon's serverless PostgreSQL. | `https://mcp.neon.tech/mcp` | not visible without a login | auth-required |
 | [Notion](https://developers.notion.com/guides/mcp/get-started-with-mcp) | Searches, reads and edits pages and databases in a Notion workspace. | `https://mcp.notion.com/mcp` | not visible without a login | auth-required |
+| [OpeningsFirst](https://openingsfirst.com/ai) | Searches new jobs from employers' own career pages in the US and India, and tracks applications and follow-ups. | `https://openingsfirst.com/mcp` | not visible without a login | unchecked |
 | [PagerDuty](https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server) | Incidents, services and on-call schedules in PagerDuty. | `https://mcp.pagerduty.com/mcp` | not visible without a login | auth-required |
 | [PayPal](https://developer.paypal.com/ai-tools/mcp-server) | Creates and looks up invoices and orders in PayPal. | `https://mcp.paypal.com/mcp` | not visible without a login | auth-required |
 | [Peeve](https://docs.peeve.ai/mcp/overview) | Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace. | `https://mcp.peeve.ai/mcp` | not visible without a login | unchecked |
