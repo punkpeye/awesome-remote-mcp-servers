@@ -5075,6 +5075,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SalesBook by MaxedS](https://maxeds.org/tools/salesbook) `https://mcp.maxeds.org/mcp`
   [![SalesBook by MaxedS MCP connector](https://glama.ai/mcp/connectors/org.maxeds/salesbook/badges/score.svg)](https://glama.ai/mcp/connectors/org.maxeds/salesbook)
   🔓 - Search, rank and profile enterprise tech companies from sourced public evidence, with a published methodology.
+- [SignalGraph-ATS](https://apify.com/evoultra/signalgraph-ats) `https://mcp.apify.com/?tools=evoultra/signalgraph-ats`
+  [![SignalGraph-ATS MCP connector](https://glama.ai/mcp/connectors/io.github.evoultrainnovations-ai/signalgraph-ats/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.evoultrainnovations-ai/signalgraph-ats)
+  🔐 - Query 6 public ATS job boards and SEC Form D filings for live hiring velocity, JD tech stacks, and buying intent.
 - [Silicon Valley Atlas](https://svatlas.io) `https://svatlas.io/mcp`
   [![Silicon Valley Atlas MCP connector](https://glama.ai/mcp/connectors/io.svatlas/svatlas/badges/score.svg)](https://glama.ai/mcp/connectors/io.svatlas/svatlas)
   🔐 - Search sourced profiles of AI startups, founders, funding and investors; rank likely buyers; manage outreach lists.
