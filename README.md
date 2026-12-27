@@ -1783,7 +1783,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
 - [AI Mall](https://ai-mall-mvp.onrender.com) `https://ai-mall-mvp.onrender.com/mcp`
 [![AI Mall MCP connector](https://glama.ai/mcp/connectors/io.github.kyh0947-cpu/ai-mall-mvp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kyh0947-cpu/ai-mall-mvp)
-🔓 - Korean electronics shopping decision engine that verifies USB-C PD and 4K60 compatibility, option-trap true total cost, and 100 Wh airline power-bank rules across 180 measured products.
+🔓 - Korean electronics engine verifying USB-C PD/4K60 compatibility, true total cost and 100 Wh power-bank rules.
 - [ALLR](https://allr.io) `https://allr.io/mcp`
   [![ALLR MCP connector](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr)
   🔓 - Compare motorcycle gear by landed cost (item, shipping, duty, tax) in CA, US, EU, UK; price drops; sizing.
@@ -1885,7 +1885,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search live US local retail store inventory by ZIP code, check same-day delivery options, and start guest checkouts.
 - [K-SpecHub](https://kspechub-5usd.onrender.com) `https://kspechub-5usd.onrender.com/mcp`
 [![K-SpecHub MCP connector](https://glama.ai/mcp/connectors/io.github.kyh0947-cpu/kspechub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kyh0947-cpu/kspechub)
-🔓 - Korean electrical and distribution materials hub with normalized specs and unit prices for circuit breakers, cables, distribution panels and SMPS, plus public support program notices with provenance.
+🔓 - Korean electrical materials hub with normalized specs, unit prices and public support program notices.
 - [Lupamundo](https://lupamundo.com) `https://lupamundo.com/mcp`
   [![Lupamundo MCP connector](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo/badges/score.svg)](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo)
   🔓 - Spanish buying guides for Mexico and Latin America: dated prices in pesos, sources and picks with partner links.
