@@ -1,0 +1,10 @@
+name = "AgencyX"
+vendor = "Innovibe Consulting Ltd."
+endpoint = "https://cms.agencyx.dev/api/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://agencyx.dev/developers"
+category = "design"
+blurb = "Builds, edits and publishes pages, blog posts, forms and SEO settings on an AgencyX website."
+official = true
+maintainer = false
