@@ -5897,7 +5897,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
 - [Veilmere](https://veilmere.xyz) `https://veilmere.xyz/mcp`
-  [![Veilmere MCP connector](https://glama.ai/mcp/connectors/xyz.veilmere/veilmere/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.veilmere/veilmere)
+  [![Veilmere MCP connector](https://glama.ai/mcp/connectors/io.github.veilmerexyz/veilmere/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.veilmerexyz/veilmere)
   🔓 - See what a Robinhood Chain wallet exposes, check token approvals and make one-time receiving addresses.
 - [vuln-intel](https://vulntel.com) `https://mcp.rozetyp.com/mcp`
   [![vuln-intel MCP connector](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel)
