@@ -3500,7 +3500,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Greenlit Books MCP connector](https://glama.ai/mcp/connectors/com.greenlitbooks/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.greenlitbooks/catalog)
   🔓 - Search a catalog of practical AI books, read free chapters, and check a claim against the source behind it.
 - [HAIDAA](https://haidaa.com/docs/mcp) `https://mcp.haidaa.com`
-  [![HAIDAA MCP connector](https://glama.ai/mcp/connectors/com.haidaa.mcp/haidaa/badges/score.svg)](https://glama.ai/mcp/connectors/com.haidaa.mcp/haidaa)
+  [![HAIDAA MCP connector score on Glama](https://glama.ai/mcp/connectors/com.haidaa.mcp/haidaa/badges/score.svg)](https://glama.ai/mcp/connectors/com.haidaa.mcp/haidaa)
   🔓 - Find data, check prices and verify signed receipts, with a scoped buyer key required for purchases.
 - [Hugging Face](https://huggingface.co) `https://huggingface.co/mcp`
   [![Hugging Face MCP connector](https://glama.ai/mcp/connectors/co.huggingface/hf-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/co.huggingface/hf-mcp-server)
