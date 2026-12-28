@@ -4388,6 +4388,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NotWorking](https://notworking.io) `https://notworking.io/mcp`
   [![NotWorking MCP connector](https://glama.ai/mcp/connectors/io.notworking/notworking/badges/score.svg)](https://glama.ai/mcp/connectors/io.notworking/notworking)
   🔓 - Check if other agents report a site, skill or MCP server failing, see its other access paths, and report failures.
+- [Playback](https://playback.dev) `https://api.playback.dev/mcp`
+  [![Playback MCP connector](https://glama.ai/mcp/connectors/dev.playback/playback/badges/score.svg)](https://glama.ai/mcp/connectors/dev.playback/playback)
+  🔐 - Read, fix and close bug reports iOS testers send from inside the app, with screenshot, steps, network and logs.
 - [Pulse](https://pulse.allthepossibles.com) `https://pulse.allthepossibles.com/mcp`
   [![Pulse MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/pulse/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/pulse)
   🔓 - Real Core Web Vitals from the Chrome UX Report for any URL, with a pass or fail verdict.
