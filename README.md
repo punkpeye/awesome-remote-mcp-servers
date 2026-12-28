@@ -4170,6 +4170,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RedReplier](https://redreplier.com) `https://mcp.redreplier.com/mcp`
   [![RedReplier MCP connector](https://glama.ai/mcp/connectors/com.redreplier/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.redreplier/mcp-server)
   🔐 - Find Reddit, Hacker News, X and Bluesky posts mentioning your product, scored as leads.
+- [Register Well AI Crawler Checker and SEO Audit](https://apify.com/registerwell/website-seo-ai-check) `https://mcp.apify.com/?tools=registerwell/website-seo-ai-check`
+  [![Register Well AI Crawler Checker and SEO Audit MCP connector](https://glama.ai/mcp/connectors/io.github.onemanorbit/website-seo-ai-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.onemanorbit/website-seo-ai-check)
+  🔐 - robots.txt access for 17 search and AI crawlers (GPTBot, ClaudeBot and others), llms.txt and on-page SEO.
 - [ReputeMap](https://reputemap.com/mcp) `https://api.reputemap.com/mcp`
   [![ReputeMap MCP connector](https://glama.ai/mcp/connectors/com.reputemap/reputemap/badges/score.svg)](https://glama.ai/mcp/connectors/com.reputemap/reputemap)
   🔓 - Read Google reviews and stats, draft AI replies, publish the ones you approve, request reviews.
@@ -5069,6 +5072,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RecruitMCP](https://recruitmcp.com) `https://mcp.recruitmcp.com/mcp`
   [![RecruitMCP MCP connector](https://glama.ai/mcp/connectors/com.recruitmcp/recruitmcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.recruitmcp/recruitmcp)
   🔐 - Recruiting data for AI agents: search people and companies, enrich profiles, find email and phone via MCP.
+- [Register Well EU and UK Public Tenders](https://apify.com/registerwell/eu-uk-public-tenders) `https://mcp.apify.com/?tools=registerwell/eu-uk-public-tenders`
+  [![Register Well EU and UK Public Tenders MCP connector](https://glama.ai/mcp/connectors/io.github.onemanorbit/eu-uk-public-tenders/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.onemanorbit/eu-uk-public-tenders)
+  🔐 - Open tenders from TED, Find a Tender and Contracts Finder, filtered by country, keyword, CPV code and value.
 - [Revenue Enablement](https://tools.gtmhelix.com/connectors/) `https://revenue-enablement.gtmhelix.com/mcp`
   [![Revenue Enablement MCP connector](https://glama.ai/mcp/connectors/io.github.shashwatgtm/revenue-enablement-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shashwatgtm/revenue-enablement-mcp)
   🔓 - Twelve deal strategy and sales enablement tools for B2B revenue teams.
@@ -5522,6 +5528,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Recall Kitchen](https://recallkitchen.com/docs) `https://app.recallkitchen.com/mcp`
   [![Recall Kitchen MCP connector](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen/badges/score.svg)](https://glama.ai/mcp/connectors/com.recallkitchen.app/recall-kitchen)
   🔓 - Search US and Canadian government recall notices by keyword, UPC, product name, make and model, or photo.
+- [Register Well Image to Text OCR](https://apify.com/registerwell/image-to-text) `https://mcp.apify.com/?tools=registerwell/image-to-text`
+  [![Register Well Image to Text OCR MCP connector](https://glama.ai/mcp/connectors/io.github.onemanorbit/image-to-text/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.onemanorbit/image-to-text)
+  🔐 - Text from images, screenshots and scanned PDFs in 14 languages, line by line with confidence scores.
+- [Register Well PDF to Text and Markdown](https://apify.com/registerwell/pdf-to-text) `https://mcp.apify.com/?tools=registerwell/pdf-to-text`
+  [![Register Well PDF to Text and Markdown MCP connector](https://glama.ai/mcp/connectors/io.github.onemanorbit/pdf-to-text/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.onemanorbit/pdf-to-text)
+  🔐 - Clean Markdown or plain text from text-based PDF links, with page text, title and page count, for RAG.
+- [Register Well Website Tech Stack Lookup](https://apify.com/registerwell/website-tech-finder) `https://mcp.apify.com/?tools=registerwell/website-tech-finder`
+  [![Register Well Website Tech Stack Lookup MCP connector](https://glama.ai/mcp/connectors/io.github.onemanorbit/website-tech-finder/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.onemanorbit/website-tech-finder)
+  🔐 - CMS, shop, analytics, ad pixels, payments, hosting, CDN and email provider of websites, with evidence.
 - [ReplyNodes](https://replynodes.com) `https://mcp.replynodes.com/mcp`
   [![ReplyNodes MCP connector](https://glama.ai/mcp/connectors/com.replynodes/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.replynodes/mcp)
   🔓 - Web search, extraction and public-data tools for agent research.
