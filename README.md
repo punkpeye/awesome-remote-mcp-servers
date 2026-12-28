@@ -2765,6 +2765,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NuMetric](https://numetric.work) `https://numetric-mcp.virifi.xyz/mcp`
   [![NuMetric MCP connector](https://glama.ai/mcp/connectors/xyz.virifi.numetric-mcp/numetric/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.virifi.numetric-mcp/numetric)
   🔐 - Read-only NuMetric accounting and ERP data: statements, KPIs, receivables, payables, invoices and documents.
+- [OBM - Open Brazil Market](https://obm.com.br/mcp) `https://api.obm.com.br/mcp`
+  [![OBM MCP connector](https://glama.ai/mcp/connectors/br.com.obm/api/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.obm/api)
+  🔓 - Brazilian funds, B3 stocks and fixed income with source and date. Keyless demo assets; free API key for more.
 - [Octagon](https://octagonagents.com) `https://mcp.octagonagents.com/mcp`
   [![Octagon MCP connector](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon/badges/score.svg)](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon)
   🔐 - Private- and public-market financial research data.
