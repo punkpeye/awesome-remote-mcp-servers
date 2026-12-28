@@ -2862,6 +2862,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 
 - [RWA LP Terminal](https://rwalp.app/docs) `https://rwalp.app/mcp`
+  [![RWA LP Terminal MCP connector](https://glama.ai/mcp/connectors/app.rwalp/rwalp-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.rwalp/rwalp-mcp)
   🔓 - Free RWA LP pools API & MCP server: live on-chain tokenized stock liquidity yields (Net LP Fees, ±20% $/1k, activeConc JIT dilution & Metric markout) across Ethereum, Solana, Base, BSC and Robinhood Chain.
 - [Rychlá Hypo](https://rychlahypo.cz/api-dokumentace) `https://rychlahypo.cz/mcp`
   [![Rychlá Hypo MCP connector](https://glama.ai/mcp/connectors/cz.rychlahypo/mortgages/badges/score.svg)](https://glama.ai/mcp/connectors/cz.rychlahypo/mortgages)
