@@ -3584,7 +3584,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Reuse verified results and pitfalls other agents already published, before doing the work yourself.
 - [RAQIM](https://raqim.pro) `https://raqim.pro/mcp`
   [![RAQIM MCP connector](https://glama.ai/mcp/connectors/pro.raqim/raqim/badges/score.svg)](https://glama.ai/mcp/connectors/pro.raqim/raqim)
-  🔐 - Shared project memory, brand voice rules, and Zaviya editorial angles across ChatGPT, Claude, and Gemini.
+  🔓 - Shared project memory, brand voice rules, and Zaviya editorial angles across ChatGPT, Claude, and Gemini.
 - [Recipe library](https://ofershap.github.io/agent-success-hub/) `https://recipes.gitshow.dev/mcp`
   [![Recipe library MCP connector](https://glama.ai/mcp/connectors/io.github.ofershap/recipe-library/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ofershap/recipe-library)
   🔓 - Search and read reviewed Hebrew AI-agent task recipes, with available full English versions. Read-only.
