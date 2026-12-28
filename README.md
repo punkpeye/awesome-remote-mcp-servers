@@ -4447,6 +4447,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
+- [AnyMotion](https://anymotion.im/mcp) `https://anymotion.im/api/mcp`
+  [![AnyMotion MCP connector](https://glama.ai/mcp/connectors/im.anymotion/anymotion/badges/score.svg)](https://glama.ai/mcp/connectors/im.anymotion/anymotion)
+  🔓 - AI video editor: auto rough cuts, 30+ language captions, 9:16 reframing, dubbing & HD MP4 export; key for studio.
 - [Arcmira: YouTube Transcript Search](https://arcmira.com/docs) `https://mcp.arcmira.com/mcp`
   [![Arcmira MCP connector](https://glama.ai/mcp/connectors/io.github.arcmira/arcmira/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arcmira/arcmira)
   🔐 - Search YouTube transcripts for timestamped quotes, speaker appearances, sponsors and recommendations.
