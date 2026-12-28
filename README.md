@@ -3389,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [EveryNurseJob](https://everynursejob.com/api-docs/) `https://everynursejob.com/mcp`
+  [![EveryNurseJob MCP connector](https://glama.ai/mcp/connectors/io.github.Udbhav8/everynursejob/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Udbhav8/everynursejob)
+  🔓 - Search US nursing jobs from employer career sites by specialty, shift, pay, license, and location; read-only.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
