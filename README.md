@@ -3772,6 +3772,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vespper](https://www.vespper.com/) `https://mcp.vespper.com/mcp`
   [![Vespper MCP connector](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp)
   🔐 - Reads .docx files as HTML and writes edits back as native Word tracked changes.
+- [Which Posters](https://whichposters.turleydesigns.com/api) `https://whichposters.turleydesigns.com/mcp`
+  [![Which Posters MCP connector](https://glama.ai/mcp/connectors/com.turleydesigns.whichposters/small-business-compliance/badges/score.svg)](https://glama.ai/mcp/connectors/com.turleydesigns.whichposters/small-business-compliance)
+  🔓 - Required US labor law posters by state with official files, plus sourced minimum wage, OSHA 300A and 1099 answers.
 - [Zitierfest](https://zitierfest.de) `https://mcp.zitierfest.de/mcp`
   [![Zitierfest MCP connector](https://glama.ai/mcp/connectors/de.zitierfest/zitierfest/badges/score.svg)](https://glama.ai/mcp/connectors/de.zitierfest/zitierfest)
   🔐 - German statutes verbatim (federal, 16 states, EU), federal court decisions with paragraph numbers, legal fees.
