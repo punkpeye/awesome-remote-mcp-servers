@@ -6916,6 +6916,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zodiacs](https://zodiacs.org/developers/ai/) `https://zodiacs.org/mcp`
   [![Zodiacs MCP connector](https://glama.ai/mcp/connectors/io.github.zodiacs-org/zodiacs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zodiacs-org/zodiacs)
   🔓 - Explore your birth chart, compatibility, horoscopes and the sky on days that matter.
+- [Ours (ours.meme)](https://github.com/oursmemeg-dev/ours-mcp) - Non-custodial MCP server (`https://api.ours.meme/api/mcp`) for Ours v1 perpetual markets (BTC, ETH, BNB, SOL, 24/7 XAU Gold) on BNB Smart Chain Mainnet (chainId 56) & Testnet Sandbox (chainId 97).
 
 ## Community
 
