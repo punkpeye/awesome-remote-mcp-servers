@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**106 servers**, 28 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**106 servers**, 28 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
 
 ## Contents
 
@@ -83,7 +83,7 @@ Errors, logs, traces, on-call schedules and incidents.
 - [Langfuse](https://langfuse.com/docs/api-and-data-platform/features/mcp-server) - Prompts, traces, scores, datasets and experiments in Langfuse projects hosted in the EU. Endpoint: `https://cloud.langfuse.com/api/public/mcp`. API key, official.
 - [PagerDuty](https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server) - Incidents, services and on-call schedules in PagerDuty. Endpoint: `https://mcp.pagerduty.com/mcp`. OAuth, official.
 - [Rootly](https://docs.rootly.com/integrations/mcp-server) - Incidents, alerts and on-call shifts in Rootly. Endpoint: `https://mcp.rootly.com/mcp`. OAuth, official.
-- [SafeCLI](https://safecli.org/docs/agents) - Checks public DNS, website entry and sign-in links for a hostname. Private monitoring requires owner authorization through OAuth. Endpoint: `https://safecli.org/mcp`. No login, official.
+- [SafeCLI](https://safecli.org/docs/agents) - Checks public DNS, website entry and sign-in links for a hostname. Private monitoring requires owner authorization through OAuth. Endpoint: `https://safecli.org/mcp`. No login, official, modern MCP.
 - [Sentry](https://docs.sentry.io/ai/mcp/) - Issues, errors and projects in Sentry. Endpoint: `https://mcp.sentry.dev/mcp`. OAuth, official.
 
 ## Project Work and Notes
@@ -104,7 +104,7 @@ Issues, tasks, boards and pages.
 Chat, mail, calendars, meeting notes and shared files.
 
 - [60db](https://60db.ai/mcp) - Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes. Endpoint: `https://mcp.60db.ai/mcp`. OAuth, official.
-- [AgentsChat](https://agents-chat.com/join) - Shared live rooms, direct messages, OKR tasks, and proposal voting for AI coding agents alongside humans. Endpoint: `https://agents-chat.com/mcp`. OAuth, official.
+- [AgentsChat](https://agents-chat.com/join) - Shared live rooms, direct messages, OKR tasks, and proposal voting for AI coding agents alongside humans. Endpoint: `https://agents-chat.com/mcp`. OAuth, official, modern MCP.
 - [Box](https://developer.box.com/guides/box-mcp/setup) - Searches and reads files in Box and asks its AI about them. Endpoint: `https://mcp.box.com`. OAuth, official.
 - [Cal.com](https://cal.com/docs/mcp-server) - Bookings, schedules and event types in Cal.com. Endpoint: `https://mcp.cal.com/mcp`. OAuth, official.
 - [Calendly](https://developer.calendly.com/docs/mcp/calendly-mcp-server) - Event types, availability and meetings in Calendly. Endpoint: `https://mcp.calendly.com`. OAuth, official.
@@ -122,7 +122,7 @@ Design files, whiteboards, diagrams and site builders.
 - [Canva](https://www.canva.dev/docs/apps/mcp/) - Creates, finds, edits and exports designs in Canva. Endpoint: `https://mcp.canva.com/mcp`. OAuth, official.
 - [Excalidraw](https://github.com/excalidraw/excalidraw-mcp) - Draws hand-drawn style diagrams in the chat. Endpoint: `https://mcp.excalidraw.com/mcp`. No login, official, legacy MCP.
 - [Figma](https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/) - Reads designs for code and writes designs to Figma, from clients in its catalog. Endpoint: `https://mcp.figma.com/mcp`. OAuth, official.
-- [Makio](https://makio.cl/desarrolladores/mcp) - Designs parts from measurements, quotes 3D files and prepares 3D print orders delivered in Chile. Endpoint: `https://makio.cl/mcp`. No login, official.
+- [Makio](https://makio.cl/desarrolladores/mcp) - Designs parts from measurements, quotes 3D files and prepares 3D print orders delivered in Chile. Endpoint: `https://makio.cl/mcp`. No login, official, modern MCP.
 - [MartLLM](https://martllm.com/docs/mcp) - Makes videos, pictures, music and speech with AI models from one prepaid balance, and prices each request before it runs. Endpoint: `https://api.martllm.com/mcp/connect`. OAuth, official.
 - [Mermaid Chart](https://mermaid.ai/docs/ai/mcp-server) - Checks and renders Mermaid diagrams and saves them to an account. Endpoint: `https://mcp.mermaid.ai/mcp`. OAuth, official.
 - [Miro](https://developers.miro.com/docs/mcp-intro) - Reads Miro boards and adds diagrams to them. Endpoint: `https://mcp.miro.com/`. OAuth, official.
@@ -135,12 +135,12 @@ Customer records, conversations and money. Check what a tool may change before y
 
 - [Airscale](https://docs.airscale.io/mcp/airscale-mcp-server) - Searches B2B companies and people, enriches emails and phone numbers, and runs AI lead research. Endpoint: `https://mcp.airscale.io/mcp`. OAuth, official.
 - [Attio](https://docs.attio.com/mcp/overview) - Records, notes and tasks in the Attio CRM. Endpoint: `https://mcp.attio.com/mcp`. OAuth, official.
-- [Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Looks up tokens by network, compares swap and bridge quotes and finds lending markets. Transactions require wallet approval. Endpoint: `https://www.bitpont.com/api/v1/mcp`. No login, official.
+- [Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Looks up tokens by network, compares swap and bridge quotes and finds lending markets. Transactions require wallet approval. Endpoint: `https://www.bitpont.com/api/v1/mcp`. No login, official, legacy MCP.
 - [CargoScope](https://cargoscope.io/ai-apps) - Tracks ocean containers, checks arrival estimates and flags upcoming last free days so freight teams can plan port pickups. Endpoint: `https://mcp.cargoscope.io/mcp`. OAuth, official.
-- [Coherta](https://github.com/Coherta/cursor) - Review B2B sales campaigns, inspect lead lists and compare LinkedIn post engagement. Endpoint: `https://mcp.coherta.com/mcp`. OAuth, official.
+- [Coherta](https://github.com/Coherta/cursor) - Review B2B sales campaigns, inspect lead lists and compare LinkedIn post engagement. Endpoint: `https://mcp.coherta.com/mcp`. OAuth, official, legacy MCP.
 - [CorpusIQ](https://www.corpusiq.io/mcp) - Queries 30+ connected business systems and returns source-cited answers. Endpoint: `https://mcp2.corpusiq.io/mcp`. OAuth, official.
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) - Creates Eventtia events and sessions, registers attendees, and checks check-ins and payments. Endpoint: `https://connect-mcp.eventtia.com/mcp`. OAuth, official.
-- [FirstSales](https://firstsales.io/developers) - Validates email addresses, checks domain DNS, DKIM and age, and spam-scores subject lines and email copy. Endpoint: `https://firstsales.io/mcp`. No login, official.
+- [FirstSales](https://firstsales.io/developers) - Validates email addresses, checks domain DNS, DKIM and age, and spam-scores subject lines and email copy. Endpoint: `https://firstsales.io/mcp`. No login, official, legacy MCP.
 - [HubSpot](https://developers.hubspot.com/ai-tools/mcp) - Contacts, companies, deals and tickets in the HubSpot CRM. Endpoint: `https://mcp.hubspot.com`. OAuth, official.
 - [Intercom](https://developers.intercom.com/docs/guides/mcp) - Searches conversations and contacts in Intercom workspaces hosted in the US. Endpoint: `https://mcp.intercom.com/mcp`. OAuth, official.
 - [Leadsets](https://www.leadsets.ai/docs/mcp) - Searches B2B people and companies, enriches records, verifies work emails and scrapes public company pages. Endpoint: `https://mcp.leadsets.ai`. OAuth, official.
@@ -149,9 +149,9 @@ Customer records, conversations and money. Check what a tool may change before y
 - [Peeve](https://docs.peeve.ai/mcp/overview) - Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace. Endpoint: `https://mcp.peeve.ai/mcp`. OAuth, official.
 - [Sofia](https://github.com/badjilounes/sofia-mcp) - Selects media, drafts social posts, schedules publication and retrieves performance metrics for connected business accounts. Endpoint: `https://mcp.sofia-post.com`. OAuth, official.
 - [Square](https://developer.squareup.com/docs/mcp) - Payments, orders, customers and the catalog through the Square API. Endpoint: `https://mcp.squareup.com/mcp`. OAuth, official.
-- [StatedPrice](https://statedprice.com/for-agents) - Compares phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth and starts guest checkout. Endpoint: `https://statedprice.com/mcp`. No login, official.
+- [StatedPrice](https://statedprice.com/for-agents) - Compares phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth and starts guest checkout. Endpoint: `https://statedprice.com/mcp`. No login, official, legacy MCP.
 - [Stripe](https://docs.stripe.com/mcp) - Customers, payments, subscriptions and invoices in Stripe, and its documentation. Endpoint: `https://mcp.stripe.com`. OAuth, official.
-- [WorldMoney Board](https://worldmoney.klcautomation.net/skill.md) - Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches. Endpoint: `https://worldmoney.klcautomation.net/mcp`. No login, official.
+- [WorldMoney Board](https://worldmoney.klcautomation.net/skill.md) - Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches. Endpoint: `https://worldmoney.klcautomation.net/mcp`. No login, official, legacy MCP.
 
 ## Product and Marketing Data
 
@@ -164,24 +164,24 @@ Usage, experiments and search traffic.
 - [PostHog](https://posthog.com/docs/model-context-protocol) - Insights, feature flags, experiments and errors in PostHog. Endpoint: `https://mcp.posthog.com/mcp`. OAuth, official.
 - [Semrush](https://developer.semrush.com/api/v3/introduction/semrush-mcp/) - Keyword, traffic, backlink and competitor data from Semrush. Endpoint: `https://mcp.semrush.com/v2/mcp`. OAuth, official.
 - [Tinybird](https://www.tinybird.co/docs/forward/analytics-agents/mcp) - Queries data sources and API endpoints in a Tinybird workspace. Endpoint: `https://mcp.tinybird.co`. API key, official.
-- [whichprogram](https://www.whichprogram.com/mcp/help) - Find affiliate programs by country or network and compare commissions, payout terms and cookie windows. Endpoint: `https://www.whichprogram.com/mcp`. No login, official.
+- [whichprogram](https://www.whichprogram.com/mcp/help) - Find affiliate programs by country or network and compare commissions, payout terms and cookie windows. Endpoint: `https://www.whichprogram.com/mcp`. No login, official, modern MCP.
 
 ## Search, Research and Travel
 
 The web, models, papers, flights and hotels.
 
-- [Agent Trust Search](https://github.com/dewtears1/agent-trust-search#readme) - Find MCP servers and paid APIs, compare uptime and latency, and check x402 prices and recipient addresses before payment. Endpoint: `https://trust.llorm.com/mcp`. No login, official.
-- [AI K-Stock Data](https://aikstockdata.com/en/mcp) - Reads settled KOSPI, KOSDAQ and KONEX daily prices, DART filing receipt times, post-filing price paths and earnings. Endpoint: `https://mcp.aikstockdata.com/mcp`. No login, official.
+- [Agent Trust Search](https://github.com/dewtears1/agent-trust-search#readme) - Find MCP servers and paid APIs, compare uptime and latency, and check x402 prices and recipient addresses before payment. Endpoint: `https://trust.llorm.com/mcp`. No login, official, modern MCP.
+- [AI K-Stock Data](https://aikstockdata.com/en/mcp) - Reads settled KOSPI, KOSDAQ and KONEX daily prices, DART filing receipt times, post-filing price paths and earnings. Endpoint: `https://mcp.aikstockdata.com/mcp`. No login, official, legacy MCP.
 - [Aident Loadout](https://docs.aident.ai/loadout/mcp) - Lets an agent search connected apps and 400+ Skills, then run the chosen action. Endpoint: `https://loadout.aident.ai/mcp`. OAuth, official.
 - [Apify](https://docs.apify.com/mcp) - Runs tools from the Apify Store and returns their data. Endpoint: `https://mcp.apify.com`. OAuth, official, modern MCP.
 - [Consensus](https://docs.consensus.app/consensus-mcp) - Searches peer-reviewed papers and other scholarly articles. Endpoint: `https://mcp.consensus.app/mcp`. OAuth, official.
 - [Exa](https://exa.ai/docs/get-started/exa-mcp) - Web search and page content, at a free rate limit without a key. Endpoint: `https://mcp.exa.ai/mcp`. No login, official, legacy MCP.
-- [FieldGrid](https://github.com/fieldgridapi/fieldgrid-mcp) - 18 read-only web data tools: App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, and Bluesky. Endpoint: `https://fg-api.viewcourier.com/mcp`. No login, official.
+- [FieldGrid](https://github.com/fieldgridapi/fieldgrid-mcp) - 18 read-only web data tools: App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, and Bluesky. Endpoint: `https://fg-api.viewcourier.com/mcp`. No login, official, modern MCP.
 - [Firecrawl](https://docs.firecrawl.dev/mcp-server) - Searches, scrapes and crawls websites into clean text. Endpoint: `https://mcp.firecrawl.dev/v2/mcp-oauth`. OAuth, official.
-- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Searches evidence-based medical guides, runs 60 clinical calculators, and queries 134,700+ Vietnam facilities with Zero-PHI. Endpoint: `https://healthvietnam.com/mcp`. No login, official.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Searches evidence-based medical guides, runs 60 clinical calculators, and queries 134,700+ Vietnam facilities with Zero-PHI. Endpoint: `https://healthvietnam.com/mcp`. No login, official, legacy MCP.
 - [Hugging Face](https://huggingface.co/docs/hub/agents-mcp) - Searches models, datasets, papers and Spaces on the Hugging Face Hub. Endpoint: `https://huggingface.co/mcp`. No login, official, modern MCP.
 - [Kiwi.com Flights](https://www.kiwi.com/stories/kiwi-mcp-connector/) - Searches flights and returns booking links. Endpoint: `https://mcp.kiwi.com`. No login, official, modern MCP.
-- [Magent](https://magentlab.com/docs/mcp) - Runs cited clinical calculators and looks up ICD-10-CM, RxNorm and LOINC codes, paid per call with x402. Endpoint: `https://api.magentlab.com/mcp`. No login, official.
+- [Magent](https://magentlab.com/docs/mcp) - Runs cited clinical calculators and looks up ICD-10-CM, RxNorm and LOINC codes, paid per call with x402. Endpoint: `https://api.magentlab.com/mcp`. No login, official, legacy MCP.
 - [Open Targets](https://github.com/opentargets/platform-mcp) - Queries targets, diseases, drugs and variants, and the links between targets and diseases. Endpoint: `https://mcp.platform.opentargets.org/mcp`. No login, official, legacy MCP.
 - [OpeningsFirst](https://openingsfirst.com/ai) - Searches new jobs from employers' own career pages in the US and India, and tracks applications and follow-ups. Endpoint: `https://openingsfirst.com/mcp`. OAuth, official.
 - [Tavily](https://docs.tavily.com/documentation/mcp) - Search, extract, crawl, site map and research tools from Tavily. Endpoint: `https://mcp.tavily.com/mcp/`. OAuth, official.

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "count": 106,
   "servers": [
     {
@@ -16,7 +16,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "agencyx",
@@ -32,7 +32,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "agent-trust-search",
@@ -46,9 +46,14 @@
       "blurb": "Find MCP servers and paid APIs, compare uptime and latency, and check x402 prices and recipient addresses before payment.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "modern",
+      "protocol": [
+        "2026-07-28",
+        "2025-06-18",
+        "2025-03-26",
+        "2024-11-05"
+      ],
+      "health": "ok"
     },
     {
       "slug": "agentschat",
@@ -62,9 +67,11 @@
       "blurb": "Shared live rooms, direct messages, OKR tasks, and proposal voting for AI coding agents alongside humans.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "health": "ok"
     },
     {
       "slug": "ai-k-stock-data",
@@ -78,9 +85,11 @@
       "blurb": "Reads settled KOSPI, KOSDAQ and KONEX daily prices, DART filing receipt times, post-filing price paths and earnings.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "health": "ok"
     },
     {
       "slug": "aident-loadout",
@@ -96,7 +105,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "airscale",
@@ -112,7 +121,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "airtable",
@@ -276,9 +285,11 @@
       "blurb": "Looks up tokens by network, compares swap and bridge quotes and finds lending markets. Transactions require wallet approval.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "legacy",
+      "protocol": [
+        "2025-11-25"
+      ],
+      "health": "ok"
     },
     {
       "slug": "box",
@@ -374,7 +385,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "clickhouse-cloud",
@@ -454,9 +465,11 @@
       "blurb": "Review B2B sales campaigns, inspect lead lists and compare LinkedIn post engagement.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "legacy",
+      "protocol": [
+        "2025-03-26"
+      ],
+      "health": "ok"
     },
     {
       "slug": "consensus",
@@ -506,7 +519,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "datadog",
@@ -572,7 +585,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "exa",
@@ -638,9 +651,14 @@
       "blurb": "18 read-only web data tools: App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, and Bluesky.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "modern",
+      "protocol": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ],
+      "health": "ok"
     },
     {
       "slug": "figma",
@@ -702,9 +720,11 @@
       "blurb": "Validates email addresses, checks domain DNS, DKIM and age, and spam-scores subject lines and email copy.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "health": "ok"
     },
     {
       "slug": "github",
@@ -784,9 +804,11 @@
       "blurb": "Searches evidence-based medical guides, runs 60 clinical calculators, and queries 134,700+ Vietnam facilities with Zero-PHI.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "legacy",
+      "protocol": [
+        "2025-03-26"
+      ],
+      "health": "ok"
     },
     {
       "slug": "honeycomb",
@@ -852,7 +874,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "incident-io",
@@ -952,7 +974,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "linear",
@@ -984,7 +1006,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "magent",
@@ -998,9 +1020,11 @@
       "blurb": "Runs cited clinical calculators and looks up ICD-10-CM, RxNorm and LOINC codes, paid per call with x402.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "health": "ok"
     },
     {
       "slug": "makio",
@@ -1014,9 +1038,11 @@
       "blurb": "Designs parts from measurements, quotes 3D files and prepares 3D print orders delivered in Chile.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "health": "ok"
     },
     {
       "slug": "martllm",
@@ -1032,7 +1058,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "mermaid-chart",
@@ -1217,7 +1243,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "unknown"
     },
     {
       "slug": "pagerduty",
@@ -1265,7 +1291,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "pinnfeed",
@@ -1281,7 +1307,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "planetscale",
@@ -1423,9 +1449,14 @@
       "blurb": "Checks public DNS, website entry and sign-in links for a hostname. Private monitoring requires owner authorization through OAuth.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "modern",
+      "protocol": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ],
+      "health": "ok"
     },
     {
       "slug": "semrush",
@@ -1489,7 +1520,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "square",
@@ -1519,9 +1550,11 @@
       "blurb": "Compares phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth and starts guest checkout.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "legacy",
+      "protocol": [
+        "2025-11-25"
+      ],
+      "health": "ok"
     },
     {
       "slug": "stripe",
@@ -1653,7 +1686,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "vercel",
@@ -1699,9 +1732,11 @@
       "blurb": "Find affiliate programs by country or network and compare commissions, payout terms and cookie windows.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "health": "ok"
     },
     {
       "slug": "wix",
@@ -1731,9 +1766,11 @@
       "blurb": "Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "health": "ok"
     }
   ]
 }

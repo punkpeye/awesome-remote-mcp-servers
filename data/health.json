@@ -1,6 +1,42 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "entries": {
+    "60db": {
+      "state": "auth-required"
+    },
+    "agencyx": {
+      "state": "auth-required"
+    },
+    "agent-trust-search": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28",
+        "2025-06-18",
+        "2025-03-26",
+        "2024-11-05"
+      ],
+      "state": "ok"
+    },
+    "agentschat": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "ai-k-stock-data": {
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "state": "ok"
+    },
+    "aident-loadout": {
+      "state": "auth-required"
+    },
+    "airscale": {
+      "state": "auth-required"
+    },
     "airtable": {
       "state": "auth-required"
     },
@@ -40,6 +76,13 @@
     "axiom": {
       "state": "auth-required"
     },
+    "bitpont": {
+      "era": "legacy",
+      "protocol": [
+        "2025-11-25"
+      ],
+      "state": "ok"
+    },
     "box": {
       "state": "auth-required"
     },
@@ -53,6 +96,9 @@
       "state": "auth-required"
     },
     "canva": {
+      "state": "auth-required"
+    },
+    "cargoscope": {
       "state": "auth-required"
     },
     "clickhouse-cloud": {
@@ -71,6 +117,13 @@
       ],
       "state": "ok"
     },
+    "coherta": {
+      "era": "legacy",
+      "protocol": [
+        "2025-03-26"
+      ],
+      "state": "ok"
+    },
     "consensus": {
       "state": "auth-required"
     },
@@ -80,6 +133,9 @@
         "2026-07-28"
       ],
       "state": "ok"
+    },
+    "corpusiq": {
+      "state": "auth-required"
     },
     "datadog": {
       "state": "auth-required"
@@ -92,6 +148,9 @@
       "state": "ok"
     },
     "dropbox": {
+      "state": "auth-required"
+    },
+    "eventtia-mcp": {
       "state": "auth-required"
     },
     "exa": {
@@ -111,6 +170,16 @@
     "expo": {
       "state": "auth-required"
     },
+    "fieldgrid": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ],
+      "state": "ok"
+    },
     "figma": {
       "state": "auth-required"
     },
@@ -119,6 +188,13 @@
     },
     "fireflies": {
       "state": "auth-required"
+    },
+    "firstsales": {
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "state": "ok"
     },
     "github": {
       "state": "auth-required"
@@ -136,6 +212,13 @@
     "granola": {
       "state": "auth-required"
     },
+    "health-vietnam": {
+      "era": "legacy",
+      "protocol": [
+        "2025-03-26"
+      ],
+      "state": "ok"
+    },
     "honeycomb": {
       "state": "auth-required"
     },
@@ -148,6 +231,9 @@
         "2026-07-28"
       ],
       "state": "ok"
+    },
+    "improvado-mcp": {
+      "state": "auth-required"
     },
     "incident-io": {
       "state": "auth-required"
@@ -172,7 +258,30 @@
     "langfuse": {
       "state": "auth-required"
     },
+    "leadsets": {
+      "state": "auth-required"
+    },
     "linear": {
+      "state": "auth-required"
+    },
+    "linkedcamp": {
+      "state": "auth-required"
+    },
+    "magent": {
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "state": "ok"
+    },
+    "makio": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
+    "martllm": {
       "state": "auth-required"
     },
     "mermaid-chart": {
@@ -220,10 +329,20 @@
       ],
       "state": "ok"
     },
+    "openingsfirst": {
+      "state": "unknown",
+      "note": "no verdict (HTTP timeout)"
+    },
     "pagerduty": {
       "state": "auth-required"
     },
     "paypal": {
+      "state": "auth-required"
+    },
+    "peeve": {
+      "state": "auth-required"
+    },
+    "pinnfeed": {
       "state": "auth-required"
     },
     "planetscale": {
@@ -250,6 +369,16 @@
     "rootly": {
       "state": "auth-required"
     },
+    "safecli": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ],
+      "state": "ok"
+    },
     "semrush": {
       "state": "auth-required"
     },
@@ -259,8 +388,18 @@
     "slack": {
       "state": "auth-required"
     },
+    "sofia": {
+      "state": "auth-required"
+    },
     "square": {
       "state": "auth-required"
+    },
+    "statedprice": {
+      "era": "legacy",
+      "protocol": [
+        "2025-11-25"
+      ],
+      "state": "ok"
     },
     "stripe": {
       "state": "auth-required"
@@ -291,14 +430,31 @@
       ],
       "state": "ok"
     },
+    "unhidea": {
+      "state": "auth-required"
+    },
     "vercel": {
       "state": "auth-required"
     },
     "webflow": {
       "state": "auth-required"
     },
+    "whichprogram": {
+      "era": "modern",
+      "protocol": [
+        "2026-07-28"
+      ],
+      "state": "ok"
+    },
     "wix": {
       "state": "auth-required"
+    },
+    "worldmoney-board": {
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "state": "ok"
     }
   }
 }
