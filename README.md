@@ -5904,7 +5904,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - HTTPS certificate check and published business facts (CMS, mobile viewport, role emails, phones) for any site.
 - [WhoisGenius](https://whoisgeni.us/mcp/) `https://api.whoisgeni.us/mcp`
   [![WhoisGenius MCP connector](https://glama.ai/mcp/connectors/io.github.basicScandal/whoisgenius/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.basicScandal/whoisgenius)
-  🔑 - Names the organization likely to run a domain, with evidence, and groups domains that share an operator.
+  🔓 - Names the likely operator of a domain, with evidence, and groups related domains; tool calls need an API key.
 - [withHuman](https://withhuman.ai) `https://app.withhuman.ai/api/mcp/v1`
   [![withHuman MCP connector](https://glama.ai/mcp/connectors/ai.withhuman/withhuman/badges/score.svg)](https://glama.ai/mcp/connectors/ai.withhuman/withhuman)
   🔐 - Configure approval pipelines, escalation paths and teams that decide which agent tool calls need a human.
