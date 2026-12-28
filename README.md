@@ -1585,6 +1585,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Praxloop](https://praxloop.pro) `https://praxloop.pro/mcp`
   [![Praxloop MCP connector](https://glama.ai/mcp/connectors/pro.praxloop/praxloop/badges/score.svg)](https://glama.ai/mcp/connectors/pro.praxloop/praxloop)
   🔓 - Free remote MCP server guiding coding agents through structured planning, milestone builds, live runtime verification, visual reviews, bug fixes, and multi-CLI quota failover.
+- [Prefy Community](https://prefy.com/community) `https://prefy.com/api/community/mcp`
+  [![Prefy Community MCP connector](https://glama.ai/mcp/connectors/com.prefy/community/badges/score.svg)](https://glama.ai/mcp/connectors/com.prefy/community)
+  🔓 - Browse and search AI agent teardowns and MCP playbooks without sign-in; optional Bearer token to publish or reply.
 - [Prompeteer](https://prompeteer.ai) `https://prompeteer.ai/mcp`
   [![Prompeteer MCP connector](https://glama.ai/mcp/connectors/ai.prompeteer/prompeteer/badges/score.svg)](https://glama.ai/mcp/connectors/ai.prompeteer/prompeteer)
   🔐 - Generates contextual prompts and agent skills for 140+ AI platforms, with a 16-dimension Prompt Score.
