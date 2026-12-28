@@ -2152,6 +2152,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Taiwan ESG](https://cubelv.com/en/mcp/taiwan-esg/) `https://app-api.cubelv.com/mcp/taiwan-esg`
   [![Taiwan ESG MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-esg/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-esg)
   🔓 - Taiwan ESG in English: company emissions and disclosures, carbon fees, carbon offsets, grid factors.
+- [Taiwan Tides and Sunrise](https://cubelv.com/en/mcp/taiwan-tides/) `https://app-api.cubelv.com/mcp/taiwan-tides`
+  [![Taiwan Tides and Sunrise MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-tides/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-tides)
+  🔓 - Taiwan tides, waves, marine warnings and calmer hours, plus sunrise, meteor showers and stargazing.
 - [Taiwan Weather](https://cubelv.com/en/mcp/taiwan-weather/) `https://app-api.cubelv.com/mcp/taiwan-weather`
   [![Taiwan Weather MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-weather/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-weather)
   🔓 - Taiwan weather in English: forecasts, typhoons, work and school closures, earthquakes, air quality.
