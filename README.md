@@ -5147,6 +5147,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NomyParts open data](https://www.nomyparts.com/developers/) `https://nomyparts-open-data.nomyparts.workers.dev/mcp`
   [![NomyParts open data MCP connector](https://glama.ai/mcp/connectors/com.nomyparts/open-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.nomyparts/open-data)
   🔓 - Search drone and eVTOL components, read specs with units and sources, compare products and list categories.
+- [NSFC Labs - Global Pharma Patent Cliff & IRA Matrix](https://labs.nsfc.app) `https://mcp.apify.com/?actors=nsfclabs/global-g3-matrix`
+  [![NSFC Labs - Global Pharma Patent Cliff & IRA Matrix MCP connector](https://glama.ai/mcp/connectors/app.nsfc/global-g3-matrix/badges/score.svg)](https://glama.ai/mcp/connectors/app.nsfc/global-g3-matrix)
+  🔐 - Query 13 US FDA, CMS Medicare Part D/B, Health Canada, and EU EMA databases for drug LOE and IRA negotiation risk.
 - [Oliver's mTOR Atlas](https://mtor-atlas.org/api/#mcp) `https://mtor-atlas-mcp.mtor-atlas.workers.dev/mcp`
   [![Oliver's mTOR Atlas MCP connector](https://glama.ai/mcp/connectors/io.github.open-mtor-atlas/mtor-atlas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.open-mtor-atlas/mtor-atlas)
   🔓 - Curated mTOR research: evidence-labelled studies, pathway claims with supporting/conflicting studies, open questions.
