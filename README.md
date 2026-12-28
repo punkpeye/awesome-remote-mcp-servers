@@ -2737,6 +2737,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MiningBridge Intelligence](https://intel.miningbridge.in/connect) `https://intel.miningbridge.in/api/mcp`
   [![MiningBridge Intelligence MCP connector](https://glama.ai/mcp/connectors/in.miningbridge/intel/badges/score.svg)](https://glama.ai/mcp/connectors/in.miningbridge/intel)
   🔐 - Critical minerals and rare earths: supply risk, trade flows, export controls, counterparties and patent R&D.
+
+- [MISMO 3.4 & TRID Mortgage](https://apify.com/bau-mcp/mismo-trid-mortgage-mcp) `https://mcp.apify.com/?tools=bau-mcp/mismo-trid-mortgage-mcp`
+  [![MISMO 3.4 & TRID Mortgage MCP connector](https://glama.ai/mcp/connectors/io.github.GledPalii/mismo-trid-mortgage-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.GledPalii/mismo-trid-mortgage-mcp)
+  🔐 - US mortgage compliance: MISMO 3.4/3.6 XML audit, Decimal PITI/DTI/LTV, CFPB TRID LE/CD cure and 2026 QM Points & Fees.
 - [MoltNode by Chord](https://moltnode.ag) `https://moltnode.ag/mcp`
   [![MoltNode by Chord MCP connector](https://glama.ai/mcp/connectors/ag.moltnode/molt-node-by-chord/badges/score.svg)](https://glama.ai/mcp/connectors/ag.moltnode/molt-node-by-chord)
   🔓 - Read 31 blockchains over JSON-RPC and get DEX swap quotes with unsigned transactions via Chord.
