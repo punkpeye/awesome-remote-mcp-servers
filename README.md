@@ -1802,6 +1802,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Avahit](https://avahit.com) `https://avahit.com/api/mcp`
   [![Avahit MCP connector](https://glama.ai/mcp/connectors/com.avahit/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.avahit/catalog)
   🔓 - Search products from brand stores with prices re-checked daily, find alternatives and read price history.
+- [AZ Labs Tariff & Landed-Cost API](https://azlabs.ai/tariffs) `https://azlabs.ai/api/mcp/tariffs`
+  [![AZ Labs Tariff & Landed-Cost API MCP connector](https://glama.ai/mcp/connectors/io.github.AZLabsAI/tariffs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AZLabsAI/tariffs)
+  🔑 - Classify HS codes, compute import duty, VAT, and landed cost, and preflight manifests from official tariff schedules.
 - [BestPrice](https://www.bestprice.gr/) `https://mcp.bestprice.gr/mcp`
   [![BestPrice MCP connector](https://glama.ai/mcp/connectors/gr.bestprice/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/gr.bestprice/mcp)
   🔓 - Search Greek products, compare store offers with shipping and check price history; read-only, no key.
@@ -2329,6 +2332,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Autoview](https://autoview.com/) `https://api.autoview.com/mcp/`
   [![Autoview MCP connector](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp)
   🔓 - Trade across 22+ exchanges and brokers; dry-run by default, live trading on Kraken and Crypto.com.
+- [AZ Labs EU E-Invoice API](https://azlabs.ai/einvoice) `https://azlabs.ai/api/mcp/einvoice`
+  [![AZ Labs EU E-Invoice API MCP connector](https://glama.ai/mcp/connectors/io.github.AZLabsAI/einvoice/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AZLabsAI/einvoice)
+  🔑 - Validate, convert, and extract EN 16931 e-invoices across Peppol BIS 3.0, UBL, CII, Factur-X, and XRechnung formats.
 - [BankRegReports](https://www.bankregreports.com/mcp/) `https://api.bankregreports.com/api/mcp/`
   [![BankRegReports MCP connector](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports/badges/score.svg)](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports)
   🔓 - US bank and credit union data from call reports, UBPR, FDIC, NCUA and SEC filings: profiles, peers and screens.
@@ -3128,6 +3134,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ask.recipes](https://ask.recipes) `https://mcp.ask.recipes/mcp`
   [![ask.recipes MCP connector](https://glama.ai/mcp/connectors/recipes.ask/ask-recipes/badges/score.svg)](https://glama.ai/mcp/connectors/recipes.ask/ask-recipes)
   🔐 - Recipe search, ingredient matching, nutrition filters and a private cookbook for any AI agent.
+- [AZ Labs Grocery Data API](https://azlabs.ai/products/grocery-api) `https://azlabs.ai/api/mcp/grocery`
+  [![AZ Labs Grocery Data API MCP connector](https://glama.ai/mcp/connectors/io.github.AZLabsAI/grocery/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.AZLabsAI/grocery)
+  🔑 - Compare live supermarket prices, unit prices, promos, stock flags, and barcodes across 330 stores in 32 countries.
 - [Cork & Curve](https://corkandcurve.com/agents/) `https://corkandcurve.com/mcp`
   [![Cork & Curve MCP connector](https://glama.ai/mcp/connectors/com.corkandcurve/wine-travel/badges/score.svg)](https://glama.ai/mcp/connectors/com.corkandcurve/wine-travel)
   🔓 - Vineyards, tasting rooms and wine bars in 37 European wine regions, plus festivals and tours.
