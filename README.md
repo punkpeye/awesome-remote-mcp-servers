@@ -225,6 +225,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MEDIAPRONET](https://mediapronet.com/mcp) `https://mediapronet.com/api/mcp`
   [![MEDIAPRONET MCP connector](https://glama.ai/mcp/connectors/com.mediapronet/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.mediapronet/directory)
   🔓 - Directory of 240+ newly launched startups and web tools: keyword search, alternatives, categories and Site of the Day.
+- [MemoryGuard x402](https://memoryguard.psyverse.fun) `https://memoryguard.psyverse.fun/mcp`
+  [![MemoryGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/memoryguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/memoryguard-x402)
+  🔓 - Deterministic sub-5ms AI Agent Persistent Memory Firewall catching MEMORY.md sleeper prompts, Plane-14 Unicode tags, plaintext keys/seeds & Mem0/Zep cross-tenant isolation gaps; paid endpoints via x402.
 - [MeshKore](https://meshkore.com) `https://mcp.meshkore.com/v1/mcp`
   [![MeshKore MCP connector](https://glama.ai/mcp/connectors/com.meshkore/meshkore/badges/score.svg)](https://glama.ai/mcp/connectors/com.meshkore/meshkore)
   🔓 - Find a live agent by describing the task, then call its skills; availability is probe-verified.
@@ -258,6 +261,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Rokha](https://rokha.ai) `https://rokha.ai/mcp/jsonrpc`
   [![Rokha MCP connector](https://glama.ai/mcp/connectors/ai.rokha/rokha/badges/score.svg)](https://glama.ai/mcp/connectors/ai.rokha/rokha)
   🔓 - Search a registry of agent skills and MCP servers, run them for real with traces, and hire proven agents for USDC.
+- [SandboxGuard x402](https://sandboxguard.psyverse.fun) `https://sandboxguard.psyverse.fun/mcp`
+  [![SandboxGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/sandboxguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/sandboxguard-x402)
+  🔓 - Deterministic sub-5ms AI Code-Execution & Agent Sandbox Escape Firewall catching Node vm2 breakouts, Python __subclasses__ RCE, docker.sock mounts, 169.254.169.254 SSRF & fork bombs; paid endpoints via x402.
 - [ScorpTech x402 Tools](https://scorptech.it.com/api/x402/docs) `https://scorptech.it.com/api/x402/mcp`
   [![ScorpTech x402 Tools MCP connector](https://glama.ai/mcp/connectors/com.it.scorptech/x402/badges/score.svg)](https://glama.ai/mcp/connectors/com.it.scorptech/x402)
   🔓 - 1,012 pay-per-call tools: web data, SEO, security, OSINT, SEC filings and Solana/EVM lookups; USDC via x402.
