@@ -5594,7 +5594,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search current job vacancies in the Turks and Caicos Islands, with links to the job page and the official advert.
 - [TerraLab MCP](https://terra-lab.ai/mcp) `https://mcp.terra-lab.ai/mcp`
   [![TerraLab MCP connector](https://glama.ai/mcp/connectors/ai.terra-lab/terralab/badges/score.svg)](https://glama.ai/mcp/connectors/ai.terra-lab/terralab)
-  🔓 - Extract open map data, convert GIS files and coordinates, and retrieve elevation and French cadastral parcels.
+  🔐 - Geodata for any place, inside your agent: buildings, roads, terrain, routes, satellite images and French parcels, as GIS files with their source and licence.
 - [tgden](https://tgden.com) `https://tgden.com/api/mcp`
   [![tgden MCP connector](https://glama.ai/mcp/connectors/io.github.JustJuice55/telegram-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.JustJuice55/telegram-catalog)
   🔓 - Search Telegram's public catalog of channels, group chats and bots with live stats, categories and recent posts.
