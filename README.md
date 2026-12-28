@@ -5258,6 +5258,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BeaconMFG](https://beacon-mfg.pages.dev) `https://beacon-mfg.pages.dev/mcp`
   [![BeaconMFG MCP connector](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp)
   🔓 - Search 210k+ Chinese suppliers and service firms by name, city or GB/T 4754 industry; keyless.
+- [Bitfray](https://bitfray.com/mcp) `https://bitfray.com/api/mcp`
+  [![Bitfray MCP connector](https://glama.ai/mcp/connectors/com.bitfray/discovery/badges/score.svg)](https://glama.ai/mcp/connectors/com.bitfray/discovery)
+  🔓 - Discover open-source software, AI agents, GitHub project trends, rankings and awards.
 - [BOIM](https://boim.io) `https://boim.io/api/mcp`
   [![BOIM MCP connector](https://glama.ai/mcp/connectors/io.boim/vendors/badges/score.svg)](https://glama.ai/mcp/connectors/io.boim/vendors)
   🔓 - Find Korean businesses by region and industry, public-procurement vendors and live public bids.
