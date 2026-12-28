@@ -1756,6 +1756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool for 3D Terrain](https://pagespool.com) `https://api.pagespool.com/mcp/terrain/`
+  [![Pagespool for 3D Terrain MCP connector](https://glama.ai/mcp/connectors/com.pagespool/3d-terrain/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/3d-terrain)
+  🔐 - Real mountains, islands and valleys in 3D: terrain for a game, or a model for a 3D printer.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
