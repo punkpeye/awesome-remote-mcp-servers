@@ -965,7 +965,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Find real people to talk to live on video: who is live, who listens about a topic, prices and site answers.
 - [Spun WhatsApp MCP](https://spun.com/mcp/) `https://api.spun.com/api/mcp`
   [![Spun WhatsApp MCP connector](https://glama.ai/mcp/connectors/com.spun/whatsapp/badges/score.svg)](https://glama.ai/mcp/connectors/com.spun/whatsapp)
-  🔐 - Business WhatsApp for your AI: chats, digests, team stats and sends you approve.
+  🔐 - Search your own WhatsApp chats and approve replies before they go; paid, with a 7-day trial.
 - [Subo](https://subo.gg/blog/connect-discord-community-to-ai-agent/) `https://api.subo.ai/mcp`
   [![Subo MCP connector](https://glama.ai/mcp/connectors/gg.subo/survey-bot/badges/score.svg)](https://glama.ai/mcp/connectors/gg.subo/survey-bot)
   🔐 - Build, launch and analyze surveys, polls, forms and quizzes in a Discord community, and reward members with XP.
