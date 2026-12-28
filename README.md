@@ -3561,6 +3561,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [notepad.page](https://notepad.page) `https://mcp.notepad.page/mcp`
   [![notepad.page MCP connector](https://glama.ai/mcp/connectors/page.notepad/notepad/badges/score.svg)](https://glama.ai/mcp/connectors/page.notepad/notepad)
   🔓 - Publish, recall and update persistent private HTML pages at a personal address; publishing needs OAuth.
+- [Obee](https://heyobee.com/) `https://heyobee.com/ai`
+  [![Obee MCP connector](https://glama.ai/mcp/connectors/com.heyobee/obee/badges/score.svg)](https://glama.ai/mcp/connectors/com.heyobee/obee)
+  🔐 - Search, read, write and edit notes in a private notebook, with a list of changes and an undo.
 - [OnlyMCP](https://only-mcp.com) `https://only-mcp.com/api/mcp`
   [![OnlyMCP MCP connector](https://glama.ai/mcp/connectors/com.only-mcp/onlymcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.only-mcp/onlymcp)
   🔐 - Skills, agents and markdown memory in the cloud, the same in every client, plus a gateway to your other MCP servers.
