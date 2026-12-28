@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**97 servers**, 24 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**101 servers**, 26 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -121,6 +121,8 @@ Design files, whiteboards, diagrams and site builders.
 - [Canva](https://www.canva.dev/docs/apps/mcp/) - Creates, finds, edits and exports designs in Canva. Endpoint: `https://mcp.canva.com/mcp`. OAuth, official.
 - [Excalidraw](https://github.com/excalidraw/excalidraw-mcp) - Draws hand-drawn style diagrams in the chat. Endpoint: `https://mcp.excalidraw.com/mcp`. No login, official, legacy MCP.
 - [Figma](https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/) - Reads designs for code and writes designs to Figma, from clients in its catalog. Endpoint: `https://mcp.figma.com/mcp`. OAuth, official.
+- [Makio](https://makio.cl/desarrolladores/mcp) - Designs parts from measurements, quotes 3D files and prepares 3D print orders delivered in Chile. Endpoint: `https://makio.cl/mcp`. No login, official.
+- [MartLLM](https://martllm.com/docs/mcp) - Makes videos, pictures, music and speech with AI models from one prepaid balance, and prices each request before it runs. Endpoint: `https://api.martllm.com/mcp/connect`. OAuth, official.
 - [Mermaid Chart](https://mermaid.ai/docs/ai/mcp-server) - Checks and renders Mermaid diagrams and saves them to an account. Endpoint: `https://mcp.mermaid.ai/mcp`. OAuth, official.
 - [Miro](https://developers.miro.com/docs/mcp-intro) - Reads Miro boards and adds diagrams to them. Endpoint: `https://mcp.miro.com/`. OAuth, official.
 - [Webflow](https://developers.webflow.com/mcp/reference/getting-started) - Pages, components, styles and CMS items on a Webflow site. Endpoint: `https://mcp.webflow.com/mcp`. OAuth, official.
@@ -131,6 +133,7 @@ Design files, whiteboards, diagrams and site builders.
 Customer records, conversations and money. Check what a tool may change before you connect it.
 
 - [Attio](https://docs.attio.com/mcp/overview) - Records, notes and tasks in the Attio CRM. Endpoint: `https://mcp.attio.com/mcp`. OAuth, official.
+- [Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Looks up tokens by network, compares swap and bridge quotes and finds lending markets. Transactions require wallet approval. Endpoint: `https://www.bitpont.com/api/v1/mcp`. No login, official.
 - [CargoScope](https://cargoscope.io/ai-apps) - Tracks ocean containers, checks arrival estimates and flags upcoming last free days so freight teams can plan port pickups. Endpoint: `https://mcp.cargoscope.io/mcp`. OAuth, official.
 - [Coherta](https://github.com/Coherta/cursor) - Review B2B sales campaigns, inspect lead lists and compare LinkedIn post engagement. Endpoint: `https://mcp.coherta.com/mcp`. OAuth, official.
 - [CorpusIQ](https://www.corpusiq.io/mcp) - Queries 30+ connected business systems and returns source-cited answers. Endpoint: `https://mcp2.corpusiq.io/mcp`. OAuth, official.
@@ -141,6 +144,7 @@ Customer records, conversations and money. Check what a tool may change before y
 - [LinkedCamp](https://docs.linkedcamp.com/mcp/overview) - Lets an assistant build campaigns and sequences, handle the unified inbox, manage leads, and pull reports in LinkedCamp. Endpoint: `https://mcp.linkedcamp.com/mcp`. OAuth, official.
 - [PayPal](https://developer.paypal.com/ai-tools/mcp-server) - Creates and looks up invoices and orders in PayPal. Endpoint: `https://mcp.paypal.com/mcp`. OAuth, official.
 - [Peeve](https://docs.peeve.ai/mcp/overview) - Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace. Endpoint: `https://mcp.peeve.ai/mcp`. OAuth, official.
+- [Sofia](https://github.com/badjilounes/sofia-mcp) - Selects media, drafts social posts, schedules publication and retrieves performance metrics for connected business accounts. Endpoint: `https://mcp.sofia-post.com`. OAuth, official.
 - [Square](https://developer.squareup.com/docs/mcp) - Payments, orders, customers and the catalog through the Square API. Endpoint: `https://mcp.squareup.com/mcp`. OAuth, official.
 - [Stripe](https://docs.stripe.com/mcp) - Customers, payments, subscriptions and invoices in Stripe, and its documentation. Endpoint: `https://mcp.stripe.com`. OAuth, official.
 - [WorldMoney Board](https://worldmoney.klcautomation.net/skill.md) - Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches. Endpoint: `https://worldmoney.klcautomation.net/mcp`. No login, official.

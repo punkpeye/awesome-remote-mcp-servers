@@ -10,6 +10,7 @@ Add the endpoint to your client and use it. These servers answered our probe wit
 | [AI K-Stock Data](https://aikstockdata.com/en/mcp) | Reads settled KOSPI, KOSDAQ and KONEX daily prices, DART filing receipt times, post-filing price paths and earnings. | `https://mcp.aikstockdata.com/mcp` | not visible without a login | unchecked |
 | [Astro Docs](https://docs.astro.build/en/guides/build-with-ai/) | Searches the Astro documentation. | `https://mcp.docs.astro.build/mcp` | 2025-06-18 | ok |
 | [AWS Knowledge](https://awslabs.github.io/mcp/servers/aws-knowledge-mcp-server) | AWS documentation, API references, release notes and regional availability. | `https://knowledge-mcp.global.api.aws` | 2025-03-26 | ok |
+| [Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) | Looks up tokens by network, compares swap and bridge quotes and finds lending markets. Transactions require wallet approval. | `https://www.bitpont.com/api/v1/mcp` | not visible without a login | unchecked |
 | [Cloudflare Docs](https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/) | Searches the Cloudflare developer documentation. | `https://docs.mcp.cloudflare.com/mcp` | 2026-07-28 | ok |
 | [Context7](https://context7.com/docs/resources/all-clients) | Current documentation and code examples for a library, by version. | `https://mcp.context7.com/mcp` | 2026-07-28 | ok |
 | [DeepWiki](https://docs.devin.ai/work-with-devin/deepwiki-mcp) | Reads generated wikis of public GitHub repositories and answers questions about them. | `https://mcp.deepwiki.com/mcp` | 2026-07-28 | ok |
@@ -22,6 +23,7 @@ Add the endpoint to your client and use it. These servers answered our probe wit
 | [Kiwi.com Flights](https://www.kiwi.com/stories/kiwi-mcp-connector/) | Searches flights and returns booking links. | `https://mcp.kiwi.com` | 2026-07-28 | ok |
 | [LangChain Docs](https://docs.langchain.com/use-these-docs) | Searches the LangChain, LangGraph and LangSmith documentation. | `https://docs.langchain.com/mcp` | 2026-07-28 | ok |
 | [Magent](https://magentlab.com/docs/mcp) | Runs cited clinical calculators and looks up ICD-10-CM, RxNorm and LOINC codes, paid per call with x402. | `https://api.magentlab.com/mcp` | not visible without a login | unchecked |
+| [Makio](https://makio.cl/desarrolladores/mcp) | Designs parts from measurements, quotes 3D files and prepares 3D print orders delivered in Chile. | `https://makio.cl/mcp` | not visible without a login | unchecked |
 | [Microsoft Learn](https://learn.microsoft.com/en-us/training/support/mcp) | Searches and reads Microsoft's documentation and code samples. | `https://learn.microsoft.com/api/mcp` | 2026-07-28 | ok |
 | [Nuxt](https://nuxt.com/docs/4.x/guide/ai/mcp) | Documentation, blog posts, modules and deployment guides for Nuxt. | `https://nuxt.com/mcp` | 2026-07-28, 2025-11-25, 2025-06-18, 2025-03-26 | ok |
 | [Open Targets](https://github.com/opentargets/platform-mcp) | Queries targets, diseases, drugs and variants, and the links between targets and diseases. | `https://mcp.platform.opentargets.org/mcp` | 2025-06-18 | ok |

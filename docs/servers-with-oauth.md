@@ -45,6 +45,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [Leadsets](https://www.leadsets.ai/docs/mcp) | Searches B2B people and companies, enriches records, verifies work emails and scrapes public company pages. | `https://mcp.leadsets.ai` | not visible without a login | unchecked |
 | [Linear](https://linear.app/docs/mcp) | Finds, creates and updates issues, projects and documents in Linear. | `https://mcp.linear.app/mcp` | not visible without a login | auth-required |
 | [LinkedCamp](https://docs.linkedcamp.com/mcp/overview) | Lets an assistant build campaigns and sequences, handle the unified inbox, manage leads, and pull reports in LinkedCamp. | `https://mcp.linkedcamp.com/mcp` | not visible without a login | unchecked |
+| [MartLLM](https://martllm.com/docs/mcp) | Makes videos, pictures, music and speech with AI models from one prepaid balance, and prices each request before it runs. | `https://api.martllm.com/mcp/connect` | not visible without a login | unchecked |
 | [Mermaid Chart](https://mermaid.ai/docs/ai/mcp-server) | Checks and renders Mermaid diagrams and saves them to an account. | `https://mcp.mermaid.ai/mcp` | not visible without a login | auth-required |
 | [Miro](https://developers.miro.com/docs/mcp-intro) | Reads Miro boards and adds diagrams to them. | `https://mcp.miro.com/` | not visible without a login | auth-required |
 | [Mixpanel](https://docs.mixpanel.com/docs/mcp) | Queries events, funnels and retention in Mixpanel. | `https://mcp.mixpanel.com/mcp` | not visible without a login | auth-required |
@@ -67,6 +68,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [Semrush](https://developer.semrush.com/api/v3/introduction/semrush-mcp/) | Keyword, traffic, backlink and competitor data from Semrush. | `https://mcp.semrush.com/v2/mcp` | not visible without a login | auth-required |
 | [Sentry](https://docs.sentry.io/ai/mcp/) | Issues, errors and projects in Sentry. | `https://mcp.sentry.dev/mcp` | not visible without a login | auth-required |
 | [Slack](https://docs.slack.dev/ai/slack-mcp-server/) | Searches messages and files and posts to channels in Slack. | `https://mcp.slack.com/mcp` | not visible without a login | auth-required |
+| [Sofia](https://github.com/badjilounes/sofia-mcp) | Selects media, drafts social posts, schedules publication and retrieves performance metrics for connected business accounts. | `https://mcp.sofia-post.com` | not visible without a login | unchecked |
 | [Square](https://developer.squareup.com/docs/mcp) | Payments, orders, customers and the catalog through the Square API. | `https://mcp.squareup.com/mcp` | not visible without a login | auth-required |
 | [Stripe](https://docs.stripe.com/mcp) | Customers, payments, subscriptions and invoices in Stripe, and its documentation. | `https://mcp.stripe.com` | not visible without a login | auth-required |
 | [Supabase](https://supabase.com/docs/guides/ai-tools/mcp) | Projects, tables, migrations, edge functions and logs in Supabase. | `https://mcp.supabase.com/mcp` | not visible without a login | auth-required |

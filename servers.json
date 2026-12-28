@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 97,
+  "count": 101,
   "servers": [
     {
       "slug": "60db",
@@ -231,6 +231,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "bitpont",
+      "name": "Bitpont",
+      "vendor": "Bitpont",
+      "endpoint": "https://www.bitpont.com/api/v1/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "category": "business",
+      "blurb": "Looks up tokens by network, compares swap and bridge quotes and finds lending markets. Transactions require wallet approval.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "box",
@@ -923,6 +939,38 @@
       "health": "unchecked"
     },
     {
+      "slug": "makio",
+      "name": "Makio",
+      "vendor": "Makio",
+      "endpoint": "https://makio.cl/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://makio.cl/desarrolladores/mcp",
+      "category": "design",
+      "blurb": "Designs parts from measurements, quotes 3D files and prepares 3D print orders delivered in Chile.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "martllm",
+      "name": "MartLLM",
+      "vendor": "MartLLM",
+      "endpoint": "https://api.martllm.com/mcp/connect",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://martllm.com/docs/mcp",
+      "category": "design",
+      "blurb": "Makes videos, pictures, music and speech with AI models from one prepaid balance, and prices each request before it runs.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "mermaid-chart",
       "name": "Mermaid Chart",
       "vendor": "Mermaid Chart",
@@ -1362,6 +1410,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "sofia",
+      "name": "Sofia",
+      "vendor": "BADJI DIGITAL SERVICES",
+      "endpoint": "https://mcp.sofia-post.com",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://github.com/badjilounes/sofia-mcp",
+      "category": "business",
+      "blurb": "Selects media, drafts social posts, schedules publication and retrieves performance metrics for connected business accounts.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "square",
