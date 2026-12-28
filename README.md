@@ -587,6 +587,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QRX](https://qrx.codes/developers/mcp) `https://qrx.codes/mcp`
   [![QRX MCP connector](https://glama.ai/mcp/connectors/codes.qrx/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/codes.qrx/mcp)
   🔐 - Create artistic, print-ready QR codes from a prompt and a link, each verified to scan; sign in with a free account.
+- [RafayLabs Motion](https://getrafaylabs.com/motion-mcp) `https://getrafaylabs.com/api/motion-mcp`
+  [![RafayLabs Motion MCP connector](https://glama.ai/mcp/connectors/io.github.Rafay-labs/motion-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Rafay-labs/motion-mcp)
+  🔓 - Search 9,000+ Lottie animations, recolor them to your brand and get React, React Native, Next.js or HTML code.
 - [Roomvana](https://roomvana.ai) `https://api.roomvana.co/mcp`
   [![Roomvana MCP connector](https://glama.ai/mcp/connectors/io.github.TJLDC/roomvana-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TJLDC/roomvana-mcp)
   🔓 - Browse room types and design styles, then get a Roomvana studio link with those options prefilled.
