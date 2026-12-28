@@ -5316,6 +5316,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CuratorSearch](https://curatorsearch.com/developers) `https://curatorsearch.com/mcp`
   [![CuratorSearch MCP connector](https://glama.ai/mcp/connectors/com.curatorsearch/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.curatorsearch/jobs)
   🔓 - Search live museum and curatorial jobs, one institution's openings, and the sector's pay-transparency rate.
+- [Data Gleaner](https://apify.com/datagleaner) `https://mcp.apify.com/?tools=datagleaner/website-contact-details-scraper,datagleaner/team-page-contacts,datagleaner/company-enrichment-by-domain,datagleaner/company-domain-finder`
+  [![Data Gleaner MCP connector](https://glama.ai/mcp/connectors/io.github.datagleaner/data-gleaner-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.datagleaner/data-gleaner-mcp)
+  🔐 - Website emails and phones, decision makers, company enrichment and company name to website, paid per result.
 - [Datacircle](https://datacircle.dev) `https://api.datacircle.dev/mcp`
   [![Datacircle MCP connector](https://glama.ai/mcp/connectors/dev.datacircle/datacircle/badges/score.svg)](https://glama.ai/mcp/connectors/dev.datacircle/datacircle)
   🔓 - Find the best GTM APIs: list every API, see who is best for each, search every plan. Free, no key.
