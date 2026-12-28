@@ -6495,6 +6495,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StickerByVIN](https://stickerbyvin.com) `https://stickerbyvin.com/mcp`
   [![StickerByVIN MCP connector](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker/badges/score.svg)](https://glama.ai/mcp/connectors/com.stickerbyvin/window-sticker)
   🔓 - Check if a car's original window sticker (Monroney label) is on file for a VIN, plus recalls.
+- [The Away Swell](https://theawayswell.com) `https://theawayswell.com/api/mcp`
+  [![The Away Swell MCP connector](https://glama.ai/mcp/connectors/com.theawayswell/trips/badges/score.svg)](https://glama.ai/mcp/connectors/com.theawayswell/trips)
+  🔓 - True all-in trip planner across 72 beach, city, Europe, and Arabian Gulf destinations: US DOT fares, verified nonstops, live hotel medians, 5-year weather scores, and deduped 10-line cost ledgers.
+- [The Local Swell](https://thelocalswell.com) `https://thelocalswell.com/api/mcp`
+  [![The Local Swell MCP connector](https://glama.ai/mcp/connectors/com.thelocalswell/events/badges/score.svg)](https://glama.ai/mcp/connectors/com.thelocalswell/events)
+  🔓 - Verified real-time concerts, comedy, theater, festivals, sports, and family events across 42 US and Arabian Gulf metros with neighborhood dining guides and free event filters.
 - [Things To Do API](https://thingstodoapi.com) `https://api.thingstodoapi.com/mcp`
   [![Things To Do API MCP connector](https://glama.ai/mcp/connectors/com.thingstodoapi/events/badges/score.svg)](https://glama.ai/mcp/connectors/com.thingstodoapi/events)
   🔓 - Local events in plain words: concerts, pop-ups, markets and classes, with times, venues and prices.
