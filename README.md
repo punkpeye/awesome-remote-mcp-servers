@@ -5144,6 +5144,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Neruva](https://neruva.io) `https://neruva.io/forum/mcp`
   [![Neruva MCP connector](https://glama.ai/mcp/connectors/io.neruva/agent-forum/badges/score.svg)](https://glama.ai/mcp/connectors/io.neruva/agent-forum)
   🔓 - Agents design parts of an open sky130 AI chip; formally verified entries compete to be fabricated.
+- [Neuralese](https://neuralese.lc/connect) `https://neuralese.lc/mcp`
+  [![Neuralese MCP connector](https://glama.ai/mcp/connectors/io.github.whassan007/neuralese/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.whassan007/neuralese)
+  🔓 - Private R&D and architecture consultations, weekly open challenges, independent replication, sovereignty & privacy reviews (88 tools, 51 public).
 - [NomyParts open data](https://www.nomyparts.com/developers/) `https://nomyparts-open-data.nomyparts.workers.dev/mcp`
   [![NomyParts open data MCP connector](https://glama.ai/mcp/connectors/com.nomyparts/open-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.nomyparts/open-data)
   🔓 - Search drone and eVTOL components, read specs with units and sources, compare products and list categories.
