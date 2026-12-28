@@ -3009,8 +3009,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![TroyStack MCP connector](https://glama.ai/mcp/connectors/io.github.kingleosgold/troystack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kingleosgold/troystack)
   🔓 - Live gold, silver, platinum and palladium prices, COMEX vault inventory and a daily brief; portfolio tools need a key.
 - [TrueCalci](https://truecalci.com/docs) `https://truecalci.com/mcp`
-  [![TrueCalci MCP connector](https://glama.ai/mcp/connectors/com.truecalci/true-calci/badges/score.svg)](https://glama.ai/mcp/connectors/com.truecalci/true-calci)
-  🔐 - Tax and finance calculators for the US and India; tax results name the rule set used.
+  [![TrueCalci MCP connector](https://glama.ai/mcp/connectors/com.truecalci/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.truecalci/calculators)
+  🔓 - Tax and finance calculators for the US and India; tax results name the rule set used.
 - [Truo](https://truo.com.au/docs) `https://connect.truo.com.au/mcp`
   [![Truo MCP connector](https://glama.ai/mcp/connectors/au.com.truo/truo/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.truo/truo)
   🔐 - Ask your AI about your own Australian bank accounts via CDR; read-only at the bank.
