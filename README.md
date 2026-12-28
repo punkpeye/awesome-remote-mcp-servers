@@ -2996,6 +2996,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TradeStar Insider](https://www.tradestarinsider.com) `https://mcp.tradestarinsider.com/mcp`
   [![TradeStar Insider MCP connector](https://glama.ai/mcp/connectors/com.tradestarinsider/edgar-insider-signals/badges/score.svg)](https://glama.ai/mcp/connectors/com.tradestarinsider/edgar-insider-signals)
   🔓 - Verify insider-buy, 13D and 13F claims against SEC filings; every record links to its sec.gov source.
+- [Tradiflux](https://tradiflux.com/en/docs/mcp) `https://tradiflux.com/api/mcp`
+  [![Tradiflux MCP connector](https://glama.ai/mcp/connectors/com.tradiflux/trading/badges/score.svg)](https://glama.ai/mcp/connectors/com.tradiflux/trading)
+  🔓 - Non-custodial Bybit, OKX and Hyperliquid trading: 31 tools (public discovery, API key for calls).
 - [TradingAgentStack](https://tradingagentstack.com/mcp/) `https://tradingagentstack.com/api/mcp`
   [![TradingAgentStack MCP connector](https://glama.ai/mcp/connectors/io.github.intoApex/tradingagentstack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.intoApex/tradingagentstack)
   🔓 - Sourced facts on 114 AI trading tools and broker MCPs, incl. who can place orders and what safeguards exist.
