@@ -4155,6 +4155,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RankRoot](https://getrankroot.com) `https://getrankroot.com/api/mcp`
   [![RankRoot MCP connector](https://glama.ai/mcp/connectors/io.github.zachhhhh/rankroot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zachhhhh/rankroot)
   🔓 - Score a site’s visibility to ChatGPT, Perplexity and AI agents, and generate llms.txt, robots.txt and JSON-LD fixes.
+- [Ranks Hawk](https://www.rankshawk.com) `https://www.rankshawk.com/api/mcp`
+  [![Ranks Hawk MCP connector](https://glama.ai/mcp/connectors/io.github.ClimStefan/rankshawk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ClimStefan/rankshawk)
+  🔐 - Tracks competitor rankings, new content, backlinks and AI-answer mentions; sends one weekly action list.
 - [Ranla](https://ranla.ai) `https://mcp.ranla.ai/mcp`
   [![Ranla MCP connector](https://glama.ai/mcp/connectors/ai.ranla/ranla/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ranla/ranla)
   🔐 - AI growth engineer for software businesses: ships SEO pages, gets you into AI answers, replies on Reddit, sends email.
