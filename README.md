@@ -474,6 +474,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Canva](https://canva.com) `https://mcp.canva.com/mcp`
   [![Canva MCP connector](https://glama.ai/mcp/connectors/com.canva.mcp/canva/badges/score.svg)](https://glama.ai/mcp/connectors/com.canva.mcp/canva)
   🔐 - Create, edit, and export Canva designs.
+- [Carousel & Social Image Generator: Instagram, OG](https://apify.com/fluidfaith/carousel-social-image-generator) `https://mcp.apify.com/?tools=fluidfaith/carousel-social-image-generator`
+  [![Carousel & Social Image Generator: Instagram, OG MCP connector](https://glama.ai/mcp/connectors/io.github.faithdrivencreator/carousel-social-image-generator/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.faithdrivencreator/carousel-social-image-generator)
+  🔐 - Slide text plus brand colors, fonts and logo in; Instagram carousel, story, LinkedIn and Open Graph images out as PNG or JPEG, plus a LinkedIn carousel PDF.
 - [CleanVector](https://cleanvector.ai/mcp) `https://cleanvector.ai/api/mcp`
   [![CleanVector MCP connector](https://glama.ai/mcp/connectors/ai.cleanvector/cleanvector/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cleanvector/cleanvector)
   🔓 - Generate SVG artwork and vectorize images; tools need a key.
