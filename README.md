@@ -1108,6 +1108,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Writing studio for novels and screenplays: cited fact-checks and continuity checks on your drafts; never writes prose.
 - [Storyblok](https://storyblok.com) `https://mcp.storyblok.com/mcp`
   🔓 - Manage Storyblok spaces, stories, and components.
+- [Tooncreek](https://whdyxx.com/en) `https://whdyxx.com/mcp`
+  [![Tooncreek MCP connector](https://glama.ai/mcp/connectors/com.whdyxx/tooncreek/badges/score.svg)](https://glama.ai/mcp/connectors/com.whdyxx/tooncreek)
+  🔓 - Publish vertical-scroll comics: create series, upload pages, add translations; publishing needs a free token.
 - [UiChemy](https://uichemy.com) `https://app.uichemy.com/api/mcp`
   [![UiChemy MCP connector](https://glama.ai/mcp/connectors/com.uichemy.app/ui-chemy-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.uichemy.app/ui-chemy-mcp)
   🔐 - Build editable WordPress pages for Elementor and Gutenberg from Claude, Cursor, Codex and VS Code.
