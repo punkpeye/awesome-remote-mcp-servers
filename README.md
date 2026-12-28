@@ -5808,6 +5808,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NetAPI](https://netapi.com/help/mcp/) `https://mcp.netapi.com/mcp`
   [![NetAPI MCP connector](https://glama.ai/mcp/connectors/com.netapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.netapi/mcp)
   🔐 - Domain intelligence: compromised domain and IP checks, TLD stats, Top 1M ranks, new domains, registrars and DNS.
+- [NeuBlink Guardrails](https://neublink.com/demo) `https://api.neublink.com/mcp`
+  [![NeuBlink Guardrails MCP connector](https://glama.ai/mcp/connectors/com.neublink/guardrails-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.neublink/guardrails-mcp)
+  🔓 - Fail-closed AI agent guardrails gateway with two-phase write approval gates and SQLite idempotency.
 - [NPMScan](https://npmscan.com/mcp) `https://npmscan.com/api/mcp`
   [![NPMScan MCP connector](https://glama.ai/mcp/connectors/com.npmscan/npmscan/badges/score.svg)](https://glama.ai/mcp/connectors/com.npmscan/npmscan)
   🔓 - Checks npm packages for known vulnerabilities, malware, typosquats, risky install scripts and maintainer takeovers.
