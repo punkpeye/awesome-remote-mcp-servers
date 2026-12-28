@@ -1079,6 +1079,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Posy](https://posy.page) `https://posy.page/api/mcp`
   [![Posy MCP connector](https://glama.ai/mcp/connectors/io.github.Himanshu-Sangshetti/posy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Himanshu-Sangshetti/posy)
   🔐 - Build and edit a hand-made link-in-bio page: add links, pick a look, publish it at posy.page.
+- [Runtime](https://tryruntime.com) `https://app.tryruntime.com/api/mcp`
+  [![Runtime MCP connector](https://glama.ai/mcp/connectors/com.tryruntime/runtime/badges/score.svg)](https://glama.ai/mcp/connectors/com.tryruntime/runtime)
+  🔐 - Build, edit and publish websites with their CMS content, brand and company knowledge; use it as the CMS for sites built with AI.
 - [Sanity](https://sanity.io) `https://mcp.sanity.io/mcp`
   [![Sanity MCP connector](https://glama.ai/mcp/connectors/io.sanity.www/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.sanity.www/mcp)
   🔐 - Query and mutate Sanity datasets and documents.
