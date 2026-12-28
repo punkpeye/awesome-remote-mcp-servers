@@ -1756,6 +1756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool Game Builder for Godot](https://pagespool.com) `https://api.pagespool.com/mcp/godot/`
+  [![Pagespool Game Builder for Godot MCP connector](https://glama.ai/mcp/connectors/com.pagespool/game-builder-for-godot/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/game-builder-for-godot)
+  🔐 - Plays a Godot project, shows its errors, and builds a Windows, web or Android game from it.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
