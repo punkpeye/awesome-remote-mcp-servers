@@ -6890,6 +6890,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stellara](https://stellara.natlex.it/#api) `https://mcp.stellara.natlex.it/mcp`
   [![Stellara MCP connector](https://glama.ai/mcp/connectors/it.natlex/stellara-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/it.natlex/stellara-mcp)
   🔐 - Swiss Ephemeris astrology: natal charts, transits and synastry, with historical UTC offsets.
+- [Stellica](https://www.stellica.jp/en/developers) `https://mcp.stellica.jp/mcp`
+  [![Stellica MCP connector](https://glama.ai/mcp/connectors/jp.stellica/fortune-engine-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/jp.stellica/fortune-engine-mcp)
+  🔐 - Deterministic 11-tradition astrology, BaZi, Japanese koyomi calendar, name analysis, and tarot calculations.
 - [Strike a Block](https://strikeablock.com) `https://strikeablock.com/mcp`
   [![Strike a Block MCP connector](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block/badges/score.svg)](https://glama.ai/mcp/connectors/com.strikeablock/strike-a-block)
   🔓 - Preview a one-line inscription as a keepsake block, browse the public vault and verify a block's proof of work.
