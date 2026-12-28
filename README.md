@@ -954,6 +954,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sessy](https://sessy.do/docs/mcp) `https://api.sessy.do/mcp`
   [![Sessy MCP connector](https://glama.ai/mcp/connectors/io.github.marckohlbrugge/sessy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.marckohlbrugge/sessy)
   🔐 - Read-only Amazon SES observability: search events, inspect bounces and complaints, and pull delivery stats.
+- [Setu](https://setu.mimanasa.online/email-mcp-server) `https://api.mimanasa.online/mcp`
+  [![Setu MCP connector](https://glama.ai/mcp/connectors/io.github.gitmanhimanshu/setu-email-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gitmanhimanshu/setu-email-mcp)
+  🔐 - Send email from your own Gmail with send-only access, find published hiring addresses and follow up in the same thread.
 - [Signatoro](https://signatoro.com) `https://signatoro.com/mcp`
   [![Signatoro MCP connector](https://glama.ai/mcp/connectors/com.signatoro/signatoro/badges/score.svg)](https://glama.ai/mcp/connectors/com.signatoro/signatoro)
   🔓 - Fetch the saved email signature people and their AI agents append to every email they send or draft.
