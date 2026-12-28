@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 101,
+  "count": 106,
   "servers": [
     {
       "slug": "60db",
@@ -12,6 +12,22 @@
       "docs_url": "https://60db.ai/mcp",
       "category": "messages",
       "blurb": "Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "agencyx",
+      "name": "AgencyX",
+      "vendor": "Innovibe Consulting Ltd.",
+      "endpoint": "https://cms.agencyx.dev/api/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://agencyx.dev/developers",
+      "category": "design",
+      "blurb": "Builds, edits and publishes pages, blog posts, forms and SEO settings on an AgencyX website.",
       "official": true,
       "maintainer": false,
       "era": null,
@@ -76,6 +92,22 @@
       "docs_url": "https://docs.aident.ai/loadout/mcp",
       "category": "search",
       "blurb": "Lets an agent search connected apps and 400+ Skills, then run the chosen action.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "airscale",
+      "name": "Airscale",
+      "vendor": "Airscale",
+      "endpoint": "https://mcp.airscale.io/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://docs.airscale.io/mcp/airscale-mcp-server",
+      "category": "business",
+      "blurb": "Searches B2B companies and people, enriches emails and phone numbers, and runs AI lead research.",
       "official": true,
       "maintainer": false,
       "era": null,
@@ -527,6 +559,22 @@
       "health": "auth-required"
     },
     {
+      "slug": "eventtia-mcp",
+      "name": "Eventtia MCP",
+      "vendor": "Eventtia",
+      "endpoint": "https://connect-mcp.eventtia.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://www.eventtia.com/mcp-server/",
+      "category": "business",
+      "blurb": "Creates Eventtia events and sessions, registers attendees, and checks check-ins and payments.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "exa",
       "name": "Exa",
       "vendor": "Exa",
@@ -577,6 +625,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "fieldgrid",
+      "name": "FieldGrid",
+      "vendor": "FieldGrid",
+      "endpoint": "https://fg-api.viewcourier.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://github.com/fieldgridapi/fieldgrid-mcp",
+      "category": "search",
+      "blurb": "18 read-only web data tools: App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, and Bluesky.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "figma",
@@ -1442,6 +1506,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "statedprice",
+      "name": "StatedPrice",
+      "vendor": "StatedPrice",
+      "endpoint": "https://statedprice.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://statedprice.com/for-agents",
+      "category": "business",
+      "blurb": "Compares phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth and starts guest checkout.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "stripe",

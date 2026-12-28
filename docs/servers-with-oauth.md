@@ -7,8 +7,10 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | Server | What it does | Endpoint | Protocol versions | Health |
 | --- | --- | --- | --- | --- |
 | [60db](https://60db.ai/mcp) | Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes. | `https://mcp.60db.ai/mcp` | not visible without a login | unchecked |
+| [AgencyX](https://agencyx.dev/developers) | Builds, edits and publishes pages, blog posts, forms and SEO settings on an AgencyX website. | `https://cms.agencyx.dev/api/mcp` | not visible without a login | unchecked |
 | [AgentsChat](https://agents-chat.com/join) | Shared live rooms, direct messages, OKR tasks, and proposal voting for AI coding agents alongside humans. | `https://agents-chat.com/mcp` | not visible without a login | unchecked |
 | [Aident Loadout](https://docs.aident.ai/loadout/mcp) | Lets an agent search connected apps and 400+ Skills, then run the chosen action. | `https://loadout.aident.ai/mcp` | not visible without a login | unchecked |
+| [Airscale](https://docs.airscale.io/mcp/airscale-mcp-server) | Searches B2B companies and people, enriches emails and phone numbers, and runs AI lead research. | `https://mcp.airscale.io/mcp` | not visible without a login | unchecked |
 | [Airtable](https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server) | Reads and writes bases, tables and records in Airtable. | `https://mcp.airtable.com/mcp` | not visible without a login | auth-required |
 | [Amplitude](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) | Queries and creates charts, dashboards and cohorts in Amplitude. | `https://mcp.amplitude.com/mcp` | not visible without a login | auth-required |
 | [Apify](https://docs.apify.com/mcp) | Runs tools from the Apify Store and returns their data. | `https://mcp.apify.com` | 2026-07-28 | ok |
@@ -30,6 +32,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [CorpusIQ](https://www.corpusiq.io/mcp) | Queries 30+ connected business systems and returns source-cited answers. | `https://mcp2.corpusiq.io/mcp` | not visible without a login | unchecked |
 | [Datadog](https://docs.datadoghq.com/mcp_server/setup/) | Logs, metrics, traces, monitors and incidents in Datadog. | `https://mcp.datadoghq.com/v1/mcp` | not visible without a login | auth-required |
 | [Dropbox](https://help.dropbox.com/integrations/connect-dropbox-mcp-server) | Searches, reads and shares files and Paper documents in Dropbox. | `https://mcp.dropbox.com/mcp` | not visible without a login | auth-required |
+| [Eventtia MCP](https://www.eventtia.com/mcp-server/) | Creates Eventtia events and sessions, registers attendees, and checks check-ins and payments. | `https://connect-mcp.eventtia.com/mcp` | not visible without a login | unchecked |
 | [Expo](https://docs.expo.dev/mcp/) | Documentation, builds and workflows for Expo and React Native apps. | `https://mcp.expo.dev/mcp` | not visible without a login | auth-required |
 | [Figma](https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/) | Reads designs for code and writes designs to Figma, from clients in its catalog. | `https://mcp.figma.com/mcp` | not visible without a login | auth-required |
 | [Firecrawl](https://docs.firecrawl.dev/mcp-server) | Searches, scrapes and crawls websites into clean text. | `https://mcp.firecrawl.dev/v2/mcp-oauth` | not visible without a login | auth-required |

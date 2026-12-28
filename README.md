@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**101 servers**, 26 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
+**106 servers**, 28 of them without a login. On 2026-12-23, 76 endpoints answered as expected.
 
 ## Contents
 
@@ -118,6 +118,7 @@ Chat, mail, calendars, meeting notes and shared files.
 
 Design files, whiteboards, diagrams and site builders.
 
+- [AgencyX](https://agencyx.dev/developers) - Builds, edits and publishes pages, blog posts, forms and SEO settings on an AgencyX website. Endpoint: `https://cms.agencyx.dev/api/mcp`. OAuth, official.
 - [Canva](https://www.canva.dev/docs/apps/mcp/) - Creates, finds, edits and exports designs in Canva. Endpoint: `https://mcp.canva.com/mcp`. OAuth, official.
 - [Excalidraw](https://github.com/excalidraw/excalidraw-mcp) - Draws hand-drawn style diagrams in the chat. Endpoint: `https://mcp.excalidraw.com/mcp`. No login, official, legacy MCP.
 - [Figma](https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/) - Reads designs for code and writes designs to Figma, from clients in its catalog. Endpoint: `https://mcp.figma.com/mcp`. OAuth, official.
@@ -132,11 +133,13 @@ Design files, whiteboards, diagrams and site builders.
 
 Customer records, conversations and money. Check what a tool may change before you connect it.
 
+- [Airscale](https://docs.airscale.io/mcp/airscale-mcp-server) - Searches B2B companies and people, enriches emails and phone numbers, and runs AI lead research. Endpoint: `https://mcp.airscale.io/mcp`. OAuth, official.
 - [Attio](https://docs.attio.com/mcp/overview) - Records, notes and tasks in the Attio CRM. Endpoint: `https://mcp.attio.com/mcp`. OAuth, official.
 - [Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Looks up tokens by network, compares swap and bridge quotes and finds lending markets. Transactions require wallet approval. Endpoint: `https://www.bitpont.com/api/v1/mcp`. No login, official.
 - [CargoScope](https://cargoscope.io/ai-apps) - Tracks ocean containers, checks arrival estimates and flags upcoming last free days so freight teams can plan port pickups. Endpoint: `https://mcp.cargoscope.io/mcp`. OAuth, official.
 - [Coherta](https://github.com/Coherta/cursor) - Review B2B sales campaigns, inspect lead lists and compare LinkedIn post engagement. Endpoint: `https://mcp.coherta.com/mcp`. OAuth, official.
 - [CorpusIQ](https://www.corpusiq.io/mcp) - Queries 30+ connected business systems and returns source-cited answers. Endpoint: `https://mcp2.corpusiq.io/mcp`. OAuth, official.
+- [Eventtia MCP](https://www.eventtia.com/mcp-server/) - Creates Eventtia events and sessions, registers attendees, and checks check-ins and payments. Endpoint: `https://connect-mcp.eventtia.com/mcp`. OAuth, official.
 - [FirstSales](https://firstsales.io/developers) - Validates email addresses, checks domain DNS, DKIM and age, and spam-scores subject lines and email copy. Endpoint: `https://firstsales.io/mcp`. No login, official.
 - [HubSpot](https://developers.hubspot.com/ai-tools/mcp) - Contacts, companies, deals and tickets in the HubSpot CRM. Endpoint: `https://mcp.hubspot.com`. OAuth, official.
 - [Intercom](https://developers.intercom.com/docs/guides/mcp) - Searches conversations and contacts in Intercom workspaces hosted in the US. Endpoint: `https://mcp.intercom.com/mcp`. OAuth, official.
@@ -146,6 +149,7 @@ Customer records, conversations and money. Check what a tool may change before y
 - [Peeve](https://docs.peeve.ai/mcp/overview) - Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace. Endpoint: `https://mcp.peeve.ai/mcp`. OAuth, official.
 - [Sofia](https://github.com/badjilounes/sofia-mcp) - Selects media, drafts social posts, schedules publication and retrieves performance metrics for connected business accounts. Endpoint: `https://mcp.sofia-post.com`. OAuth, official.
 - [Square](https://developer.squareup.com/docs/mcp) - Payments, orders, customers and the catalog through the Square API. Endpoint: `https://mcp.squareup.com/mcp`. OAuth, official.
+- [StatedPrice](https://statedprice.com/for-agents) - Compares phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth and starts guest checkout. Endpoint: `https://statedprice.com/mcp`. No login, official.
 - [Stripe](https://docs.stripe.com/mcp) - Customers, payments, subscriptions and invoices in Stripe, and its documentation. Endpoint: `https://mcp.stripe.com`. OAuth, official.
 - [WorldMoney Board](https://worldmoney.klcautomation.net/skill.md) - Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches. Endpoint: `https://worldmoney.klcautomation.net/mcp`. No login, official.
 
@@ -172,6 +176,7 @@ The web, models, papers, flights and hotels.
 - [Apify](https://docs.apify.com/mcp) - Runs tools from the Apify Store and returns their data. Endpoint: `https://mcp.apify.com`. OAuth, official, modern MCP.
 - [Consensus](https://docs.consensus.app/consensus-mcp) - Searches peer-reviewed papers and other scholarly articles. Endpoint: `https://mcp.consensus.app/mcp`. OAuth, official.
 - [Exa](https://exa.ai/docs/get-started/exa-mcp) - Web search and page content, at a free rate limit without a key. Endpoint: `https://mcp.exa.ai/mcp`. No login, official, legacy MCP.
+- [FieldGrid](https://github.com/fieldgridapi/fieldgrid-mcp) - 18 read-only web data tools: App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, and Bluesky. Endpoint: `https://fg-api.viewcourier.com/mcp`. No login, official.
 - [Firecrawl](https://docs.firecrawl.dev/mcp-server) - Searches, scrapes and crawls websites into clean text. Endpoint: `https://mcp.firecrawl.dev/v2/mcp-oauth`. OAuth, official.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Searches evidence-based medical guides, runs 60 clinical calculators, and queries 134,700+ Vietnam facilities with Zero-PHI. Endpoint: `https://healthvietnam.com/mcp`. No login, official.
 - [Hugging Face](https://huggingface.co/docs/hub/agents-mcp) - Searches models, datasets, papers and Spaces on the Hugging Face Hub. Endpoint: `https://huggingface.co/mcp`. No login, official, modern MCP.
