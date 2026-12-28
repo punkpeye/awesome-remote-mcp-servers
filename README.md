@@ -4643,6 +4643,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StudioSphere Pulse](https://pulse.studiosphere.space) `https://mcp.studiosphere.space/mcp`
   [![StudioSphere Pulse MCP connector](https://glama.ai/mcp/connectors/space.studiosphere/pulse/badges/score.svg)](https://glama.ai/mcp/connectors/space.studiosphere/pulse)
   🔓 - Audio analysis for authorized public URLs: BPM, musical key, and waveform peaks.
+- [TikiAPI](https://tikiapi.com/mcp) `https://mcp.tikiapi.com/mcp`
+  [![TikiAPI MCP connector](https://glama.ai/mcp/connectors/com.tikiapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tikiapi/mcp)
+  🔓 - Generate AI videos with Seedance, Kling, Wan and more below official prices; browsing is open, generating needs OAuth.
 - [TranscriptAPI](https://transcriptapi.io/mcp) `https://api.transcriptapi.io/mcp`
   [![TranscriptAPI MCP connector](https://glama.ai/mcp/connectors/io.transcriptapi/youtube-transcript/badges/score.svg)](https://glama.ai/mcp/connectors/io.transcriptapi/youtube-transcript)
   🔓 - YouTube transcripts with timestamps, plus video search, channel uploads and playlists. Calls need a free API key.
