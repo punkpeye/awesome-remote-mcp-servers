@@ -4003,6 +4003,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GSC Magic](https://gscmagic.com) `https://mcp.gscmagic.com/mcp`
   [![GSC Magic MCP connector](https://glama.ai/mcp/connectors/com.gscmagic/gsc-magic/badges/score.svg)](https://glama.ai/mcp/connectors/com.gscmagic/gsc-magic)
   🔐 - Search Console, Bing, GA4, IndexNow and Core Web Vitals with SEO reports: quick wins, drops, decay, index health.
+- [GSC Wizard](https://www.gscwizard.com) `https://mcp.gscwizard.com/mcp`
+  [![GSC Wizard MCP connector](https://glama.ai/mcp/connectors/com.gscwizard/gsc-wizard/badges/score.svg)](https://glama.ai/mcp/connectors/com.gscwizard/gsc-wizard)
+  🔐 - SEO analysis of your own Google Search Console, GA4 and Bing Webmaster Tools data, computed server-side.
 - [gtm.help](https://gtm.help) `https://gtm.help/mcp`
   [![gtm.help MCP connector](https://glama.ai/mcp/connectors/help.gtm/gtm-help/badges/score.svg)](https://glama.ai/mcp/connectors/help.gtm/gtm-help)
   🔓 - Turn a website into ranked growth plays, find Reddit, LinkedIn and X threads to answer, and track shipped work.
