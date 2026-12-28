@@ -1756,6 +1756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool for SiteOne Crawler](https://pagespool.com) `https://api.pagespool.com/mcp/siteone/`
+  [![Pagespool for SiteOne Crawler MCP connector](https://glama.ai/mcp/connectors/com.pagespool/siteone-crawler/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/siteone-crawler)
+  🔐 - Website SEO checker: what to fix on a public website so that search engines can find it.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
