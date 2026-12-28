@@ -3026,6 +3026,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Unlock Pulse](https://billibo6.github.io/unlockpulse/ai.html) `https://unlockpulse-mcp.unlockpulse.workers.dev/mcp`
   [![Unlock Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse)
   🔓 - Token unlock calendar for the next 60 days, rated by size vs circulating supply, with past-unlock price history.
+- [US Public Data Intel MCP Gateway](https://intel-hub.usb2bintel.workers.dev/) `https://mcp-gateway.usb2bintel.workers.dev/mcp`
+  [![US Public Data Intel MCP Gateway MCP connector](https://glama.ai/mcp/connectors/io.github.Drewwerd33/us-intel-mcp-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Drewwerd33/us-intel-mcp-gateway)
+  🔓 - 45 keyless tools: SEC filings, Treasury, FDIC, FDA, PubMed, NOAA, USGS, FEMA and NHTSA data.
 - [USDi](https://www.usdicoin.com/) `https://usdi-mcp.onrender.com/mcp`
   [![USDi MCP connector](https://glama.ai/mcp/connectors/io.github.MikeAshtonEILLC/usdi-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MikeAshtonEILLC/usdi-mcp-server)
   🔓 - CPI-indexed cryptocurrency: live exchange rate, contract/pool addresses, and mint/redeem mechanics.
