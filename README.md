@@ -5733,7 +5733,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DnsGuard](https://dnsguard.mike-tusa.workers.dev/) `https://dnsguard.mike-tusa.workers.dev/mcp`
   [![DnsGuard MCP connector](https://glama.ai/mcp/connectors/dev.workers.mike-tusa.dnsguard/dnsguard/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.mike-tusa.dnsguard/dnsguard)
   🔓 - Checks a domain's SPF, DKIM, DMARC, BIMI, MX, MTA-STS and TLS-RPT, with a 0–100 score and fixes.
-- [Domain Audit Free](https://domain-audit-free.timotheebusch.workers.dev/mcp-server) `https://domain-audit-free.timotheebusch.workers.dev/mcp`   [![Domain Audit Free MCP connector](https://glama.ai/mcp/connectors/dev.workers.timotheebusch.domain-audit-free/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.timotheebusch.domain-audit-free)   🔓 - Free zero-auth MCP server for email security (SPF, DKIM, DMARC, BIMI, MTA-STS) and AI search readiness audits. - [Domain Intelligence](https://oti-labs.com/mcp-server) `https://oti-labs.com/mcp`
+- [Domain Audit Free](https://domain-audit-free.timotheebusch.workers.dev/mcp-server) `https://domain-audit-free.timotheebusch.workers.dev/mcp`
+  [![Domain Audit Free MCP connector](https://glama.ai/mcp/connectors/dev.workers.timotheebusch.domain-audit-free/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.timotheebusch.domain-audit-free)
+  🔓 - Free zero-auth MCP server for email security (SPF, DKIM, DMARC, BIMI, MTA-STS) and AI search readiness audits.
+- [Domain Intelligence](https://oti-labs.com/mcp-server) `https://oti-labs.com/mcp`
   [![Domain Intelligence MCP connector](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence)
   🔓 - WHOIS/RDAP, DNS, SSL, live subdomains with IPs and SPF/DMARC/DKIM for any domain; 1,000 free lookups a month.
 - [DomainCanary](https://domaincanary.com/guides/check-your-domain-from-chatgpt-or-claude) `https://domaincanary.com/mcp`
