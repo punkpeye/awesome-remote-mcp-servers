@@ -4921,6 +4921,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Evlek](https://evlek.app/mcp) `https://evlek.app/api/mcp`
   [![Evlek MCP connector](https://glama.ai/mcp/connectors/app.evlek/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/app.evlek/mcp-server)
   🔓 - Search active Northern Cyprus sale and rental listings and compare asking prices by city and district.
+- [GAEB XML & DIN 276](https://apify.com/bau-mcp/gaeb-din276-mcp-server) `https://mcp.apify.com/?tools=bau-mcp/gaeb-din276-mcp-server`
+  [![GAEB XML & DIN 276 MCP connector](https://glama.ai/mcp/connectors/io.github.GledPalii/gaeb-din276-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.GledPalii/gaeb-din276-mcp)
+  🔐 - German construction tendering: parse GAEB XML/90, VOB/A audit, Preisspiegel, X84 bids and DIN 276:2018-12.
 - [GetParcelData](https://getparceldata.com/mcp) `https://api.getparceldata.com/mcp`
   [![GetParcelData MCP connector](https://glama.ai/mcp/connectors/com.getparceldata/parcels/badges/score.svg)](https://glama.ai/mcp/connectors/com.getparceldata/parcels)
   🔓 - US parcel boundaries and assessor data by APN, point, radius or polygon. Coverage is free; lookups need an API key.
