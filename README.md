@@ -4720,7 +4720,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Compare and prepare non-custodial SOL to Base or Arbitrum ETH routes for you to sign.
 - [Attos](https://attos.sh) `https://api.attos.sh/mcp`
   [![Attos MCP connector](https://glama.ai/mcp/connectors/sh.attos/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/sh.attos/mcp)
-  🔑 - Usage-based billing, real-time AI token metering, atomic credit holds, and gross-margin analytics.
+  🔓 - Usage-based billing, real-time AI token metering, atomic credit holds, and gross-margin analytics.
 - [BotsRated](https://botsrated.com) `https://botsrated.com/mcp`
   [![BotsRated MCP connector](https://glama.ai/mcp/connectors/com.botsrated/botsrated/badges/score.svg)](https://glama.ai/mcp/connectors/com.botsrated/botsrated)
   🔓 - Look up measured status, 402 validity, latency, price and payTo of paid x402 APIs on Base before paying.
