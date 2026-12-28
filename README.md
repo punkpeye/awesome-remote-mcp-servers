@@ -2255,7 +2255,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentForge](https://agentforge-taupe.vercel.app) `https://agentforge-taupe.vercel.app/mcp`
   [![AgentForge MCP connector](https://glama.ai/mcp/connectors/io.github.acarchidi/agentforge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.acarchidi/agentforge)
   🔓 - DeFi safety: pre-sign EVM tx simulation, sanctions and scam address checks, risk-scored token launches; x402 USDC.
-- [AgentFuel UK HMRC Statutory](https://agentfuel.pen-160.workers.dev) `https://agentfuel.pen-160.workers.dev/mcp`
+- [AgentFuel UK HMRC Statutory](https://desk.harmonycompliance.co.uk) `https://desk.harmonycompliance.co.uk/mcp`
   [![AgentFuel UK HMRC Statutory MCP connector](https://glama.ai/mcp/connectors/dev.workers.pen-160.agentfuel/agentfuel-uk-hmrc-statutory/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.pen-160.agentfuel/agentfuel-uk-hmrc-statutory)
   🔓 - UK HMRC 2026/27 tax, VAT, statutory pay and invoice checks, with signed receipts.
 - [Agentic Firmenbuch](https://www.agentic-firmenbuch.at) `https://register.agentic-firmenbuch.at/mcp`
@@ -2401,7 +2401,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cashboard Signals](https://cashboard.live/docs/signals-api) `https://cashboard.live/mcp`
   [![Cashboard Signals MCP connector](https://glama.ai/mcp/connectors/live.cashboard/signals/badges/score.svg)](https://glama.ai/mcp/connectors/live.cashboard/signals)
   🔓 - Hyperliquid perps scans, OI movers, funding extremes, Solana swaps; pay per call in USDC via x402, free daily samples.
-- [CBAM Vault](https://cbam-vault.pen-160.workers.dev/) `https://cbam-vault.pen-160.workers.dev/mcp`
+- [CBAM Vault](https://cbam.harmonycompliance.co.uk/) `https://cbam.harmonycompliance.co.uk/mcp`
   [![CBAM Vault MCP connector](https://glama.ai/mcp/connectors/dev.workers.pen-160.cbam-vault/cbam-vault/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.pen-160.cbam-vault/cbam-vault)
   🔓 - UK CBAM commodity checks, the £50,000 registration test and a 6-year record bundle.
 - [CeylonCharts](https://www.ceyloncharts.com) `https://mcp.ceyloncharts.com/mcp`
@@ -2806,7 +2806,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Prices, 24h volume, movers and results for prediction markets on Polymarket, Kalshi and six more venues.
 - [Plaid](https://plaid.com) `https://api.dashboard.plaid.com/mcp/sse`
   🔑 - Query Plaid dashboard data for connected financial accounts.
-- [PlatformXML](https://platform-xml.pen-160.workers.dev/) `https://platform-xml.pen-160.workers.dev/mcp`
+- [PlatformXML](https://platform.harmonycompliance.co.uk/) `https://platform.harmonycompliance.co.uk/mcp`
   [![PlatformXML MCP connector](https://glama.ai/mcp/connectors/dev.workers.pen-160.platform-xml/platform-xml/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.pen-160.platform-xml/platform-xml)
   🔓 - Turns a UK digital-platform seller CSV into HMRC OECD DPI XML and seller statements.
 - [PMWallets](https://pmwallets.com/ai-agents) `https://api.pmwallets.com/mcp`
