@@ -6462,6 +6462,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PriceWin](https://www.price.win/) `https://mcp.price.win/mcp`
   [![PriceWin MCP connector](https://glama.ai/mcp/connectors/win.price/pricewin/badges/score.svg)](https://glama.ai/mcp/connectors/win.price/pricewin)
   🔓 - Compare live hotel and flight prices across Booking.com, Agoda, Trip.com and Traveloka, in USD.
+- [Rightroom](https://rightroom.me) `https://mcp.rightroom.me/mcp`
+  [![Rightroom MCP connector](https://glama.ai/mcp/connectors/me.rightroom/rightroom/badges/score.svg)](https://glama.ai/mcp/connectors/me.rightroom/rightroom)
+  🔓 - Plan your CES 2027 week in one chat: the right rooms, how to get in, and a plan for each day.
 - [Roamzy](https://roamzy.io) `https://roamzy.io/mcp`
   [![Roamzy MCP connector](https://glama.ai/mcp/connectors/io.github.roamzy-io/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.roamzy-io/mcp-server)
   🔓 - Buy and manage one global eSIM for 193 countries, billed per megabyte in USDT or USDC, no KYC.
