@@ -716,6 +716,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ankra](https://docs.ankra.ai/platform/mcp-server) `https://platform.ankra.app/api/v1/mcp`
   [![Ankra MCP connector](https://glama.ai/mcp/connectors/ai.ankra/platform/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ankra/platform)
   🔐 - Deploy and operate Kubernetes: build or import clusters, ship apps, read logs and metrics, and triage CVEs.
+- [bon5](https://bon5.co/?utm_source=github&utm_medium=list&utm_campaign=bon5-launch) `https://bon5.co/mcp`
+  [![bon5 MCP connector](https://glama.ai/mcp/connectors/io.github.bon5co/bon5/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bon5co/bon5)
+  🔓 - Publish static HTML or a ZIP site to a public link, then update or delete it. No signup.
 - [briq](https://briq.cloud) `https://api.briq.cloud/mcp`
   [![briq MCP connector](https://glama.ai/mcp/connectors/cloud.briq/briq/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.briq/briq)
   🔐 - Give an agent a sandbox to run code in, Postgres, Redis or any Docker image, each on a microVM that sleeps when idle.
