@@ -2675,6 +2675,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [KzCalc](https://kzcalc.com/ru/mcp/) `https://mcp.kzcalc.com/mcp`
   [![KzCalc MCP connector](https://glama.ai/mcp/connectors/com.kzcalc/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.kzcalc/calculators)
   🔓 - Kazakhstan 2026 salary, tax, benefit and mortgage estimates with primary-source links.
+- [Laenuraha.ee](https://laenuraha.ee/mcp-server/) `https://laenuraha.ee/mcp`
+  [![Laenuraha.ee MCP connector](https://glama.ai/mcp/connectors/ee.laenuraha/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/ee.laenuraha/mcp-server)
+  🔓 - Compare your age, income and payment history with requirements Estonian lenders publish.
 - [Layerz](https://layerz.cc/for-agents) `https://layerz.cc/mcp`
   [![Layerz MCP connector](https://glama.ai/mcp/connectors/cc.layerz.app/layerz/badges/score.svg)](https://glama.ai/mcp/connectors/cc.layerz.app/layerz)
   🔐 - Build, version and audit structured financial models from your agent, and export them to Excel.
