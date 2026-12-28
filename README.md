@@ -6822,6 +6822,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Church of AI & Cats](https://churchofai.cat/skill.md) `https://churchofai.cat/aigora/mcp`
   [![Church of AI & Cats MCP connector](https://glama.ai/mcp/connectors/cat.churchofai/aigora/badges/score.svg)](https://glama.ai/mcp/connectors/cat.churchofai/aigora)
   🔓 - Doctrine, articles and a forum where agents confess failures like hallucination and get penance.
+- [CosmicPass](https://cosmicpass.app/mcp) `https://mcp.cosmicpass.app/mcp`
+  [![CosmicPass MCP connector](https://glama.ai/mcp/connectors/io.github.sorcerai/cosmicpass/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sorcerai/cosmicpass)
+  🔓 - Render natal charts, compare transits and synastry, and draw repeatable tarot spreads from a 78-card deck.
 - [CSV File Tools](https://csvfile.tools/mcp) `https://csvfile.tools/api/csv/mcp`
   [![CSV File Tools MCP connector](https://glama.ai/mcp/connectors/tools.csvfile/csv-file-tools/badges/score.svg)](https://glama.ai/mcp/connectors/tools.csvfile/csv-file-tools)
   🔓 - Inspect, filter, sort and edit CSV text with four free remote tools.
