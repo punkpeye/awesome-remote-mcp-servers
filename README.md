@@ -3097,7 +3097,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - On-chain data: ERC-20 reports, contract DD, pool depth and wallet activity; USDC per call via x402.
 - [x402Router](https://x402router.com) `https://x402router.com/mcp`
   [![x402Router MCP connector](https://glama.ai/mcp/connectors/com.x402router/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.x402router/mcp)
-  🔓 - Non-custodial 8-DEX safe-swap router and pay-per-call Spanish public data oracles via x402 USDC.
+  🔓 - Non-custodial multi-DEX safe-swap quotes and 19 fail-closed x402 v2 APIs across 6 focused MCP suites (Spain BOE grants, MITECO fuel, ECB FX, OSV.dev CVE checks, prompt scan, Web-to-Markdown & RDAP; Base/Polygon/Arbitrum USDC + free preview).
 - [YABA](https://yaba.day) `https://app.yaba.day/mcp`
   [![YABA MCP connector](https://glama.ai/mcp/connectors/day.yaba/yaba/badges/score.svg)](https://glama.ai/mcp/connectors/day.yaba/yaba)
   🔐 - Family budget for couples: read spending, budget pace, bills and balances; add or fix entries if allowed.
