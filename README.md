@@ -5808,6 +5808,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NetAPI](https://netapi.com/help/mcp/) `https://mcp.netapi.com/mcp`
   [![NetAPI MCP connector](https://glama.ai/mcp/connectors/com.netapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.netapi/mcp)
   🔐 - Domain intelligence: compromised domain and IP checks, TLD stats, Top 1M ranks, new domains, registrars and DNS.
+- [Northfield Software](https://northfieldsoftware.co.uk/tools) `https://northfieldsoftware.co.uk/mcp`
+  [![Northfield Software MCP connector](https://glama.ai/mcp/connectors/uk.co.northfieldsoftware/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.northfieldsoftware/mcp)
+  🔓 - Zero-auth UK/EU compliance, DORA/CRA/EPR/PCI calculators, live DNS & storefront grading, and 100k-domain benchmark.
 - [NPMScan](https://npmscan.com/mcp) `https://npmscan.com/api/mcp`
   [![NPMScan MCP connector](https://glama.ai/mcp/connectors/com.npmscan/npmscan/badges/score.svg)](https://glama.ai/mcp/connectors/com.npmscan/npmscan)
   🔓 - Checks npm packages for known vulnerabilities, malware, typosquats, risky install scripts and maintainer takeovers.
