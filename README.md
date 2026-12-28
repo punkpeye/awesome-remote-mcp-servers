@@ -6088,6 +6088,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SocialRobot](https://socialrobot.io/mcp) `https://socialrobot.io/api/mcp`
   [![SocialRobot MCP connector](https://glama.ai/mcp/connectors/io.socialrobot/socialrobot-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.socialrobot/socialrobot-mcp)
   🔓 - Schedule and analyze posts on 9 platforms, including Instagram, LinkedIn, X and TikTok; tools need OAuth.
+- [SocialsForAI](https://socialsforai.com/mcp) `https://socialsforai.com/api/mcp`
+  [![SocialsForAI MCP connector](https://glama.ai/mcp/connectors/io.github.SocialsForAi/socialsforai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SocialsForAi/socialsforai)
+  🔐 🔑 - Publish and schedule posts to X, LinkedIn, Instagram, Threads, Bluesky and 15 more networks, with client approval links.
 - [SocialToAI](https://socialtoai.com/?utm_source=awesome-remote-mcp-servers&utm_medium=directory) `https://mcp.socialtoai.com/mcp`
   [![SocialToAI MCP connector](https://glama.ai/mcp/connectors/com.socialtoai/socialtoai/badges/score.svg)](https://glama.ai/mcp/connectors/com.socialtoai/socialtoai)
   🔐 - Read public social media posts, comments, profiles and trends from 18 platforms, billed per call.
