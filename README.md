@@ -3158,6 +3158,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Loafy](https://loafy.ai/claude) `https://loafy.ai/mcp`
   [![Loafy MCP connector](https://glama.ai/mcp/connectors/ai.loafy/loafy/badges/score.svg)](https://glama.ai/mcp/connectors/ai.loafy/loafy)
   🔓 - Sourdough dough calculators, a bake planner, the open book The Sourdough Framework and a personal bake journal.
+- [MealPrepFinder](https://mealprepfinder.com/mcp/) `https://mealprepfinder.com/mcp`
+  [![MealPrepFinder MCP connector](https://glama.ai/mcp/connectors/com.mealprepfinder/true-cost-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mealprepfinder/true-cost-mcp)
+  🔓 - Query all-in US meal delivery True Cost per meal (shipping and fees in), cook-vs-buy math, and 649 services.
+
 - [Mon Batch Cooking](https://monbatchcooking.fr/assistant-ia) `https://api.monbatchcooking.fr/mcp`
   [![Mon Batch Cooking MCP connector](https://glama.ai/mcp/connectors/fr.monbatchcooking.api/mon-batch-cooking/badges/score.svg)](https://glama.ai/mcp/connectors/fr.monbatchcooking.api/mon-batch-cooking)
   🔓 - Search and read French batch cooking recipes, find dishes from pantry items and plan a cooking session.
