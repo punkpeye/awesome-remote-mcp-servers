@@ -1702,6 +1702,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TweakThis](https://tweakthis.io/docs/mcp) `https://tweakthis.io/mcp`
   [![TweakThis MCP connector](https://glama.ai/mcp/connectors/io.tweakthis/tweak-this/badges/score.svg)](https://glama.ai/mcp/connectors/io.tweakthis/tweak-this)
   🔐 - Read, claim and resolve UI feedback left on your website: the note, element selectors and a screenshot.
+- [TypeLaps](https://typelaps.com/connect/) `https://typelaps.com/mcp`
+  [![TypeLaps MCP connector](https://glama.ai/mcp/connectors/com.typelaps/projects/badges/score.svg)](https://glama.ai/mcp/connectors/com.typelaps/projects)
+  🔓 - Find real projects using a stack, compare architecture maps and check setup guides with source links.
 - [UI Verify](https://uiverify.ai) `https://uiverify.ai/api/mcp`
   [![UI Verify MCP connector](https://glama.ai/mcp/connectors/ai.uiverify/ui-verify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.uiverify/ui-verify)
   🔓 - Audit a web page for accessibility and layout issues.
