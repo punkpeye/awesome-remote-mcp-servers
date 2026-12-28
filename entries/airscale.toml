@@ -1,0 +1,10 @@
+name = "Airscale"
+vendor = "Airscale"
+endpoint = "https://mcp.airscale.io/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.airscale.io/mcp/airscale-mcp-server"
+category = "business"
+blurb = "Searches B2B companies and people, enriches emails and phone numbers, and runs AI lead research."
+official = true
+maintainer = false
