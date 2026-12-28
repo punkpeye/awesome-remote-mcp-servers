@@ -5456,9 +5456,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Octocrawl](https://octocrawl.dev/?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://mcp.octocrawl.dev/mcp`
   [![Octocrawl MCP connector](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl)
   🔓 - Scrape pages to Markdown with an evidence record and map a site's URLs; blocked pages are reported, not hidden.
-- [OHLD AI Community](https://okhlopkov.com/mcp/) `https://mcp.okhlopkov.com/mcp`
-  [![OHLD AI Community MCP connector](https://glama.ai/mcp/connectors/com.okhlopkov/community/badges/score.svg)](https://glama.ai/mcp/connectors/com.okhlopkov/community)
-  🔐 - Search Russian AI Telegram chats for real experience with Claude Code, Codex, Cursor and MCP, with message links.
 - [Omkar Cloud](https://www.omkar.cloud/?utm_source=awesome-remote-mcp-servers&utm_medium=mcp-directory) `https://mcp.omkar.cloud/mcp`
   [![Omkar Cloud MCP connector](https://glama.ai/mcp/connectors/cloud.omkar/omkar-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.omkar/omkar-cloud)
   🔐 - Scrape Google Maps, Amazon, Zillow, LinkedIn Jobs, TikTok and 200+ more sites as live JSON.
@@ -5595,6 +5592,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TCI Job Finder](https://tcijobfinder.com) `https://tcijobfinder.com/api/mcp`
   [![TCI Job Finder MCP connector](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder)
   🔓 - Search current job vacancies in the Turks and Caicos Islands, with links to the job page and the official advert.
+- [Telegram AI Search (OHLD)](https://okhlopkov.com/mcp/) `https://mcp.okhlopkov.com/mcp`
+  [![Telegram AI Search (OHLD) MCP connector](https://glama.ai/mcp/connectors/com.okhlopkov/community/badges/score.svg)](https://glama.ai/mcp/connectors/com.okhlopkov/community)
+  🔐 - Search 100+ Telegram AI channels and chats (mostly Russian) for dated, linked experience with Claude Code and Codex.
 - [TerraLab MCP](https://terra-lab.ai/mcp) `https://mcp.terra-lab.ai/mcp`
   [![TerraLab MCP connector](https://glama.ai/mcp/connectors/ai.terra-lab/terralab/badges/score.svg)](https://glama.ai/mcp/connectors/ai.terra-lab/terralab)
   🔓 - Extract open map data, convert GIS files and coordinates, and retrieve elevation and French cadastral parcels.
