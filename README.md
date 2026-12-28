@@ -652,6 +652,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![APEX MCP connector](https://glama.ai/mcp/connectors/xyz.apexfaucet/apex-x1/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.apexfaucet/apex-x1)
   🔓 - Render a URL, or up to 25 pages of a site, to clean text in headless Chrome; $1 per call via x402.
 
+- [API Tester UI Review](https://api-tester.com/mcp/) `https://api-tester.com/mcp/http`
+  [![API Tester UI Review MCP connector](https://glama.ai/mcp/connectors/com.api-tester/ui-review/badges/score.svg)](https://glama.ai/mcp/connectors/com.api-tester/ui-review)
+  🔐 - Screenshot public pages and audit accessibility, performance, SEO, security and console errors in a headless browser.
+
 - [Bowmark](https://bowmark.ai) `https://api.bowmark.ai/mcp`
   [![Bowmark MCP connector](https://glama.ai/mcp/connectors/ai.bowmark/bowmark/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bowmark/bowmark)
   🔓 - Typed functions an agent calls to search, price-check and book on live websites, no browser needed.
