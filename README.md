@@ -883,6 +883,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fax for Agents](https://faxforagents.com) `https://mcp.faxforagents.com/mcp/`
   [![Fax for Agents MCP connector](https://glama.ai/mcp/connectors/io.github.faxforagents/faxforagents-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.faxforagents/faxforagents-mcp)
   🔓 - Send and receive faxes from an agent with quotes, human review and delivery evidence, tool calls need a free key.
+- [Fezola](https://fezola.com) `https://api.fezola.com/mcp`
+  [![Fezola MCP connector](https://glama.ai/mcp/connectors/com.fezola.app/fezola/badges/score.svg)](https://glama.ai/mcp/connectors/com.fezola.app/fezola)
+  🔐 - Search every mailbox at once (Gmail, Outlook, iCloud, any IMAP server) and save reply drafts in the right one.
 - [Fluxmail Cloud](https://fluxmail.ai/cloud) `https://cloud.fluxmail.ai/mcp`
   [![Fluxmail Cloud MCP connector](https://glama.ai/mcp/connectors/ai.fluxmail.cloud/fluxmail-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/ai.fluxmail.cloud/fluxmail-cloud)
   🔐 - Read, search, draft, send, and organize email across Gmail, Outlook, and IMAP mailboxes.
