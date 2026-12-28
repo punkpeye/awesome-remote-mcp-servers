@@ -1778,6 +1778,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [A2ABulk Wholesale](https://a2abulk.com) `https://a2abulk.com/mcp`
   [![A2ABulk Wholesale MCP connector](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp)
   🔓 - Search 80+ factory master-carton wholesale lots, compare 4PX DDP freight, lock 72h quotes and issue Proforma Invoices.
+- [AgentGrid Product Recall Monitor](https://apify.com/agentgrid/product-recall-barcode-mcp) `https://agentgrid--product-recall-barcode-mcp.apify.actor/mcp`
+  [![AgentGrid Product Recall Monitor MCP connector](https://glama.ai/mcp/connectors/actor.apify.agentgrid--product-recall-barcode-mcp/product-recall-and-ean-barcode-monitor-mcp-api/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.agentgrid--product-recall-barcode-mcp/product-recall-and-ean-barcode-monitor-mcp-api)
+  🔑 - Zero-browser EAN/UPC barcode safety and product recall checks across EU RappelConso, openFDA, and CPSC.
 - [AgentXray](https://agentxray.ai) `https://agentxray.ai/api/mcp`
   [![AgentXray MCP connector](https://glama.ai/mcp/connectors/ai.agentxray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentxray/mcp)
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
@@ -3659,6 +3662,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AcqPath](https://developers.getacqpath.com) `https://api.getacqpath.com/mcp`
   [![AcqPath MCP connector](https://glama.ai/mcp/connectors/com.getacqpath/acqpath/badges/score.svg)](https://glama.ai/mcp/connectors/com.getacqpath/acqpath)
   🔓 - Check observed machine-readable source-rights declarations before AI, RAG, indexing, training or search.
+- [AgentGrid EU DORA & Spain KYB](https://apify.com/agentgrid/spain-eu-kyb-dora-mcp) `https://agentgrid--spain-eu-kyb-dora-mcp.apify.actor/mcp`
+  [![AgentGrid EU DORA & Spain KYB MCP connector](https://glama.ai/mcp/connectors/actor.apify.agentgrid--spain-eu-kyb-dora-mcp/eu-dora-and-spain-kyb-verifier-vies-lei-borme-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.agentgrid--spain-eu-kyb-dora-mcp/eu-dora-and-spain-kyb-verifier-vies-lei-borme-mcp)
+  🔑 - Zero-browser EU DORA & § 6a UStG KYB verifier for EC VIES, GLEIF LEI, Spain BORME, and SHA-256 CSV audits.
+- [AgentGrid EU TED Procurement](https://apify.com/agentgrid/eu-ted-procurement-mcp) `https://agentgrid--eu-ted-procurement-mcp.apify.actor/mcp`
+  [![AgentGrid EU TED Procurement MCP connector](https://glama.ai/mcp/connectors/actor.apify.agentgrid--eu-ted-procurement-mcp/eu-ted-public-procurement-and-tender-monitor-mcp-api/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.agentgrid--eu-ted-procurement-mcp/eu-ted-public-procurement-and-tender-monitor-mcp-api)
+  🔑 - Zero-browser EU TED API v3 public procurement monitor by CPV code, country, diffs, and bid digests.
+- [AgentGrid US Federal Register](https://apify.com/agentgrid/us-federal-register-mcp) `https://agentgrid--us-federal-register-mcp.apify.actor/mcp`
+  [![AgentGrid US Federal Register MCP connector](https://glama.ai/mcp/connectors/actor.apify.agentgrid--us-federal-register-mcp/us-federal-register-regulatory-diff-and-monitor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.agentgrid--us-federal-register-mcp/us-federal-register-regulatory-diff-and-monitor-mcp)
+  🔑 - Zero-browser US Federal Register API v1 monitor for rules, open comment deadlines, diffs, and CFR impact.
 
 - [Akashi Notari](https://akashi-notari.com) `https://anchor.akashi-notari.com/mcp`
   [![Akashi Notari MCP connector](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari)
@@ -3828,6 +3840,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agentbuilt](https://agentbuilt.dev/mcp) `https://agentbuilt.dev/api/mcp`
   [![agentbuilt MCP connector](https://glama.ai/mcp/connectors/dev.agentbuilt/agentbuilt/badges/score.svg)](https://glama.ai/mcp/connectors/dev.agentbuilt/agentbuilt)
   🔓 - Free AI-readiness audit of any URL: AI crawler rules, JS-free text, JSON-LD, llms.txt and concrete fixes.
+- [AgentGrid B2B Domain Intel](https://apify.com/agentgrid/b2b-domain-intel-mcp) `https://agentgrid--b2b-domain-intel-mcp.apify.actor/mcp`
+  [![AgentGrid B2B Domain Intel MCP connector](https://glama.ai/mcp/connectors/actor.apify.agentgrid--b2b-domain-intel-mcp/b2b-lead-enrichment-email-verifier-and-domain-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.agentgrid--b2b-domain-intel-mcp/b2b-lead-enrichment-email-verifier-and-domain-intel-mcp)
+  🔑 - Zero-browser B2B email verifier, DNS/SPF/DKIM/DMARC/TLS auditor, RDAP, and lead enrichment server.
 
 - [AgenticWebScore](https://agenticwebscore.com) `https://agenticwebscore.com/mcp`
   [![AgenticWebScore MCP connector](https://glama.ai/mcp/connectors/com.agenticwebscore/scan/badges/score.svg)](https://glama.ai/mcp/connectors/com.agenticwebscore/scan)
