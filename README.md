@@ -5661,6 +5661,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
+- [APQA MCP Server Checker](https://apqasecurity.com/mcp-server) `https://apqasecurity.com/mcp`
+  [![APQA MCP Server Checker MCP connector](https://glama.ai/mcp/connectors/com.apqasecurity/mcp-server-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.apqasecurity/mcp-server-checker)
+  🔓 - Checks remote MCP OAuth 2.1/RFC 9728 connection failures, decodes MCP errors, and checks SDK CVEs.
 - [attest](https://attest.rta.lat) `https://attest.rta.lat/mcp`
   [![attest MCP connector](https://glama.ai/mcp/connectors/io.github.mrpkk/attest/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mrpkk/attest)
   🔓 - Verifies AI agent artifacts against JSON Schema and catches positional prompt injection.
