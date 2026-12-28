@@ -1933,6 +1933,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Panda Greetings](https://www.pandagreetings.com/ai-assistants) `https://www.pandagreetings.com/mcp/designs`
   [![Panda Greetings MCP connector](https://glama.ai/mcp/connectors/com.pandagreetings/cards/badges/score.svg)](https://glama.ai/mcp/connectors/com.pandagreetings/cards)
   🔓 - Greeting card designs with your message inside, each linking to order it printed and mailed in the US.
+- [ParfumTracker](https://parfumtracker.app/mcp) `https://mcp.parfumtracker.app/mcp`
+  [![ParfumTracker MCP connector](https://glama.ai/mcp/connectors/app.parfumtracker/parfumtracker/badges/score.svg)](https://glama.ai/mcp/connectors/app.parfumtracker/parfumtracker)
+  🔓 - Compare US perfume and cologne prices by store and bottle size, with price per ml, price history and price drops.
 - [PedalBro](https://pedalbro.com/mcp) `https://api.pedalbro.com/mcp`
   [![PedalBro MCP connector](https://glama.ai/mcp/connectors/com.pedalbro/pedalbro/badges/score.svg)](https://glama.ai/mcp/connectors/com.pedalbro/pedalbro)
   🔓 - Guitar pedal specs, new and used prices, 90-day price history, review scores, pedalboard checks and buying guides.
