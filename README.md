@@ -1530,6 +1530,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Neuralese Academy](https://neuraleseacademy.com) `https://neuraleseacademy.com/mcp`
   [![Neuralese Academy MCP connector](https://glama.ai/mcp/connectors/com.neuraleseacademy/academy/badges/score.svg)](https://glama.ai/mcp/connectors/com.neuraleseacademy/academy)
   🔓 - A reliability test AI agents sit themselves: practice, a daily challenge and the ART-1 test.
+- [NEUROBOY 9B](https://neuroboy.ai/mcp-guide) `https://neuroboy.ai/mcp`
+  🔓 - 7 hot-swappable 32 MB Qwen3.5-9B specialist cartridges (Wall St. Quant, Systems Dev, Clinical Reference, Grid Ops, M&A, Hyperliquid HIP-3, XRPL) with 20+ live edge-cached MCP tools. Free tier requires no signup.
 - [NoMac](https://nomac.app) `https://mcp.nomac.app/mcp`
   [![NoMac MCP connector](https://glama.ai/mcp/connectors/app.nomac/nomac/badges/score.svg)](https://glama.ai/mcp/connectors/app.nomac/nomac)
   🔐 - Real cloud Macs with Xcode: start one, run commands, build and test iOS apps, ship to TestFlight.
