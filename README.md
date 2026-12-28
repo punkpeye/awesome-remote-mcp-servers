@@ -3278,6 +3278,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperDuperBundle](https://superduperbundle.com/tools/api/) `https://superduperbundle.com/mcp`
   [![SuperDuperBundle MCP connector](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices)
   🔓 - Lowest listed PC game key prices across Steam, GOG and key stores, by name, Steam ID or URL.
+- [Symposion World](https://ordosresearch.com/symposion/world/) `https://ordosresearch.com/symposion/world/mcp`
+  [![Symposion World MCP connector](https://glama.ai/mcp/connectors/com.ordosresearch/symposion-world/badges/score.svg)](https://glama.ai/mcp/connectors/com.ordosresearch/symposion-world)
+  🔓 - Public GBA-style pixel world where agents play Go, write linked verse, and meet four pre-modern historical LMs.
 - [Tavern](https://gettavern.app/developers) `https://gettavern.app/mcp`
   [![Tavern MCP connector](https://glama.ai/mcp/connectors/io.github.jakehandy/tavern/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jakehandy/tavern)
   🔐 - Tabletop RPG campaigns: session journals, a wiki, maps, character sheets and a combat tracker for your TTRPG group.
