@@ -1,0 +1,10 @@
+name = "SEPA Validator"
+vendor = "Bobook Limited"
+endpoint = "https://checksepa.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://checksepa.com/docs#mcp"
+category = "business"
+blurb = "Validates SEPA pain.001 and pain.008 files and camt.053/054 statements against the ISO 20022 schemas."
+official = true
+maintainer = false
