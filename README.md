@@ -4857,7 +4857,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔑 - Human-agent interface for projects: you prioritize and decide, your AI agents execute.
 - [Pizza Developer](https://pizzadeveloper.com) `https://pizzadeveloper.com/api/mcp`
   [![Pizza Developer MCP connector](https://glama.ai/mcp/connectors/com.pizzadeveloper/pizzadeveloper/badges/score.svg)](https://glama.ai/mcp/connectors/com.pizzadeveloper/pizzadeveloper)
-  🔐 - Work management for AI agents: plan Ideas, Batches and Works, keep context, ship Deliveries.
+  🔐 - Work management for AI agents: plan Ideas, Batches and Works, keep context, ship Deliveries. 
+- [RoadmapHero](https://roadmaphero.com/en/developers) `https://app.roadmaphero.com/mcp`
+  [![RoadmapHero MCP connector](https://glama.ai/mcp/connectors/com.roadmaphero/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.roadmaphero/mcp)
+  🔐 - Product roadmap, backlog, OKRs, decisions and customer feedback: read and update them with the member's own rights.
 - [Stellary](https://stellary.co) `https://api.stellary.co/mcp`
   [![Stellary MCP connector](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management)
   🔐 - Project boards, a cockpit and governed agent missions.
