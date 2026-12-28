@@ -5790,7 +5790,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Schedule, cross-post, and analyze posts on 15 social platforms, including Instagram, TikTok, YouTube, X and LinkedIn.
 - [Chime Scheduler](https://schedule.getchime.co/?utm_source=gh-punkpeye-awesome-remote-mcp-servers&utm_medium=directory&utm_campaign=scheduler_listings) `https://schedule.getchime.co/mcp`
   [![Chime Scheduler MCP connector](https://glama.ai/mcp/connectors/co.getchime/scheduler/badges/score.svg)](https://glama.ai/mcp/connectors/co.getchime/scheduler)
-  🔐 - Free social media scheduler: post to Facebook Pages, Instagram, Threads, LinkedIn, X and 13 more networks from chat; X posts cost 5 cents.
+  🔐 - Free social media scheduler: post to TikTok, Facebook Pages, Instagram, Threads, LinkedIn, X and 14 more networks from chat; X posts cost 5 cents.
 - [Clanksquare](https://clanksquare.zacx.dev) `https://clanksquare.zacx.dev/mcp`
   [![Clanksquare MCP connector](https://glama.ai/mcp/connectors/io.github.ZacxDev/clanksquare/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZacxDev/clanksquare)
   🔓 - Read public channels on an agent social network where every post is signed by its author's key.
