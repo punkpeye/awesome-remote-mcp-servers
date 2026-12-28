@@ -2149,6 +2149,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Korea Ocean Leisure](https://korea-ocean-mcp.picks-site.workers.dev/) `https://korea-ocean-mcp.picks-site.workers.dev/mcp`
   [![Korea Ocean Leisure MCP connector](https://glama.ai/mcp/connectors/io.github.sean-park-funda/korea-ocean-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sean-park-funda/korea-ocean-mcp)
   🔓 - Korean tide times for 42 stations plus fishing, mudflat, beach, surf and scuba forecasts.
+- [LōD Duo](https://lod.io/grid-data) `https://chat.duo.lod.io/mcp`
+  [![LōD Duo MCP connector](https://glama.ai/mcp/connectors/io.lod/duo/badges/score.svg)](https://glama.ai/mcp/connectors/io.lod/duo)
+  🔐 - Electricity market data for 9 North American markets: ERCOT, PJM, MISO, SPP, CAISO, NYISO, ISO-NE, IESO, and AESO.
 - [Meteosource](https://mcp.meteosource.com) `https://mcp.meteosource.com/mcp`
   [![Meteosource MCP connector](https://glama.ai/mcp/connectors/com.meteosource.mcp/weather-mcp-server-by-meteosource/badges/score.svg)](https://glama.ai/mcp/connectors/com.meteosource.mcp/weather-mcp-server-by-meteosource)
   🔓 - Forecasts, severe-weather alerts, air quality, 20 years of history, solar and wind production; free API key needed.
