@@ -3778,6 +3778,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎯 <a name="marketing"></a>Marketing
 
+- [RankInPublic](https://rankinpublic.xyz) `https://rankinpublic.xyz/api/mcp`
+  🔓 - Submit SaaS, AI tools, and indie products to the RankInPublic launch directory (DR 55) with zero auth, and verify a homepage badge or social mention for a permanent free dofollow backlink.
+
 - [402registry](https://402registry.com) `https://402registry.com/mcp`
   [![402registry MCP connector](https://glama.ai/mcp/connectors/com.402registry/402registry/badges/score.svg)](https://glama.ai/mcp/connectors/com.402registry/402registry)
   🔓 - Can AI crawlers see a website: free lookup of its last dated verdict; a new check is paid with x402 in USDC on Base.
