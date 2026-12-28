@@ -1,0 +1,10 @@
+name = "Eventtia MCP"
+vendor = "Eventtia"
+endpoint = "https://connect-mcp.eventtia.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.eventtia.com/mcp-server/"
+category = "business"
+blurb = "Creates Eventtia events and sessions, registers attendees, and checks check-ins and payments."
+official = true
+maintainer = false
