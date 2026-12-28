@@ -1817,6 +1817,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CartViral](https://cartviral.com/mcp) `https://app.cartviral.com/mcp`
   [![CartViral MCP connector](https://glama.ai/mcp/connectors/com.cartviral/cartviral/badges/score.svg)](https://glama.ai/mcp/connectors/com.cartviral/cartviral)
   🔐 - Import store products, generate TikTok and Reels product clips, get download links, join brand affiliate offers.
+- [CheckedPromo](https://checkedpromo.com/feed/#mcp) `https://checkedpromo.com/mcp`
+  [![CheckedPromo MCP connector](https://glama.ai/mcp/connectors/com.checkedpromo/checkedpromo/badges/score.svg)](https://glama.ai/mcp/connectors/com.checkedpromo/checkedpromo)
+  🔓 - Find promo codes verified daily at real checkouts by merchant and report whether a code worked.
 - [China Sourcing Audit](https://lu7897859-tech.github.io/doors/sourcing-audit/) `https://x402-stable-door.lu7897859.workers.dev/mcp`
   [![China Sourcing Audit MCP connector](https://glama.ai/mcp/connectors/io.github.lu7897859-tech/china-sourcing-audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lu7897859-tech/china-sourcing-audit)
   🔓 - Verify Chinese suppliers before paying: fake factories, badge fraud, hijacked payments.
