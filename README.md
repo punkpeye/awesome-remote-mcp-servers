@@ -201,6 +201,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hubris](https://hubris.pw) `https://api.hubris.pw/mcp`
   [![Hubris MCP connector](https://glama.ai/mcp/connectors/pw.hubris.api/hubris/badges/score.svg)](https://glama.ai/mcp/connectors/pw.hubris.api/hubris)
   🔐 - Catalogue of 500+ LLMs with ruble pricing, account balance, and OpenAI-compatible chat completions.
+- [WebhookGuard x402](https://webhookguard.psyverse.fun) `https://webhookguard.psyverse.fun/mcp`
+  [![WebhookGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/webhookguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/webhookguard-x402)
+  🔓 - Deterministic sub-5ms Stripe, GitHub & Svix webhook firewall catching forged signatures, timing attacks, raw-body corruption, replay double-credits, and outbound SSRF; paid endpoints via x402.
 - [Hydracept](https://hydracept.com) `https://api.hydracept.com/mcp/compact`
   [![Hydracept MCP connector](https://glama.ai/mcp/connectors/com.hydracept/hydracept/badges/score.svg)](https://glama.ai/mcp/connectors/com.hydracept/hydracept)
   🔓 - Discover capabilities without a key; an API key is needed to run jobs, with quotes, receipts, artifacts and BYOK.
