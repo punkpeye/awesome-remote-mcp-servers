@@ -1,0 +1,10 @@
+name = "Sofia"
+vendor = "BADJI DIGITAL SERVICES"
+endpoint = "https://mcp.sofia-post.com"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/badjilounes/sofia-mcp"
+category = "business"
+blurb = "Selects media, drafts social posts, schedules publication and retrieves performance metrics for connected business accounts."
+official = true
+maintainer = false
