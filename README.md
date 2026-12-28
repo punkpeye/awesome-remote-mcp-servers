@@ -1650,7 +1650,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search SMSPVA API guides and code examples for Activation V2, Rental and Private Email in English, Spanish and Chinese.
 - [Snapp](https://snappai.co/connect) `https://snappai.co/mcp`
   [![Snapp MCP connector](https://glama.ai/mcp/connectors/io.github.savaskalkan/snapp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.savaskalkan/snapp)
-  🔐 - Build native iOS and Android apps, websites and games from a description, then change, share and restore them.
+  🔐 - Build native iOS and Android apps, websites and games by chat, then publish to both stores from Snapp in one tap.
 - [Software Sausage](https://softwaresausage.com/mcp) `https://softwaresausage.com/api/mcp`
   [![Software Sausage MCP connector](https://glama.ai/mcp/connectors/io.github.pinkpwningclub/recipes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pinkpwningclub/recipes)
   🔓 - Search independent software and read-only agent workflows with roles, checks and safety boundaries.
