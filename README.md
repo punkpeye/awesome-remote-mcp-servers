@@ -14,7 +14,10 @@ Looking for servers you run yourself? See [awesome-mcp-servers](https://github.c
 
 * [What is a remote MCP server?](#what-is-a-remote-mcp-server)
 * [How to connect](#how-to-connect)
-* [Legend](#legend)
+* [Legend](#legend- [RAQIM](https://raqim.pro) `https://raqim.pro/mcp`
+  [![RAQIM MCP connector](https://glama.ai/mcp/connectors/pro.raqim/raqim/badges/score.svg)](https://glama.ai/mcp/connectors/pro.raqim/raqim)
+  🔐 - Shared project memory, brand voice rules, and Zaviya editorial angles across ChatGPT, Claude, and Gemini.
+)
 * [Servers](#servers)
 * [Community](#community)
 * [Contributing](#contributing)
