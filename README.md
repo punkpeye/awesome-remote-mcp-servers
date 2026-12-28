@@ -3389,6 +3389,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [InterviewChamp.AI Interview Prep](https://interviewchamp.ai/prep-app) `https://interviewchamp.ai/mcp/agent`
+  🔓 - Free, read-only interview prep MCP server (9 tools, zero auth): reported company questions, coding & system design banks, STAR rubric scoring, resume keyword matching, mock interviews, live tech jobs, and hiring market benchmarks.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
