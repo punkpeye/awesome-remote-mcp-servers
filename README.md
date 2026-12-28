@@ -6714,6 +6714,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QuillHub](https://quillhub.ai/en/help/mcp-claude-cursor) `https://mcp.quillhub.ai/mcp`
   [![QuillHub MCP connector](https://glama.ai/mcp/connectors/ai.quillhub/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.quillhub/mcp)
   🔐 - Search meeting transcripts, pull decisions and action items, and transcribe files and links.
+- [RANIA Remote Pilot](https://rania.app) `https://rania.app/mcp`
+  [![RANIA Remote Pilot MCP connector](https://glama.ai/mcp/connectors/app.rania/remote-pilot/badges/score.svg)](https://glama.ai/mcp/connectors/app.rania/remote-pilot)
+  🔐 - Work with files, Word, Excel and PDF documents, and apps on Windows PCs you link and control.
 - [Remote Impact Jobs](https://remoteimpact.org/developers/) `https://remoteimpact.org/mcp/`
   [![Remote Impact Jobs MCP connector](https://glama.ai/mcp/connectors/org.remoteimpact/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/org.remoteimpact/jobs)
   🔓 - Search remote jobs at climate, global health, AI safety and other impact organizations by country, level and pay.
