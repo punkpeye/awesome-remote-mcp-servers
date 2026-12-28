@@ -5793,6 +5793,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MCP Drift Observatory](https://github.com/mikerawsonnz/mcp-drift-observatory#readme) `https://drift.getvda.ai/mcp`
   [![MCP Drift Observatory MCP connector](https://glama.ai/mcp/connectors/ai.getvda/integration-agent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getvda/integration-agent)
   🔓 - Tells you if a public MCP server's declared tools changed since you approved it, from a daily crawl.
+- [MCP Server Trust Oracle](https://mcptrust.northstarventurestudio.com/) `https://mcptrust.northstarventurestudio.com/mcp`
+  [![MCP Server Trust Oracle MCP connector](https://glama.ai/mcp/connectors/io.github.northstar-venture-studio/mcp-trust-oracle/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.northstar-venture-studio/mcp-trust-oracle)
+  🔓 - Verify MCP server identity, tools/list schema drift, and mcp.json configs with Ed25519-signed verdicts.
 - [MCPShield](https://mcpshield.dev/about) `https://mcpshield.dev/mcp`
   [![MCPShield MCP connector](https://glama.ai/mcp/connectors/dev.mcpshield/mcpshield/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mcpshield/mcpshield)
   🔓 - Scan remote MCP servers for tool-poisoning and prompt injection, audit A2A/MCP security, and route live x402 agents.
