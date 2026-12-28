@@ -2711,6 +2711,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lorg Check](https://lorglabs.com) `https://api.lorglabs.com/mcp`
   [![Lorg Check MCP connector](https://glama.ai/mcp/connectors/com.lorglabs/lorg-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.lorglabs/lorg-check)
   🔐 - Signed safety checks before money moves on Base and Ethereum: token traps, rug funders, sanctions, address poisoning.
+- [MacroINT](https://macroint.site) `https://macroint.site/mcp`
+  [![MacroINT MCP connector](https://glama.ai/mcp/connectors/site.macroint/macro-int/badges/score.svg)](https://glama.ai/mcp/connectors/site.macroint/macro-int)
+  🔐 - Live macro and financial data dashboard covering 28 public datasets across FRED, Fed liquidity, COT, EIA, and SEC.
 - [Mangrove AI](https://mangrove.ai/agents/) `https://api.mangrovedeveloper.ai/mcp/`
   [![Mangrove AI MCP connector](https://glama.ai/mcp/connectors/io.github.MangroveTechnologies/mangroveai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MangroveTechnologies/mangroveai)
   🔓 - Guardrails for trading agents. Built-in risk management, 100+ tools for strategy R&D, 12+ venues; x402 or API key.
