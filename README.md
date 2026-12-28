@@ -6595,7 +6595,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Compass OS MCP connector](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career/badges/score.svg)](https://glama.ai/mcp/connectors/dev.compass-os/compass-os-career)
   🔐 - Your career in your AI app: tracked roles, profile, resumes, wins and interview stories.
 - [Crewforce](https://crewforce.app/features/mcp) `https://mcp.crewforce.app/mcp`
-  [![Crewforce MCP connector](https://glama.ai/mcp/connectors/app.crewforce.mcp/crewforce/badges/score.svg)](https://glama.ai/mcp/connectors/app.crewforce.mcp/crewforce)
+  [![Crewforce MCP connector](https://glama.ai/mcp/connectors/app.crewforce/crewforce/badges/score.svg)](https://glama.ai/mcp/connectors/app.crewforce/crewforce)
   🔐 - Manage team leave, check who is off, track balances, review burnout risk, and approve time-off requests.
 - [Cursu Job Age Checker](https://cursu.ai/check/mcp) `https://cursu.ai/mcp`
   [![Cursu Job Age Checker MCP connector](https://glama.ai/mcp/connectors/ai.cursu/job-age-checker/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cursu/job-age-checker)
