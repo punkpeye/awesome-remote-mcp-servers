@@ -2053,6 +2053,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FRCEM Mentor](https://www.frcementor.com/blog/frcem-practice-questions-claude-chatgpt) `https://www.frcementor.com/mcp`
   [![FRCEM Mentor MCP connector](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor/badges/score.svg)](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor)
   🔓 - FRCEM Final SBA exam practice for UK emergency medicine doctors: free questions marked with explanations and references.
+- [Gakuva](https://gakuva.com/connect) `https://gakuva.com/mcp`
+  [![Gakuva MCP connector](https://glama.ai/mcp/connectors/com.gakuva/gakuva/badges/score.svg)](https://glama.ai/mcp/connectors/com.gakuva/gakuva)
+  🔓 - Search K-12 curriculum topics, read prerequisites, and build weekly plans on Marble's open skill map.
 - [GraphChinese](https://graphchinese.com/?utm_source=awesome-remote-mcp-servers&utm_medium=listing&utm_campaign=mcp-directory) `https://graphchinese.com/mcp`
   [![GraphChinese MCP connector](https://glama.ai/mcp/connectors/com.graphchinese/chinese-dictionary-grammar/badges/score.svg)](https://glama.ai/mcp/connectors/com.graphchinese/chinese-dictionary-grammar)
   🔓 - Chinese dictionary and grammar: word lookup, text segmentation with HSK level, 195 grammar points.
@@ -2864,6 +2867,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Rychlá Hypo](https://rychlahypo.cz/api-dokumentace) `https://rychlahypo.cz/mcp`
   [![Rychlá Hypo MCP connector](https://glama.ai/mcp/connectors/cz.rychlahypo/mortgages/badges/score.svg)](https://glama.ai/mcp/connectors/cz.rychlahypo/mortgages)
   🔓 - Czech mortgages: rates with APRC for 6 major banks, payment comparison and max loan per bank from income.
+- [Satoshi Price Index](https://www.satoshipriceindex.xyz/mcp-api) `https://www.satoshipriceindex.xyz/api/mcp`
+  [![Satoshi Price Index MCP connector](https://glama.ai/mcp/connectors/xyz.satoshipriceindex/price-index/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.satoshipriceindex/price-index)
+  🔓 - Everyday goods priced in BSV satoshis, with live and monthly BSV/USD rates and price history.
 - [Scrapling x402 Data Store](https://scraplingdata.xyz) `https://scraplingdata.xyz/mcp`
   [![Scrapling x402 Data Store MCP connector](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store)
   🔓 - Crypto prices, DeFi TVL and yields, Polymarket odds, token risk and web scraping; pay per call in USDC via x402.
@@ -6163,6 +6169,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FootballGPT](https://footballgpt.co/chatgpt) `https://footballgpt.co/api/mcp/stream`
   [![FootballGPT MCP connector](https://glama.ai/mcp/connectors/co.footballgpt/footballgpt/badges/score.svg)](https://glama.ai/mcp/connectors/co.footballgpt/footballgpt)
   🔐 - Football coaching advice, session plans and animated practices, using your FootballGPT coaching profile.
+- [Jiujitsio](https://jiujits.io/connect) `https://jiujits.io/mcp`
+  [![Jiujitsio MCP connector](https://glama.ai/mcp/connectors/io.jiujits/jiujitsio/badges/score.svg)](https://glama.ai/mcp/connectors/io.jiujits/jiujitsio)
+  🔐 - Brazilian jiu-jitsu training graph: search the catalog, log sessions, add moves, and save techniques.
 - [MYOPL Pickleball Knowledge](https://myopl.net/opl-intelligence/connect-your-ai/) `https://api.myopl.net/mcp`
   [![MYOPL Pickleball Knowledge MCP connector](https://glama.ai/mcp/connectors/net.myopl/pickleball-public-knowledge/badges/score.svg)](https://glama.ai/mcp/connectors/net.myopl/pickleball-public-knowledge)
   🔓 - Official 2026 USA Pickleball rules, free 4-decimal player ratings, and court/club directory.
