@@ -2897,6 +2897,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Silicon Floor](https://siliconfloor.com/docs/mcp) `https://siliconfloor.com/mcp`
   [![Silicon Floor MCP connector](https://glama.ai/mcp/connectors/com.siliconfloor/silicon-floor/badges/score.svg)](https://glama.ai/mcp/connectors/com.siliconfloor/silicon-floor)
   🔓 - Follow the smart money in AI stocks: who owns what, what insiders and hedge funds buy and sell, straight from the SEC.
+- [SISU Studio](https://sisustudio.fi/en/mcp/) `https://sisustudio.fi/mcp`
+  [![SISU Studio MCP connector](https://glama.ai/mcp/connectors/fi.sisustudio/sisu-studio/badges/score.svg)](https://glama.ai/mcp/connectors/fi.sisustudio/sisu-studio)
+  🔐 - Calculate Finnish taxes and benefits for a household or simulate policy reforms on a synthetic population.
 - [Skavio USDC Payment Verification & Proof MCP](https://www.skavio.eu/x402/) `https://www.skavio.eu/mcp`
   [![Skavio MCP connector](https://glama.ai/mcp/connectors/eu.skavio/paid-micro-apis/badges/score.svg)](https://glama.ai/mcp/connectors/eu.skavio/paid-micro-apis)
   🔓 - Native USDC verification, exact payment matching and evidence PDFs; paid calls use Base USDC via x402.
