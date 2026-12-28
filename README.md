@@ -6483,6 +6483,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Schengen Counter](https://schengencounter.com/mcp/) `https://mcp.schengencounter.com/mcp`
   [![Schengen Counter MCP connector](https://glama.ai/mcp/connectors/com.schengencounter/schengen-counter/badges/score.svg)](https://glama.ai/mcp/connectors/com.schengencounter/schengen-counter)
   🔓 - Schengen 90/180 days used and left, earliest legal re-entry date and ETIAS check; stateless, nothing stored.
+- [Seoul Skin Tour](https://seoulskintour.com/en/) `https://seoulskintour.com/mcp/guest`
+  [![Seoul Skin Tour MCP connector](https://glama.ai/mcp/connectors/com.seoulskintour/seoul-skin-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.seoulskintour/seoul-skin-prices)
+  🔓 - Seoul skin clinic prices from the clinics' own pages, treatment guides and trip cost estimates for visitors.
 - [SkyAccess](https://skyaccess.com) `https://mcp.skyaccess.com/mcp`
   [![SkyAccess MCP connector](https://glama.ai/mcp/connectors/com.skyaccess/skyaccess/badges/score.svg)](https://glama.ai/mcp/connectors/com.skyaccess/skyaccess)
   🔓 - Private jet empty legs: search live flights, check one by id, get booking links and charter price estimates.
