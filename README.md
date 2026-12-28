@@ -8,7 +8,7 @@
 
 <sup><a href="https://glama.ai/advertise">Ad</a></sup>
 
-A curated list of remote [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) servers — hosted endpoints you connect to over a URL. No install, no runtime, no local process.h
+A curated list of remote [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) servers — hosted endpoints you connect to over a URL. No install, no runtime, no local process.
 
 Looking for servers you run yourself? See [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers).
 
@@ -1763,6 +1763,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🛒 <a name="e-commerce"></a>E-Commerce
 
+- [RecallCheck](https://vermillion-salmiakki-e0e6ad.netlify.app/) `https://vermillion-salmiakki-e0e6ad.netlify.app/recallcheck/mcp`
+  [![RecallCheck MCP connector](https://glama.ai/mcp/connectors/io.github.usgrowthoffers/recallcheck/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usgrowthoffers/recallcheck)
+  🔓 - Check whether a product has been recalled by the CPSC, FDA or NHTSA, and get the remedy and next steps.
 - [3Descu](https://quote.3descu.com/) `https://zzamnvhadwibvafqcfpd.supabase.co/functions/v1/mcp`
   [![3Descu MCP connector](https://glama.ai/mcp/connectors/io.github.cadi27tech/3descu-quote/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cadi27tech/3descu-quote)
   🔓 - Quote FDM and SLA 3D printing from an ISO 9001:2015 certified EU factory; measures public STL or OBJ links.
@@ -2204,6 +2207,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💰 <a name="finance"></a>Finance
 
+- [D&D Invoice Audit](https://gleeful-dusk-acd26b.netlify.app/) `https://vermillion-salmiakki-e0e6ad.netlify.app/dd-audit/mcp`
+  [![D&D Invoice Audit MCP connector](https://glama.ai/mcp/connectors/io.github.usgrowthoffers/dd-audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usgrowthoffers/dd-audit)
+  🔓 - Audit demurrage and detention invoices against FMC 46 CFR Part 541, with cited findings for each charge.
+- [OffRent](https://vermillion-salmiakki-e0e6ad.netlify.app/) `https://vermillion-salmiakki-e0e6ad.netlify.app/offrent/mcp`
+  [![OffRent MCP connector](https://glama.ai/mcp/connectors/io.github.usgrowthoffers/offrent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usgrowthoffers/offrent)
+  🔓 - Track tenant rent-offset credits against U.S. state repair-and-deduct laws, with an evidence ledger for every entry.
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
   🔓 - UK CIS calculators: deductions, filing deadlines, late return penalties, gross payment test and verification.
@@ -3653,6 +3662,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Agents buy what search can't find: measured knowledge and data its sellers hold the rights to, paid via x402.
 
 ### ⚖️ <a name="legal"></a>Legal
+
+- [ClearToAct](https://vermillion-salmiakki-e0e6ad.netlify.app/) `https://vermillion-salmiakki-e0e6ad.netlify.app/cleartoact/mcp`
+  [![ClearToAct MCP connector](https://glama.ai/mcp/connectors/io.github.usgrowthoffers/cleartoact/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usgrowthoffers/cleartoact)
+  🔓 - Screen parties against OFAC sanctions lists and export-control rules before you act, with cited matches.
 - [Abmahnexperte.de](https://abmahnexperte.de/) `https://mein.abmahnexperte.de/mcp`
   [![Abmahnexperte.de MCP connector](https://glama.ai/mcp/connectors/de.abmahnexperte/abmahnung/badges/score.svg)](https://glama.ai/mcp/connectors/de.abmahnexperte/abmahnung)
   🔓 - Guides on German Abmahnungen (cease and desist letters); a form passes yours to a lawyer for a free first assessment.
