@@ -1756,6 +1756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool for Website Styles](https://pagespool.com) `https://api.pagespool.com/mcp/dembrandt/`
+  [![Pagespool for Website Styles MCP connector](https://glama.ai/mcp/connectors/com.pagespool/website-styles/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/website-styles)
+  🔐 - The design of any public website: colors, fonts, spacing, buttons and logo, measured in a browser.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
