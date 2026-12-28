@@ -3120,6 +3120,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
 
+- [ZeroTerm](https://www.zeroterm.com) `https://www.zeroterm.com/mcp`
+  [![ZeroTerm MCP connector](https://glama.ai/mcp/connectors/com.zeroterm/zeroterm/badges/score.svg)](https://glama.ai/mcp/connectors/com.zeroterm/zeroterm)
+  🔓 - Zero-JS financial data terminal with 20 free public SEC EDGAR, US Treasury, FRED, ETF, quant & global markets tools plus 4 stateless BYOK live market tools.
+
 ### 🍽️ <a name="food--dining"></a>Food & Dining
 
 - [Agent Chef](https://agentchef.net) `https://agentchef.net/mcp`
