@@ -130,6 +130,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AIsa](https://aisa.one) `https://mcp.aisa.one/mcp`
   [![AIsa MCP connector](https://glama.ai/mcp/connectors/one.aisa/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/one.aisa/mcp)
   🔐 - One key for 950+ SEO, finance, social, search and sales APIs, with a spend cap on each call.
+- [Agent Data Edge](https://x402-agent-data-edge.omerblau.workers.dev) `https://x402-agent-data-edge.omerblau.workers.dev/mcp`
+  [![Agent Data Edge MCP connector](https://glama.ai/mcp/connectors/io.github.omerblau/x402-agent-data-edge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omerblau/x402-agent-data-edge)
+  🔓 - 26 real-time web, SEO, B2B lead enrichment, SEC EDGAR, and Base DeFi tools via Streamable HTTP MCP (free sample_hn + 25 x402 Base USDC / RapidAPI endpoints).
 - [Agent Deals](https://agent-deals.gm-tools.workers.dev) `https://agent-deals.gm-tools.workers.dev/mcp`
   [![Agent Deals MCP connector](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/agent-deals/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/agent-deals)
   🔓 - Find the cheapest working x402 API for a task among 13,000+ health-checked services; pay per call in USDC on Base.
