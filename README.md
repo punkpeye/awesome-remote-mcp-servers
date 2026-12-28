@@ -3519,7 +3519,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - One memory for you and your AI agents: your notes, rules and projects follow you across machines, AI apps and agents.
 - [Kylrix](https://kylrix.tech) `https://kylrix.tech/mcp`
   [![Kylrix MCP connector](https://glama.ai/mcp/connectors/io.github.nathfavour/kylrix/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nathfavour/kylrix)
-  🔐 - Persistent memory, ideas, goals, forms, flows, chats and a client-encrypted secrets vault for AI agents.
+  🔓 - Persistent memory, ideas, goals, forms, flows, chats and a client-encrypted secrets vault for AI agents.
 - [Lochless](https://lochless.io) `https://api.lochless.io/mcp`
   [![Lochless MCP connector](https://glama.ai/mcp/connectors/io.lochless/lochless/badges/score.svg)](https://glama.ai/mcp/connectors/io.lochless/lochless)
   🔐 - Every match, not the top 10: searches your documents and returns each relevant one, with quotes.
