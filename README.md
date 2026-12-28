@@ -5772,6 +5772,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [IP99](https://ip99.com/) `https://ip99.com/mcp`
   [![IP99 MCP connector](https://glama.ai/mcp/connectors/com.ip99/ip99/badges/score.svg)](https://glama.ai/mcp/connectors/com.ip99/ip99)
   🔓 - IP risk and geolocation lookup where every verdict carries the age of its evidence.
+- [ipnet.coffee](https://ipnet.coffee/en/api) `https://ipnet.coffee/mcp`
+  [![ipnet.coffee MCP connector](https://glama.ai/mcp/connectors/coffee.ipnet/ip-check/badges/score.svg)](https://glama.ai/mcp/connectors/coffee.ipnet/ip-check)
+  🔓 - IP type, blacklists, purity score, and whether Claude, ChatGPT or Gemini suit that network.
 - [ISMS Copilot](https://www.ismscopilot.com/mcp?ref=awesome-remote) `https://account.ismscopilot.com/v1/account/mcp`
   [![ISMS Copilot MCP connector](https://glama.ai/mcp/connectors/io.github.tristanroth1/ismscopilot-account/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tristanroth1/ismscopilot-account)
   🔐 - The compliance specialist your AI calls: ISO 27001, SOC 2, GDPR, NIS 2, DORA and more.
