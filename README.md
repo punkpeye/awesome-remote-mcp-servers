@@ -6127,7 +6127,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Results, fixtures, tables, goal timing and season projections for 93 football leagues, lower divisions included.
 - [FootballOddsAPI](https://footballoddsapi.com) `https://footballoddsapi.com/mcp`
   [![FootballOddsAPI MCP connector](https://glama.ai/mcp/connectors/com.footballoddsapi/odds/badges/score.svg)](https://glama.ai/mcp/connectors/com.footballoddsapi/odds)
-  🔓 - Prematch and live football odds from 24 feeds, value bets, arbitrages, odds history and match stats.
+  🔓 - Prematch and live football odds from 25+ feeds, value bets, arbitrages, odds history and match stats.
 - [Padel Expert Lab](https://padelexpertlab.com/connecteur-ia/) `https://padelexpertlab.com/api/mcp/`
   [![Padel Expert Lab MCP connector](https://glama.ai/mcp/connectors/com.padelexpertlab/raquettes/badges/score.svg)](https://glama.ai/mcp/connectors/com.padelexpertlab/raquettes)
   🔓 - Padel racket picks by player profile, search and side-by-side brand specs for France and Belgium, in French.
