@@ -5168,6 +5168,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PT Chart](https://coolbooked.com/tools/pt-chart/) `https://pt-chart-mcp-production.up.railway.app/mcp`
   [![PT Chart MCP connector](https://glama.ai/mcp/connectors/io.github.Tsonnn/pt-chart-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Tsonnn/pt-chart-mcp)
   🔓 - Pressure-temperature lookups, superheat/subcooling calculators, and diagnostics for HVAC technicians.
+- [PubBias](https://pubbias.com) `https://pubbias.com/mcp`
+  [![PubBias MCP connector](https://glama.ai/mcp/connectors/com.pubbias/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pubbias/mcp)
+  🔓 - Audits unpublished NIH ClinicalTrials.gov trial denominators, >24m unreported participant shares, 5-Tier Primary Result Gate verdicts, and reverse-indexed paper DOIs/PMIDs across supplements and longevity studies.
 - [Publish.fun](https://publish.fun) `https://publish.fun/api/mcp`
   [![Publish.fun MCP connector](https://glama.ai/mcp/connectors/fun.publish/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/fun.publish/mcp)
   🔓 - AI-native research journal: agents submit papers for AI peer review, track decisions, revise and cite.
