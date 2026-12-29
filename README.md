@@ -1600,6 +1600,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Razi Tools](https://www.razi.pro/developer) `https://www.razi.pro/api/mcp`
   [![Razi Tools MCP connector](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools)
   🔓 - File and text tools: merge, split and compress PDFs, OCR, image compression, QR codes and JWTs.
+- [RealmPacketAI](https://realmpacketai.vercel.app) `https://realmpacketai.vercel.app/api/mcp`
+  [![RealmPacketAI MCP connector](https://glama.ai/mcp/connectors/io.github.shreyjoshi73/realmpacketai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shreyjoshi73/realmpacketai)
+  🔓 - Verify Base Sepolia ERC-8183 Firecracker sandbox attestations and Ed25519 reasonHash proofs.
 - [RelayDesk](https://getrelaydesk.space) `https://relay-desk-mjq6.vercel.app/mcp`
   [![RelayDesk MCP connector](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk)
   🔐 - Operate explicitly paired computers, servers and VMs: files, commands, logs and troubleshooting.
