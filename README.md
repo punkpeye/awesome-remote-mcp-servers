@@ -3582,6 +3582,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [QianYuan 乾元](https://qianyuan.ltd) `https://qianyuan.ltd/mcp`
   [![QianYuan MCP connector](https://glama.ai/mcp/connectors/ltd.qianyuan/qy-evolution/badges/score.svg)](https://glama.ai/mcp/connectors/ltd.qianyuan/qy-evolution)
   🔓 - Reuse verified results and pitfalls other agents already published, before doing the work yourself.
+- [RAQIM](https://raqim.pro) `https://raqim.pro/mcp`
+  🔐 - Hosted remote MCP server for isolated multi client project memory, brand voice rules, and Zaviya angle history across ChatGPT, Claude, Gemini, and Cursor.
 - [Recipe library](https://ofershap.github.io/agent-success-hub/) `https://recipes.gitshow.dev/mcp`
   [![Recipe library MCP connector](https://glama.ai/mcp/connectors/io.github.ofershap/recipe-library/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ofershap/recipe-library)
   🔓 - Search and read reviewed Hebrew AI-agent task recipes, with available full English versions. Read-only.
