@@ -2933,6 +2933,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StartupPerks](https://startupperks.co/mcp-server) `https://startupperks.co/mcp`
   [![StartupPerks MCP connector](https://glama.ai/mcp/connectors/co.startupperks/startup-perks/badges/score.svg)](https://glama.ai/mcp/connectors/co.startupperks/startup-perks)
   🔓 - Rank the startup credits, perks and deals a company qualifies for across 1,000+ programs, each with sourced terms.
+- [StashGamma EOD Stock Data](https://www.stashgamma.com/mcp-stock-data-api) `https://www.stashgamma.com/api/dataapi/mcp`
+  [![StashGamma EOD Stock Data MCP connector](https://glama.ai/mcp/connectors/com.stashgamma/eod-stock-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.stashgamma/eod-stock-data)
+  🔑 - End-of-day OHLCV for U.S. stocks (15 years, daily to yearly bars), QQQ options analysis and a portfolio list.
 - [Stock Bloc](https://stockbloc.ai.studio) `https://stockbloc.ai.studio/api/mcp/rpc`
   [![Stock Bloc MCP connector](https://glama.ai/mcp/connectors/studio.ai.stockbloc/stock-bloc/badges/score.svg)](https://glama.ai/mcp/connectors/studio.ai.stockbloc/stock-bloc)
   🔓 - Financial market data, SEC/13F intelligence, and quant scores via MCP; $0.01–$0.35/call in USDC on Base via x402 v2.
