@@ -1,0 +1,9 @@
+name = "TinyFish"
+vendor = "TinyFish"
+endpoint = "https://agent.tinyfish.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.tinyfish.ai/mcp-integration"
+category = "search"
+blurb = "Live web search, page content fetch, and browser automation for dynamic websites."
+official = true
