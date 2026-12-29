@@ -4212,7 +4212,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WebAsk](https://webask.io/) `https://mcp.webask.io/mcp/v1`
   [![WebAsk MCP connector](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp)
   🔑 - Create surveys and quizzes, manage responses, and generate reports from AI assistants.
-- [wecantrack](https://wecantrack.com/mcp) `https://app.wecantrack.com/mcp`
+- [wecantrack](https://wecantrack.com/mcp/?utm_source=awesome-mcp&utm_medium=ai-directory&utm_campaign=mcp-listing) `https://app.wecantrack.com/mcp`
   [![wecantrack MCP connector](https://glama.ai/mcp/connectors/com.wecantrack/wecantrack/badges/score.svg)](https://glama.ai/mcp/connectors/com.wecantrack/wecantrack)
   🔐 - Read-only affiliate earnings, sales, clicks, sessions and ad profitability across 450+ affiliate networks.
 - [Wrendex](https://wrendex.com) `https://app.wrendex.com/mcp`
