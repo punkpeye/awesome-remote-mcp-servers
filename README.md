@@ -2936,6 +2936,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stock Bloc](https://stockbloc.ai.studio) `https://stockbloc.ai.studio/api/mcp/rpc`
   [![Stock Bloc MCP connector](https://glama.ai/mcp/connectors/studio.ai.stockbloc/stock-bloc/badges/score.svg)](https://glama.ai/mcp/connectors/studio.ai.stockbloc/stock-bloc)
   🔓 - Financial market data, SEC/13F intelligence, and quant scores via MCP; $0.01–$0.35/call in USDC on Base via x402 v2.
+- [StockChat](https://stockchat.sh/mcp) `https://stockchat.sh/mcp/v1`
+  [![StockChat MCP connector](https://glama.ai/mcp/connectors/sh.stockchat/stockchat/badges/score.svg)](https://glama.ai/mcp/connectors/sh.stockchat/stockchat)
+  🔑 - Read-only US equity research & SEC EDGAR data across 5,900+ stocks: 13F ownership, Form 4 insiders, 8-K catalysts, analyst scorecards, earnings reactions, charts, market regime and SQL.
 - [StockPortfolio.pro](https://www.stockportfolio.pro/api) `https://www.stockportfolio.pro/mcp`
   [![StockPortfolio.pro MCP connector](https://glama.ai/mcp/connectors/pro.stockportfolio/stock-portfoliopro/badges/score.svg)](https://glama.ai/mcp/connectors/pro.stockportfolio/stock-portfoliopro)
   🔓 - Limited keyless US stock research: SEC financials, filings, comparisons, screens, fund profiles and sourced answers.
