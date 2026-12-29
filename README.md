@@ -3508,6 +3508,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HAIDAA](https://haidaa.com/mcp) `https://mcp.haidaa.com/mcp`
   [![HAIDAA MCP connector](https://glama.ai/mcp/connectors/com.haidaa.mcp/haidaa/badges/score.svg)](https://glama.ai/mcp/connectors/com.haidaa.mcp/haidaa)
   🔓 - Search signed scientific claims, methods, provenance, contradictions, retractions, and admission receipts.
+- [HoverNotes](https://hovernotes.app) `https://hovernotes.app/mcp`
+  [![HoverNotes MCP connector](https://glama.ai/mcp/connectors/app.hovernotes/hovernotes/badges/score.svg)](https://glama.ai/mcp/connectors/app.hovernotes/hovernotes)
+  🔐 - Read, write and organise notes pinned to web pages, with step-by-step guides, canvases and team sharing.
 - [Hugging Face](https://huggingface.co) `https://huggingface.co/mcp`
   [![Hugging Face MCP connector](https://glama.ai/mcp/connectors/co.huggingface/hf-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/co.huggingface/hf-mcp-server)
   🔓 - Search models, datasets, and Spaces, and call Space APIs.
