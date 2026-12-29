@@ -5858,6 +5858,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [pwned.coffee](https://pwned.coffee/) `https://pwned.coffee/mcp`
   [![pwned.coffee MCP connector](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee/badges/score.svg)](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee)
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
+- [runnerID by Torchrunner](https://runnerid.torchrunner.ai) `https://api.runnerid.torchrunner.ai/mcp/directory`
+  [![runnerID by Torchrunner MCP connector](https://glama.ai/mcp/connectors/ai.torchrunner/runnerid/badges/score.svg)](https://glama.ai/mcp/connectors/ai.torchrunner/runnerid)
+  🔐 - Logs your AI agent into websites, catches verification codes, and asks you before anything risky.
 - [satledger](https://satledger.org) `https://api.satledger.org/mcp`
   [![satledger MCP connector](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt)
   🔓 - RFC 3161 timestamp over a digest you supply; USDC per call over x402, no account, verifies offline.
