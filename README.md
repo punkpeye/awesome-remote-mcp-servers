@@ -6672,6 +6672,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lunacal](https://lunacal.ai) `https://mcp.lunacal.ai/mcp`
   [![Lunacal MCP connector](https://glama.ai/mcp/connectors/ai.lunacal.mcp/lunacal/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lunacal.mcp/lunacal)
   🔐 - Find open slots, book, reschedule and cancel meetings, and create or update event types on Lunacal.
+- [Luzora](https://www.luzora.app) `https://app.luzora.app/mcp`
+  [![Luzora MCP connector](https://glama.ai/mcp/connectors/app.luzora.app/luzora/badges/score.svg)](https://glama.ai/mcp/connectors/app.luzora.app/luzora)
+  🔐 - Read your tasks and progress, and suggest tasks, routines and dated plans that you review before they're added.
 - [MagicInterview](https://magicinterview.app) `https://magicinterview.app/mcp`
   [![MagicInterview MCP connector](https://glama.ai/mcp/connectors/io.github.samihalawa/magicinterview/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.samihalawa/magicinterview)
   🔐 - Live AI suggestions for interviews, client calls, and meetings, with reusable context and conversation management.
