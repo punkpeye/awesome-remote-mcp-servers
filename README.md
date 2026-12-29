@@ -3496,7 +3496,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [Garmin Notes](https://garmin-notes.com/) `https://garmin-notes.com/api/mcp`
   [![Garmin Notes MCP connector](https://glama.ai/mcp/connectors/com.garmin-notes/notes/badges/score.svg)](https://glama.ai/mcp/connectors/com.garmin-notes/notes)
-  🔑 - Read daily summaries of your own notes with a personal token.
+  🔐 - Read daily summaries of your own notes using a personal Bearer token (no OAuth sign-in flow).
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
