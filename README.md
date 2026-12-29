@@ -687,6 +687,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Run whole web tasks in a cloud browser signed in with your saved logins; returns answers, files and replays.
 
 - [Sagitnote](https://www.webnoteshub.com/docs/en/ai-agent-bridge.html) `https://app.webnoteshub.com/mcp`
+  [![Sagitnote MCP connector](https://glama.ai/mcp/connectors/io.github.jiangwb123/sagitnote/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jiangwb123/sagitnote)
   🔑 - Browser annotation MCP: agents read, search and create highlights and notes on your real browser pages; per-user API keys created in the extension settings.
 
 - [screenshot.com.ar](https://screenshot.com.ar) `https://screenshot.com.ar/mcp`
