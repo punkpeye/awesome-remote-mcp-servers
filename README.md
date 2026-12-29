@@ -6230,6 +6230,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Actually Asked](https://actuallyasked.com/mcp) `https://mcp.actuallyasked.com/mcp`
   [![Actually Asked MCP connector](https://glama.ai/mcp/connectors/com.actuallyasked/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.actuallyasked/mcp)
   🔐 - Review what visitors asked on your website, publish FAQ answers written from your own pages, and follow up on leads.
+- [Afterchat](https://afterchat.chat/customer-support-mcp) `https://afterchat.chat/mcp`
+  [![Afterchat MCP connector](https://glama.ai/mcp/connectors/chat.afterchat/afterchat/badges/score.svg)](https://glama.ai/mcp/connectors/chat.afterchat/afterchat)
+  🔐 - Answer support chats with your coding agent, keep the knowledge base current, and work through feature requests.
 - [Canopy by Copp Oak](https://coppoak.com/canopy/) `https://mcp.coppoak.com/mcp/public`
   [![Canopy by Copp Oak MCP connector](https://glama.ai/mcp/connectors/com.coppoak/canopy/badges/score.svg)](https://glama.ai/mcp/connectors/com.coppoak/canopy)
   🔓 - Book local HVAC and plumbing services: check bookable shops, see live availability, and book, reschedule or cancel.
