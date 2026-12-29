@@ -1485,6 +1485,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Koppar](https://koppar.ai) `https://app.koppar.ai/mcp`
   [![Koppar MCP connector](https://glama.ai/mcp/connectors/ai.koppar.app/koppar/badges/score.svg)](https://glama.ai/mcp/connectors/ai.koppar.app/koppar)
   🔓 - Design a KiCad PCB from a prompt: parts, schematic checks, routing, KiCad DRC, Gerbers. Free key for tool calls.
+- [Krate](https://krate.tech/docs/pages/make-an-app-with-claude.html) `https://hub.krate.tech/mcp`
+  [![Krate MCP connector](https://glama.ai/mcp/connectors/tech.krate/krate/badges/score.svg)](https://glama.ai/mcp/connectors/tech.krate/krate)
+  🔓 - Make sandboxed apps from chat that open from a link, and search the app gallery; building needs a free OAuth sign-in.
 - [landmine](https://landmine.tech) `https://landmine.tech/mcp`
   [![landmine MCP connector](https://glama.ai/mcp/connectors/tech.landmine/landmine/badges/score.svg)](https://glama.ai/mcp/connectors/tech.landmine/landmine)
   🔓 - Open GitHub issues filed against exact npm and PyPI versions, with the workaround from each thread.
