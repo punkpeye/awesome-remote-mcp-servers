@@ -1360,6 +1360,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Devutils](https://devutils.bigfloppy.net) `https://devutils.bigfloppy.net/mcp`
   [![Devutils MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.devutils/devutils/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.devutils/devutils)
   🔓 - Free hosted dev toolkit: UUID, hash, base64, JWT decode, CSV→JSON, time and JSON tools as MCP; no signup.
+- [DiffGuard x402](https://diffguard.psyverse.fun) `https://diffguard.psyverse.fun/mcp`
+  [![DiffGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/diffguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/diffguard-x402)
+  🔓 - Deterministic sub-5ms Git diff, PR patch & pre-commit security firewall catching leaked secrets, DROP TABLE & CI bypasses; paid endpoints via x402.
 - [Diogenes Context & Solvers](https://diogenesgateway.com/#context-code-solver) `https://diogenesgateway.com/mcp/context-code-solver`
   [![Diogenes Context & Solvers MCP connector](https://glama.ai/mcp/connectors/dev.workers.corinth.diogenes-micro-gateway/diogenes-context-compression-code-patching-and-deterministic-solver-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.corinth.diogenes-micro-gateway/diogenes-context-compression-code-patching-and-deterministic-solver-mcp)
   🔓 - AST skeleton pruner, fuzzy code patcher, BPE token budgeter, and seeded Monte Carlo risk simulator.
@@ -1390,6 +1393,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EmpirioLabs AI](https://docs.empiriolabs.ai/mcp) `https://mcp.empiriolabs.ai/mcp`
   [![EmpirioLabs AI MCP connector](https://glama.ai/mcp/connectors/ai.empiriolabs/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.empiriolabs/mcp)
   🔐 - Run 200+ AI models for chat, image, video, speech and 3D, plus web search, batches and async jobs.
+- [EvalGate x402](https://evalgate.psyverse.fun) `https://evalgate.psyverse.fun/mcp`
+  [![EvalGate x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/evalgate-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/evalgate-x402)
+  🔓 - Deterministic sub-5ms LLM output, JSON Schema, slopsquatting & model-migration regression gate; paid endpoints via x402.
 - [Favicon Tools](https://favicontools.com) `https://favicontools.com/api/mcp`
   [![Favicon Tools MCP connector](https://glama.ai/mcp/connectors/io.github.mewc/favicon-app-icons/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mewc/favicon-app-icons)
   🔓 - Check a site's favicons and app icons, and generate a full favicon, Apple touch, and PWA icon set.
