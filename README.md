@@ -5123,6 +5123,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FERS: structural finite-element analysis](https://ferscloud.com/mcp) `https://ferscloud.com/api/mcp`
   [![FERS: structural finite-element analysis MCP connector](https://glama.ai/mcp/connectors/com.ferscloud/fers/badges/score.svg)](https://glama.ai/mcp/connectors/com.ferscloud/fers)
   🔐 - Builds and checks structural FE models (beams, frames, trusses, plates, Eurocode 3) that solve in your browser.
+- [INDEC Argentina (unofficial)](https://github.com/MagcDEV/indec-mcp) `https://indec-mcp-214653042568.us-central1.run.app/mcp`
+  [![INDEC Argentina (unofficial) MCP connector](https://glama.ai/mcp/connectors/io.github.MagcDEV/indec-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MagcDEV/indec-mcp)
+  🔓 - Argentina's official INDEC statistics: inflation, wages, poverty, jobs, trade and population, with sources cited.
 - [Ithy Research Library](https://ithy.com/connect) `https://ithy.com/mcp`
   [![Ithy Research Library MCP connector](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library/badges/score.svg)](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library)
   🔓 - Search and read public AI-assisted articles with source links and original/revision dates; no login or generation.
