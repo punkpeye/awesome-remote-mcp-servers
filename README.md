@@ -2167,6 +2167,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sunrise-Sunset.org](https://sunrise-sunset.org/mcp) `https://api.sunrise-sunset.org/mcp`
   [![Sunrise-Sunset.org MCP connector](https://glama.ai/mcp/connectors/org.sunrise-sunset/sun-times/badges/score.svg)](https://glama.ai/mcp/connectors/org.sunrise-sunset/sun-times)
   🔓 - Sunrise, sunset, twilight, golden hour and moon times for any place and date, worldwide.
+- [The Panels Group](https://www.panelsgroup.com/api-docs) `https://www.panelsgroup.com/mcp`
+  [![The Panels Group MCP connector](https://glama.ai/mcp/connectors/io.github.benziony/panelsgroup-solar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benziony/panelsgroup-solar-mcp)
+  🔓 - NJ, NY, CT, and PA residential solar savings calculator comparing service plan, loan, and cash options by utility.
 - [thirdtrail](https://thirdtrail.life/docs/mcp/) `https://thirdtrail.life/mcp`
   [![thirdtrail MCP connector](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail)
   🔓 - Elevation-corrected sunrise, sunset, twilight, moon, solar irradiance, prayer and tide times; paid key to call tools.
