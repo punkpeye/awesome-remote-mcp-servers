@@ -2768,6 +2768,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Octagon](https://octagonagents.com) `https://mcp.octagonagents.com/mcp`
   [![Octagon MCP connector](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon/badges/score.svg)](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon)
   🔐 - Private- and public-market financial research data.
+- [Octobooks](https://octobooks.ai) `https://mcp.octobooks.ai/octobooks/mcp`
+  [![Octobooks MCP connector](https://glama.ai/mcp/connectors/ai.octobooks/octobooks/badges/score.svg)](https://glama.ai/mcp/connectors/ai.octobooks/octobooks)
+  🔐 - Accounting for UK, German and Austrian companies: post and check entries, bank, invoices and VAT under rules you set.
 - [Open Economics](https://open-economics-data.knbf982hkn.chatgpt.site/en/mcp) `https://open-economics-data.knbf982hkn.chatgpt.site/api/mcp`
   [![Open Economics MCP connector](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics)
   🔓 - Find and query official Brazilian economic data with provenance.
