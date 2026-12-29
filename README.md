@@ -4305,6 +4305,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WebAsk](https://webask.io/) `https://mcp.webask.io/mcp/v1`
   [![WebAsk MCP connector](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp)
   🔑 - Create surveys and quizzes, manage responses, and generate reports from AI assistants.
+- [WindSeed Site Audit](https://mcp.windtask.com/) `https://mcp.windtask.com/mcp`
+  [![WindSeed Site Audit MCP connector](https://glama.ai/mcp/connectors/com.windtask/site-audit/badges/score.svg)](https://glama.ai/mcp/connectors/com.windtask/site-audit)
+  🔓 - Live SPF/DMARC email audits, technical SEO checks, Shopify CRO audits, and verified SaaS pricing benchmarks.
 - [Wrendex](https://wrendex.com) `https://app.wrendex.com/mcp`
   [![Wrendex MCP connector](https://glama.ai/mcp/connectors/com.wrendex.app/wrendex/badges/score.svg)](https://glama.ai/mcp/connectors/com.wrendex.app/wrendex)
   🔓 - Technical SEO audits: crawl a site with 140+ checks and read the fix list; tool calls take a free Wrendex token.
