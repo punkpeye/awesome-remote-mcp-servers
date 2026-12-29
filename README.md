@@ -3611,7 +3611,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Shared project memory for coding agents: recall and record decisions, lessons and risks, and claim tasks.
 - [StudioMeyer Memory](https://studiomeyer.io/en/services/memory) `https://memory.studiomeyer.io/mcp-base`
   [![StudioMeyer Memory MCP connector](https://glama.ai/mcp/connectors/io.studiomeyer/memory/badges/score.svg)](https://glama.ai/mcp/connectors/io.studiomeyer/memory)
-  🔐 - Persistent knowledge graph memory for AI agents with entities, dated facts, lessons, and semantic & full-text search, EU-hosted in Germany.
+  🔐 - A brain for your AI. Connects your projects, people and decisions and catches contradictions across ChatGPT, Claude and more.
 - [Substrate](https://trysubstrate.co/?utm_source=awesome-remote-mcp&utm_medium=listing&utm_campaign=plugin-listings&utm_content=plugin) `https://app.trysubstrate.co/mcp`
   [![Substrate MCP connector](https://glama.ai/mcp/connectors/co.trysubstrate/memory/badges/score.svg)](https://glama.ai/mcp/connectors/co.trysubstrate/memory)
   🔐 - Shared memory for your agents: recall cited facts, save and correct them, and forget lines on request.
