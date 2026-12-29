@@ -910,6 +910,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MepMail](https://mepmail.dev) `https://api.mepmail.dev/mcp`
   [![MepMail MCP connector](https://glama.ai/mcp/connectors/io.github.JE4NVRG/mepmail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.JE4NVRG/mepmail)
   🔐 - Send email, manage broadcasts and domains, and read or reply to Correio mailboxes within granted permissions.
+- [ModernMail](https://modernmail.co.uk/mcp) `https://modernmail.co.uk/api/mcp`
+  [![ModernMail MCP connector](https://glama.ai/mcp/connectors/uk.co.modernmail/letters/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.modernmail/letters)
+  🔐 - Print and post real UK letters by Royal Mail: upload, check the address, quote, order, track and cancel.
 - [Multi Mail](https://lumman.co/mcp/multi-mail) `https://mail.lumman.co/mcp`
   [![Multi Mail MCP connector](https://glama.ai/mcp/connectors/co.lumman/mail/badges/score.svg)](https://glama.ai/mcp/connectors/co.lumman/mail)
   🔐 - Search, read, draft, send and organise mail across several Gmail, Outlook, Microsoft 365, iCloud and Fastmail mailboxes.
