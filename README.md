@@ -1275,6 +1275,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Atlantic Agentic Labs](https://docs.atlanticagenticlabs.com/mcp/public/) `https://ask.atlanticagenticlabs.com/mcp`
   [![Atlantic Agentic Labs MCP connector](https://glama.ai/mcp/connectors/com.atlanticagenticlabs/ask/badges/score.svg)](https://glama.ai/mcp/connectors/com.atlanticagenticlabs/ask)
   🔓 - Searches and reads LightHouse™ documentation and Atlantic's published items, with quoted passages and links.
+- [AuditMint x402](https://auditmint.psyverse.fun) `https://auditmint.psyverse.fun/mcp`
+  [![AuditMint x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/auditmint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/auditmint-x402)
+  🔓 - Zero-DB tamper-evident SHA-256 hash-chained & Ed25519-signed SOC2 audit ledger, Merkle verifier, WorkOS TCO calculator & 10-rule CI gate.
 - [Ausca](https://ausca.com) `https://ausca.com/mcp`
   [![Ausca MCP connector](https://glama.ai/mcp/connectors/com.ausca/agent-services/badges/score.svg)](https://glama.ai/mcp/connectors/com.ausca/agent-services)
   🔓 - Pay per call for remote browsers, receive-only inboxes, OCR, document analysis, and media transcription.
