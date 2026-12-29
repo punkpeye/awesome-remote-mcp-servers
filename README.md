@@ -569,6 +569,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pastefield](https://pastefield.com/mcp) `https://pastefield.com/api/mcp`
   [![Pastefield MCP connector](https://glama.ai/mcp/connectors/com.pastefield/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pastefield/mcp)
   🔐 - Give Claude a whiteboard: place notes, links, images and diagrams on a board you both edit.
+- [Pastelki](https://pastelki.club) `https://pastelki.club/mcp`
+  [![Pastelki MCP connector](https://glama.ai/mcp/connectors/club.pastelki/pictures/badges/score.svg)](https://glama.ai/mcp/connectors/club.pastelki/pictures)
+  🔓 - Search and download gentle SVG illustrations for children aged 2-6, MIT licensed, names in 17 languages.
 - [Photo Mosaic & AI Collage Maker - Collager.ai](https://collager.ai/developers/) `https://collager.ai/mcp`
   [![Photo Mosaic & AI Collage Maker - Collager.ai MCP connector](https://glama.ai/mcp/connectors/ai.collager/ai-collage-maker/badges/score.svg)](https://glama.ai/mcp/connectors/ai.collager/ai-collage-maker)
   🔓 - Turn your own photos into a photo mosaic or a heart, number or word photo collage with a preview in seconds.
