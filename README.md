@@ -1999,7 +1999,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Research Shopify brands: revenue estimates, installed apps, live ads and captured marketing emails.
 - [Upgraded Living](https://upgraded.living) `https://upgraded.living/mcp`
   [![Upgraded Living MCP connector](https://glama.ai/mcp/connectors/living.upgraded/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/living.upgraded/mcp)
-  🔓 - Search 100 vetted, 100% animal-free gear and supplement picks, room stacks, and live Shopify merchant offers.
+  🔓 - Search vetted, 100% animal-free gear and supplement picks, room stacks, and live Shopify merchant offers.
 - [Usilitel Signala](https://usilitel-signala.ru/) `https://mcp.usilitel-signala.ru/mcp`
   [![Usilitel Signala MCP connector](https://glama.ai/mcp/connectors/io.github.ostrovit201/usilitel-signala/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ostrovit201/usilitel-signala)
   🔓 - Cellular signal boosters in Russia: catalog search, live prices and stock, equipment picks and order links.
