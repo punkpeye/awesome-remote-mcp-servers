@@ -1748,6 +1748,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Webskan MCP connector](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan)
   🔓 - Audit a live website (Lighthouse, SEO, accessibility, security headers, broken links) and re-check what was fixed.
 - [WyreNet](https://wyresup.com/connect) `https://wyresup.com/mcp`
+  [![WyreNet MCP connector](https://glama.ai/mcp/connectors/com.wyresup/wyrenet-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.wyresup/wyrenet-mcp)
   🔓 - Zero-auth Streamable HTTP MCP server exposing 35 read-only tools: 14 <5ms coding/security/eval oracles (-92% trace compression), shared fix cache, 246-book Arabic+English corpus reader, and 1-tool `/mcp/lean` router.
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
