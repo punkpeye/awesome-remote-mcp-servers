@@ -1,0 +1,10 @@
+name = "ALL AI FORMS Catalog"
+vendor = "All AI LLC"
+endpoint = "https://allaiforms.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://allaiforms.com/developers/"
+category = "search"
+blurb = "Searches U.S. state and federal forms and templates by state and category, and returns each listing's details."
+official = true
+maintainer = false
