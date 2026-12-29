@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**111 servers**, 30 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
+**113 servers**, 31 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
 
 ## Contents
 
@@ -36,6 +36,7 @@ No star, badge or backlink is needed. One server per PR.
 
 Repositories, builds and API clients.
 
+- [AgentFirmware](https://agentfirmware.com/connect) - Gives an agent one-use tools for exact math, dates, lists and text, and returns a receipt for every run. Endpoint: `https://agentfirmware.com/mcp`. OAuth, official.
 - [Buildkite](https://buildkite.com/docs/apis/mcp-server) - Build status, logs and test failures from Buildkite pipelines. Endpoint: `https://mcp.buildkite.com/mcp`. OAuth, official.
 - [DeepWiki](https://docs.devin.ai/work-with-devin/deepwiki-mcp) - Reads generated wikis of public GitHub repositories and answers questions about them. Endpoint: `https://mcp.deepwiki.com/mcp`. No login, official, modern MCP.
 - [GitHub](https://github.com/github/github-mcp-server) - Repositories, issues, pull requests, Actions and code security on GitHub. Endpoint: `https://api.githubcopilot.com/mcp/`. OAuth, official.
@@ -184,6 +185,7 @@ The web, models, papers, flights and hotels.
 - [Firecrawl](https://docs.firecrawl.dev/mcp-server) - Searches, scrapes and crawls websites into clean text. Endpoint: `https://mcp.firecrawl.dev/v2/mcp-oauth`. OAuth, official.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Searches evidence-based medical guides, runs 60 clinical calculators, and queries 134,700+ Vietnam facilities with Zero-PHI. Endpoint: `https://healthvietnam.com/mcp`. No login, official, legacy MCP.
 - [Hugging Face](https://huggingface.co/docs/hub/agents-mcp) - Searches models, datasets, papers and Spaces on the Hugging Face Hub. Endpoint: `https://huggingface.co/mcp`. No login, official, modern MCP.
+- [IPtorch](https://iptorch.com/free-patent-search-connector) - Searches 6.2M+ US (1976+) and EP (Dec 1978+) mechanical patent records and fetches their full text. Endpoint: `https://iptorch.com/mcp/open`. No login, official.
 - [Kiwi.com Flights](https://www.kiwi.com/stories/kiwi-mcp-connector/) - Searches flights and returns booking links. Endpoint: `https://mcp.kiwi.com`. No login, official, modern MCP.
 - [Magent](https://magentlab.com/docs/mcp) - Runs cited clinical calculators and looks up ICD-10-CM, RxNorm and LOINC codes, paid per call with x402. Endpoint: `https://api.magentlab.com/mcp`. No login, official, legacy MCP.
 - [Open Targets](https://github.com/opentargets/platform-mcp) - Queries targets, diseases, drugs and variants, and the links between targets and diseases. Endpoint: `https://mcp.platform.opentargets.org/mcp`. No login, official, legacy MCP.

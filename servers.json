@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 111,
+  "count": 113,
   "servers": [
     {
       "slug": "60db",
@@ -70,6 +70,22 @@
         "2024-11-05"
       ],
       "health": "ok"
+    },
+    {
+      "slug": "agentfirmware",
+      "name": "AgentFirmware",
+      "vendor": "PromptFluid",
+      "endpoint": "https://agentfirmware.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://agentfirmware.com/connect",
+      "category": "code",
+      "blurb": "Gives an agent one-use tools for exact math, dates, lists and text, and returns a receipt for every run.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "agentschat",
@@ -939,6 +955,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "iptorch",
+      "name": "IPtorch",
+      "vendor": "Nebula Innovations, LLC",
+      "endpoint": "https://iptorch.com/mcp/open",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://iptorch.com/free-patent-search-connector",
+      "category": "search",
+      "blurb": "Searches 6.2M+ US (1976+) and EP (Dec 1978+) mechanical patent records and fetches their full text.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "kiwi-com-flights",
