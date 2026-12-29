@@ -4119,6 +4119,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pageree](https://pageree.com) `https://mcp.pageree.com/`
   [![Pageree MCP connector](https://glama.ai/mcp/connectors/com.pageree/landing-pages/badges/score.svg)](https://glama.ai/mcp/connectors/com.pageree/landing-pages)
   🔐 - Publish landing pages from your assistant with a working lead form, then improve them from per-section visitor data.
+- [Paidwork Ads](https://ads.paidwork.com/for-agents) `https://ads.paidwork.com/mcp`
+  [![Paidwork Ads MCP connector](https://glama.ai/mcp/connectors/com.paidwork.ads/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.paidwork.ads/mcp)
+  🔐 - Pay real people to visit, sign up, install, compare AI answers or label data, then read the accepted results.
 - [Peak Answer](https://peakanswer.com) `https://peakanswer.com/api/mcp`
   [![Peak Answer MCP connector](https://glama.ai/mcp/connectors/com.peakanswer/peak-answer/badges/score.svg)](https://glama.ai/mcp/connectors/com.peakanswer/peak-answer)
   🔐 - Whether AI search recommends your brand, which buying questions competitors win, and the technical faults stopping engines reading you.
