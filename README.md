@@ -1850,6 +1850,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ESEO](https://eseo.su/developers) `https://eseo.su/api/mcp`
   [![ESEO MCP connector](https://glama.ai/mcp/connectors/su.eseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/su.eseo/mcp)
   🔓 - SEO score, limits check and AI generation of product cards for Wildberries, Ozon and Yandex Market.
+- [Feedguard](https://feedguard.listingrail.com/mcp/) `https://feedguard.listingrail.com/mcp`
+  [![Feedguard MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/feedguard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/feedguard)
+  🔓 - Check supplier CSV/TSV files for duplicate SKUs, decimal commas and zero-stock rows before Shopify import.
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
