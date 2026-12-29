@@ -3389,6 +3389,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Talkpush AI Interview API](https://developers.talkpush.com/ai-interview-api.html) `https://developers.talkpush.com/mcp`
+  [![Talkpush AI Interview API MCP connector](https://glama.ai/mcp/connectors/com.talkpush.developers/ai-interview/badges/score.svg)](https://glama.ai/mcp/connectors/com.talkpush.developers/ai-interview)
+  🔓 - Read-only docs, page search, and OpenAPI 3.1 spec for Talkpush's voice AI screening interview API.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
