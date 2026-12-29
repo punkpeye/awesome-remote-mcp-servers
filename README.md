@@ -3714,7 +3714,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GLO Law](https://glolaw.org/case-search/connect) `https://mcp.glolaw.org/mcp`
   [![GLO Law MCP connector](https://glama.ai/mcp/connectors/org.glolaw/glo-law/badges/score.svg)](https://glama.ai/mcp/connectors/org.glolaw/glo-law)
   🔓 - U.S. court opinions, statutes, regulations and corrections policies, with each answer's source and coverage stated.
-- [GlosIA MCP](https://glosia.es/conector/) `https://app.glosia.es/mcp`
+- [GlosIA MCP](https://glosia.es/glosia-mcp/) `https://app.glosia.es/mcp`
   [![GlosIA MCP MCP connector](https://glama.ai/mcp/connectors/es.glosia/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/es.glosia/mcp)
   🔓 - Spanish and EU law from official sources: articles in force, citation checks and court deadlines.
 - [GroundRules](https://law.agentlookups.ai) `https://law.agentlookups.ai/mcp`
