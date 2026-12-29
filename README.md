@@ -3362,6 +3362,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Phi Longevity PRISM](https://philongevity.com/for-agents) `https://philongevity.com/mcp?src=awesome`
   [![Phi Longevity PRISM MCP connector](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-prism/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-prism)
   🔓 - Guideline-cited lab-results analysis for chronic conditions; flags missing or overdue tests with citations.
+- [Pilates Rehberi](https://www.pilatesrehberi.com/mcp) `https://mcp.pilatesrehberi.com/mcp`
+  [![Pilates Rehberi MCP connector](https://glama.ai/mcp/connectors/com.pilatesrehberi.mcp/pilates-rehberi-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pilatesrehberi.mcp/pilates-rehberi-mcp)
+  🔓 - Pilates studios in Türkiye: search by city, district or type, read hours and typical prices, prepare a request.
+- [Pilates Studios UK](https://pilatesstudios.uk/mcp) `https://mcp.pilatesstudios.uk/mcp`
+  [![Pilates Studios UK MCP connector](https://glama.ai/mcp/connectors/uk.pilatesstudios.mcp/pilates-studios-uk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.pilatesstudios.mcp/pilates-studios-uk-mcp)
+  🔓 - UK pilates studios: search by city, district or postcode, read hours and typical class prices, prepare a request.
 - [Povver](https://povver.ai) `https://mcp.povver.ai/mcp`
   [![Povver MCP connector](https://glama.ai/mcp/connectors/ai.povver/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/ai.povver/mcp-server)
   🔐 - Your strength-training data: workout history, per-lift trends, muscle-group volume and routines.
