@@ -2204,6 +2204,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💰 <a name="finance"></a>Finance
 
+- [FiscaLLM](https://fiscallm.com/mcp) `https://fiscallm.com/api/mcp`
+  [![FiscaLLM MCP connector](https://glama.ai/mcp/connectors/io.github.magna56/fiscallm/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.magna56/fiscallm)
+  🔓 - Per-user AI cost vs subscription revenue: LLM prices, cost estimates, break-even and margin tools. Free, MIT.
+
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
   🔓 - UK CIS calculators: deductions, filing deadlines, late return penalties, gross payment test and verification.
