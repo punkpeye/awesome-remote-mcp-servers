@@ -1,0 +1,10 @@
+name = "Claude Certification Practice"
+vendor = "Szymon Paluch"
+endpoint = "https://szymonpaluch.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://szymonpaluch.com/claude-certified-architect-practice-exam#mcp"
+category = "search"
+blurb = "Finds Claude articles and serves unofficial practice questions by topic. Clients can exclude past question numbers."
+official = true
+maintainer = false
