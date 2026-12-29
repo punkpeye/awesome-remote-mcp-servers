@@ -6699,6 +6699,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Offpeak](https://offpeak.fyi) `https://offpeak.fyi/mcp`
   [![Offpeak MCP connector](https://glama.ai/mcp/connectors/io.github.vicentesurraco/offpeak/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.vicentesurraco/offpeak)
   🔓 - Search US jobs by driving commute, pay and seniority; optional OAuth sign-in saves jobs and searches.
+- [OSMOSIS by Service Road](https://serviceroad.ca/claude-connector/) `https://app.serviceroad.ca/mcp/v1`
+  [![OSMOSIS by Service Road MCP connector](https://glama.ai/mcp/connectors/ca.serviceroad/osmosis/badges/score.svg)](https://glama.ai/mcp/connectors/ca.serviceroad/osmosis)
+  🔐 - Query customers, jobs, quotes, invoices, rentals and docs, and prepare changes awaiting human approval.
 - [Pally](https://pally.com/mcp) `https://agent.pally.com/mcp`
   [![Pally MCP connector](https://glama.ai/mcp/connectors/com.pally/pally/badges/score.svg)](https://glama.ai/mcp/connectors/com.pally/pally)
   🔐 - AI personal assistant you text: manage inbox, calendar, tasks and follow-ups over iMessage, WhatsApp and Telegram.
