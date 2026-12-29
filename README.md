@@ -4712,6 +4712,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agentpay](https://entangleit.com/agentpay/) `https://entangleit.com/api/agentpay/mcp`
   [![agentpay MCP connector](https://glama.ai/mcp/connectors/com.entangleit/agentpay/badges/score.svg)](https://glama.ai/mcp/connectors/com.entangleit/agentpay)
   🔓 - Pay-per-call LLM (Fuse) and x402 APIs paid in BSV sats from prepaid agent wallets; free trial wallet, chat needs a key.
+- [AIMiracle](https://aimiracle.lushha21.workers.dev/developers) `https://aimiracle.lushha21.workers.dev/mcp`
+  [![AIMiracle MCP connector](https://glama.ai/mcp/connectors/io.github.buibuibui9527/aimiracle/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.buibuibui9527/aimiracle)
+  🔓 - Borderless 0%-fee P2P Base/Solana/Stellar USDC AI agent wish wall with live on-chain grant verification.
 - [AurasPay](https://auraspay.com/mcp) `https://mcp.auraspay.com/api/mcp`
   [![AurasPay MCP connector](https://glama.ai/mcp/connectors/com.auraspay/merchant-payments/badges/score.svg)](https://glama.ai/mcp/connectors/com.auraspay/merchant-payments)
   🔐 - Review merchant payments and prepare payment links with separate human approval for changes.
