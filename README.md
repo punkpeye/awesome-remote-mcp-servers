@@ -1763,6 +1763,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🛒 <a name="e-commerce"></a>E-Commerce
 
+- [Oakspan Supply](https://www.oakspansupply.com/developers/) `https://www.oakspansupply.com/mcp/`
+  [![Oakspan Supply MCP connector](https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp)
+  🔓 - Industrial MRO, cleanroom & laboratory procurement (v3.9.0, 55 tools): 224k+ SKUs, single-call BOM pricing, live UPS/LTL freight to any US ZIP, 39 OSHA/ASME/ISO sizing calculators, locked Shopify checkout links & formal B2B RFQs.
 - [3Descu](https://quote.3descu.com/) `https://zzamnvhadwibvafqcfpd.supabase.co/functions/v1/mcp`
   [![3Descu MCP connector](https://glama.ai/mcp/connectors/io.github.cadi27tech/3descu-quote/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cadi27tech/3descu-quote)
   🔓 - Quote FDM and SLA 3D printing from an ISO 9001:2015 certified EU factory; measures public STL or OBJ links.
