@@ -1,0 +1,10 @@
+name = "Grades.com"
+vendor = "Grades.com"
+endpoint = "https://mcp.grades.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.grades.com/developers/mcp"
+category = "business"
+blurb = "Reads a business's reviews from Google and other sites, drafts and posts replies, and sends review requests."
+official = true
+maintainer = false
