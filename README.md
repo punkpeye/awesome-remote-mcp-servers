@@ -5322,6 +5322,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Desearch](https://desearch.ai) `https://mcp.desearch.ai/mcp`
   [![Desearch MCP connector](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Desearch-ai/mcp-desearch)
   🔓 - AI search, X search and web search for AI agents; tool discovery is open, search calls need a Desearch API key.
+- [DomainScope](https://www.domainscopelab.xyz) `https://www.domainscopelab.xyz/api/mcp`
+  [![DomainScope MCP connector](https://glama.ai/mcp/connectors/io.github.Tazzaka27/domainscope/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Tazzaka27/domainscope)
+  🔓 - Read-only domain, DNS, RDAP, TLS, TLD and Doma Web3 intelligence for AI agents.
 - [Diogenes Neural Search](https://diogenesgateway.com/#neural-search-engine) `https://diogenesgateway.com/mcp/neural-search-engine`
   [![Diogenes Neural Search MCP connector](https://glama.ai/mcp/connectors/com.diogenesgateway/diogenes-neural-search-engine-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.diogenesgateway/diogenes-neural-search-engine-mcp)
   🔓 - Hybrid sparse-dense neural search, cross-encoder re-ranking, and semantic retrieval over streamable HTTP.
