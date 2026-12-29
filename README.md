@@ -5957,7 +5957,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Echoly MCP connector](https://glama.ai/mcp/connectors/io.github.2cstudiodev-web/echoly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.2cstudiodev-web/echoly)
   🔐 - Draft and schedule posts to X, Telegram channels, Bluesky, Mastodon and Discord, with human approval.
 - [FavStash](https://www.favstash.app/mcp) `https://mcp.favstash.app/mcp`
-  [![FavStash MCP connector](https://glama.ai/mcp/connectors/app.favstash.mcp/favstash/badges/score.svg)](https://glama.ai/mcp/connectors/app.favstash.mcp/favstash)
+  [![FavStash MCP connector](https://glama.ai/mcp/connectors/app.favstash/favstash/badges/score.svg)](https://glama.ai/mcp/connectors/app.favstash/favstash)
   🔐 - Schedule posts to Instagram, TikTok and YouTube, read analytics, and run Instagram comment-to-DM.
 - [flayr](https://flayr.social/docs/ai-assistants?utm_source=awesome-remote-mcp&utm_medium=directory&utm_campaign=listings-1029) `https://flayr.social/api/mcp`
   [![flayr MCP connector](https://glama.ai/mcp/connectors/social.flayr/flayr/badges/score.svg)](https://glama.ai/mcp/connectors/social.flayr/flayr)
