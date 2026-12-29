@@ -4471,6 +4471,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BulkTranscripts](https://bulktranscripts.co) `https://bulktranscripts.co/mcp`
   [![BulkTranscripts MCP connector](https://glama.ai/mcp/connectors/co.bulktranscripts/youtube/badges/score.svg)](https://glama.ai/mcp/connectors/co.bulktranscripts/youtube)
   🔐 - YouTube transcripts for one video, a whole channel or a playlist, plus search and free new-upload tracking.
+- [CaptionPull](https://captionpull.com/mcp-server) `https://captionpull.com/mcp`
+  [![CaptionPull MCP connector](https://glama.ai/mcp/connectors/com.captionpull/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.captionpull/mcp)
+  🔓 - Timestamped transcript or AI summary of a YouTube video, from its captions; tool calls need a Pro API key.
 - [Cardboard](https://www.cardboard.ai/mcp) `https://mcp.cardboard.ai/mcp`
   [![Cardboard MCP connector](https://glama.ai/mcp/connectors/ai.cardboard/cardboard/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cardboard/cardboard)
   🔐 - Edit videos in chat: cut, caption, add titles, music and voiceover, then preview and export.
