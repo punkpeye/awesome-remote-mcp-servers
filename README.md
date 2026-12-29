@@ -459,6 +459,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎨 <a name="art--design"></a>Art & Design
 
+- [3D3D](https://3d3d.ca/connect) `https://3d3d.ca/mcp`
+  [![3D3D MCP connector](https://glama.ai/mcp/connectors/ca.3d3d/maker/badges/score.svg)](https://glama.ai/mcp/connectors/ca.3d3d/maker)
+  🔓 - Make keychains, signs, flyers, slides, pictures, 3D models and CAD parts from plain words; designs need no account.
 - [All SVG Icons](https://allsvgicons.com/mcp/) `https://i.allsvgicons.com/mcp`
   [![All SVG Icons MCP connector](https://glama.ai/mcp/connectors/com.allsvgicons/icons/badges/score.svg)](https://glama.ai/mcp/connectors/com.allsvgicons/icons)
   🔐 - Search and fetch SVG icons and brand logos from 200+ open-source icon sets as ready-to-use SVG markup.
