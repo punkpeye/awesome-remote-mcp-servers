@@ -3026,6 +3026,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Trust Check](https://trust-check.gm-tools.workers.dev) `https://trust-check.gm-tools.workers.dev/mcp`
   [![Trust Check MCP connector](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check)
   🔓 - Safety check for a Base token or address before you trade or pay it; USDC per call via x402.
+- [Ufriends Developer API](https://www.ufriends.com.ng/docs/ai-integration) `https://www.ufriends.com.ng/mcp`
+  [![Ufriends Developer API MCP connector](https://glama.ai/mcp/connectors/io.github.UFriends-IT/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.UFriends-IT/mcp)
+  🔓 - Official Ufriends Developer API v1 remote MCP server for Nigerian VTU (cheap data, airtime, bills, exam PINs) and NIN/BVN verification; docs/schema/fixture tools need no key, live writes require a spend-capped scoped key.
 - [Unlock Pulse](https://billibo6.github.io/unlockpulse/ai.html) `https://unlockpulse-mcp.unlockpulse.workers.dev/mcp`
   [![Unlock Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse)
   🔓 - Token unlock calendar for the next 60 days, rated by size vs circulating supply, with past-unlock price history.
