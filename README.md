@@ -5102,6 +5102,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DeepDNA](https://deepdna.ai/docs/#mcp) `https://deepdna.ai/mcp`
   [![DeepDNA MCP connector](https://glama.ai/mcp/connectors/ai.deepdna/knowledge/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deepdna/knowledge)
   🔓 - Cited drug–gene (mostly CPIC/DPWG), gene and rsID variant lookups for 12 genes; educational, not medical advice.
+- [DocketGrade](https://docketgrade.com/mcp) `https://docketgrade.com/api/mcp`
+  [![DocketGrade MCP connector](https://glama.ai/mcp/connectors/com.docketgrade/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.docketgrade/mcp)
+  🔓 - Deterministic US FDA Warning Letters, 21 CFR, CDMO aliases, and NIH PMC clinical trials with SHA-256 provenance.  
 - [Economic Statistics (Monitly)](https://monit.ly/mcp-docs#public-servers) `https://monit.ly/api/mcp/economy`
   [![Economic Statistics (Monitly) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/economic-statistics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/economic-statistics)
   🔓 - GDP, inflation, trade, interest rates and public debt for 150+ countries from Eurostat, OECD, World Bank and IMF.
