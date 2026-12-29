@@ -2284,6 +2284,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Algolab MCP](https://algolab.vn/mcp) `https://mcp.algolab.vn/free`
   [![Algolab MCP connector](https://glama.ai/mcp/connectors/vn.algolab/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/vn.algolab/mcp)
   🔓 - Vietnam stock market data: prices, financials, broker research, macro indicators and a VN-Index forecast.
+- [AlgoSys](https://algosys.ai/tools/mcp-server) `https://terminal.algosys.ai/mcp`
+  [![AlgoSys MCP connector](https://glama.ai/mcp/connectors/ai.algosys/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.algosys/mcp)
+  🔓 - Crypto derivatives data: funding on 16 exchanges, liquidations, open interest, order book, whales, scam checks.
 - [algoum](https://algoum.de/) `https://api.algoum.de/v1/mcp`
   [![algoum MCP connector](https://glama.ai/mcp/connectors/de.algoum.api/algoum/badges/score.svg)](https://glama.ai/mcp/connectors/de.algoum.api/algoum)
   🔑 - SEC EDGAR insider trades (Form 4/5), 8-K events, 13F holdings and insider cluster-buy signals.
