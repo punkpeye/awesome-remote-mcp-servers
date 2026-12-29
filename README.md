@@ -2674,7 +2674,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Build, version and audit structured financial models from your agent, and export them to Excel.
 - [LazyDuckLab Finance Data](https://www.lazyducklab.com/api/) `https://api.lazyducklab.com/mcp`
   [![LazyDuckLab Finance Data MCP connector](https://glama.ai/mcp/connectors/com.lazyducklab/finance-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.lazyducklab/finance-data)
-  🔓 - Verified crypto, stablecoin, exchange, tokenized asset, and regulatory facts across 26 jurisdictions with citations.
+  🔓 - Source-linked crypto, stablecoin, exchange, tokenized asset, and regulatory facts across 26 jurisdictions.
 
 
 - [Ledgorithm](https://ledgorithm.com) `https://ledgorithm.com/api/mcp`
