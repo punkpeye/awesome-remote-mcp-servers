@@ -2771,6 +2771,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Octagon](https://octagonagents.com) `https://mcp.octagonagents.com/mcp`
   [![Octagon MCP connector](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon/badges/score.svg)](https://glama.ai/mcp/connectors/com.octagonagents.mcp/octagon)
   🔐 - Private- and public-market financial research data.
+- [OIYO Calculations](https://api.oiyo.net/docs) `https://api-oiyo.861106.workers.dev/mcp`
+  [![OIYO Calculations MCP connector](https://glama.ai/mcp/connectors/io.github.yuli3/oiyo-calculations/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yuli3/oiyo-calculations)
+  🔓 - Tax, payroll, labor and benefit calculators for South Korea and 11 other countries, with dated rates and sources.
 - [Open Economics](https://open-economics-data.knbf982hkn.chatgpt.site/en/mcp) `https://open-economics-data.knbf982hkn.chatgpt.site/api/mcp`
   [![Open Economics MCP connector](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.felipegambettadesouza6-jpg/open-economics)
   🔓 - Find and query official Brazilian economic data with provenance.
