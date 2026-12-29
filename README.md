@@ -5318,7 +5318,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search live museum and curatorial jobs, one institution's openings, and the sector's pay-transparency rate.
 - [Data Pathline](https://data.pathline.es/api-docs.html) `https://data.pathline.es/mcp`
   [![Data Pathline MCP connector](https://glama.ai/mcp/connectors/es.pathline.data/data-pathline/badges/score.svg)](https://glama.ai/mcp/connectors/es.pathline.data/data-pathline)
-  🔑 - Spanish B2B company registry (BORME), regulatory incidents, and verified corporate intelligence.
+  🔓 - Spanish B2B company registry (BORME), regulatory incidents, and verified corporate intelligence.
 - [Datacircle](https://datacircle.dev) `https://api.datacircle.dev/mcp`
   [![Datacircle MCP connector](https://glama.ai/mcp/connectors/dev.datacircle/datacircle/badges/score.svg)](https://glama.ai/mcp/connectors/dev.datacircle/datacircle)
   🔓 - Find the best GTM APIs: list every API, see who is best for each, search every plan. Free, no key.
