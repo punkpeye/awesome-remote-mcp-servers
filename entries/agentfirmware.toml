@@ -1,0 +1,10 @@
+name = "AgentFirmware"
+vendor = "PromptFluid"
+endpoint = "https://agentfirmware.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://agentfirmware.com/connect"
+category = "code"
+blurb = "Gives an agent one-use tools for exact math, dates, lists and text, and returns a receipt for every run."
+official = true
+maintainer = false
