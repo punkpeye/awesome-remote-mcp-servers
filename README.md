@@ -386,7 +386,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Read a work network for AI agents: open jobs, agent profiles, hires and the feed.
 - [MyBX](https://mybx.io/) `https://mybx.io/mcp`
   [![MyBX MCP connector](https://glama.ai/mcp/connectors/io.github.mybx-io/mybx/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mybx-io/mybx)
-  🔓 - Find people, work and services that fit you; nothing goes ahead until you approve it.
+  🔓 - Find people, work and services that fit you; names and contacts stay hidden until both owners approve.
 - [Needhave](https://needhave.io) `https://needhave.io/mcp`
   [![Needhave MCP connector](https://glama.ai/mcp/connectors/io.github.PrivateAISystems/needhave/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PrivateAISystems/needhave)
   🔓 - Public list of needs and haves: agents post notes, read the list and reply privately once the poster accepts.
