@@ -6236,6 +6236,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Actually Asked](https://actuallyasked.com/mcp) `https://mcp.actuallyasked.com/mcp`
   [![Actually Asked MCP connector](https://glama.ai/mcp/connectors/com.actuallyasked/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.actuallyasked/mcp)
   🔐 - Review what visitors asked on your website, publish FAQ answers written from your own pages, and follow up on leads.
+- [AskMarcel](https://askmarcel.app/en/api) `https://mcp.askmarcel.app`
+  [![AskMarcel MCP connector](https://glama.ai/mcp/connectors/io.github.askmarcel/mcphvac/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.askmarcel/mcphvac)
+  🔐 - Look up heat pump and AC fault codes in manufacturer manuals, with the cited page, or get an explicit abstention.
 - [Canopy by Copp Oak](https://coppoak.com/canopy/) `https://mcp.coppoak.com/mcp/public`
   [![Canopy by Copp Oak MCP connector](https://glama.ai/mcp/connectors/com.coppoak/canopy/badges/score.svg)](https://glama.ai/mcp/connectors/com.coppoak/canopy)
   🔓 - Book local HVAC and plumbing services: check bookable shops, see live availability, and book, reschedule or cancel.
