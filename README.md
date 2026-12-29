@@ -2204,7 +2204,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💰 <a name="finance"></a>Finance
 
-- [FiscaLLM](https://fiscallm.com/mcp) `https://fiscallm.com/api/mcp` [![FiscaLLM MCP connector](https://glama.ai/mcp/connectors/io.github.magna56/fiscallm/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.magna56/fiscallm)
+- [FiscaLLM](https://fiscallm.com/mcp) `https://fiscallm.com/api/mcp`
+  [![FiscaLLM MCP connector](https://glama.ai/mcp/connectors/io.github.magna56/fiscallm/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.magna56/fiscallm)
   🔓 - Per-user AI cost vs subscription revenue: LLM prices, cost estimates, break-even and margin tools. Free, MIT.
 
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
