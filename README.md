@@ -5432,6 +5432,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Maison de Talents](https://maisondetalents.com) `https://maisondetalents.com/api/mcp`
   [![Maison de Talents MCP connector](https://glama.ai/mcp/connectors/com.maisondetalents/maison-de-talents/badges/score.svg)](https://glama.ai/mcp/connectors/com.maisondetalents/maison-de-talents)
   🔓 - Search luxury, department-store and duty-free retail jobs in Korea, with salary benchmarks.
+- [MarketScope](https://marketscope.windseed.app) `https://marketscope.windseed.app/mcp`
+  [![MarketScope MCP connector](https://glama.ai/mcp/connectors/io.github.WooodHead/market-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.WooodHead/market-intel)
+  🔓 - Query 259k digital products, 31k SaaS pricing pages, App Store, Google Play and Chrome extensions; optional Pro key.
 - [MemeStack](https://memestack.ai/mcp-server) `https://mcp.memestack.ai/mcp`
   [![MemeStack MCP connector](https://glama.ai/mcp/connectors/ai.memestack/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.memestack/mcp)
   🔓 - Search memes, charts, infographics and screenshots by meaning, in-image text or similarity; paid tools use x402/L402.
