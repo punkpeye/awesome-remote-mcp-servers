@@ -2295,7 +2295,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Read-only U.S. household-finance indicators, county distress scorecards and the American Distress Index, with citations.
 - [Analyzer Finance Agent API](https://analyzer.finance/agents/) `https://analyzer.finance/api/v1/agent-sales/mcp`
   [![Analyzer Finance Agent API MCP connector](https://glama.ai/mcp/connectors/io.github.HarryAnalyzer/analyzer-agent-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.HarryAnalyzer/analyzer-agent-api)
-  🔓 - Crypto futures signals ($0.02), backtests ($0.02/day) and optimization ($0.20/day) via x402 v2 across 7 chains.
+  🔓 - 56 tools for market data, token risk checks and backtests, with x402 payments on 9 chains.
 - [Ankr Agent RPC](https://www.ankr.com/web3-api/agent-rpc/) `https://mcp.ankr.com/rpc`
   [![Ankr Agent RPC MCP connector](https://glama.ai/mcp/connectors/io.github.w3tech/agent-rpc-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.w3tech/agent-rpc-mcp)
   🔓 - Read chain data on 200+ networks and Sui: logs, balances, NFTs, decoded calls. Ankr API key, or pay per call via x402.
