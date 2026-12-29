@@ -4503,7 +4503,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Machine-readable catalog of the Cumulative Web Inc label: track search, sync briefs, live Radio 365, playlist pitching.
 - [Daydream](https://gen.daydream.live) `https://gen.daydream.live/mcp`
   [![Daydream MCP connector](https://glama.ai/mcp/connectors/live.daydream.gen/music/badges/score.svg)](https://glama.ai/mcp/connectors/live.daydream.gen/music)
-  🔐 - Make original instrumental songs with five stems from a description, redo one stem, and score short videos.
+  🔓 - Make original instrumental songs with five stems from a description, redo one stem, and score short videos.
 - [Dora](https://doravideo.com) `https://doravideo.com/mcp`
   [![Dora MCP connector](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp)
   🔐 - Generate finished AI videos and images from a prompt or a photo.
