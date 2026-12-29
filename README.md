@@ -3567,6 +3567,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [notepad.page](https://notepad.page) `https://mcp.notepad.page/mcp`
   [![notepad.page MCP connector](https://glama.ai/mcp/connectors/page.notepad/notepad/badges/score.svg)](https://glama.ai/mcp/connectors/page.notepad/notepad)
   🔓 - Publish, recall and update persistent private HTML pages at a personal address; publishing needs OAuth.
+- [OKForest](https://www.okforest.ai) `https://mcp.okforest.ai/mcp`
+  [![OKForest MCP connector](https://glama.ai/mcp/connectors/ai.okforest/okforest/badges/score.svg)](https://glama.ai/mcp/connectors/ai.okforest/okforest)
+  🔐 - Search, read, and cite your organization's curated knowledge in Git, and propose changes for an editor to approve.
 - [OnlyMCP](https://only-mcp.com) `https://only-mcp.com/api/mcp`
   [![OnlyMCP MCP connector](https://glama.ai/mcp/connectors/com.only-mcp/onlymcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.only-mcp/onlymcp)
   🔐 - Skills, agents and markdown memory in the cloud, the same in every client, plus a gateway to your other MCP servers.
