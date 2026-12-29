@@ -5331,6 +5331,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EffectHub](https://effecthub.net) `https://effecthub.net/api/mcp`
   [![EffectHub MCP connector](https://glama.ai/mcp/connectors/net.effecthub/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/net.effecthub/catalog)
   🔓 - Search, compare and find alternatives among 3,000+ AI tools, with pricing, liveness and Effect and Trust scores.
+- [Everlasting Data Labs](https://everlasting-data-labs.github.io/apify-mcp-servers/) `https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp`
+  [![Everlasting Data Labs MCP connector](https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite)
+  🔐 - Pure-HTTP App Store/Play reviews, website contacts, 252-tech RDAP/SSL, PDF-to-Markdown, and 6-ATS hiring signals.
 - [EveryInfra](https://everyinfra.com/en) `https://api.everyinfra.com/mcp`
   [![EveryInfra MCP connector](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra)
   🔓 - Structured data from 90 platforms, incl. RedNote, Douyin, TikTok and Amazon, plus web search; API key for tool calls.
