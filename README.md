@@ -4899,7 +4899,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Official building permits and planning applications for France, NSW Australia and Far North NZ, with sources.
 - [Buscar Inmuebles](https://buscarinmuebles.net/docs) `https://buscarinmuebles.net/mcp`
   [![Buscar Inmuebles MCP connector](https://glama.ai/mcp/connectors/net.buscarinmuebles/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.buscarinmuebles/mcp)
-  🔐 - Search and view real estate listings for rent or sale in Venezuela.
+  🔑 - Search and view real estate listings for rent or sale in Venezuela.
 - [Buzzedin](https://buzzedin.com) `https://buzzedin.com/mcp`
   [![Buzzedin MCP connector](https://glama.ai/mcp/connectors/com.buzzedin/nyc-apartments/badges/score.svg)](https://glama.ai/mcp/connectors/com.buzzedin/nyc-apartments)
   🔓 - Search NYC rental listings and lease takeovers by price, neighborhood, commute and amenities, and start an alert.
