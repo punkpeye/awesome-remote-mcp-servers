@@ -1,0 +1,10 @@
+name = "XRechnung Validator"
+vendor = "Bobook Limited"
+endpoint = "https://checkxrechnung.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://checkxrechnung.com/en/docs#mcp"
+category = "business"
+blurb = "Validates German XRechnung, ZUGFeRD and Factur-X e-invoices with the official KoSIT rules."
+official = true
+maintainer = false
