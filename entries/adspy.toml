@@ -1,0 +1,10 @@
+name = "Adspy"
+vendor = "BURIZA"
+endpoint = "https://www.adspy.sh/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.adspy.sh/connect"
+category = "analytics"
+blurb = "Searches public Meta and Google ads, TikTok and Pinterest ads by region, and brands' organic posts, with dates and creative analysis."
+official = true
+maintainer = false
