@@ -4477,6 +4477,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cast](https://cast.katechon.technology/agents) `https://cast.katechon.technology/mcp`
   [![Cast MCP connector](https://glama.ai/mcp/connectors/technology.katechon/cast/badges/score.svg)](https://glama.ai/mcp/connectors/technology.katechon/cast)
   🔓 - Turn one line into a one-tap link for a short vertical AI character video; first video free.
+- [Chain of Thought](https://chainofthought.show/for-agents/) `https://mcp.chainofthought.show/mcp`
+  [![Chain of Thought MCP connector](https://glama.ai/mcp/connectors/io.github.conorbronsdon/chain-of-thought-podcast-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.conorbronsdon/chain-of-thought-podcast-mcp)
+  🔓 - Search Chain of Thought AI podcast transcripts for passages with the speaker, timestamp and a link to the moment.
 - [ChatCut](https://chatcut.io) `https://api.chatcut.io/api/external-mcp/mcp`
   [![ChatCut MCP connector](https://glama.ai/mcp/connectors/io.chatcut/chatcut/badges/score.svg)](https://glama.ai/mcp/connectors/io.chatcut/chatcut)
   🔐 - Edit your own videos from chat: cut footage, add captions and motion graphics, and export an editable timeline.
