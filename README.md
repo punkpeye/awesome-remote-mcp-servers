@@ -3611,7 +3611,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Shared project memory for coding agents: recall and record decisions, lessons and risks, and claim tasks.
 - [StudioMeyer RAG](https://studiomeyer.io/en/services/rag) `https://rag.studiomeyer.io/mcp`
   [![StudioMeyer RAG MCP connector](https://glama.ai/mcp/connectors/io.studiomeyer/rag/badges/score.svg)](https://glama.ai/mcp/connectors/io.studiomeyer/rag)
-  🔐 - Managed EU-hosted document RAG server with full-text & hybrid search, OCR for scanned PDFs, and source-passage links, hosted in Germany.
+  🔐 - Ask your AI questions about your documents. StudioMeyer RAG searches whole documents and shows the original passage behind each answer.
 - [Substrate](https://trysubstrate.co/?utm_source=awesome-remote-mcp&utm_medium=listing&utm_campaign=plugin-listings&utm_content=plugin) `https://app.trysubstrate.co/mcp`
   [![Substrate MCP connector](https://glama.ai/mcp/connectors/co.trysubstrate/memory/badges/score.svg)](https://glama.ai/mcp/connectors/co.trysubstrate/memory)
   🔐 - Shared memory for your agents: recall cited facts, save and correct them, and forget lines on request.
