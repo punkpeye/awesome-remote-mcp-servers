@@ -3666,6 +3666,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Antevo Trademark](https://antevo.ch/trademark/) `https://trademark.antevo.ch/mcp`
   [![Antevo Trademark MCP connector](https://glama.ai/mcp/connectors/ch.antevo/trademark/badges/score.svg)](https://glama.ai/mcp/connectors/ch.antevo/trademark)
   🔓 - Checks a brand name across 50+ national and regional trademark registers, with each office's opposition deadline.
+- [Avana Nanban](https://avanananban.com/ai-plugin) `https://avanananban.com/api/mcp`
+  [![Avana Nanban MCP connector](https://glama.ai/mcp/connectors/com.avanananban/avana-nanban-live-legal-and-tax/badges/score.svg)](https://glama.ai/mcp/connectors/com.avanananban/avana-nanban-live-legal-and-tax)
+  🔓 - 14 stateless Indian & Global Legal, Tax & Business OS tools: 36-State Indian Stamp Duty & Sec 194-IA TDS, SRO Rule 17/18/55A pre-scrutiny, CBDT/GST circulars, Limitation Act 1963 deadlines, DPDP Act 2023 CLM clause audit, GST invoicing, PWD valuation, payroll EPF/ESIC, TrueMargin profit reality, and WriteTrue authenticity.
 - [BRANCO](https://droit.juan-branco.fr/installer) `https://droit.juan-branco.fr/api/mcp/oauth`
   [![BRANCO MCP connector](https://glama.ai/mcp/connectors/fr.juan-branco/branco/badges/score.svg)](https://glama.ai/mcp/connectors/fr.juan-branco/branco)
   🔐 - Search French legislation and case law, read legal sources, and verify citations with a BRANCO Research account.
