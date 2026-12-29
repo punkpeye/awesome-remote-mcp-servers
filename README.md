@@ -3818,6 +3818,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AEO Backlink MCP connector](https://glama.ai/mcp/connectors/dev.advancelabs/aeo-backlink/badges/score.svg)](https://glama.ai/mcp/connectors/dev.advancelabs/aeo-backlink)
   🔓 - Link-building research: brand mentions, prospects, competitor link sources and page link checks.
 
+- [AeoVan](https://aeovan.com/tools) `https://aeovan.com/mcp`
+  [![AeoVan MCP connector](https://glama.ai/mcp/connectors/com.aeovan/aeo-van-ai-search-readiness-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aeovan/aeo-van-ai-search-readiness-mcp)
+  🔓 - Free AI search readiness audit (0 to 100), Cloudflare-Verifier robots.txt check, and 15 AEO/GEO tools.
 - [AffiliateBase](https://www.affiliatebase.io) `https://app.affiliatebase.io/mcp`
   [![AffiliateBase MCP connector](https://glama.ai/mcp/connectors/io.affiliatebase/affiliatebase/badges/score.svg)](https://glama.ai/mcp/connectors/io.affiliatebase/affiliatebase)
   🔐 - Set up and run a Stripe affiliate program: tracking checks, affiliates, commissions and payouts.
