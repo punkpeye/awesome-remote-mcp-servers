@@ -5408,6 +5408,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jsonify](https://jsonify.com) `https://factory.jsonify.com/mcp`
   [![Jsonify MCP connector](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify)
   🔐 - Collect web data, manage pipelines, query datasets, and explore dashboards with Jsonify.
+- [KR B2B DATA](https://jhkmailx-glitch.github.io/kr-b2b-data-mcp/) `https://mcp.apify.com?tools=kr_b2b_data/korea-supplier-kyb-k-beauty-9-region-export-compliance,kr_b2b_data/korea-port-vessel-traffic-busan-incheon-live-vts-api,kr_b2b_data/incheon-airport-icn-live-air-cargo-flights-api,kr_b2b_data/korea-factory-manufacturer-registry-api-kicox-factoryon,kr_b2b_data/incheon-airport-icn-live-passenger-flights-api`
+  [![KR B2B DATA MCP connector](https://glama.ai/mcp/connectors/io.github.jhkmailx-glitch/kr-b2b-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jhkmailx-glitch/kr-b2b-data-mcp)
+  🔐 - South Korea B2B data MCP: supplier KYB, K-Beauty compliance, port VTS, ICN flights, and KICOX factory registry.
 - [LightRay](https://www.lightray.ai/claude?ref=AR) `https://app.lightray.ai/mcp`
   [![LightRay MCP connector](https://glama.ai/mcp/connectors/ai.lightray/lightray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lightray/lightray)
   🔓 - Company report on who owns and runs a company, its filings, court matters and press.
