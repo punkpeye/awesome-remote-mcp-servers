@@ -3023,6 +3023,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Trust Check](https://trust-check.gm-tools.workers.dev) `https://trust-check.gm-tools.workers.dev/mcp`
   [![Trust Check MCP connector](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check)
   🔓 - Safety check for a Base token or address before you trade or pay it; USDC per call via x402.
+- [UAE FineShield](https://fineshield.bizhacksdaily.com) `https://fineshield.bizhacksdaily.com/mcp`
+  [![UAE FineShield MCP connector](https://glama.ai/mcp/connectors/com.bizhacksdaily.fineshield/uae-fineshield/badges/score.svg)](https://glama.ai/mcp/connectors/com.bizhacksdaily.fineshield/uae-fineshield)
+  🔓 - Bilingual UAE and KSA e-invoicing readiness checks and paid reports via x402; informational only, not legal advice.
 - [Unlock Pulse](https://billibo6.github.io/unlockpulse/ai.html) `https://unlockpulse-mcp.unlockpulse.workers.dev/mcp`
   [![Unlock Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse)
   🔓 - Token unlock calendar for the next 60 days, rated by size vs circulating supply, with past-unlock price history.
