@@ -4152,6 +4152,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ranklogs](https://ranklogs.com/mcp) `https://mcp.ranklogs.com/mcp`
   [![Ranklogs MCP connector](https://glama.ai/mcp/connectors/com.ranklogs/ranklogs/badges/score.svg)](https://glama.ai/mcp/connectors/com.ranklogs/ranklogs)
   🔐 - Rank tracking, site audits, backlinks, keyword research and AI search visibility for your sites, in plain English.
+- [Rankpilot.dev - SEO Autopilot](https://rankpilot.dev/features/claude-mcp) `https://rankpilot.dev/api/mcp`
+  [![Rankpilot.dev - SEO Autopilot MCP connector](https://glama.ai/mcp/connectors/dev.rankpilot/rankpilot/badges/score.svg)](https://glama.ai/mcp/connectors/dev.rankpilot/rankpilot)
+  🔐 - Plan, edit and publish SEO articles, check traffic, site health and AI visibility with Claude.
 - [RankRoot](https://getrankroot.com) `https://getrankroot.com/api/mcp`
   [![RankRoot MCP connector](https://glama.ai/mcp/connectors/io.github.zachhhhh/rankroot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zachhhhh/rankroot)
   🔓 - Score a site’s visibility to ChatGPT, Perplexity and AI agents, and generate llms.txt, robots.txt and JSON-LD fixes.
