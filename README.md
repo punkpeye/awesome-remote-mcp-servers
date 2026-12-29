@@ -5255,6 +5255,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [arkerah](https://arkerah.com/connect-ai-assistant) `https://app.arkerah.com/api/mcp`
   [![arkerah MCP connector](https://glama.ai/mcp/connectors/com.arkerah/arkerah/badges/score.svg)](https://glama.ai/mcp/connectors/com.arkerah/arkerah)
   🔐 - Search your own ranked corporate job matches in five European countries and see why a job is hidden.
+- [B2B x402 MCP Gateway](https://b2b-x402-gateway.lushha21.workers.dev/agents) `https://b2b-x402-gateway.lushha21.workers.dev/mcp`
+  [![B2B x402 MCP Gateway MCP connector](https://glama.ai/mcp/connectors/io.github.buibuibui9527/b2b-x402-mcp-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.buibuibui9527/b2b-x402-mcp-gateway)
+  🔓 - 86 zero-key B2B, SEC EDGAR, CISA KEV, DeFi & supply-chain security intelligence tools with x402 v2 Base USDC micropayments.
 - [BeaconMFG](https://beacon-mfg.pages.dev) `https://beacon-mfg.pages.dev/mcp`
   [![BeaconMFG MCP connector](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eiry16/beacon-mfg-mcp)
   🔓 - Search 210k+ Chinese suppliers and service firms by name, city or GB/T 4754 industry; keyless.
