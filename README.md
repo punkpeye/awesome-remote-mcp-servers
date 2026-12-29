@@ -4170,6 +4170,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RedReplier](https://redreplier.com) `https://mcp.redreplier.com/mcp`
   [![RedReplier MCP connector](https://glama.ai/mcp/connectors/com.redreplier/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.redreplier/mcp-server)
   🔐 - Find Reddit, Hacker News, X and Bluesky posts mentioning your product, scored as leads.
+- [Reportei Connect](https://developers.reportei.com/connect/mcp) `https://connect.reportei.com/mcp/v1`
+  [![Reportei Connect MCP connector](https://glama.ai/mcp/connectors/com.reportei/connect/badges/score.svg)](https://glama.ai/mcp/connectors/com.reportei/connect)
+  🔐 - Connect your AI agent to 1,100+ platforms: metrics, posts, ads and actions in your customers' apps.
 - [ReputeMap](https://reputemap.com/mcp) `https://api.reputemap.com/mcp`
   [![ReputeMap MCP connector](https://glama.ai/mcp/connectors/com.reputemap/reputemap/badges/score.svg)](https://glama.ai/mcp/connectors/com.reputemap/reputemap)
   🔓 - Read Google reviews and stats, draft AI replies, publish the ones you approve, request reviews.
