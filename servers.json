@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 106,
+  "count": 111,
   "servers": [
     {
       "slug": "60db",
@@ -17,6 +17,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "adspy",
+      "name": "Adspy",
+      "vendor": "BURIZA",
+      "endpoint": "https://www.adspy.sh/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://www.adspy.sh/connect",
+      "category": "analytics",
+      "blurb": "Searches public Meta and Google ads, TikTok and Pinterest ads by region, and brands' organic posts, with dates and creative analysis.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "agencyx",
@@ -777,6 +793,22 @@
       "health": "ok"
     },
     {
+      "slug": "grades-com",
+      "name": "Grades.com",
+      "vendor": "Grades.com",
+      "endpoint": "https://mcp.grades.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://www.grades.com/developers/mcp",
+      "category": "business",
+      "blurb": "Reads a business's reviews from Google and other sites, drafts and posts replies, and sends review requests.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "granola",
       "name": "Granola",
       "vendor": "Granola",
@@ -1491,6 +1523,22 @@
       "health": "auth-required"
     },
     {
+      "slug": "sepa-validator",
+      "name": "SEPA Validator",
+      "vendor": "Bobook Limited",
+      "endpoint": "https://checksepa.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://checksepa.com/docs#mcp",
+      "category": "business",
+      "blurb": "Validates SEPA pain.001 and pain.008 files and camt.053/054 statements against the ISO 20022 schemas.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "slack",
       "name": "Slack",
       "vendor": "Slack",
@@ -1639,6 +1687,22 @@
       "health": "auth-required"
     },
     {
+      "slug": "tinyfish",
+      "name": "TinyFish",
+      "vendor": "TinyFish",
+      "endpoint": "https://agent.tinyfish.ai/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://docs.tinyfish.ai/mcp-integration",
+      "category": "search",
+      "blurb": "Live web search, page content fetch, and browser automation for dynamic websites.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "todoist",
       "name": "Todoist",
       "vendor": "Doist",
@@ -1771,6 +1835,22 @@
         "2025-06-18"
       ],
       "health": "ok"
+    },
+    {
+      "slug": "xrechnung-validator",
+      "name": "XRechnung Validator",
+      "vendor": "Bobook Limited",
+      "endpoint": "https://checkxrechnung.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://checkxrechnung.com/en/docs#mcp",
+      "category": "business",
+      "blurb": "Validates German XRechnung, ZUGFeRD and Factur-X e-invoices with the official KoSIT rules.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     }
   ]
 }

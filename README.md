@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**106 servers**, 28 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
+**111 servers**, 30 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
 
 ## Contents
 
@@ -141,22 +141,26 @@ Customer records, conversations and money. Check what a tool may change before y
 - [CorpusIQ](https://www.corpusiq.io/mcp) - Queries 30+ connected business systems and returns source-cited answers. Endpoint: `https://mcp2.corpusiq.io/mcp`. OAuth, official.
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) - Creates Eventtia events and sessions, registers attendees, and checks check-ins and payments. Endpoint: `https://connect-mcp.eventtia.com/mcp`. OAuth, official.
 - [FirstSales](https://firstsales.io/developers) - Validates email addresses, checks domain DNS, DKIM and age, and spam-scores subject lines and email copy. Endpoint: `https://firstsales.io/mcp`. No login, official, legacy MCP.
+- [Grades.com](https://www.grades.com/developers/mcp) - Reads a business's reviews from Google and other sites, drafts and posts replies, and sends review requests. Endpoint: `https://mcp.grades.com/mcp`. OAuth, official.
 - [HubSpot](https://developers.hubspot.com/ai-tools/mcp) - Contacts, companies, deals and tickets in the HubSpot CRM. Endpoint: `https://mcp.hubspot.com`. OAuth, official.
 - [Intercom](https://developers.intercom.com/docs/guides/mcp) - Searches conversations and contacts in Intercom workspaces hosted in the US. Endpoint: `https://mcp.intercom.com/mcp`. OAuth, official.
 - [Leadsets](https://www.leadsets.ai/docs/mcp) - Searches B2B people and companies, enriches records, verifies work emails and scrapes public company pages. Endpoint: `https://mcp.leadsets.ai`. OAuth, official.
 - [LinkedCamp](https://docs.linkedcamp.com/mcp/overview) - Lets an assistant build campaigns and sequences, handle the unified inbox, manage leads, and pull reports in LinkedCamp. Endpoint: `https://mcp.linkedcamp.com/mcp`. OAuth, official.
 - [PayPal](https://developer.paypal.com/ai-tools/mcp-server) - Creates and looks up invoices and orders in PayPal. Endpoint: `https://mcp.paypal.com/mcp`. OAuth, official.
 - [Peeve](https://docs.peeve.ai/mcp/overview) - Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace. Endpoint: `https://mcp.peeve.ai/mcp`. OAuth, official.
+- [SEPA Validator](https://checksepa.com/docs#mcp) - Validates SEPA pain.001 and pain.008 files and camt.053/054 statements against the ISO 20022 schemas. Endpoint: `https://checksepa.com/mcp`. No login, official.
 - [Sofia](https://github.com/badjilounes/sofia-mcp) - Selects media, drafts social posts, schedules publication and retrieves performance metrics for connected business accounts. Endpoint: `https://mcp.sofia-post.com`. OAuth, official.
 - [Square](https://developer.squareup.com/docs/mcp) - Payments, orders, customers and the catalog through the Square API. Endpoint: `https://mcp.squareup.com/mcp`. OAuth, official.
 - [StatedPrice](https://statedprice.com/for-agents) - Compares phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth and starts guest checkout. Endpoint: `https://statedprice.com/mcp`. No login, official, legacy MCP.
 - [Stripe](https://docs.stripe.com/mcp) - Customers, payments, subscriptions and invoices in Stripe, and its documentation. Endpoint: `https://mcp.stripe.com`. OAuth, official.
 - [WorldMoney Board](https://worldmoney.klcautomation.net/skill.md) - Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches. Endpoint: `https://worldmoney.klcautomation.net/mcp`. No login, official, legacy MCP.
+- [XRechnung Validator](https://checkxrechnung.com/en/docs#mcp) - Validates German XRechnung, ZUGFeRD and Factur-X e-invoices with the official KoSIT rules. Endpoint: `https://checkxrechnung.com/mcp`. No login, official.
 
 ## Product and Marketing Data
 
 Usage, experiments and search traffic.
 
+- [Adspy](https://www.adspy.sh/connect) - Searches public Meta and Google ads, TikTok and Pinterest ads by region, and brands' organic posts, with dates and creative analysis. Endpoint: `https://www.adspy.sh/mcp`. OAuth, official.
 - [Amplitude](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) - Queries and creates charts, dashboards and cohorts in Amplitude. Endpoint: `https://mcp.amplitude.com/mcp`. OAuth, official.
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) - Queries connected marketing data to compare campaign spend and conversions across ad platforms. Endpoint: `https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/`. OAuth, official.
 - [Mixpanel](https://docs.mixpanel.com/docs/mcp) - Queries events, funnels and retention in Mixpanel. Endpoint: `https://mcp.mixpanel.com/mcp`. OAuth, official.
@@ -185,6 +189,7 @@ The web, models, papers, flights and hotels.
 - [Open Targets](https://github.com/opentargets/platform-mcp) - Queries targets, diseases, drugs and variants, and the links between targets and diseases. Endpoint: `https://mcp.platform.opentargets.org/mcp`. No login, official, legacy MCP.
 - [OpeningsFirst](https://openingsfirst.com/ai) - Searches new jobs from employers' own career pages in the US and India, and tracks applications and follow-ups. Endpoint: `https://openingsfirst.com/mcp`. OAuth, official.
 - [Tavily](https://docs.tavily.com/documentation/mcp) - Search, extract, crawl, site map and research tools from Tavily. Endpoint: `https://mcp.tavily.com/mcp/`. OAuth, official.
+- [TinyFish](https://docs.tinyfish.ai/mcp-integration) - Live web search, page content fetch, and browser automation for dynamic websites. Endpoint: `https://agent.tinyfish.ai/mcp`. OAuth, official.
 - [trivago Hotels](https://mcp.trivago.com/docs) - Compares hotel prices from many booking sites. Endpoint: `https://mcp.trivago.com/mcp`. No login, official, legacy MCP.
 - [Unhidea](https://unhidea.com/en/mcp) - Read-only institutional equity research commentary, cross-bank briefings, U.S. Congress trades, and live market desks. Endpoint: `https://mcp.unhidea.com/mcp`. OAuth, official.
 

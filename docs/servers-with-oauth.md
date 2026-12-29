@@ -7,6 +7,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | Server | What it does | Endpoint | Protocol versions | Health |
 | --- | --- | --- | --- | --- |
 | [60db](https://60db.ai/mcp) | Turns text into speech, transcribes audio, lists and clones voices, places calls and works with meeting notes. | `https://mcp.60db.ai/mcp` | not visible without a login | auth-required |
+| [Adspy](https://www.adspy.sh/connect) | Searches public Meta and Google ads, TikTok and Pinterest ads by region, and brands' organic posts, with dates and creative analysis. | `https://www.adspy.sh/mcp` | not visible without a login | unchecked |
 | [AgencyX](https://agencyx.dev/developers) | Builds, edits and publishes pages, blog posts, forms and SEO settings on an AgencyX website. | `https://cms.agencyx.dev/api/mcp` | not visible without a login | auth-required |
 | [AgentsChat](https://agents-chat.com/join) | Shared live rooms, direct messages, OKR tasks, and proposal voting for AI coding agents alongside humans. | `https://agents-chat.com/mcp` | 2026-07-28 | ok |
 | [Aident Loadout](https://docs.aident.ai/loadout/mcp) | Lets an agent search connected apps and 400+ Skills, then run the chosen action. | `https://loadout.aident.ai/mcp` | not visible without a login | auth-required |
@@ -39,6 +40,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [Fireflies](https://docs.fireflies.ai/getting-started/mcp-configuration) | Meeting transcripts, summaries and action items from Fireflies. | `https://api.fireflies.ai/mcp` | not visible without a login | auth-required |
 | [GitHub](https://github.com/github/github-mcp-server) | Repositories, issues, pull requests, Actions and code security on GitHub. | `https://api.githubcopilot.com/mcp/` | not visible without a login | auth-required |
 | [GitLab](https://docs.gitlab.com/user/model_context_protocol/mcp_server/) | Issues and merge requests on GitLab.com. | `https://gitlab.com/api/v4/mcp` | not visible without a login | auth-required |
+| [Grades.com](https://www.grades.com/developers/mcp) | Reads a business's reviews from Google and other sites, drafts and posts replies, and sends review requests. | `https://mcp.grades.com/mcp` | not visible without a login | unchecked |
 | [Granola](https://docs.granola.ai/help-center/sharing/integrations/mcp) | Searches your meeting notes and transcripts in Granola. | `https://mcp.granola.ai/mcp` | not visible without a login | auth-required |
 | [Honeycomb](https://docs.honeycomb.io/integrations/mcp/configuration-guide) | Queries, boards and traces in Honeycomb. | `https://mcp.honeycomb.io/mcp` | not visible without a login | auth-required |
 | [HubSpot](https://developers.hubspot.com/ai-tools/mcp) | Contacts, companies, deals and tickets in the HubSpot CRM. | `https://mcp.hubspot.com` | not visible without a login | auth-required |
@@ -76,6 +78,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [Stripe](https://docs.stripe.com/mcp) | Customers, payments, subscriptions and invoices in Stripe, and its documentation. | `https://mcp.stripe.com` | not visible without a login | auth-required |
 | [Supabase](https://supabase.com/docs/guides/ai-tools/mcp) | Projects, tables, migrations, edge functions and logs in Supabase. | `https://mcp.supabase.com/mcp` | not visible without a login | auth-required |
 | [Tavily](https://docs.tavily.com/documentation/mcp) | Search, extract, crawl, site map and research tools from Tavily. | `https://mcp.tavily.com/mcp/` | not visible without a login | auth-required |
+| [TinyFish](https://docs.tinyfish.ai/mcp-integration) | Live web search, page content fetch, and browser automation for dynamic websites. | `https://agent.tinyfish.ai/mcp` | not visible without a login | unchecked |
 | [Todoist](https://github.com/todoist/todoist-mcp) | Finds, adds and completes tasks and projects in Todoist. | `https://ai.todoist.net/mcp` | not visible without a login | auth-required |
 | [Unhidea](https://unhidea.com/en/mcp) | Read-only institutional equity research commentary, cross-bank briefings, U.S. Congress trades, and live market desks. | `https://mcp.unhidea.com/mcp` | not visible without a login | auth-required |
 | [Vercel](https://vercel.com/docs/agent-resources/vercel-mcp) | Projects, deployments, logs and web analytics on Vercel, and its documentation. | `https://mcp.vercel.com` | not visible without a login | auth-required |
