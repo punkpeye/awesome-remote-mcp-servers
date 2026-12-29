@@ -1280,7 +1280,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Pay per call for remote browsers, receive-only inboxes, OCR, document analysis, and media transcription.
 - [BenchGecko](https://benchgecko.ai/api-docs#mcp) `https://benchgecko.ai/api/mcp`
   [![BenchGecko MCP connector](https://glama.ai/mcp/connectors/ai.benchgecko/benchgecko/badges/score.svg)](https://glama.ai/mcp/connectors/ai.benchgecko/benchgecko)
-  🔓 - Live AI model prices at every provider, benchmarks, AI behavior tests and AI economy data, each with sources.
+  🔓 - AI model prices per provider, benchmark results with their sources and BenchGecko's own model tests, each answer dated.
 - [Benchline](https://tools.fabwaseem.com/mcp/guide) `https://tools.fabwaseem.com/mcp`
   [![Benchline MCP connector](https://glama.ai/mcp/connectors/com.fabwaseem.tools/benchline/badges/score.svg)](https://glama.ai/mcp/connectors/com.fabwaseem.tools/benchline)
   🔓 - 72 dev tools: JSON, PDF, images, OCR, JWT, hashes, DNS, TLS, headers, llms.txt and OG images.
