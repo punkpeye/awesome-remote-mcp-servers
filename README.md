@@ -1199,7 +1199,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vericto](https://vericto.com/docs/mcp) `https://mcp.vericto.com/mcp`
   [![Vericto MCP connector](https://glama.ai/mcp/connectors/com.vericto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vericto/mcp)
   🔑 - Database guardrails for AI agents: check SQL against your Vericto rules before it runs, with a suggested fix.
-| [CoinEtnet](https://coinetnet.lushha21.workers.dev/) | `https://coinetnet.lushha21.workers.dev/mcp` | Open | Zero-key Hyperliquid 233-market funding extremes, carry scanner, 104 regional crypto FX rates & DeFiLlama hacks |
 
 ### 📊 <a name="data-visualization"></a>Data Visualization
 
@@ -3120,6 +3119,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cubicle](https://cubicle.algotrada.com) `https://cubicle.algotrada.com/deck/api/mcp`
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
+- [CoinEtnet](https://coinetnet.lushha21.workers.dev/) `https://coinetnet.lushha21.workers.dev/mcp`
+  🔓 - Zero-key Cloudflare Workers MCP server with 5 live tools: 233-market Hyperliquid perpetual funding extremes, carry scanner, 104 regional crypto-to-fiat FX converters (BRL/MXN/ARS/COP/TWD/HKD/SGD/PHP/CAD/AUD), stablecoin depeg sentinel & DeFiLlama hacks.
 
 ### 🍽️ <a name="food--dining"></a>Food & Dining
 
