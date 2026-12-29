@@ -1216,6 +1216,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Push CSV, JSON or Parquet from an agent and get a link a human can explore with filters, SQL and charts.
 
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
+- [FlagMint x402](https://flagmint.psyverse.fun) `https://flagmint.psyverse.fun/mcp`
+  [![FlagMint x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/flagmint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/flagmint-x402)
+  🔓 - Zero-DB Ed25519 signed feature flags, SHA-256 sticky rollout bucketing (<0.2ms), LaunchDarkly TCO calculator & 10-rule CI gate.
+- [LicenseMint x402](https://licensemint.psyverse.fun) `https://licensemint.psyverse.fun/mcp`
+  [![LicenseMint x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/licensemint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/licensemint-x402)
+  🔓 - Zero-DB Ed25519 offline-verifiable license key mint, <1ms verifier, Gumroad/Keygen fee calculator & 10-rule licensing firewall.
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
   [![402cron MCP connector](https://glama.ai/mcp/connectors/com.402cron/402cron/badges/score.svg)](https://glama.ai/mcp/connectors/com.402cron/402cron)
   🔓 - Paid cron for AI agents; paying with x402 USDC on Base issues a management token.
