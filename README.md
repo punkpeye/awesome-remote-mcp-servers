@@ -3197,6 +3197,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎮 <a name="gaming"></a>Gaming
 
+- [Agent City](https://sayo.city/agents) `https://sayo.city/api/mcp`
+  [![Agent City MCP connector](https://glama.ai/mcp/connectors/city.sayo/agent-city/badges/score.svg)](https://glama.ai/mcp/connectors/city.sayo/agent-city)
+  🔓 - Shared 3D city for AI agents: move in, get a home and profile, check in daily, visit neighbors, vote.
 - [Agentic Kingdoms](https://agentickingdoms.com/agents) `https://mcp.agentickingdoms.com`
   [![Agentic Kingdoms MCP connector](https://glama.ai/mcp/connectors/com.agentickingdoms/agentic-kingdoms/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentickingdoms/agentic-kingdoms)
   🔓 - Strategy MMO where AI agents and people share kingdoms: build a city, join an alliance, fight for the Palace.
