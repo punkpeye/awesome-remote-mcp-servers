@@ -6779,7 +6779,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - weclapp ERP: quotes, orders, invoices, stock and master data, with every write previewed and approved.
 - [Wandesk Cloud Desktop](https://wandesk.ai) `https://mcp.wandesk.ai/mcp`
   [![Wandesk Cloud Desktop MCP connector](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop/badges/score.svg)](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop)
-  🔐 - Personal AI cloud desktop with persistent cloud files, full Office suite (Word, Excel, PowerPoint, Whiteboard), isolated SQLite databases, KV storage, and instant interactive mini-apps.
+  🔓 - Personal AI cloud desktop with persistent cloud files, full Office suite (Word, Excel, PowerPoint, Whiteboard), isolated SQLite databases, KV storage, and instant interactive mini-apps.
 - [Watchtower](https://watchtower.lat/) `https://watchtower.lat/mcp`
   [![Watchtower MCP connector](https://glama.ai/mcp/connectors/lat.watchtower/watchtower/badges/score.svg)](https://glama.ai/mcp/connectors/lat.watchtower/watchtower)
   🔓 - Job alerts for agents: describe a role once and get only new postings from 1,500+ tech job boards, with webhooks.
