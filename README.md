@@ -3120,7 +3120,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Cubicle MCP connector](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle/badges/score.svg)](https://glama.ai/mcp/connectors/com.algotrada.cubicle/cubicle)
   🔓 - Compile a trading rule into a state machine, rehearse it on real candles, read the tape, open USDG vaults on Robinhood.
 - [CoinEtnet](https://coinetnet.lushha21.workers.dev/) `https://coinetnet.lushha21.workers.dev/mcp`
-  🔓 - Zero-key Cloudflare Workers MCP server with 5 live tools: 233-market Hyperliquid perpetual funding extremes, carry scanner, 104 regional crypto-to-fiat FX converters (BRL/MXN/ARS/COP/TWD/HKD/SGD/PHP/CAD/AUD), stablecoin depeg sentinel & DeFiLlama hacks.
+  [![CoinEtnet MCP connector](https://glama.ai/mcp/connectors/io.github.buibuibui9527/coinetnet-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.buibuibui9527/coinetnet-mcp)
+  🔓 - Zero-key live Hyperliquid 233-market funding extremes, delta-neutral carry scanner, 104 regional crypto-to-fiat FX rates, stablecoin pegs & DeFiLlama exploit wire.
 
 ### 🍽️ <a name="food--dining"></a>Food & Dining
 
