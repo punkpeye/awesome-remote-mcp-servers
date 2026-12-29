@@ -1224,7 +1224,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Run stateful behavioral rides for AI agents and retrieve signed scorecards.
 - [AccessFix EU EAA & WCAG 2.2 AA Auditor](https://apify.com/syncforgecloud/accessfix-eaa-wcag-auditor-mcp) `https://mcp.apify.com?tools=syncforgecloud/accessfix-eaa-wcag-auditor-mcp`
   [![AccessFix EU EAA & WCAG 2.2 AA Auditor MCP connector](https://glama.ai/mcp/connectors/com.syncforgecloud/accessfix-eaa-wcag-auditor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.syncforgecloud/accessfix-eaa-wcag-auditor-mcp)
-  🔑 - Automated WCAG 2.2 AA and EU European Accessibility Act (EAA) real-DOM auditor returning deterministic HTML and CSS remediation diffs.
+  🔐 - Automated WCAG 2.2 AA and EU European Accessibility Act (EAA) real-DOM auditor returning deterministic HTML and CSS remediation diffs.
 - [ADITUS Developer Portal MCP](https://developers.aditus.com/mcp) `https://developers.aditus.com/api/mcp`
   [![ADITUS Developer Portal MCP connector](https://glama.ai/mcp/connectors/com.aditus.developers/developer-portal/badges/score.svg)](https://glama.ai/mcp/connectors/com.aditus.developers/developer-portal)
   🔓 - Search and read the ADITUS event-technology API docs (ticketing, access, BI) and Shop Micro Frontend guides.
@@ -5336,7 +5336,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search, compare and find alternatives among 3,000+ AI tools, with pricing, liveness and Effect and Trust scores.
 - [EntityStack B2B Enrichment](https://apify.com/syncforgecloud/entitystack-lei-tech-intel) `https://mcp.apify.com?tools=syncforgecloud/entitystack-lei-tech-intel`
   [![EntityStack B2B Enrichment MCP connector](https://glama.ai/mcp/connectors/com.syncforgecloud/entitystack-lei-tech-intel/badges/score.svg)](https://glama.ai/mcp/connectors/com.syncforgecloud/entitystack-lei-tech-intel)
-  🔑 - Pay-per-lookup B2B company intelligence returning GLEIF LEI corporate hierarchies, MX/SPF/DMARC security posture, tech stack, and SEC EDGAR signals.
+  🔐 - Pay-per-lookup B2B company intelligence returning GLEIF LEI corporate hierarchies, MX/SPF/DMARC security posture, tech stack, and SEC EDGAR signals.
 - [EveryInfra](https://everyinfra.com/en) `https://api.everyinfra.com/mcp`
   [![EveryInfra MCP connector](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xiaoxihexiaoyu/everyinfra)
   🔓 - Structured data from 90 platforms, incl. RedNote, Douyin, TikTok and Amazon, plus web search; API key for tool calls.
