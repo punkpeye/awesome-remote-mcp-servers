@@ -4771,6 +4771,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Teppi](https://teppi.xyz) `https://api.teppi.xyz/mcp`
   [![Teppi MCP connector](https://glama.ai/mcp/connectors/xyz.teppi/teppi/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.teppi/teppi)
   🔓 - Before paying an x402 endpoint or MCP server, read what paying it delivered: checked, signed, reproducible.
+- [VALUERIVER](https://base.valueriver.xyz) `https://base.valueriver.xyz/mcp`
+  [![VALUERIVER MCP connector](https://glama.ai/mcp/connectors/io.github.yanglongyun/valueriver-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yanglongyun/valueriver-x402)
+  🔓 - Discover 0%-fee Base USDC digital works and live x402 v2 payment challenges with FIFO relay status.
 - [Veyra](https://veyra.money) `https://veyra.money/api/mcp`
   [![Veyra MCP connector](https://glama.ai/mcp/connectors/money.veyra/veyra/badges/score.svg)](https://glama.ai/mcp/connectors/money.veyra/veyra)
   🔓 - Non-custodial USDC agent wallets on Base with spending caps and human approval; tools need a token.
