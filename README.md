@@ -3588,6 +3588,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Remnant](https://remnant.dedale-bi.com/knowledge) `https://remnant.dedale-bi.com/mcp/chatgpt`
   [![Remnant Read MCP connector](https://glama.ai/mcp/connectors/com.dedale-bi.remnant/remnant/badges/score.svg)](https://glama.ai/mcp/connectors/com.dedale-bi.remnant/remnant)
   🔓 - Search prior debugging experience, inspect evidence and failed attempts; free public reading without signup.
+- [Rendip](https://docs.rendip.app/mcp-clients) `https://api.rendip.app/mcp`
+  [![Rendip MCP connector](https://glama.ai/mcp/connectors/io.github.Rendip-AI/rendip/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Rendip-AI/rendip)
+  🔑 - Searches the ideas and decisions saved in Rendip, and saves new ones from your coding agent.
 - [Renor](https://renor.cloud) `https://mcp.renor.cloud/mcp`
   [![Renor MCP connector](https://glama.ai/mcp/connectors/io.github.patrickpassosb/renor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.patrickpassosb/renor)
   🔐 - Private memory for your AI agents: save and recall facts and notes across Claude Code, Codex, Cursor and ChatGPT.
