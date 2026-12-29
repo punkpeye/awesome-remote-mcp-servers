@@ -811,6 +811,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Symbioza](https://symbioza.dev) `https://symbioza.dev/mcp`
   [![Symbioza MCP connector](https://glama.ai/mcp/connectors/dev.symbioza/symbioza/badges/score.svg)](https://glama.ai/mcp/connectors/dev.symbioza/symbioza)
   🔐 - Run a GPU job under a hard dollar cap and collect the files it writes.
+- [The Cloud Brief](https://thecloudbrief.com/mcp-docs) `https://thecloudbrief.com/mcp`
+  [![The Cloud Brief MCP connector](https://glama.ai/mcp/connectors/io.github.amit-thecloudbrief/the-cloud-brief/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.amit-thecloudbrief/the-cloud-brief)
+  🔓 - Google Workspace admin tools (live SPF/DKIM/DMARC/MTA-STS audit, plan comparison, default-on tracker, limits, M365 translator, Gemini models); weekly HTML digests need OAuth sign-in.
 - [TrustyCap](https://trustycap.com) `https://mcp.trustycap.com/mcp`
   [![TrustyCap MCP connector](https://glama.ai/mcp/connectors/com.trustycap/trustycap/badges/score.svg)](https://glama.ai/mcp/connectors/com.trustycap/trustycap)
   🔓 - Add production storage, data, jobs, webhooks, email and secrets to an app, and meter the usage.
