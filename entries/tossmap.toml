@@ -1,0 +1,9 @@
+name = "TossMap"
+vendor = "TossMap"
+endpoint = "https://api.tossmap.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://api.tossmap.com/llms.txt"
+category = "search"
+blurb = "Finds household drop-off sites for paint, tires, e-waste and batteries in 54 US metros, with a source link on each record."
+official = true
