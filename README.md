@@ -1199,6 +1199,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vericto](https://vericto.com/docs/mcp) `https://mcp.vericto.com/mcp`
   [![Vericto MCP connector](https://glama.ai/mcp/connectors/com.vericto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vericto/mcp)
   🔑 - Database guardrails for AI agents: check SQL against your Vericto rules before it runs, with a suggested fix.
+| [CoinEtnet](https://coinetnet.lushha21.workers.dev/) | `https://coinetnet.lushha21.workers.dev/mcp` | Open | Zero-key Hyperliquid 233-market funding extremes, carry scanner, 104 regional crypto FX rates & DeFiLlama hacks |
 
 ### 📊 <a name="data-visualization"></a>Data Visualization
 
