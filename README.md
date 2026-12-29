@@ -2203,6 +2203,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Browse, search, move and share files in your own S3-compatible buckets (AWS S3, MinIO, IDrive e2).
 
 ### 💰 <a name="finance"></a>Finance
+- [Insiders Trades](https://insiders-trades.com/docs/mcp/) `https://insiders-trades.com/api/mcp`
+  🔐 - 34 tools for global insider trading filings across 46 markets (9.9M+ declarations), live EU/UK net short positions from 5 regulators (AMF, FCA, BaFin, AFM, Finanstilsynet), insider-buy x short-cover confluence, SEC EDGAR 8-K/13D/13G, USAspending federal contracts, and biotech catalysts. Free API key tier (100 req/day UTC) plus keyless REST endpoints and CC-BY-4.0 open data.
 
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
