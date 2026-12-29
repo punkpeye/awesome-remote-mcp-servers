@@ -790,6 +790,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Manage domains, DNS, nameservers, DNSSEC, URL forwarding and static site deploys on your Porkbun account.
 - [Render](https://render.com) `https://mcp.render.com/mcp`
   🔐 - Deploy and inspect Render services, databases, and logs.
+- [rentadomain.sh](https://rentadomain.sh/for-agents) `https://rentadomain.sh/mcp`
+  [![rentadomain.sh MCP connector](https://glama.ai/mcp/connectors/sh.rentadomain/rentadomain/badges/score.svg)](https://glama.ai/mcp/connectors/sh.rentadomain/rentadomain)
+  🔓 - Rent a domain name by the month, never sold: search, check price and lease, start a rent a person approves.
 - [rentgpu.link](https://rentgpu.link/agents) `https://rentgpu.link/mcp`
   [![rentgpu.link MCP connector](https://glama.ai/mcp/connectors/link.rentgpu/gpu-market/badges/score.svg)](https://glama.ai/mcp/connectors/link.rentgpu/gpu-market)
   🔓 - Compare live GPU rental prices across 26 clouds and 23 models; listing is free, price queries settle per call via x402.
