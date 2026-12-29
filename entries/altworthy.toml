@@ -1,0 +1,10 @@
+name = "Altworthy"
+vendor = "Scheduled B.V."
+endpoint = "https://altworthy.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://altworthy.com/agents"
+category = "search"
+blurb = "Find alternatives to Big Tech apps, compare up to four services and check each owner's name against dated sources."
+official = true
+maintainer = false
