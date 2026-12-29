@@ -2311,6 +2311,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [apifirme](https://apifirme.dev) `https://api.apifirme.dev/mcp`
   [![apifirme MCP connector](https://glama.ai/mcp/connectors/dev.apifirme.api/apifirme/badges/score.svg)](https://glama.ai/mcp/connectors/dev.apifirme.api/apifirme)
   🔐 - Romanian company data from official registers: status, VAT, financial statements, new registrations, BNR rates.
+- [Apify MCP Intelligence Suite](https://apify.com/theo_12134/crypto-perp-options-radar) `https://mcp.apify.com/?actors=theo_12134/prediction-markets-intelligence,theo_12134/crypto-perp-options-radar,theo_12134/b2b-outbound-readiness-enricher,theo_12134/global-govcon-tenders-radar,theo_12134/app-pain-point-review-miner,theo_12134/google-maps-scraper`
+  [![Apify MCP Intelligence Suite MCP connector](https://glama.ai/mcp/connectors/io.github.Theodore3333/apify-mcp-intelligence-suite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Theodore3333/apify-mcp-intelligence-suite)
+  🔑 - Live Polymarket/Kalshi odds, 5-exchange crypto perp arb, Deribit IV, B2B DMARC/GEO audits, and gov tenders.
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
