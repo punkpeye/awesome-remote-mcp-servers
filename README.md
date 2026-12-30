@@ -1858,7 +1858,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
 - [FinePrintDB](https://fineprintdb.com) `https://mcp.fineprintdb.com/mcp`
   [![FinePrintDB MCP connector](https://glama.ai/mcp/connectors/com.fineprintdb/fineprintdb/badges/score.svg)](https://glama.ai/mcp/connectors/com.fineprintdb/fineprintdb)
-  🔑 - Retrieves and compares structured ecommerce, SaaS, and travel policies with citations.
+  🔓 - Retrieves and compares structured ecommerce, SaaS, and travel policies with citations.
 - [gaisho](https://gaisho.co) `https://mcp.gaisho.co/mcp`
   [![gaisho MCP connector](https://glama.ai/mcp/connectors/co.gaisho/gaisho/badges/score.svg)](https://glama.ai/mcp/connectors/co.gaisho/gaisho)
   🔐 - Shopping data for AI agents: product search, price ranges, price checks and seller vetting across US online stores.
