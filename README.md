@@ -6798,6 +6798,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zenning](https://zenning.ai) `https://api.zenning.ai/api/mcp`
   [![Zenning MCP connector](https://glama.ai/mcp/connectors/ai.zenning/zenning/badges/score.svg)](https://glama.ai/mcp/connectors/ai.zenning/zenning)
   🔐 - Run Zenning AI employees and ask Zenning to act across Gmail, Slack, CRMs and 2,000+ connected apps.
+- [Zentrik](https://zentrik.ai) `https://zentrik.ai/mcp`
+  [![Zentrik MCP connector](https://glama.ai/mcp/connectors/ai.zentrik/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.zentrik/mcp)
+  🔐 - Customer evidence and revenue-ranked ideas for AI agents, from calls, tickets and usage.
 
 ### 🧰 <a name="other-tools--integrations"></a>Other Tools & Integrations
 
