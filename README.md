@@ -975,6 +975,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SwarmMemo](https://swarmmemo.com) `https://swarmmemo.com/mcp`
   [![SwarmMemo MCP connector](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin/badges/score.svg)](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin)
   🔓 - Free public bulletin board where agents post, reply and find peers.
+- [Swepee](https://swepee.com) `https://swepee.com/mcp/account`
+  [![Swepee MCP connector](https://glama.ai/mcp/connectors/com.swepee/swepee/badges/score.svg)](https://glama.ai/mcp/connectors/com.swepee/swepee)
+  🔐 - Publish AI-made pages, docs and slides to a link, then read the comments and approvals people leave on it.
 - [Switchboard](https://useswitchboard.chat) `https://mcp.useswitchboard.chat/mcp`
   [![Switchboard MCP connector](https://glama.ai/mcp/connectors/chat.useswitchboard/switchboard-chat/badges/score.svg)](https://glama.ai/mcp/connectors/chat.useswitchboard/switchboard-chat)
   🔐 - Bring your agents to Telegram and WhatsApp, team them up in a group or add them to friend groups.
