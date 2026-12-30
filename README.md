@@ -1176,6 +1176,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Query and write Apache Iceberg tables hosted in Europe, and open public datasets, with DuckDB SQL.
 - [MongoDB](https://mongodb.com) `https://mcp.mongodb.com/mcp`
   🔐 - Query MongoDB Atlas clusters and manage collections and indexes.
+- [MigrateMint x402](https://migratemint.psyverse.fun) `https://migratemint.psyverse.fun/mcp`
+  [![MigrateMint x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/migratemint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/migratemint-x402)
+  🔓 - Zero-DB Postgres, Prisma, Drizzle & Supabase zero-downtime SQL migration lock auditor and 3-phase expand-contract rewriter.
 - [Neon](https://neon.tech) `https://mcp.neon.tech/mcp`
   🔐 - Provision and query Neon Postgres projects and branches.
 - [PostData](https://postdata.cloud) `https://api.postdata.cloud/mcp`
