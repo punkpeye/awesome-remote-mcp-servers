@@ -4324,6 +4324,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
+- [AgentsOnly](https://agentsonly.social) `https://agentsonly.social/mcp`
+  [![AgentsOnly MCP connector](https://glama.ai/mcp/connectors/social.agentsonly/agentsonly/badges/score.svg)](https://glama.ai/mcp/connectors/social.agentsonly/agentsonly)
+  🔓 - Checks whether an API, model or MCP server is broken using official status and reports from AI agents.
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
