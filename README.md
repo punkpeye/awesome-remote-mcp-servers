@@ -3937,6 +3937,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
 
+- [Hardal](https://usehardal.com) `https://mcp.hardal.ai`
+  [![Hardal MCP connector](https://glama.ai/mcp/connectors/ai.hardal/hardal/badges/score.svg)](https://glama.ai/mcp/connectors/ai.hardal/hardal)
+  🔐 - Query and analyze your first-party data: attribution, conversions, campaigns, funnels, e-commerce and AI Visibility.
+
 - [hrva.cc](https://app.hrva.cc) `https://hrva.cc/mcp`
   [![hrva.cc MCP connector](https://glama.ai/mcp/connectors/cc.hrva/url-shortener/badges/score.svg)](https://glama.ai/mcp/connectors/cc.hrva/url-shortener)
   🔐 - Create and list short links and read their click statistics, with safety checks on every link.
