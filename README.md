@@ -124,6 +124,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AI Tools Directory](https://ai.toolboxes.top) `https://ai-tools-mcp.toolboxes.top/mcp`
   [![AI Tools Directory MCP connector](https://glama.ai/mcp/connectors/top.toolboxes/ai-tools-directory/badges/score.svg)](https://glama.ai/mcp/connectors/top.toolboxes/ai-tools-directory)
   🔓 - Curated index of 221 AI tools across 21 industries; search by use case, department or pricing tier.
+- [AI/ML API](https://aimlapi.com/mcp) `https://mcp.aimlapi.com/mcp`
+  [![AI/ML API MCP connector](https://glama.ai/mcp/connectors/com.aimlapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aimlapi/mcp)
+  🔐 - Search AI models, generate images and video, and transcribe audio.
 - [Aident Loadout](https://aident.ai) `https://loadout.aident.ai/mcp`
   [![Aident Loadout MCP connector](https://glama.ai/mcp/connectors/ai.aident.loadout/aident-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.aident.loadout/aident-ai)
   🔐 - Find and run 27,000+ actions across 1,000+ apps, with vaulted credentials, cost preflight and an audit log.
