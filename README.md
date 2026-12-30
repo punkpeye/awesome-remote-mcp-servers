@@ -6938,3 +6938,5 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 Found a remote server that belongs here? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+
+- <a href="https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/termguard-x402"><img width="320" src="https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/termguard-x402/badges/score.svg" alt="TermGuard x402 MCP server"></a> [TermGuard x402](https://github.com/gewenbo01-debug/termguard-x402) - Zero-dependency terminal fingerprinting (DA1/XTVERSION/OSC 10-12), OSC 52 clipboard hijack, OSC 8 spoofing & SSH SendEnv firewall + sanitizer via Streamable HTTP MCP (`https://termguard.psyverse.fun/mcp`), `--stdio` CLI & x402 ($0.002 Base USDC).
