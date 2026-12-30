@@ -5483,6 +5483,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PageWire](https://pagewire.dev) `https://pagewire.dev/mcp`
   [![PageWire MCP connector](https://glama.ai/mcp/connectors/dev.pagewire/web/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pagewire/web)
   🔓 - Read any public page as clean Markdown, page metadata, or a page plus 4 same-site pages; USDC per call via x402.
+- [Panda Federation Public MCP](https://pandafederation.com/mcp/remote/) `https://mcp.pandafederation.com/mcp`
+  [![Panda Federation Public MCP MCP connector](https://glama.ai/mcp/connectors/com.pandafederation.mcp/panda-federation-public-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pandafederation.mcp/panda-federation-public-mcp)
+  🔓 - Verify citations, search academic papers, US grants and recalls, and check email security without an API key.
 - [Parlel](https://parlel.com) `https://api.parlel.com/mcp`
   [![Parlel MCP connector](https://glama.ai/mcp/connectors/com.parlel.api/parlel/badges/score.svg)](https://glama.ai/mcp/connectors/com.parlel.api/parlel)
   🔓 - Free search of people, companies and open roles on an open professional network.
