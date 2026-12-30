@@ -5661,6 +5661,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔒 <a name="security"></a>Security
 
+- [TccGuard x402](https://tccguard.psyverse.fun) `https://tccguard.psyverse.fun/mcp`
+  [![TccGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tccguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tccguard-x402)
+  🔓 - Zero-DB 10-rule macOS TCC Full Disk Access, Entitlements, Electron & LaunchAgents firewall + Apple sandbox-exec Seatbelt generator.
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
