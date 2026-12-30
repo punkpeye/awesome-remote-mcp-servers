@@ -5562,7 +5562,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Fetch pages and run Google searches from a rotating Singapore mobile IP on Singtel or M1; tools need a key.
 - [Skilyst](https://skilyst.ai/mcp) `https://mcp.skilyst.ai/mcp`
   [![Skilyst MCP connector](https://glama.ai/mcp/connectors/ai.skilyst/skilyst/badges/score.svg)](https://glama.ai/mcp/connectors/ai.skilyst/skilyst)
-  🔑 - Search and fetch evaluated agent skills from a 150K+ registry, with scores, verdicts, and metadata.
+  🔐 - Search and fetch evaluated agent skills from a 150K+ registry, with scores, verdicts, and metadata.
 - [SiteCheck](https://api.sitecheck-api.workers.dev) `https://api.sitecheck-api.workers.dev/mcp`
   [![SiteCheck MCP connector](https://glama.ai/mcp/connectors/io.github.bck-stack/sitecheck/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bck-stack/sitecheck)
   🔓 - 29 x402 pay-per-call tools: web page to Markdown, PDF text, tech stack, email, domain, Solana, KYB.
