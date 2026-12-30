@@ -3053,6 +3053,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vérif Entreprise FR](https://api-production-24833.up.railway.app) `https://api-production-24833.up.railway.app/mcp`
   [![Vérif Entreprise FR MCP connector](https://glama.ai/mcp/connectors/app.railway.up.api-production-24833/verif-entreprise-fr/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.api-production-24833/verif-entreprise-fr)
   🔓 - Verify French companies by SIREN: legal status, BODACC insolvency proceedings and RGE certifications, paid via x402.
+- [VerifyMCP](https://hebadi.github.io/verifymcp/) `https://verifymcp-82337603743.us-east1.run.app/mcp`
+  [![VerifyMCP MCP connector](https://glama.ai/mcp/connectors/app.run.us-east1.verifymcp-82337603743/verify-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.run.us-east1.verifymcp-82337603743/verify-mcp)
+  🔓 - Deterministic OFAC, live EU VIES VAT, GLEIF LEI, SAM.gov & USITC HTS checks with Ed25519 JWKS audit receipts.
 - [VetAgent](https://vetagent.dev) `https://vetagent.dev/mcp`
   [![VetAgent MCP connector](https://glama.ai/mcp/connectors/dev.vetagent/vetagent/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vetagent/vetagent)
   🔓 - Pre-trade crypto token risk check: sell simulation, taxes, liquidity depth and pair age.
