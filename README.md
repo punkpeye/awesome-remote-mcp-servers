@@ -3053,6 +3053,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vérif Entreprise FR](https://api-production-24833.up.railway.app) `https://api-production-24833.up.railway.app/mcp`
   [![Vérif Entreprise FR MCP connector](https://glama.ai/mcp/connectors/app.railway.up.api-production-24833/verif-entreprise-fr/badges/score.svg)](https://glama.ai/mcp/connectors/app.railway.up.api-production-24833/verif-entreprise-fr)
   🔓 - Verify French companies by SIREN: legal status, BODACC insolvency proceedings and RGE certifications, paid via x402.
+- [Veritas SEC EDGAR](https://apify.com/veritas-mcp/sec-edgar-mcp) `https://veritas-mcp.bypandotech.workers.dev/sec-edgar-mcp/mcp`
+  [![Veritas SEC EDGAR MCP connector](https://glama.ai/mcp/connectors/io.github.veritas-mcp/sec-edgar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.veritas-mcp/sec-edgar-mcp)
+  🔓 - Official SEC EDGAR 10-K/10-Q XBRL financials, Form 4 insider/10b5-1 signals, and Form D leads; Apify token for calls.
 - [VetAgent](https://vetagent.dev) `https://vetagent.dev/mcp`
   [![VetAgent MCP connector](https://glama.ai/mcp/connectors/dev.vetagent/vetagent/badges/score.svg)](https://glama.ai/mcp/connectors/dev.vetagent/vetagent)
   🔓 - Pre-trade crypto token risk check: sell simulation, taxes, liquidity depth and pair age.
