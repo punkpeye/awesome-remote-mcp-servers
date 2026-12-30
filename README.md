@@ -5083,7 +5083,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - New AI research papers, developer tool trends, AI news and startup funding rounds, each with filters.
 - [CalcBasis](https://calcbasis.com/agents/) `https://mcp.calcbasis.com/mcp`
   [![CalcBasis MCP connector](https://glama.ai/mcp/connectors/com.calcbasis/calcbasis/badges/score.svg)](https://glama.ai/mcp/connectors/com.calcbasis/calcbasis)
-  🔓 - Engineering calculations with unit checking, validity checks and standards citations; fasteners, welds, piping.
+  🔓 - 6,600+ engineering calculations with unit checking, validity checks and cited sources.
 - [CiteMe](https://citeme.app/mcp) `https://citeme.app/api/mcp`
   [![CiteMe MCP connector](https://glama.ai/mcp/connectors/app.citeme/citeme/badges/score.svg)](https://glama.ai/mcp/connectors/app.citeme/citeme)
   🔓 - Find scholarly sources, format citations in 60+ styles, and check a bibliography against real records.
