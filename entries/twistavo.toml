@@ -1,0 +1,10 @@
+name = "Twistavo"
+vendor = "AZERIA IT"
+endpoint = "https://twistavo.com/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://twistavo.com/mcp"
+category = "design"
+blurb = "Quotes AI videos, images and replacing people in a clip, and reads model settings. Starts no generation."
+official = true
+maintainer = false
