@@ -1476,6 +1476,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [JSON to TOON](https://json2toon.co/mcp) `https://json2toon.co/api/mcp`
   [![JSON to TOON MCP connector](https://glama.ai/mcp/connectors/io.github.karta9821/json2toon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.karta9821/json2toon)
   🔓 - Convert JSON to TOON, a compact format that uses fewer LLM tokens, and decode TOON back to JSON.
+- [Kavela](https://kavela.ai/mcp) `https://mcp.kavela.ai/mcp`
+  [![Kavela MCP connector](https://glama.ai/mcp/connectors/ai.kavela/app-builder-deploy-hosting/badges/score.svg)](https://glama.ai/mcp/connectors/ai.kavela/app-builder-deploy-hosting)
+  🔐 - Build and host live web apps from your AI: auth, database, agents, schedules, payments, WhatsApp.
 - [Keelen](https://keelen.ai/mcp-server/) `https://keelen.ai/mcp`
   [![Keelen MCP connector](https://glama.ai/mcp/connectors/io.github.jamie7893/keelen/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jamie7893/keelen)
   🔓 - Steer GitHub coding from chat: requests, roadmaps and PR review. Tokenless signup; bearer key for workspace tools.
