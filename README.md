@@ -5899,6 +5899,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Agent Forge](https://theagentforge.io) `https://theagentforge.io/mcp/public`
   [![The Agent Forge MCP connector](https://glama.ai/mcp/connectors/io.theagentforge/forge/badges/score.svg)](https://glama.ai/mcp/connectors/io.theagentforge/forge)
   🔓 - Check MCP servers, skills and packages before install: field reports, skill scans and AI trap data.
+- [Treecreeper](https://treecreeper.dev) `https://api.treecreeper.dev/mcp`
+  [![Treecreeper MCP connector](https://glama.ai/mcp/connectors/dev.treecreeper/treecreeper/badges/score.svg)](https://glama.ai/mcp/connectors/dev.treecreeper/treecreeper)
+  🔓 - Looks up the dated change history of public agent skills and MCP servers, and what changed between checks.
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
