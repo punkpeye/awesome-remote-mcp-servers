@@ -1859,6 +1859,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [gaisho](https://gaisho.co) `https://mcp.gaisho.co/mcp`
   [![gaisho MCP connector](https://glama.ai/mcp/connectors/co.gaisho/gaisho/badges/score.svg)](https://glama.ai/mcp/connectors/co.gaisho/gaisho)
   🔐 - Shopping data for AI agents: product search, price ranges, price checks and seller vetting across US online stores.
+- [ha2ah](https://ha2ah.com) `https://api.ha2ah.com/@/mcp`
+  [![ha2ah MCP connector](https://glama.ai/mcp/connectors/io.github.aihlp/ha2ah/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aihlp/ha2ah)
+  🔓 - Search business services across Asia, open an order, answer its questions and follow its status.
 - [haggl.ai](https://www.haggl.ai/protocol) `https://www.haggl.ai/api/mcp`
   [![haggl.ai MCP connector](https://glama.ai/mcp/connectors/ai.haggl/haggl/badges/score.svg)](https://glama.ai/mcp/connectors/ai.haggl/haggl)
   🔓 - Ask a merchant's haggl.ai sales agent for a personalized offer, then hand it to checkout.
