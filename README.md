@@ -2204,6 +2204,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Stream Vessel](https://streamvessel.com/mcp) `https://mcp.streamvessel.com`
   [![Stream Vessel MCP connector](https://glama.ai/mcp/connectors/com.streamvessel.mcp/stream-vessel/badges/score.svg)](https://glama.ai/mcp/connectors/com.streamvessel.mcp/stream-vessel)
   🔐 - Browse, search, move and share files in your own S3-compatible buckets (AWS S3, MinIO, IDrive e2).
+- [Uglo](https://uglohub.com/en/) `https://api.uglohub.com/mcp`
+  [![Uglo MCP connector](https://glama.ai/mcp/connectors/io.github.abcamus/uglo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abcamus/uglo)
+  🔐 - One MCP gateway for 20 cloud drives: cross-drive search, copy, read and organize files.
 
 ### 💰 <a name="finance"></a>Finance
 
