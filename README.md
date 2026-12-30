@@ -4373,6 +4373,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HTTPStatus](https://httpstatus.com/mcp/) `https://mcp.httpstatus.com/mcp`
   [![HTTPStatus MCP connector](https://glama.ai/mcp/connectors/com.httpstatus/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.httpstatus/mcp-server)
   🔐 - Create API mocks and run tests, security checks, automation workflows, and uptime monitors.
+- [ImpulseWatch](https://impulsewatch.io/mcp) `https://mcp.impulsewatch.io/mcp`
+  [![ImpulseWatch MCP connector](https://glama.ai/mcp/connectors/io.github.ImpulseHosting/impulsewatch-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ImpulseHosting/impulsewatch-mcp)
+  🔐 - 8-region quorum uptime, incident diagnosis, Zero-PII database checks, Playwright synthetics, and status pages.
 - [is it DNS?](https://isitdns.net) `https://isitdns.net/mcp`
   [![is it DNS? MCP connector](https://glama.ai/mcp/connectors/net.isitdns/isitdns/badges/score.svg)](https://glama.ai/mcp/connectors/net.isitdns/isitdns)
   🔓 - Dig any public resolver, audit or sweep a domain, walk a delegation, read the live resolver board; no key.
