@@ -1,0 +1,10 @@
+name = "Agents Can Buy"
+vendor = "Agents Can Buy"
+endpoint = "https://agentscanbuy.com/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://agentscanbuy.com/developers/"
+category = "business"
+blurb = "Check whether AI agents can shop on an online store, and get steps to fix what is missing."
+official = true
+maintainer = false
