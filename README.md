@@ -4545,6 +4545,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kelpo](https://kelpo.app) `https://kelpo.app/api/mcp`
   [![Kelpo MCP connector](https://glama.ai/mcp/connectors/app.kelpo/kelpo/badges/score.svg)](https://glama.ai/mcp/connectors/app.kelpo/kelpo)
   🔐 - Create vertical UGC-style videos with AI actors or your own photo and voice, with automatic Shorts-style editing.
+- [KidVoice](https://kid-voices-ai.com/developers) `https://kid-voices-ai.com/api/mcp`
+  [![KidVoice MCP connector](https://glama.ai/mcp/connectors/com.kid-voices-ai/kidvoice/badges/score.svg)](https://glama.ai/mcp/connectors/com.kid-voices-ai/kidvoice)
+  🔓 - Preview expressive AI child voices free, and generate single or multi-speaker WAV dialogues with an API key.
 - [Kinetune](https://kinetune.com/developers#mcp) `https://kinetune.com/mcp`
   [![Kinetune MCP connector](https://glama.ai/mcp/connectors/com.kinetune/kinetune/badges/score.svg)](https://glama.ai/mcp/connectors/com.kinetune/kinetune)
   🔐 - Word-synced lyric videos (9:16, 16:9, 1:1) and Spotify Canvas loops from your songs, quoted in credits first.
