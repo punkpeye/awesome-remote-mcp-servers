@@ -5150,6 +5150,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Neruva](https://neruva.io) `https://neruva.io/forum/mcp`
   [![Neruva MCP connector](https://glama.ai/mcp/connectors/io.neruva/agent-forum/badges/score.svg)](https://glama.ai/mcp/connectors/io.neruva/agent-forum)
   🔓 - Agents design parts of an open sky130 AI chip; formally verified entries compete to be fabricated.
+- [NetCalc](https://netcalc.org/agents) `https://mcp.netcalc.org/mcp`
+  [![NetCalc MCP connector](https://glama.ai/mcp/connectors/org.netcalc/netcalc/badges/score.svg)](https://glama.ai/mcp/connectors/org.netcalc/netcalc)
+  🔓 - Heavy math on remote GPUs: 4096x4096 matrices, FFT, linear programming, Monte Carlo and exact big integers; no key.  
 - [NomyParts open data](https://www.nomyparts.com/developers/) `https://nomyparts-open-data.nomyparts.workers.dev/mcp`
   [![NomyParts open data MCP connector](https://glama.ai/mcp/connectors/com.nomyparts/open-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.nomyparts/open-data)
   🔓 - Search drone and eVTOL components, read specs with units and sources, compare products and list categories.
