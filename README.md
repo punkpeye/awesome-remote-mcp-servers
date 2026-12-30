@@ -4037,6 +4037,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [IndustryLens](https://industry-lens.com) `https://api.industry-lens.com/mcp/public`
   [![IndustryLens MCP connector](https://glama.ai/mcp/connectors/com.industry-lens/mcp-public/badges/score.svg)](https://glama.ai/mcp/connectors/com.industry-lens/mcp-public)
   🔓 - Competitive intelligence on B2B SaaS markets: competitor profiles, strategic moves, pricing changes and reports.
+
+- [InnoFound GEO](https://www.innofound.com/docs/mcp) `https://www.innofound.com/api/mcp`
+  [![InnoFound GEO MCP connector](https://glama.ai/mcp/connectors/com.innofound/inno-found-geo/badges/score.svg)](https://glama.ai/mcp/connectors/com.innofound/inno-found-geo)
+  🔑 - White-box GEO & AI search visibility auditing across 21 Global and China AI engines via 32 atomic tools.
   
 - [Jepto](https://www.jepto.com/integration/mcp) `https://mcp.jepto.com`
   [![Jepto MCP connector](https://glama.ai/mcp/connectors/com.jepto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.jepto/mcp)
