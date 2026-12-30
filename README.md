@@ -5772,6 +5772,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [InjectScan](https://api.youraitools.co/injectscan/) `https://api.youraitools.co/injectscan/mcp`
   [![InjectScan MCP connector](https://glama.ai/mcp/connectors/co.youraitools/injectscan/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/injectscan)
   🔓 - Scores text, web pages and MCP tool definitions for prompt injection; 30 free calls/day, then x402 USDC.
+- [ioc.waqasobeidy.com](https://ioc.waqasobeidy.com) `https://ioc.waqasobeidy.com/mcp`
+  [![ioc.waqasobeidy.com MCP connector](https://glama.ai/mcp/connectors/com.waqasobeidy.ioc/ioc-waqasobeidy-agentic-io-c-feed-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.waqasobeidy.ioc/ioc-waqasobeidy-agentic-io-c-feed-mcp)
+  🔐 - Query 35k+ Agentic/AOF threat intel IoCs with tier, country, framework, and source filters.
 - [IP Judge](https://ipjudge.org) `https://ipjudge.org/mcp`
   [![IP Judge MCP connector](https://glama.ai/mcp/connectors/org.ipjudge/ipjudge/badges/score.svg)](https://glama.ai/mcp/connectors/org.ipjudge/ipjudge)
   🔓 - Checks if an IP is residential, datacenter or proxy, and whether ChatGPT, Claude, Gemini or Muse support its region.
