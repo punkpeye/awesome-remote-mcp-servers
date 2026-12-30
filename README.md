@@ -2256,7 +2256,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Agent Tollgate MCP connector](https://glama.ai/mcp/connectors/com.skinwinking/agent-tollgate/badges/score.svg)](https://glama.ai/mcp/connectors/com.skinwinking/agent-tollgate)
   🔓 - Order book imbalance, token rug-pull audits and swap routes for agents; paid per call in USDC via x402.
 - [AgentFlow](https://agentflow-ink.vercel.app) `https://agentflow-ink.vercel.app/api/mcp`
-  [![AgentFlow MCP connector](https://glama.ai/mcp/connectors/app.vercel.agentflow-ink/agent-flow/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.agentflow-ink/agent-flow)
+  [![AgentFlow MCP connector](https://glama.ai/mcp/connectors/io.github.abujahaleth/agentflow-ink/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abujahaleth/agentflow-ink)
   🔓 - Multi-chain DEX swap quotes, calldata, live prices, and ERC-7579 accounts on Ink, Base, Arbitrum, and Optimism.
 - [AgentForge](https://agentforge-taupe.vercel.app) `https://agentforge-taupe.vercel.app/mcp`
   [![AgentForge MCP connector](https://glama.ai/mcp/connectors/io.github.acarchidi/agentforge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.acarchidi/agentforge)
