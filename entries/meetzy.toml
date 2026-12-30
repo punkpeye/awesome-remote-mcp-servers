@@ -1,0 +1,10 @@
+name = "Meetzy"
+vendor = "Meetzy"
+endpoint = "https://app.meetzy.ai/api/mcp/crm"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.meetzy.ai/ai"
+category = "business"
+blurb = "Reads and updates contacts, companies, deals, tasks and quotes in the Meetzy CRM, and drafts follow-up emails."
+official = true
+maintainer = false
