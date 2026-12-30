@@ -3395,6 +3395,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
+- [MaxCV](https://maxcv.ai/resume-mcp) `https://maxcv.ai/mcp`
+  [![MaxCV MCP connector](https://glama.ai/mcp/connectors/ai.maxcv/resume/badges/score.svg)](https://glama.ai/mcp/connectors/ai.maxcv/resume)
+  🔓 - Score a CV against a job posting and tailor it using the experience already in the CV; no-login trial.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
