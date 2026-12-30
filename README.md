@@ -4104,6 +4104,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Miraqo](https://miraqo.io) `https://app.miraqo.io/mcp`
   [![Miraqo MCP connector](https://glama.ai/mcp/connectors/io.github.deleteweb/seo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.deleteweb/seo)
   🔐 - Rankings, audits, backlinks, Search Console and AI visibility for your Miraqo SEO projects.
+- [Neural Command](https://nrlc.ai/en-us/developers/) `https://nrlc.ai/mcp`
+  [![Neural Command MCP connector](https://glama.ai/mcp/connectors/ai.nrlc/visibility/badges/score.svg)](https://glama.ai/mcp/connectors/ai.nrlc/visibility)
+  🔓 - Live 17-check AI visibility domain diagnostics, verified GEO/AEO tool comparisons, and published AI search studies.
 - [Nitrosend](https://nitrosend.com) `https://api.nitrosend.com/mcp`
   [![Nitrosend MCP connector](https://glama.ai/mcp/connectors/com.nitrosend/nitrosend/badges/score.svg)](https://glama.ai/mcp/connectors/com.nitrosend/nitrosend)
   🔐 - Draft campaigns and flows, manage audiences, send tests, and inspect results in your Nitrosend account.
