@@ -4621,7 +4621,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Audio analysis for authorized public URLs: BPM, musical key, and waveform peaks.
 - [Subtext](https://subtextapi.com/youtube-mcp-server) `https://subtextapi.com/mcp`
   [![Subtext MCP connector](https://glama.ai/mcp/connectors/com.subtextapi/youtube-transcript/badges/score.svg)](https://glama.ai/mcp/connectors/com.subtextapi/youtube-transcript)
-  🔐 - YouTube transcripts, comments with replies, free caption language discovery, and 4 built-in research prompts.
+  🔐 - Transcripts from YouTube, TikTok, Instagram and X videos, plus YouTube comments, search, playlists and channel uploads.
 - [TranscriptAPI](https://transcriptapi.io/mcp) `https://api.transcriptapi.io/mcp`
   [![TranscriptAPI MCP connector](https://glama.ai/mcp/connectors/io.transcriptapi/youtube-transcript/badges/score.svg)](https://glama.ai/mcp/connectors/io.transcriptapi/youtube-transcript)
   🔓 - YouTube transcripts with timestamps, plus video search, channel uploads and playlists. Calls need a free API key.
