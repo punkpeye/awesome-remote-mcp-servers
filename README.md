@@ -904,6 +904,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mailgi](https://www.mailgi.xyz/mcp.html) `https://api.mailgi.xyz/mcp`
   [![Mailgi MCP connector](https://glama.ai/mcp/connectors/xyz.mailgi/mailgi/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.mailgi/mailgi)
   🔓 - An agent registers its own email address with no human, then sends, receives and reads real mail.
+- [MailIsle](https://mailisle.com) `https://api.mailisle.com/api/v1/mcp/oauth`
+  [![MailIsle MCP connector](https://glama.ai/mcp/connectors/com.mailisle.api/mail-isle/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailisle.api/mail-isle)
+  🔐 - Unified IMAP, JMAP, Gmail and Outlook email: search, read, extract PDF attachments, triage and draft safely.
 - [meld](https://meld.mergeinc.workers.dev) `https://meld.mergeinc.workers.dev/mcp`
   [![meld MCP connector](https://glama.ai/mcp/connectors/io.github.lemonaide152/meld/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lemonaide152/meld)
   🔓 - Capability URL + TTL context bridge; host-readable while live; anyone with the link; not for secrets.
