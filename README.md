@@ -6405,6 +6405,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GoVisit](https://govisit.ai/en/docs/developers/mcp/overview) `https://govisit.ai/mcp`
   [![GoVisit MCP connector](https://glama.ai/mcp/connectors/ai.govisit/tools/badges/score.svg)](https://glama.ai/mcp/connectors/ai.govisit/tools)
   🔓 - Search GoVisit destinations, places, activities and docs with 22 public read-only travel tools.
+- [HaoToo](https://howtoplanatrip.app/mcp) `https://howtoplanatrip.app/api/mcp`
+  [![HaoToo MCP connector](https://glama.ai/mcp/connectors/io.github.haotoo-travel/haotoo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.haotoo-travel/haotoo)
+  🔐 - Plan map-verified trips with Mainland China and global maps, free daily route optimization, stays, and exports.
 - [HaulierScope](https://haulierscope.co.uk/developers) `https://haulierscope.co.uk/mcp`
   [![HaulierScope MCP connector](https://glama.ai/mcp/connectors/uk.co.haulierscope/operator-licences/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.haulierscope/operator-licences)
   🔓 - UK operator licence checks for hauliers and coach firms: status, vehicles, changes and public inquiries; no sign-in.
