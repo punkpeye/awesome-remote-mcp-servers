@@ -1838,6 +1838,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [datawebot](https://www.datawebot.com) `https://mcp.datawebot.com/mcp`
   [![datawebot MCP connector](https://glama.ai/mcp/connectors/com.datawebot/datawebot/badges/score.svg)](https://glama.ai/mcp/connectors/com.datawebot/datawebot)
   🔐 - Product search across online shops worldwide, with every seller's price and a direct link to the product page.
+- [DDPKit](https://ddpkit.online) `https://ddpkit.online/mcp`
+  [![DDPKit MCP connector](https://glama.ai/mcp/connectors/online.ddpkit/ddpkit/badges/score.svg)](https://glama.ai/mcp/connectors/online.ddpkit/ddpkit)
+  🔓 - Look up 10-digit EU TARIC, UK Trade Tariff, and US HTS codes and estimate 2026 DDP landed costs.
 - [Deal.ai](https://deal.ai/mcp-server) `https://deal.ai/mcp`
   [![Deal.ai MCP connector](https://glama.ai/mcp/connectors/ai.deal/deal-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deal/deal-ai)
   🔐 - Compare every US store's price for the same product, check if a deal is real, see price history and watch prices.
