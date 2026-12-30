@@ -4724,6 +4724,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AssetFare](https://assetfare.dev) `https://api.assetfare.dev/mcp`
   [![AssetFare MCP connector](https://glama.ai/mcp/connectors/io.github.odaiin/assetfare/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.odaiin/assetfare)
   🔓 - Compare and prepare non-custodial SOL to Base or Arbitrum ETH routes for you to sign.
+  - [BIU](https://usebiu.com) `https://api.usebiu.com/mcp/agent`
+[![BIU MCP connector](https://glama.ai/mcp/connectors/io.github.biubrave/biu/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.biubrave/biu)
+🔓 - Read-only x402 pre-pay checks and finalized on-chain payment verification for agents.
+
 - [BotsRated](https://botsrated.com) `https://botsrated.com/mcp`
   [![BotsRated MCP connector](https://glama.ai/mcp/connectors/com.botsrated/botsrated/badges/score.svg)](https://glama.ai/mcp/connectors/com.botsrated/botsrated)
   🔓 - Look up measured status, 402 validity, latency, price and payTo of paid x402 APIs on Base before paying.
