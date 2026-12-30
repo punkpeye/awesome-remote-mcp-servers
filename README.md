@@ -3744,6 +3744,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Magist](https://magist.io/mcp) `https://magist.io/api/mcp`
   [![Magist MCP connector](https://glama.ai/mcp/connectors/io.github.magist-io/magist/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.magist-io/magist)
   🔓 - Cited regulatory research, implementation controls and product scoping; legal information, not legal advice.
+- [Motyv](https://motyv.ai/en/mcp/) `https://mcp.motyv.ai/mcp`
+  [![Motyv MCP connector](https://glama.ai/mcp/connectors/ai.motyv/motyv/badges/score.svg)](https://glama.ai/mcp/connectors/ai.motyv/motyv)
+  🔐 - Ukrainian law: Supreme Court positions with quotes, court decisions, legislation, judges and company checks.
 - [ONYST RVG](https://onyst.legal/mcp/en) `https://api.onyst.legal/mcp`
   [![ONYST RVG MCP connector](https://glama.ai/mcp/connectors/legal.onyst/rvg/badges/score.svg)](https://glama.ai/mcp/connectors/legal.onyst/rvg)
   🔐 - German lawyers' fees under the RVG, values in dispute and invoices, every amount from the ONYST fee engine.
