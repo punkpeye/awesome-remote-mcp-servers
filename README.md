@@ -5196,6 +5196,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CityAlert](https://cityalert.live) `https://cityalert.live/.well-known/mcp`
   [![CityAlert MCP connector](https://glama.ai/mcp/connectors/live.cityalert/cityalert/badges/score.svg)](https://glama.ai/mcp/connectors/live.cityalert/cityalert)
   🔓 - Live public-safety incidents and safety news from 650+ official feeds; filter by city, region or bbox.
+- [Crawler VulKill](https://crawler.vulkill.com/features/en/api-mcp) `https://crawler.vulkill.com/mcp`
+  [![Crawler VulKill MCP connector](https://glama.ai/mcp/connectors/com.vulkill/crawler/badges/score.svg)](https://glama.ai/mcp/connectors/com.vulkill/crawler)
+  🔐 - Read sites you may work with as Markdown or JSON, audit SEO and AI answers, and parse PDF and Office files.
 - [CrawlerData](https://crawlerdata.com) `https://api.crawlerdata.com/mcp`
   [![CrawlerData MCP connector](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp/badges/score.svg)](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp)
   🔐 - Google Search results with AI Overviews and their cited sources, plus News, Images, Local and Shopping data.
@@ -6739,4 +6742,3 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ## Contributing
 
 Found a remote server that belongs here? See [CONTRIBUTING.md](CONTRIBUTING.md).
-
