@@ -4367,6 +4367,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Grafana](https://grafana.com) `https://mcp.grafana.com/mcp`
   [![Grafana MCP connector](https://glama.ai/mcp/connectors/io.github.grafana/mcp-grafana/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.grafana/mcp-grafana)
   🔐 - Query Grafana dashboards, datasources, and alerts.
+- [Heartbell](https://heartbell.dev/?ref=awesome-remote-mcp) `https://heartbell.dev/mcp`
+  [![Heartbell MCP connector](https://glama.ai/mcp/connectors/dev.heartbell/heartbell/badges/score.svg)](https://glama.ai/mcp/connectors/dev.heartbell/heartbell)
+  🔓 - Heartbeats (dead man's switch), timers, a webhook inbox and ask-a-human for agents and cron jobs, with no signup.
 - [Hoot Lens](https://hootlens.com) `https://mcp.hootlens.com/mcp`
   [![Hoot Lens MCP connector](https://glama.ai/mcp/connectors/com.hootlens/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.hootlens/mcp)
   🔐 - Session replay and click heatmaps for agents: timed visit narratives, repeated or dead clicks, errors and change impact.
