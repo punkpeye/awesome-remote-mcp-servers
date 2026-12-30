@@ -6831,6 +6831,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CSV File Tools](https://csvfile.tools/mcp) `https://csvfile.tools/api/csv/mcp`
   [![CSV File Tools MCP connector](https://glama.ai/mcp/connectors/tools.csvfile/csv-file-tools/badges/score.svg)](https://glama.ai/mcp/connectors/tools.csvfile/csv-file-tools)
   🔓 - Inspect, filter, sort and edit CSV text with four free remote tools.
+- [Cut-to-Quote](https://cuttoquote.com/mcp-server/) `https://cuttoquote.com/mcp`
+  [![Cut-to-Quote MCP connector](https://glama.ai/mcp/connectors/com.cuttoquote/cut-to-quote/badges/score.svg)](https://glama.ai/mcp/connectors/com.cuttoquote/cut-to-quote)
+  🔓 - Optimize 2D sheet & 1D lumber cut lists, generate cabinet/drawer plans, and quote woodshop jobs with visual diagrams.
 - [Dollea Salon](https://www.dollea.de/agents/?language=en) `https://www.dollea.de/mcp/salon`
   [![Dollea Salon MCP connector](https://glama.ai/mcp/connectors/de.dollea/salon/badges/score.svg)](https://glama.ai/mcp/connectors/de.dollea/salon)
   🔓 - Public beauty service catalog and slots in Munich; OAuth for booking and private appointments.
