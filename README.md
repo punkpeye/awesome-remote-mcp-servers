@@ -1125,6 +1125,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Atimeüs](https://www.atimeus.com/fonctionnalites-erp/ia-et-serveur-mcp) `https://atimeus.app/mcp`
   [![Atimeüs MCP connector](https://glama.ai/mcp/connectors/com.atimeus/atimeus/badges/score.svg)](https://glama.ai/mcp/connectors/com.atimeus/atimeus)
   🔐 - ERP for IT services firms: search records, run indicators, manage timesheets and update data.
+- [BINDX](https://bindx.ai/) `https://app.bindx.ai/mcp`
+  [![BINDX MCP connector](https://glama.ai/mcp/connectors/ai.bindx/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bindx/mcp)
+  🔑 - Search Russian B2B companies, financials and current LLC founders; free demo works without a key.
 - [Bullpen](https://bullpen.sale) `https://bullpen.sale/mcp`
   [![Bullpen MCP connector](https://glama.ai/mcp/connectors/sale.bullpen/bullpen/badges/score.svg)](https://glama.ai/mcp/connectors/sale.bullpen/bullpen)
   🔓 - AI phone crew gets past phone trees and hold to a real person, then rings your rep in; OAuth to place calls.
