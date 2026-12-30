@@ -1216,6 +1216,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Push CSV, JSON or Parquet from an agent and get a link a human can explore with filters, SQL and charts.
 
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
+- [StreamGuard x402](https://streamguard.psyverse.fun) `https://streamguard.psyverse.fun/mcp`
+  [![StreamGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/streamguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/streamguard-x402)
+  🔓 - Zero-DB 10-rule SSE, AI token-streaming & WebSocket CSWSH resilience firewall, live buffering header probe & AbortController synthesizer.
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
   [![402cron MCP connector](https://glama.ai/mcp/connectors/com.402cron/402cron/badges/score.svg)](https://glama.ai/mcp/connectors/com.402cron/402cron)
   🔓 - Paid cron for AI agents; paying with x402 USDC on Base issues a management token.
