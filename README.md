@@ -1337,6 +1337,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ConvertFileFast](https://www.convertfilefast.com) `https://mcp.convertfilefast.com/mcp`
   [![ConvertFileFast MCP connector](https://glama.ai/mcp/connectors/io.github.MLTCorp/convertfilefast/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MLTCorp/convertfilefast)
   🔓 - Convert documents, images and data files between formats, and merge, split, compress or protect PDFs.
+- [Crela](https://crela.io/docs?ref=listing-awesome-remote-mcp#mcp-remote) `https://crela.io/mcp`
+  [![Crela MCP connector](https://glama.ai/mcp/connectors/io.crela/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.crela/mcp)
+  🔐 - Search a marketplace of reviewed desktop apps and manage your own listings, review reports and product pages.
 - [Cuelark Tools](https://tools.cuelark.com/mcp) `https://tools.cuelark.com/mcp`
   [![Cuelark Tools MCP connector](https://glama.ai/mcp/connectors/com.cuelark/tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.cuelark/tools)
   🔓 - Exact text and data tools: JSON, tokens, cron, dates, US tax, routing checks, and citations.
