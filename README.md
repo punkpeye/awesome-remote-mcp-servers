@@ -3612,6 +3612,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SlashYear](https://slashyear.com) `https://slashyear.com/mcp`
   [![SlashYear MCP connector](https://glama.ai/mcp/connectors/com.slashyear/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.slashyear/mcp)
   🔓 - Dated historical events, each a verbatim sentence from a cited Wikipedia revision, searchable by year, day or subject.
+- [SlateKB](https://slatekb.com) `https://slatekb.com/mcp`
+  [![SlateKB MCP connector](https://glama.ai/mcp/connectors/com.slatekb/slatekb/badges/score.svg)](https://glama.ai/mcp/connectors/com.slatekb/slatekb)
+  🔐 - Shared deterministic memory with valid, stale and superseded verdicts across coding agents, plus live apps and PDFs.
 - [Sooveryn](https://www.sooveryn.com/?utm_source=awesome-remote-mcp&utm_medium=annuaire&utm_campaign=lancement-oct) `https://mcp.sooveryn.com/mcp`
   [![Sooveryn MCP connector](https://glama.ai/mcp/connectors/com.sooveryn/sooveryn/badges/score.svg)](https://glama.ai/mcp/connectors/com.sooveryn/sooveryn)
   🔑 - A team of AI personas sharing a lasting, encrypted memory per project, hosted in France.
