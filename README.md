@@ -4321,6 +4321,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zebu Data - Customer Reviews](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/google-maps-store-review-scraper,delicious_zebu/yelp-reviews-scraper,delicious_zebu/tripadvisor-review-collector,delicious_zebu/ebay-product-reviews-scraper-with-advanced-filters,delicious_zebu/naver-shopping-reviews-scraper,delicious_zebu/coupang-reviews-scraper`
   [![Zebu Data - Customer Reviews MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/customer-reviews)
   🔐 - Reviews from Google Maps, Yelp, TripAdvisor, eBay, Naver and Coupang, with ratings and dates.
+- [BuyerIntent MCP](https://maoxunxing.com/ai/buyer-intent/) `https://maoxunxing.com/ai/api/buyer-intent-mcp/`
+  [![BuyerIntent MCP connector](https://glama.ai/mcp/connectors/io.github.XingMXTeam/buyer-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.XingMXTeam/buyer-intent-mcp)
+  🔓 - Hourly-updated B2B buyer, competitor-switching, paid GitHub bounty, and hiring leads aggregated from Hacker News, GitHub, StackExchange SoftwareRecs, and RemoteOK with a Give-to-Get conversion outcome feedback loop.
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
