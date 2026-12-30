@@ -24,6 +24,7 @@ Looking for servers you run yourself? See [awesome-mcp-servers](https://github.c
 A remote MCP server is an MCP server someone else operates for you. Instead of installing a package and spawning a local process over stdio, you point your client at a URL and authenticate — usually with OAuth.
 
 |  | Local server | Remote server |
+| [ComputeCalc](https://computecalc.dev/developers) | `https://computecalc.dev/mcp` | Live GPU/LLM pricing & FinOps calculators |
 | --- | --- | --- |
 | Distribution | npm, PyPI, Docker, a binary | a URL |
 | Transport | stdio | Streamable HTTP (or legacy SSE) |
