@@ -6369,6 +6369,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ExplorersMap Travel Log](https://explorersmap.net/mcp) `https://explorersmap.net/mcp`
   [![ExplorersMap Travel Log MCP connector](https://glama.ai/mcp/connectors/net.explorersmap/explorers-map-travel-log/badges/score.svg)](https://glama.ai/mcp/connectors/net.explorersmap/explorers-map-travel-log)
   🔓 - Travel log: mark countries, regions and places, build trips, read stats and rankings; tools need a key.
+- [Feivora Travel Facts](https://esim.feivora.com/en/?ref=awesome-mcp) `https://esim.feivora.com/mcp`
+  [![Feivora Travel Facts MCP connector](https://glama.ai/mcp/connectors/com.feivora.esim/travel-facts/badges/score.svg)](https://glama.ai/mcp/connectors/com.feivora.esim/travel-facts)
+  🔓 - Phone eSIM checks, plug types, EU roaming rules, trip data estimates, a route globe and Feivora eSIM prices.
 - [FindLocal Events](https://findlocal.community/mcp) `https://mcp.findlocal.community/mcp`
   [![FindLocal Events MCP connector](https://glama.ai/mcp/connectors/community.findlocal/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/community.findlocal/mcp)
   🔐 - Local events (gigs, comedy, trivia, readings, storytimes) and venues in US metros and London, by city or distance.
