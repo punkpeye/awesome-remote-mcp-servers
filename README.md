@@ -897,7 +897,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Read connected inboxes, retain each AI's progress, and send separately authorized, owner-confirmed drafts.
 - [Kolspeak](https://kolspeak.com) `https://kolspeak.com/mcp`
   [![Kolspeak MCP connector](https://glama.ai/mcp/connectors/io.github.kolspeak/kolspeak/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kolspeak/kolspeak)
-  🔓🔐 - Outbound AI phone calls in natural spoken Israeli Hebrew (seamless English switching), OAuth 2.1, 16 MCP tools, 3 free calls (2-3 min), $0.07/min hold/IVR + $0.22/min active, paid calls up to 60 min.
+  🔓🔐 - Outbound AI phone calls in natural spoken Israeli Hebrew (seamless English switching), OAuth 2.1, 16 MCP tools, 3 free calls (2-3 min), $0.09/min hold/IVR + $0.25/min active, paid calls up to 60 min.
 - [Mailbox MCP](https://mailbox-mcp.com) `https://mcp.mailbox-mcp.com/db/mcp`
   [![Mailbox MCP MCP connector](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mailbox-mcp.mcp/mailbox-mcp)
   🔐 - Read, search, file, draft and send email in your own Gmail, Outlook, Microsoft 365, iCloud or IMAP inbox.
