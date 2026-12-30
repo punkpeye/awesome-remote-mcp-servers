@@ -5691,9 +5691,13 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ATK Security Checks](https://atkvn.com/agent/) `https://atkvn.com/agent/mcp`
   [![ATK Security Checks MCP connector](https://glama.ai/mcp/connectors/com.atkvn/security-checks/badges/score.svg)](https://glama.ai/mcp/connectors/com.atkvn/security-checks)
   🔓 - Post-quantum TLS and certificate checks, Wazuh rules tested on a real manager, and a PHP2Shell CVE check.
+- [Attesta](https://attesta.tools) `https://mcp.attesta.tools/mcp`
+-   [![Attesta  MCP connector](https://glama.ai/mcp/connectors/tools.attesta.mcp/attesta/badges/score.svg)](https://glama.ai/mcp/connectors/tools.attesta.mcp/attesta)
+-     🔑 - Attested company rules, pre-flight text checks and a hash-chained evidence trail for AI agents.
 - [Auth Posture](https://auth-posture.rowb.app) `https://auth-posture.rowb.app/mcp`
   [![Auth Posture MCP connector](https://glama.ai/mcp/connectors/app.rowb.auth-posture/audit/badges/score.svg)](https://glama.ai/mcp/connectors/app.rowb.auth-posture/audit)
   🔓 - One-call domain audit: MX receiving, SPF/DMARC/DKIM spoofing protection, disposable-address risk.
+
 - [AuthiChain](https://authichain.com/x402) `https://authichain.com/mcp`
   [![AuthiChain MCP connector](https://glama.ai/mcp/connectors/com.authichain/authichain/badges/score.svg)](https://glama.ai/mcp/connectors/com.authichain/authichain)
   🔓 - Free tools for signed-record verify and EU DPP readiness; paid seal verify is $0.05 USDC on Base via x402.
