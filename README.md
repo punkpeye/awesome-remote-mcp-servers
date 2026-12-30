@@ -6603,6 +6603,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cursu Job Age Checker](https://cursu.ai/check/mcp) `https://cursu.ai/mcp`
   [![Cursu Job Age Checker MCP connector](https://glama.ai/mcp/connectors/ai.cursu/job-age-checker/badges/score.svg)](https://glama.ai/mcp/connectors/ai.cursu/job-age-checker)
   🔓 - Check when a job posting was first published and whether it is still listed, from the employer's job link.
+- [Dayleaf](https://getdayleaf.app/headless.html) `https://date-jotter-production.up.railway.app/mcp`
+  [![Dayleaf MCP connector](https://glama.ai/mcp/connectors/app.getdayleaf/dayleaf/badges/score.svg)](https://glama.ai/mcp/connectors/app.getdayleaf/dayleaf)
+  🔐 - Read and write your own journal: dated entries, notes and planners on a paper calendar.
 - [Deoochform](https://deoochform.com) `https://deoochform.com/api/mcp/v2`
   [![Deoochform MCP connector](https://glama.ai/mcp/connectors/io.github.musaib001/deooch-forms/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musaib001/deooch-forms)
   🔐 - Create forms, read submissions and build invitations.
