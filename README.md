@@ -6937,4 +6937,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ## Contributing
 
 Found a remote server that belongs here? See [CONTRIBUTING.md](CONTRIBUTING.md).
-
+- [StageGuard x402](https://stageguard.psyverse.fun) `https://stageguard.psyverse.fun/mcp`
+  [![StageGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/stageguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/stageguard-x402)
+  🔓 - Zero-DB 10-rule staging & test environment exfiltration firewall, referential-safe HMAC PII/secret anonymizer & HAR/preview CI gate.
