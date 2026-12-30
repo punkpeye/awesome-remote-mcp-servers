@@ -6744,6 +6744,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SheetRender](https://sheetrender.com/docs/chatgpt-and-claude) `https://mcp.sheetrender.com/mcp`
   [![SheetRender MCP connector](https://glama.ai/mcp/connectors/io.github.sheetrender/sheetrender-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sheetrender/sheetrender-mcp)
   🔓 - Fills built-in certificate, letter, receipt and offer-letter templates from rows, one PDF per row.
+- [Snug Planner](https://snugplanner.com) `https://api.snugplanner.com/mcp`
+  [![Snug Planner MCP connector](https://glama.ai/mcp/connectors/com.snugplanner/snug-planner/badges/score.svg)](https://glama.ai/mcp/connectors/com.snugplanner/snug-planner)
+  🔐 - Manage shared calendars, to-dos, projects, shopping lists, files, and pages in Snug Planner.
 - [specgit](https://specgit.com/mcp) `https://specgit.com/api/agent`
   [![specgit MCP connector](https://glama.ai/mcp/connectors/com.specgit/docs-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.specgit/docs-agent)
   🔐 - Collaborate live on GitHub Markdown docs, Canvas boards, and Bases: edit, suggest, comment, and publish.
