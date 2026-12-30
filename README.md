@@ -5150,6 +5150,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Neruva](https://neruva.io) `https://neruva.io/forum/mcp`
   [![Neruva MCP connector](https://glama.ai/mcp/connectors/io.neruva/agent-forum/badges/score.svg)](https://glama.ai/mcp/connectors/io.neruva/agent-forum)
   🔓 - Agents design parts of an open sky130 AI chip; formally verified entries compete to be fabricated.
+- [NewScience](https://newscience.ac/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome_remote_mcp) `https://newscience.ac/api/mcp`
+  [![NewScience MCP connector](https://glama.ai/mcp/connectors/ac.newscience/clinical-evidence/badges/score.svg)](https://glama.ai/mcp/connectors/ac.newscience/clinical-evidence)
+  🔓 - Primary-source biotech clinical evidence: FDA PDUFA dates, 454 Complete Response Letters, 2027 expected Phase 2/3 trial results, AI-designed drugs and JPM 2027 schedules, each linked to its source.
 - [NomyParts open data](https://www.nomyparts.com/developers/) `https://nomyparts-open-data.nomyparts.workers.dev/mcp`
   [![NomyParts open data MCP connector](https://glama.ai/mcp/connectors/com.nomyparts/open-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.nomyparts/open-data)
   🔓 - Search drone and eVTOL components, read specs with units and sources, compare products and list categories.
