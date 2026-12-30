@@ -1651,6 +1651,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Software Sausage](https://softwaresausage.com/mcp) `https://softwaresausage.com/api/mcp`
   [![Software Sausage MCP connector](https://glama.ai/mcp/connectors/io.github.pinkpwningclub/recipes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pinkpwningclub/recipes)
   🔓 - Search independent software and read-only agent workflows with roles, checks and safety boundaries.
+- [SolvedList](https://solvedlist.com/) `https://solvedlist.com/mcp`
+  [![SolvedList MCP connector](https://glama.ai/mcp/connectors/io.github.solvedlist/solvedlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.solvedlist/solvedlist-mcp)
+  🔓 - Search verified troubleshooting guides, contribute fixes, and report outcomes. Discovery is public; tool calls require an API key.
 - [Specpack](https://prompt-generator-website.com/mcp-server) `https://prompt-generator-website.com/mcp`
   [![Specpack MCP connector](https://glama.ai/mcp/connectors/io.github.THE-KIPDEV/specpack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.THE-KIPDEV/specpack)
   🔓 - Turn a project description into a full build spec plus AGENTS.md and CLAUDE.md files.
