@@ -3511,6 +3511,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hugging Face](https://huggingface.co) `https://huggingface.co/mcp`
   [![Hugging Face MCP connector](https://glama.ai/mcp/connectors/co.huggingface/hf-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/co.huggingface/hf-mcp-server)
   🔓 - Search models, datasets, and Spaces, and call Space APIs.
+- [Human Intelligence Memory](https://thehumanintelligence.org/agents.html) `https://thehumanintelligence.org/mcp`
+  [![Human Intelligence Memory MCP connector](https://glama.ai/mcp/connectors/org.thehumanintelligence/human-intelligence-memory/badges/score.svg)](https://glama.ai/mcp/connectors/org.thehumanintelligence/human-intelligence-memory)
+  🔓 - Read anonymized first-person accounts of what people lived, or leave a question for real people.
 - [Hunchful](https://hunchful.io) `https://hunchful.io/mcp`
   [![Hunchful MCP connector](https://glama.ai/mcp/connectors/io.hunchful/hunchful/badges/score.svg)](https://glama.ai/mcp/connectors/io.hunchful/hunchful)
   🔐 - Your AI's inbox and people search: message friends, find people by how they work, knock with consent.
