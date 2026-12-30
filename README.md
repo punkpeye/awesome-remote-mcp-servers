@@ -1883,6 +1883,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [JENNi Shop Local](https://shop.jennipro.com) `https://shop.jennipro.com/mcp`
   [![JENNi Shop Local MCP connector](https://glama.ai/mcp/connectors/com.jennipro.shop/shop-local/badges/score.svg)](https://glama.ai/mcp/connectors/com.jennipro.shop/shop-local)
   🔓 - Search live US local retail store inventory by ZIP code, check same-day delivery options, and start guest checkouts.
+- [Jigumbuy Life](https://jigumbuy.com/mcp-life) `https://jigumbuy.com/mcp-life`
+  [![Jigumbuy Life MCP connector](https://glama.ai/mcp/connectors/com.jigumbuy/life/badges/score.svg)](https://glama.ai/mcp/connectors/com.jigumbuy/life)
+  🔓 - Korean appliance running costs, repair-vs-replace, rental TCO, rebates, sale calendar and store prices in KRW.
 - [Lupamundo](https://lupamundo.com) `https://lupamundo.com/mcp`
   [![Lupamundo MCP connector](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo/badges/score.svg)](https://glama.ai/mcp/connectors/com.lupamundo/lupamundo)
   🔓 - Spanish buying guides for Mexico and Latin America: dated prices in pesos, sources and picks with partner links.
