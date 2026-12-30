@@ -1,0 +1,10 @@
+name = "Zipline"
+vendor = "Zipline"
+endpoint = "https://zipline.fast/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://zipline.fast/docs/mcp"
+category = "code"
+blurb = "Finds failed GitHub Actions runs on Zipline, reads their job logs, and reruns jobs or cancels runs."
+official = true
+maintainer = false
