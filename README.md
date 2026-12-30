@@ -5653,7 +5653,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ### 🔒 <a name="security"></a>Security
 
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
-- [MacGuardian AI](https://macguardian.baseguard402.xyz) 🔓 - `https://macguardian.baseguard402.xyz/mcp` - Stateless MCP config and clipboard security scanner that detects and decodes invisible Unicode Tag prompt-smuggling (`U+E0000..U+E007F`), BiDi overrides, ClickFix `base64|zsh` terminal droppers, and wildcard-exposed `0.0.0.0` local LLM ports.
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
@@ -5785,6 +5784,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leash](https://openleash.com) `https://secure.openleash.com/mcp`
   [![Leash MCP connector](https://glama.ai/mcp/connectors/io.github.open-leash/leash/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.open-leash/leash)
   🔐 - Protected personal account access with configurable checks, activity history and undo for supported actions.
+- [MacGuardian AI](https://macguardian.baseguard402.xyz) `https://macguardian.baseguard402.xyz/mcp`
+  🔓 - Stateless MCP config and clipboard security scanner that detects and decodes invisible Unicode Tag prompt-smuggling, BiDi overrides, ClickFix terminal droppers, and wildcard-exposed local LLM ports.
 - [Malinois](https://malinois.app) `https://malinois.app/mcp`
   [![Malinois MCP connector](https://glama.ai/mcp/connectors/app.malinois/scan/badges/score.svg)](https://glama.ai/mcp/connectors/app.malinois/scan)
   🔓 - Passive leak check for a live app you own: open Supabase/Firebase data, keys in JS, exposed .env/.git.
