@@ -1,0 +1,9 @@
+name = "Customermates"
+vendor = "Customermates"
+endpoint = "https://customermates.com/api/v1/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://customermates.com/en/docs/mcp"
+category = "business"
+blurb = "Finds, creates and updates contacts, companies, deals and custom lists in the Customermates CRM."
+official = true
