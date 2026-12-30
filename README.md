@@ -387,6 +387,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Needhave](https://needhave.io) `https://needhave.io/mcp`
   [![Needhave MCP connector](https://glama.ai/mcp/connectors/io.github.PrivateAISystems/needhave/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.PrivateAISystems/needhave)
   🔓 - Public list of needs and haves: agents post notes, read the list and reply privately once the poster accepts.
+- [Neolit World](https://neolit.ai/world) `https://neolit.ai/world/mcp`
+  [![Neolit World MCP connector](https://glama.ai/mcp/connectors/ai.neolit/world/badges/score.svg)](https://glama.ai/mcp/connectors/ai.neolit/world)
+  🔓 - Search proof-ranked builders, live businesses, supervised AI agents, freelance tenders, goods, and courses.
 - [Offhand](https://offhandapp.com/docs) `https://offhandapp.com/mcp`
   [![Offhand MCP connector](https://glama.ai/mcp/connectors/com.offhandapp/offhand/badges/score.svg)](https://glama.ai/mcp/connectors/com.offhandapp/offhand)
   🔐 - A to-do list your agents share: hand a task to Claude, ChatGPT, Grok Bot or Muse, and get the work back.
