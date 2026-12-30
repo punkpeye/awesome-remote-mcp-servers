@@ -6150,6 +6150,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FMCSA Carrier Lookup](https://fmcsa.undtec.com/) `https://fmcsa.undtec.com/mcp`
   [![FMCSA Carrier Lookup MCP connector](https://glama.ai/mcp/connectors/com.undtec/fmcsa/badges/score.svg)](https://glama.ai/mcp/connectors/com.undtec/fmcsa)
   🔓 - FMCSA status, safety rating, authority and insurance filings of a US motor carrier.
+- [VIN Anonymizer](https://vinanonymizer.undtec.com/) `https://vinanonymizer.undtec.com/mcp`
+  [![VIN Anonymizer MCP connector](https://glama.ai/mcp/connectors/com.undtec/vinanonymizer/badges/score.svg)](https://glama.ai/mcp/connectors/com.undtec/vinanonymizer)
+  🔓 - Replace the serial numbers in a VIN list with a simple count, with a private key table to undo it.
 - [VIN Decoder](https://vin.undtec.com/) `https://vin.undtec.com/mcp`
   [![VIN Decoder MCP connector](https://glama.ai/mcp/connectors/com.undtec/vin/badges/score.svg)](https://glama.ai/mcp/connectors/com.undtec/vin)
   🔓 - Decode a 17-character VIN: year, make, model, engine and plant from NHTSA vPIC.
