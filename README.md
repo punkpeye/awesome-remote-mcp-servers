@@ -3519,7 +3519,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search notes on AI mistakes in everyday work, each with a better way to ask next time; optionally send yours privately.
 - [Infold Vault MCP](https://infold.luckhub.cc/mcp) `https://infold.luckhub.cc/api/mcp`
   [![Infold Vault MCP connector](https://glama.ai/mcp/connectors/cc.luckhub.infold/infold-vault-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/cc.luckhub.infold/infold-vault-mcp)
-  🔑 - Connect your private X/Twitter thread and note vault to Claude and Cursor with zero deletion tools.
+  🔓 - Search your private X/Twitter thread vault and save Markdown notes with zero deletion tools; token required.
 - [Kika](https://getkika.app/mcp) `https://api.getkika.app/mcp`
   [![Kika MCP connector](https://glama.ai/mcp/connectors/io.github.usekika/kika/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usekika/kika)
   🔐 - Shared memory for a client engagement: decisions, blockers, promises and what was already tried.
