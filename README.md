@@ -1956,7 +1956,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Shop fashion: break an outfit photo into items, get in-stock looks for an occasion and check out.
 - [PricesAPI](https://pricesapi.io/ai) `https://mcp.pricesapi.io/mcp`
   [![PricesAPI MCP connector](https://glama.ai/mcp/connectors/io.pricesapi/pricesapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.pricesapi/pricesapi)
-  🔑 - Compare a product's price across shops in 47 countries: live search, stored prices and price history.
+  🔓 - Compare a product's price across shops in 47 countries: live search, stored prices and price history. Price calls need a free API key.
 - [ProductGuru](https://myproduct.guru/developers) `https://myproduct.guru/mcp`
   [![ProductGuru MCP connector](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup/badges/score.svg)](https://glama.ai/mcp/connectors/guru.myproduct/product-lookup)
   🔓 - Look up a product by EAN or UPC barcode: name, brand, category, specs and official government recall notices.
