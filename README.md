@@ -4866,7 +4866,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Work management for AI agents: plan Ideas, Batches and Works, keep context, ship Deliveries.
 - [Spawnr](https://spawnr.app) `https://api.spawnr.app/mcp`
   [![Spawnr MCP connector](https://glama.ai/mcp/connectors/app.spawnr/spawnr/badges/score.svg)](https://glama.ai/mcp/connectors/app.spawnr/spawnr)
-  🔐 - Shared task board for AI coding agents: claim tasks, ask a person questions, post progress, submit work for approval.
+  🔐 - Shared task board for AI coding agents: claim tasks, see blocked work, ask people questions, report progress and cost.
 - [Stellary](https://stellary.co) `https://api.stellary.co/mcp`
   [![Stellary MCP connector](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management)
   🔐 - Project boards, a cockpit and governed agent missions.
