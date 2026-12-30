@@ -492,6 +492,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Director's Lookbook](https://directorslookbook.app) `https://lookbook-mcp.riverroadlabs.workers.dev/mcp`
   [![Director's Lookbook MCP connector](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook)
   🔓 - 670+ named visual and music styles: deal a look for a feeling, get paste-ready image, video and Suno prompts.
+- [DXF Viewer Lab](https://dxfviewerlab.com) `https://dxfviewerlab.com/mcp`
+  [![DXF Viewer Lab MCP connector](https://glama.ai/mcp/connectors/com.dxfviewerlab/dxf-viewer-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.dxfviewerlab/dxf-viewer-lab)
+  🔓 - Search browser-local 2D CAD DXF viewing, laser-cut preflight, DPI scaling, and SVG/PNG/PDF/G-code conversion docs as Markdown.
 - [Figma](https://figma.com) `https://mcp.figma.com/mcp`
   [![Figma MCP connector](https://glama.ai/mcp/connectors/com.figma.mcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.figma.mcp/mcp)
   🔐 - Read Figma files and turn frames and components into code.
