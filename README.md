@@ -2759,6 +2759,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NablaZ Reader](https://read.nablaz.io) `https://read.nablaz.io/mcp`
   [![NablaZ Reader MCP connector](https://glama.ai/mcp/connectors/io.nablaz/reader/badges/score.svg)](https://glama.ai/mcp/connectors/io.nablaz/reader)
   🔓 - Read NablaZ's open record: agent actions under permission, cited onchain. Evidence, not a verdict.
+- [MyPropEdge](https://edge.mypropguard.io) `https://edge.mypropguard.io/mcp`
+  [![MyPropEdge MCP connector](https://glama.ai/mcp/connectors/io.mypropguard.edge/mypropedge/badges/score.svg)](https://glama.ai/mcp/connectors/io.mypropguard.edge/mypropedge)
+  🔓 - Compare 282 prop-firm evaluation plans as structured data: fees, profit targets, drawdown and consistency rules.
 - [NakamotoNotes Bitcoin Barometer](https://nakamotonotes.com/open) `https://nakamotonotes.com/mcp`
   [![NakamotoNotes Bitcoin Barometer MCP connector](https://glama.ai/mcp/connectors/com.nakamotonotes/barometer/badges/score.svg)](https://glama.ai/mcp/connectors/com.nakamotonotes/barometer)
   🔓 - Bitcoin Barometer heat score, BTC price, on-chain and sentiment indicators, and daily history since 2014.
