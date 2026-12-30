@@ -1296,6 +1296,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CacheBoost](https://www.cache-boost.com/support/mcp/overview) `https://api.cache-boost.com/mcp`
   [![CacheBoost MCP connector](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost/badges/score.svg)](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost)
   🔑 - Warm CDN and reverse-proxy caches from 12 regions after a deploy or purge, then read the run's hit/miss stats.
+- [CacheMint x402](https://cachemint.psyverse.fun) `https://cachemint.psyverse.fun/mcp`
+  [![CacheMint x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/cachemint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/cachemint-x402)
+  🔓 - Canonicalize LLM prompt prefixes for Anthropic/DeepSeek/OpenAI cache hits, trip SHA-256 runaway agent loops, and run 10-rule CI audits.
 - [Capacitor MCP Server by Capawesome](https://capawesome.io/docs/ai/mcp/capacitor/) `https://capacitor-mcp.capawesome.io/mcp`
   [![Capacitor MCP connector](https://glama.ai/mcp/connectors/io.capawesome/capacitor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.capawesome/capacitor-mcp)
   🔓 - Unofficial: search the Capacitor docs for v6 and later, read pages, and list official and community plugins.
