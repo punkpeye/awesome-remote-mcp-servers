@@ -3978,9 +3978,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Deeplead](https://www.deeplead.io) `https://www.deeplead.io/api/mcp`
   [![Deeplead MCP connector](https://glama.ai/mcp/connectors/io.deeplead/deeplead/badges/score.svg)](https://glama.ai/mcp/connectors/io.deeplead/deeplead)
   🔓 - Search local businesses, companies and people, and find their decision makers with verified emails and phone numbers.
+- [Dijital Ajanslar (DAX)](https://www.dijitalajanslar.com/mcp/) `https://mcp.dijitalajanslar.com/mcp`
+  [![DAX MCP connector](https://glama.ai/mcp/connectors/com.dijitalajanslar.mcp/dax-dijital-ajanslar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dijitalajanslar.mcp/dax-dijital-ajanslar-mcp)
+  🔓 - Verified digital agencies in Türkiye (dijitalajanslar.com): search by category and city, compare, award records, prepare a quote request.
 - [DripRaven](https://dripraven.com) `https://app.dripraven.com/mcp`
   [![DripRaven MCP connector](https://glama.ai/mcp/connectors/com.dripraven/dripraven/badges/score.svg)](https://glama.ai/mcp/connectors/com.dripraven/dripraven)
   🔐 - WhatsApp Business campaigns: import and segment contacts, schedule broadcasts and track delivery.
+- [Edvido](https://www.edvido.com/mcp) `https://mcp.edvido.com/mcp`
+  [![Edvido MCP connector](https://glama.ai/mcp/connectors/com.edvido.mcp/edvido/badges/score.svg)](https://glama.ai/mcp/connectors/com.edvido.mcp/edvido)
+  🔓 - Verified digital marketing, advertising, design and software agencies: search, compare, award winners, prepare a quote request.
 - [ExtensionDash](https://extensiondash.com/) `https://extensiondash.com/mcp`
   [![ExtensionDash MCP connector](https://glama.ai/mcp/connectors/io.github.tonic20/extensions-dashboard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tonic20/extensions-dashboard)
   🔓 - Research Chrome and Firefox extension catalogs as a guest; OAuth unlocks your listing and keyword tracking.
