@@ -504,6 +504,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Illos](https://illos.dev) `https://illos.dev/mcp`
   [![Illos MCP connector](https://glama.ai/mcp/connectors/dev.illos/illos/badges/score.svg)](https://glama.ai/mcp/connectors/dev.illos/illos)
   🔓 - Find animated SVG illustrations by topic in four themes, light and dark, and get the SVG or install steps.
+- [iLoveAIImg](https://iloveaiimg.com/mcp) `https://iloveaiimg.com/api/mcp`
+  [![iLoveAIImg MCP connector](https://glama.ai/mcp/connectors/io.github.captainChaozi/iloveaiimg-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.captainChaozi/iloveaiimg-mcp)
+  🔓 - Generate, edit, and remove backgrounds from images with live pricing; tool calls need an API key.
 - [ImgVX AI](https://imgvx.com/mcp-server/) `https://imgvx.com/mcp`
   [![ImgVX AI MCP connector](https://glama.ai/mcp/connectors/com.imgvx/imgvx-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.imgvx/imgvx-ai)
   🔓 - Find the right free in-browser image tool for a job (background removal, upscaling, compression) in 40 languages.
