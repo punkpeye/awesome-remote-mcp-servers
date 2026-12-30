@@ -2229,6 +2229,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Aayat AI](https://aayatai.com) `https://aayatai.com/mcp`
   [![Aayat AI MCP connector](https://glama.ai/mcp/connectors/io.github.faisal-maverick/aayat-ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.faisal-maverick/aayat-ai)
   🔓 - Crypto token scam checks, wallet risk, gas, web search and live docs; free daily trial, then USDC credits or x402.
+- [Acquill US Tax](https://tax-us.acquill.com) `https://tax-us.acquill.com/mcp`
+  [![Acquill US Tax MCP connector](https://glama.ai/mcp/connectors/com.acquill.tax/us-tax/badges/score.svg)](https://glama.ai/mcp/connectors/com.acquill.tax/us-tax)
+  🔓 - US federal tax research: Internal Revenue Code, Treasury regulations, IRS bulletins and guidance, dated figures and calculators, cited.
 - [Acquy annuaire](https://annuaire.acquy.fr/mcp) `https://mcp.acquy.fr/mcp`
   [![Acquy annuaire MCP connector](https://glama.ai/mcp/connectors/fr.acquy/annuaire/badges/score.svg)](https://glama.ai/mcp/connectors/fr.acquy/annuaire)
   🔐 - French company data (SIRENE, RNE, BODACC, court rulings, public tenders) with a solvency score and credit limit.
