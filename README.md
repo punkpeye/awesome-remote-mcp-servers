@@ -5549,6 +5549,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ScrapingBot](https://scrapingbot.io/mcp) `https://scrapingbot.io/api/mcp`
   [![ScrapingBot MCP connector](https://glama.ai/mcp/connectors/io.scrapingbot/scrapingbot/badges/score.svg)](https://glama.ai/mcp/connectors/io.scrapingbot/scrapingbot)
   🔓 - Public TikTok, Instagram, Google and Amazon data, page scraping and AI extraction; a free key unlocks the tools.
+- [SearchAnything](https://searchanything-web.vercel.app) `https://searchanything-web.vercel.app/api/mcp`
+  [![SearchAnything MCP connector](https://glama.ai/mcp/connectors/io.github.diamondlee2015-cmd/searchanything-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.diamondlee2015-cmd/searchanything-mcp)
+  🔑 - Deterministic public B2B website enrichment, live DNS-over-HTTPS MX/SPF/DMARC verification, and outreach pre-flight guardrails in token-lean JSON.
 - [SerpKite](https://serpkite.com/docs/mcp) `https://api.serpkite.com/v1/mcp`
   [![SerpKite MCP connector](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite)
   🔐 - Google web, news, maps, scholar and shopping results, plus public webpages as Markdown, for AI agents. OAuth or API key.
