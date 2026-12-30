@@ -1750,6 +1750,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
   [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
   🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
+- [xdocs](https://www.xdocs.dev) `https://xdocs.dev/mcp`
+  [![xdocs MCP connector](https://glama.ai/mcp/connectors/dev.xdocs/apple-docs/badges/score.svg)](https://glama.ai/mcp/connectors/dev.xdocs/apple-docs)
+  🔓 - Search Apple's developer docs: SwiftUI, UIKit, Swift, Xcode, the Human Interface Guidelines and more.
 - [XF Model Source](https://xfms.xpansion.dev) `https://xfms.xpansion.dev/mcp`
   [![XF Model Source MCP connector](https://glama.ai/mcp/connectors/dev.xpansion/xfms/badges/score.svg)](https://glama.ai/mcp/connectors/dev.xpansion/xfms)
   🔓 - Finds what an AI job needs, shortlists from 450+ OpenRouter models, and tests the best on your tasks.
