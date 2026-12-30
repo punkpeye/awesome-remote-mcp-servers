@@ -5507,6 +5507,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ProxyCove](https://proxycove.com) `https://mcp.proxycove.com/mcp`
   [![ProxyCove MCP connector](https://glama.ai/mcp/connectors/com.proxycove/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.proxycove/mcp-server)
   🔓 - Buy and manage residential, mobile and datacenter proxies in 170+ countries, prepaid per GB.
+- [ProxyJam](https://proxyjam.com/mcp/) `https://proxyjam.com/mcp`
+  [![ProxyJam MCP connector](https://glama.ai/mcp/connectors/com.proxyjam/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.proxyjam/mcp)
+  🔐 - Find, order and renew ISP and datacenter proxies; paid tools show a preview and charge only on a confirmed call.
 - [PubRecords](https://mcp-pubrecords-production.up.railway.app) `https://mcp-pubrecords-production.up.railway.app/mcp/`
   [![PubRecords MCP connector](https://glama.ai/mcp/connectors/io.github.bch1212/pubrecords/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bch1212/pubrecords)
   🔓 - Search US company filings, SEC reports, federal court cases, spending awards, licenses, and entity records.
