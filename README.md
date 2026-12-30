@@ -3395,6 +3395,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
+- [Multi-ATS Career Sites Jobs API](https://apify.com/aditya.mulawarman/multi-ats-career-jobs-api) `https://mcp.apify.com/?tools=aditya.mulawarman/multi-ats-career-jobs-api`
+  [![Multi-ATS Career Sites Jobs API MCP connector](https://glama.ai/mcp/connectors/io.github.adityamulawarman/multi-ats-career-jobs-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adityamulawarman/multi-ats-career-jobs-api)
+  🔐 - Live job ingestion, domain auto-discovery, and free expired-role tracking across 10 ATS platforms via pure HTTP.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
