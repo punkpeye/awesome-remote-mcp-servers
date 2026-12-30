@@ -611,6 +611,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpriteForge Editor](https://www.spriteforge.tech/claude) `https://www.spriteforge.tech/mcp/editor`
   [![SpriteForge Editor MCP connector](https://glama.ai/mcp/connectors/tech.spriteforge/sprite-forge-editor/badges/score.svg)](https://glama.ai/mcp/connectors/tech.spriteforge/sprite-forge-editor)
   🔓 - Free pixel and tileset editor: open sprites, animations and Wang tilesets in an editor and get the edited PNG back.
+- [StarVeil AI](https://starveilai.com/agents) `https://starveilai.com/api/mcp`
+  [![StarVeil AI MCP connector](https://glama.ai/mcp/connectors/com.starveilai/star-veil-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.starveilai/star-veil-ai)
+  🔐 - Character-locked AI comic, webtoon, and 5s voiced anime studio with 0-credit OC wardrobe vault, surgical box-edit for speech bubbles, and 6-language art-preserving translation.
 - [svgapp.ai](https://svgapp.ai) `https://web.svgapp.ai/mcp`
   [![svgapp.ai MCP connector](https://glama.ai/mcp/connectors/io.github.Xyz3R/svgapp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Xyz3R/svgapp)
   🔐 - Generate brand mascots with consistent poses and animations, exported as SVG or transparent PNG.
