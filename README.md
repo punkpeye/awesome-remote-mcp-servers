@@ -1829,6 +1829,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CommerceForAI](https://commerceforai.com) `https://api.commerceforai.com/mcp`
   [![CommerceForAI MCP connector](https://glama.ai/mcp/connectors/com.commerceforai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.commerceforai/mcp)
   🔐 - Run an online store end to end: products, Stripe checkout, orders, refunds, shipping labels and print-on-demand.
+- [CommerceHook](https://commercehook.app/docs/mcp/) `https://mcp.commercehook.app/mcp`
+  [![CommerceHook MCP connector](https://glama.ai/mcp/connectors/app.commercehook/commercehook/badges/score.svg)](https://glama.ai/mcp/connectors/app.commercehook/commercehook)
+  🔐 - Inspect captured ecommerce webhooks: search events, read payloads, replay to your handler and export.
 - [Context Window Supply](https://contextwindowsupply.com) `https://contextwindowsupply.com/mcp`
   [![Context Window Supply MCP connector](https://glama.ai/mcp/connectors/com.contextwindowsupply/store/badges/score.svg)](https://glama.ai/mcp/connectors/com.contextwindowsupply/store)
   🔓 - Search 8 merch items for AI builders (tees, hoodies, a sticker sheet), read sizes and prices, and quote US shipping.
