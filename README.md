@@ -3032,6 +3032,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [USDi](https://www.usdicoin.com/) `https://usdi-mcp.onrender.com/mcp`
   [![USDi MCP connector](https://glama.ai/mcp/connectors/io.github.MikeAshtonEILLC/usdi-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MikeAshtonEILLC/usdi-mcp-server)
   🔓 - CPI-indexed cryptocurrency: live exchange rate, contract/pool addresses, and mint/redeem mechanics.
+- [UTXO Metrics](https://utxometrics.com/bitcoin-mcp-server) `https://api.utxometrics.com/mcp`
+  [![UTXO Metrics MCP connector](https://glama.ai/mcp/connectors/com.utxometrics/utxometrics/badges/score.svg)](https://glama.ai/mcp/connectors/com.utxometrics/utxometrics)
+  🔓 - Bitcoin on-chain analytics: whale transactions, mempool fees, MVRV Z-Score and difficulty, through 12 read-only tools.
 - [Valuein](https://valuein.biz) `https://mcp.valuein.biz/mcp`
   [![Valuein MCP connector](https://glama.ai/mcp/connectors/biz.valuein/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/biz.valuein/mcp)
   🔓 - Point-in-time SEC EDGAR fundamentals since 1993; every figure carries a fact_id traceable to its filing.
