@@ -2476,6 +2476,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DeepLedger](https://deepledger.ai) `https://mcp.deepledger.ai/mcp`
   [![DeepLedger MCP connector](https://glama.ai/mcp/connectors/ai.deepledger/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deepledger/mcp)
   🔐 - AI accountant for QuickBooks: record transactions, run reports, manage AR/AP and close the month.
+- [Depilot](https://depilot.work/agents) `https://depilot.work/mcp`
+  [![Depilot MCP connector](https://glama.ai/mcp/connectors/work.depilot/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/work.depilot/mcp)
+  🔓 - Uniswap v4 pool APR ranking, LP position history and strategies on 4 chains; reads free, paid actions via x402 USDC.
 - [Dexra](https://dexra.dev) `https://api.dexra.dev/mcp`
   [![Dexra MCP connector](https://glama.ai/mcp/connectors/dev.dexra/dexra/badges/score.svg)](https://glama.ai/mcp/connectors/dev.dexra/dexra)
   🔓 - Solana token, launch, wallet, pool, perp and swap checks with ok/caution/avoid verdicts; USDC per call via x402.
