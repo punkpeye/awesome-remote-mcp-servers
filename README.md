@@ -1216,6 +1216,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Push CSV, JSON or Parquet from an agent and get a link a human can explore with filters, SQL and charts.
 
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
+- [TermGuard x402](https://termguard.psyverse.fun) `https://termguard.psyverse.fun/mcp`
+  [![TermGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/termguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/termguard-x402)
+  🔓 - Zero-DB 10-rule terminal fingerprinting, OSC 52 clipboard hijack & SSH ForwardAgent firewall, deterministic ANSI sanitizer & TCO calculator.
 - [402cron](https://402cron.com) `https://402cron.com/mcp`
   [![402cron MCP connector](https://glama.ai/mcp/connectors/com.402cron/402cron/badges/score.svg)](https://glama.ai/mcp/connectors/com.402cron/402cron)
   🔓 - Paid cron for AI agents; paying with x402 USDC on Base issues a management token.
