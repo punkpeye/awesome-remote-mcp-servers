@@ -3458,6 +3458,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Continuity](https://continuitywriter.com) `https://continuitywriter.com/mcp`
   [![Continuity MCP connector](https://glama.ai/mcp/connectors/io.github.LAHutchins91/continuity/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LAHutchins91/continuity)
   🔓 - Remembers your writing project across chats: story bible, characters, timeline and continuity checks.
+- [Criterion](https://criterion.life) `https://criterion.life/api/mcp`
+  [![Criterion MCP connector](https://glama.ai/mcp/connectors/io.github.BalajSaleem/criterion/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.BalajSaleem/criterion)
+  🔓 - Search the Quran and 33,339 hadith by meaning, and fetch any verse in Arabic and English.
 - [ctxstore](https://ctxstore.ai) `https://mcp.ctxstore.ai/mcp`
   [![ctxstore MCP connector](https://glama.ai/mcp/connectors/ai.ctxstore/ctxstore-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ctxstore/ctxstore-mcp)
   🔓 - Persistent memory for AI agents: keyed facts, a wake bundle each session, one memory across every model.
