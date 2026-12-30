@@ -2110,6 +2110,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ampworth](https://ampworth.com/developers) `https://ampworth.com/mcp`
   [![Ampworth MCP connector](https://glama.ai/mcp/connectors/com.ampworth/ampworth/badges/score.svg)](https://glama.ai/mcp/connectors/com.ampworth/ampworth)
   🔓 - UK solar PV and heat pump calculators that follow the MCS standards and show their working, plus guides.
+- [Arriostra EU CBAM](https://arriostra.com) `https://cbam.arriostra.com/mcp`
+  [![Arriostra EU CBAM MCP connector](https://glama.ai/mcp/connectors/com.arriostra/cbam/badges/score.svg)](https://glama.ai/mcp/connectors/com.arriostra/cbam)
+  🔓 - EU CBAM Annex I scope, CN 2027 splits, TARIC Y codes, liability calculator, and anti-XXE XML/XSD pre-flight validator.
 - [BatteryID by Auton](https://batteryid.app) `https://batteryid.app/mcp`
   [![BatteryID by Auton MCP connector](https://glama.ai/mcp/connectors/app.batteryid/batteryid-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.batteryid/batteryid-mcp)
   🔓 - EU Battery Regulation (EU) 2023/1542 scope checker, DIN 99100 JSON-LD validator, carbon footprint, and passport tools.
