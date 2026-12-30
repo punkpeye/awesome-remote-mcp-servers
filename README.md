@@ -3362,6 +3362,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Phi Longevity PRISM](https://philongevity.com/for-agents) `https://philongevity.com/mcp?src=awesome`
   [![Phi Longevity PRISM MCP connector](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-prism/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-prism)
   🔓 - Guideline-cited lab-results analysis for chronic conditions; flags missing or overdue tests with citations.
+- [Pilates Rehberi](https://www.pilatesrehberi.com/mcp) `https://mcp.pilatesrehberi.com/mcp`
+  [![Pilates Rehberi MCP connector](https://glama.ai/mcp/connectors/com.pilatesrehberi.mcp/pilates-rehberi-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pilatesrehberi.mcp/pilates-rehberi-mcp)
+  🔓 - Pilates studios in Türkiye: search by city, district or type, read hours and typical prices, prepare a request.
+- [Pilates Studios UK](https://pilatesstudios.uk/mcp) `https://mcp.pilatesstudios.uk/mcp`
+  [![Pilates Studios UK MCP connector](https://glama.ai/mcp/connectors/uk.pilatesstudios.mcp/pilates-studios-uk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.pilatesstudios.mcp/pilates-studios-uk-mcp)
+  🔓 - UK pilates studios: search by city, district or postcode, read hours and typical class prices, prepare a request.
 - [Povver](https://povver.ai) `https://mcp.povver.ai/mcp`
   [![Povver MCP connector](https://glama.ai/mcp/connectors/ai.povver/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/ai.povver/mcp-server)
   🔐 - Your strength-training data: workout history, per-lift trends, muscle-group volume and routines.
@@ -3972,9 +3978,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Deeplead](https://www.deeplead.io) `https://www.deeplead.io/api/mcp`
   [![Deeplead MCP connector](https://glama.ai/mcp/connectors/io.deeplead/deeplead/badges/score.svg)](https://glama.ai/mcp/connectors/io.deeplead/deeplead)
   🔓 - Search local businesses, companies and people, and find their decision makers with verified emails and phone numbers.
+- [Dijital Ajanslar (DAX)](https://www.dijitalajanslar.com/mcp/) `https://mcp.dijitalajanslar.com/mcp`
+  [![DAX MCP connector](https://glama.ai/mcp/connectors/com.dijitalajanslar.mcp/dax-dijital-ajanslar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dijitalajanslar.mcp/dax-dijital-ajanslar-mcp)
+  🔓 - Verified digital agencies in Türkiye (dijitalajanslar.com): search by category and city, compare, award records, prepare a quote request.
 - [DripRaven](https://dripraven.com) `https://app.dripraven.com/mcp`
   [![DripRaven MCP connector](https://glama.ai/mcp/connectors/com.dripraven/dripraven/badges/score.svg)](https://glama.ai/mcp/connectors/com.dripraven/dripraven)
   🔐 - WhatsApp Business campaigns: import and segment contacts, schedule broadcasts and track delivery.
+- [Edvido](https://www.edvido.com/mcp) `https://mcp.edvido.com/mcp`
+  [![Edvido MCP connector](https://glama.ai/mcp/connectors/com.edvido.mcp/edvido/badges/score.svg)](https://glama.ai/mcp/connectors/com.edvido.mcp/edvido)
+  🔓 - Verified digital marketing, advertising, design and software agencies: search, compare, award winners, prepare a quote request.
 - [ExtensionDash](https://extensiondash.com/) `https://extensiondash.com/mcp`
   [![ExtensionDash MCP connector](https://glama.ai/mcp/connectors/io.github.tonic20/extensions-dashboard/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tonic20/extensions-dashboard)
   🔓 - Research Chrome and Firefox extension catalogs as a guest; OAuth unlocks your listing and keyword tracking.
