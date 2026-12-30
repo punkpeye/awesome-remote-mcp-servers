@@ -704,6 +704,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
+- [1ClickOps](https://www.1clickops.com/mcp) `https://www.1clickops.com/api/mcp`
+  [![1ClickOps MCP connector](https://glama.ai/mcp/connectors/io.github.1clickops/1clickops/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.1clickops/1clickops)
+  🔐 - Install, deploy, back up and check apps on servers you rent, with a read-only choice.
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
   [![Agentgates Compute MCP connector](https://glama.ai/mcp/connectors/ai.agentgates/compute/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentgates/compute)
   🔓 - Plans, live prices and quotes for confidential VMs (Intel TDX) rented by the hour in USDC over x402.
