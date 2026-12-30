@@ -1111,6 +1111,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UiChemy](https://uichemy.com) `https://app.uichemy.com/api/mcp`
   [![UiChemy MCP connector](https://glama.ai/mcp/connectors/com.uichemy.app/ui-chemy-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.uichemy.app/ui-chemy-mcp)
   🔐 - Build editable WordPress pages for Elementor and Gutenberg from Claude, Cursor, Codex and VS Code.
+- [Wavefront](https://getwavefront.com) `https://getwavefront.com/mcp`
+  [![Wavefront MCP connector](https://glama.ai/mcp/connectors/com.getwavefront/wavefront/badges/score.svg)](https://glama.ai/mcp/connectors/com.getwavefront/wavefront)
+  🔐 - Plan, write, check and publish your site's articles, and see how they rank in search and get cited by AI.
 - [Webflow](https://webflow.com) `https://mcp.webflow.com/mcp`
   [![Webflow MCP connector](https://glama.ai/mcp/connectors/com.webflow/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.webflow/mcp)
   🔐 - Manage Webflow sites, collections, and CMS items.
