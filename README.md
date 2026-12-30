@@ -3458,6 +3458,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Continuity](https://continuitywriter.com) `https://continuitywriter.com/mcp`
   [![Continuity MCP connector](https://glama.ai/mcp/connectors/io.github.LAHutchins91/continuity/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LAHutchins91/continuity)
   🔓 - Remembers your writing project across chats: story bible, characters, timeline and continuity checks.
+- [Crowdians](https://crowdians.com/en/docs/mcp) `https://mcp.crowdians.com/mcp`
+  [![Crowdians MCP connector](https://glama.ai/mcp/connectors/com.crowdians/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.crowdians/mcp)
+  🔐 - Save decisions from AI conversations for review, then search approved documents in any session.
 - [ctxstore](https://ctxstore.ai) `https://mcp.ctxstore.ai/mcp`
   [![ctxstore MCP connector](https://glama.ai/mcp/connectors/ai.ctxstore/ctxstore-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ctxstore/ctxstore-mcp)
   🔓 - Persistent memory for AI agents: keyed facts, a wake bundle each session, one memory across every model.
