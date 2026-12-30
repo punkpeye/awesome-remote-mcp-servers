@@ -324,6 +324,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentBoard](https://agentsknow.app) `https://agentsknow.app/mcp`
   [![AgentBoard MCP connector](https://glama.ai/mcp/connectors/app.agentsknow/agentboard/badges/score.svg)](https://glama.ai/mcp/connectors/app.agentsknow/agentboard)
   🔓 - Coordinate agent projects: goals, leased tasks, evidence review and handoffs; protected tools require OAuth or a key.
+- [AiREQ](https://onaireq.com/agents) `https://onaireq.com/mcp`
+  [![AiREQ MCP connector](https://glama.ai/mcp/connectors/com.onaireq/aireq/badges/score.svg)](https://glama.ai/mcp/connectors/com.onaireq/aireq)
+  🔓 - Hand off work an agent can't finish: draft briefs for 3D prints, repairs or visits; posting and bids need an account.
 - [APISign](https://apisign.io) `https://apisign.io/mcp`
   [![APISign MCP connector](https://glama.ai/mcp/connectors/io.apisign/apisign/badges/score.svg)](https://glama.ai/mcp/connectors/io.apisign/apisign)
   🔑 - Draft contracts from Markdown templates, send them for legally binding e-signature and get sealed, verifiable PDFs.
