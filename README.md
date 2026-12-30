@@ -4450,6 +4450,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [AlphaDrama](https://www.getalphadrama.com/auth.md) `https://www.getalphadrama.com/api/v1/open/mcp`
+  🔐 - Browser AI studio for 9:16 vertical drama series (3-view casting lock, 9 languages, max 2K) and product video ads across 80+ formats with upfront credit quotes and 100% auto-refunds on technical failures.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
