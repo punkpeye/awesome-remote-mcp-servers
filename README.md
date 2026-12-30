@@ -2625,6 +2625,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Invoices to Spreadsheets](https://invoicestospreadsheets.com/mcp) `https://invoicestospreadsheets.com/api/mcp`
   [![Invoices to Spreadsheets MCP connector](https://glama.ai/mcp/connectors/com.invoicestospreadsheets/invoice-spreadsheets/badges/score.svg)](https://glama.ai/mcp/connectors/com.invoicestospreadsheets/invoice-spreadsheets)
   🔓 - Turn invoice details into a checked Excel workbook: totals, VAT, line items and duplicates verified.
+- [InvoMCP](https://invomcp.eu) `https://mcp.invomcp.eu/mcp`
+  [![InvoMCP MCP connector](https://glama.ai/mcp/connectors/eu.invomcp/validator/badges/score.svg)](https://glama.ai/mcp/connectors/eu.invomcp/validator)
+  🔓 - Validate EU e-invoices, explain validation rules, check Peppol IDs and extract XML from ZUGFeRD PDFs.
 - [Invompt](https://www.invompt.com) `https://mcp.invompt.com/mcp`
   [![Invompt MCP connector](https://glama.ai/mcp/connectors/com.invompt/invompt/badges/score.svg)](https://glama.ai/mcp/connectors/com.invompt/invompt)
   🔐 - Create invoices and review them before sending.
