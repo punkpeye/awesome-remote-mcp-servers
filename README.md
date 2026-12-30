@@ -2431,6 +2431,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CortexCloud](https://api.cortexcloud.org) `https://api.cortexcloud.org/mcp`
   [![CortexCloud MCP connector](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jonahthan433/cortexcloud)
   🔓 - Pay-per-call on-chain data: token balances, NFTs, tx history, wallet intel, token risk, whale alerts.
+- [Crypto Simplified](https://getcryptosimplified.com/developers) `https://getcryptosimplified.com/mcp`
+  [![Crypto Simplified MCP connector](https://glama.ai/mcp/connectors/com.getcryptosimplified/crypto-simplified/badges/score.svg)](https://glama.ai/mcp/connectors/com.getcryptosimplified/crypto-simplified)
+  🔓 - Token and wallet forensics, meme-token checks, derivatives, options and live chain health data.
 - [CryptoKeyhole](https://cryptokeyhole.com/mcp/) `https://cryptokeyhole.com/api/v1/mcp`
   [![CryptoKeyhole MCP connector](https://glama.ai/mcp/connectors/com.cryptokeyhole/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/com.cryptokeyhole/analytics)
   🔓 - On-chain and market metrics for Bitcoin, Ethereum and more from its own nodes, as exact values with provenance.
@@ -2523,6 +2526,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fi-Plan](https://www.fi-plan.in) `https://www.fi-plan.in/mcp`
   [![Fi-Plan MCP connector](https://glama.ai/mcp/connectors/in.fi-plan/fi-plan/badges/score.svg)](https://glama.ai/mcp/connectors/in.fi-plan/fi-plan)
   🔓 - Financial simulator for Indian salaries: loans, taxes, SIPs, and 50-year FIRE plans.
+- [Finance Simplified](https://getfinancesimplified.com/developers) `https://getfinancesimplified.com/api/mcp`
+  [![Finance Simplified MCP connector](https://glama.ai/mcp/connectors/com.getfinancesimplified/finance-simplified/badges/score.svg)](https://glama.ai/mcp/connectors/com.getfinancesimplified/finance-simplified)
+  🔓 - SEC Form 4 insider trades, US House and Senate Congress trades, 13F holdings, lobbying and federal contracts.
 - [Financial Evidence](https://beepboop2025.github.io/financial-evidence-skills/) `https://liquilens.in/mcp/financial-evidence`
   [![Financial Evidence MCP connector](https://glama.ai/mcp/connectors/io.github.beepboop2025/financial-evidence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.beepboop2025/financial-evidence)
   🔓 - Route and retrieve cited funding, bank-risk and market-liquidity evidence, preserving source dates and missingness.
@@ -5718,6 +5724,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CVE Risk Check](https://tools.openkrill.app/#cve) `https://cve.openkrill.app/mcp`
   [![CVE Risk Check MCP connector](https://glama.ai/mcp/connectors/app.openkrill/cve/badges/score.svg)](https://glama.ai/mcp/connectors/app.openkrill/cve)
   🔓 - Checks CVEs and dependency lists against OSV, NVD, EPSS and CISA KEV, and ranks what to fix first.
+- [Cyber Simplified](https://getcybersimplified.com/developers/) `https://getcybersimplified.com/mcp`
+  [![Cyber Simplified MCP connector](https://glama.ai/mcp/connectors/com.getcybersimplified/cyber-simplified/badges/score.svg)](https://glama.ai/mcp/connectors/com.getcybersimplified/cyber-simplified)
+  🔓 - CISA KEV changes, IOC exports, TLS and DNS blocklist checks, and URL phishing and malware risk signals.
 - [Datakoot Domain & Company](https://datakoot.com/domain-company) `https://domain.datakoot.com/mcp`
   [![Datakoot Domain & Company MCP connector](https://glama.ai/mcp/connectors/com.datakoot/domain-dns-whois/badges/score.svg)](https://glama.ai/mcp/connectors/com.datakoot/domain-dns-whois)
   🔓 - Domain recon: RDAP registration, DNS, SPF/DMARC deliverability, tech stack and subdomains from CT logs.
