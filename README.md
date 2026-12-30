@@ -4040,7 +4040,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [InnoFound GEO](https://www.innofound.com/docs/mcp) `https://www.innofound.com/api/mcp`
   [![InnoFound GEO MCP connector](https://glama.ai/mcp/connectors/com.innofound/inno-found-geo/badges/score.svg)](https://glama.ai/mcp/connectors/com.innofound/inno-found-geo)
-  🔑 - White-box GEO & AI search visibility auditing across 21 Global and China AI engines via 32 atomic tools.
+  🔓 - White-box GEO & AI visibility auditing across 21 Global and China AI engines (32 tools; API key for calls).
   
 - [Jepto](https://www.jepto.com/integration/mcp) `https://mcp.jepto.com`
   [![Jepto MCP connector](https://glama.ai/mcp/connectors/com.jepto/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.jepto/mcp)
