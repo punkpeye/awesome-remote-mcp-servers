@@ -4324,6 +4324,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
+- [ApiShift](https://apishift-web.pages.dev) `https://apishift-api-mcp.soportegridtools.workers.dev/mcp`
+  [![ApiShift MCP connector](https://glama.ai/mcp/connectors/io.github.chinoed10-oss/apishift/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.chinoed10-oss/apishift)
+  🔐 - Track API pricing hikes, LLM model deprecations, rate limits, changelogs, and ToS/SLA diffs across 107 official AI, Cloud & DevTools sources (33 vendors) via 5 read-only Streamable HTTP tools.
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
