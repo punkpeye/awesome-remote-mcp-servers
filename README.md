@@ -3883,6 +3883,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Blawgy](https://blawgy.com/mcp) `https://app.blawgy.com/mcp`
   [![Blawgy MCP connector](https://glama.ai/mcp/connectors/com.blawgy/blawgy/badges/score.svg)](https://glama.ai/mcp/connectors/com.blawgy/blawgy)
   🔐 - Keyword research, plus writing and publishing SEO blog posts to WordPress, Shopify, Webflow and more.
+- [Blazon Agency](https://blazonagency.com/developers.md) `https://blazonagency.com/mcp`
+  [![Blazon Agency MCP connector](https://glama.ai/mcp/connectors/com.blazonagency/blazon-agency/badges/score.svg)](https://glama.ai/mcp/connectors/com.blazonagency/blazon-agency)
+  🔓 - Search and read product launch, branding and ad guides and case studies from a launch agency.
+
 - [CallAI SEO](https://callaiapi.com/en/integrations/seo-mcp) `https://api.callaiapi.com/mcp`
   [![CallAI SEO MCP connector](https://glama.ai/mcp/connectors/com.callaiapi/seo/badges/score.svg)](https://glama.ai/mcp/connectors/com.callaiapi/seo)
   🔓 - Live Google/Bing SERP, keyword difficulty, backlinks and domain checks, plus free site checks; tools need an API key.
