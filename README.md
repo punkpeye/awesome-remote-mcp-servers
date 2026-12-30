@@ -2658,6 +2658,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kema Invoice](https://invoice.kema-studio.com) `https://mcp.kema-studio.com/api/mcp`
   [![Kema Invoice MCP connector](https://glama.ai/mcp/connectors/com.kema-studio/invoice/badges/score.svg)](https://glama.ai/mcp/connectors/com.kema-studio/invoice)
   🔐 - Compliant French e-invoicing for freelancers: create, issue, certify and track invoices, quotes and deposits.
+- [Killbot Public MCP](https://killbot.cash/docs/mcp) `https://killbot.cash/api/mcp`
+  [![Killbot Public MCP connector](https://glama.ai/mcp/connectors/cash.killbot/killbot-public-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/cash.killbot/killbot-public-mcp)
+  🔓 - Hyperliquid vault audits, 234 indexed vaults, perp funding & Telegram signal audits, and Killbot Seal proof checks.
 - [Knoww](https://knoww.app) `https://mcp.knoww.app/mcp`
   [![Knoww MCP connector](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww/badges/score.svg)](https://glama.ai/mcp/connectors/app.knoww.mcp/knoww)
   🔐 - Read-only Polymarket search, market details, order books, price history, and interactive market cards.
