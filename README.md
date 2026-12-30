@@ -3488,6 +3488,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Engram - Second Brain](https://engram.rootcause.ro) `https://engram.rootcause.ro/mcp/directory`
   [![Engram - Second Brain MCP connector](https://glama.ai/mcp/connectors/ro.rootcause/engram/badges/score.svg)](https://glama.ai/mcp/connectors/ro.rootcause/engram)
   🔐 - A second brain for Claude: remembers your work, plans your day, encrypted under a key only you hold.
+- [Enramada](https://enramada.tropikalstudio.com) `https://enramada.tropikalstudio.com/mcp/`
+  [![Enramada MCP connector](https://glama.ai/mcp/connectors/com.tropikalstudio/enramada/badges/score.svg)](https://glama.ai/mcp/connectors/com.tropikalstudio/enramada)
+  🔓 - Turn a title and a text outline into a living animated mind map, with a free PNG poster and QR to the live map.
 - [Eremos Thai Bible](https://bible.eremosapp.com) `https://mcp.eremosapp.com/mcp`
   [![Eremos Thai Bible MCP connector](https://glama.ai/mcp/connectors/com.eremosapp/bible/badges/score.svg)](https://glama.ai/mcp/connectors/com.eremosapp/bible)
   🔓 - Read and search the CC0 Thai Bible draft, with verse references and published translation decision notes.
