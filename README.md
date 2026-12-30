@@ -4440,7 +4440,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Cron and heartbeat monitoring: create monitors and check in on each run; tools need a key.
 - [WakeDiff](https://wakediff.io) `https://wakediff.io/mcp`
   [![WakeDiff MCP connector](https://glama.ai/mcp/connectors/io.wakediff/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.wakediff/mcp)
-  🔑 - Watch public web pages and get HMAC-signed webhook diffs when a page changes.
+  🔓 - Watch public web pages and get HMAC-signed webhook diffs when a page changes.
 - [Zetlyn](https://zetlyn.com) `https://zetlyn.com/mcp`
   [![Zetlyn MCP connector](https://glama.ai/mcp/connectors/com.zetlyn/zetlyn/badges/score.svg)](https://glama.ai/mcp/connectors/com.zetlyn/zetlyn)
   🔐 - Watch a place on a web page or a whole page; get told when it changes or when a price or text condition is met.
