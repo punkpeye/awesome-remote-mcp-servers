@@ -3731,7 +3731,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Comparable properties and price estimates for a home in Europe, by address, coordinates or Spanish cadastral reference.
 - [Close Knit](https://getcloseknit.com) `https://getcloseknit.com/mcp`
   [![Close Knit MCP connector](https://glama.ai/mcp/connectors/com.getcloseknit/close-knit/badges/score.svg)](https://glama.ai/mcp/connectors/com.getcloseknit/close-knit)
-  🔓 - Neighbourhoods and homes in London and England from official open data: prices, rents, crime, schools, flood, commute, each with sources.
+  🔓 - Find where to live in England: areas ranked for your budget, commute and schools, and how a price or rent compares locally. Official open data, each answer with sources.
 - [CoworkingView](https://coworkingview.com/en/mcp) `https://mcp.coworkingview.com/mcp`
   [![CoworkingView MCP connector](https://glama.ai/mcp/connectors/com.coworkingview/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.coworkingview/mcp)
   🔓 - Search coworking spaces and private offices in 62 cities, with published prices and market rates.
