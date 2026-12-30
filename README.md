@@ -5718,6 +5718,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CVE Risk Check](https://tools.openkrill.app/#cve) `https://cve.openkrill.app/mcp`
   [![CVE Risk Check MCP connector](https://glama.ai/mcp/connectors/app.openkrill/cve/badges/score.svg)](https://glama.ai/mcp/connectors/app.openkrill/cve)
   🔓 - Checks CVEs and dependency lists against OSV, NVD, EPSS and CISA KEV, and ranks what to fix first.
+- [CyberDetails](https://cyberdetails.org/mcp-guide) `https://cyberdetails.org/mcp`
+  [![CyberDetails MCP connector](https://glama.ai/mcp/connectors/org.cyberdetails/vulnerability-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/org.cyberdetails/vulnerability-intelligence)
+  🔓 - CVE and exploit lookup, known-exploited status, fixed versions and version checks for software and packages.
 - [Datakoot Domain & Company](https://datakoot.com/domain-company) `https://domain.datakoot.com/mcp`
   [![Datakoot Domain & Company MCP connector](https://glama.ai/mcp/connectors/com.datakoot/domain-dns-whois/badges/score.svg)](https://glama.ai/mcp/connectors/com.datakoot/domain-dns-whois)
   🔓 - Domain recon: RDAP registration, DNS, SPF/DMARC deliverability, tech stack and subdomains from CT logs.
