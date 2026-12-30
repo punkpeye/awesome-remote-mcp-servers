@@ -5585,7 +5585,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search current job vacancies in the Turks and Caicos Islands, with links to the job page and the official advert.
 - [TenderDispatch](https://tenderdispatch.com/mcp/) `https://tenderdispatch.com/mcp`
   [![TenderDispatch MCP connector](https://glama.ai/mcp/connectors/com.tenderdispatch/tenders/badges/score.svg)](https://glama.ai/mcp/connectors/com.tenderdispatch/tenders)
-  🔓 - Search open EU & UK public IT tenders and get a Bid/Watch/Skip call against your company profile.
+  🔓 - Search open EU & UK public IT tenders, with key facts and official links. Free, no account.
 - [TerraLab MCP](https://terra-lab.ai/mcp) `https://mcp.terra-lab.ai/mcp`
   [![TerraLab MCP connector](https://glama.ai/mcp/connectors/ai.terra-lab/terralab/badges/score.svg)](https://glama.ai/mcp/connectors/ai.terra-lab/terralab)
   🔓 - Extract open map data, convert GIS files and coordinates, and retrieve elevation and French cadastral parcels.
