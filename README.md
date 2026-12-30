@@ -4329,7 +4329,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Query end-of-life and shutdown dates for cloud runtimes, databases, SDKs, and AI models.
 - [AlignmentApps MCP Watch](https://alignmentapps.com/products/mcp-watch/) `https://alignmentapps.com/mcp/mcp-watch`
   [![AlignmentApps MCP Watch MCP connector](https://glama.ai/mcp/connectors/com.alignmentapps/mcp-watch/badges/score.svg)](https://glama.ai/mcp/connectors/com.alignmentapps/mcp-watch)
-  🔐 - Inspect remote MCP server health, tool-schema drift, and prompt-injection changes.
+  🔑 - Inspect remote MCP server health, tool-schema drift, and prompt-injection changes.
 - [AlignmentApps Vendor Status Alerts](https://alignmentapps.com/products/vendor-status-alerts/) `https://alignmentapps.com/mcp/vendor-status-alerts`
   [![AlignmentApps Vendor Status Alerts MCP connector](https://glama.ai/mcp/connectors/com.alignmentapps/vendor-status-alerts/badges/score.svg)](https://glama.ai/mcp/connectors/com.alignmentapps/vendor-status-alerts)
   🔐 - Read live outage status and account watchlists across 115 cloud, AI, and SaaS vendor status pages.
@@ -5693,10 +5693,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Gate for AI agent steps: ALLOW or DENY before a step runs, sealed into signed receipts that verify offline.
 - [AlignmentApps DNS & DMARC Watch](https://alignmentapps.com/products/dns-dmarc-watch/) `https://alignmentapps.com/mcp/dns-dmarc-watch`
   [![AlignmentApps DNS & DMARC Watch MCP connector](https://glama.ai/mcp/connectors/com.alignmentapps/dns-dmarc-watch/badges/score.svg)](https://glama.ai/mcp/connectors/com.alignmentapps/dns-dmarc-watch)
-  🔐 - Audit SPF 10-lookup limits, DMARC policies, DKIM selectors, CAA rules, and monitored DNS drift.
+  🔑 - Audit SPF 10-lookup limits, DMARC policies, DKIM selectors, CAA rules, and monitored DNS drift.
 - [AlignmentApps SAML & OIDC Cert Watch](https://alignmentapps.com/products/saml-cert-watch/) `https://alignmentapps.com/mcp/saml-cert-watch`
   [![AlignmentApps SAML & OIDC Cert Watch MCP connector](https://glama.ai/mcp/connectors/com.alignmentapps/saml-cert-watch/badges/score.svg)](https://glama.ai/mcp/connectors/com.alignmentapps/saml-cert-watch)
-  🔐 - Inspect SAML 2.0 metadata and OIDC JWKS signing certificate expirations and key rotations.
+  🔑 - Inspect SAML 2.0 metadata and OIDC JWKS signing certificate expirations and key rotations.
 - [APIR Agent Verification](https://apir.ai/developers) `https://apir.ai/api/mcp`
   [![APIR Agent Verification MCP connector](https://glama.ai/mcp/connectors/ai.apir/verify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.apir/verify)
   🔓 - Verify an AI agent's signed credential and the human mandate behind it; keys are public for offline checks.
