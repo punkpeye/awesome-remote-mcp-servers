@@ -77,6 +77,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 * 🌾 - [Agriculture](#agriculture)
 * 🎨 - [Art & Design](#art--design)
 * 🌐 - [Browser Automation](#browser-automation)
+* 🧸 - [Childcare](#childcare)
 * ☁️ - [Cloud Platforms](#cloud-platforms)
 * 💬 - [Communication](#communication)
 * 📝 - [Content Management](#content-management)
@@ -701,6 +702,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ViewportWitness](https://qa.honeygate.app) `https://qa.honeygate.app/mcp`
   [![ViewportWitness MCP connector](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness)
   🔓 - Paid browser QA across three viewports: screenshots, accessibility checks and baseline diffs.
+
+### 🧸 <a name="childcare"></a>Childcare
+
+- [Childcare Licensing and Inspection Intelligence](https://childcare-mcp.jzeichner.workers.dev/) `https://childcare-mcp.jzeichner.workers.dev/mcp`
+  [![Childcare Licensing and Inspection Intelligence MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/childcare-intel/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/childcare-intel)
+  🔓 - Childcare licensing and inspection data for New York and Delaware: status changes, violations and expiry alerts.
 
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
@@ -1778,6 +1785,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [A2ABulk Wholesale](https://a2abulk.com) `https://a2abulk.com/mcp`
   [![A2ABulk Wholesale MCP connector](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp)
   🔓 - Search 80+ factory master-carton wholesale lots, compare 4PX DDP freight, lock 72h quotes and issue Proforma Invoices.
+- [Agent Commerce Verification](https://commerce-verify-mcp.jzeichner.workers.dev/) `https://commerce-verify-mcp.jzeichner.workers.dev/mcp`
+  [![Agent Commerce Verification MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/commerce-verify/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/commerce-verify)
+  🔓 - Live price verification for paid agent APIs, with signed MATCH and DRIFT attestations.
 - [AgentXray](https://agentxray.ai) `https://agentxray.ai/api/mcp`
   [![AgentXray MCP connector](https://glama.ai/mcp/connectors/ai.agentxray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentxray/mcp)
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
@@ -1811,6 +1821,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BirkinBagStock](https://birkinbagstock.com) `https://birkinbagstock.com/mcp`
   [![BirkinBagStock MCP connector](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp)
   🔓 - Independent Hermès resale index: inventory, market prices, auction calendar and results.
+- [Bookstorez](https://bookstorez.io/connect-ai) `https://bookstorez.io/api/mcp`
+  [![Bookstorez MCP connector](https://glama.ai/mcp/connectors/io.bookstorez/bookstorez/badges/score.svg)](https://glama.ai/mcp/connectors/io.bookstorez/bookstorez)
+  🔐 - Write an ebook with your AI, get a designed PDF with a cover, and find it waiting as a draft in your own shop.
 - [Cambridge China Bridge](https://camchinabridge.co.uk) `https://camchinabridge.co.uk/mcp`
   [![Cambridge China Bridge MCP connector](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing)
   🔓 - UK import duty, landed cost, anti-dumping and UK compliance checks for goods from China, plus CNY and freight planning.
@@ -3173,6 +3186,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RegPulse Compliance Oracle](https://www.reg-bot.ai/developers) `https://www.reg-bot.ai/api/mcp`
   [![RegPulse Compliance Oracle MCP connector](https://glama.ai/mcp/connectors/ai.reg-bot/compliance-oracle/badges/score.svg)](https://glama.ai/mcp/connectors/ai.reg-bot/compliance-oracle)
   🔓 - Read-only US food license data: verified state food rules, Florida license lookup and renewal dates.
+- [Restaurant Chain Inspection Risk](https://restaurant-risk-mcp.jzeichner.workers.dev/) `https://restaurant-risk-mcp.jzeichner.workers.dev/mcp`
+  [![Restaurant Chain Inspection Risk MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/restaurant-risk/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/restaurant-risk)
+  🔓 - Restaurant chain inspection risk: worst-first locations, native grades and alerts.
 - [RestaurantDoctorAI Profit Check](https://restaurantdoctorai.com/ai-assistants) `https://restaurantdoctorai.com/api/mcp`
   [![RestaurantDoctorAI Profit Check MCP connector](https://glama.ai/mcp/connectors/com.restaurantdoctorai/profit-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.restaurantdoctorai/profit-check)
   🔓 - Free 12-question restaurant profit check that returns a grade and the biggest money leak.
@@ -3224,6 +3240,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Foundplay](https://foundplay.io/connect) `https://foundplay.io/mcp`
   [![Foundplay MCP connector](https://glama.ai/mcp/connectors/io.foundplay/foundplay/badges/score.svg)](https://glama.ai/mcp/connectors/io.foundplay/foundplay)
   🔓 - Search free indie browser games by genre, phone support or multiplayer, with a link to each game's page.
+- [Game Deals and Price History](https://game-deals-mcp.jzeichner.workers.dev/) `https://game-deals-mcp.jzeichner.workers.dev/mcp`
+  [![Game Deals and Price History MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/game-deals/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/game-deals)
+  🔓 - Live PC game deals judged against the historical low, with store offers and verdicts.
 - [gamecollecting.app](https://gamecollecting.app/ai) `https://gamecollecting.app/mcp`
   [![gamecollecting.app MCP connector](https://glama.ai/mcp/connectors/app.gamecollecting/price-guide/badges/score.svg)](https://glama.ai/mcp/connectors/app.gamecollecting/price-guide)
   🔓 - Accurate price guides and valuations for over 100,000 games and 190,000 editions, from completed sales.
@@ -3389,6 +3408,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
+  [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
+  🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -3675,6 +3697,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Claim Done](https://claimdone.com.au/connect-your-ai-assistant/) `https://claimdone.com.au/mcp`
   [![Claim Done MCP connector](https://glama.ai/mcp/connectors/au.com.claimdone/claimdone/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.claimdone/claimdone)
   🔓 - Drafts Australian letters of demand, tribunal applications and notices, and returns a payment link. Not a law firm.
+- [Class Action Hero](https://mcp.classactionhero.app) `https://mcp.classactionhero.app/mcp`
+  [![Class Action Hero MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/mcp)
+  🔓 - Open U.S. class action settlements: deadlines, funds, eligibility and proof requirements.
 - [ClevSec EU compliance](https://clevsec.one/mcp/) `https://mcp.clevsec.one/mcp`
   [![ClevSec EU compliance MCP connector](https://glama.ai/mcp/connectors/one.clevsec/eu-compliance/badges/score.svg)](https://glama.ai/mcp/connectors/one.clevsec/eu-compliance)
   🔓 - Rule-based NIS2, DORA, GDPR and Cyber Resilience Act checks, with the legal sources for every answer.
@@ -4907,6 +4932,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dominick Prevete: Instant Fix-and-Flip Term Sheet](https://dominickprevete.com/fix-and-flip-loans#connect) `https://dominickprevete.com/api/mcp/fix-and-flip`
   [![Dominick Prevete: Instant Fix-and-Flip Term Sheet MCP connector](https://glama.ai/mcp/connectors/com.dominickprevete/instant-fix-and-flip-term-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.dominickprevete/instant-fix-and-flip-term-sheet)
   🔓 - Written fix-and-flip term sheets by email for business-purpose loans to buy and renovate 1-4 unit investment property.
+- [Down Payment Assistance Matching](https://dpa-mcp.jzeichner.workers.dev/) `https://dpa-mcp.jzeichner.workers.dev/mcp`
+  [![Down Payment Assistance Matching MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/dpa-match/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/dpa-match)
+  🔓 - Matches buyers to published down payment assistance programs by state; data only, no lending advice.
 - [Dubai Data](https://datadubai.ae/mcp/) `https://mcp.datadubai.ae/mcp`
   [![Dubai Data MCP connector](https://glama.ai/mcp/connectors/ae.datadubai/dubai-real-estate/badges/score.svg)](https://glama.ai/mcp/connectors/ae.datadubai/dubai-real-estate)
   🔓 - Dubai property statistics from Land Department open data: prices, rents, yields, sales by area, project and developer.
@@ -4978,6 +5006,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NebenkostenPro](https://nebenkostenpro.de/mcp) `https://nebenkostenpro.de/mcp`
   [![NebenkostenPro MCP connector](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten/badges/score.svg)](https://glama.ai/mcp/connectors/de.nebenkostenpro/nebenkosten)
   🔓 - German utility costs for 400 cities, property tax rates, housing benefit levels and utility bill deadlines.
+- [Permits and Building Code Intelligence](https://permits-mcp.jzeichner.workers.dev/) `https://permits-mcp.jzeichner.workers.dev/mcp`
+  [![Permits and Building Code Intelligence MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/permits/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/permits)
+  🔓 - Permit history and inspection status for Chicago, New York City and Austin.
 - [Pillr](https://pillr.fr/mcp) `https://pillr.fr/api/mcp`
   [![Pillr MCP connector](https://glama.ai/mcp/connectors/fr.pillr/pillr/badges/score.svg)](https://glama.ai/mcp/connectors/fr.pillr/pillr)
   🔓 - French property data: price per m² by municipality, local market summary and planning permit requirements.
@@ -5375,6 +5406,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GovContractScout](https://scout.govbidportals.com) `https://scout.govbidportals.com/mcp`
   [![GovContractScout MCP connector](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout/badges/score.svg)](https://glama.ai/mcp/connectors/com.govbidportals.scout/gov-contract-scout)
   🔐 - Search US state & local government contracts, NAICS codes, and AI match scoring via OAuth 2.1.
+- [Granary Data](https://granary-mcp.jzeichner.workers.dev/) `https://granary-mcp.jzeichner.workers.dev/mcp`
+  [![Granary Data MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/granary/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/granary)
+  🔓 - Catalog of joined public-records datasets and priced joins, with free read-only tools.
 - [Headcount Labs](https://headcountlabs.com/mcp/) `https://api.headcountlabs.com/mcp/public`
   [![Headcount Labs MCP connector](https://glama.ai/mcp/connectors/com.headcountlabs/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.headcountlabs/jobs)
   🔓 - Search and count 8 million+ open jobs from employer career sites, with published pay and a link to each posting.
@@ -5408,6 +5442,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jsonify](https://jsonify.com) `https://factory.jsonify.com/mcp`
   [![Jsonify MCP connector](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify)
   🔐 - Collect web data, manage pipelines, query datasets, and explore dashboards with Jsonify.
+- [License Roster Monitoring](https://license-roster-mcp.jzeichner.workers.dev/) `https://license-roster-mcp.jzeichner.workers.dev/mcp`
+  [![License Roster Monitoring MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/license-roster/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/license-roster)
+  🔓 - Roster-scale license monitoring with batch verdicts over live Texas, Colorado and Connecticut board data.
 - [LightRay](https://www.lightray.ai/claude?ref=AR) `https://app.lightray.ai/mcp`
   [![LightRay MCP connector](https://glama.ai/mcp/connectors/ai.lightray/lightray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lightray/lightray)
   🔓 - Company report on who owns and runs a company, its filings, court matters and press.
@@ -5598,6 +5635,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [tgden](https://tgden.com) `https://tgden.com/api/mcp`
   [![tgden MCP connector](https://glama.ai/mcp/connectors/io.github.JustJuice55/telegram-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.JustJuice55/telegram-catalog)
   🔓 - Search Telegram's public catalog of channels, group chats and bots with live stats, categories and recent posts.
+- [The Enshitification Almanac](https://almanac-mcp.jzeichner.workers.dev/) `https://almanac-mcp.jzeichner.workers.dev/mcp`
+  [![The Enshitification Almanac MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/almanac/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/almanac)
+  🔓 - Scored company profiles, enshittification stages, incidents, and the method codebook.
 - [Tollkit](https://tollkit.dev) `https://api.tollkit.dev/mcp`
   [![Tollkit MCP connector](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract)
   🔓 - Web pages and PDFs read in a real browser, token checks, SEC and US data; x402 pay-per-call, 3 free calls a day.
@@ -5613,6 +5653,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TrustyData](https://trustydata.fr/usecases/mcp-qualite-donnees) `https://mcp.trustydata.app/mcp`
   [![TrustyData MCP connector](https://glama.ai/mcp/connectors/app.trustydata/trustydata/badges/score.svg)](https://glama.ai/mcp/connectors/app.trustydata/trustydata)
   🔓 - Verify French addresses against the BAN registry, search Sirene companies and compute road routes.
+- [UK Companies House](https://uk-companies-mcp.jzeichner.workers.dev/) `https://uk-companies-mcp.jzeichner.workers.dev/mcp`
+  [![UK Companies House MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/uk-companies/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/uk-companies)
+  🔓 - UK Companies House register: company search, profiles, active PSCs and control-chain tracing.
 - [Unique Domains](https://unique.domains/api/mcp) `https://mcp.unique.domains/mcp`
   [![Unique Domains MCP connector](https://glama.ai/mcp/connectors/domains.unique/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/domains.unique/mcp-server)
   🔓 - Is a domain name taken, what nine registrars charge for it, and its renewal traps, from 37 million names read daily.
@@ -6160,6 +6203,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Coach MCP](https://www.iamcoach.ai/mcp) `https://mcp.iamcoach.ai`
   [![Coach MCP connector](https://glama.ai/mcp/connectors/ai.iamcoach.mcp/coach-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.iamcoach.mcp/coach-mcp)
   🔐 - Read your endurance training data, recovery metrics and plan, and move workouts or log injuries from your assistant.
+- [DFS Collective](https://dfs-mcp.jzeichner.workers.dev/docs) `https://dfs-mcp.jzeichner.workers.dev/mcp`
+  [![DFS Collective MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/dfs/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/dfs)
+  🔓 - Daily fantasy sports promos and state legality for 51 platforms; some links earn a commission.
 - [FootballGPT](https://footballgpt.co/chatgpt) `https://footballgpt.co/api/mcp/stream`
   [![FootballGPT MCP connector](https://glama.ai/mcp/connectors/co.footballgpt/footballgpt/badges/score.svg)](https://glama.ai/mcp/connectors/co.footballgpt/footballgpt)
   🔐 - Football coaching advice, session plans and animated practices, using your FootballGPT coaching profile.
@@ -6857,6 +6903,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LifeVerse Product Discovery](https://lifeverse.gufreelancer.com/mcp) `https://lifeverse.gufreelancer.com/api/mcp?source=mcp-directory`
   [![LifeVerse Product Discovery MCP connector](https://glama.ai/mcp/connectors/com.gufreelancer.lifeverse/public-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.gufreelancer.lifeverse/public-catalog)
   🔓 - Discover, search and recommend eleven ready-to-use LifeVerse AI products and interactive experiences.
+- [Local Services Agent Layer](https://local-services-mcp.jzeichner.workers.dev/) `https://local-services-mcp.jzeichner.workers.dev/mcp`
+  [![Local Services Agent Layer MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/local-services/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/local-services)
+  🔓 - Austin, Texas home services for agents: 98 real businesses, hours, quotes, triage and contractor checks.
 - [Muslim Prayer Reminder MCP](https://tareq7.github.io/muslim-prayer-mcp/) `https://muslim-prayer-mcp.najetareqz.workers.dev/mcp`
   [![Muslim Prayer Reminder MCP connector](https://glama.ai/mcp/connectors/io.github.tareq7/muslim-prayer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tareq7/muslim-prayer-mcp)
   🔓 - Computes Muslim prayer times by location and regional method, with daily timetables and next-prayer countdowns.
@@ -6875,6 +6924,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Private SuperIntelligence](https://privatesuperintelligence.si) `https://privatesuperintelligence.si/mcp`
   [![Private SuperIntelligence MCP connector](https://glama.ai/mcp/connectors/si.privatesuperintelligence/private-superintelligence/badges/score.svg)](https://glama.ai/mcp/connectors/si.privatesuperintelligence/private-superintelligence)
   🔓 - Read about Private SuperIntelligence, a private AI concierge, search its guides and join the waitlist.
+- [Product Recall Watch](https://recall-watch-mcp.jzeichner.workers.dev/) `https://recall-watch-mcp.jzeichner.workers.dev/mcp`
+  [![Product Recall Watch MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/recall-watch/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/recall-watch)
+  🔓 - Checks whether a product is under recall across FDA, CPSC and NHTSA data, with watches and alerts.
 - [RemoveDuplicates.org](https://removeduplicates.org/) `https://removeduplicates.org/mcp`
   [![RemoveDuplicates.org MCP connector](https://glama.ai/mcp/connectors/org.removeduplicates/remove-duplicatesorg/badges/score.svg)](https://glama.ai/mcp/connectors/org.removeduplicates/remove-duplicatesorg)
   🔓 - Remove duplicate lines or CSV/TSV rows; stateless, text is never stored.
