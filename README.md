@@ -2410,6 +2410,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cleave for Agents](https://cleave.fi/docs/agents) `https://api.cleave.fi/mcp`
   [![Cleave for Agents MCP connector](https://glama.ai/mcp/connectors/fi.cleave/swap/badges/score.svg)](https://glama.ai/mcp/connectors/fi.cleave/swap)
   🔓 - Plans split token swaps, cross-chain swaps and gas top-ups on 6 EVM chains as unsigned calls.
+- [CoinPaprika](https://docs.coinpaprika.com/mcp-introduction) `https://mcp.coinpaprika.com/streamable-http`
+  [![CoinPaprika MCP connector](https://glama.ai/mcp/connectors/com.coinpaprika.mcp/coin-paprika/badges/score.svg)](https://glama.ai/mcp/connectors/com.coinpaprika.mcp/coin-paprika)
+  🔓 - Prices, market caps, exchanges, trading pairs and price history for 12,000+ cryptocurrencies.
 - [Coldpine](https://coldpine.io/developers) `https://coldpine.io/api/mcp`
   [![Coldpine MCP connector](https://glama.ai/mcp/connectors/io.coldpine/congress-disclosures/badges/score.svg)](https://glama.ai/mcp/connectors/io.coldpine/congress-disclosures)
   🔓 - US congressional stock trades parsed from House and Senate STOCK Act filings: members, stocks, filings and filing lag.
@@ -2476,6 +2479,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DeepLedger](https://deepledger.ai) `https://mcp.deepledger.ai/mcp`
   [![DeepLedger MCP connector](https://glama.ai/mcp/connectors/ai.deepledger/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deepledger/mcp)
   🔐 - AI accountant for QuickBooks: record transactions, run reports, manage AR/AP and close the month.
+- [DexPaprika](https://docs.dexpaprika.com/ai-integration/hosted-mcp-server) `https://mcp.dexpaprika.com/streamable-http`
+  [![DexPaprika MCP connector](https://glama.ai/mcp/connectors/com.dexpaprika.mcp/dex-paprika/badges/score.svg)](https://glama.ai/mcp/connectors/com.dexpaprika.mcp/dex-paprika)
+  🔓 - DEX pools, token prices, OHLCV candles and token search across 30+ blockchains.
 - [Dexra](https://dexra.dev) `https://api.dexra.dev/mcp`
   [![Dexra MCP connector](https://glama.ai/mcp/connectors/dev.dexra/dexra/badges/score.svg)](https://glama.ai/mcp/connectors/dev.dexra/dexra)
   🔓 - Solana token, launch, wallet, pool, perp and swap checks with ok/caution/avoid verdicts; USDC per call via x402.
