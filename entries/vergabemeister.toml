@@ -1,0 +1,10 @@
+name = "VergabeMeister"
+vendor = "KI Katapult"
+endpoint = "https://mcp.vergabemeister.de/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/krautdawg/vergabemeister-plugin"
+category = "business"
+blurb = "Finds German and EU public tenders, checks company fit, and tracks bid requirements, deadlines and documents."
+official = true
+maintainer = false
