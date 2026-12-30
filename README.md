@@ -1565,6 +1565,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Runs accessibility, contrast and design-token audits on any URL and files QA issues in OverlayQA.
 - [PartReel](https://partreel.com) `https://mcp.partreel.com/mcp`
   🔓 - Search and fetch 21k+ verified KiCad parts with symbol, footprint and 3D model for PCB design; CC-BY-4.0.
+- [PCB Parts](https://pcbparts.dev) `https://pcbparts.dev/mcp`
+  [![PCB Parts MCP connector](https://glama.ai/mcp/connectors/dev.pcbparts/pcbparts/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pcbparts/pcbparts)
+  🔓 - Search electronic parts by spec and check live stock and prices at JLCPCB, Mouser and DigiKey.
 - [PCBEditor](https://pcbeditor.com/mcp) `https://mcp.pcbeditor.com/mcp`
   [![PCBEditor MCP connector](https://glama.ai/mcp/connectors/com.pcbeditor/pcbeditor/badges/score.svg)](https://glama.ai/mcp/connectors/com.pcbeditor/pcbeditor)
   🔐 - Design, route, design-rule check and export manufacturable PCBs (Gerber, KiCad) from a plain-language description.
