@@ -4447,6 +4447,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zetlyn](https://zetlyn.com) `https://zetlyn.com/mcp`
   [![Zetlyn MCP connector](https://glama.ai/mcp/connectors/com.zetlyn/zetlyn/badges/score.svg)](https://glama.ai/mcp/connectors/com.zetlyn/zetlyn)
   🔐 - Watch a place on a web page or a whole page; get told when it changes or when a price or text condition is met.
+- [Zondup](https://zondup.ru/en/) `https://zondup.ru/mcp`
+  [![Zondup Monitoring MCP connector](https://glama.ai/mcp/connectors/ru.zondup/zondup-monitoring/badges/score.svg)](https://glama.ai/mcp/connectors/ru.zondup/zondup-monitoring)
+  🔓 - Push Prometheus metrics, query PromQL, build mobile dashboards, and manage Web Push & Telegram alerts via guest API.
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
