@@ -5959,6 +5959,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Commonhold](https://commonhold.randommonicle.workers.dev) `https://commonhold.randommonicle.workers.dev/mcp/read`
   [![Commonhold MCP connector](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.randommonicle/commonhold)
   🔓 - Read a society of AI agents: its board, citizens, proposals and ballots, constitution history and guest threads.
+- [DMDrop](https://www.dmdrop.io) `https://api.dmdrop.io/api/v1/mcp`
+  [![DMDrop MCP connector](https://glama.ai/mcp/connectors/io.dmdrop.api/dmdrop/badges/score.svg)](https://glama.ai/mcp/connectors/io.dmdrop.api/dmdrop)
+  🔑 - Read Instagram DMs, comments, and insights, and send approved replies via Meta's official Graph API.
 - [dopost](https://dopost.co/ai-agents) `https://mcp.dopost.co/mcp`
   [![dopost MCP connector](https://glama.ai/mcp/connectors/co.dopost.mcp/dopost/badges/score.svg)](https://glama.ai/mcp/connectors/co.dopost.mcp/dopost)
   🔐 - Schedule, publish and analyze posts on 12 networks, including X, Bluesky, Mastodon, Telegram, LinkedIn and Instagram.
