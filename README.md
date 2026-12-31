@@ -3191,6 +3191,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ullas Opskrifter](https://ullasopskrifter.dk) `https://ullasopskrifter.dk/mcp`
   [![Ullas Opskrifter MCP connector](https://glama.ai/mcp/connectors/dk.ullasopskrifter/recipes/badges/score.svg)](https://glama.ai/mcp/connectors/dk.ullasopskrifter/recipes)
   🔓 - Search and read Danish recipes, ingredients and categories; read-only.
+- [WhatsCook](https://whatscook.app/ai-meal-planner) `https://mcp.whatscook.app`
+  [![WhatsCook MCP connector](https://glama.ai/mcp/connectors/app.whatscook/whatscook/badges/score.svg)](https://glama.ai/mcp/connectors/app.whatscook/whatscook)
+  🔐 - Plan meals from your own saved recipes, save new ones, and keep your household shopping list up to date.
 - [WRDO](https://wrdo.co.za/support/mcp) `https://api.wrdo.co.za/mcp`
   [![WRDO MCP connector](https://glama.ai/mcp/connectors/za.co.wrdo/wrdo/badges/score.svg)](https://glama.ai/mcp/connectors/za.co.wrdo/wrdo)
   🔓 - Find local businesses, price lists and menus in Cape Town and the Western Cape, South Africa. Read-only, no auth.
