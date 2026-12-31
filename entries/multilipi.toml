@@ -1,0 +1,10 @@
+name = "MultiLipi"
+vendor = "MultiLipi"
+endpoint = "https://dashboard-mcp.multilipi.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/DOCTUNES-AUDIOTECH-PRIVATE-LIMITED/multilipi-claude-plugin"
+category = "design"
+blurb = "Manages website translation, glossaries, exclusions, credits, and multilingual SEO/GEO analytics."
+official = true
+maintainer = false
