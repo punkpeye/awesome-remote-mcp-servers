@@ -4649,6 +4649,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Soundza](https://soundza.com/developers) `https://mcp.soundza.com/mcp/oauth`
   [![Soundza MCP connector](https://glama.ai/mcp/connectors/com.soundza/soundza/badges/score.svg)](https://glama.ai/mcp/connectors/com.soundza/soundza)
   🔐 - Search and download free sound effects, music and ambience, with rich metadata and previews.
+- [StreamRank](https://streamrank.io/docs) `https://streamrank.io/mcp`
+  [![StreamRank MCP connector](https://glama.ai/mcp/connectors/io.streamrank/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.streamrank/mcp)
+  🔐 - Daily Top 10 movies and shows on Netflix, Prime Video, Disney+ and more by country, with history and trending titles.
 - [StudioSphere Pulse](https://pulse.studiosphere.space) `https://mcp.studiosphere.space/mcp`
   [![StudioSphere Pulse MCP connector](https://glama.ai/mcp/connectors/space.studiosphere/pulse/badges/score.svg)](https://glama.ai/mcp/connectors/space.studiosphere/pulse)
   🔓 - Audio analysis for authorized public URLs: BPM, musical key, and waveform peaks.
