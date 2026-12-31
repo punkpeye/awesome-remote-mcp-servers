@@ -2741,7 +2741,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![MiningBridge Intelligence MCP connector](https://glama.ai/mcp/connectors/in.miningbridge/intel/badges/score.svg)](https://glama.ai/mcp/connectors/in.miningbridge/intel)
   🔐 - Critical minerals and rare earths: supply risk, trade flows, export controls, counterparties and patent R&D.
 - [MintRisk](https://mintrisk.netlify.app) `https://mintrisk.netlify.app/mcp`
-  [![MintRisk MCP connector](https://glama.ai/mcp/connectors/app.netlify.mintrisk/mint-risk/badges/score.svg)](https://glama.ai/mcp/connectors/app.netlify.mintrisk/mint-risk)
+  [![MintRisk MCP connector](https://glama.ai/mcp/connectors/io.github.indieeduck/mintrisk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.indieeduck/mintrisk)
   🔓 - Solana token risk JSON: authorities, Token-2022 extensions, holders, liquidity, 0-100 score.
 - [MoltNode by Chord](https://moltnode.ag) `https://moltnode.ag/mcp`
   [![MoltNode by Chord MCP connector](https://glama.ai/mcp/connectors/ag.moltnode/molt-node-by-chord/badges/score.svg)](https://glama.ai/mcp/connectors/ag.moltnode/molt-node-by-chord)
