@@ -5664,6 +5664,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
+- [Actual Armor](https://actualarmor.com) `https://chat.actualarmor.com/v1/mcp`
+  [![Actual Armor MCP connector](https://glama.ai/mcp/connectors/io.github.actual-armor/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.actual-armor/mcp)
+  🔐 - Cybersecurity and OSINT checks of domains, mail, incidents, companies and claims, with a source for each finding.
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
