@@ -1,0 +1,9 @@
+name = "Frontrunner Jobs"
+vendor = "Frontrunner Jobs"
+endpoint = "https://jobsfrontrunner.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://jobsfrontrunner.com/developers"
+category = "search"
+blurb = "Searches open jobs by role, place, pay and remote work, and reads one job in full. Signing in adds a person's own matches."
+official = true
