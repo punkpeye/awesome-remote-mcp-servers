@@ -2909,6 +2909,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SNACS](https://snacs.trade/api) `https://mcp.snacs.trade`
   [![SNACS MCP connector](https://glama.ai/mcp/connectors/trade.snacs.mcp/snacstrade/badges/score.svg)](https://glama.ai/mcp/connectors/trade.snacs.mcp/snacstrade)
   🔐 - Point-in-time SEC filings, dilution forensics, market data and fundamentals for US equities.
+- [SNIPERP](https://sniperp.com) `https://sniperp.com/mcp`
+  [![SNIPERP MCP connector](https://glama.ai/mcp/connectors/io.github.shadowsync8-oss/sniperp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shadowsync8-oss/sniperp)
+  🔐 - Live crypto perp microstructure on 7 exchanges: depth, order flow and costs; draws answers on the user's chart.
 - [SnowSignals TrendVane](https://snowsignals.io) `https://snowsignals.io/mcp`
   [![SnowSignals TrendVane MCP connector](https://glama.ai/mcp/connectors/io.snowsignals/snowsignals/badges/score.svg)](https://glama.ai/mcp/connectors/io.snowsignals/snowsignals)
   🔓 - Market-phase state per currency across timeframes (not trade signals); free phase stats, metered live reads.
