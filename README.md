@@ -5838,6 +5838,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Phishunt](https://phishunt.io) `https://mcp.phishunt.io/`
   [![Phishunt MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/phishunt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/phishunt)
   🔓 - Public phishing-domain feed: check a domain, search detections by brand, and pivot on campaigns and certs.
+- [PQCGuard x402](https://pqcguard.psyverse.fun) `https://pqcguard.psyverse.fun/mcp`
+  [![PQCGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/pqcguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/pqcguard-x402)
+  🔓 - Zero-dependency NIST IR 8547 / CNSA 2.0 post-quantum cryptography readiness auditor, live TLS `X25519MLKEM768` hybrid KEX probe, and CycloneDX 1.6 CBOM generator.
 - [Preflight](https://preflight.allthepossibles.com) `https://preflight.allthepossibles.com/mcp`
   [![Preflight MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/preflight/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/preflight)
   🔓 - Scans an MCP server for security gaps before your agent connects.
@@ -5890,6 +5893,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Solana Pulse](https://solana-pulse-gateway-1021990235790.us-central1.run.app) `https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp`
   [![Solana Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway)
   🔓 - Safety checks for AI agents on Solana: transaction preflight, intent matching and token safety verdicts.
+- [TagGuard x402](https://tagguard.psyverse.fun) `https://tagguard.psyverse.fun/mcp`
+  [![TagGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tagguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tagguard-x402)
+  🔓 - Zero-dependency California AB 853, SB 942 & SB 1000 AI image provenance (`C2PA`/`IPTC`/`XMP`) auditor, Sharp/FFmpeg strip detector, and 1px PNG/JPEG/SVG polyglot skimmer firewall.
 - [TamingDNS](https://tamingdns.com/mcp) `https://tamingdns.com/mcp`
   [![TamingDNS MCP connector](https://glama.ai/mcp/connectors/com.tamingdns/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tamingdns/mcp)
   🔓 - Checks SPF, DKIM, DMARC, MX, MTA-STS, TLS-RPT, BIMI, DANE and DNSSEC, and analyses email headers.
@@ -6239,6 +6245,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Canopy by Copp Oak](https://coppoak.com/canopy/) `https://mcp.coppoak.com/mcp/public`
   [![Canopy by Copp Oak MCP connector](https://glama.ai/mcp/connectors/com.coppoak/canopy/badges/score.svg)](https://glama.ai/mcp/connectors/com.coppoak/canopy)
   🔓 - Book local HVAC and plumbing services: check bookable shops, see live availability, and book, reschedule or cancel.
+- [DeskMint x402](https://deskmint.psyverse.fun) `https://deskmint.psyverse.fun/mcp`
+  [![DeskMint x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/deskmint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/deskmint-x402)
+  🔓 - Zero-dependency Zendesk, Intercom Fin & Freshdesk seat-bloat FinOps auditor, HMAC `user_hash` impersonation guard, and MIT self-hosted CeDesk migration planner.
 - [DevReply](https://devreply.com) `https://api.devreply.com/mcp`
   [![DevReply MCP connector](https://glama.ai/mcp/connectors/com.devreply/devreply/badges/score.svg)](https://glama.ai/mcp/connectors/com.devreply/devreply)
   🔐 - Read, triage and answer the users of your mobile and web apps from their in-app support chat.
