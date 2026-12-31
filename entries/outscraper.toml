@@ -1,0 +1,10 @@
+name = "Outscraper"
+vendor = "Outscraper"
+endpoint = "https://api.outscraper.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://mcp.outscraper.com/"
+category = "search"
+blurb = "Searches business listings, extracts Google Maps places and reviews, and enriches company data."
+official = true
+maintainer = false
