@@ -5664,6 +5664,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔒 <a name="security"></a>Security
 
+- [RLSGuard x402](https://rlsguard.psyverse.fun) `https://rlsguard.psyverse.fun/mcp`
+  [![RLSGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/rlsguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/rlsguard-x402)
+  🔓 - Zero-DB 10-rule Postgres & Supabase Row-Level Security (RLS), `SECURITY DEFINER` RPC & multi-tenant policy firewall, SQL hardener & CI gate.
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
