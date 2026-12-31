@@ -5123,6 +5123,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FERS: structural finite-element analysis](https://ferscloud.com/mcp) `https://ferscloud.com/api/mcp`
   [![FERS: structural finite-element analysis MCP connector](https://glama.ai/mcp/connectors/com.ferscloud/fers/badges/score.svg)](https://glama.ai/mcp/connectors/com.ferscloud/fers)
   🔐 - Builds and checks structural FE models (beams, frames, trusses, plates, Eurocode 3) that solve in your browser.
+- [IC50 Calculator (4PL)](https://ic50.jarbaslabs.dev/) `https://ic50.jarbaslabs.dev/mcp`
+  [![IC50 Calculator (4PL) MCP connector](https://glama.ai/mcp/connectors/dev.jarbaslabs.ic50/ic50-calculator/badges/score.svg)](https://glama.ai/mcp/connectors/dev.jarbaslabs.ic50/ic50-calculator)
+  🔓 - Fit 4PL dose-response curves for IC50/EC50 with 95% CI, and interpolate ELISA samples from a standard curve.
 - [Ithy Research Library](https://ithy.com/connect) `https://ithy.com/mcp`
   [![Ithy Research Library MCP connector](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library/badges/score.svg)](https://glama.ai/mcp/connectors/com.ithy/ithy-research-library)
   🔓 - Search and read public AI-assisted articles with source links and original/revision dates; no login or generation.
