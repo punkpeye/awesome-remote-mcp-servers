@@ -3398,6 +3398,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [Causivo Brain](https://www.causivo.ai/brain/) `https://www.causivo.ai/api/brain/mcp`
+  [![Causivo Brain MCP connector](https://glama.ai/mcp/connectors/ai.causivo/brain/badges/score.svg)](https://glama.ai/mcp/connectors/ai.causivo/brain)
+  🔑 - Shared cross-agent memory, keyed truth, task handoffs, and preflight safety guardrails for coding agents.
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
