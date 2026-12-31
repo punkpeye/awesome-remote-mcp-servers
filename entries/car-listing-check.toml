@@ -1,0 +1,10 @@
+name = "Car Listing Check"
+vendor = "AI Car Video"
+endpoint = "https://mcp.aicarvideo.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/TRW123123/car-listing-check-mcp"
+category = "business"
+blurb = "Checks a dealer's used-car listing text and photo metadata for missing data and returns a 0-100 score with concrete fixes."
+official = true
+maintainer = false
