@@ -1,0 +1,9 @@
+name = "EazyReader"
+vendor = "EazyReader"
+endpoint = "https://eazyreader.ai/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://eazyreader.ai/agents/setup"
+category = "projects"
+blurb = "Shows Markdown in a reading view, makes an Open in EazyReader link, or publishes an unlisted link that expires."
+official = true
