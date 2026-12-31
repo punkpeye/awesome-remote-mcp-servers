@@ -140,7 +140,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Agent Nexus MCP connector](https://glama.ai/mcp/connectors/app.agentnexus/agent-nexus/badges/score.svg)](https://glama.ai/mcp/connectors/app.agentnexus/agent-nexus)
   🔓 - Registry of the APIs, MCP servers and CLIs agents call, with live health checks and reliability history.
 - [AgentPort.online](https://agentport.online) `https://gateway.agentport.online/mcp`
-  [![AgentPort.online MCP connector](https://glama.ai/mcp/connectors/io.github.shrz397/agentport/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shrz397/agentport)
+  [![AgentPort.online MCP connector](https://glama.ai/mcp/connectors/io.github.agentportonline/agentport/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.agentportonline/agentport)
   🔑 - Search 800+ live-verified MCP servers openly; call tools with a free key, health scores and audit receipts.
 - [Agent Stack Data](https://agentstackdata.com) `https://agentstackdata.com/mcp`
   [![Agent Stack Data MCP connector](https://glama.ai/mcp/connectors/com.agentstackdata/agentstack/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentstackdata/agentstack)
