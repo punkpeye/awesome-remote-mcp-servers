@@ -2809,6 +2809,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Polish Company Financials (Compabase)](https://compabase.com/docs/mcp/) `https://compabase.com/api/mcp/financials`
   [![Polish Company Financials (Compabase) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials)
   🔓 - Financial statements of Polish companies (KRS): revenue, profit, assets, industry rankings and sector benchmarks.
+- [PolicyWorks ATO Tax Invoice Checker](https://ato-invoice.policyworks.com.au/) `https://ato-invoice.policyworks.com.au/mcp`
+  [![PolicyWorks ATO Tax Invoice Checker MCP connector](https://glama.ai/mcp/connectors/au.com.policyworks/ato-tax-invoice-checker/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.policyworks/ato-tax-invoice-checker)
+  🔓 - Checks Australian tax invoice fields against ATO requirements and ABN rules.
+- [PolicyWorks Global Tax ID Validator](https://tax-id-api.steve-cc1.workers.dev/) `https://tax-id-api.steve-cc1.workers.dev/mcp`
+  [![PolicyWorks Global Tax ID Validator MCP connector](https://glama.ai/mcp/connectors/au.com.policyworks/tax-id-api/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.policyworks/tax-id-api)
+  🔓 - Checks business tax ID and company registration formats and checksums.
+- [PolicyWorks Peppol E-Invoice Validator](https://peppol.policyworks.com.au/) `https://peppol.policyworks.com.au/mcp`
+  [![PolicyWorks Peppol E-Invoice Validator MCP connector](https://glama.ai/mcp/connectors/au.com.policyworks/einvoice-qa-api/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.policyworks/einvoice-qa-api)
+  🔓 - Validates Peppol invoices, extracts summaries and generates UBL XML.
 - [PredixLab](https://predixlab.com) `https://api.predixlab.com/mcp/`
   [![PredixLab MCP connector](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab)
   🔐 - Daily US stock signals, screeners and options analysis over MCP. Read-only.
