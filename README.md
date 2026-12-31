@@ -2684,6 +2684,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Layerz](https://layerz.cc/for-agents) `https://layerz.cc/mcp`
   [![Layerz MCP connector](https://glama.ai/mcp/connectors/cc.layerz.app/layerz/badges/score.svg)](https://glama.ai/mcp/connectors/cc.layerz.app/layerz)
   🔐 - Build, version and audit structured financial models from your agent, and export them to Excel.
+- [LedgerTray](https://ledgertray.com/en/guides/mcp-accounting-agent) `https://api.ledgertray.com/api/mcp`
+  [![LedgerTray MCP connector](https://glama.ai/mcp/connectors/com.ledgertray/ledgertray/badges/score.svg)](https://glama.ai/mcp/connectors/com.ledgertray/ledgertray)
+  🔑 - Query receipts, multi-currency VAT summaries, and approve invoices stored in your Google Drive and Sheets.
 - [Ledgorithm](https://ledgorithm.com) `https://ledgorithm.com/api/mcp`
   [![Ledgorithm MCP connector](https://glama.ai/mcp/connectors/com.ledgorithm/ledgorithm/badges/score.svg)](https://glama.ai/mcp/connectors/com.ledgorithm/ledgorithm)
   🔐 - Double-entry accounting for small businesses and landlords: categorize bank lines, invoices, bills, and reports.
