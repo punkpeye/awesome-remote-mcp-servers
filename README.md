@@ -1494,6 +1494,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Launch Ready](https://uselaunchready.com) `https://uselaunchready.com/api/mcp`
   [![Launch Ready MCP connector](https://glama.ai/mcp/connectors/io.github.ochodigits/launch-ready/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ochodigits/launch-ready)
   🔐 - Deterministic pre-launch website QA: scan a URL, get a readiness score and launch blockers with evidence.
+- [LLM Token Pricing & Model Router](https://gabrielnino.com/finops-audit/#remote-mcp) `https://turingagentes.com/api/mcp/llm-pricing`
+  [![LLM Token Pricing & Model Router MCP connector](https://glama.ai/mcp/connectors/com.turingagentes/llm-token-pricing-router/badges/score.svg)](https://glama.ai/mcp/connectors/com.turingagentes/llm-token-pricing-router)
+  🔓 - Zero-key read-only FinOps calculator comparing 12 LLMs (Claude 4.5, GPT-5, Gemini 2.5, Bedrock Nova, DeepSeek), 2-tier model routing, Prompt Caching, and RAG context-window waste.
 - [Loadster](https://loadster.com/manual/ai-agents/) `https://api.loadster.com/mcp`
   [![Loadster MCP connector](https://glama.ai/mcp/connectors/com.loadster/loadster-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.loadster/loadster-mcp)
   🔐 - Run load tests and synthetic monitors, including Playwright scripts, and analyze results.
