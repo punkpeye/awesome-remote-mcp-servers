@@ -3847,6 +3847,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AI Monk Index MCP connector](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Daisuke134/ai-monk-index)
   🔓 - Research AI monk creator accounts: sourced profiles, video formats, offers and published playbooks.
 
+- [ANGELLR21 Radar](https://angellr21.com/journal/angellr21-radar/) `https://radar.angellr21.com/mcp`
+  [![ANGELLR21 Radar MCP connector](https://glama.ai/mcp/connectors/io.github.angellr21/angellr21-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.angellr21/angellr21-radar)
+  🔑 - Hyperlocal market intelligence (3×3 grid, 95% Wilson CI, 5-source AI demand) and Zero-PII Radar Pulse telemetry.
+
 - [App-Kit](https://app-kit.dev/mcp) `https://mcp.app-kit.dev/mcp`
   [![App-Kit MCP connector](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.app-kit-dev/mcp)
   🔓 - SEO audit with 400 checks, text readability and grammar check, image conversion and PDF to images; free, no sign-up.
