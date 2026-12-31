@@ -3600,6 +3600,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RepoMemory](https://repomemory.dev) `https://api.repomemory.dev/mcp`
   [![RepoMemory MCP connector](https://glama.ai/mcp/connectors/dev.repomemory/repomemory/badges/score.svg)](https://glama.ai/mcp/connectors/dev.repomemory/repomemory)
   🔓 - Shared project memory for coding agents: decisions, lessons, guardrails and tasks per repo; calls need a free key.
+- [Rich Explorer AI Marketing Notes](https://www.richexplorer.com/mcp) `https://www.richexplorer.com/api/mcp`
+  [![Rich Explorer AI Marketing Notes MCP connector](https://glama.ai/mcp/connectors/io.github.richexplorer/richexplorer-notes-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.richexplorer/richexplorer-notes-mcp)
+  🔓 - Search and read Rich Explorer's field-tested guides on AI SEO, AEO, ads and growth, with a link to each source.
 - [Rootr](https://rootr.io) `https://rootr.io/mcp`
   [![Rootr MCP connector](https://glama.ai/mcp/connectors/io.github.inspirio-co/rootr-cli/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.inspirio-co/rootr-cli)
   🔐 - Read, search and write team docs, tables, issues and CRM records, with answers citing their source.
