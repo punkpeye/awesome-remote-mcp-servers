@@ -4326,11 +4326,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
-- [Batch HTTP Change Monitor](https://apify.com/aditya.mulawarman/batch-http-change-monitor) `https://mcp.apify.com/?tools=aditya.mulawarman/batch-http-change-monitor`
-  🔐 - Noise-filtered batch HTTP website change monitor (1-1,000 URLs, 128 MB RAM) with ETag/304 caching, deterministic price-change detection, Hold-1-Run outage guard, and strict SSRF filtering.
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
   [![Baromio MCP connector](https://glama.ai/mcp/connectors/io.baromio/baromio/badges/score.svg)](https://glama.ai/mcp/connectors/io.baromio/baromio)
   🔐 - Read uptime, incidents, SSL, domain expiry and Core Web Vitals; create, edit and pause monitors on paid plans.
+- [Batch HTTP Change Monitor](https://apify.com/aditya.mulawarman/batch-http-change-monitor) `https://mcp.apify.com/?tools=aditya.mulawarman/batch-http-change-monitor`
+  [![Batch HTTP Website Change Monitor MCP connector](https://glama.ai/mcp/connectors/io.github.adityamulawarman/batch-http-change-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adityamulawarman/batch-http-change-monitor)
+  🔐 - Noise-filtered batch HTTP website change monitor (1-1,000 URLs, 128 MB RAM) with ETag/304 caching, deterministic price-change detection, Hold-1-Run outage guard, and strict SSRF filtering.
 - [Cloudflare Observability](https://developers.cloudflare.com) `https://observability.mcp.cloudflare.com/mcp`
   🔐 - Query Workers logs, analytics, and error events.
 - [Codex Reset](https://codex-reset.com/developers) `https://codex-reset.com/mcp`
