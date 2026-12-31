@@ -1,0 +1,9 @@
+name = "UAE FineShield"
+vendor = "UAE FineShield"
+endpoint = "https://fineshield.bizhacksdaily.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://fineshield.bizhacksdaily.com/llms.txt"
+category = "business"
+blurb = "Checks UAE e-invoicing and Saudi ZATCA readiness; free quick checks, paid reports at $0.05 USDC."
+official = true
