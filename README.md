@@ -2464,6 +2464,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cryptominium](https://cryptominium.com) `https://cryptominium.com/mcp`
   [![Cryptominium MCP connector](https://glama.ai/mcp/connectors/com.cryptominium/cryptominium/badges/score.svg)](https://glama.ai/mcp/connectors/com.cryptominium/cryptominium)
   🔓 - Measured crypto exit costs, a monthly liquidity index, and address and transaction lookups. Read-only.
+- [Cuotora](https://cuotora.com) `https://api.cuotora.com/mcp`
+  [![Cuotora MCP connector](https://glama.ai/mcp/connectors/io.github.cuotora-ar/cuotora-argentina/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cuotora-ar/cuotora-argentina)
+  🔓 - Live loan rates, UVA mortgages, PyME financing (10.5% VAT), debt consolidation and BCRA data across 39 Argentine banks.
 - [CurveCall](https://curvecall.onrender.com) `https://curvecall.onrender.com/mcp/`
   [![CurveCall MCP connector](https://glama.ai/mcp/connectors/io.github.arbonomous/curvecall/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.arbonomous/curvecall)
   🔓 - Trade quotes and slippage, token snapshots and rug-risk scans; $0.001-$0.01 per call via x402.
