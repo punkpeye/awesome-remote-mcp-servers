@@ -2646,6 +2646,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jornalo](https://jornalo.com/en/mcp) `https://jornalo.com/api/mcp`
   [![Jornalo MCP connector](https://glama.ai/mcp/connectors/com.jornalo/journal/badges/score.svg)](https://glama.ai/mcp/connectors/com.jornalo/journal)
   🔐 - Futures trading journal: performance, setups, prop-firm drawdown risk, trade tagging and chart screenshots.
+- [Julie Security Network](https://juliesecuritynetwork.com/agents) `https://juliesecuritynetwork.com/mcp`
+  [![Julie Security Network MCP connector](https://glama.ai/mcp/connectors/com.juliesecuritynetwork/julie-security-network/badges/score.svg)](https://glama.ai/mcp/connectors/com.juliesecuritynetwork/julie-security-network)
+  🔓 - Pre-trade honeypot/quarantine risk gate for agents and trading bots.
 - [Kabuken](https://kabuken.intellics.ai) `https://kabuken.intellics.ai/mcp`
   [![Kabuken MCP connector](https://glama.ai/mcp/connectors/io.github.Intellics-ai/kabuken/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Intellics-ai/kabuken)
   🔐 - Japanese listed-company financials, segments and shareholders from EDINET filings, each figure with its source filing.
