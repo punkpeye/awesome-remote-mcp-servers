@@ -4718,6 +4718,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [agentpay](https://entangleit.com/agentpay/) `https://entangleit.com/api/agentpay/mcp`
   [![agentpay MCP connector](https://glama.ai/mcp/connectors/com.entangleit/agentpay/badges/score.svg)](https://glama.ai/mcp/connectors/com.entangleit/agentpay)
   🔓 - Pay-per-call LLM (Fuse) and x402 APIs paid in BSV sats from prepaid agent wallets; free trial wallet, chat needs a key.
+- [ArcanumFleet](https://arcanumfleet.tech/x402) `https://edge.arcanumfleet.com/mcp`
+  🔓 - 25 live Streamable HTTP MCP tools with x402 v2 pay-per-call settlement across 6 chains (Solana, Base, Avalanche, Polygon, Arbitrum, XRPL); zero API keys required.
 - [AurasPay](https://auraspay.com/mcp) `https://mcp.auraspay.com/api/mcp`
   [![AurasPay MCP connector](https://glama.ai/mcp/connectors/com.auraspay/merchant-payments/badges/score.svg)](https://glama.ai/mcp/connectors/com.auraspay/merchant-payments)
   🔐 - Review merchant payments and prepare payment links with separate human approval for changes.
