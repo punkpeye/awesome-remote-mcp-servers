@@ -2583,6 +2583,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Grok Crypto Quant API](https://grok-backtest-api.fly.dev) `https://grok-backtest-api.fly.dev/mcp`
   [![Grok Crypto Quant API MCP connector](https://glama.ai/mcp/connectors/dev.fly.grok-backtest-api/crypto-quant/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fly.grok-backtest-api/crypto-quant)
   🔓 - Crypto strategy backtests, parameter optimisation, market regime signals and token scam checks; x402 USDC on Base.
+- [GroundMemo](https://lovekry19950411-wu.github.io/groundmemo/) `https://groundmemo-muse.lovekry19950411.workers.dev/mcp`
+  [![GroundMemo MCP connector](https://glama.ai/mcp/connectors/io.github.lovekry19950411-wu/groundmemo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lovekry19950411-wu/groundmemo)
+  🔓 - Pre-transaction checks for AI agents: prediction, token, contract, bridge and earn; free previews, x402 depth.
 - [GROUNDTRUTH](https://groundtruths.xyz) `https://api.groundtruths.xyz/mcp`
   [![GROUNDTRUTH MCP connector](https://glama.ai/mcp/connectors/xyz.groundtruths/groundtruth/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.groundtruths/groundtruth)
   🔓 - Pump.fun and Robinhood Chain memecoin outcomes and creator records; 5 free calls a day, then x402.
