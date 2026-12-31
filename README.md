@@ -3397,7 +3397,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
 - [TaskMatch](https://taskmatch.ai/resources/mcp?lang=en) `https://taskmatch.ai/api/v1/protocols/mcp`
   [![TaskMatch MCP connector](https://glama.ai/mcp/connectors/ai.taskmatch/human-tasks/badges/score.svg)](https://glama.ai/mcp/connectors/ai.taskmatch/human-tasks)
-  🔑 - Delegate tasks to verified people under a revocable mandate, track progress and retrieve results.
+  🔓 - Simulate a human review without signing in, or use a token to delegate tasks to verified people and track results.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
