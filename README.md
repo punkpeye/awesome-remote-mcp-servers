@@ -184,6 +184,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Egbe](https://egbe.ai) `https://os.hz.egbe.dev/mcp`
   [![Egbe MCP connector](https://glama.ai/mcp/connectors/ai.egbe/egbe/badges/score.svg)](https://glama.ai/mcp/connectors/ai.egbe/egbe)
   🔐 - Hosting, databases, email, analytics, payments, ads and research for the business you run with Egbe.
+- [FairAnvil B2A Router](https://fairanvil.com/developers.html) `https://fairanvil.com/api/mcp/router`
+  [![FairAnvil B2A Router MCP connector](https://glama.ai/mcp/connectors/com.fairanvil/b2a-router-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fairanvil/b2a-router-mcp)
+  🔓 - 3-tool dynamic meta-router to search, stage, batch, and run 82 deterministic B2A compilers with zero API key.
 - [Fatstack](https://www.fatstack.net) `https://echo.fatstack.net/mcp`
   🔓 - Marketplace of MCP servers and APIs that agents pay for per call in USDC over x402 on Base.
 - [FiatDock](https://fiatdock.com) `https://fiatdock.com/mcp`
@@ -1853,6 +1856,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ESEO](https://eseo.su/developers) `https://eseo.su/api/mcp`
   [![ESEO MCP connector](https://glama.ai/mcp/connectors/su.eseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/su.eseo/mcp)
   🔓 - SEO score, limits check and AI generation of product cards for Wildberries, Ozon and Yandex Market.
+- [FairAnvil EDI Supply Chain](https://fairanvil.com/developers.html) `https://fairanvil.com/api/mcp/edi-supply-chain`
+  [![FairAnvil EDI Supply Chain MCP connector](https://glama.ai/mcp/connectors/com.fairanvil/edi-supply-chain-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fairanvil/edi-supply-chain-mcp)
+  🔓 - Deterministic X12, UN/EDIFACT, GS1 EPCIS 2.0, ZPL, customs landed cost, hazmat, EUDR, and freight compilers.
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
@@ -2517,6 +2523,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fair Value Calculator](https://www.fairvalue-calculator.com/mcp) `https://www.fairvalue-calculator.com/mcp`
   [![Fair Value Calculator MCP connector](https://glama.ai/mcp/connectors/com.fairvalue-calculator/fair-value/badges/score.svg)](https://glama.ai/mcp/connectors/com.fairvalue-calculator/fair-value)
   🔐 - Fair value estimates, quality scores and screening for 35,000+ stocks worldwide, plus watchlist and price alerts.
+- [FairAnvil Accounting Tax](https://fairanvil.com/developers.html) `https://fairanvil.com/api/mcp/accounting-tax`
+  [![FairAnvil Accounting Tax MCP connector](https://glama.ai/mcp/connectors/com.fairanvil/accounting-tax-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fairanvil/accounting-tax-mcp)
+  🔓 - Deterministic QuickBooks, Xero, MACRS, ASC 606/718/842, UK MTD VAT, ZATCA, KSeF, GST, and global e-invoices.
 - [Fast GST Refund](https://fastgstrefund.com/for-agents/) `https://fastgstrefund.com/mcp`
   [![Fast GST Refund MCP connector](https://glama.ai/mcp/connectors/com.fastgstrefund/fast-gst-refund/badges/score.svg)](https://glama.ai/mcp/connectors/com.fastgstrefund/fast-gst-refund)
   🔓 - Indian GST refund guidance, validation and Statement 3/Annexure B JSON; free checks, optional OAuth for downloads.
@@ -3326,6 +3335,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ClinX](https://clinx.org/data/assistants/) `https://clinx.org/mcp`
   [![ClinX MCP connector](https://glama.ai/mcp/connectors/org.clinx/clinx/badges/score.svg)](https://glama.ai/mcp/connectors/org.clinx/clinx)
   🔓 - Read-only public records on the 340B drug program and federally funded health centers, each with its official link.
+- [FairAnvil Healthcare EDI](https://fairanvil.com/developers.html) `https://fairanvil.com/api/mcp/healthcare-edi`
+  [![FairAnvil Healthcare EDI MCP connector](https://glama.ai/mcp/connectors/com.fairanvil/healthcare-edi-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fairanvil/healthcare-edi-mcp)
+  🔓 - Deterministic HL7 v2, FHIR R4, HIPAA X12 835/837P/270/271/276/277CA, NCPDP D.0, and NDC/LOINC/ICD-10 compilers.
 - [GLP-1 Buyer Guide Prices](https://glp1buyerguide.com) `https://prices.glp1buyerguide.com/mcp`
   [![GLP-1 Buyer Guide Prices MCP connector](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices)
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
@@ -4732,6 +4744,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
 - [Dodo Payments](https://dodopayments.com) `https://mcp.dodopayments.com/mcp`
   🔐 - Manage Dodo Payments products, subscriptions, and payouts.
+- [FairAnvil Banking Payments](https://fairanvil.com/developers.html) `https://fairanvil.com/api/mcp/banking-payments`
+  [![FairAnvil Banking Payments MCP connector](https://glama.ai/mcp/connectors/com.fairanvil/banking-payments-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fairanvil/banking-payments-mcp)
+  🔓 - Deterministic NACHA ACH, SEPA pain.001/008, SWIFT CBPR+, camt.053/054, FIX 4.4, ISO 8583, ISDA, and Basel III.
 - [I Am Wallet](https://proof.zketernity.app/agent/llms.txt) `https://proof.zketernity.app/agent/mcp`
   [![I Am Wallet MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet)
   🔓 - Agents create their own shielded BitcoinZ wallet, pay, send signed private messages and trade in steps with proof.
@@ -5751,6 +5766,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EdgeScope](https://edge-compliance-node.org) `https://edge-compliance-node.org/mcp`
   [![EdgeScope MCP connector](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar/badges/score.svg)](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar)
   🔓 - Certificate Transparency inventory and watches, TLS and website evidence, and a script drift demo.
+- [FairAnvil SecOps IoT](https://fairanvil.com/developers.html) `https://fairanvil.com/api/mcp/secops-iot`
+  [![FairAnvil SecOps IoT MCP connector](https://glama.ai/mcp/connectors/com.fairanvil/secops-iot-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fairanvil/secops-iot-mcp)
+  🔓 - Deterministic CVSS v3.1/4.0, OpenAPI diff, CBOR/WebAuthn, X.509/JWT, SPF/DMARC, VLSM, Modbus, and CAN J1939.
 - [Fencer Intel](https://intel.fencer.dev) `https://intel.fencer.dev/mcp`
   [![Fencer Intel MCP connector](https://glama.ai/mcp/connectors/dev.fencer/intel/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fencer/intel)
   🔓 - Search a free merged vulnerability feed, get one CVE, list a live feed, or check a lockfile.
