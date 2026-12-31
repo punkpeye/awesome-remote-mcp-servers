@@ -5084,6 +5084,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SalesBook by MaxedS](https://maxeds.org/tools/salesbook) `https://mcp.maxeds.org/mcp`
   [![SalesBook by MaxedS MCP connector](https://glama.ai/mcp/connectors/org.maxeds/salesbook/badges/score.svg)](https://glama.ai/mcp/connectors/org.maxeds/salesbook)
   🔓 - Search, rank and profile enterprise tech companies from sourced public evidence, with a published methodology.
+- [Shopblips](https://shopblips.com/docs/mcp/) `https://api.shopblips.com/v1/24-hour-list/account/mcp`
+  [![Shopblips MCP connector](https://glama.ai/mcp/connectors/com.shopblips.api/shopblips-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.shopblips.api/shopblips-mcp)
+  🔐 - Research recently verified Shopify storefronts and their verification times for sales prospecting.
 - [Silicon Valley Atlas](https://svatlas.io) `https://svatlas.io/mcp`
   [![Silicon Valley Atlas MCP connector](https://glama.ai/mcp/connectors/io.svatlas/svatlas/badges/score.svg)](https://glama.ai/mcp/connectors/io.svatlas/svatlas)
   🔐 - Search sourced profiles of AI startups, founders, funding and investors; rank likely buyers; manage outreach lists.
