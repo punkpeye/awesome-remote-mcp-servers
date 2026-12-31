@@ -3329,6 +3329,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GLP-1 Buyer Guide Prices](https://glp1buyerguide.com) `https://prices.glp1buyerguide.com/mcp`
   [![GLP-1 Buyer Guide Prices MCP connector](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices)
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
+- [GLPz](https://glpz.org/price-data) `https://glpz.org/api/mcp`
+  [![GLPz MCP connector](https://glama.ai/mcp/connectors/io.github.lepontneuf/glpz-prices/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lepontneuf/glpz-prices)
+  🔓 - Compare US semaglutide and tirzepatide prices, payment schedules and pharmacy routes by state.
 - [JustGains](https://justgains.com) `https://justgains.com/connect/mcp`
   [![JustGains MCP connector](https://glama.ai/mcp/connectors/com.justgains/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.justgains/mcp-server)
   🔐 - Your workouts, lift history and food diary: build and save workouts, check progress, and log meals and bodyweight.
