@@ -6182,6 +6182,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EndzoneAPI](https://endzoneapi.com) `https://mcp.endzoneapi.com/mcp`
   [![EndzoneAPI MCP connector](https://glama.ai/mcp/connectors/io.github.noahowsh/endzoneapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.noahowsh/endzoneapi)
   🔓 - NFL play-by-play with EPA since 1999, player and team stats, injuries, and closing lines for every game.
+- [esports-odds](https://esports-odds.com/guides/esports-odds-mcp) `https://mcp.esports-odds.com/mcp`
+  [![esports-odds MCP connector](https://glama.ai/mcp/connectors/com.esports-odds/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.esports-odds/mcp)
+  🔓 - Read-only esports odds for CS2, LoL, Dota 2 and Valorant: matches, prices, history and live. Keyless delayed demo.
 - [Football Charts](https://www.football-charts.com/developers) `https://mcp.football-charts.com/mcp`
   [![Football Charts MCP connector](https://glama.ai/mcp/connectors/io.github.ddevetak/footballcharts-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ddevetak/footballcharts-mcp)
   🔓 - Results, fixtures, tables, goal timing and season projections for 93 football leagues, lower divisions included.
