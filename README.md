@@ -3492,7 +3492,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Eremos Thai Bible MCP connector](https://glama.ai/mcp/connectors/com.eremosapp/bible/badges/score.svg)](https://glama.ai/mcp/connectors/com.eremosapp/bible)
   🔓 - Read and search the CC0 Thai Bible draft, with verse references and published translation decision notes.
 - [Fast HTTP RAG Markdown Extractor](https://apify.com/aditya.mulawarman/fast-http-rag-markdown-api) `https://mcp.apify.com/?tools=aditya.mulawarman/fast-http-rag-markdown-api`
-  [![Fast HTTP RAG Markdown Extractor MCP connector](https://glama.ai/mcp/connectors/io.github.adityamulawarman/fast-http-rag-markdown-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adityamulawarman/fast-http-rag-markdown-api)
+  [![Fast HTTP RAG Markdown Extractor MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/fast-http-web-to-markdown-rag-extractor/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/fast-http-web-to-markdown-rag-extractor)
   🔐 - Extract clean Markdown and heading-aware tiktoken RAG chunks over pure async HTTP with llms.txt discovery and hard USD cost caps.
 - [FeedNest](https://www.feednest.com) `https://mcp.feednest.com`
   [![FeedNest MCP connector](https://glama.ai/mcp/connectors/com.feednest.mcp/feed-nest/badges/score.svg)](https://glama.ai/mcp/connectors/com.feednest.mcp/feed-nest)
