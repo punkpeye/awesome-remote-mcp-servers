@@ -3207,6 +3207,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AI Game Developer MCP connector](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.IvanMurzak/Unity-MCP)
   🔐 - Drive your own Unity, Unreal Engine or Godot editor: scenes, objects, assets, scripts and screenshots.
 -  [battle.training](https://battle.training) `https://api.battle.training/mcp`
+  [![battle.training MCP connector](https://glama.ai/mcp/connectors/io.github.kestrel-dsh/battle-training/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kestrel-dsh/battle-training)
   🔓 - Enter a tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight on a public ladder.
 - [Centering Lab](https://centeringlab.com/ai/) `https://centeringlab.com/mcp`
   [![Centering Lab MCP connector](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.centeringlab/centering-lab)
