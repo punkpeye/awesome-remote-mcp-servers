@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 113,
+  "count": 132,
   "servers": [
     {
       "slug": "60db",
@@ -170,6 +170,38 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "all-ai-forms-catalog",
+      "name": "ALL AI FORMS Catalog",
+      "vendor": "All AI LLC",
+      "endpoint": "https://allaiforms.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://allaiforms.com/developers/",
+      "category": "search",
+      "blurb": "Searches U.S. state and federal forms and templates by state and category, and returns each listing's details.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "altworthy",
+      "name": "Altworthy",
+      "vendor": "Scheduled B.V.",
+      "endpoint": "https://altworthy.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://altworthy.com/agents",
+      "category": "search",
+      "blurb": "Find alternatives to Big Tech apps, compare up to four services and check each owner's name against dated sources.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "amplitude",
@@ -356,6 +388,22 @@
       "health": "auth-required"
     },
     {
+      "slug": "bulkpublish",
+      "name": "BulkPublish",
+      "vendor": "BulkPublish",
+      "endpoint": "https://mcp.bulkpublish.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://www.bulkpublish.com/integrations/mcp-server/",
+      "category": "business",
+      "blurb": "Drafts, schedules and publishes social media posts across 15 networks, manages media and reads post analytics.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "cal-com",
       "name": "Cal.com",
       "vendor": "Cal.com",
@@ -404,6 +452,22 @@
       "health": "auth-required"
     },
     {
+      "slug": "car-listing-check",
+      "name": "Car Listing Check",
+      "vendor": "AI Car Video",
+      "endpoint": "https://mcp.aicarvideo.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://github.com/TRW123123/car-listing-check-mcp",
+      "category": "business",
+      "blurb": "Checks a dealer's used-car listing text and photo metadata for missing data and returns a 0-100 score with concrete fixes.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "cargoscope",
       "name": "CargoScope",
       "vendor": "CargoScope LLC",
@@ -418,6 +482,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "claude-certification-practice",
+      "name": "Claude Certification Practice",
+      "vendor": "Szymon Paluch",
+      "endpoint": "https://szymonpaluch.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://szymonpaluch.com/claude-certified-architect-practice-exam#mcp",
+      "category": "search",
+      "blurb": "Finds Claude articles and serves unofficial practice questions by topic. Clients can exclude past question numbers.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "clickhouse-cloud",
@@ -554,6 +634,22 @@
       "health": "auth-required"
     },
     {
+      "slug": "customermates",
+      "name": "Customermates",
+      "vendor": "Customermates",
+      "endpoint": "https://customermates.com/api/v1/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://customermates.com/en/docs/mcp",
+      "category": "business",
+      "blurb": "Finds, creates and updates contacts, companies, deals and custom lists in the Customermates CRM.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "datadog",
       "name": "Datadog",
       "vendor": "Datadog",
@@ -602,6 +698,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "eazyreader",
+      "name": "EazyReader",
+      "vendor": "EazyReader",
+      "endpoint": "https://eazyreader.ai/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://eazyreader.ai/agents/setup",
+      "category": "projects",
+      "blurb": "Shows Markdown in a reading view, makes an Open in EazyReader link, or publishes an unlisted link that expires.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "eventtia-mcp",
@@ -759,6 +871,38 @@
       "health": "ok"
     },
     {
+      "slug": "frontrunner-jobs",
+      "name": "Frontrunner Jobs",
+      "vendor": "Frontrunner Jobs",
+      "endpoint": "https://jobsfrontrunner.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://jobsfrontrunner.com/developers",
+      "category": "search",
+      "blurb": "Searches open jobs by role, place, pay and remote work, and reads one job in full. Signing in adds a person's own matches.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "gangway-ais",
+      "name": "Gangway AIS",
+      "vendor": "Gangway AIS",
+      "endpoint": "https://gangwayais.com/mcp",
+      "transport": "streamable-http",
+      "auth": "api-key",
+      "docs_url": "https://gangwayais.com/docs/mcp/",
+      "category": "search",
+      "blurb": "Looks up vessels and ports from AIS: last position, track, port calls, arrivals and waiting times at anchor.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "github",
       "name": "GitHub",
       "vendor": "GitHub",
@@ -839,6 +983,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "headshot-photo-check",
+      "name": "Headshot Photo Check",
+      "vendor": "Profilfoto KI",
+      "endpoint": "https://mcp.profilfoto-ki.de/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://github.com/TRW123123/bewerbungsfoto-check-mcp",
+      "category": "design",
+      "blurb": "Runs technical checks on a profile or job-application photo (size, crop, brightness, sharpness) and returns a score with tips.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "health-vietnam",
@@ -1125,6 +1285,22 @@
       "health": "auth-required"
     },
     {
+      "slug": "meetzy",
+      "name": "Meetzy",
+      "vendor": "Meetzy",
+      "endpoint": "https://app.meetzy.ai/api/mcp/crm",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://www.meetzy.ai/ai",
+      "category": "business",
+      "blurb": "Reads and updates contacts, companies, deals, tasks and quotes in the Meetzy CRM, and drafts follow-up emails.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "mermaid-chart",
       "name": "Mermaid Chart",
       "vendor": "Mermaid Chart",
@@ -1223,6 +1399,22 @@
       "health": "auth-required"
     },
     {
+      "slug": "multilipi",
+      "name": "MultiLipi",
+      "vendor": "MultiLipi",
+      "endpoint": "https://dashboard-mcp.multilipi.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://github.com/DOCTUNES-AUDIOTECH-PRIVATE-LIMITED/multilipi-claude-plugin",
+      "category": "design",
+      "blurb": "Manages website translation, glossaries, exclusions, credits, and multilingual SEO/GEO analytics.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "neon",
       "name": "Neon",
       "vendor": "Neon",
@@ -1308,6 +1500,22 @@
       "era": null,
       "protocol": [],
       "health": "unknown"
+    },
+    {
+      "slug": "outscraper",
+      "name": "Outscraper",
+      "vendor": "Outscraper",
+      "endpoint": "https://api.outscraper.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://mcp.outscraper.com/",
+      "category": "search",
+      "blurb": "Searches business listings, extracts Google Maps places and reviews, and enriches company data.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "pagerduty",
@@ -1751,6 +1959,22 @@
       "health": "auth-required"
     },
     {
+      "slug": "tossmap",
+      "name": "TossMap",
+      "vendor": "TossMap",
+      "endpoint": "https://api.tossmap.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://api.tossmap.com/llms.txt",
+      "category": "search",
+      "blurb": "Finds household drop-off sites for paint, tires, e-waste and batteries in 54 US metros, with a source link on each record.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "trivago-hotels",
       "name": "trivago Hotels",
       "vendor": "trivago",
@@ -1767,6 +1991,38 @@
         "2025-11-25"
       ],
       "health": "ok"
+    },
+    {
+      "slug": "twistavo",
+      "name": "Twistavo",
+      "vendor": "AZERIA IT",
+      "endpoint": "https://twistavo.com/api/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://twistavo.com/mcp",
+      "category": "design",
+      "blurb": "Quotes AI videos, images and replacing people in a clip, and reads model settings. Starts no generation.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "uae-fineshield",
+      "name": "UAE FineShield",
+      "vendor": "UAE FineShield",
+      "endpoint": "https://fineshield.bizhacksdaily.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://fineshield.bizhacksdaily.com/llms.txt",
+      "category": "business",
+      "blurb": "Checks UAE e-invoicing and Saudi ZATCA readiness; free quick checks, paid reports at $0.05 USDC.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "unhidea",
@@ -1799,6 +2055,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "vergabemeister",
+      "name": "VergabeMeister",
+      "vendor": "KI Katapult",
+      "endpoint": "https://mcp.vergabemeister.de/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://github.com/krautdawg/vergabemeister-plugin",
+      "category": "business",
+      "blurb": "Finds German and EU public tenders, checks company fit, and tracks bid requirements, deadlines and documents.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "webflow",
@@ -1878,6 +2150,38 @@
       "docs_url": "https://checkxrechnung.com/en/docs#mcp",
       "category": "business",
       "blurb": "Validates German XRechnung, ZUGFeRD and Factur-X e-invoices with the official KoSIT rules.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "zerolog-firmware-index",
+      "name": "ZeroLog Firmware Index",
+      "vendor": "ZeroLog",
+      "endpoint": "https://firmware-index.zerolog.ch/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://firmware-index.zerolog.ch/api-docs",
+      "category": "docs",
+      "blurb": "Looks up server, storage, networking, and UPS firmware versions and vendor security advisories.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "zipline",
+      "name": "Zipline",
+      "vendor": "Zipline",
+      "endpoint": "https://zipline.fast/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://zipline.fast/docs/mcp",
+      "category": "code",
+      "blurb": "Finds failed GitHub Actions runs on Zipline, reads their job logs, and reruns jobs or cancels runs.",
       "official": true,
       "maintainer": false,
       "era": null,
