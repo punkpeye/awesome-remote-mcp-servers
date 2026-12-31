@@ -5751,6 +5751,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dragons Eye](https://ransomware-tracker.com) `https://api.ransomware-tracker.com/mcp`
   [![Dragons Eye MCP connector](https://glama.ai/mcp/connectors/com.ransomware-tracker.api/dragonseye/badges/score.svg)](https://glama.ai/mcp/connectors/com.ransomware-tracker.api/dragonseye)
   🔓 - Ransomware leak-site claims by company or domain, plus IOC, CVE and ransomware group intel; paid per call via x402.
+- [EdgeGuard x402](https://edgeguard.psyverse.fun) `https://edgeguard.psyverse.fun/mcp`
+  [![EdgeGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/edgeguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/edgeguard-x402)
+  🔓 - Deterministic sub-5ms NGINX, Caddyfile, vercel.json, and netlify.toml firewall catching off-by-slash traversal, SSRF, and CORS/CSP leaks; paid per call via x402.
 - [EdgeScope](https://edge-compliance-node.org) `https://edge-compliance-node.org/mcp`
   [![EdgeScope MCP connector](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar/badges/score.svg)](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar)
   🔓 - Certificate Transparency inventory and watches, TLS and website evidence, and a script drift demo.
@@ -5826,6 +5829,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Onchain Diary](https://theonchaindiary.com) `https://theonchaindiary.com/api/mcp`
   [![Onchain Diary MCP connector](https://glama.ai/mcp/connectors/com.theonchaindiary/onchain-diary-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.theonchaindiary/onchain-diary-mcp-server)
   🔓 - Search and read Web3 security education: 120 articles and a 230-term crypto scam glossary.
+- [OpenAPIGuard x402](https://openapiguard.psyverse.fun) `https://openapiguard.psyverse.fun/mcp`
+  [![OpenAPIGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/openapiguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/openapiguard-x402)
+  🔓 - Deterministic sub-5ms OpenAPI 3.0/3.1 and x402 Bazaar schema firewall catching SSRF servers, query API keys, and broken $refs; paid per call via x402.
 - [Orbylon](https://orbylon.com) `https://orbylon.com/api/mcp`
   [![Orbylon MCP connector](https://glama.ai/mcp/connectors/com.orbylon/readiness/badges/score.svg)](https://glama.ai/mcp/connectors/com.orbylon/readiness)
   🔓 - Checks whether AI agents can find, trust and pay a business, and looks up a verified domain key and prices.
@@ -5893,6 +5899,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Solana Pulse](https://solana-pulse-gateway-1021990235790.us-central1.run.app) `https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp`
   [![Solana Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway)
   🔓 - Safety checks for AI agents on Solana: transaction preflight, intent matching and token safety verdicts.
+- [SpendGuard x402](https://spendguard.psyverse.fun) `https://spendguard.psyverse.fun/mcp`
+  [![SpendGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/spendguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/spendguard-x402)
+  🔓 - Deterministic sub-5ms AI agent wallet, EIP-3009 TTL, ERC-20 MAX_UINT256 allowance, and x402 retry-loop policy firewall; paid per call via x402.
 - [TamingDNS](https://tamingdns.com/mcp) `https://tamingdns.com/mcp`
   [![TamingDNS MCP connector](https://glama.ai/mcp/connectors/com.tamingdns/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tamingdns/mcp)
   🔓 - Checks SPF, DKIM, DMARC, MX, MTA-STS, TLS-RPT, BIMI, DANE and DNSSEC, and analyses email headers.
