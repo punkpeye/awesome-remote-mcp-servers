@@ -1597,6 +1597,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [qarunbook](https://qarunbook.com) `https://qarunbook.com/api/mcp`
   [![qarunbook MCP connector](https://glama.ai/mcp/connectors/io.github.Ifeanyiejindu/qarunbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ifeanyiejindu/qarunbook)
   🔑 - Shared app-testing runbook: read the plan, record results per platform and raise issues.
+- [quantized.uk](https://quantized.uk/tools/) `https://quantized.uk/api/mcp`
+  [![quantized.uk MCP connector](https://glama.ai/mcp/connectors/uk.quantized/quantized-uk/badges/score.svg)](https://glama.ai/mcp/connectors/uk.quantized/quantized-uk)
+  🔓 - Estimate VRAM fit for quantized LLMs, recommend models for a GPU, generate launch commands, and search models and GPUs.
 - [QuasarUI](https://www.quasarui.com/documentation/mcp-server) `https://www.quasarui.com/mcp`
   [![QuasarUI MCP connector](https://glama.ai/mcp/connectors/com.quasarui/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.quasarui/mcp)
   🔓 - Search Quasar Framework (Vue) UI Components and fetch their source; an optional key unlocks Paid ones.
