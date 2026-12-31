@@ -4510,6 +4510,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dora](https://doravideo.com) `https://doravideo.com/mcp`
   [![Dora MCP connector](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Saga-Labs/dora-mcp)
   🔐 - Generate finished AI videos and images from a prompt or a photo.
+- [Editlock](https://editlock.io/ai-connector/) `https://mcp.editlock.io/mcp`
+  [![Editlock MCP connector](https://glama.ai/mcp/connectors/io.editlock/editlock/badges/score.svg)](https://glama.ai/mcp/connectors/io.editlock/editlock)
+  🔐 - Read timecoded client feedback on your videos, reply to comments, set review status and create share links.
 - [Eikino](https://eikino.com) `https://eikino.com/mcp`
   [![Eikino MCP connector](https://glama.ai/mcp/connectors/com.eikino/eikino/badges/score.svg)](https://glama.ai/mcp/connectors/com.eikino/eikino)
   🔓 - Geolocate photos or video frames and check media for AI generation signs.
