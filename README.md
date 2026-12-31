@@ -5908,6 +5908,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [vuln-intel](https://vulntel.com) `https://mcp.rozetyp.com/mcp`
   [![vuln-intel MCP connector](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel)
   🔓 - CVE intel for bug-bounty agents: CVE claim fact-checks, attack approaches from HackerOne reports. Free key for calls.
+- [Watchkeeper](https://watchkeeperapp.io/connector) `https://watchkeeperapp.io/mcp`
+  [![Watchkeeper MCP connector](https://glama.ai/mcp/connectors/io.watchkeeperapp/watchkeeper/badges/score.svg)](https://glama.ai/mcp/connectors/io.watchkeeperapp/watchkeeper)
+  🔓 - Read-only MultiversX EGLD wallet security: Guardian 2FA, transactions, and staking provider checks.
 - [Weio site check](https://weio.ai/services/site-check-api.html?utm_source=github&utm_medium=list&utm_campaign=awesome-mcp) `https://weio.ai/mcp`
   [![Weio site check MCP connector](https://glama.ai/mcp/connectors/ai.weio/site-check/badges/score.svg)](https://glama.ai/mcp/connectors/ai.weio/site-check)
   🔓 - HTTPS certificate check and published business facts (CMS, mobile viewport, role emails, phones) for any site.
