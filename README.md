@@ -5087,7 +5087,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
-
 - [Victoria Wey](https://victoriawey.com) `https://mcp.victoriawey.com/mcp`
   [![Victoria Wey MCP connector](https://glama.ai/mcp/connectors/com.victoriawey/victoria/badges/score.svg)](https://glama.ai/mcp/connectors/com.victoriawey/victoria)
   🔑 - Finds and qualifies buyers or suppliers in 200+ markets; free market analysis.
