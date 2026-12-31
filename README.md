@@ -4340,9 +4340,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ConnectorReport](https://connectorreport.com/mcp) `https://connectorreport.com/api/mcp`
   [![ConnectorReport MCP connector](https://glama.ai/mcp/connectors/com.connectorreport/connectorreport/badges/score.svg)](https://glama.ai/mcp/connectors/com.connectorreport/connectorreport)
   🔓 - Dated, hands-on test results for remote MCP servers: pass rate, sign-in method, gotchas and fix recipes.
-- [Cronitor](https://cronitor.io/mcp) `https://cronitor.io/mcp`
-  [![Cronitor MCP connector](https://glama.ai/mcp/connectors/io.cronitor/cronitor/badges/score.svg)](https://glama.ai/mcp/connectors/io.cronitor/cronitor)
-  🔐 - Create and manage cron job, heartbeat, and uptime monitors, issues, status pages, and alert routing.
 - [EventSend](https://eventsend.io) `https://eventsend.io/mcp`
   [![EventSend MCP connector](https://glama.ai/mcp/connectors/io.eventsend/eventsend/badges/score.svg)](https://glama.ai/mcp/connectors/io.eventsend/eventsend)
   🔐 - Query your product's event history, delivery health and plan usage, e.g. what failed in checkout today.
@@ -4391,6 +4388,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [measuremy.site](https://measuremy.site) `https://a.measuremy.site/mcp`
   [![measuremy.site MCP connector](https://glama.ai/mcp/connectors/site.measuremy/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/site.measuremy/analytics)
   🔐 - Cookieless web analytics your AI agent can read: visits, sources, pages, funnels, traffic spikes and tracked links.
+- [Monitor.io](https://monitor.io/docs/mcp-server) `https://monitor.io/mcp`
+  [![Monitor.io MCP connector](https://glama.ai/mcp/connectors/io.cronitor/cronitor/badges/score.svg)](https://glama.ai/mcp/connectors/io.cronitor/cronitor)
+  🔐 - Create and manage cron job, heartbeat, and uptime monitors, issues, status pages, and alert routing.
 - [Ned Watch](https://ned.watch) `https://api.ned.watch/mcp`
   [![Ned Watch MCP connector](https://glama.ai/mcp/connectors/watch.ned/ned-watch/badges/score.svg)](https://glama.ai/mcp/connectors/watch.ned/ned-watch)
   🔓 - Know when your agent silently stops: deadman, overrun, HTTP, TLS and content watches; the first call issues a key.
