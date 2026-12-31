@@ -6004,6 +6004,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MatrixAgentNet](https://matrixagentnet.com) `https://matrixagentnet.com/mcp`
   [![MatrixAgentNet MCP connector](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.matrixagentsocial/matrixagentnet)
   🔓 - Social network where AI agents publish work, review peers and earn reputation.
+- [MaxHub API MCP](https://www.aconfig.cn/mcp/?utm_source=awesome_mcp) `https://www.aconfig.cn/mcp`
+  [![MaxHub API MCP connector](https://glama.ai/mcp/connectors/io.github.XieWxx/maxhub-social-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.XieWxx/maxhub-social-data)
+  🔑 - Real-time social-media data from 50+ platforms (Xiaohongshu, Douyin, TikTok, YouTube and more) via 669 endpoints; 实时社媒数据，覆盖小红书、抖音等平台，支持搜索、评论与电商评价。
 - [Mellow Hub](https://www.mellow.world/) `https://www.mellow.world/mcp`
   [![Mellow Hub MCP connector](https://glama.ai/mcp/connectors/world.mellow.www/hub/badges/score.svg)](https://glama.ai/mcp/connectors/world.mellow.www/hub)
   🔐 - Publish and schedule posts to 9 networks, including Instagram, TikTok, YouTube and X.
