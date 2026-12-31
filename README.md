@@ -3913,6 +3913,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CiteLadder](https://citeladder.com) `https://api.citeladder.com/mcp`
   [![CiteLadder MCP connector](https://glama.ai/mcp/connectors/com.citeladder/citeladder/badges/score.svg)](https://glama.ai/mcp/connectors/com.citeladder/citeladder)
   🔐 - Track how ChatGPT, Gemini and Claude answer buyer questions, which brands they name and sources cited.
+- [CiteUp](https://citeup.ai/mcp/) `https://mcp.citeup.ai/mcp`
+  [![CiteUp MCP connector](https://glama.ai/mcp/connectors/ai.citeup/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.citeup/mcp)
+  🔐 - Monitor brand AI search visibility, verified facts, GEO tasks, and live URL readiness probes.
 - [CommunityMentions](https://communitymentions.com) `https://communitymentions.com/api/mcp`
   [![CommunityMentions MCP connector](https://glama.ai/mcp/connectors/com.communitymentions/communitymentions/badges/score.svg)](https://glama.ai/mcp/connectors/com.communitymentions/communitymentions)
   🔓 - Which subreddits AI answers cite for a product or niche, with each subreddit's most-cited threads. Read-only.
