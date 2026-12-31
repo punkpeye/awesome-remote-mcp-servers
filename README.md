@@ -4570,7 +4570,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Run 24/7 live streams of pre-recorded videos, or stream a recorded video at a set time to YouTube, Facebook and more.
 - [Looptake](https://looptake.com) `https://looptake.com/mcp`
   [![Looptake MCP connector](https://glama.ai/mcp/connectors/com.looptake/looptake/badges/score.svg)](https://glama.ai/mcp/connectors/com.looptake/looptake)
-  🔐 - Open-source AI video studio: write, cast, generate, edit and render clips, ads, music videos and whole series.
+  🔓 - Open-source AI video studio: write, cast, generate, edit and render ads, music videos and series; tools need OAuth.
 - [Mage](https://www.mage.space/mcp) `https://mcp.mage.space/mcp`
   [![Mage MCP connector](https://glama.ai/mcp/connectors/space.mage/mage/badges/score.svg)](https://glama.ai/mcp/connectors/space.mage/mage)
   🔐 - Generate images, video, and audio with many frontier models, with the price quoted before each run.
