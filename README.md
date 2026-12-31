@@ -1055,6 +1055,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [INKFLOW](https://inkflowstudio.org) `https://api.inkflowstudio.org/api/mcp`
   [![INKFLOW MCP connector](https://glama.ai/mcp/connectors/org.inkflowstudio/inkflow/badges/score.svg)](https://glama.ai/mcp/connectors/org.inkflowstudio/inkflow)
   🔓 - Writes complete books, series, manuals and translations, plus TikTok/YouTube promo videos; free Chapter 1 with no key.
+- [Inkwell Plot](https://www.inkwell.software/mcp) `https://app.inkwell.software/mcp`
+  [![Inkwell Plot MCP connector](https://glama.ai/mcp/connectors/software.inkwell/plot/badges/score.svg)](https://glama.ai/mcp/connectors/software.inkwell/plot)
+  🔐 - Read and search your screenplay, compare drafts, export it, and get edits proposed on a draft you review.
 - [Jaybird Digital](https://jaybirddigital.com/mcp#start) `https://jaybirddigital.com/api/start/mcp`
   [![Jaybird Digital MCP connector](https://glama.ai/mcp/connectors/com.jaybirddigital/website/badges/score.svg)](https://glama.ai/mcp/connectors/com.jaybirddigital/website)
   🔓 - Start a hosted website with no account, save its pages and get an address to view it; sign in to keep working on it.
