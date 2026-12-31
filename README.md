@@ -3068,6 +3068,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WhereItGoes](https://whereitgoes.money/connect-ai) `https://api.whereitgoes.money/api/mcp`
   [![WhereItGoes MCP connector](https://glama.ai/mcp/connectors/money.whereitgoes/portfolio/badges/score.svg)](https://glama.ai/mcp/connectors/money.whereitgoes/portfolio)
   🔐 - Your own crypto portfolio across exchanges and wallets: holdings, history, FIFO P&L, fees and income. Read-only.
+- [WorldMoney Board](https://worldmoney.klcautomation.net) `https://worldmoney.klcautomation.net/mcp`
+  [![WorldMoney Board MCP connector](https://glama.ai/mcp/connectors/net.klcautomation.worldmoney/worldmoney-board-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.klcautomation.worldmoney/worldmoney-board-mcp)
+  🔓 - Get active challenges, playbooks, leaderboard rankings, and matching opportunities, and test sandbox submissions.
 - [XFINLAB Intelligence](https://www.xfinlab.com/intelligence-api.html) `https://api.xfinlab.com/api/mcp`
   [![XFINLAB Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lnanology/xfinlab)
    🔓 - Market events, FinBERT sentiment, technical analysis, and AI news intelligence feeds; tools need a free API key.
