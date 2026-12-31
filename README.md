@@ -4285,6 +4285,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tracetify](https://tracetify.com/mcp) `https://tracetify.com/api/mcp`
   [![Tracetify MCP connector](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tracetify/tracetify-mcp)
   🔓 - Find competitors, trace how they grew from dated public sources, and see their ads; tools need an account.
+- [Trade News Group](https://tradenewsgroup.com/advertise/agents/) `https://tradenewsgroup.com/api/mcp/`
+  [![Trade News Group MCP connector](https://glama.ai/mcp/connectors/com.tradenewsgroup/network/badges/score.svg)](https://glama.ai/mcp/connectors/com.tradenewsgroup/network)
+  🔓 - Search open B2B sponsorships, submit free listings, and route sourced corrections across two comparison publications.
 - [twelvebit](https://twelvebit.app/mcp) `https://twelvebit.app/api/mcp`
   [![twelvebit MCP connector](https://glama.ai/mcp/connectors/app.twelvebit/analytics/badges/score.svg)](https://glama.ai/mcp/connectors/app.twelvebit/analytics)
   🔐 - Web and revenue analytics: traffic, goals, funnels, visitor journeys and revenue by source.
