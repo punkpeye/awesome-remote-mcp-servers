@@ -5066,6 +5066,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PumpGTM](https://pumpgtm.com/docs/mcp) `https://mcp.pumpgtm.com/mcp`
   [![PumpGTM MCP connector](https://glama.ai/mcp/connectors/com.pumpgtm/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.pumpgtm/mcp)
   🔐 - Find buyers, run LinkedIn, email and X outreach from your own accounts, and approve drafted replies.
+- [Qefro Intel](https://intel.qefro.com) `https://intel.qefro.com/mcp`
+  [![Qefro Intel MCP connector](https://glama.ai/mcp/connectors/com.qefro.intel/qefro-intel/badges/score.svg)](https://glama.ai/mcp/connectors/com.qefro.intel/qefro-intel)
+  🔐 - Search 7.5M+ sites by stack, ads, chat widgets, emails, WhatsApp, city, Google Maps links, and expired domains.
 - [Quibbly](https://quibbly.co/linkedin-mcp) `https://server.quibbly.co/mcp`
   [![Quibbly MCP connector](https://glama.ai/mcp/connectors/co.quibbly/linkedin-inbox/badges/score.svg)](https://glama.ai/mcp/connectors/co.quibbly/linkedin-inbox)
   🔐 - Read your LinkedIn inbox, see who watched your videos, set follow-ups and draft replies you send yourself.
