@@ -623,6 +623,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tesla Wrap Design](https://tesla-wrap.design) `https://tesla-wrap.design/mcp`
   [![Tesla Wrap Design MCP connector](https://glama.ai/mcp/connectors/io.github.GhostCatcg/tesla-wrap-design/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.GhostCatcg/tesla-wrap-design)
   🔐 - Design Tesla Paint Shop wraps from an AI assistant: gallery search, prompts, 3D preview, and PNG export.
+- [The UI Index](https://theuiindex.com/mcp) `https://theuiindex.com/mcp`
+  🔓 - Counted design briefs, WCAG contrast and range checks, and 17,684 live desktop/mobile website screens (`get_design_brief`, `check_design`, `search_screens`, `get_screen`); optional Bearer key adds sector briefs and token exports.
 - [Unraster](https://unraster.ai) `https://unraster.ai/mcp`
   [![Unraster MCP connector](https://glama.ai/mcp/connectors/ai.unraster/convert/badges/score.svg)](https://glama.ai/mcp/connectors/ai.unraster/convert)
   🔓 - Turn slide images, charts and screenshots into editable PowerPoint (PPTX) or SVG; tools need a key.
