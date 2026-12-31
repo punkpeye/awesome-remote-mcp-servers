@@ -1,0 +1,9 @@
+name = "FrontDesko"
+vendor = "FrontDesko"
+endpoint = "https://mcp.frontdesko.app/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://frontdesko.app/mcp"
+category = "search"
+blurb = "Works out what hotels pay booking sites, checks rooms on a demo hotel and searches FrontDesko's hotel software guides."
+official = true
