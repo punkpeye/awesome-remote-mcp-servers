@@ -5195,6 +5195,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SNEWPapers](https://snewpapers.com/connect) `https://mcp.snewpapers.com/mcp`
   [![SNEWPapers MCP connector](https://glama.ai/mcp/connectors/com.snewpapers/research/badges/score.svg)](https://glama.ai/mcp/connectors/com.snewpapers/research)
   🔐 - Search and cite newspaper articles extracted from Library of Congress scans, 1736-1963; subscription required.
+- [SpainMCP](https://spainmcp.com/en) `https://spainmcp.com/mcp`
+  [![SpainMCP MCP connector](https://glama.ai/mcp/connectors/com.spainmcp/spain-public-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.spainmcp/spain-public-data)
+  🔓 - Official statistics on Spain, its 8,132 towns, contracts, grants, polls and laws; every figure with source and date.
 - [Vuntum](https://vuntum.com) `https://vuntum.com/mcp`
   [![Vuntum MCP connector](https://glama.ai/mcp/connectors/com.vuntum/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vuntum/mcp)
   🔓 - Sourced, dated data on consumer robots and physical AI: specs, prices, evidence levels.
