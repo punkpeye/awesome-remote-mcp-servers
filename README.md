@@ -811,6 +811,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Symbioza](https://symbioza.dev) `https://symbioza.dev/mcp`
   [![Symbioza MCP connector](https://glama.ai/mcp/connectors/dev.symbioza/symbioza/badges/score.svg)](https://glama.ai/mcp/connectors/dev.symbioza/symbioza)
   🔐 - Run a GPU job under a hard dollar cap and collect the files it writes.
+- [TerraGuard x402](https://terraguard.psyverse.fun) `https://terraguard.psyverse.fun/mcp`
+  [![TerraGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/terraguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/terraguard-x402)
+  🔓 - Deterministic sub-5ms Terraform HCL, AWS/GCP IAM, and FinOps firewall catching public S3 ACLs, wildcard IAM, and GPU cost bombs; paid per call via x402.
 - [TrustyCap](https://trustycap.com) `https://mcp.trustycap.com/mcp`
   [![TrustyCap MCP connector](https://glama.ai/mcp/connectors/com.trustycap/trustycap/badges/score.svg)](https://glama.ai/mcp/connectors/com.trustycap/trustycap)
   🔓 - Add production storage, data, jobs, webhooks, email and secrets to an app, and meter the usage.
@@ -5694,6 +5697,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ATK Security Checks](https://atkvn.com/agent/) `https://atkvn.com/agent/mcp`
   [![ATK Security Checks MCP connector](https://glama.ai/mcp/connectors/com.atkvn/security-checks/badges/score.svg)](https://glama.ai/mcp/connectors/com.atkvn/security-checks)
   🔓 - Post-quantum TLS and certificate checks, Wazuh rules tested on a real manager, and a PHP2Shell CVE check.
+- [AuthGuard x402](https://authguard.psyverse.fun) `https://authguard.psyverse.fun/mcp`
+  [![AuthGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/authguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/authguard-x402)
+  🔓 - Deterministic sub-5ms JWT, OAuth2/OIDC, Cookie, and CORS auth firewall catching alg:none tokens and open redirects; paid per call via x402.
 - [Auth Posture](https://auth-posture.rowb.app) `https://auth-posture.rowb.app/mcp`
   [![Auth Posture MCP connector](https://glama.ai/mcp/connectors/app.rowb.auth-posture/audit/badges/score.svg)](https://glama.ai/mcp/connectors/app.rowb.auth-posture/audit)
   🔓 - One-call domain audit: MX receiving, SPF/DMARC/DKIM spoofing protection, disposable-address risk.
