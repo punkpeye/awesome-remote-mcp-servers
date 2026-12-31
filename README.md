@@ -1178,6 +1178,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Query MongoDB Atlas clusters and manage collections and indexes.
 - [Neon](https://neon.tech) `https://mcp.neon.tech/mcp`
   🔐 - Provision and query Neon Postgres projects and branches.
+- [PlanMint x402](https://planmint.psyverse.fun) `https://planmint.psyverse.fun/mcp`
+  [![PlanMint x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/planmint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/planmint-x402)
+  🔓 - Zero-DB Postgres EXPLAIN (ANALYZE, BUFFERS) bottleneck parser, CREATE INDEX CONCURRENTLY synthesizer, and pganalyze TCO gate.
 - [PostData](https://postdata.cloud) `https://api.postdata.cloud/mcp`
   [![PostData MCP connector](https://glama.ai/mcp/connectors/cloud.postdata/postdata/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.postdata/postdata)
   🔓 - Free, no-signup IoT sensor store: get a device name, read readings and history, wait for a flashed board to report.
@@ -1627,6 +1630,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sato Hub](https://satohub.ai/mcp) `https://satohub.ai/api/mcp`
   [![Sato Hub MCP connector](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents/badges/score.svg)](https://glama.ai/mcp/connectors/ai.satohub/onchain-agents)
   🔓 - Search a scored index of crypto-agent tooling, then preflight a repo, package, endpoint or token.
+- [ScopeMint x402](https://scopemint.psyverse.fun) `https://scopemint.psyverse.fun/mcp`
+  [![ScopeMint x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/scopemint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/scopemint-x402)
+  🔓 - Zero-DB AI coding agent anti-sabotage git diff auditor, scope contract enforcer, and Claude PreToolUse hook generator.
 - [Screwtape.ai](https://screwtape.ai) `https://screwtape.ai/mcp`
   [![Screwtape.ai MCP connector](https://glama.ai/mcp/connectors/ai.screwtape/screwtape/badges/score.svg)](https://glama.ai/mcp/connectors/ai.screwtape/screwtape)
   🔓 - Pass, fail, or retry verdicts on agent output, plus multi-agent consensus scoring and false-consensus risk.
