@@ -3158,6 +3158,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HeyYumi](https://heyyumi.ai) `https://mcp.heyyumi.ai/mcp`
   [![HeyYumi MCP connector](https://glama.ai/mcp/connectors/ai.heyyumi/heyyumi/badges/score.svg)](https://glama.ai/mcp/connectors/ai.heyyumi/heyyumi)
   🔐 - Search verified Korean restaurants and bars by filters, then request a table booking in chat.
+- [Jupiter Recipes](https://www.jupiter.shop/connect-ai) `https://connect.jupiter.co/mcp`
+  [![Jupiter Recipes MCP connector](https://glama.ai/mcp/connectors/co.jupiter.connect/jupiter-recipes/badges/score.svg)](https://glama.ai/mcp/connectors/co.jupiter.connect/jupiter-recipes)
+  🔓 🔐 - Find recipes from food creators, watch their cooking videos, and save the ones you like.
 - [Loafy](https://loafy.ai/claude) `https://loafy.ai/mcp`
   [![Loafy MCP connector](https://glama.ai/mcp/connectors/ai.loafy/loafy/badges/score.svg)](https://glama.ai/mcp/connectors/ai.loafy/loafy)
   🔓 - Sourdough dough calculators, a bake planner, the open book The Sourdough Framework and a personal bake journal.
