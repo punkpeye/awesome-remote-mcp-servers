@@ -3026,6 +3026,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Trust Check](https://trust-check.gm-tools.workers.dev) `https://trust-check.gm-tools.workers.dev/mcp`
   [![Trust Check MCP connector](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gmahar82-stack/trust-check)
   🔓 - Safety check for a Base token or address before you trade or pay it; USDC per call via x402.
+- [UK & EU Company Registry KYB API](https://apify.com/aditya.mulawarman/eu-uk-company-registry-kyb) `https://mcp.apify.com/?tools=aditya.mulawarman/eu-uk-company-registry-kyb`
+  [![UK & EU Company Registry KYB API MCP connector](https://glama.ai/mcp/connectors/io.github.adityamulawarman/eu-uk-company-registry-kyb/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adityamulawarman/eu-uk-company-registry-kyb)
+  🔐 - Verify UK & EU companies, EU VIES VAT, GLEIF LEIs, and daily new incorporations via official government APIs.
 - [Unlock Pulse](https://billibo6.github.io/unlockpulse/ai.html) `https://unlockpulse-mcp.unlockpulse.workers.dev/mcp`
   [![Unlock Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Billibo6/unlockpulse)
   🔓 - Token unlock calendar for the next 60 days, rated by size vs circulating supply, with past-unlock price history.
