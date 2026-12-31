@@ -6917,6 +6917,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vibe Manufacturing](https://vibe-manufacturing.com/agents) `https://vibe-manufacturing.com/api/mcp`
   [![Vibe Manufacturing MCP connector](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibe-manufacturing/manufacturer-finder)
   🔓 - Describe a hardware product, get a sourcing plan per part, matched manufacturers and quote requests.
+- [Vyom Vedic Astrology](https://vyomastro.com/connect/) `https://mcp.myoracular.com/mcp`
+  [![Vyom Vedic Astrology MCP connector](https://glama.ai/mcp/connectors/com.myoracular.mcp/vyom-vedic-astrology/badges/score.svg)](https://glama.ai/mcp/connectors/com.myoracular.mcp/vyom-vedic-astrology)
+  🔐 - Read your saved Vedic birth charts, dasha periods, transits and Panchang; needs a paid Vyom plan.
 - [Zip1](https://zip1.io) `https://zip1.io/mcp`
   🔓 - Shorten URLs with custom or emoji slugs, optional password and click limits, and read their click analytics.
 - [Zodiacs](https://zodiacs.org/developers/ai/) `https://zodiacs.org/mcp`
