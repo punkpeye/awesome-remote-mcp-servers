@@ -2404,6 +2404,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Cashboard Signals](https://cashboard.live/docs/signals-api) `https://cashboard.live/mcp`
   [![Cashboard Signals MCP connector](https://glama.ai/mcp/connectors/live.cashboard/signals/badges/score.svg)](https://glama.ai/mcp/connectors/live.cashboard/signals)
   🔓 - Hyperliquid perps scans, OI movers, funding extremes, Solana swaps; pay per call in USDC via x402, free daily samples.
+- [Cavalry](https://cavalryterminal.com) `https://cavalryterminal.com/mcp`
+  [![Cavalry MCP connector](https://glama.ai/mcp/connectors/com.cavalryterminal/sec-filings/badges/score.svg)](https://glama.ai/mcp/connectors/com.cavalryterminal/sec-filings)
+  🔐 - U.S. SEC filings, insider and politician trades, company financials and fund holdings. OAuth with a Cavalry account. Free: 14 of 23 tools. Premium: all 23.
 - [CeylonCharts](https://www.ceyloncharts.com) `https://mcp.ceyloncharts.com/mcp`
   [![CeylonCharts MCP connector](https://glama.ai/mcp/connectors/com.ceyloncharts.mcp/ceylon-charts/badges/score.svg)](https://glama.ai/mcp/connectors/com.ceyloncharts.mcp/ceylon-charts)
   🔐 - Colombo Stock Exchange (CSE) market data — prices, fundamentals, technicals, screening, and macro indicators.
