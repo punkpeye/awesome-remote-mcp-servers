@@ -1,0 +1,10 @@
+name = "Gangway AIS"
+vendor = "Gangway AIS"
+endpoint = "https://gangwayais.com/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://gangwayais.com/docs/mcp/"
+category = "search"
+blurb = "Looks up vessels and ports from AIS: last position, track, port calls, arrivals and waiting times at anchor."
+official = true
+maintainer = false
