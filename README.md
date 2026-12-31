@@ -3239,6 +3239,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ludo.ai](https://ludo.ai/api-mcp-integration) `https://mcp.ludo.ai/mcp`
   [![Ludo.ai MCP connector](https://glama.ai/mcp/connectors/ai.ludo/game-assets/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ludo/game-assets)
   🔓 - Game sprites, spritesheet animations, rigged 3D models, video, music, SFX and voices; generation needs a Ludo API key.
+- [Mecha Evoloop](https://4you.bz/games/mecha-evoloop/about/en/?src=awesomeremote&from=ai) `https://4you.bz/games/mecha-evoloop/api/mcp/awesomeremote`  
+  [![Mecha Evoloop MCP connector](https://glama.ai/mcp/connectors/io.github.kazamineko/mecha-evoloop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kazamineko/mecha-evoloop)  
+  🔐 - Check your mech, compare builds and manage equipment in a free 3D idle game.
 - [PC Game Price Broker](https://company.eloai.io) `https://company.eloai.io/mcp`
   [![PC Game Price Broker MCP connector](https://glama.ai/mcp/connectors/io.eloai.company/price-broker/badges/score.svg)](https://glama.ai/mcp/connectors/io.eloai.company/price-broker)
   🔓 - Lowest live price for any PC game across 13 stores, with every store price and the record low.
