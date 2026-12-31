@@ -4326,6 +4326,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
+- [axonpush](https://axonpush.xyz) `https://api.axonpush.xyz/mcp`
+  [![axonpush MCP connector](https://glama.ai/mcp/connectors/xyz.axonpush/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.axonpush/mcp)
+  🔐 - Search AI agent traces, logs, errors and costs to find why a run failed.
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
   [![Baromio MCP connector](https://glama.ai/mcp/connectors/io.baromio/baromio/badges/score.svg)](https://glama.ai/mcp/connectors/io.baromio/baromio)
   🔐 - Read uptime, incidents, SSL, domain expiry and Core Web Vitals; create, edit and pause monitors on paid plans.
