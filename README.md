@@ -5805,6 +5805,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MCPShield](https://mcpshield.dev/about) `https://mcpshield.dev/mcp`
   [![MCPShield MCP connector](https://glama.ai/mcp/connectors/dev.mcpshield/mcpshield/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mcpshield/mcpshield)
   🔓 - Scan remote MCP servers for tool-poisoning and prompt injection, audit A2A/MCP security, and route live x402 agents.
+- [Midkernel Threat Intel](https://www.midkernel.com/security/docs/mcp) `https://www.midkernel.com/security/app/mcp/threat-intel`
+  [![Midkernel Threat Intel MCP connector](https://glama.ai/mcp/connectors/com.midkernel/threat-intel/badges/score.svg)](https://glama.ai/mcp/connectors/com.midkernel/threat-intel)
+  🔓 - Read-only public-source threat intel: sources, classes, new or changed records, daily report, trends, CVE/GHSA lookup.
 - [Mifori CertAgent](https://agent.mifori.com) `https://agent.mifori.com/mcp`
   [![Mifori CertAgent MCP connector](https://glama.ai/mcp/connectors/com.mifori.agent/mifori-cert-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.mifori.agent/mifori-cert-agent)
   🔓 - Live AI agent trust oracle: audit synthetic IQ, latency and JSON compliance via x402 or free telemetry tokens.
