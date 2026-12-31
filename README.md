@@ -6940,4 +6940,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ## Contributing
 
 Found a remote server that belongs here? See [CONTRIBUTING.md](CONTRIBUTING.md).
-
+- [KernelGuard x402](https://kernelguard.psyverse.fun) `https://kernelguard.psyverse.fun/mcp`
+  [![KernelGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/kernelguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/kernelguard-x402)
+  🔓 - Zero-DB Linux glibc (CVE-2026-136270) & ConfusedTCP (CVE-2026-157840) exposure scanner, Dockerfile/sysctl CI gate & zero-downtime mitigation generator.
