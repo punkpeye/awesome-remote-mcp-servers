@@ -1,0 +1,9 @@
+name = "Vyom Vedic Astrology"
+vendor = "Oracular"
+endpoint = "https://mcp.myoracular.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://vyomastro.com/connect/"
+category = "search"
+blurb = "Reads Vedic birth charts, dasha periods, transits and Panchang from a Vyom account. Paid plan needed."
+official = true
