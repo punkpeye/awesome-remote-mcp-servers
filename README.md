@@ -6937,4 +6937,4 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 ## Contributing
 
 Found a remote server that belongs here? See [CONTRIBUTING.md](CONTRIBUTING.md).
-
+- <a href="https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/linkguard-x402"><img width="320" src="https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/linkguard-x402/badges/score.svg" alt="LinkGuard x402 MCP server"></a> [LinkGuard x402](https://github.com/gewenbo01-debug/linkguard-x402) - Live SSRF-hardened affiliate redirect tracer, silent / stripping detector, FTC  auditor & multi-rail affiliate TCO analyzer via Streamable HTTP MCP (),  CLI & x402 (zsh.01 Base USDC).
