@@ -4729,7 +4729,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Look up measured status, 402 validity, latency, price and payTo of paid x402 APIs on Base before paying.
 - [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp) `https://app.thechargebackdesk.com/mcp`
   [![ChargebackDesk MCP connector](https://glama.ai/mcp/connectors/com.thechargebackdesk/chargebackdesk/badges/score.svg)](https://glama.ai/mcp/connectors/com.thechargebackdesk/chargebackdesk)
-  🔐 - Review Stripe chargebacks, gather dispute evidence from your records, and prepare responses before deadlines.
+  🔓 - Review Stripe chargebacks, gather evidence, and prepare responses before deadlines. OAuth needed for account data.
 - [Checkout Page](https://checkoutpage.com) `https://mcp.checkoutpage.com`
   [![Checkout Page MCP connector](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page/badges/score.svg)](https://glama.ai/mcp/connectors/com.checkoutpage/checkout-page)
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
