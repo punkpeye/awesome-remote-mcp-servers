@@ -6896,6 +6896,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpinWheelNames](https://spinwheelnames.com) `https://spinwheelnames.com/mcp`
   [![SpinWheelNames MCP connector](https://glama.ai/mcp/connectors/io.github.heyiamluke/spinwheelnames/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.heyiamluke/spinwheelnames)
   🔓 - Spin random name picker wheels, pick random numbers, and search or open shared wheels.
+  - [SpecToShop](https://spectoshop.com) `https://spectoshop.com/mcp`
+  [![SpecToShop MCP connector](https://glama.ai/mcp/connectors/io.github.kevincreehan/spectoshop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kevincreehan/spectoshop)
+  🔓 - Conflict-free Print vs CNC vs Cast vs Mold verdicts and search across 45 verified U.S. manufacturing shops.
 - [Stellara](https://stellara.natlex.it/#api) `https://mcp.stellara.natlex.it/mcp`
   [![Stellara MCP connector](https://glama.ai/mcp/connectors/it.natlex/stellara-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/it.natlex/stellara-mcp)
   🔐 - Swiss Ephemeris astrology: natal charts, transits and synastry, with historical UTC offsets.
