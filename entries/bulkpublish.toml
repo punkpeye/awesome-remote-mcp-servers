@@ -1,0 +1,10 @@
+name = "BulkPublish"
+vendor = "BulkPublish"
+endpoint = "https://mcp.bulkpublish.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.bulkpublish.com/integrations/mcp-server/"
+category = "business"
+blurb = "Drafts, schedules and publishes social media posts across 15 networks, manages media and reads post analytics."
+official = true
+maintainer = false
