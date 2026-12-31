@@ -4924,6 +4924,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Edifiable MCP connector](https://glama.ai/mcp/connectors/fr.edifiable/edifiable/badges/score.svg)](https://glama.ai/mcp/connectors/fr.edifiable/edifiable)
   🔓 - French local zoning plans (PLU): rules per zone and street, quoted to the article, and building permit pieces.
 
+- [Działkopedia](https://dzialkopedia.pl/wtyczka#asystenci-ai) `https://dzialkopedia.pl/mcp`
+  [![Działkopedia MCP connector](https://glama.ai/mcp/connectors/pl.dzialkopedia/dzialkopedia/badges/score.svg)](https://glama.ai/mcp/connectors/pl.dzialkopedia/dzialkopedia)
+  🔓 - Polish land plot notarial prices (RCN), 1 km surroundings, POG 2026 zoning, parcel finder, and buying costs.
 - [Eigenheim Invest](https://eigenheim-invest.de/immobilienpreise-berlin/) `https://eigenheim-invest.de/mcp/`
   [![Eigenheim Invest MCP connector](https://glama.ai/mcp/connectors/io.github.magicSEO/eigenheim-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.magicSEO/eigenheim-mcp)
   🔓 - Berlin property prices per m² by locality, rental yields, land values 2026, population forecast and active listings.
