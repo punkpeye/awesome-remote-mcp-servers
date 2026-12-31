@@ -2809,6 +2809,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Polish Company Financials (Compabase)](https://compabase.com/docs/mcp/) `https://compabase.com/api/mcp/financials`
   [![Polish Company Financials (Compabase) MCP connector](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ContentWriterco/polish-company-financials)
   🔓 - Financial statements of Polish companies (KRS): revenue, profit, assets, industry rankings and sector benchmarks.
+- [Poolproof](https://poolproof.ru/docs#mcp) `https://poolproof.ru/mcp`
+  [![Poolproof MCP connector](https://glama.ai/mcp/connectors/io.github.nojeans/poolproof-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nojeans/poolproof-mcp)
+  🔓 - 23 DeFi/Solana/EVM checks, Hyperliquid perps, 6-DEX funding spreads, and web/SEC/DNS tools (free tier + x402).
 - [PredixLab](https://predixlab.com) `https://api.predixlab.com/mcp/`
   [![PredixLab MCP connector](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab)
   🔐 - Daily US stock signals, screeners and options analysis over MCP. Read-only.
