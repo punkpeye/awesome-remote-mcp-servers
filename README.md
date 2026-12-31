@@ -441,6 +441,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Whichli](https://whichli.com/ai) `https://whichli.com/api/mcp`
   [![Whichli MCP connector](https://glama.ai/mcp/connectors/com.whichli/photo-polls/badges/score.svg)](https://glama.ai/mcp/connectors/com.whichli/photo-polls)
   🔓 - Create head-to-head photo polls from image or product URLs and read ranked voting results.
+- [Yihetong](https://yihetong.yi-types.com) `https://esign.yi-types.com/mcp`
+  [![Yihetong MCP connector](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract/badges/score.svg)](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract)
+  🔐 - Electronic contract workflows, clause risk review, hosted confirmation gates and CA e-signing.
 
 ### 🌾 <a name="agriculture"></a>Agriculture
 
