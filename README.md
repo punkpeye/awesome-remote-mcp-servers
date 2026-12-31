@@ -1760,6 +1760,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
   🔓 - Verifiable work layer for AI: 153 tools, cross-AI handover, and an AER-1 receipt for every job.
+- [chenzhiwei951/trademesh-edge-mcp-suite](https://github.com/chenzhiwei951/trademesh-edge-mcp-suite) - Zero-API-key Cloudflare Edge MCP Servers (23 live tools) for OpenAPI linting, SQL safety, and developer utilities.
 
 ### 🛒 <a name="e-commerce"></a>E-Commerce
 
