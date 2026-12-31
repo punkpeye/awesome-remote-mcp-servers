@@ -1675,6 +1675,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TechFabric](https://www.techfabric.com) `https://www.techfabric.com/mcp`
   [![TechFabric MCP connector](https://glama.ai/mcp/connectors/com.techfabric/techfabric/badges/score.svg)](https://glama.ai/mcp/connectors/com.techfabric/techfabric)
   🔓 - Search and read TechFabric's Databricks and AI content: blog posts with FAQs, services, case studies.
+- [TekAutomations IT Tools](https://tekautomations.com/ai-tools/?utm_source=awesome-remote-mcp-servers) `https://mcp.tekautomations.com/mcp`
+  [![TekAutomations IT Tools MCP connector](https://glama.ai/mcp/connectors/com.tekautomations/it-cost-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.tekautomations/it-cost-tools)
+  🔓 - Microsoft 365 license costs, Microsoft 2027 dates, SQL Server connection fixes and MSP pricing math.
 - [Termalin](https://termal.in) `https://termal.in/mcp`
   [![Termalin MCP connector](https://glama.ai/mcp/connectors/in.termal/termalin-web/badges/score.svg)](https://glama.ai/mcp/connectors/in.termal/termalin-web)
   🔐 - Run commands and read or write files over SSH/SFTP on your enrolled servers.
