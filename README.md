@@ -4649,6 +4649,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StudioSphere Pulse](https://pulse.studiosphere.space) `https://mcp.studiosphere.space/mcp`
   [![StudioSphere Pulse MCP connector](https://glama.ai/mcp/connectors/space.studiosphere/pulse/badges/score.svg)](https://glama.ai/mcp/connectors/space.studiosphere/pulse)
   🔓 - Audio analysis for authorized public URLs: BPM, musical key, and waveform peaks.
+- [ThumbnailGate](https://thumbnailgate.com/mcp?utm_source=mcp_dir&utm_medium=github&utm_campaign=awesome_mcp_servers) `https://thumbnailgate.com/api/mcp`
+  🔑 - Pre-publish YouTube (16:9), Shorts, TikTok, and Reels (9:16) thumbnail QA (Smart TV 50% safe fold, 168px mobile feed, Blind AI) and 3-variant A/B generation across 20 languages; public initialize/tools/list, Bearer API key for tools/call.
 - [TranscriptAPI](https://transcriptapi.io/mcp) `https://api.transcriptapi.io/mcp`
   [![TranscriptAPI MCP connector](https://glama.ai/mcp/connectors/io.transcriptapi/youtube-transcript/badges/score.svg)](https://glama.ai/mcp/connectors/io.transcriptapi/youtube-transcript)
   🔓 - YouTube transcripts with timestamps, plus video search, channel uploads and playlists. Calls need a free API key.
