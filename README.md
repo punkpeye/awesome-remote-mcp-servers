@@ -5010,7 +5010,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Audits a landlord's CAM reconciliation against the commercial lease; cites the clause behind each overcharge.
 - [Tidyola 50-City US Short-Term Rental Legality Checker](https://tidyola-str-legality-checker.tidyola.workers.dev/proof) `https://tidyola-str-legality-checker.tidyola.workers.dev/mcp`
   [![Tidyola 50-City US Short-Term Rental Legality Checker MCP connector](https://glama.ai/mcp/connectors/dev.workers.tidyola.tidyola-str-legality-checker/str-legality-checker/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.tidyola.tidyola-str-legality-checker/str-legality-checker)
-  🔑 - Check US city short-term rental rules, permit caps, waitlists, and freezes with official city sources.
+  🔓 - Check US city short-term rental rules, permit caps, waitlists, and freezes with official city sources.
 - [TrueFixR + AtlasCast](https://atlasunited.io/api) `https://mcp.atlasunited.io/mcp`
   [![TrueFixR + AtlasCast MCP connector](https://glama.ai/mcp/connectors/io.github.truefixr/atlascast-truefixr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.truefixr/atlascast-truefixr)
   🔓 - Address-level storm event data and forecasted property risk API for AI agents.
