@@ -1357,6 +1357,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DeployIt](https://deployit.ai/docs) `https://mcp.deployit.ai/demo`
   [![DeployIt MCP connector](https://glama.ai/mcp/connectors/ai.deployit/product-expert/badges/score.svg)](https://glama.ai/mcp/connectors/ai.deployit/product-expert)
   🔓 - Answers questions about a codebase from its code, each with a status; this public demo runs on a demo repository.
+- [Developer Benchmarks](https://developerbenchmarks.com/data/#ask) `https://developerbenchmarks.com/api/mcp/`
+  [![Developer Benchmarks MCP connector](https://glama.ai/mcp/connectors/com.developerbenchmarks/prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.developerbenchmarks/prices)
+  🔓 - Calculate monthly developer tool costs at custom workloads, query speed tests, and inspect open sponsorships.
 - [Devutils](https://devutils.bigfloppy.net) `https://devutils.bigfloppy.net/mcp`
   [![Devutils MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.devutils/devutils/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.devutils/devutils)
   🔓 - Free hosted dev toolkit: UUID, hash, base64, JWT decode, CSV→JSON, time and JSON tools as MCP; no signup.
