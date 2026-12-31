@@ -206,7 +206,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Discover capabilities without a key; an API key is needed to run jobs, with quotes, receipts, artifacts and BYOK.
 - [IdeaAize](https://app.ideaaize.com/mcp-server.html) `https://app.ideaaize.com/mcp`
   [![IdeaAize Official MCP Server MCP connector](https://glama.ai/mcp/connectors/com.ideaaize.app/idea-aize-official-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.ideaaize.app/idea-aize-official-mcp-server)
-  🔑 - 17 AI tools: 22 LLMs, 10 audio-first video studios, images, 30 voices, agents & 1-click WordPress SEO.
+  🔓 - 17 AI tools: 22 LLMs, 10 audio-first video studios, images, 30 voices, agents & 1-click WordPress SEO.
 - [Index Agentica](https://indexagentica.com/?utm_source=awesome-list&utm_medium=pr&utm_campaign=launch-2026q4) `https://mcp.indexagentica.com/mcp`
   [![Index Agentica MCP connector](https://glama.ai/mcp/connectors/com.indexagentica/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.indexagentica/mcp)
   🔓 - Search an agent-first directory of agent tools, MCP servers, skills, protocols and APIs; no key needed.
