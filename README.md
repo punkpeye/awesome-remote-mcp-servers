@@ -5664,6 +5664,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔒 <a name="security"></a>Security
 
+- [RscGuard x402](https://rscguard.psyverse.fun) `https://rscguard.psyverse.fun/mcp`
+  [![RscGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/rscguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/rscguard-x402)
+  🔓 - Zero-DB 10-rule Next.js App Router, React Server Components & Server Actions security firewall, DTO hardener & Snyk/Aikido TCO calculator.
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
