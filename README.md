@@ -3866,6 +3866,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AskWatch Google Search Console MCP connector](https://glama.ai/mcp/connectors/ai.askwatch/gsc/badges/score.svg)](https://glama.ai/mcp/connectors/ai.askwatch/gsc)
   🔓 - Read-only Google Search Console: traffic changes, CTR gaps, cannibalization, URL inspection; tools need a free account.
 
+- [ASODock](https://asodock.com/aso-mcp) `https://asodock.com/mcp/public`
+  [![ASODock MCP connector](https://glama.ai/mcp/connectors/io.github.ichbinhyeok/asodock/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ichbinhyeok/asodock)
+  🔓 - Check App Store and Google Play keyword positions with the source, observation time and result depth.
+
 - [BacklinkMCP](https://backlinkmcp.com/mcp-server-for-seo) `https://backlinkmcp.com/api/mcp`
   [![BacklinkMCP MCP connector](https://glama.ai/mcp/connectors/io.github.johnsmalls22-rgb/backlinkmcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.johnsmalls22-rgb/backlinkmcp-server)
   🔓 - Domain authority, top linking domains, link-gap prospects and AI-answer visibility checks from a domain-level index.
