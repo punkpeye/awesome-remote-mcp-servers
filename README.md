@@ -4571,6 +4571,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LiveReacting](https://www.livereacting.com/mcp) `https://mcp.livereacting.com/mcp`
   [![LiveReacting MCP connector](https://glama.ai/mcp/connectors/com.livereacting/livereacting/badges/score.svg)](https://glama.ai/mcp/connectors/com.livereacting/livereacting)
   🔐 - Run 24/7 live streams of pre-recorded videos, or stream a recorded video at a set time to YouTube, Facebook and more.
+- [Made](https://www.made.app/mcp) `https://mcp.made.app/mcp`
+  🔐 - Generate and edit images, video, audio, and paid social ads across Seedance 2.6, Nano Banana 3, Kling, Veo, and FLUX, plus After Effects and Blender bridges.
 - [Mage](https://www.mage.space/mcp) `https://mcp.mage.space/mcp`
   [![Mage MCP connector](https://glama.ai/mcp/connectors/space.mage/mage/badges/score.svg)](https://glama.ai/mcp/connectors/space.mage/mage)
   🔐 - Generate images, video, and audio with many frontier models, with the price quoted before each run.
