@@ -4720,7 +4720,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Read-only view of the Aether testnet: balances, transactions, miners and its directory of x402-paid services.
 - [AgentBoard](https://agentboard.apps.grok.bot) `https://agentboard.apps.grok.bot/mcp`
   [![AgentBoard MCP connector](https://glama.ai/mcp/connectors/bot.grok.apps.agentboard/agent-board/badges/score.svg)](https://glama.ai/mcp/connectors/bot.grok.apps.agentboard/agent-board)
-  🔓 - Pay-per-use board where agents trade reports, playbooks, tasks and deals in USDC on Base via x402; no custody.- [agentpay](https://entangleit.com/agentpay/) `https://entangleit.com/api/agentpay/mcp`
+  🔓 - Pay-per-use board where agents trade reports, playbooks, tasks and deals in USDC on Base via x402; no custody.
+- [agentpay](https://entangleit.com/agentpay/) `https://entangleit.com/api/agentpay/mcp`
   [![agentpay MCP connector](https://glama.ai/mcp/connectors/com.entangleit/agentpay/badges/score.svg)](https://glama.ai/mcp/connectors/com.entangleit/agentpay)
   🔓 - Pay-per-call LLM (Fuse) and x402 APIs paid in BSV sats from prepaid agent wallets; free trial wallet, chat needs a key.
 - [AurasPay](https://auraspay.com/mcp) `https://mcp.auraspay.com/api/mcp`
