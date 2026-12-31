@@ -4969,6 +4969,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kvartiry-Phuket](https://kvartiry-phuket.com/otkrytye-dannye/#english) `https://kvartiry-phuket.com/mcp`
   [![Kvartiry-Phuket MCP connector](https://glama.ai/mcp/connectors/com.kvartiry-phuket/phuket/badges/score.svg)](https://glama.ai/mcp/connectors/com.kvartiry-phuket/phuket)
   🔓 - Russian-language Phuket property guides, districts, asking prices and condo assessment rates, plus weather and beaches.
+- [Layercity: Crexi](https://layercity.com/datasets/crexi) `https://data.layercity.com/mcp/crexi`
+  [![Layercity: Crexi MCP connector](https://glama.ai/mcp/connectors/com.layercity/crexi/badges/score.svg)](https://glama.ai/mcp/connectors/com.layercity/crexi)
+  🔐 - Every Crexi commercial real estate listing in the US, updated daily, with cap rates, price changes and leases.
+- [Layercity: Realtor.ca](https://layercity.com/datasets/realtor-ca) `https://data.layercity.com/mcp/realtor`
+  [![Layercity: Realtor.ca MCP connector](https://glama.ai/mcp/connectors/com.layercity/realtor/badges/score.svg)](https://glama.ai/mcp/connectors/com.layercity/realtor)
+  🔐 - Every Realtor.ca home for sale or rent in Canada, updated daily, with price cuts, relists and rent estimates.
+- [Layercity: Rentals.ca](https://layercity.com/datasets/rentals-ca) `https://data.layercity.com/mcp/rentals`
+  [![Layercity: Rentals.ca MCP connector](https://glama.ai/mcp/connectors/com.layercity.data/rentalsca-canada-homes-for-rent/badges/score.svg)](https://glama.ai/mcp/connectors/com.layercity.data/rentalsca-canada-homes-for-rent)
+  🔐 - Every Rentals.ca home for rent in Canada, updated daily, with floor plan rents, rent drops and market rents.
+- [Layercity: StreetEasy](https://layercity.com/datasets/streeteasy) `https://data.layercity.com/mcp/streeteasy`
+  [![Layercity: StreetEasy MCP connector](https://glama.ai/mcp/connectors/com.layercity/streeteasy/badges/score.svg)](https://glama.ai/mcp/connectors/com.layercity/streeteasy)
+  🔐 - NYC homes for sale and rent from StreetEasy, with sold prices, financing, agents and building records.
 - [LenDb.ai](https://lendb.ai/developers) `https://lendb.ai/mcp`
   [![LenDb.ai MCP connector](https://glama.ai/mcp/connectors/ai.lendb/lendb/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lendb/lendb)
   🔓 - Find US mortgage loan officers by loan type, place and language, with sourced, dated facts.
