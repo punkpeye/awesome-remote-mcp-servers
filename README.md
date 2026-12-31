@@ -198,6 +198,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Glasser](https://glasser.ai) `https://api.glasser.ai/mcp`
   [![Glasser MCP connector](https://glama.ai/mcp/connectors/ai.glasser/glasser/badges/score.svg)](https://glama.ai/mcp/connectors/ai.glasser/glasser)
   🔐 - One key to 1,000+ pay-per-call data APIs: enrichment, SEO, scraping, places, news and social data.
+- [RAGGuard x402](https://ragguard.psyverse.fun) `https://ragguard.psyverse.fun/mcp`
+  [![RAGGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/ragguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/ragguard-x402)
+  🔓 - Deterministic sub-5ms RAG & Vector DB security firewall catching missing Pinecone/Qdrant/pgvector tenant isolation, hidden CSS/zero-width prompt injection, and pre-embedding PII; paid per call via x402.
 - [Hubris](https://hubris.pw) `https://api.hubris.pw/mcp`
   [![Hubris MCP connector](https://glama.ai/mcp/connectors/pw.hubris.api/hubris/badges/score.svg)](https://glama.ai/mcp/connectors/pw.hubris.api/hubris)
   🔐 - Catalogue of 500+ LLMs with ruble pricing, account balance, and OpenAI-compatible chat completions.
