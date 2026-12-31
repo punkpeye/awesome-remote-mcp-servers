@@ -5700,6 +5700,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AuthiChain](https://authichain.com/x402) `https://authichain.com/mcp`
   [![AuthiChain MCP connector](https://glama.ai/mcp/connectors/com.authichain/authichain/badges/score.svg)](https://glama.ai/mcp/connectors/com.authichain/authichain)
   🔓 - Free tools for signed-record verify and EU DPP readiness; paid seal verify is $0.05 USDC on Base via x402.
+- [BeaconGuard x402](https://beaconguard.psyverse.fun) `https://beaconguard.psyverse.fun/mcp`
+  [![BeaconGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/beaconguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/beaconguard-x402)
+  🔓 - Zero-dependency CNAME cloaking DNS probe (`s-cdn.*`), 1x1 stealth beacon plaintext PII leak, FingerprintJS2, and Electron `Cache_Data` telemetry auditor.
 - [CertScore.ai MCP Light](https://certscore.ai/mcp/light) `https://mcp.certscore.ai/mcp/light`
   [![CertScore.ai MCP Light MCP connector](https://glama.ai/mcp/connectors/ai.certscore/mcp-light/badges/score.svg)](https://glama.ai/mcp/connectors/ai.certscore/mcp-light)
   🔓 - Four tools scan public websites for cookie, tracker, consent, policy, and HTTPS/TLS risk signals.
@@ -5902,6 +5905,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Agent Forge](https://theagentforge.io) `https://theagentforge.io/mcp/public`
   [![The Agent Forge MCP connector](https://glama.ai/mcp/connectors/io.theagentforge/forge/badges/score.svg)](https://glama.ai/mcp/connectors/io.theagentforge/forge)
   🔓 - Check MCP servers, skills and packages before install: field reports, skill scans and AI trap data.
+- [TurnGuard x402](https://turnguard.psyverse.fun) `https://turnguard.psyverse.fun/mcp`
+  [![TurnGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/turnguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/turnguard-x402)
+  🔓 - Zero-dependency ChatGPT Desktop `codex_turn_diff_event` opt-out bypass, `~/.codex` 7-day checkpoint, and `.gitignore` blind-spot auditor.
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
