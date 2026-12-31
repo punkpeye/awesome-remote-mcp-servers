@@ -1,0 +1,10 @@
+name = "Headshot Photo Check"
+vendor = "Profilfoto KI"
+endpoint = "https://mcp.profilfoto-ki.de/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/TRW123123/bewerbungsfoto-check-mcp"
+category = "design"
+blurb = "Runs technical checks on a profile or job-application photo (size, crop, brightness, sharpness) and returns a score with tips."
+official = true
+maintainer = false
