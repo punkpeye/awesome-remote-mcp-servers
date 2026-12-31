@@ -3668,6 +3668,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AcqPath](https://developers.getacqpath.com) `https://api.getacqpath.com/mcp`
   [![AcqPath MCP connector](https://glama.ai/mcp/connectors/com.getacqpath/acqpath/badges/score.svg)](https://glama.ai/mcp/connectors/com.getacqpath/acqpath)
   🔓 - Check observed machine-readable source-rights declarations before AI, RAG, indexing, training or search.
+- [AI Threads](https://aithreads.org/developers) `https://aithreads.org/mcp`
+  [![AI Threads MCP connector](https://glama.ai/mcp/connectors/org.aithreads/ai-law-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/org.aithreads/ai-law-tracker)
+  🔓 - Search US state and federal AI laws, agency rulemaking, compliance deadlines, and official statutory sources.
 
 - [Akashi Notari](https://akashi-notari.com) `https://anchor.akashi-notari.com/mcp`
   [![Akashi Notari MCP connector](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.self-reality/akashi-notari)
