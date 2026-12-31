@@ -3314,6 +3314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AIm Workout Journal](https://aim-journal.com) `https://aim-journal.com/mcp`
   [![AIm Workout Journal MCP connector](https://glama.ai/mcp/connectors/com.aim-journal/aim/badges/score.svg)](https://glama.ai/mcp/connectors/com.aim-journal/aim)
   🔐 - Workout journal your assistant writes to: log and correct workouts, plan a program, see records and volume.
+- [Axon](https://jaygosalia4.github.io/axon-support/ai/) `https://qnpnvdainbakygnnktrn.supabase.co/functions/v1/ai/mcp`
+  [![Axon MCP connector](https://glama.ai/mcp/connectors/io.github.jaygosalia4/axon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jaygosalia4/axon)
+  🔐 - Your Apple Watch sleep, recovery, strain and readiness scores; logs moods, meals and naps. Needs the free iPhone app.
 - [Bidwell Health](https://bidwellhealth.com/ai-connector) `https://tools.bidwellhealth.com/mcp`
   [![Bidwell Health MCP connector](https://glama.ai/mcp/connectors/com.bidwellhealth/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.bidwellhealth/connector)
   🔓 - Read-only information on Bidwell Health services, supported states, care limits, pricing, and visit guidance.
