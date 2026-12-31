@@ -590,6 +590,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Roomvana](https://roomvana.ai) `https://api.roomvana.co/mcp`
   [![Roomvana MCP connector](https://glama.ai/mcp/connectors/io.github.TJLDC/roomvana-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.TJLDC/roomvana-mcp)
   🔓 - Browse room types and design styles, then get a Roomvana studio link with those options prefilled.
+- [SameFont AI](https://samefontai.com) `https://samefontai.com/mcp`
+  [![SameFont AI MCP connector](https://glama.ai/mcp/connectors/com.samefontai/samefont-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.samefontai/samefont-ai)
+  🔓 - Plan same-font image text edits, screenshot updates, credit estimates, and acceptable-use compliance checks with zero-upload local redaction routing.
 - [Sceneplane](https://sceneplane.online) `https://mcp.sceneplane.online/v1`
   [![Sceneplane MCP connector](https://glama.ai/mcp/connectors/online.sceneplane/sceneplane/badges/score.svg)](https://glama.ai/mcp/connectors/online.sceneplane/sceneplane)
   🔐 - Build, inspect, render and animate Blender scenes in the cloud; export editable .blend, GLB or STL files.
