@@ -3446,6 +3446,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [bsv.cx](https://bsv.cx) `https://bsv.cx/mcp`
   [![bsv.cx MCP connector](https://glama.ai/mcp/connectors/cx.bsv/bsv-cx/badges/score.svg)](https://glama.ai/mcp/connectors/cx.bsv/bsv-cx)
   🔓 - Timestamp and verify evidence on-chain; let your agent prove what it saw and when.
+- [ClipVault](https://vault.antmoo.cc) `https://vault.antmoo.cc/mcp`
+  [![ClipVault MCP connector](https://glama.ai/mcp/connectors/cc.antmoo.vault/clip-vault/badges/score.svg)](https://glama.ai/mcp/connectors/cc.antmoo.vault/clip-vault)
+  🔓 - Archive URLs from 7 platforms into Obsidian Markdown with SQLite FTS5 search; personal clips need a free token.
 - [Cloud FinOps by OptimNow](https://pypi.org/project/cloud-finops-mcp/) `https://mcp.optimnow.io/mcp`
   [![Cloud FinOps by OptimNow MCP connector](https://glama.ai/mcp/connectors/io.github.OptimNow/cloud-finops/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.OptimNow/cloud-finops)
   🔓 - Fetches FinOps reference guides and waste-pattern runbooks on cloud and AI cost management; no account needed.
