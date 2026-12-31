@@ -5667,6 +5667,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
+- [ActionGuard x402](https://actionguard.psyverse.fun) `https://actionguard.psyverse.fun/mcp`
+  [![ActionGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/actionguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/actionguard-x402)
+  🔓 - Deterministic sub-5ms GitHub Actions workflow firewall catching pull_request_target PwnRequests, unpinned third-party actions, and secret exfiltration; paid per call via x402.
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
@@ -5742,6 +5745,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DnsGuard](https://dnsguard.mike-tusa.workers.dev/) `https://dnsguard.mike-tusa.workers.dev/mcp`
   [![DnsGuard MCP connector](https://glama.ai/mcp/connectors/dev.workers.mike-tusa.dnsguard/dnsguard/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.mike-tusa.dnsguard/dnsguard)
   🔓 - Checks a domain's SPF, DKIM, DMARC, BIMI, MX, MTA-STS and TLS-RPT, with a 0–100 score and fixes.
+- [DockerGuard x402](https://dockerguard.psyverse.fun) `https://dockerguard.psyverse.fun/mcp`
+  [![DockerGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/dockerguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/dockerguard-x402)
+  🔓 - Deterministic sub-5ms Dockerfile, docker-compose.yml, and .dockerignore supply-chain, OCI layer-secret, and container-escape firewall; paid per call via x402.
 - [Domain Intelligence](https://oti-labs.com/mcp-server) `https://oti-labs.com/mcp`
   [![Domain Intelligence MCP connector](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence)
   🔓 - WHOIS/RDAP, DNS, SSL, live subdomains with IPs and SPF/DMARC/DKIM for any domain; 1,000 free lookups a month.
@@ -5790,6 +5796,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kestrova Solidity Security Scanner](https://kestrova-api.onrender.com/scanner) `https://kestrova-api.onrender.com/mcp`
   [![Kestrova Solidity Security Scanner MCP connector](https://glama.ai/mcp/connectors/com.onrender.kestrova-api/kestrova/badges/score.svg)](https://glama.ai/mcp/connectors/com.onrender.kestrova-api/kestrova)
   🔓 - Slither static analysis of Solidity contracts: free findings preview, full report for 1 USDC via x402 on Base or Solana.
+- [KubeGuard x402](https://kubeguard.psyverse.fun) `https://kubeguard.psyverse.fun/mcp`
+  [![KubeGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/kubeguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/kubeguard-x402)
+  🔓 - Deterministic sub-5ms Kubernetes YAML, RBAC, and Pod Security Standards firewall catching privileged pods, hostPath escapes, and wildcard RBAC; paid per call via x402.
 - [Lattice](https://lattice.namiq.io) `https://lattice.namiq.io/mcp`
   [![Lattice MCP connector](https://glama.ai/mcp/connectors/io.namiq/lattice/badges/score.svg)](https://glama.ai/mcp/connectors/io.namiq/lattice)
   🔓 - CVE, KEV, ATT&CK, CWE and detection graph; links marked declared or inferred. 3 tools keyless, all 7 with a free key.
@@ -5893,6 +5902,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Solana Pulse](https://solana-pulse-gateway-1021990235790.us-central1.run.app) `https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp`
   [![Solana Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Timothymycompc/solana-pulse-gateway)
   🔓 - Safety checks for AI agents on Solana: transaction preflight, intent matching and token safety verdicts.
+- [SQLGuard x402](https://sqlguard.psyverse.fun) `https://sqlguard.psyverse.fun/mcp`
+  [![SQLGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/sqlguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/sqlguard-x402)
+  🔓 - Deterministic sub-5ms coding-agent SQL firewall, Postgres zero-downtime migration lock detector, and Supabase RLS auditor; paid per call via x402.
 - [TamingDNS](https://tamingdns.com/mcp) `https://tamingdns.com/mcp`
   [![TamingDNS MCP connector](https://glama.ai/mcp/connectors/com.tamingdns/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tamingdns/mcp)
   🔓 - Checks SPF, DKIM, DMARC, MX, MTA-STS, TLS-RPT, BIMI, DANE and DNSSEC, and analyses email headers.
