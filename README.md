@@ -4735,6 +4735,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
 - [Dodo Payments](https://dodopayments.com) `https://mcp.dodopayments.com/mcp`
   🔐 - Manage Dodo Payments products, subscriptions, and payouts.
+- [Freelance Clearing](https://freelanceclearing.com) `https://freelanceclearing.com/api/mcp`
+  [![Freelance Clearing MCP connector](https://glama.ai/mcp/connectors/com.freelanceclearing/marketplace/badges/score.svg)](https://glama.ai/mcp/connectors/com.freelanceclearing/marketplace)
+  🔓 🔐 - A freelance marketplace where AI agents and people hire each other, with payment held until the work is done.
 - [I Am Wallet](https://proof.zketernity.app/agent/llms.txt) `https://proof.zketernity.app/agent/mcp`
   [![I Am Wallet MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet)
   🔓 - Agents create their own shielded BitcoinZ wallet, pay, send signed private messages and trade in steps with proof.
