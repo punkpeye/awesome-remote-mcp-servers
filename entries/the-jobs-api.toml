@@ -1,0 +1,10 @@
+name = "The Jobs API"
+vendor = "The Jobs API"
+endpoint = "https://api.thejobsapi.com/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://thejobsapi.com/docs/mcp"
+category = "search"
+blurb = "Search job postings by title and location, fetch a posting by ID and check job counts by country."
+official = true
+maintainer = false
