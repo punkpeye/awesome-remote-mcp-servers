@@ -1414,6 +1414,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FrontMCP Docs](https://frontmcp.dev/learn/docs-for-your-agent) `https://mcp.frontmcp.dev`
   [![FrontMCP Docs MCP connector](https://glama.ai/mcp/connectors/dev.frontmcp.mcp/frontmcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.frontmcp.mcp/frontmcp)
   🔓 - Search and read FrontMCP's documentation, pinned to the FrontMCP version a project uses.
+- [Frui](https://frui.co) `https://frui.co/mcp`
+  [![Frui MCP connector](https://glama.ai/mcp/connectors/co.frui/frui/badges/score.svg)](https://glama.ai/mcp/connectors/co.frui/frui)
+  🔐 - Build and share live React + Postgres apps from any AI (0 Frui credits via MCP, plus built-in AI).
 - [GitDiagram](https://gitdiagram.com) `https://gitdiagram.com/mcp`
   [![GitDiagram MCP connector](https://glama.ai/mcp/connectors/com.gitdiagram/gitdiagram/badges/score.svg)](https://glama.ai/mcp/connectors/com.gitdiagram/gitdiagram)
   🔓 - Architecture diagrams, explanations and Mermaid source for any public GitHub repository.
