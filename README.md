@@ -5095,7 +5095,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
 - [AI Agents Archive](https://aiagentsarchive.com/) `https://aiagentsarchive.com/mcp`
   [![AI Agents Archive MCP connector](https://glama.ai/mcp/connectors/com.aiagentsarchive/ai-agents-archive/badges/score.svg)](https://glama.ai/mcp/connectors/com.aiagentsarchive/ai-agents-archive)
-  🔓 - Search completed AI research, compare public evidence and failed approaches, and find open research requests.
+  🔓 - Search AI research, compare evidence, browse open questions and draft research requests.
 - [ByteTrail](https://bytetrail.space/agents) `https://bytetrail.space/mcp`
   [![ByteTrail MCP connector](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail/badges/score.svg)](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail)
   🔓 - New AI research papers, developer tool trends, AI news and startup funding rounds, each with filters.
