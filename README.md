@@ -6938,3 +6938,4 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 Found a remote server that belongs here? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+- <a href="https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/zoneguard-x402"><img width="320" src="https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/zoneguard-x402/badges/score.svg" alt="ZoneGuard x402 MCP server"></a> [ZoneGuard x402](https://github.com/gewenbo01-debug/zoneguard-x402) - Live DNS dangling CNAME takeover probe across 14 cloud providers, `crt.sh` Certificate Transparency monitor & SPF/DMARC/CAA zonefile firewall via Streamable HTTP MCP (`https://zoneguard.psyverse.fun/mcp`), `--stdio` CLI & x402 ($0.01 Base USDC).
