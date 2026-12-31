@@ -3609,6 +3609,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sensefold](https://sensefold.app/for-agents) `https://api.sensefold.app/mcp`
   [![Sensefold MCP connector](https://glama.ai/mcp/connectors/app.sensefold/sensefold/badges/score.svg)](https://glama.ai/mcp/connectors/app.sensefold/sensefold)
   🔐 - Search, read and write your saved articles, threads, PDFs, notes and AI chats as Markdown.
+- [Shubham Nigam AI Tech Notes](https://www.shubhamnigam.com/mcp) `https://www.shubhamnigam.com/api/mcp`
+  [![Shubham Nigam AI Tech Notes MCP connector](https://glama.ai/mcp/connectors/io.github.richexplorer/shubhamnigam-notes-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.richexplorer/shubhamnigam-notes-mcp)
+  🔓 - Search and read Shubham Nigam's AI blog on agents, MCP, local LLMs and CVEs, with a link to each source.
 - [SlashYear](https://slashyear.com) `https://slashyear.com/mcp`
   [![SlashYear MCP connector](https://glama.ai/mcp/connectors/com.slashyear/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.slashyear/mcp)
   🔓 - Dated historical events, each a verbatim sentence from a cited Wikipedia revision, searchable by year, day or subject.
