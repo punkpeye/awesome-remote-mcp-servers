@@ -6932,3 +6932,5 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 Found a remote server that belongs here? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+- [Ours MCP](https://github.com/oursmemeg-dev/ours-mcp)
+  🔓 - BNB Chain 50x perpetual futures DEX (24/7 XAU Gold, BTC, ETH, BNB, live $XFID mainnet market) and permissionless token + perp creation endpoints. Docs: https://ours.meme/llms.txt
