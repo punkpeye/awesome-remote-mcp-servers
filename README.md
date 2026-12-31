@@ -3221,6 +3221,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Deckodex](https://deckodex.com/assistant) `https://deckodex.com/mcp`
   [![Deckodex MCP connector](https://glama.ai/mcp/connectors/com.deckodex/deckodex/badges/score.svg)](https://glama.ai/mcp/connectors/com.deckodex/deckodex)
   🔐 - Gundam Card Game cards, prices, tournament meta, and your Deckodex collection and decks.
+- [Demosnack](https://demosnack.com/feeds) `https://demosnack.com/api/mcp`
+  🔓 - Live indie Steam demo index (42,000+ free demos), Steam tag competition analysis, 2027 indie festival deadlines, and curated demo shelves.
 - [Diogenes EVE: Frontier](https://diogenesgateway.com/#eve-frontier) `https://diogenesgateway.com/mcp/eve-frontier`
   [![Diogenes EVE: Frontier MCP connector](https://glama.ai/mcp/connectors/io.github.stand-out-of-my-sun/diogenes-eve-frontier-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.stand-out-of-my-sun/diogenes-eve-frontier-mcp)
   🔓 - 14 Sui Move smart assembly development engines, smart gate route planner, and capacitor optimizer.
