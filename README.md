@@ -6291,6 +6291,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [Roboride](https://roboride.cc/airport-transfer-deadline) `https://roboride.cc/api/mcp`
+  🔓 - Live US & global robotaxi service areas (Waymo, Zoox, Tesla), airport terminal pickup rules, cross-timezone airport transfer booking deadlines across 26 airports, and 70-airport luggage storage lookup.
 - [Seoulpin](https://seoulpin.com/booking-help/) `https://seoulpin.com/mcp`
   [![Seoulpin MCP connector](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge/badges/score.svg)](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge)
   🔓 - Free Seoul local guide, open pharmacy finder, live Naver itinerary checker, and Korean booking concierge.
