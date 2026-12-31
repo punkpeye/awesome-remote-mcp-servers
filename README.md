@@ -1293,6 +1293,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Breakwire](https://breakwire.org) `https://breakwire.org/mcp?ref=awesome-remote-mcp`
   [![Breakwire MCP connector](https://glama.ai/mcp/connectors/org.breakwire/breakwire/badges/score.svg)](https://glama.ai/mcp/connectors/org.breakwire/breakwire)
   🔓 - Look up an API, SDK or MCP error; get the source-linked breaking change, deprecation or advisory and its fix.
+- [Bulk Domain Availability Checker (RDAP)](https://apify.com/martingventures/bulk-domain-availability-checker) `https://mcp.apify.com/?tools=martingventures/bulk-domain-availability-checker`
+  [![Bulk Domain Availability Checker (RDAP) MCP connector](https://glama.ai/mcp/connectors/io.github.martingventures-collab/bulk-domain-availability-checker/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.martingventures-collab/bulk-domain-availability-checker)
+  🔐 - Check domain availability, expiry dates, registrars, and nameservers in bulk with RDAP.
 - [CacheBoost](https://www.cache-boost.com/support/mcp/overview) `https://api.cache-boost.com/mcp`
   [![CacheBoost MCP connector](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost/badges/score.svg)](https://glama.ai/mcp/connectors/com.cache-boost/cacheboost)
   🔑 - Warm CDN and reverse-proxy caches from 12 regions after a deploy or purge, then read the run's hit/miss stats.
@@ -2870,6 +2873,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Scrapling x402 Data Store](https://scraplingdata.xyz) `https://scraplingdata.xyz/mcp`
   [![Scrapling x402 Data Store MCP connector](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store)
   🔓 - Crypto prices, DeFi TVL and yields, Polymarket odds, token risk and web scraping; pay per call in USDC via x402.
+- [SEC Form 4 Insider Trading Scraper](https://apify.com/martingventures/sec-form-4-insider-trading-scraper) `https://mcp.apify.com/?tools=martingventures/sec-form-4-insider-trading-scraper`
+  [![SEC Form 4 Insider Trading Scraper MCP connector](https://glama.ai/mcp/connectors/io.github.martingventures-collab/sec-form-4-insider-trading-scraper/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.martingventures-collab/sec-form-4-insider-trading-scraper)
+  🔐 - Get structured insider buying and selling data from official SEC Form 4 filings.
 - [Sector Pulse](https://sector-pulse.app) `https://sector-pulse.app/api/mcp`
   [![Sector Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse)
   🔓 - US sector rotation: 30 sector baskets ranked each session, with a daily record; history needs a key.
@@ -3863,6 +3869,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AskWatch Google Search Console MCP connector](https://glama.ai/mcp/connectors/ai.askwatch/gsc/badges/score.svg)](https://glama.ai/mcp/connectors/ai.askwatch/gsc)
   🔓 - Read-only Google Search Console: traffic changes, CTR gaps, cannibalization, URL inspection; tools need a free account.
 
+- [ASO Keyword Rank Tracker](https://apify.com/martingventures/app-store-keyword-rank-tracker) `https://mcp.apify.com/?tools=martingventures/app-store-keyword-rank-tracker`
+  [![ASO Keyword Rank Tracker MCP connector](https://glama.ai/mcp/connectors/io.github.martingventures-collab/app-store-keyword-rank-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.martingventures-collab/app-store-keyword-rank-tracker)
+  🔐 - Track App Store and Google Play keyword rankings, rank changes, and the top 3 apps.
 - [BacklinkMCP](https://backlinkmcp.com/mcp-server-for-seo) `https://backlinkmcp.com/api/mcp`
   [![BacklinkMCP MCP connector](https://glama.ai/mcp/connectors/io.github.johnsmalls22-rgb/backlinkmcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.johnsmalls22-rgb/backlinkmcp-server)
   🔓 - Domain authority, top linking domains, link-gap prospects and AI-answer visibility checks from a domain-level index.
@@ -4423,6 +4432,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sentry](https://sentry.io) `https://mcp.sentry.dev/mcp`
   [![Sentry MCP connector](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry/badges/score.svg)](https://glama.ai/mcp/connectors/dev.sentry.mcp/sentry)
   🔐 - Investigate Sentry issues, events, and releases, and run Seer root-cause analysis.
+- [Sitemap Extractor + New Page Alerts](https://apify.com/martingventures/sitemap-new-page-watcher) `https://mcp.apify.com/?tools=martingventures/sitemap-new-page-watcher`
+  [![Sitemap Extractor + New Page Alerts MCP connector](https://glama.ai/mcp/connectors/io.github.martingventures-collab/sitemap-new-page-watcher/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.martingventures-collab/sitemap-new-page-watcher)
+  🔐 - Extract website sitemap URLs and detect newly added, changed, and removed pages.
 - [SolidPing](https://www.solidping.io) `https://solidping.io/api/v1/mcp?auth=required`
   [![SolidPing MCP connector](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fclairamb/solidping)
   🔐 - Create, run and diagnose uptime checks across 40+ types, read incidents, and manage status pages and maintenance.
@@ -5186,6 +5198,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Research Methods Library](https://research-methods-mcp.vercel.app/) `https://research-methods-mcp.vercel.app/mcp`
   [![Research Methods Library MCP connector](https://glama.ai/mcp/connectors/io.github.mikenguyen13/research-methods-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mikenguyen13/research-methods-mcp)
   🔓 - Study designs, assumptions, runnable R and Python code, and citations from research methods textbooks.
+- [Research Papers API (OpenAlex, Crossref, arXiv)](https://apify.com/martingventures/research-papers-api) `https://mcp.apify.com/?tools=martingventures/research-papers-api`
+  [![Research Papers API (OpenAlex, Crossref, arXiv) MCP connector](https://glama.ai/mcp/connectors/io.github.martingventures-collab/research-papers-api/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.martingventures-collab/research-papers-api)
+  🔐 - Search OpenAlex, Crossref, and arXiv together for de-duplicated research paper data.
 - [Robot Skill Hub](https://hub.superfastrobotics.com/) `https://api.superfastrobotics.com/mcp`
   [![Robot Skill Hub MCP connector](https://glama.ai/mcp/connectors/io.github.Superfast-Robotics/robot-skill-hub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Superfast-Robotics/robot-skill-hub)
   🔓 - Find pinned robot code and inspect source, compatibility and execution evidence.
@@ -5252,6 +5267,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Apify Scraping Toolbox](https://apify.com/travelmonitorlab) `https://adagasolutions.lu/mcp`
   [![Adaga solutions — Data APIs Toolbox MCP connector](https://glama.ai/mcp/connectors/io.github.jeffreyturov-dev/adaga-solutions-toolbox/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jeffreyturov-dev/adaga-solutions-toolbox)
   🔓 - 13 pay-per-event data APIs: local AI-presence audits, Google Maps, TikTok, LinkedIn, reviews, fuel, AEO.
+- [App Store Complaint Finder: Review Themes with Counts](https://apify.com/martingventures/app-store-complaint-finder) `https://mcp.apify.com/?tools=martingventures/app-store-complaint-finder`
+  [![App Store Complaint Finder: Review Themes with Counts MCP connector](https://glama.ai/mcp/connectors/io.github.martingventures-collab/app-store-complaint-finder/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.martingventures-collab/app-store-complaint-finder)
+  🔐 - Group an iOS app's negative App Store reviews into ranked complaint themes with quotes.
 - [AppClap](https://app-clap.com) `https://mcp.app-clap.com/mcp`
   [![AppClap MCP connector](https://glama.ai/mcp/connectors/com.app-clap/appclap/badges/score.svg)](https://glama.ai/mcp/connectors/com.app-clap/appclap)
   🔓 - Search 8,600+ web apps by need, ranked purely by fit, with prices and features checked on each vendor's own site.
@@ -5944,6 +5962,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Antwork](https://antwork.io?utm_source=awesome-remote-mcp-punkpeye&utm_medium=referral&utm_campaign=directories) `https://api.antwork.io/mcp`
   [![Antwork MCP connector](https://glama.ai/mcp/connectors/io.antwork/social/badges/score.svg)](https://glama.ai/mcp/connectors/io.antwork/social)
   🔐 - Draft, schedule and publish posts to Instagram, LinkedIn, X, Threads, Facebook, YouTube, TikTok and Pinterest.
+- [Bluesky Posts Search & Mentions](https://apify.com/martingventures/bluesky-keyword-brand-monitor) `https://mcp.apify.com/?tools=martingventures/bluesky-keyword-brand-monitor`
+  [![Bluesky Posts Search & Mentions MCP connector](https://glama.ai/mcp/connectors/io.github.martingventures-collab/bluesky-keyword-brand-monitor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.martingventures-collab/bluesky-keyword-brand-monitor)
+  🔐 - Search public Bluesky posts and get only new mentions of your brand or keywords.
 - [Breakreach](https://www.breakreach.com/agents) `https://api.breakreach.com/mcp`
   [![Breakreach MCP connector](https://glama.ai/mcp/connectors/com.breakreach/breakreach/badges/score.svg)](https://glama.ai/mcp/connectors/com.breakreach/breakreach)
   🔐 - Schedule and publish posts on 19 social networks, reply to comments and DMs, and read post analytics.
