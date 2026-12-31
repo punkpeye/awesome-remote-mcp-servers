@@ -1,0 +1,10 @@
+name = "Master AI Labs Store"
+vendor = "Master AI Labs"
+endpoint = "https://masterailabs.com/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://masterailabs.com/mcp"
+category = "business"
+blurb = "Lists services and prices, sends a buying request, and runs website, domain and e-mail checks paid per call."
+official = true
+maintainer = false
