@@ -1,0 +1,10 @@
+name = "ZeroLog Firmware Index"
+vendor = "ZeroLog"
+endpoint = "https://firmware-index.zerolog.ch/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://firmware-index.zerolog.ch/api-docs"
+category = "docs"
+blurb = "Looks up server, storage, networking, and UPS firmware versions and vendor security advisories."
+official = true
+maintainer = false
