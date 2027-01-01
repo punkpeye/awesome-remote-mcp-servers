@@ -702,6 +702,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![ViewportWitness MCP connector](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Baffles78/viewport-witness)
   🔓 - Paid browser QA across three viewports: screenshots, accessibility checks and baseline diffs.
 
+- [webfetch](https://webfetch.run) `https://mcp.webfetch.run/mcp`
+  [![webfetch MCP connector](https://glama.ai/mcp/connectors/run.webfetch/webfetch/badges/score.svg)](https://glama.ai/mcp/connectors/run.webfetch/webfetch)
+  🔐 - Fetch any URL as markdown, HTML or a screenshot from a real browser in a chosen country; API key also works.
+
 ### ☁️ <a name="cloud-platforms"></a>Cloud Platforms
 
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
