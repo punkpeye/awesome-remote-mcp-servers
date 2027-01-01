@@ -3738,6 +3738,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LibreJustice](https://librejustice.fr) `https://librejustice.fr/mcp`
   [![LibreJustice MCP connector](https://glama.ai/mcp/connectors/fr.librejustice/librejustice/badges/score.svg)](https://glama.ai/mcp/connectors/fr.librejustice/librejustice)
   🔐 - French and European case law and legislation, searched in plain language and linked article by article.
+- [License As-Of](https://license-as-of.jarbaslabs.dev) `https://license-as-of.jarbaslabs.dev/mcp`
+  [![License As-Of MCP connector](https://glama.ai/mcp/connectors/dev.jarbaslabs.license-as-of/license-as-of/badges/score.svg)](https://glama.ai/mcp/connectors/dev.jarbaslabs.license-as-of/license-as-of)
+  🔓 - License a GitHub repo had at a git tag on a date, with proof; computes BUSL-1.1, FSL and FCL Change Dates.
 - [Licitações BR](https://mcpize.com/mcp/mcp-licitacoes-br) `https://mcp-licitacoes-br.mcpize.run/mcp`
   [![Licitações BR MCP connector](https://glama.ai/mcp/connectors/io.github.DouglasGouvea/mcp-licitacoes-br/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.DouglasGouvea/mcp-licitacoes-br)
   🔐 - Brazilian public tenders and contracts from PNCP, each fact with its official source and date.
