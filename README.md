@@ -285,6 +285,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Terraphim Skills](https://terraphim-skills.md) `https://mcp.terraphim-skills.md/mcp`
   [![Terraphim Skills MCP connector](https://glama.ai/mcp/connectors/md.terraphim-skills/terraphim-skills/badges/score.svg)](https://glama.ai/mcp/connectors/md.terraphim-skills/terraphim-skills)
   🔓 - Search, preview and discover SKILL.md packages from an anonymous catalogue of curated agent skills.
+- [TommyAPI](https://tommyapi.com/mcp) `https://tommyapi.com/mcp`
+  🔓 - Live prices across 166 LLM, image and video models, token budget simulation and chat completions on one prepaid key.
 - [toolgrep](https://toolgrep.com) `https://toolgrep.com/mcp`
   [![toolgrep MCP connector](https://glama.ai/mcp/connectors/com.toolgrep/toolgrep/badges/score.svg)](https://glama.ai/mcp/connectors/com.toolgrep/toolgrep)
   🔓 - Search developer tools, APIs and MCP servers by need, with crawled pricing, free tier and API facts.
