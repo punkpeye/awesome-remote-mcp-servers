@@ -1759,6 +1759,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool Pixel Art for Games](https://pagespool.com) `https://api.pagespool.com/mcp/pixelart/`
+  [![Pagespool Pixel Art for Games MCP connector](https://glama.ai/mcp/connectors/com.pagespool/pixel-art-for-games/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/pixel-art-for-games)
+  🔐 - Draws tilesets and maps for 2D games and sprite sheets of characters, for Tiled and Godot.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
