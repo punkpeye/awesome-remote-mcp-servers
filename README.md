@@ -1577,6 +1577,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Perq](https://perq.sh/agents) `https://perq.sh/mcp`
   [![Perq MCP connector](https://glama.ai/mcp/connectors/sh.perq/perq/badges/score.svg)](https://glama.ai/mcp/connectors/sh.perq/perq)
   🔓 - Find verified free AI credits, free tiers and startup programs, each with a source link and last-verified date.
+- [PhoneOnPC](https://phoneonpc.com/docs/mcp-setup) `https://mcp.phoneonpc.com/mcp`
+  [![PhoneOnPC MCP connector](https://glama.ai/mcp/connectors/com.phoneonpc/phoneonpc/badges/score.svg)](https://glama.ai/mcp/connectors/com.phoneonpc/phoneonpc)
+  🔐 - Inspect real iPhone, iPad, and Android screens with EN/HE OCR, screen recordings, and saved gestures.
 - [Ply UI](https://ply-ui.com) `https://mcp.ply-ui.com/mcp`
   [![Ply UI MCP connector](https://glama.ai/mcp/connectors/io.github.ply-ui-ng/ply-ui/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ply-ui-ng/ply-ui)
   🔓 - List, search and inspect copy-in Angular + Tailwind components for coding agents.
