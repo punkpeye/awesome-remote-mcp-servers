@@ -4580,6 +4580,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MaxVideoAI](https://maxvideoai.com/mcp) `https://api.maxvideoai.com/mcp`
   [![MaxVideoAI MCP connector](https://glama.ai/mcp/connectors/com.maxvideoai/maxvideoai/badges/score.svg)](https://glama.ai/mcp/connectors/com.maxvideoai/maxvideoai)
   🔐 - Compare AI video models, quote requests, approve paid generations, and recover results in a shared library.
+- [Merry Wednesday](https://jmshinhwa.org/merry-wednesday/) `https://mcp.getreadystack.com/adfilm/mcp`
+  [![Merry Wednesday MCP connector](https://glama.ai/mcp/connectors/io.github.jmshinhwa/rulestamp-merry-wednesday-product-photo-video-ad/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jmshinhwa/rulestamp-merry-wednesday-product-photo-video-ad)
+  🔓 - Turn one product photo into a 10-second vertical video ad with real footage and sound; the product stays the photo.
 - [Meta Muse MCP Server by useapi.net](https://useapi.net/docs/api-muse-v1/mcp) `https://api.useapi.net/v1/muse/mcp`
   [![Meta Muse MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/muse/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/muse)
   🔐 - Meta Muse (muse.ai) agent chat, images and 10-second videos with sound on your Muse subscription. Not Meta-affiliated.
