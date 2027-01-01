@@ -510,6 +510,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [InkRoom](https://inkroom.ai/en/solutions/mcp-server) `https://mcp.inkroom.ai`
   [![InkRoom MCP connector](https://glama.ai/mcp/connectors/io.github.InkRoomAI/inkroom/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.InkRoomAI/inkroom)
   🔓 - Public model prices and prompt search; image generation and editing require your own InkRoom account and MCP Token.
+- [InviteCraft Studio](https://navigatorslab.com/invite/) `https://navigatorslab.com/invite/mcp`
+  [![InviteCraft Studio MCP connector](https://glama.ai/mcp/connectors/com.navigatorslab/invite-craft-studio/badges/score.svg)](https://glama.ai/mcp/connectors/com.navigatorslab/invite-craft-studio)
+  🔓 - Create, preview, publish, and track interactive cultural digital invitations across 40 multi-faith templates.
 - [Jinero](https://jinero.online/dev/mcp) `https://jinero.online/mcp`
   [![Jinero MCP connector](https://glama.ai/mcp/connectors/online.jinero/jinero/badges/score.svg)](https://glama.ai/mcp/connectors/online.jinero/jinero)
   🔓 - Fonts, font recognition from images, palettes, color math and contrast, code and SVG tools for design work.
