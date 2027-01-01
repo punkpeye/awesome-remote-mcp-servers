@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**136 servers**, 44 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
+**138 servers**, 45 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
 
 ## Contents
 
@@ -201,6 +201,7 @@ The web, models, papers, flights and hotels.
 - [Exa](https://exa.ai/docs/get-started/exa-mcp) - Web search and page content, at a free rate limit without a key. Endpoint: `https://mcp.exa.ai/mcp`. No login, official, legacy MCP.
 - [FieldGrid](https://github.com/fieldgridapi/fieldgrid-mcp) - 18 read-only web data tools: App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, and Bluesky. Endpoint: `https://fg-api.viewcourier.com/mcp`. No login, official, modern MCP.
 - [Firecrawl](https://docs.firecrawl.dev/mcp-server) - Searches, scrapes and crawls websites into clean text. Endpoint: `https://mcp.firecrawl.dev/v2/mcp-oauth`. OAuth, official.
+- [FrontDesko](https://frontdesko.app/mcp) - Works out what hotels pay booking sites, checks rooms on a demo hotel and searches FrontDesko's hotel software guides. Endpoint: `https://mcp.frontdesko.app/mcp`. No login, official.
 - [Frontrunner Jobs](https://jobsfrontrunner.com/developers) - Searches open jobs by role, place, pay and remote work, and reads one job in full. Signing in adds a person's own matches. Endpoint: `https://jobsfrontrunner.com/mcp`. No login, official.
 - [Gangway AIS](https://gangwayais.com/docs/mcp/) - Looks up vessels and ports from AIS: last position, track, port calls, arrivals and waiting times at anchor. Endpoint: `https://gangwayais.com/mcp`. API key, official.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Searches evidence-based medical guides, runs 60 clinical calculators, and queries 134,700+ Vietnam facilities with Zero-PHI. Endpoint: `https://healthvietnam.com/mcp`. No login, official, legacy MCP.
@@ -217,6 +218,7 @@ The web, models, papers, flights and hotels.
 - [TossMap](https://api.tossmap.com/llms.txt) - Finds household drop-off sites for paint, tires, e-waste and batteries in 54 US metros, with a source link on each record. Endpoint: `https://api.tossmap.com/mcp`. No login, official.
 - [trivago Hotels](https://mcp.trivago.com/docs) - Compares hotel prices from many booking sites. Endpoint: `https://mcp.trivago.com/mcp`. No login, official, legacy MCP.
 - [Unhidea](https://unhidea.com/en/mcp) - Read-only institutional equity research commentary, cross-bank briefings, U.S. Congress trades, and live market desks. Endpoint: `https://mcp.unhidea.com/mcp`. OAuth, official.
+- [Vyom Vedic Astrology](https://vyomastro.com/connect/) - Reads Vedic birth charts, dasha periods, transits and Panchang from a Vyom account. Paid plan needed. Endpoint: `https://mcp.myoracular.com/mcp`. OAuth, official.
 
 ## For AI Agents
 

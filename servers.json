@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 136,
+  "count": 138,
   "servers": [
     {
       "slug": "60db",
@@ -917,6 +917,22 @@
         "2025-06-18"
       ],
       "health": "ok"
+    },
+    {
+      "slug": "frontdesko",
+      "name": "FrontDesko",
+      "vendor": "FrontDesko",
+      "endpoint": "https://mcp.frontdesko.app/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://frontdesko.app/mcp",
+      "category": "search",
+      "blurb": "Works out what hotels pay booking sites, checks rooms on a demo hotel and searches FrontDesko's hotel software guides.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "frontrunner-jobs",
@@ -2130,6 +2146,22 @@
       "docs_url": "https://github.com/krautdawg/vergabemeister-plugin",
       "category": "business",
       "blurb": "Finds German and EU public tenders, checks company fit, and tracks bid requirements, deadlines and documents.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "vyom-vedic-astrology",
+      "name": "Vyom Vedic Astrology",
+      "vendor": "Oracular",
+      "endpoint": "https://mcp.myoracular.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://vyomastro.com/connect/",
+      "category": "search",
+      "blurb": "Reads Vedic birth charts, dasha periods, transits and Panchang from a Vyom account. Paid plan needed.",
       "official": true,
       "maintainer": false,
       "era": null,
