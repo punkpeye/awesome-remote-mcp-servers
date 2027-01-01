@@ -4078,6 +4078,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [LogoKit](https://logokit.com) `https://mcp.logokit.com/mcp`
   [![LogoKit MCP connector](https://glama.ai/mcp/connectors/com.logokit/brand-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.logokit/brand-data)
   🔑 - Company logos, brand colors, and firmographic data by domain.
+- [LookupScout](https://lookupscout.com) `https://lookupscout.com/api/mcp`
+  [![LookupScout MCP connector](https://glama.ai/mcp/connectors/com.lookupscout/lookupscout/badges/score.svg)](https://glama.ai/mcp/connectors/com.lookupscout/lookupscout)
+  🔐 - Validate phone numbers, emails and IP addresses, score signups and verify businesses; needs a LookupScout account.
 - [Loomaly](https://loomaly.com) `https://loomaly.com/mcp`
   [![Loomaly MCP connector](https://glama.ai/mcp/connectors/com.loomaly/loomaly/badges/score.svg)](https://glama.ai/mcp/connectors/com.loomaly/loomaly)
   🔐 - SEO audit of every page: a ranked fix list, a fix prompt for your framework, and a re-check once the fix is live.
