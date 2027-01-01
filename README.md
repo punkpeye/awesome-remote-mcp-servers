@@ -3820,6 +3820,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Check a public page's robots, sitemap, JSON-LD, canonical tags and llms.txt.
 
 
+- [Adwave](https://waverunner.adwave.com/docs/mcp) `https://waverunner.adwave.com/api/mcp`
+  [![Adwave MCP connector](https://glama.ai/mcp/connectors/com.adwave/adwave/badges/score.svg)](https://glama.ai/mcp/connectors/com.adwave/adwave)
+  🔐 - Launch ad campaigns on streaming TV, Google, Meta, Reddit and TikTok, fund the wallet and read results.
+
 - [AEO Backlink](https://docs.advancelabs.dev/aeo-toolkit/reference/mcp-registry-install/) `https://aeo.advancelabs.dev/api/mcp/backlink/mcp`
   [![AEO Backlink MCP connector](https://glama.ai/mcp/connectors/dev.advancelabs/aeo-backlink/badges/score.svg)](https://glama.ai/mcp/connectors/dev.advancelabs/aeo-backlink)
   🔓 - Link-building research: brand mentions, prospects, competitor link sources and page link checks.
