@@ -4912,6 +4912,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CoworkingView](https://coworkingview.com/en/mcp) `https://mcp.coworkingview.com/mcp`
   [![CoworkingView MCP connector](https://glama.ai/mcp/connectors/com.coworkingview/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.coworkingview/mcp)
   🔓 - Search coworking spaces and private offices in 62 cities, with published prices and market rates.
+- [Dojazdomat](https://dojazdomat.pl/serwer-mcp) `https://dojazdomat.pl/mcp`
+  [![Dojazdomat MCP connector](https://glama.ai/mcp/connectors/io.github.MikolajSapek/dojazdomat/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MikolajSapek/dojazdomat)
+  🔓 - Commute times, rent medians and rental ad links for neighborhoods in Warsaw and Kraków, Poland.
 - [Dominick Prevete: Instant DSCR Term Sheet](https://dominickprevete.com/instant-term-sheet) `https://dominickprevete.com/api/mcp/pricing`
   [![Dominick Prevete: Instant DSCR Term Sheet MCP connector](https://glama.ai/mcp/connectors/com.dominickprevete/instant-term-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.dominickprevete/instant-term-sheet)
   🔓 - Written DSCR term sheets by email for business-purpose loans on 1-4 unit US investment property.
