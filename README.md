@@ -2335,6 +2335,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Autoview](https://autoview.com/) `https://api.autoview.com/mcp/`
   [![Autoview MCP connector](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.autoview-com/mcp)
   🔓 - Trade across 22+ exchanges and brokers; dry-run by default, live trading on Kraken and Crypto.com.
+- [Balancry](https://balancry.com/mcp-personal-finance) `https://balancry.com/mcp`
+  [![Balancry MCP connector](https://glama.ai/mcp/connectors/com.balancry/balancry/badges/score.svg)](https://glama.ai/mcp/connectors/com.balancry/balancry)
+  🔑 - Read-only personal finance MCP for real available cash, unified envelopes, 5-Gate paycheck priority, and debt payoff math.
 - [BankRegReports](https://www.bankregreports.com/mcp/) `https://api.bankregreports.com/api/mcp/`
   [![BankRegReports MCP connector](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports/badges/score.svg)](https://glama.ai/mcp/connectors/com.bankregreports/bankregreports)
   🔓 - US bank and credit union data from call reports, UBPR, FDIC, NCUA and SEC filings: profiles, peers and screens.
