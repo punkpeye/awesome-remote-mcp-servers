@@ -1759,6 +1759,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [mcpserverlist-mcp](https://mcpserverlist.io/) `https://mcpserverlist.io/mcp`
   [![mcpserverlist-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sudomichael/mcpserverlist-mcp)
   🔓 - Check if your MCP server is ready for MCP directories, then get it submitted.
+- [Pagespool 3D Website and Game Maker for three.js](https://pagespool.com) `https://api.pagespool.com/mcp/threejs/`
+  [![Pagespool 3D Website and Game Maker for three.js MCP connector](https://glama.ai/mcp/connectors/com.pagespool/3d-website-and-game-maker-for-threejs/badges/score.svg)](https://glama.ai/mcp/connectors/com.pagespool/3d-website-and-game-maker-for-threejs)
+  🔐 - Makes 3D websites and browser games with three.js, plays them and gives one .html file.
 
 - [Zambo](https://zambo.dev) `https://zambo.dev/mcp`
   [![Zambo MCP connector](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zambodotdev/zambo)
