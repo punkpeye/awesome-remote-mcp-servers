@@ -3953,7 +3953,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Google search volume, CPC, difficulty and intent in every country, keyword ideas, and the keywords any domain ranks for.
 
 - [PostToData](https://posttodata.com/en/integrations) `https://posttodata.com/mcp`
-  🔑 - Read-only social media & public ad library data across 20 live platforms (Reddit, X, HN, YouTube/TikTok transcripts, Xiaohongshu, Meta/Google Ads) with OAuth/Bearer auth, zero cookies, and per-call `max_price_usd` budget caps.
+  [![PostToData MCP connector](https://glama.ai/mcp/connectors/com.posttodata/posttodata/badges/score.svg)](https://glama.ai/mcp/connectors/com.posttodata/posttodata)
+  🔐 - Read-only social media & public ad library data across 20 live platforms (Reddit, X, HN, YouTube/TikTok transcripts, Xiaohongshu, Meta/Google Ads) with OAuth/Bearer auth, zero cookies, and per-call `max_price_usd` budget caps.
 - [Promvia AI](https://promvia.app) `https://promvia.app/api/mcp`
   [![Promvia AI MCP connector](https://glama.ai/mcp/connectors/app.promvia/promvia/badges/score.svg)](https://glama.ai/mcp/connectors/app.promvia/promvia)
   🔐 - Whether ChatGPT, Claude, Gemini, Perplexity and Google AI name your brand and what they cite; needs a paid plan.
