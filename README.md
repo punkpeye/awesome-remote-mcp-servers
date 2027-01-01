@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**133 servers**, 43 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
+**136 servers**, 44 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
 
 ## Contents
 
@@ -147,6 +147,7 @@ Customer records, conversations and money. Check what a tool may change before y
 - [BulkPublish](https://www.bulkpublish.com/integrations/mcp-server/) - Drafts, schedules and publishes social media posts across 15 networks, manages media and reads post analytics. Endpoint: `https://mcp.bulkpublish.com/mcp`. OAuth, official.
 - [Car Listing Check](https://github.com/TRW123123/car-listing-check-mcp) - Checks a dealer's used-car listing text and photo metadata for missing data and returns a 0-100 score with concrete fixes. Endpoint: `https://mcp.aicarvideo.com/mcp`. No login, official.
 - [CargoScope](https://cargoscope.io/ai-apps) - Tracks ocean containers, checks arrival estimates and flags upcoming last free days so freight teams can plan port pickups. Endpoint: `https://mcp.cargoscope.io/mcp`. OAuth, official.
+- [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp) - Stripe chargeback and dispute workflow: inspect disputes, gather evidence, and review responses. Endpoint: `https://app.thechargebackdesk.com/mcp`. OAuth, official.
 - [Coherta](https://github.com/Coherta/cursor) - Review B2B sales campaigns, inspect lead lists and compare LinkedIn post engagement. Endpoint: `https://mcp.coherta.com/mcp`. OAuth, official, legacy MCP.
 - [CorpusIQ](https://www.corpusiq.io/mcp) - Queries 30+ connected business systems and returns source-cited answers. Endpoint: `https://mcp2.corpusiq.io/mcp`. OAuth, official.
 - [Customermates](https://customermates.com/en/docs/mcp) - Finds, creates and updates contacts, companies, deals and custom lists in the Customermates CRM. Endpoint: `https://customermates.com/api/v1/mcp`. OAuth, official.
@@ -194,6 +195,7 @@ The web, models, papers, flights and hotels.
 - [ALL AI FORMS Catalog](https://allaiforms.com/developers/) - Searches U.S. state and federal forms and templates by state and category, and returns each listing's details. Endpoint: `https://allaiforms.com/mcp`. No login, official.
 - [Altworthy](https://altworthy.com/agents) - Find alternatives to Big Tech apps, compare up to four services and check each owner's name against dated sources. Endpoint: `https://altworthy.com/mcp`. No login, official.
 - [Apify](https://docs.apify.com/mcp) - Runs tools from the Apify Store and returns their data. Endpoint: `https://mcp.apify.com`. OAuth, official, modern MCP.
+- [Blazon Agency](https://blazonagency.com/developers.md) - Searches and reads a product launch agency's services, case studies and launch guides. Endpoint: `https://blazonagency.com/mcp`. No login, official.
 - [Claude Certification Practice](https://szymonpaluch.com/claude-certified-architect-practice-exam#mcp) - Finds Claude articles and serves unofficial practice questions by topic. Clients can exclude past question numbers. Endpoint: `https://szymonpaluch.com/mcp`. No login, official.
 - [Consensus](https://docs.consensus.app/consensus-mcp) - Searches peer-reviewed papers and other scholarly articles. Endpoint: `https://mcp.consensus.app/mcp`. OAuth, official.
 - [Exa](https://exa.ai/docs/get-started/exa-mcp) - Web search and page content, at a free rate limit without a key. Endpoint: `https://mcp.exa.ai/mcp`. No login, official, legacy MCP.
@@ -210,6 +212,7 @@ The web, models, papers, flights and hotels.
 - [OpeningsFirst](https://openingsfirst.com/ai) - Searches new jobs from employers' own career pages in the US and India, and tracks applications and follow-ups. Endpoint: `https://openingsfirst.com/mcp`. OAuth, official.
 - [Outscraper](https://mcp.outscraper.com/) - Searches business listings, extracts Google Maps places and reviews, and enriches company data. Endpoint: `https://api.outscraper.com/mcp`. OAuth, official.
 - [Tavily](https://docs.tavily.com/documentation/mcp) - Search, extract, crawl, site map and research tools from Tavily. Endpoint: `https://mcp.tavily.com/mcp/`. OAuth, official.
+- [The Jobs API](https://thejobsapi.com/docs/mcp) - Search job postings by title and location, fetch a posting by ID and check job counts by country. Endpoint: `https://api.thejobsapi.com/mcp`. API key, official.
 - [TinyFish](https://docs.tinyfish.ai/mcp-integration) - Live web search, page content fetch, and browser automation for dynamic websites. Endpoint: `https://agent.tinyfish.ai/mcp`. OAuth, official.
 - [TossMap](https://api.tossmap.com/llms.txt) - Finds household drop-off sites for paint, tires, e-waste and batteries in 54 US metros, with a source link on each record. Endpoint: `https://api.tossmap.com/mcp`. No login, official.
 - [trivago Hotels](https://mcp.trivago.com/docs) - Compares hotel prices from many booking sites. Endpoint: `https://mcp.trivago.com/mcp`. No login, official, legacy MCP.

@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 133,
+  "count": 136,
   "servers": [
     {
       "slug": "60db",
@@ -372,6 +372,22 @@
       "health": "ok"
     },
     {
+      "slug": "blazon-agency",
+      "name": "Blazon Agency",
+      "vendor": "Blazon Agency",
+      "endpoint": "https://blazonagency.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://blazonagency.com/developers.md",
+      "category": "search",
+      "blurb": "Searches and reads a product launch agency's services, case studies and launch guides.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
       "slug": "box",
       "name": "Box",
       "vendor": "Box",
@@ -498,6 +514,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "chargebackdesk",
+      "name": "ChargebackDesk",
+      "vendor": "ChargebackDesk",
+      "endpoint": "https://app.thechargebackdesk.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "docs_url": "https://thechargebackdesk.com/assistants/mcp",
+      "category": "business",
+      "blurb": "Stripe chargeback and dispute workflow: inspect disputes, gather evidence, and review responses.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "claude-certification-practice",
@@ -1925,6 +1957,22 @@
       "era": null,
       "protocol": [],
       "health": "auth-required"
+    },
+    {
+      "slug": "the-jobs-api",
+      "name": "The Jobs API",
+      "vendor": "The Jobs API",
+      "endpoint": "https://api.thejobsapi.com/mcp",
+      "transport": "streamable-http",
+      "auth": "api-key",
+      "docs_url": "https://thejobsapi.com/docs/mcp",
+      "category": "search",
+      "blurb": "Search job postings by title and location, fetch a posting by ID and check job counts by country.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
     },
     {
       "slug": "tinybird",
