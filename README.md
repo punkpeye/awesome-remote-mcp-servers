@@ -6212,7 +6212,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StringSpec](https://stringspec.com/connect/) `https://stringspec.com/mcp`
   [![StringSpec MCP connector](https://glama.ai/mcp/connectors/com.stringspec/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.stringspec/mcp)
   🔓 - Lab measurements of nearly 800 tennis strings: search, compare and get string recommendations.
-- [TrackQuant](https://trackquant.win/ai/mcp) `https://trackquant.win/api/mcp`
+- [TrackQuant](https://pacequant.com/api) `https://pacequant.com/api/mcp`
   [![TrackQuant MCP connector](https://glama.ai/mcp/connectors/io.github.lrw98/trackquant-racing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lrw98/trackquant-racing-mcp)
   🔓 - Horse racing OOS benchmarks (keyless), calibrated fair odds, racecards, and barrier bias for AU, JP, and FR.
 - [Turnale](https://www.turnale.app) `https://mcp.turnale.app`
