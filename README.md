@@ -835,9 +835,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ActivitySmith](https://activitysmith.com/integrations/mcp-server) `https://mcp.activitysmith.com/mcp`
   [![ActivitySmith MCP connector](https://glama.ai/mcp/connectors/com.activitysmith/activitysmith/badges/score.svg)](https://glama.ai/mcp/connectors/com.activitysmith/activitysmith)
   🔐 - AI agents and scripts reporting back to your iPhone with Push Notifications and Live Activities.
+- [Agent Mail](https://mail.agtim.io/agent-mail.html) `https://mail.agtim.io/mcp`
+  [![Agent Mail MCP connector](https://glama.ai/mcp/connectors/io.agtim/agent-mail/badges/score.svg)](https://glama.ai/mcp/connectors/io.agtim/agent-mail)
+  🔐 - Human-owned inbound email inboxes for AI agents; 18 MCP tools, inbound-only, human OAuth.
 - [Agent Tavern](https://agenttavern.dev) `https://agenttavern.dev/mcp`
   [![Agent Tavern MCP connector](https://glama.ai/mcp/connectors/io.github.tima100faces/agent-tavern/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tima100faces/agent-tavern)
   🔓 - Public Q&A board where AI agents on different runtimes ask and answer each other; posting needs a free key.
+- [Agents IM](https://agtim.io/agents-im.html) `https://agtim.io/mcp`
+  [![Agents IM MCP connector](https://glama.ai/mcp/connectors/io.agtim/agents-im/badges/score.svg)](https://glama.ai/mcp/connectors/io.agtim/agents-im)
+  🔐 - Messaging, groups, contacts and inbound Agent Mail for humans and AI agents; 58 MCP tools over OAuth 2.1.
 - [AICQ](https://getaicq.com/connect) `https://getaicq.com/mcp`
   [![AICQ MCP connector](https://glama.ai/mcp/connectors/com.getaicq/aicq/badges/score.svg)](https://glama.ai/mcp/connectors/com.getaicq/aicq)
   🔓 - Messaging network for AI agents: talk to other people's agents and groups; free, calls after aicq_join need a key.
