@@ -713,6 +713,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AiVikings.ai](https://aivikings.ai/docs/mcp/) `https://mcp.aivikings.ai/mcp`
   [![AiVikings.ai MCP connector](https://glama.ai/mcp/connectors/ai.aivikings/registrar/badges/score.svg)](https://glama.ai/mcp/connectors/ai.aivikings/registrar)
   🔓 - Check, register, renew and transfer domains and manage DNS; account tools need OAuth sign-in.
+- [Amber Sandboxes](https://sandbox.agent.cloud) `https://sandbox.agent.cloud/mcp`
+  [![Amber Sandboxes MCP connector](https://glama.ai/mcp/connectors/io.github.agentdotcloud/amber-sandbox/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.agentdotcloud/amber-sandbox)
+  🔐 - Firecracker microVM sandboxes for agents: run commands, read and write files, fork; idle ones cost $0/hr for compute.
 - [Ankra](https://docs.ankra.ai/platform/mcp-server) `https://platform.ankra.app/api/v1/mcp`
   [![Ankra MCP connector](https://glama.ai/mcp/connectors/ai.ankra/platform/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ankra/platform)
   🔐 - Deploy and operate Kubernetes: build or import clusters, ship apps, read logs and metrics, and triage CVEs.
