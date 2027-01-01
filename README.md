@@ -3401,6 +3401,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
+- [SignalBeam Careers Directory](https://hiring.signalbeam.dev/docs#mcp) `https://hiring.signalbeam.dev/mcp`
+  [![SignalBeam Careers Directory MCP connector](https://glama.ai/mcp/connectors/dev.signalbeam/hiring-signals/badges/score.svg)](https://glama.ai/mcp/connectors/dev.signalbeam/hiring-signals)
+  🔓 - Match public employer domains to careers pages on Greenhouse, Ashby and Lever.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
