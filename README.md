@@ -4474,7 +4474,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ChatCut](https://chatcut.io) `https://api.chatcut.io/api/external-mcp/mcp`
   [![ChatCut MCP connector](https://glama.ai/mcp/connectors/io.chatcut/chatcut/badges/score.svg)](https://glama.ai/mcp/connectors/io.chatcut/chatcut)
   🔐 - Edit your own videos from chat: cut footage, add captions and motion graphics, and export an editable timeline.
-- [Chroma Audio](https://chroma-cdn.chromaaudio.workers.dev/) `https://chroma-cdn.chromaaudio.workers.dev/mcp`
+- [Chroma Audio](https://chromaaudiosuite.com/) `https://chromaaudiosuite.com/mcp`
   [![Chroma Audio MCP connector](https://glama.ai/mcp/connectors/io.github.haidood/chroma-audio-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.haidood/chroma-audio-mcp)
   🔓 - Search 38 native Win64 and macOS VST3/AU audio plugins, recommend mixing chains, verify SHA-256 downloads, and calculate bundle quotes.
 - [CLIPCLIPER](https://clipcliper.com/mcp) `https://clipcliper.com/mcp`
