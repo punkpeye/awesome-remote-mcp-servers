@@ -891,7 +891,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Set up form handling for your site (email alerts, auto replies, webhooks) and query submissions.
 - [Galantis Engine](https://www.galantis.com/engine/agents) `https://mcp.engine.galantis.com/mcp`
   [![Galantis Engine MCP connector](https://glama.ai/mcp/connectors/com.galantis.engine/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.galantis.engine/mcp)
-  🔑 - Send email and WhatsApp messages, see what became of each one, and work with your templates.
+  🔐 - Send email and WhatsApp messages, see what became of each one, and work with your templates.
 - [Groundmail](https://groundmail.dev) `https://mcp.groundmail.dev/mcp`
   [![Groundmail MCP connector](https://glama.ai/mcp/connectors/io.github.Groundmail/groundmail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Groundmail/groundmail)
   🔐 - Send transactional email, check delivery, and set up sending domains, templates and webhooks.
