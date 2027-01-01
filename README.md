@@ -2571,6 +2571,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Global FinReg](https://www.globalfinreg.com) `https://api2.globalfinreg.com/mcp`
   [![Global FinReg MCP connector](https://glama.ai/mcp/connectors/com.globalfinreg/lei/badges/score.svg)](https://glama.ai/mcp/connectors/com.globalfinreg/lei)
   🔓 - Look up LEIs in the global LEI register; renew, transfer and register LEIs with a Global FinReg account.
+- [GlobalCostCalc](https://globalcostcalc.com/api-docs/) `https://globalcostcalc.com/api/mcp`
+  [![GlobalCostCalc MCP connector](https://glama.ai/mcp/connectors/com.globalcostcalc/global-cost-calc-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.globalcostcalc/global-cost-calc-mcp-server)
+  🔓 - Deterministic 2026-2027 import duty, freelance tax, S-Corp vs LLC, and marketplace fee calculators.
 - [GlobalEntity](https://www.globalentityapi.com) `https://www.globalentityapi.com/mcp`
   [![GlobalEntity MCP connector](https://glama.ai/mcp/connectors/com.globalentityapi/company-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.globalentityapi/company-data)
   🔐 - Official company data from 66 business registers: search, VAT/EORI/LEI checks, ownership, insolvency, sanctions.
