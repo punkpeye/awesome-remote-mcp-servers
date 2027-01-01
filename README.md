@@ -5799,6 +5799,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leash](https://openleash.com) `https://secure.openleash.com/mcp`
   [![Leash MCP connector](https://glama.ai/mcp/connectors/io.github.open-leash/leash/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.open-leash/leash)
   🔐 - Protected personal account access with configurable checks, activity history and undo for supported actions.
+- [Lukas Labs Vibe-Security & RLS Auditor](https://lukaslabs.top/playground?tab=rls) `https://mcp.apify.com/?tools=lukaslabs/vibe-security-rls-auditor`
+  [![Lukas Labs Vibe-Security & RLS Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.oneguo-boop/lukaslabs-vibe-security-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oneguo-boop/lukaslabs-vibe-security-mcp)
+  🔐 - Read-only security and zero-PII Supabase RLS auditor for client bundles, SQL policies, and AI package dependencies.
 - [Malinois](https://malinois.app) `https://malinois.app/mcp`
   [![Malinois MCP connector](https://glama.ai/mcp/connectors/app.malinois/scan/badges/score.svg)](https://glama.ai/mcp/connectors/app.malinois/scan)
   🔓 - Passive leak check for a live app you own: open Supabase/Firebase data, keys in JS, exposed .env/.git.
