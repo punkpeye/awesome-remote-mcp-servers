@@ -4173,6 +4173,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Reach MCP](https://www.reachmcp.com) `https://app.reachmcp.com/mcp`
   [![Reach MCP connector](https://glama.ai/mcp/connectors/com.reachmcp/linkedin/badges/score.svg)](https://glama.ai/mcp/connectors/com.reachmcp/linkedin)
   🔐 - Operate a LinkedIn account: inbox, invitations, Sales Navigator search, posts; enforced daily quotas, webhooks.
+- [ReachRove](https://www.reachrove.com) `https://app.reachrove.com/api/mcp`
+  [![ReachRove SEO, AEO & Brand Governance MCP connector](https://glama.ai/mcp/connectors/io.github.amitcis-droid/reachrove-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.amitcis-droid/reachrove-mcp)
+  🔐 - Audit 108-point technical SEO and AI Search (AEO/GEO) site checks, manage fact-locked brand sources, campaign briefs, creatives, proposals & monthly allowances.
 - [Recala](https://recala.co/developers/agents/) `https://recala-production.up.railway.app/mcp`
   [![Recala MCP connector](https://glama.ai/mcp/connectors/io.github.annamau/recala/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.annamau/recala)
   🔐 - Manage articles, topics and search visibility with human-approved publishing.
