@@ -2401,6 +2401,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Candor Finance](https://candor.money) `https://api.candor.money/mcp`
   [![Candor Finance MCP connector](https://glama.ai/mcp/connectors/money.candor/candor-finance/badges/score.svg)](https://glama.ai/mcp/connectors/money.candor/candor-finance)
   🔐 - Personal-finance workspace: connected accounts, spending, budgets, goals and investments.
+- [Carry Intel / DeFi402](https://defi402.xyz) `https://api.defi402.xyz/mcp`
+  [![Carry Intel MCP connector](https://glama.ai/mcp/connectors/xyz.defi402/carry-intel/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.defi402/carry-intel)
+  🔓 - Read-only Hyperliquid spot-hedge carry verification, Base Morpho/Aave lending risk, Solana Jupiter Lend 89-vault heat, and x402 v2 diagnostics via Base/Solana USDC or API key.
 - [Cashboard Signals](https://cashboard.live/docs/signals-api) `https://cashboard.live/mcp`
   [![Cashboard Signals MCP connector](https://glama.ai/mcp/connectors/live.cashboard/signals/badges/score.svg)](https://glama.ai/mcp/connectors/live.cashboard/signals)
   🔓 - Hyperliquid perps scans, OI movers, funding extremes, Solana swaps; pay per call in USDC via x402, free daily samples.
