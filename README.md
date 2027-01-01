@@ -706,7 +706,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [1gateway](https://1gateway.dev) `https://1gateway.dev/mcp`
   [![1gateway MCP connector](https://glama.ai/mcp/connectors/io.github.code0xff/1gateway/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.code0xff/1gateway)
-  🔓 - Agent Cloud: run code, schedule jobs, keep files and state, email, 110+ data APIs; pay per call in USDC via x402.
+  🔓 - Agent Cloud: run code, schedule jobs, keep files and state, email, 100+ data APIs; pay per call in USDC via x402.
 - [Agentgates Compute](https://agentgates.ai/compute) `https://mcp.agentgates.ai/compute`
   [![Agentgates Compute MCP connector](https://glama.ai/mcp/connectors/ai.agentgates/compute/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentgates/compute)
   🔓 - Plans, live prices and quotes for confidential VMs (Intel TDX) rented by the hour in USDC over x402.
