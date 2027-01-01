@@ -486,6 +486,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Design Check](https://designcheck.allthepossibles.com) `https://designcheck.allthepossibles.com/mcp`
   [![Design Check MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/designcheck/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/designcheck)
   🔓 - Tells you whether a page reads as AI-generated and why, from the rendered page.
+- [Design Index](https://designindex.xyz) `https://mcp.designindex.xyz/mcp`
+  [![Design Index MCP connector](https://glama.ai/mcp/connectors/io.github.atharv-rem/design-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.atharv-rem/design-index)
+  🔓 - Find hand-picked icons, fonts, colour tools, mockups and UI components, or alternatives to a tool.
 - [Designesy](https://www.designesy.org) `https://www.designesy.org/api/mcp`
   [![Designesy MCP connector](https://glama.ai/mcp/connectors/io.github.LE-VAI/designesy-org/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LE-VAI/designesy-org)
   🔓 - Scores any live URL against a 42-check design contract, validates DTCG tokens, and diffs two design systems.
