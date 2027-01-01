@@ -1716,7 +1716,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Give coding agents organizational context from code, docs, issues, and conversations.
 - [Uncode UI](https://uncodeui.com/connect.html) `https://uncodeui.com/mcp`
   [![Uncode UI MCP connector](https://glama.ai/mcp/connectors/com.uncodeui/components/badges/score.svg)](https://glama.ai/mcp/connectors/com.uncodeui/components)
-  🔐 - Search 3,400+ React and Tailwind CSS components and get their code, an example and the packages they need.
+  🔓 - Search 3,400+ React and Tailwind CSS components and get their code; using the tools needs a free account.
 - [Unipile](https://developer.unipile.com/docs/mcp) `https://developer.unipile.com/mcp?branch=v2.0`
   [![Unipile MCP connector](https://glama.ai/mcp/connectors/com.unipile.developer/unipile/badges/score.svg)](https://glama.ai/mcp/connectors/com.unipile.developer/unipile)
   🔓 - Reads and calls the Unipile API for LinkedIn, WhatsApp, Instagram, Telegram, email and calendar from coding agents.
