@@ -1503,6 +1503,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MCP Checkup](https://mcpcheckup.com) `https://mcpcheckup.com/mcp`
   [![MCP Checkup MCP connector](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp)
   🔓 - Look up, check and monitor public MCP servers before connecting, with signed attestations.
+- [MCP Desk](https://mcpdesk.ai) `https://mcp.mcpdesk.ai/oauth/mcp`
+  [![MCP Desk MCP connector](https://glama.ai/mcp/connectors/ai.mcpdesk/mcp-desk/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mcpdesk/mcp-desk)
+  🔐 - Gives every AI hands on all your computers (Mac, Windows, server, phone, Chrome); free for individuals.
 - [McpStamp Check](https://www.mcpstamp.com/check/) `https://mcp.zovo.one/stamp/mcp`
   [![McpStamp Check MCP connector](https://glama.ai/mcp/connectors/io.github.theluckystrike/mcpstamp-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.theluckystrike/mcpstamp-check)
   🔓 - Scores any remote MCP server for Claude, ChatGPT, Gemini and MCP Registry readiness, with a fix per failed check.
