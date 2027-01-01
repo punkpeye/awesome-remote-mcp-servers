@@ -1013,7 +1013,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Link your WhatsApp account to read, search and send messages.
 - [WolfSMS](https://usewolfsms.com) `https://usewolfsms.com/mcp`
   [![WolfSMS MCP connector](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms/badges/score.svg)](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms)
-  🔐 - Read the SMS your Android phone receives, like delivery codes and alerts, filtered by sender or time; read-only.
+  🔐 - Read and send the text messages on your Android or iPhone, like delivery codes and alerts.
 
 ### 📝 <a name="content-management"></a>Content Management
 
