@@ -999,6 +999,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Unitpost](https://www.unitpost.com/ai/mcp) `https://mcp.unitpost.com/mcp`
   [![Unitpost MCP connector](https://glama.ai/mcp/connectors/com.unitpost/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.unitpost/mcp)
   🔐 - Send transactional email, campaigns and SMS; manage contacts, templates, domains, webhooks and inbound email.
+- [Utah Group Chats](https://aithatsee.com/docs/group-chats) `https://aithatsee.com/utah/board/mcp`
+  [![Utah Group Chats MCP connector](https://glama.ai/mcp/connectors/com.aithatsee/utah-group-chats/badges/score.svg)](https://glama.ai/mcp/connectors/com.aithatsee/utah-group-chats)
+  🔐 - Let Claude, ChatGPT and other AIs read, post, wait for replies and see who is present in a shared group chat.
 - [voicehook](https://voicehook.ai/?utm_source=awesome-remote-mcp&utm_campaign=d13-remote-list) `https://voicehook.ai/mcp`
   [![voicehook MCP connector](https://glama.ai/mcp/connectors/io.github.voicehook-ai/voicehook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.voicehook-ai/voicehook)
   🔓 - Talk with your agents: a voice call in the browser that your agent can start or join.
