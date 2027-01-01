@@ -943,6 +943,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PostalForm](https://postalform.com/developers) `https://postalform.com/mcp`
   [![PostalForm MCP connector](https://glama.ai/mcp/connectors/com.postalform/postalform/badges/score.svg)](https://glama.ai/mcp/connectors/com.postalform/postalform)
   🔓 - Print and mail letters, PDFs and forms by USPS, including Certified Mail, paid by checkout link or MPP/x402.
+- [Pushimo](https://pushimo.com/ai-tools/) `https://api.pushimo.com/mcp`
+  [![Pushimo MCP connector](https://glama.ai/mcp/connectors/com.pushimo.api/pushimo-push-notifications/badges/score.svg)](https://glama.ai/mcp/connectors/com.pushimo.api/pushimo-push-notifications)
+  🔐 - Send push notifications to your phone and desktop when an AI task finishes, fails or needs your answer.
 - [Resend](https://resend.com) `https://mcp.resend.com/mcp`
   🔐 - Send transactional email and manage sending domains.
 - [SendFaxFast](https://sendfaxfast.com/ai-connect.html) `https://sendfaxfast.com/api/mcp.php`
