@@ -1052,6 +1052,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GoodBarber](https://www.goodbarber.com/mcp/) `https://mcp.goodbarber.dev/mcp/sse`
   [![GoodBarber MCP connector](https://glama.ai/mcp/connectors/dev.goodbarber/goodbarber-public-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.goodbarber/goodbarber-public-mcp)
   🔐 - Manage a GoodBarber no-code app: content, push notifications, shop orders, members, and analytics.
+- [Indie Publishing Auditor](https://gabrielnino.com/sprints/#remote-mcp) `https://turingagentes.com/api/mcp/publishing`
+  [![Indie Publishing Auditor MCP connector](https://glama.ai/mcp/connectors/com.turingagentes/indie-publishing-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/com.turingagentes/indie-publishing-auditor)
+  🔓 - Zero-key read-only auditor for Amazon KDP 7-box backend keywords (50-byte UTF-8), paperback spine width & net royalties, Udemy SEO limits, and Gumroad payout margins.
 - [INKFLOW](https://inkflowstudio.org) `https://api.inkflowstudio.org/api/mcp`
   [![INKFLOW MCP connector](https://glama.ai/mcp/connectors/org.inkflowstudio/inkflow/badges/score.svg)](https://glama.ai/mcp/connectors/org.inkflowstudio/inkflow)
   🔓 - Writes complete books, series, manuals and translations, plus TikTok/YouTube promo videos; free Chapter 1 with no key.
