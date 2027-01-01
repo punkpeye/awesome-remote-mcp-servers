@@ -3398,6 +3398,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
+- [Job Postings](https://talcoe.com/mcp#job-postings) `https://mcp.apify.com/?tools=talcoe/ats-careers-multi,talcoe/greenhouse-jobs,talcoe/lever-jobs,talcoe/ashby-jobs,talcoe/workday-jobs,talcoe/smartrecruiters-jobs,talcoe/usajobs,talcoe/remote-jobs-aggregator`
+  [![Job Postings MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/job-postings/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/job-postings)
+  🔐 - Search jobs from company career boards, Greenhouse, Lever, Ashby, Workday, SmartRecruiters, USAJOBS and remote boards.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -4700,6 +4703,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Words into Music](https://wordsintomusic.com/mcp/) `https://mcp.wordsintomusic.com/mcp`
   [![Words into Music MCP connector](https://glama.ai/mcp/connectors/com.wordsintomusic.mcp/words-into-music/badges/score.svg)](https://glama.ai/mcp/connectors/com.wordsintomusic.mcp/words-into-music)
   🔐 - Generate songs from prompts or lyrics, check credits, and access your private song library.
+- [YouTube Data](https://talcoe.com/mcp#youtube-data) `https://mcp.apify.com/?tools=talcoe/youtube-transcripts,talcoe/youtube-comments,talcoe/youtube-channel-videos,talcoe/youtube-search-videos,talcoe/youtube-video-details`
+  [![YouTube Data MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/youtube-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/youtube-data)
+  🔐 - Search YouTube videos and channels, and pull video details, transcripts with timestamps and comments.
 - [YouTube Transcript + YouTube Search MCP](https://getyoutubetranscript.com) `https://getyoutubetranscript.com/api/mcp`
   [![YouTube Transcript + YouTube Search MCP MCP connector](https://glama.ai/mcp/connectors/com.getyoutubetranscript/youtube-transcript-and-youtube-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.getyoutubetranscript/youtube-transcript-and-youtube-search)
   🔓 - Fetch YouTube transcripts, search videos/channels, and extract playlists; also accepts an API key.
@@ -5005,6 +5011,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RenovationRoute](https://renovationroute.com/contractors/federal-opportunities) `https://mcp.renovationroute.com/mcp`
   [![RenovationRoute MCP connector](https://glama.ai/mcp/connectors/com.renovationroute/federal-opportunities/badges/score.svg)](https://glama.ai/mcp/connectors/com.renovationroute/federal-opportunities)
   🔓 - Search open US federal construction bids from SAM.gov by state, NAICS code or keyword; no login needed.
+- [Rental Listings](https://talcoe.com/mcp#rental-listings) `https://mcp.apify.com/?tools=talcoe/zumper-rentals`
+  [![Rental Listings MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/rental-listings/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/rental-listings)
+  🔐 - Search Zumper rental listings by city with rent, beds, baths, amenities and pet policy.
 - [Small Business Intelligence](https://brickandmortar.dev/connect/) `https://brickandmortar.dev/mcp`
   [![Small Business Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.2016judea/small-business-intelligence)
   🔓 - Free Twin Cities public records, parcels, sales, permits and licences, joined and queryable, plus research frameworks.
@@ -5510,6 +5519,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ProxyCove](https://proxycove.com) `https://mcp.proxycove.com/mcp`
   [![ProxyCove MCP connector](https://glama.ai/mcp/connectors/com.proxycove/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.proxycove/mcp-server)
   🔓 - Buy and manage residential, mobile and datacenter proxies in 170+ countries, prepaid per GB.
+- [Public Meeting Agendas](https://talcoe.com/mcp#public-meeting-agendas) `https://mcp.apify.com/?tools=talcoe/public-meeting-agendas,talcoe/boarddocs-agendas`
+  [![Public Meeting Agendas MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/public-meeting-agendas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/public-meeting-agendas)
+  🔐 - Search city council, county board and school board agenda items from Legistar, BoardDocs and CivicClerk.
 - [PubRecords](https://mcp-pubrecords-production.up.railway.app) `https://mcp-pubrecords-production.up.railway.app/mcp/`
   [![PubRecords MCP connector](https://glama.ai/mcp/connectors/io.github.bch1212/pubrecords/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bch1212/pubrecords)
   🔓 - Search US company filings, SEC reports, federal court cases, spending awards, licenses, and entity records.
@@ -5628,6 +5640,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [URLpipe](https://urlpipe.dev/mcp-server) `https://urlpipe.dev/mcp`
   [![URLpipe MCP connector](https://glama.ai/mcp/connectors/dev.urlpipe/urlpipe/badges/score.svg)](https://glama.ai/mcp/connectors/dev.urlpipe/urlpipe)
   🔓 - Read any page after its JavaScript runs: Markdown, screenshots, metadata and Lighthouse. Tool calls need a free API key.
+- [US Business Entities](https://talcoe.com/mcp#us-business-entities) `https://mcp.apify.com/?tools=talcoe/us-business-entity-search`
+  [![US Business Entities MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/us-business-entities/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/us-business-entities)
+  🔐 - Look up business registry records from Colorado, New York, Oregon and Connecticut in one schema.
+- [US Government Bids](https://talcoe.com/mcp#us-government-bids) `https://mcp.apify.com/?tools=talcoe/us-government-bids-rfps,talcoe/usaspending-awards,talcoe/sbir-awards`
+  [![US Government Bids MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/us-government-bids/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/us-government-bids)
+  🔐 - Search open US bids and RFPs from SAM.gov and state, county and city portals, plus contract awards.
 - [UX Jobs](https://mcp.uxjobs.io) `https://mcp.uxjobs.io/mcp`
   [![UX Jobs MCP connector](https://glama.ai/mcp/connectors/io.uxjobs/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/io.uxjobs/jobs)
   🔓 - Search 4,000+ live UX, product design and research jobs, with hiring-market and salary snapshots.
@@ -5655,6 +5673,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Xiaozhaobao](https://xiaozhaobao.com.cn) `https://xiaozhaobao.com.cn/mcp`
   [![Xiaozhaobao MCP connector](https://glama.ai/mcp/connectors/cn.com.xiaozhaobao/xiaozhaobao/badges/score.svg)](https://glama.ai/mcp/connectors/cn.com.xiaozhaobao/xiaozhaobao)
   🔓 - Search China campus-recruitment postings by city, batch, degree, industry and company, plus employer profiles.
+- [Y Combinator Companies](https://talcoe.com/mcp#yc-companies) `https://mcp.apify.com/?tools=talcoe/yc-companies`
+  [![Y Combinator Companies MCP connector](https://glama.ai/mcp/connectors/io.github.musama000/yc-companies/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.musama000/yc-companies)
+  🔐 - Search Y Combinator companies by batch, industry, status and hiring, with team size and location.
 - [Zebu Data - Local Business Leads](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/google-maps-data-scraper,delicious_zebu/yellowpages-usa-business-lead-scraper,delicious_zebu/yellowpages-ca-business-data-scraper,delicious_zebu/yellowpages-australia-lead-generator,delicious_zebu/yelp-advanced-business-scraper-pay-per-result,delicious_zebu/contact-info-scraper,delicious_zebu/contact-info-scraper-pay-per-result`
   [![Zebu Data - Local Business Leads MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/local-business-leads/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/local-business-leads)
   🔐 - Find local businesses on Google Maps, Yellow Pages and Yelp, then pull emails and phones from their websites.
