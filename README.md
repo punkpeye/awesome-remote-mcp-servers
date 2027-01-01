@@ -1500,6 +1500,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Local AI Picks](https://localaipicks.com/docs/mcp) `https://localaipicks.com/mcp`
   [![Local AI Picks MCP connector](https://glama.ai/mcp/connectors/com.localaipicks/localaipicks/badges/score.svg)](https://glama.ai/mcp/connectors/com.localaipicks/localaipicks)
   🔓 - Find open-weight AI models that fit your hardware, with weight sizes, memory and sources.
+- [Manuvar](https://manuvar.com) `https://app.manuvar.com/mcp`
+  [![Manuvar MCP connector](https://glama.ai/mcp/connectors/com.manuvar/manuvar/badges/score.svg)](https://glama.ai/mcp/connectors/com.manuvar/manuvar)
+  🔐 - Let ChatGPT or Claude fix, build and test the code on your own Windows PC. Needs our free desktop app.
 - [MCP Checkup](https://mcpcheckup.com) `https://mcpcheckup.com/mcp`
   [![MCP Checkup MCP connector](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp)
   🔓 - Look up, check and monitor public MCP servers before connecting, with signed attestations.
