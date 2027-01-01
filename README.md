@@ -174,7 +174,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Validated SaaS opportunities mined from real user complaints, scored 0-100 for intent; search and scores need no key.
 - [Deplun.AI](https://deplun.com) `https://deplun.com/api/a2a/v1/mcp`
   [![Deplun.AI MCP connector](https://glama.ai/mcp/connectors/com.deplun/deplunai/badges/score.svg)](https://glama.ai/mcp/connectors/com.deplun/deplunai)
-  🔑 - Multi-model AI routing gateway and native creative/cross-border automation tools with USDT settlement.
+  🔓 - Multi-model AI routing gateway and native creative/cross-border automation tools with USDT settlement.
 - [DexL Agents](https://agents.dexl.io) `https://agents.dexl.io/mcp`
   [![DexL Agents MCP connector](https://glama.ai/mcp/connectors/io.github.dexl-io/agents/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dexl-io/agents)
   🔓 - Pay-per-call chat models, text to speech, web search, on-chain reads and NLP tools in USDC via x402; browsing is free.
@@ -1365,7 +1365,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Answers questions about a codebase from its code, each with a status; this public demo runs on a demo repository.
 - [Deplun.AI Agent OS](https://deplun.com) `https://deplun.com/mcp`
   [![Deplun.AI Agent OS MCP connector](https://glama.ai/mcp/connectors/com.deplun/deplunai-agent-os-remote-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.deplun/deplunai-agent-os-remote-mcp)
-  🔑 - Remote Agent OS MCP server providing scoped workspace tools, memory search, and approval guardrails.
+  🔓 - Remote Agent OS MCP server providing scoped workspace tools, memory search, and approval guardrails.
 - [Devutils](https://devutils.bigfloppy.net) `https://devutils.bigfloppy.net/mcp`
   [![Devutils MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.devutils/devutils/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.devutils/devutils)
   🔓 - Free hosted dev toolkit: UUID, hash, base64, JWT decode, CSV→JSON, time and JSON tools as MCP; no signup.
