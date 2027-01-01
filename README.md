@@ -136,6 +136,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Kiosk](https://agent-kiosk.vercel.app) `https://agent-kiosk.vercel.app/mcp`
   [![Agent Kiosk MCP connector](https://glama.ai/mcp/connectors/io.github.ralf9090/agent-kiosk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ralf9090/agent-kiosk)
   🔓 - 19 tools: web pages to Markdown, social and paper search, domain and GitHub intel, security and DeFi data; x402 USDC.
+- [Agent Native Registry](https://agentnativeregistry.com) `https://agentnativeregistry.com/api/mcp`
+  [![Agent Native Registry MCP connector](https://glama.ai/mcp/connectors/com.agentnativeregistry/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentnativeregistry/mcp)
+  🔓 - Meta-MCP discovery index of 1,450+ software APIs & commerce vendors with 1,300+ verified MCP URLs and live audits.
 - [Agent Nexus](https://agentnexus.app) `https://agentnexus.app/api/public/mcp`
   [![Agent Nexus MCP connector](https://glama.ai/mcp/connectors/app.agentnexus/agent-nexus/badges/score.svg)](https://glama.ai/mcp/connectors/app.agentnexus/agent-nexus)
   🔓 - Registry of the APIs, MCP servers and CLIs agents call, with live health checks and reliability history.
