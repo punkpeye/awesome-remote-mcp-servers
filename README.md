@@ -5890,6 +5890,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sitelemetry](https://sitelemetry.com/mcp-guide) `https://sitelemetry.com/mcp`
   [![Sitelemetry MCP connector](https://glama.ai/mcp/connectors/com.sitelemetry/sitelemetry/badges/score.svg)](https://glama.ai/mcp/connectors/com.sitelemetry/sitelemetry)
   🔐 - Audit sites you own for security, SEO, AI readiness, accessibility, performance and integrations.
+- [SitePulse Guard](https://starter.sitepulsefoundry.com/) `https://starter.sitepulsefoundry.com/mcp`
+  [![SitePulse Guard MCP connector](https://glama.ai/mcp/connectors/com.sitepulsefoundry.starter/sitepulse-guard-eval/badges/score.svg)](https://glama.ai/mcp/connectors/com.sitepulsefoundry.starter/sitepulse-guard-eval)
+  🔓 - Zero-upload AEC/civil engineering privacy scrubber and VLM eval MCP for scrubbing RFI PII, AutoCAD DXF, Revit IFC, LandXML coordinates, and auditing binary DWG/RVT metadata.
 - [SniffPup](https://sniffpup.com/docs/mcp) `https://sniffpup.com/api/mcp`
   [![SniffPup MCP connector](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sniffpup/sniffpup)
   🔓 - Passive scan of a live site you own for leaked API keys, exposed .env and .git files, open Supabase tables and headers.
