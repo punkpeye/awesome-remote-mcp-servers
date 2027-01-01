@@ -1651,6 +1651,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SMSPVA Documentation](https://smspva.com/) `https://mcp.smspva.com/docs`
   [![SMSPVA Documentation MCP connector](https://glama.ai/mcp/connectors/com.smspva.mcp/smspva-documentation/badges/score.svg)](https://glama.ai/mcp/connectors/com.smspva.mcp/smspva-documentation)
   🔓 - Search SMSPVA API guides and code examples for Activation V2, Rental and Private Email in English, Spanish and Chinese.
+- [Snug UI](https://snugui.com) `https://snugui.com/mcp`
+  [![Snug UI MCP connector](https://glama.ai/mcp/connectors/com.snugui/react-ui-components/badges/score.svg)](https://glama.ai/mcp/connectors/com.snugui/react-ui-components)
+  🔓 - Find finished React components for Tailwind CSS and get their docs, examples and code.
 - [Software Sausage](https://softwaresausage.com/mcp) `https://softwaresausage.com/api/mcp`
   [![Software Sausage MCP connector](https://glama.ai/mcp/connectors/io.github.pinkpwningclub/recipes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.pinkpwningclub/recipes)
   🔓 - Search independent software and read-only agent workflows with roles, checks and safety boundaries.
