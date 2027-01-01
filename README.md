@@ -1883,6 +1883,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [iDevice](https://idevice.com) `https://idevice.com/api/mcp`
   [![iDevice MCP connector](https://glama.ai/mcp/connectors/com.idevice/wearables/badges/score.svg)](https://glama.ai/mcp/connectors/com.idevice/wearables)
   🔓 - Wearable and phone prices, specs, compatibility, release dates and sourced reports for buyers.
+- [iShine B2B IPL & Beauty Device Manufacturing](https://mcp.iplmanufacturer.com/) `https://mcp.iplmanufacturer.com/mcp`
+  [![iShine B2B IPL & Beauty Device Manufacturing MCP connector](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp)
+  🔓 - B2B manufacturer catalog of IPL and LED beauty devices with MOQ, RSP, certifications and order terms. Read-only lookups need no key; factory pricing and custom-project submissions need an iShine-issued key.
 - [JENNi Shop Local](https://shop.jennipro.com) `https://shop.jennipro.com/mcp`
   [![JENNi Shop Local MCP connector](https://glama.ai/mcp/connectors/com.jennipro.shop/shop-local/badges/score.svg)](https://glama.ai/mcp/connectors/com.jennipro.shop/shop-local)
   🔓 - Search live US local retail store inventory by ZIP code, check same-day delivery options, and start guest checkouts.
