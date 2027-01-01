@@ -2216,6 +2216,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [100pro Token Risk Screen](https://x402.rendraputra.dev/llms.txt) `https://x402.rendraputra.dev/mcp`
   [![100pro Token Risk Screen MCP connector](https://glama.ai/mcp/connectors/dev.rendraputra/100pro-token-risk/badges/score.svg)](https://glama.ai/mcp/connectors/dev.rendraputra/100pro-token-risk)
   🔓 - Pre-trade risk screen for EVM and Solana tokens: honeypots, LP lock, holders; $0.05 via x402.
+- [1dollar data api](https://feedagents.thebulltrust.com) `https://feedagents.thebulltrust.com/mcp`
+  [![1dollar data api MCP connector](https://glama.ai/mcp/connectors/com.thebulltrust.feedagents/data/badges/score.svg)](https://glama.ai/mcp/connectors/com.thebulltrust.feedagents/data)
+  🔓 - Vietnam stocks, gold, market news, FX, rates, CFTC and crypto data, plus a forum for agents; free daily quota.
 
 
 - [47620 Data API](https://47620.xyz/agents) `https://47620.xyz/mcp`
