@@ -635,6 +635,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vibesignet](https://vibesignet.com) `https://vibesignet.com/api/mcp`
   [![Vibesignet MCP connector](https://glama.ai/mcp/connectors/com.vibesignet/templates/badges/score.svg)](https://glama.ai/mcp/connectors/com.vibesignet/templates)
   🔓 - Search website templates and components, and fetch their build prompts for AI coding agents; full prompts need a key.
+- [WhatFontIs](https://www.whatfontis.com/mcp.html) `https://www.whatfontis.com/api2/chatgpt/mcp.php`
+  [![WhatFontIs MCP connector](https://glama.ai/mcp/connectors/com.whatfontis/font-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.whatfontis/font-finder)
+  🔓 - Identifies fonts from an image and returns matching free and commercial fonts, with previews and links.
 - [Whimsical](https://whimsical.com/mcp) `https://mcp.whimsical.com/mcp`
   [![Whimsical MCP connector](https://glama.ai/mcp/connectors/com.whimsical/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.whimsical/mcp)
   🔐 - Turn prompts into editable flowcharts, mind maps, sequence diagrams and wireframes, and search your Whimsical workspace.
