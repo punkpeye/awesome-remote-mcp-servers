@@ -1,0 +1,10 @@
+name = "ChargebackDesk"
+vendor = "ChargebackDesk"
+endpoint = "https://app.thechargebackdesk.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://thechargebackdesk.com/assistants/mcp"
+category = "business"
+blurb = "Stripe chargeback and dispute workflow: inspect disputes, gather evidence, and review responses."
+official = true
+maintainer = false
