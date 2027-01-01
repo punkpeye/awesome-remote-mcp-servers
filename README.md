@@ -5462,6 +5462,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ni Biashara Shelves](https://agents.nibiashara.biz/docs?ref=dir-awesome-remote) `https://agents.nibiashara.biz/mcp`
   [![Ni Biashara Shelves MCP connector](https://glama.ai/mcp/connectors/biz.nibiashara/shelves/badges/score.svg)](https://glama.ai/mcp/connectors/biz.nibiashara/shelves)
   🔓 - Pay-per-call data checks over x402: FMCSA carrier/broker authority, load vetting, OFAC screens and African FX rates.
+- [Nishka](https://nishka.app/developers) `https://nishka.app/mcp`
+  [![Nishka MCP connector](https://glama.ai/mcp/connectors/app.nishka/nishka/badges/score.svg)](https://glama.ai/mcp/connectors/app.nishka/nishka)
+  🔓 - Verifiable AI search with proof quotes, SHA-256 receipts, domain lenses, x402 Base USDC, and open civic data.
 - [No Stairs Please](https://nostairsplease.com) `https://nostairsplease.com/mcp`
   [![No Stairs Please MCP connector](https://glama.ai/mcp/connectors/com.nostairsplease/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nostairsplease/mcp)
   🔓 - Search 4,300+ under-400-capacity North American live music venues, booking contacts, and tour routing.
