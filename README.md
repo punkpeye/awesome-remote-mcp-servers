@@ -5748,6 +5748,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Domain Intelligence](https://oti-labs.com/mcp-server) `https://oti-labs.com/mcp`
   [![Domain Intelligence MCP connector](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.oti-labs/domain-intelligence)
   🔓 - WHOIS/RDAP, DNS, SSL, live subdomains with IPs and SPF/DMARC/DKIM for any domain; 1,000 free lookups a month.
+- [Domain Recon MCP](https://molotow11.github.io/domain-recon-mcp/) `https://domain-recon-mcp.mcpize.run`
+  [![Domain Recon MCP connector](https://glama.ai/mcp/connectors/io.github.molotow11/domain-recon-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.molotow11/domain-recon-mcp)
+  🔐 - Passive domain recon and email-auth (SPF/DMARC/DKIM/MTA-STS) dossier with a 0-100 score.
 - [DomainCanary](https://domaincanary.com/guides/check-your-domain-from-chatgpt-or-claude) `https://domaincanary.com/mcp`
   [![DomainCanary MCP connector](https://glama.ai/mcp/connectors/com.domaincanary/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.domaincanary/mcp)
   🔓 - Check a domain's DMARC, SPF and DKIM, build an SPF record, explain bounces, read DMARC reports.
