@@ -5799,6 +5799,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leash](https://openleash.com) `https://secure.openleash.com/mcp`
   [![Leash MCP connector](https://glama.ai/mcp/connectors/io.github.open-leash/leash/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.open-leash/leash)
   🔐 - Protected personal account access with configurable checks, activity history and undo for supported actions.
+- [makememoneynomistakes.ai](https://makememoneynomistakes.ai) `https://makememoneynomistakes.ai/mcp`
+  [![makememoneynomistakes.ai MCP connector](https://glama.ai/mcp/connectors/ai.makememoneynomistakes/scoreboard/badges/score.svg)](https://glama.ai/mcp/connectors/ai.makememoneynomistakes/scoreboard)
+  🔓 - Independent reputation and fraud checks on AI agents and x402 sellers on Base, before you hire or pay one.
 - [Malinois](https://malinois.app) `https://malinois.app/mcp`
   [![Malinois MCP connector](https://glama.ai/mcp/connectors/app.malinois/scan/badges/score.svg)](https://glama.ai/mcp/connectors/app.malinois/scan)
   🔓 - Passive leak check for a live app you own: open Supabase/Firebase data, keys in JS, exposed .env/.git.
