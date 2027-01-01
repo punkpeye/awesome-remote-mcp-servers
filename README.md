@@ -6057,6 +6057,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Postwith](https://postwith.app/mcp/) `https://mcp.postwith.app/mcp`
   [![Postwith MCP connector](https://glama.ai/mcp/connectors/app.postwith/postwith/badges/score.svg)](https://glama.ai/mcp/connectors/app.postwith/postwith)
   🔐 - Post and schedule to Instagram, Facebook Pages, Threads, TikTok, YouTube, Pinterest and LinkedIn, after your OK.
+- [Postwyre](https://postwyre.com/?utm_source=awesome-remote-mcp&utm_medium=referral) `https://postwyre.com/api/mcp`
+  [![Postwyre MCP connector](https://glama.ai/mcp/connectors/com.postwyre/postwyre/badges/score.svg)](https://glama.ai/mcp/connectors/com.postwyre/postwyre)
+  🔐 - Write, schedule and send social posts to each of your brands' accounts from your AI.
 - [Publora](https://publora.com) `https://mcp.publora.com/mcp`
   [![Publora MCP connector](https://glama.ai/mcp/connectors/com.publora/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.publora/mcp-server)
   🔐 - Draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Bluesky and more.
