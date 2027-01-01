@@ -2553,6 +2553,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Fruit Stand](https://fruitstand.dev) `https://api.fruitstand.dev/mcp`
   [![Fruit Stand MCP connector](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fruitstand/fund-returns)
   🔓 - Historical return data for funds and tickers.
+- [FTW.AG](https://ftw.ag) `https://ftw.ag/mcp`
+  [![FTW.AG MCP connector](https://glama.ai/mcp/connectors/io.github.ftw-ag/ftw/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ftw-ag/ftw)
+  🔓 - Wallet-signed trades for unique assets on Sui testnet, with order books, offers, receipts, and 33 agent tools.
 - [FXMacroData](https://fxmacrodata.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-remote-mcp-servers&utm_content=readme) `https://mcp.fxmacrodata.com`
   [![FXMacroData MCP connector](https://glama.ai/mcp/connectors/io.github.fxmacrodata/fxmacrodata/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fxmacrodata/fxmacrodata)
   🔓 - Official macro releases and calendars: public USD data, with an optional API key for broader coverage.
