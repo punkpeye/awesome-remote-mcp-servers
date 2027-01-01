@@ -2873,6 +2873,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Scrapling x402 Data Store](https://scraplingdata.xyz) `https://scraplingdata.xyz/mcp`
   [![Scrapling x402 Data Store MCP connector](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store)
   🔓 - Crypto prices, DeFi TVL and yields, Polymarket odds, token risk and web scraping; pay per call in USDC via x402.
+- [SEC Form D Startup Funding Leads](https://apify.com/open-registry-labs/sec-form-d-startup-leads) `https://mcp.apify.com/?tools=open-registry-labs/sec-form-d-startup-leads`
+  [![SEC Form D Startup Funding Leads MCP connector](https://glama.ai/mcp/connectors/io.github.BrianLiWei/sec-form-d-startup-leads/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.BrianLiWei/sec-form-d-startup-leads)
+  🔐 - Query daily SEC EDGAR Form D operating startup funding filings (excludes hedge funds and SPVs) with executive contacts.
 - [Sector Pulse](https://sector-pulse.app) `https://sector-pulse.app/api/mcp`
   [![Sector Pulse MCP connector](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christianhonap7-sys/sector-pulse)
   🔓 - US sector rotation: 30 sector baskets ranked each session, with a daily record; history needs a key.
@@ -5537,6 +5540,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ReplyNodes](https://replynodes.com) `https://mcp.replynodes.com/mcp`
   [![ReplyNodes MCP connector](https://glama.ai/mcp/connectors/com.replynodes/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.replynodes/mcp)
   🔓 - Web search, extraction and public-data tools for agent research.
+- [SAM.gov Federal Contracts & RFP Leads](https://apify.com/open-registry-labs/us-sam-gov-contracts) `https://mcp.apify.com/?tools=open-registry-labs/us-sam-gov-contracts`
+  [![SAM.gov Federal Contracts & RFP Leads MCP connector](https://glama.ai/mcp/connectors/io.github.BrianLiWei/us-sam-gov-contracts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.BrianLiWei/us-sam-gov-contracts)
+  🔐 - Search 40,000+ active US federal RFPs and Contracting Officer emails with no SAM.gov login or API key.
 - [Sayod 111 Intelligence](https://sayod111.github.io/) `https://sayod111-mcp-gateway.sayodyalawi.workers.dev/mcp`
   [![Sayod 111 Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.sayod111/sayod111-intelligence-mcp)
   🔓 - Discover data tools for e-commerce stores, hiring signals, and financial advisers.
