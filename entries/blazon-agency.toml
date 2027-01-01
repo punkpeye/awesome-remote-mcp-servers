@@ -1,0 +1,10 @@
+name = "Blazon Agency"
+vendor = "Blazon Agency"
+endpoint = "https://blazonagency.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://blazonagency.com/developers.md"
+category = "search"
+blurb = "Searches and reads a product launch agency's services, case studies and launch guides."
+official = true
+maintainer = false
