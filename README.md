@@ -3182,6 +3182,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RestaurantDoctorAI Profit Check](https://restaurantdoctorai.com/ai-assistants) `https://restaurantdoctorai.com/api/mcp`
   [![RestaurantDoctorAI Profit Check MCP connector](https://glama.ai/mcp/connectors/com.restaurantdoctorai/profit-check/badges/score.svg)](https://glama.ai/mcp/connectors/com.restaurantdoctorai/profit-check)
   🔓 - Free 12-question restaurant profit check that returns a grade and the biggest money leak.
+- [Restaurante El Reservado](https://restauranteelreservado.es) `https://restauranteelreservado.es/mcp`
+  [![Restaurante El Reservado MCP connector](https://glama.ai/mcp/connectors/es.restauranteelreservado/restaurante-el-reservado-mostoles-madrid-reservas/badges/score.svg)](https://glama.ai/mcp/connectors/es.restauranteelreservado/restaurante-el-reservado-mostoles-madrid-reservas)
+  🔓 - Check live table availability and book or cancel reservations at Restaurante El Reservado in Móstoles (Madrid, Spain).
 - [Scern](https://scern.app) `https://api.scern.app/mcp`
   [![Scern MCP connector](https://glama.ai/mcp/connectors/app.scern.api/scern/badges/score.svg)](https://glama.ai/mcp/connectors/app.scern.api/scern)
   🔓 - Deterministic US packaged food evaluation: health scores, ingredient flags, FDA recalls, corporate ownership.
