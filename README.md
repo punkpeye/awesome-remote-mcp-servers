@@ -3738,6 +3738,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Magist](https://magist.io/mcp) `https://magist.io/api/mcp`
   [![Magist MCP connector](https://glama.ai/mcp/connectors/io.github.magist-io/magist/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.magist-io/magist)
   🔓 - Cited regulatory research, implementation controls and product scoping; legal information, not legal advice.
+- [Neuramance Verify](https://verify.neuramance.com) `https://verify.neuramance.com/mcp`
+  [![Neuramance Verify MCP connector](https://glama.ai/mcp/connectors/com.neuramance.verify/compliance/badges/score.svg)](https://glama.ai/mcp/connectors/com.neuramance.verify/compliance)
+  🔓 - Deterministic US federal compliance checks: OFAC/BIS sanctions, HHS OIG LEIE/NPI, SEC XBRL, FDA & CFR.
 - [ONYST RVG](https://onyst.legal/mcp/en) `https://api.onyst.legal/mcp`
   [![ONYST RVG MCP connector](https://glama.ai/mcp/connectors/legal.onyst/rvg/badges/score.svg)](https://glama.ai/mcp/connectors/legal.onyst/rvg)
   🔐 - German lawyers' fees under the RVG, values in dispute and invoices, every amount from the ONYST fee engine.
