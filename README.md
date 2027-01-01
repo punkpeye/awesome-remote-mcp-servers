@@ -1802,6 +1802,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Athenrai](https://athenrai.com) `https://mcp.athenrai.com/mcp`
   [![Athenrai MCP connector](https://glama.ai/mcp/connectors/com.athenrai/offers/badges/score.svg)](https://glama.ai/mcp/connectors/com.athenrai/offers)
   🔓 - Live retailer promotions and codes read daily from each store's own site, with the quote, source URL and time seen.
+- [AutoScout24 Europe Arbitrage & Dealer Leads](https://apify.com/veniron/autoscout24-eu-arbitrage-mcp) `https://mcp.apify.com/?tools=Veniron/autoscout24-eu-arbitrage-mcp`
+  [![AutoScout24 Europe Arbitrage & Dealer Leads MCP connector](https://glama.ai/mcp/connectors/io.github.Frankmolina/autoscout24-eu-arbitrage-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Frankmolina/autoscout24-eu-arbitrage-mcp)
+  🔐 - Search AutoScout24 across 8 EU countries, isolate underpriced SuperDeals, and enrich dealer WhatsApp and phones.
 - [Avahit](https://avahit.com) `https://avahit.com/api/mcp`
   [![Avahit MCP connector](https://glama.ai/mcp/connectors/com.avahit/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.avahit/catalog)
   🔓 - Search products from brand stores with prices re-checked daily, find alternatives and read price history.
@@ -3401,6 +3404,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
+- [Workday, Greenhouse & Ashby Jobs & Salary API](https://apify.com/veniron/enterprise-ats-jobs-salary-mcp) `https://mcp.apify.com/?tools=Veniron/enterprise-ats-jobs-salary-mcp`
+  [![Workday, Greenhouse & Ashby Jobs & Salary API MCP connector](https://glama.ai/mcp/connectors/io.github.Frankmolina/enterprise-ats-jobs-salary-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Frankmolina/enterprise-ats-jobs-salary-mcp)
+  🔐 - Query Workday, Greenhouse, Ashby, SmartRecruiters, and Lever jobs with annual salary bands and B2B tech stacks.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -4332,6 +4338,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [APIzone](https://apizone.io) `https://apizone.io/api/mcp`
   🔓 - Check whether any of 294 third-party APIs is down, with uptime history and recent outages.
+- [App Store & Google Play Reviews QA Bug Radar](https://apify.com/veniron/app-reviews-bug-radar-mcp) `https://mcp.apify.com/?tools=Veniron/app-reviews-bug-radar-mcp`
+  [![App Store & Google Play Reviews QA Bug Radar MCP connector](https://glama.ai/mcp/connectors/io.github.Frankmolina/app-reviews-bug-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Frankmolina/app-reviews-bug-radar-mcp)
+  🔐 - Extract iOS App Store and Google Play reviews with QA bug tags, billing alerts, and release regression detection.
 - [Baromio](https://baromio.io/en/ai-agents) `https://baromio.io/mcp`
   [![Baromio MCP connector](https://glama.ai/mcp/connectors/io.baromio/baromio/badges/score.svg)](https://glama.ai/mcp/connectors/io.baromio/baromio)
   🔐 - Read uptime, incidents, SSL, domain expiry and Core Web Vitals; create, edit and pause monitors on paid plans.
@@ -6127,6 +6136,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [The Citadel](https://thecitadelapp.com) `https://thecitadelapp.com/api/mcp`
   [![The Citadel MCP connector](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel/badges/score.svg)](https://glama.ai/mcp/connectors/com.thecitadelapp/citadel)
   🔓 - 6-dimension dating profile and lead photo rubrics, profile readiness scoring, and service status diagnostics.
+- [TikTok, YouTube & Reels Transcript & Viral Hook](https://apify.com/veniron/social-video-transcript-gpu-mcp) `https://mcp.apify.com/?tools=Veniron/social-video-transcript-gpu-mcp`
+  [![TikTok, YouTube & Reels Transcript & Viral Hook MCP connector](https://glama.ai/mcp/connectors/io.github.Frankmolina/social-video-transcript-gpu-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Frankmolina/social-video-transcript-gpu-mcp)
+  🔐 - Extract timestamped TikTok, YouTube, and Reels transcripts, opening 3-second viral hooks, and engagement metrics.
 - [TubeGrade](https://www.tubegrade.com/mcp/) `https://api.tubegrade.com/mcp`
   [![TubeGrade MCP connector](https://glama.ai/mcp/connectors/com.tubegrade/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tubegrade/mcp)
   🔐 - YouTube research: channel and video stats, transcripts, outlier videos, viral title formats and competitor tracking.
@@ -6154,6 +6166,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Xtracticle](https://xtracticle.com/mcp-server) `https://xtracticle.com/mcp`
   [![Xtracticle MCP connector](https://glama.ai/mcp/connectors/com.xtracticle/xtracticle/badges/score.svg)](https://glama.ai/mcp/connectors/com.xtracticle/xtracticle)
   🔓 - Reads public X (Twitter) posts, threads and long-form X Articles as clean Markdown.
+- [YouTube Comments & Buyer Intent Miner](https://apify.com/veniron/youtube-comments-intent-mcp) `https://mcp.apify.com/?tools=Veniron/youtube-comments-intent-mcp`
+  [![YouTube Comments & Buyer Intent Miner MCP connector](https://glama.ai/mcp/connectors/io.github.Frankmolina/youtube-comments-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Frankmolina/youtube-comments-intent-mcp)
+  🔐 - Extract YouTube comments without API keys and mine multilingual buyer intent, pricing questions, and pain points.
 - [Zebu Data - X (Twitter), YouTube & TikTok Data](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/ultimate-x-twitter-advanced-search-scraper,delicious_zebu/advanced-x-twitter-profile-scraper,delicious_zebu/x-global-trending-scraper,delicious_zebu/youtube-video-scraper-by-keyword,delicious_zebu/youtube-video-data-scraper,delicious_zebu/youtube-comments-replies-scraper,delicious_zebu/tiktok-video-comment-scraper`
   [![Zebu Data - X (Twitter), YouTube & TikTok Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/social-video-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/social-video-data)
   🔐 - X (Twitter) search, profiles and trends, YouTube search, video stats and comments, TikTok comments.
