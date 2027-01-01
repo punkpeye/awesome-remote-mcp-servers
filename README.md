@@ -1838,6 +1838,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Coupossum](https://coupossum.com) `https://coupossum.com/mcp`
   [![Coupossum MCP connector](https://glama.ai/mcp/connectors/com.coupossum/coupossum/badges/score.svg)](https://glama.ai/mcp/connectors/com.coupossum/coupossum)
   🔓 - Find current coupon codes, deals and products on sale from thousands of online stores, with end dates and countries.
+- [CupomDescontos](https://cupomdescontos.com/agentes-ia) `https://cupomdescontos.com/mcp`
+  [![CupomDescontos MCP connector](https://glama.ai/mcp/connectors/com.cupomdescontos/cupons/badges/score.svg)](https://glama.ai/mcp/connectors/com.cupomdescontos/cupons)
+  🔓 - Coupons from Brazilian stores: best code for a cart, code check, final price and sale dates.
 - [datawebot](https://www.datawebot.com) `https://mcp.datawebot.com/mcp`
   [![datawebot MCP connector](https://glama.ai/mcp/connectors/com.datawebot/datawebot/badges/score.svg)](https://glama.ai/mcp/connectors/com.datawebot/datawebot)
   🔐 - Product search across online shops worldwide, with every seller's price and a direct link to the product page.
