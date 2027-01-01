@@ -4909,6 +4909,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CoworkingView](https://coworkingview.com/en/mcp) `https://mcp.coworkingview.com/mcp`
   [![CoworkingView MCP connector](https://glama.ai/mcp/connectors/com.coworkingview/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.coworkingview/mcp)
   🔓 - Search coworking spaces and private offices in 62 cities, with published prices and market rates.
+- [dili](https://dili.co.il/mcp) `https://mcp.dili.co.il/mcp`
+  [![dili MCP connector](https://glama.ai/mcp/connectors/il.co.dili/dili/badges/score.svg)](https://glama.ai/mcp/connectors/il.co.dili/dili)
+  🔓 - Israeli classifieds: search apartments, cars and second-hand goods, sale prices by address, car check by plate.
 - [Dominick Prevete: Instant DSCR Term Sheet](https://dominickprevete.com/instant-term-sheet) `https://dominickprevete.com/api/mcp/pricing`
   [![Dominick Prevete: Instant DSCR Term Sheet MCP connector](https://glama.ai/mcp/connectors/com.dominickprevete/instant-term-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.dominickprevete/instant-term-sheet)
   🔓 - Written DSCR term sheets by email for business-purpose loans on 1-4 unit US investment property.
