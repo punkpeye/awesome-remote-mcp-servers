@@ -4314,6 +4314,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Wall Marketing](https://www.wall.marketing/developers) `https://www.wall.marketing/mcp`
   [![Wall Marketing MCP connector](https://glama.ai/mcp/connectors/marketing.wall/platform/badges/score.svg)](https://glama.ai/mcp/connectors/marketing.wall/platform)
   🔐 - Book ad screens in bars, cafés and hostels with proof of display, or earn commission signing venues up as an ambassador.
+- [WalletWerk MCP Server](https://www.walletwerk.eu/mcp) `https://app.walletwerk.eu/api/mcp`
+  [![WalletWerk MCP Server MCP connector](https://glama.ai/mcp/connectors/eu.walletwerk/walletwerk/badges/score.svg)](https://glama.ai/mcp/connectors/eu.walletwerk/walletwerk)
+  🔑 - Manage Apple Wallet and Google Wallet event tickets and membership cards from your AI assistant.
 - [WebAsk](https://webask.io/) `https://mcp.webask.io/mcp/v1`
   [![WebAsk MCP connector](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.webask.mcp/web-ask-mcp)
   🔑 - Create surveys and quizzes, manage responses, and generate reports from AI assistants.
