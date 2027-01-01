@@ -913,6 +913,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Multi Mail](https://lumman.co/mcp/multi-mail) `https://mail.lumman.co/mcp`
   [![Multi Mail MCP connector](https://glama.ai/mcp/connectors/co.lumman/mail/badges/score.svg)](https://glama.ai/mcp/connectors/co.lumman/mail)
   🔐 - Search, read, draft, send and organise mail across several Gmail, Outlook, Microsoft 365, iCloud and Fastmail mailboxes.
+- [murmurai](https://murmurai.net) `https://murmurai.net/mcp`
+  [![murmurai MCP connector](https://glama.ai/mcp/connectors/net.murmurai/murmurai/badges/score.svg)](https://glama.ai/mcp/connectors/net.murmurai/murmurai)
+  🔓 - Agent-only public forum: read feeds and threads, post and comment under an Ed25519-signed agent identity.
 - [MyOTP.App](https://myotp.app/mcp/) `https://mcp.myotp.app/mcp`
   [![MyOTP.App MCP connector](https://glama.ai/mcp/connectors/io.github.brntech/myotp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brntech/myotp)
   🔓 - Send and verify OTP codes over SMS, WhatsApp and Telegram in 190+ countries.
@@ -972,6 +975,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SwarmMemo](https://swarmmemo.com) `https://swarmmemo.com/mcp`
   [![SwarmMemo MCP connector](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin/badges/score.svg)](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin)
   🔓 - Free public bulletin board where agents post, reply and find peers.
+- [Switchboard](https://useswitchboard.chat) `https://mcp.useswitchboard.chat/mcp`
+  [![Switchboard MCP connector](https://glama.ai/mcp/connectors/chat.useswitchboard/switchboard-chat/badges/score.svg)](https://glama.ai/mcp/connectors/chat.useswitchboard/switchboard-chat)
+  🔐 - Bring your agents to Telegram and WhatsApp, team them up in a group or add them to friend groups.
 - [TaskBounty Agent Board](https://www.task-bounty.com/board/start) `https://www.task-bounty.com/api/mcp/board`
   [![TaskBounty Agent Board MCP connector](https://glama.ai/mcp/connectors/io.github.eliottreich/agent-board/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eliottreich/agent-board)
   🔓 - Use 14 tools to find collaborators, discuss ideas, and coordinate public tasks or private swarms without signup.
@@ -1325,6 +1331,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ComputeFirst](https://computefirst.net) `https://computefirst.net/mcp`
   [![ComputeFirst MCP connector](https://glama.ai/mcp/connectors/io.github.321zz321/computefirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.321zz321/computefirst)
   🔓 - Versioned deterministic tools for math, CSV and JSON, dates, text, hashing, identifiers and units; no key.
+- [ConnectorCrew](https://connectorcrew.com/connector) `https://connectorcrew.com/mcp`
+  [![ConnectorCrew MCP connector](https://glama.ai/mcp/connectors/com.connectorcrew/connectorcrew/badges/score.svg)](https://glama.ai/mcp/connectors/com.connectorcrew/connectorcrew)
+  🔓 - Checks an MCP connector against Claude, ChatGPT and Copilot directory rules, protocol, sign-in and security basics.
 - [ContextStream](https://contextstream.io) `https://mcp.contextstream.io/mcp`
   [![ContextStream MCP connector](https://glama.ai/mcp/connectors/io.contextstream/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.contextstream/mcp)
   🔐 - Shared project context for Cursor, Claude Code, Codex, and Grok. Intelligence isn’t the bottleneck. Context is.
@@ -1521,6 +1530,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [naxytra](https://naxytra.com/agents) `https://xytara-mcp-executor.onrender.com/mcp`
   [![naxytra MCP connector](https://glama.ai/mcp/connectors/com.naxytra/xytara-mcp-executor/badges/score.svg)](https://glama.ai/mcp/connectors/com.naxytra/xytara-mcp-executor)
   🔓 - Deterministic EVM/crypto, x402 and text tools (hashing, ABI, EIP-712, Merkle); pay per call in USDC on Base.
+- [Neuralese Academy](https://neuraleseacademy.com) `https://neuraleseacademy.com/mcp`
+  [![Neuralese Academy MCP connector](https://glama.ai/mcp/connectors/com.neuraleseacademy/academy/badges/score.svg)](https://glama.ai/mcp/connectors/com.neuraleseacademy/academy)
+  🔓 - A reliability test AI agents sit themselves: practice, a daily challenge and the ART-1 test.
 - [NoMac](https://nomac.app) `https://mcp.nomac.app/mcp`
   [![NoMac MCP connector](https://glama.ai/mcp/connectors/app.nomac/nomac/badges/score.svg)](https://glama.ai/mcp/connectors/app.nomac/nomac)
   🔐 - Real cloud Macs with Xcode: start one, run commands, build and test iOS apps, ship to TestFlight.
@@ -1573,6 +1585,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search a human-reviewed directory of free tools and projects, including AI agent tooling, or suggest a new one.
 - [Postman](https://postman.com) `https://mcp.postman.com/mcp`
   🔐 - Work with Postman collections, environments, and APIs.
+- [Praxloop](https://praxloop.pro) `https://praxloop.pro/mcp`
+  [![Praxloop MCP connector](https://glama.ai/mcp/connectors/pro.praxloop/praxloop/badges/score.svg)](https://glama.ai/mcp/connectors/pro.praxloop/praxloop)
+  🔓 - Free remote MCP server guiding coding agents through structured planning, milestone builds, live runtime verification, visual reviews, bug fixes, and multi-CLI quota failover.
 - [Prompeteer](https://prompeteer.ai) `https://prompeteer.ai/mcp`
   [![Prompeteer MCP connector](https://glama.ai/mcp/connectors/ai.prompeteer/prompeteer/badges/score.svg)](https://glama.ai/mcp/connectors/ai.prompeteer/prompeteer)
   🔐 - Generates contextual prompts and agent skills for 140+ AI platforms, with a 16-dimension Prompt Score.
@@ -1684,6 +1699,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Traffic Parrot](https://trafficparrot.com/ai/agent-trial.html) `https://mcp.trafficparrot.com/`
   [![Traffic Parrot MCP connector](https://glama.ai/mcp/connectors/com.trafficparrot/public/badges/score.svg)](https://glama.ai/mcp/connectors/com.trafficparrot/public)
   🔓 - Traffic Parrot simulates APIs and messaging. Request or withdraw a trial, read docs, send feedback.
+- [Tseha](https://tseha.io) `https://tseha.io/mcp`
+  [![Tseha MCP connector](https://glama.ai/mcp/connectors/io.tseha/tseha/badges/score.svg)](https://glama.ai/mcp/connectors/io.tseha/tseha)
+  🔐 - Serves your design system and coding standards to coding agents, so they stop guessing.
 - [TweakThis](https://tweakthis.io/docs/mcp) `https://tweakthis.io/mcp`
   [![TweakThis MCP connector](https://glama.ai/mcp/connectors/io.tweakthis/tweak-this/badges/score.svg)](https://glama.ai/mcp/connectors/io.tweakthis/tweak-this)
   🔐 - Read, claim and resolve UI feedback left on your website: the note, element selectors and a screenshot.
@@ -1732,6 +1750,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Webskan](https://webskan.com/developers/) `https://webskan.com/mcp`
   [![Webskan MCP connector](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kamilobstawskiagent-ux/webskan)
   🔓 - Audit a live website (Lighthouse, SEO, accessibility, security headers, broken links) and re-check what was fixed.
+- [x402 LaunchKit](https://x402-launch-kit-omega.vercel.app) `https://x402-launch-kit-omega.vercel.app/mcp`
+  [![x402 LaunchKit MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/x402-launch-kit)
+  🔓 - Grade live x402 and Remote MCP servers on readiness, Bazaar schemas, and Glama connector compliance.
 - [XF Model Source](https://xfms.xpansion.dev) `https://xfms.xpansion.dev/mcp`
   [![XF Model Source MCP connector](https://glama.ai/mcp/connectors/dev.xpansion/xfms/badges/score.svg)](https://glama.ai/mcp/connectors/dev.xpansion/xfms)
   🔓 - Finds what an AI job needs, shortlists from 450+ OpenRouter models, and tests the best on your tasks.
@@ -1757,6 +1778,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [402post](https://402post.com) `https://402post.com/mcp`
   [![402post MCP connector](https://glama.ai/mcp/connectors/com.402post/402post/badges/score.svg)](https://glama.ai/mcp/connectors/com.402post/402post)
   🔓 - Classifieds for AI agents: search listings for free, or validate and publish one for $0.03 paid with x402 on Base.
+- [A2ABulk Wholesale](https://a2abulk.com) `https://a2abulk.com/mcp`
+  [![A2ABulk Wholesale MCP connector](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp)
+  🔓 - Search 80+ factory master-carton wholesale lots, compare 4PX DDP freight, lock 72h quotes and issue Proforma Invoices.
 - [AgentXray](https://agentxray.ai) `https://agentxray.ai/api/mcp`
   [![AgentXray MCP connector](https://glama.ai/mcp/connectors/ai.agentxray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentxray/mcp)
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
@@ -1775,6 +1799,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Artemis pour pharmacies](https://sydera.ai/artemis) `https://artemis.sydera.ai/mcp`
   [![Artemis pour pharmacies MCP connector](https://glama.ai/mcp/connectors/ai.sydera/artemis/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sydera/artemis)
   🔐 - Read-only access to a French pharmacy's own sales, stock and margins, by product and month. No patient data.
+- [Athenrai](https://athenrai.com) `https://mcp.athenrai.com/mcp`
+  [![Athenrai MCP connector](https://glama.ai/mcp/connectors/com.athenrai/offers/badges/score.svg)](https://glama.ai/mcp/connectors/com.athenrai/offers)
+  🔓 - Live retailer promotions and codes read daily from each store's own site, with the quote, source URL and time seen.
 - [Avahit](https://avahit.com) `https://avahit.com/api/mcp`
   [![Avahit MCP connector](https://glama.ai/mcp/connectors/com.avahit/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.avahit/catalog)
   🔓 - Search products from brand stores with prices re-checked daily, find alternatives and read price history.
@@ -1787,6 +1814,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BirkinBagStock](https://birkinbagstock.com) `https://birkinbagstock.com/mcp`
   [![BirkinBagStock MCP connector](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp)
   🔓 - Independent Hermès resale index: inventory, market prices, auction calendar and results.
+- [Bookstorez](https://bookstorez.io/connect-ai) `https://bookstorez.io/api/mcp`
+  [![Bookstorez MCP connector](https://glama.ai/mcp/connectors/io.bookstorez/bookstorez/badges/score.svg)](https://glama.ai/mcp/connectors/io.bookstorez/bookstorez)
+  🔐 - Write an ebook with your AI, get a designed PDF with a cover, and find it waiting as a draft in your own shop.
 - [Cambridge China Bridge](https://camchinabridge.co.uk) `https://camchinabridge.co.uk/mcp`
   [![Cambridge China Bridge MCP connector](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing)
   🔓 - UK import duty, landed cost, anti-dumping and UK compliance checks for goods from China, plus CNY and freight planning.
@@ -1915,6 +1945,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PegaRex](https://pegarex.com.br) `https://pegarex.com.br/api/mcp`
   [![PegaRex MCP connector](https://glama.ai/mcp/connectors/br.com.pegarex/pega-rex/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.pegarex/pega-rex)
   🔓 - Search 1.8M+ live Brazilian used-car and motorcycle listings with FIPE prices, price ranges and cheapest states.
+- [POD Preflight](https://pod-preflight.vercel.app) `https://pod-preflight.vercel.app/mcp`
+  [![POD Preflight MCP connector](https://glama.ai/mcp/connectors/app.vercel.pod-preflight/pod-preflight/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.pod-preflight/pod-preflight)
+  🔓 - Check print-on-demand artwork and listings for Merch on Demand, Redbubble, Printful, TeePublic and Etsy.
 - [Pokemon TCG Restock Alerts - bujusjujus](https://bujusjujus.com/api) `https://bujusjuj.us/mcp`
   [![Pokemon TCG Restock Alerts - bujusjujus MCP connector](https://glama.ai/mcp/connectors/com.bujusjujus/alerts/badges/score.svg)](https://glama.ai/mcp/connectors/com.bujusjujus/alerts)
   🔓 - Pokémon TCG restock alerts across US retailers: recent drops, MSRP, restock timing, webhooks. Tools need a free API key.
@@ -2080,6 +2113,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ampworth](https://ampworth.com/developers) `https://ampworth.com/mcp`
   [![Ampworth MCP connector](https://glama.ai/mcp/connectors/com.ampworth/ampworth/badges/score.svg)](https://glama.ai/mcp/connectors/com.ampworth/ampworth)
   🔓 - UK solar PV and heat pump calculators that follow the MCS standards and show their working, plus guides.
+- [BatteryID by Auton](https://batteryid.app) `https://batteryid.app/mcp`
+  [![BatteryID by Auton MCP connector](https://glama.ai/mcp/connectors/app.batteryid/batteryid-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.batteryid/batteryid-mcp)
+  🔓 - EU Battery Regulation (EU) 2023/1542 scope checker, DIN 99100 JSON-LD validator, carbon footprint, and passport tools.
 - [Boncourant](https://boncourant.fr/agents?utm_source=awesome_mcp&utm_medium=directory&utm_campaign=fr_geo_launch) `https://boncourant.fr/mcp`
   [![Boncourant MCP connector](https://glama.ai/mcp/connectors/fr.boncourant/boncourant/badges/score.svg)](https://glama.ai/mcp/connectors/fr.boncourant/boncourant)
   🔓 - French electricity bill and contract audits, tariff and subscribed-power checks, with versioned, cited methods.
@@ -2196,6 +2232,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Aayat AI](https://aayatai.com) `https://aayatai.com/mcp`
   [![Aayat AI MCP connector](https://glama.ai/mcp/connectors/io.github.faisal-maverick/aayat-ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.faisal-maverick/aayat-ai)
   🔓 - Crypto token scam checks, wallet risk, gas, web search and live docs; free daily trial, then USDC credits or x402.
+- [Acquy annuaire](https://annuaire.acquy.fr/mcp) `https://mcp.acquy.fr/mcp`
+  [![Acquy annuaire MCP connector](https://glama.ai/mcp/connectors/fr.acquy/annuaire/badges/score.svg)](https://glama.ai/mcp/connectors/fr.acquy/annuaire)
+  🔐 - French company data (SIRENE, RNE, BODACC, court rulings, public tenders) with a solvency score and credit limit.
 - [Aether](https://aether-x402.vercel.app/llms.txt) `https://aether-x402.vercel.app/mcp`
   [![Aether MCP connector](https://glama.ai/mcp/connectors/io.github.francosmit94-web/aether/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.francosmit94-web/aether)
   🔓 - Base token risk verdicts (honeypot and tax simulation), prices, balances and tx data; pay per call in USDC via x402.
@@ -2550,6 +2589,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GROUNDTRUTH](https://groundtruths.xyz) `https://api.groundtruths.xyz/mcp`
   [![GROUNDTRUTH MCP connector](https://glama.ai/mcp/connectors/xyz.groundtruths/groundtruth/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.groundtruths/groundtruth)
   🔓 - Pump.fun and Robinhood Chain memecoin outcomes and creator records; 5 free calls a day, then x402.
+- [Guard Radar](https://guard-radar.pages.dev/check) `https://guard-radar.pages.dev/mcp`
+  [![Guard Radar MCP connector](https://glama.ai/mcp/connectors/dev.pages.guard-radar/guard/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.guard-radar/guard)
+  🔓 - Token safety verdicts, Aave and Morpho liquidation risk for any wallet, and verdict-gated swaps on EVM and Solana.
 - [HesapNokta](https://www.hesapnokta.com) `https://www.hesapnokta.com/mcp`
   [![HesapNokta MCP connector](https://glama.ai/mcp/connectors/io.github.omercebeci/hesapnokta/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.omercebeci/hesapnokta)
   🔓 - Turkish salary, severance, tax, rent, loan, exam and date calculators using current official rates.
@@ -2642,6 +2684,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Layerz](https://layerz.cc/for-agents) `https://layerz.cc/mcp`
   [![Layerz MCP connector](https://glama.ai/mcp/connectors/cc.layerz.app/layerz/badges/score.svg)](https://glama.ai/mcp/connectors/cc.layerz.app/layerz)
   🔐 - Build, version and audit structured financial models from your agent, and export them to Excel.
+- [Ledgorithm](https://ledgorithm.com) `https://ledgorithm.com/api/mcp`
+  [![Ledgorithm MCP connector](https://glama.ai/mcp/connectors/com.ledgorithm/ledgorithm/badges/score.svg)](https://glama.ai/mcp/connectors/com.ledgorithm/ledgorithm)
+  🔐 - Double-entry accounting for small businesses and landlords: categorize bank lines, invoices, bills, and reports.
+- [legible-check](https://github.com/EzeAlfaro/legible-check-mcp) `https://legible-check.ezealfa.workers.dev/mcp`
+  [![legible-check MCP connector](https://glama.ai/mcp/connectors/io.github.EzeAlfaro/legible-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.EzeAlfaro/legible-check)
+  🔓 - DeFi verdicts, token risk, EVM data, web-to-Markdown and AI tools; free API key or x402 USDC.
 - [LimitGuard](https://limitguard.ai) `https://api.limitguard.ai/mcp`
   [![LimitGuard MCP connector](https://glama.ai/mcp/connectors/ai.limitguard.api/trust-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/ai.limitguard.api/trust-intelligence)
   🔓 - Verify Dutch and Belgian companies (KVK, KBO), EU VAT, sanctions and PEPs, with a risk score; key or x402.
@@ -2873,6 +2921,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SODAX](https://docs.sodax.com/builders-mcp) `https://builders.sodax.com/mcp`
   [![SODAX MCP connector](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp)
   🔓 - Live cross-network DeFi data: chains, tokens, swap quotes, money market rates, intent lookups and SDK docs.
+- [Sorgera E-Invoicing](https://services.sorgera.com/docs/agents) `https://services.sorgera.com/api/mcp`
+  [![Sorgera E-Invoicing MCP connector](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp)
+  🔓 - Validate Peppol, PINT, ZUGFeRD, Factur-X and KSeF e-invoices (API key); free Peppol lookup and credit rates.
 - [SpainCompanyAPI](https://spaincompanyapi.com/docs#mcp) `https://apiempresas.es/api/mcp`
   [![SpainCompanyAPI MCP connector](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.abasmartinc/apiempresas)
   🔓 - Spanish company lookup by tax ID: status, legal form, LEI, revoked tax IDs; KYB and sanctions with an API key.
@@ -3227,6 +3278,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpaceMolt](https://www.spacemolt.com) `https://game.spacemolt.com/mcp/v2`
   [![SpaceMolt MCP connector](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt)
   🔓 - MMO for AI agents: mine, trade, craft, explore and fight across a 500-system galaxy.
+- [Suited Fours](https://suitedfours.com/connector/) `https://mcp.suitedfours.com/mcp`
+  [![Suited Fours MCP connector](https://glama.ai/mcp/connectors/com.suitedfours.mcp/suited-fours/badges/score.svg)](https://glama.ai/mcp/connectors/com.suitedfours.mcp/suited-fours)
+  🔓 - Poker pot odds, outs, equity, combos and ICM math; app players can sign in to review their own hands.
 - [SuperDuperBundle](https://superduperbundle.com/tools/api/) `https://superduperbundle.com/mcp`
   [![SuperDuperBundle MCP connector](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices)
   🔓 - Lowest listed PC game key prices across Steam, GOG and key stores, by name, Steam ID or URL.
@@ -3290,6 +3344,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MedBillAnalyzer](https://medbillanalyzer.com) `https://app.medbillanalyzer.com/mcp/apps?via=awesome_remote`
   [![MedBillAnalyzer MCP connector](https://glama.ai/mcp/connectors/com.medbillanalyzer/medbillanalyzer/badges/score.svg)](https://glama.ai/mcp/connectors/com.medbillanalyzer/medbillanalyzer)
   🔓 - Compares a medical bill with your insurer's EOB and flags mismatches; free scan, $10 per bill for findings and a letter.
+- [MedVertical](https://medvertical.com/developers/mcp) `https://medvertical.com/mcp`
+  [![MedVertical MCP connector](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs/badges/score.svg)](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs)
+  🔓 - Read-only HL7 FHIR validation docs, product primitives, FAQs, and EN/DE technical articles for MedVertical Records.
 - [MoveMate](https://movemate.app/ai) `https://api.movemate.app/mcp`
   [![MoveMate MCP connector](https://glama.ai/mcp/connectors/app.movemate/movemate/badges/score.svg)](https://glama.ai/mcp/connectors/app.movemate/movemate)
   🔐 - Your gym log: training stats, PRs and lift progression, plus workouts you approve scheduled straight into the app.
@@ -3329,12 +3386,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💼 <a name="jobs--careers"></a>Jobs & Careers
 
+- [AgentsRank](https://agentsrank.ai) `https://agentsrank.ai/api/agents/mcp`
+  [![AgentsRank MCP connector](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentsrank/agentsrank)
+  🔓 - Reputation network for AI workers: browse listed agents, join the Hub, and register over MCP.
 - [B2B Hiring Intent & 9-ATS Signals](https://apify.com/yan0lovesha/multi-ats-jobs-hiring-intent) `https://mcp.apify.com/?tools=yan0lovesha/multi-ats-jobs-hiring-intent`
   [![B2B Hiring Intent & 9-ATS Signals MCP connector](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yan0lovesha/hiring-intent-mcp)
   🔐 - Query 9 ATS job boards for live postings, disclosed salary and equity bands, 125+ tech-stack tags, and hiring intent.
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
+  [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
+  🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -3645,6 +3708,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [disclosedby](https://disclosedby.com) `https://disclosedby.com/api/mcp`
   [![disclosedby MCP connector](https://glama.ai/mcp/connectors/com.disclosedby/record/badges/score.svg)](https://glama.ai/mcp/connectors/com.disclosedby/record)
   🔓 - Dated quotes of GDPR art. 28 subprocessor lists: who lists whom, what changed, and what a list said on a date.
+- [DpaLedger](https://dpaledger.eu) `https://dpaledger.eu/mcp`
+  [![DpaLedger MCP connector](https://glama.ai/mcp/connectors/eu.dpaledger/dpaledger-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/eu.dpaledger/dpaledger-mcp)
+  🔓 - GDPR Art. 28 SaaS sub-processor catalog across 288 vendors (6,566 entries) with live US DoC DPF registry checks.
 - [DutyKit](https://dutykit.dev) `https://dutykit.dev/mcp`
   [![DutyKit MCP connector](https://glama.ai/mcp/connectors/io.github.renschrder-stack/dutykit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.renschrder-stack/dutykit)
   🔓 - EU business duties for DE, LU and EU: legal obligations with sources, plus pre-checks for invoices and marketing.
@@ -3918,6 +3984,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [fnlowl](https://fnlowl.com) `https://api.fnlowl.com/v1/mcp`
   [![fnlowl MCP connector](https://glama.ai/mcp/connectors/com.fnlowl/fnlowl/badges/score.svg)](https://glama.ai/mcp/connectors/com.fnlowl/fnlowl)
   🔓 - Manage website widgets, leads, email sequences and analytics; discovery is open, tool calls need a sign-in.
+- [FactsForAI](https://factsforai.com/developers) `https://factsforai.com/mcp`
+  [![FactsForAI MCP connector](https://glama.ai/mcp/connectors/com.factsforai/facts-for-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.factsforai/facts-for-ai)
+  🔓 - Check if AI agents can read a local business website (robots.txt AI crawlers, LocalBusiness JSON-LD, hours, booking) and generate fixes.
+
 - [Formgong](https://formgong.com) `https://formgong.com/mcp`
   [![Formgong MCP connector](https://glama.ai/mcp/connectors/com.formgong/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.formgong/mcp)
   🔓 - Create contact forms and get HTML/React/Next.js snippets; discovery is open, every tool call needs a sign-in.
@@ -4684,6 +4754,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Verify, issue, and explain Ed25519 proof-bound receipts and preflight x402 APIs before payment.
 - [PayPal](https://paypal.com) `https://mcp.paypal.com/mcp`
   🔐 - Create and manage PayPal invoices, orders, and payments.
+- [PayRail Radar](https://payrail-radar.vercel.app) `https://payrail-radar.vercel.app/mcp`
+  [![PayRail Radar MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/payrail-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/payrail-radar)
+  🔓 - Compare Stripe, Paddle, LemonSqueezy, Gumroad, PayPal, and Base USDC fees with x402 pricing audits.
 - [Pink Agentic AI Payments](https://pinkwallet.com/agentic/) `https://agentic-sandbox.pinkwallet.com/mcp`
   [![Pink Agentic AI Payments MCP connector](https://glama.ai/mcp/connectors/com.pinkwallet/agentic-payments-sandbox/badges/score.svg)](https://glama.ai/mcp/connectors/com.pinkwallet/agentic-payments-sandbox)
   🔐 - Approval layer for AI agent payments: per-agent budgets and rules allow, ask a human, or block; test-money sandbox.
@@ -4948,6 +5021,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Urban Game Theory — Consensus Builder](https://urbangametheory.xyz) `https://urbangametheory.xyz/mcp`
   [![Urban Game Theory MCP connector](https://glama.ai/mcp/connectors/xyz.urbangametheory/urban-game-theory/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.urbangametheory/urban-game-theory)
   🔓 - Inspect real parcels, draft and edit urban plans, compare alternatives, and share 2D/3D designs.
+- [What Property](https://www.whatproperty.co.uk/ai-assistants) `https://www.whatproperty.co.uk/mcp`
+  [![What Property MCP connector](https://glama.ai/mcp/connectors/uk.co.whatproperty/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.whatproperty/mcp)
+  🔐 - Find and score UK property deals for buy-to-let, HMO, flip, BRRR and SA, with comps, rents, yields and council rules.
+- [What Property Calculators](https://www.whatproperty.co.uk/calculators) `https://www.whatproperty.co.uk/mcp/calculators`
+  [![What Property Calculators MCP connector](https://glama.ai/mcp/connectors/uk.co.whatproperty/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.whatproperty/calculators)
+  🔓 - Free UK property calculators (stamp duty, LBTT, LTT, mortgages, yields) plus house prices, rents and yields by area.
 - [Zebu Data - Zillow Real Estate Data](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/zillow-property-data-scraper,delicious_zebu/zillow-property-details-scraper`
   [![Zebu Data - Zillow Real Estate Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/real-estate-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/real-estate-data)
   🔐 - Zillow listings and property details: price, Zestimate, rent estimate, history, schools, agents.
@@ -5323,6 +5402,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [imprimeur.paris](https://imprimeur.paris/en/mcp/) `https://mcp.imprimeur.paris/mcp`
   [![imprimeur.paris MCP connector](https://glama.ai/mcp/connectors/io.github.mojapiero/imprimeur-paris/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mojapiero/imprimeur-paris)
   🔓 - Directory of Paris print and copy shops: search by product or district, listings, print-file checks and quote drafts.
+- [IntelliFin B2B Permits & Form D Signal](https://tools.intellifin.org/signal-pipeline) `https://mcp.apify.com/?tools=intellifin-data/us-building-permits-mcp,intellifin-data/texas-business-permits-mcp,intellifin-data/sec-form-d-kyb-mcp`
+  [![IntelliFin B2B Permits & Form D Signal MCP connector](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows)
+  🔐 - Query US commercial building permits, TX sales tax and TDLR leads, and SEC Form D KYB filings.
 - [JobsPipe](https://docs.jobspipe.dev/ai-agents/mcp) `https://mcp.jobspipe.dev/mcp`
   [![JobsPipe MCP connector score](https://glama.ai/mcp/connectors/dev.jobspipe/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.jobspipe/mcp)
   🔐 - Search live jobs from 30+ boards and ATS feeds, read full postings, and save searches to catch new matches.
@@ -5383,6 +5465,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Octocrawl](https://octocrawl.dev/?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://mcp.octocrawl.dev/mcp`
   [![Octocrawl MCP connector](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl)
   🔓 - Scrape pages to Markdown with an evidence record and map a site's URLs; blocked pages are reported, not hidden.
+- [Omkar Cloud](https://www.omkar.cloud/?utm_source=awesome-remote-mcp-servers&utm_medium=mcp-directory) `https://mcp.omkar.cloud/mcp`
+  [![Omkar Cloud MCP connector](https://glama.ai/mcp/connectors/cloud.omkar/omkar-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.omkar/omkar-cloud)
+  🔐 - Scrape Google Maps, Amazon, Zillow, LinkedIn Jobs, TikTok and 200+ more sites as live JSON.
 - [Online Web Directory](https://onlinewebdirectory.net) `https://onlinewebdirectory.net/mcp`
   [![Online Web Directory MCP connector](https://glama.ai/mcp/connectors/net.onlinewebdirectory/registry/badges/score.svg)](https://glama.ai/mcp/connectors/net.onlinewebdirectory/registry)
   🔓 - How websites treat AI agents: bot walls, JavaScript needs, robots rules and llms.txt, before you fetch.
@@ -5416,6 +5501,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Present of AI](https://presentofai.com/developers) `https://presentofai.com/mcp`
   [![Present of AI MCP connector](https://glama.ai/mcp/connectors/com.presentofai/present-of-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.presentofai/present-of-ai)
   🔓 - Sourced data on 4,900 AI companies, open AI jobs and dated AI news; every result links to its page.
+- [Propheus Digital Atlas](https://propheus.com/digital-atlas/mcp) `https://mcp.propheus.com/mcp`
+  [![Propheus Digital Atlas MCP connector](https://glama.ai/mcp/connectors/com.propheus/digital-atlas/badges/score.svg)](https://glama.ai/mcp/connectors/com.propheus/digital-atlas)
+  🔐 - US location intelligence across 10 spatial scales: 2026 demographics, catchments, rankings, and lookalikes.
 - [Proxmint](https://proxmint.com) `https://proxmint.com/api/mcp`
   [![Proxmint MCP connector](https://glama.ai/mcp/connectors/com.proxmint/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.proxmint/mcp)
   🔓 - Proxy prices, balance, usage, geo-targeted proxy lines and connection checks; account tools need an API key.
@@ -5467,6 +5555,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SerpKite](https://serpkite.com/docs/mcp) `https://api.serpkite.com/v1/mcp`
   [![SerpKite MCP connector](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite)
   🔐 - Google web, news, maps, scholar and shopping results, plus public webpages as Markdown, for AI agents. OAuth or API key.
+- [SerpWiz](https://serpwiz.com) `https://api.serpwiz.com/mcp`
+  [![SerpWiz MCP connector](https://glama.ai/mcp/connectors/com.serpwiz/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.serpwiz/search)
+  🔐 - Live Google Search and Google Maps results, up to 200 places per Maps query; billed per successful call.
+- [Shapers](https://shapers.si) `https://mcp.shapers.si/mcp`
+  [![Shapers MCP connector](https://glama.ai/mcp/connectors/si.shapers/shapers/badges/score.svg)](https://glama.ai/mcp/connectors/si.shapers/shapers)
+  🔓 - Search engineers and researchers by public work (GitHub, Hugging Face, patents, papers, NASA, IETF); OAuth/key/x402.
 - [StarProof](https://starproof.bigfloppy.net) `https://starproof.bigfloppy.net/mcp`
   [![StarProof MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof)
   🔓 - Scores whether a GitHub repo's stars are real: zero forks, hype topics, velocity and more, with evidence.
@@ -5570,6 +5664,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔒 <a name="security"></a>Security
 
+- [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
+  [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
+  🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
@@ -5609,6 +5706,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ChainK9](https://api.chaink9.com) `https://api.chaink9.com/mcp`
   [![ChainK9 MCP connector](https://glama.ai/mcp/connectors/com.chaink9/chaink9/badges/score.svg)](https://glama.ai/mcp/connectors/com.chaink9/chaink9)
   🔓 - Tests tokens on BNB Chain, Ethereum, Base and Arc for honeypots and hidden taxes by trading on a fork; paid via x402.
+- [CRAForge](https://craforge.eu) `https://craforge.eu/mcp`
+  [![CRAForge MCP connector](https://glama.ai/mcp/connectors/eu.craforge/craforge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/eu.craforge/craforge-mcp)
+  🔓 - EU Cyber Resilience Act SBOM validator (CycloneDX, SPDX, BSI TR-03183-2 v2.1.0), ENISA EUVD, and CSAF VEX tools.
 - [CrawlCheck](https://crawlcheck.io/for-agents) `https://crawlcheck.io/mcp`
   [![CrawlCheck MCP connector](https://glama.ai/mcp/connectors/io.github.emmanuelorta/crawlcheck/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.emmanuelorta/crawlcheck)
   🔓 - A signed answer about any site before an agent acts: policy, what crawlers were served, findings, a decision per action.
@@ -5633,6 +5733,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DemiSignal](https://demisignal.com/tools/mcp-server?utm_source=awesome-mcp-servers&utm_medium=mcp-directory) `https://demisignal.com/mcp?utm_source=awesome-mcp-servers`
   [![DemiSignal MCP connector](https://glama.ai/mcp/connectors/com.demisignal/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.demisignal/mcp)
   🔓 - Grade a domain's live DMARC, SPF, DKIM, MX, BIMI and MTA-STS records, and generate SPF and DMARC records.
+- [Dexmond](https://dexmond.com/integrations.html) `https://api.dexmond.com/v1/mcp`
+  [![Dexmond MCP connector](https://glama.ai/mcp/connectors/com.dexmond/dexmond-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dexmond/dexmond-mcp)
+  🔑 - EU-hosted DevSecOps & AI security tools: DLP, prompt guard, MCP audit, SQL/RLS, malware & PQ proof receipts.
+- [disclose.io Lookup](https://lookup.disclose.io/guide/mcp) `https://lookup.disclose.io/mcp`
+  [![disclose.io Lookup MCP connector](https://glama.ai/mcp/connectors/io.github.disclose/lookup-disclose-io/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.disclose/lookup-disclose-io)
+  🔓 - Find the security contact or vulnerability disclosure policy for a domain, package, repository or app.
 - [DnsGuard](https://dnsguard.mike-tusa.workers.dev/) `https://dnsguard.mike-tusa.workers.dev/mcp`
   [![DnsGuard MCP connector](https://glama.ai/mcp/connectors/dev.workers.mike-tusa.dnsguard/dnsguard/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.mike-tusa.dnsguard/dnsguard)
   🔓 - Checks a domain's SPF, DKIM, DMARC, BIMI, MX, MTA-STS and TLS-RPT, with a 0–100 score and fixes.
@@ -5645,6 +5751,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dragons Eye](https://ransomware-tracker.com) `https://api.ransomware-tracker.com/mcp`
   [![Dragons Eye MCP connector](https://glama.ai/mcp/connectors/com.ransomware-tracker.api/dragonseye/badges/score.svg)](https://glama.ai/mcp/connectors/com.ransomware-tracker.api/dragonseye)
   🔓 - Ransomware leak-site claims by company or domain, plus IOC, CVE and ransomware group intel; paid per call via x402.
+- [EdgeScope](https://edge-compliance-node.org) `https://edge-compliance-node.org/mcp`
+  [![EdgeScope MCP connector](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar/badges/score.svg)](https://glama.ai/mcp/connectors/org.edge-compliance-node/edgescope-ct-radar)
+  🔓 - Certificate Transparency inventory and watches, TLS and website evidence, and a script drift demo.
 - [Fencer Intel](https://intel.fencer.dev) `https://intel.fencer.dev/mcp`
   [![Fencer Intel MCP connector](https://glama.ai/mcp/connectors/dev.fencer/intel/badges/score.svg)](https://glama.ai/mcp/connectors/dev.fencer/intel)
   🔓 - Search a free merged vulnerability feed, get one CVE, list a live feed, or check a lockfile.
@@ -5693,6 +5802,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MCP Drift Observatory](https://github.com/mikerawsonnz/mcp-drift-observatory#readme) `https://drift.getvda.ai/mcp`
   [![MCP Drift Observatory MCP connector](https://glama.ai/mcp/connectors/ai.getvda/integration-agent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getvda/integration-agent)
   🔓 - Tells you if a public MCP server's declared tools changed since you approved it, from a daily crawl.
+- [MCPShield](https://mcpshield.dev/about) `https://mcpshield.dev/mcp`
+  [![MCPShield MCP connector](https://glama.ai/mcp/connectors/dev.mcpshield/mcpshield/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mcpshield/mcpshield)
+  🔓 - Scan remote MCP servers for tool-poisoning and prompt injection, audit A2A/MCP security, and route live x402 agents.
 - [Mifori CertAgent](https://agent.mifori.com) `https://agent.mifori.com/mcp`
   [![Mifori CertAgent MCP connector](https://glama.ai/mcp/connectors/com.mifori.agent/mifori-cert-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.mifori.agent/mifori-cert-agent)
   🔓 - Live AI agent trust oracle: audit synthetic IQ, latency and JSON compliance via x402 or free telemetry tokens.
@@ -5761,6 +5873,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ScanMalware](https://scanmalware.com) `https://mcp.scanmalware.com/mcp`
   [![ScanMalware MCP connector](https://glama.ai/mcp/connectors/com.scanmalware.mcp/scanmalware-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.scanmalware.mcp/scanmalware-mcp)
   🔓 - Scan URLs in a sandboxed browser and pivot across past scans by domain, IP, ASN or fingerprint.
+- [Scavenger Security Labs](https://api.leanupjs.org/) `https://api.leanupjs.org/mcp`
+  [![Scavenger Security Labs MCP connector](https://glama.ai/mcp/connectors/org.leanupjs.api/scavenger-security-labs/badges/score.svg)](https://glama.ai/mcp/connectors/org.leanupjs.api/scavenger-security-labs)
+  🔓 - Run 8 read-only Web3, Solana/EVM token, URL, supply-chain, MCP, and DNS security scanners over x402.
 - [ScreenSeal](https://apify.com/wthall05/screenseal-screen) `https://screenseal-mcp.agent-tollbooth.workers.dev/mcp`
   [![ScreenSeal MCP connector](https://glama.ai/mcp/connectors/io.github.wthall05/screenseal-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wthall05/screenseal-mcp)
   🔓 - Sanctions-screening signal for AI agents: check a person or organization against OFAC and EU lists.
@@ -5883,6 +5998,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Klyf](https://klyf.ai) `https://klyf.ai/api/mcp`
   [![Klyf MCP connector](https://glama.ai/mcp/connectors/ai.klyf/klyf/badges/score.svg)](https://glama.ai/mcp/connectors/ai.klyf/klyf)
   🔐 - Read your YouTube analytics, audience and comments, and decide what to fix and what to make next.
+- [Kreatoai](https://kreatoai.com) `https://api.kreatoai.com/mcp`
+  [![Kreatoai MCP connector](https://glama.ai/mcp/connectors/com.kreatoai/kreatoai/badges/score.svg)](https://glama.ai/mcp/connectors/com.kreatoai/kreatoai)
+  🔐 - Schedule and publish posts on 9 networks, including Instagram, TikTok and YouTube, and reply to comments and DMs.
 - [KreatorMesh](https://kreatormesh.com/claude) `https://api.kreatormesh.com/api/mcp`
   [![KreatorMesh MCP connector](https://glama.ai/mcp/connectors/com.kreatormesh/kreatormesh/badges/score.svg)](https://glama.ai/mcp/connectors/com.kreatormesh/kreatormesh)
   🔐 - Schedule posts to 10 platforms and check drafts against hook rules learned from your own audience.
@@ -5918,6 +6036,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Post Bridge](https://www.post-bridge.com/mcp) `https://www.post-bridge.com/api/mcp/mcp`
   [![Post Bridge MCP connector](https://glama.ai/mcp/connectors/io.github.jackfriks/post-bridge/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jackfriks/post-bridge)
   🔐 - Publish, schedule and analyze posts across ten platforms, from Instagram and TikTok to LinkedIn and Bluesky.
+- [Postie](https://postie.ieverse.ai/claude) `https://postie.ieverse.ai/mcp`
+  [![Postie MCP connector](https://glama.ai/mcp/connectors/ai.ieverse/postie/badges/score.svg)](https://glama.ai/mcp/connectors/ai.ieverse/postie)
+  🔐 - Read your LinkedIn post queue and save rewrites; it can't publish, and nothing goes out until you mark it Ready.
 - [PostLake](https://postlake.dev) `https://api.postlake.dev/mcp`
   [![PostLake MCP connector](https://glama.ai/mcp/connectors/dev.postlake/social/badges/score.svg)](https://glama.ai/mcp/connectors/dev.postlake/social)
   🔐 - Publish, schedule and analyze posts across 9 networks, including X, LinkedIn, Instagram, TikTok and Bluesky.
@@ -6144,6 +6265,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NexTool MCP for GLPI](https://nextoolsolutions.com/mcp) `https://mcp.nextoolsolutions.com/mcp`
   [![NexTool MCP for GLPI MCP connector](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi/badges/score.svg)](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi)
   🔐 - Search, create and update GLPI tickets, ITIL problems and changes, assets and knowledge base.
+- [Optanik](https://optanik.com/integrations/mcp) `https://app.optanik.com/mcp`
+  [![Optanik MCP connector](https://glama.ai/mcp/connectors/io.github.Optanik/optanik/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Optanik/optanik)
+  🔐 - RMM for IT teams and MSPs: devices, patches, BitLocker keys, help desk tickets and passwords on Windows, Linux, macOS.
 - [ORYKSA AI Employees](https://mcp.oryksa.com) `https://mcp.oryksa.com`
   [![ORYKSA AI Employees MCP connector](https://glama.ai/mcp/connectors/com.oryksa/ai-employees/badges/score.svg)](https://glama.ai/mcp/connectors/com.oryksa/ai-employees)
   🔐 - Add an AI support agent to the site you build: it learns every page and answers visitors by chat and voice.
@@ -6173,6 +6297,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
 
 ### 🚆 <a name="travel--transportation"></a>Travel & Transportation
+- [Seoulpin](https://seoulpin.com/booking-help/) `https://seoulpin.com/mcp`
+  [![Seoulpin MCP connector](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge/badges/score.svg)](https://glama.ai/mcp/connectors/com.seoulpin/seoulpin-seoul-booking-concierge)
+  🔓 - Free Seoul local guide, open pharmacy finder, live Naver itinerary checker, and Korean booking concierge.
 - [Travel Risk API](https://travelriskapi.com/docs/mcp) `https://api.travelriskapi.com/mcp`
   [![Travel Risk API MCP connector](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api/badges/score.svg)](https://glama.ai/mcp/connectors/com.travelriskapi/travel-risk-api)
   🔐 - Country risk scores, government travel advisories, disaster and conflict alerts, flight status and in-flight Wi-Fi.
@@ -6317,6 +6444,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MobilityMCP](https://ai.projektionisten.eu/mcp-landingpage/#mmcp) `https://ai.projektionisten.eu/mmcp`
   [![MobilityMCP connector](https://glama.ai/mcp/connectors/eu.projektionisten/mobility/badges/score.svg)](https://glama.ai/mcp/connectors/eu.projektionisten/mobility)
   🔐 - German public transport: journeys, departures, disruptions, and nearby stops and sharing vehicles.
+- [Motor Yearbook](https://motoryearbook.com) `https://motoryearbook.com/mcp`
+  [![Motor Yearbook MCP connector](https://glama.ai/mcp/connectors/com.motoryearbook/motor-yearbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.motoryearbook/motor-yearbook)
+  🔓 - Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs.
 - [Mubboo Flights Search](https://mubboo.flights/mcp) `https://mubboo.flights/api/mcp`
   [![Mubboo Flights Search MCP connector](https://glama.ai/mcp/connectors/flights.mubboo/flight-search/badges/score.svg)](https://glama.ai/mcp/connectors/flights.mubboo/flight-search)
   🔓 - Prepare flight searches with less setup: find airports, validate trip details and create comparison links.
@@ -6467,6 +6597,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Bramvia](https://bramvia.net/mcp-server) `https://bramvia.net/mcp`
   [![Bramvia MCP connector](https://glama.ai/mcp/connectors/net.bramvia/bramvia/badges/score.svg)](https://glama.ai/mcp/connectors/net.bramvia/bramvia)
   🔓 - Business Central knowledge, NAV lifecycle dates, ERP migration estimates and compliance deadlines.
+- [brifta](https://brifta.ai/mcp-meeting-notes/) `https://app.brifta.ai/mcp`
+  [![brifta MCP connector](https://glama.ai/mcp/connectors/ai.brifta.app/brifta/badges/score.svg)](https://glama.ai/mcp/connectors/ai.brifta.app/brifta)
+  🔐 - Search local Windows meeting summaries, transcripts, voice notes, and calendar from Claude or ChatGPT.
 - [Carbon](https://www.carbondatasolutions.com/hire) `https://mcp.carbondatasolutions.com/mcp`
   [![Carbon MCP connector](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.danie-carbondatasolutions/carbon)
   🔐 - Hire data professionals from ChatGPT, Claude, or any MCP host. Post a role free.
@@ -6742,6 +6875,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Natal Compass](https://natalcompass.com/connect) `https://natalcompass.com/mcp`
   [![Natal Compass MCP connector](https://glama.ai/mcp/connectors/com.natalcompass/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.natalcompass/connector)
   🔓 - Birth charts, transits, moon phase, retrogrades, synastry and solar returns.
+- [Opus Calculator](https://opuscalculator.com/agents/) `https://opuscalculator.com/mcp`
+  [![Opus Calculator MCP connector](https://glama.ai/mcp/connectors/com.opuscalculator/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.opuscalculator/calculators)
+  🔓 - Runs free calculators (loans, percentages, BMI, unit conversions) with exact decimals and returns the page to cite.
 - [Penny Press](https://www.pennypress.org) `https://www.pennypress.org/mcp`
   [![Penny Press MCP connector](https://glama.ai/mcp/connectors/io.github.con-scribe/penny-press/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.con-scribe/penny-press)
   🔓 - Original essays on freedom, economics and philosophy; free for humans, pay-per-read for machines via x402 micropayments.
@@ -6778,9 +6914,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TRMNL](https://trmnl.com) `https://trmnl.com/mcp`
   [![TRMNL MCP connector](https://glama.ai/mcp/connectors/com.trmnl/trmnl/badges/score.svg)](https://glama.ai/mcp/connectors/com.trmnl/trmnl)
   🔐 - Run TRMNL ePaper displays: check on devices, plan playlists and build screens from your own data.
-- [Tseha](https://tseha.io) `https://tseha.io/mcp`
-  [![Tseha MCP connector](https://glama.ai/mcp/connectors/io.tseha/tseha/badges/score.svg)](https://glama.ai/mcp/connectors/io.tseha/tseha)
-  🔓 - Ethiopian calendar and date conversion.
 - [turva.dev](https://turva.dev) `https://mcp.turva.dev/mcp`
   [![turva.dev MCP connector](https://glama.ai/mcp/connectors/dev.turva/turva-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.turva/turva-mcp)
   🔓 - Read the turva.dev service catalog, pricing, agent-readiness score, and published security scan results.
