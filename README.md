@@ -2921,6 +2921,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SODAX](https://docs.sodax.com/builders-mcp) `https://builders.sodax.com/mcp`
   [![SODAX MCP connector](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gosodax/builders-mcp)
   🔓 - Live cross-network DeFi data: chains, tokens, swap quotes, money market rates, intent lookups and SDK docs.
+- [SolIntel](https://solintel.apps.grok.bot) `https://solintel.apps.grok.bot/mcp`
+  [![SolIntel MCP connector](https://glama.ai/mcp/connectors/bot.grok.apps.solintel/solintel/badges/score.svg)](https://glama.ai/mcp/connectors/bot.grok.apps.solintel/solintel)
+  🔓 - Solana token risk audits, wallet profiles, DEX liquidity, tx preflight and OFAC screening; paid per call via x402.
 - [Sorgera E-Invoicing](https://services.sorgera.com/docs/agents) `https://services.sorgera.com/api/mcp`
   [![Sorgera E-Invoicing MCP connector](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sorgera.services/einvoicing-mcp)
   🔓 - Validate Peppol, PINT, ZUGFeRD, Factur-X and KSeF e-invoices (API key); free Peppol lookup and credit rates.
@@ -5649,6 +5652,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WebExtract](https://webextract.dev) `https://api.webextract.dev/mcp`
   [![WebExtract MCP connector](https://glama.ai/mcp/connectors/dev.webextract/extract/badges/score.svg)](https://glama.ai/mcp/connectors/dev.webextract/extract)
   🔓 - Any public URL to clean Markdown plus fixed-schema JSON; 50 free calls/day, then x402 USDC on 7 EVM chains or credits.
+- [WebIntel](https://webintel.apps.grok.bot) `https://webintel.apps.grok.bot/mcp`
+  [![WebIntel MCP connector](https://glama.ai/mcp/connectors/bot.grok.apps.webintel/webintel/badges/score.svg)](https://glama.ai/mcp/connectors/bot.grok.apps.webintel/webintel)
+  🔓 - Web page to Markdown, PDF text and OCR, table extraction, fact-checking and translation; paid per call via x402.
 - [WebKnox](https://webknox.com/docs/mcp) `https://mcp.webknox.com/mcp`
   [![WebKnox MCP connector](https://glama.ai/mcp/connectors/com.webknox/webknox/badges/score.svg)](https://glama.ai/mcp/connectors/com.webknox/webknox)
   🔓 - Answer cards with sources: comparisons with photos, weather, nutrition, recipes and more; 10 free a day, then sign in.
