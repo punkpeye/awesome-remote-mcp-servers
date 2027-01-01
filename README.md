@@ -1011,6 +1011,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [wacli.me](https://wacli.me) `https://wacli.me/mcp`
   [![wacli.me MCP connector](https://glama.ai/mcp/connectors/me.wacli/whatsapp/badges/score.svg)](https://glama.ai/mcp/connectors/me.wacli/whatsapp)
   🔐 - Link your WhatsApp account to read, search and send messages.
+- [WhatsApp Cloud API & n8n Architect](https://gabrielnino.com/taller-ia/#remote-mcp) `https://turingagentes.com/api/mcp/whatsapp-ai`
+  [![WhatsApp Cloud API & n8n Architect MCP connector](https://glama.ai/mcp/connectors/com.turingagentes/whatsapp-n8n-architect/badges/score.svg)](https://glama.ai/mcp/connectors/com.turingagentes/whatsapp-n8n-architect)
+  🔓 - Zero-key read-only architect for official Meta WhatsApp Business Cloud API pricing across 8 markets, template anti-ban validation, and self-hosted n8n webhook blueprints.
 - [WolfSMS](https://usewolfsms.com) `https://usewolfsms.com/mcp`
   [![WolfSMS MCP connector](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms/badges/score.svg)](https://glama.ai/mcp/connectors/com.usewolfsms/wolfsms)
   🔐 - Read the SMS your Android phone receives, like delivery codes and alerts, filtered by sender or time; read-only.
