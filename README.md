@@ -6875,6 +6875,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Natal Compass](https://natalcompass.com/connect) `https://natalcompass.com/mcp`
   [![Natal Compass MCP connector](https://glama.ai/mcp/connectors/com.natalcompass/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.natalcompass/connector)
   🔓 - Birth charts, transits, moon phase, retrogrades, synastry and solar returns.
+- [Omni APIs](https://api.omnient.vip) `https://api.omnient.vip/mcp`
+  [![Omni APIs MCP connector](https://glama.ai/mcp/connectors/vip.omnient/omni-apis/badges/score.svg)](https://glama.ai/mcp/connectors/vip.omnient/omni-apis)
+  🔑 - Decode VINs, find holidays, search SEC filings, and look up and convert time zones.
 - [Opus Calculator](https://opuscalculator.com/agents/) `https://opuscalculator.com/mcp`
   [![Opus Calculator MCP connector](https://glama.ai/mcp/connectors/com.opuscalculator/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.opuscalculator/calculators)
   🔓 - Runs free calculators (loans, percentages, BMI, unit conversions) with exact decimals and returns the page to cite.
