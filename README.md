@@ -5453,6 +5453,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [No Stairs Please](https://nostairsplease.com) `https://nostairsplease.com/mcp`
   [![No Stairs Please MCP connector](https://glama.ai/mcp/connectors/com.nostairsplease/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nostairsplease/mcp)
   🔓 - Search 4,300+ under-400-capacity North American live music venues, booking contacts, and tour routing.
+- [NSNBridge](https://nsnbridge.com/developers) `https://nsnbridge.com/mcp`
+  [![NSNBridge MCP connector](https://glama.ai/mcp/connectors/com.nsnbridge/specbridge-industrial-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nsnbridge/specbridge-industrial-mcp)
+  🔓 - Cross-reference 103k OEM parts to DoD/NATO NSNs, CAGE dossiers, BOM cost risk, and open DLA DIBBS/SAM.gov bids.
 - [Octocrawl](https://octocrawl.dev/?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://mcp.octocrawl.dev/mcp`
   [![Octocrawl MCP connector](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl)
   🔓 - Scrape pages to Markdown with an evidence record and map a site's URLs; blocked pages are reported, not hidden.
@@ -5552,9 +5555,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shapers](https://shapers.si) `https://mcp.shapers.si/mcp`
   [![Shapers MCP connector](https://glama.ai/mcp/connectors/si.shapers/shapers/badges/score.svg)](https://glama.ai/mcp/connectors/si.shapers/shapers)
   🔓 - Search engineers and researchers by public work (GitHub, Hugging Face, patents, papers, NASA, IETF); OAuth/key/x402.
-- [SpecBridge](https://nsnbridge.com/developers) `https://nsnbridge.com/mcp`
-  [![SpecBridge MCP connector](https://glama.ai/mcp/connectors/com.nsnbridge/specbridge-industrial-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nsnbridge/specbridge-industrial-mcp)
-  🔓 - Cross-reference 103k OEM parts to DoD/NATO NSNs, CAGE dossiers, BOM cost risk, and open SAM.gov bids.
 - [StarProof](https://starproof.bigfloppy.net) `https://starproof.bigfloppy.net/mcp`
   [![StarProof MCP connector](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof/badges/score.svg)](https://glama.ai/mcp/connectors/net.bigfloppy.starproof/starproof)
   🔓 - Scores whether a GitHub repo's stars are real: zero forks, hype topics, velocity and more, with evidence.
