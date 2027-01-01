@@ -5593,6 +5593,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [StudiePoint AI](https://studiepoint.ai) `https://studiepoint.ai/api/mcp`
   [![StudiePoint AI MCP connector](https://glama.ai/mcp/connectors/ai.studiepoint/studie-point-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.studiepoint/studie-point-ai)
   🔓 - Search scholarships, convert African GPAs, check visas, match students, and estimate study costs.
+- [SunlitVerify](https://sunlitverify.com/) `https://sunlitverify.com/mcp`
+  [![SunlitVerify MCP connector](https://glama.ai/mcp/connectors/com.sunlitverify/sunlit-verify/badges/score.svg)](https://glama.ai/mcp/connectors/com.sunlitverify/sunlit-verify)
+  🔓 - Live fact-verification for AI agents: vendor prices, awards, numeric facts, on-chain payment receipts and address holdings checked against official sources with evidence tiers; 1200+ free utility tools; paid checks pay-per-call via x402 (0.02 USDC on Base).
 - [Surface](https://nova-otter-delta-cloud.grok.me) `https://nova-otter-delta-cloud.grok.me/mcp`
   [![Surface MCP connector](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface/badges/score.svg)](https://glama.ai/mcp/connectors/me.grok.nova-otter-delta-cloud/surface)
   🔓 - preflight_url tool that unwraps short links and tells agents whether to fetch or skip a URL.
