@@ -3615,6 +3615,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sensefold](https://sensefold.app/for-agents) `https://api.sensefold.app/mcp`
   [![Sensefold MCP connector](https://glama.ai/mcp/connectors/app.sensefold/sensefold/badges/score.svg)](https://glama.ai/mcp/connectors/app.sensefold/sensefold)
   🔐 - Search, read and write your saved articles, threads, PDFs, notes and AI chats as Markdown.
+- [Sklo](https://sklo.app) `https://sklo.app/mcp`
+  [![Sklo MCP connector](https://glama.ai/mcp/connectors/app.sklo/memory/badges/score.svg)](https://glama.ai/mcp/connectors/app.sklo/memory)
+  🔐 - Shared memory for your AI tools, Slack and meetings: recall decisions, read verbatim sources, see what replaced what.
 - [SlashYear](https://slashyear.com) `https://slashyear.com/mcp`
   [![SlashYear MCP connector](https://glama.ai/mcp/connectors/com.slashyear/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.slashyear/mcp)
   🔓 - Dated historical events, each a verbatim sentence from a cited Wikipedia revision, searchable by year, day or subject.
