@@ -1,0 +1,9 @@
+name = "StrictScore"
+vendor = "Clashware Sàrl"
+endpoint = "https://strictscore.com/api/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://strictscore.com/developers"
+category = "search"
+blurb = "Checks crypto market health and quantum readiness without a key, and queries 960+ STRICT coin risk scores with an API key."
+official = true
