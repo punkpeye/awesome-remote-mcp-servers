@@ -6178,6 +6178,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MYOPL Pickleball Knowledge](https://myopl.net/opl-intelligence/connect-your-ai/) `https://api.myopl.net/mcp`
   [![MYOPL Pickleball Knowledge MCP connector](https://glama.ai/mcp/connectors/net.myopl/pickleball-public-knowledge/badges/score.svg)](https://glama.ai/mcp/connectors/net.myopl/pickleball-public-knowledge)
   🔓 - Official 2026 USA Pickleball rules, free 4-decimal player ratings, and court/club directory.
+- [OpenBench](https://www.openbenchhockey.com/developers) `https://www.openbenchhockey.com/mcp`
+  [![OpenBench MCP connector](https://glama.ai/mcp/connectors/com.openbenchhockey/openbench/badges/score.svg)](https://glama.ai/mcp/connectors/com.openbenchhockey/openbench)
+  🔓 - Junior and lower-league European hockey teams: where players went next and published prices, with sources and dates.
 - [OpenMapp](https://www.openmapp.com) `https://www.openmapp.com/mcp`
   [![OpenMapp MCP connector](https://glama.ai/mcp/connectors/com.openmapp/openmapp/badges/score.svg)](https://glama.ai/mcp/connectors/com.openmapp/openmapp)
   🔓 - Find US BJJ gyms with weekly schedules, open mats, and visitor drop-in prices.
