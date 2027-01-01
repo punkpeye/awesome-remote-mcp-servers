@@ -5093,6 +5093,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SuperSend](https://supersend.io/agents) `https://mcp.supersend.io/mcp`
   [![SuperSend MCP connector](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ktryberceo/mcp-server)
   🔐 - Cold email and LinkedIn sequences: build campaigns, import contacts, check deliverability and triage replies.
+- [Wingflow](https://wingflow.ai/connectors) `https://wingflow.ai/api/mcp`
+  [![Wingflow MCP connector](https://glama.ai/mcp/connectors/ai.wingflow/wingflow/badges/score.svg)](https://glama.ai/mcp/connectors/ai.wingflow/wingflow)
+  🔐 - Read-only LinkedIn outreach campaign stats: status, steps, contact stages, acceptance rates and reply rates.
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
