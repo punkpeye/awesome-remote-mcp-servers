@@ -5682,6 +5682,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Verifier](https://packet.guru/agents/mcp) `https://fp.packet.guru/api/v1/mcp`
   [![Agent Verifier MCP connector](https://glama.ai/mcp/connectors/guru.packet/agent-verifier/badges/score.svg)](https://glama.ai/mcp/connectors/guru.packet/agent-verifier)
   🔓 - Test and debug your AI agent's Web Bot Auth (RFC 9421) signature and see exactly what to fix.
+- [AgentAvow](https://agentavow.com) `https://agentavow.com/mcp`
+  [![AgentAvow MCP connector](https://glama.ai/mcp/connectors/com.agentavow/agentavow-trust/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentavow/agentavow-trust)
+  🔓 - Checks MCP servers, packages and skills before you connect: an answer, trust and adoption scores.
 - [AgentGlass](https://agentglass.net) `https://agentglass.net/mcp`
   [![AgentGlass MCP connector](https://glama.ai/mcp/connectors/net.agentglass/agentglass/badges/score.svg)](https://glama.ai/mcp/connectors/net.agentglass/agentglass)
   🔓 - Scans a public URL for hidden instructions aimed at AI agents and returns a risk level with evidence.
