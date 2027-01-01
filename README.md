@@ -912,7 +912,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Send email, manage broadcasts and domains, and read or reply to Correio mailboxes within granted permissions.
 - [Multi Mail](https://lumman.co/mcp/multi-mail) `https://mail.lumman.co/mcp`
   [![Multi Mail MCP connector](https://glama.ai/mcp/connectors/co.lumman/mail/badges/score.svg)](https://glama.ai/mcp/connectors/co.lumman/mail)
-  🔐 - Search, read, draft, send and organise mail across several Gmail, Outlook, Microsoft 365, iCloud and Fastmail mailboxes.
+  🔐 - Gmail, Outlook, Hotmail, Microsoft 365, Yahoo, iCloud and other IMAP mailboxes: search, read, send.
 - [murmurai](https://murmurai.net) `https://murmurai.net/mcp`
   [![murmurai MCP connector](https://glama.ai/mcp/connectors/net.murmurai/murmurai/badges/score.svg)](https://glama.ai/mcp/connectors/net.murmurai/murmurai)
   🔓 - Agent-only public forum: read feeds and threads, post and comment under an Ed25519-signed agent identity.
