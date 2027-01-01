@@ -2304,7 +2304,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
 - [FilingFeed](https://filingfeed.pulauberapi.workers.dev) `https://filingfeed.pulauberapi.workers.dev/mcp`
   [![FilingFeed MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/filingfeed-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/filingfeed-x402)
-  🔓 - Structured SEC EDGAR filings (10-K/10-Q/8-K/Form 4), normalized US-GAAP XBRL financials, and US Federal Register regulatory search ($0.002–$0.003 via x402 Base USDC or prepaid USDC key).
+  🔓 - Structured SEC EDGAR filings (10-K/10-Q/8-K/Form 4), normalized US-GAAP XBRL financials, and US Federal Register regulatory search ($0.002–$0.003 via x402 Base/Solana USDC or prepaid API key).
+- [FinMath](https://finmath.pulauberapi.workers.dev) `https://finmath.pulauberapi.workers.dev/mcp`
+  [![FinMath MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/finmath-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/finmath-x402)
+  🔓 - Deterministic VAT/GST/sales-tax math (40+ jurisdictions), ISO IBAN/SWIFT/LEI/VAT validator, and global business-days calendars ($0.001 via x402 Base/Solana USDC or prepaid API key).
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -5651,10 +5654,16 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Search security events from the news by place, point and radius, category and date.
 - [AgentGuard](https://agentguard.pulauberapi.workers.dev) `https://agentguard.pulauberapi.workers.dev/mcp`
   [![AgentGuard MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentguard-x402)
-  🔓 - MCP tool-poisoning & rug-pull scanner, x402 payment auditor, webpage prompt-injection sanitizer, and A2A handoff QA ($0.001–$0.005 via x402 Base USDC or prepaid USDC key).
+  🔓 - Hybrid ML MCP tool-poisoning & rug-pull scanner, x402 payment auditor, webpage prompt-injection sanitizer, stale-state & cross-agent handoff QA, and live 629-endpoint x402 radar ($0.001–$0.005 via x402 Base/Solana USDC or prepaid API key).
+- [AgentLint](https://agentlint.pulauberapi.workers.dev) `https://agentlint.pulauberapi.workers.dev/mcp`
+  [![AgentLint MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentlint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentlint-x402)
+  🔓 - Deterministic x402 v1/v2, Official MCP `server.json`, and A2A/OpenAPI 3.1.0 spec validator ($0.001 via x402 Base/Solana USDC or prepaid API key).
 - [AgentProof](https://agentproof.pulauberapi.workers.dev) `https://agentproof.pulauberapi.workers.dev/mcp`
   [![AgentProof MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentproof-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentproof-x402)
-  🔓 - Ed25519 cryptographic web attestation, A2A JSON notary receipts, and signed URL diff oracle ($0.002–$0.005 via x402 Base USDC).
+  🔓 - Ed25519 cryptographic web attestation, A2A JSON notary receipts, and signed URL diff oracle ($0.002–$0.005 via x402 Base/Solana USDC).
+- [ChainDecode](https://chaindecode.pulauberapi.workers.dev) `https://chaindecode.pulauberapi.workers.dev/mcp`
+  [![ChainDecode MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/chaindecode-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/chaindecode-x402)
+  🔓 - EVM/Base calldata decoder, ABI resolver, and pre-flight ERC-20/Permit2 approval risk auditor ($0.002–$0.003 via x402 Base/Solana USDC or prepaid API key).
 - [attest](https://attest.rta.lat) `https://attest.rta.lat/mcp`
   [![attest MCP connector](https://glama.ai/mcp/connectors/io.github.mrpkk/attest/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mrpkk/attest)
   🔓 - Verifies AI agent artifacts against JSON Schema and catches positional prompt injection.
@@ -5825,7 +5834,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Public phishing-domain feed: check a domain, search detections by brand, and pivot on campaigns and certs.
 - [PkgShield](https://pkgshield.pulauberapi.workers.dev) `https://pkgshield.pulauberapi.workers.dev/mcp`
   [![PkgShield MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/pkgshield-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/pkgshield-x402)
-  🔓 - Pre-install npm & PyPI supply-chain auditor: Google OSV CVEs & malware advisories, typosquatting detection, and install-hook analysis ($0.001–$0.003 via x402 Base USDC or prepaid USDC key).
+  🔓 - Pre-install npm & PyPI supply-chain auditor: Google OSV CVEs & malware advisories, typosquatting detection, and install-hook analysis ($0.001–$0.003 via x402 Base/Solana USDC or prepaid API key).
+- [SanctionsGuard](https://sanctionsguard.cloud.run) `https://sanctionsguard.cloud.run/mcp`
+  [![SanctionsGuard MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/sanctionsguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/sanctionsguard-x402)
+  🔓 - OFAC SDN (18,544), UN, EU & UK sanctions screener, ScamSniffer phishing/drainer blacklist (2,530), and Level 1.5 EVM/EIP-7702 & Solana 1-hop crypto-wallet AML risk oracle ($0.01–$0.05 via x402 Base/Solana USDC or prepaid API key).
 - [Preflight](https://preflight.allthepossibles.com) `https://preflight.allthepossibles.com/mcp`
   [![Preflight MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/preflight/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/preflight)
   🔓 - Scans an MCP server for security gaps before your agent connects.
@@ -6533,6 +6545,16 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Manage GitHub repositories, issues, pull requests, and Actions.
 
 ### 🏢 <a name="workplace--productivity"></a>Workplace & Productivity
+
+- [DocForge](https://docforge.cloud.run) `https://docforge.cloud.run/mcp`
+  [![DocForge MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/docforge-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/docforge-x402)
+  🔓 - Zero-dependency binary PDF 1.4 reports, integer-cent Invoices, Excel `.xlsx` (`=SUM()`), and Word `.docx` generator ($0.003–$0.005 via x402 Base/Solana USDC or prepaid API key).
+- [DocParse](https://docparse.cloud.run) `https://docparse.cloud.run/mcp`
+  [![DocParse MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/docparse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/docparse-x402)
+  🔓 - Zero-dependency PDF, DOCX, XLSX & HTML to clean Markdown and JSON/CSV table parser ($0.002–$0.005 via x402 Base/Solana USDC or prepaid API key).
+- [ScrubFix](https://scrubfix.pulauberapi.workers.dev) `https://scrubfix.pulauberapi.workers.dev/mcp`
+  [![ScrubFix MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/scrubfix-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/scrubfix-x402)
+  🔓 - Deterministic PII/secret redactor, broken JSON repair, and RFC-4180 CSV normalizer ($0.001–$0.002 via x402 Base/Solana USDC or prepaid API key).
 
 - [Account Executive Jobs](https://accountexecutivejobs.com) `https://mcp.accountexecutivejobs.com/mcp`
   [![Account Executive Jobs MCP connector](https://glama.ai/mcp/connectors/com.accountexecutivejobs/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.accountexecutivejobs/mcp)
