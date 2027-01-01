@@ -2815,6 +2815,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PredixLab](https://predixlab.com) `https://api.predixlab.com/mcp/`
   [![PredixLab MCP connector](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.predixlab.api/predix-lab)
   🔐 - Daily US stock signals, screeners and options analysis over MCP. Read-only.
+- [ProbDeck](https://probdeck.com/polymarket-kalshi-mcp) `https://probdeck.com/mcp`
+  [![ProbDeck MCP connector](https://glama.ai/mcp/connectors/com.probdeck/probdeck/badges/score.svg)](https://glama.ai/mcp/connectors/com.probdeck/probdeck)
+  🔓 - Live Polymarket and Kalshi odds: search markets, read prices and movers, and compare the same event across venues.
 - [Priors](https://priors.trade) `https://mcp.priors.trade/mcp`
   [![Priors MCP connector](https://glama.ai/mcp/connectors/io.github.priors-agents/priors-read/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.priors-agents/priors-read)
   🔓 - Credit records and scores of ERC-8004 AI agents on Robinhood Chain, with pool figures and recent loans.
