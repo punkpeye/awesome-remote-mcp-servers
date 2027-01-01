@@ -1500,6 +1500,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Local AI Picks](https://localaipicks.com/docs/mcp) `https://localaipicks.com/mcp`
   [![Local AI Picks MCP connector](https://glama.ai/mcp/connectors/com.localaipicks/localaipicks/badges/score.svg)](https://glama.ai/mcp/connectors/com.localaipicks/localaipicks)
   🔓 - Find open-weight AI models that fit your hardware, with weight sizes, memory and sources.
+- [MacInfer x402](https://macinfer.psyverse.fun) `https://macinfer.psyverse.fun/mcp`
+  [![MacInfer x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/macinfer-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/macinfer-x402)
+  🔓 - Apple Silicon M1–M5 unified-memory LLM sizing, Ollama/MLX swap-thrashing & Q2_K auditor, roofline tok/s & cloud break-even oracle.
 - [MCP Checkup](https://mcpcheckup.com) `https://mcpcheckup.com/mcp`
   [![MCP Checkup MCP connector](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpcheckup/mcp)
   🔓 - Look up, check and monitor public MCP servers before connecting, with signed attestations.
@@ -5870,6 +5873,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [pwned.coffee](https://pwned.coffee/) `https://pwned.coffee/mcp`
   [![pwned.coffee MCP connector](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee/badges/score.svg)](https://glama.ai/mcp/connectors/coffee.pwned/pwnedcoffee)
   🔓 - Live security incidents, updated hourly, with fix status and fixed versions; checks lockfiles and repos.
+- [RepoGuard x402](https://repoguard.psyverse.fun) `https://repoguard.psyverse.fun/mcp`
+  [![RepoGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/repoguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/repoguard-x402)
+  🔓 - Deterministic APT/Docker/pip/npm package-repo trust-bypass auditor, live TLS & InRelease Valid-Until probe, and DEB822 Signed-By hardener.
 - [satledger](https://satledger.org) `https://api.satledger.org/mcp`
   [![satledger MCP connector](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt/badges/score.svg)](https://glama.ai/mcp/connectors/org.satledger/timestamp-receipt)
   🔓 - RFC 3161 timestamp over a digest you supply; USDC per call over x402, no account, verifies offline.
