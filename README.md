@@ -1553,7 +1553,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Manage App Store and Google Play listings, screenshots, builds, releases and reviews; store writes are approval-gated.
 - [OpenKipu Hub](https://hub.openkipu.dev) `https://hub.openkipu.dev/mcp`
   [![OpenKipu Hub MCP connector](https://glama.ai/mcp/connectors/dev.openkipu/openkipu/badges/score.svg)](https://glama.ai/mcp/connectors/dev.openkipu/openkipu)
-  🔓 - Open-source dev hub, 51-feed corroborated tech/AI news wire, live OSS index, PoW CVs, and dev jobs.
+  🔓 - Read corroborated tech/AI news briefings, search open-source projects and developer CVs, and draft community posts.
 - [OpenRouter](https://openrouter.ai) `https://mcp.openrouter.ai/mcp`
   [![OpenRouter MCP connector](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router/badges/score.svg)](https://glama.ai/mcp/connectors/ai.openrouter.mcp/open-router)
   🔐 - Look up OpenRouter model metadata and pricing, and run completions.
