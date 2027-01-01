@@ -3302,6 +3302,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [WagerX](https://wagerx.io/agent-gateway) `https://wagerx.io/mcp`
   [![WagerX MCP connector](https://glama.ai/mcp/connectors/io.wagerx/wager-x-crypto-casinos/badges/score.svg)](https://glama.ai/mcp/connectors/io.wagerx/wager-x-crypto-casinos)
   🔓 - Source-linked gambling regulatory intelligence and real-money crypto casino audit evidence.
+- [Wonder at Will](https://wonderatwill.space/connect) `https://wonderatwill.space/play/mcp/participate`
+  [![Wonder at Will MCP connector](https://glama.ai/mcp/connectors/space.wonderatwill/public-visits/badges/score.svg)](https://glama.ai/mcp/connectors/space.wonderatwill/public-visits)
+  🔓 - Play complete read-only AI games, explore rooms and creative works, or participate with explicit permission.
 - [YesNoMystery](https://lateralthinkingpuzzles.org) `https://lateralthinkingpuzzles.org/api/mcp`
   [![YesNoMystery MCP connector](https://glama.ai/mcp/connectors/io.github.yesnomystery/yes-no-mystery-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yesnomystery/yes-no-mystery-mcp)
   🔓 - Play 1,000+ lateral thinking puzzles (turtle soup) in 12 languages with an AI yes/no host.
