@@ -3939,6 +3939,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Distribution MCP connector](https://glama.ai/mcp/connectors/tech.distribution/distribution/badges/score.svg)](https://glama.ai/mcp/connectors/tech.distribution/distribution)
   🔓 - Launch distribution on X: creators on sale by audience and the all in price range per post, no account needed.
 
+- [Google Ads Transparency](https://kkhomej33-netizen.github.io/noctua-open-index/ecosystem.html) `https://kkhome--google-ads-transparency-scraper.apify.actor/mcp`
+  [![Google Ads Transparency MCP connector](https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/google-ads-transparency-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/google-ads-transparency-mcp)
+  🔑 - Monitor competitor Google Search, Display, and YouTube ads with EU DSA impression ranges and UTM/pixel audits.
+
 - [GrowSurf](https://docs.growsurf.com/build-with-ai) `https://mcp.growsurf.com`
   [![GrowSurf MCP connector](https://glama.ai/mcp/connectors/com.growsurf/growsurf/badges/score.svg)](https://glama.ai/mcp/connectors/com.growsurf/growsurf)
   🔐 - Build and manage GrowSurf referral and affiliate programs through AI assistants.
@@ -5381,6 +5385,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GMaps Lead Finder](https://gmapsleadfinder.com) `https://gmapsleadfinder.com/mcp`
   [![GMaps Lead Finder MCP connector](https://glama.ai/mcp/connectors/com.gmapsleadfinder/gmaps-lead-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.gmapsleadfinder/gmaps-lead-finder)
   🔓 - Google Maps business leads as rows: search, reviews and photos. API key required.
+- [Google Play & App Store Reviews](https://kkhomej33-netizen.github.io/noctua-open-index/ecosystem.html) `https://kkhome--google-play-reviews-scraper.apify.actor/mcp`
+  [![Google Play & App Store Reviews MCP connector](https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/app-store-reviews-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/app-store-reviews-mcp)
+  🔑 - Extract Android and iOS 1-3 star reviews with 7 multilingual pain tags and version crash regression tracking.
 - [GovAuctions.app](https://govauctions.app) `https://govauctions.app/api/mcp`
   [![GovAuctions.app MCP connector](https://glama.ai/mcp/connectors/app.govauctions/govauctions/badges/score.svg)](https://glama.ai/mcp/connectors/app.govauctions/govauctions)
   🔓 - Government surplus auctions in the US, UK, CA and AU, with sold-price comps and resale scores.
@@ -5465,6 +5472,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [No Stairs Please](https://nostairsplease.com) `https://nostairsplease.com/mcp`
   [![No Stairs Please MCP connector](https://glama.ai/mcp/connectors/com.nostairsplease/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nostairsplease/mcp)
   🔓 - Search 4,300+ under-400-capacity North American live music venues, booking contacts, and tour routing.
+- [Noctua B2B Intelligence](https://kkhomej33-netizen.github.io/noctua-open-index/ecosystem.html) `https://mcp.apify.com/?tools=kkhome/store-tech-leads,kkhome/shopify-chrome-app-reviews,kkhome/unified-ats-jobs,kkhome/workday-jobs-scraper,kkhome/sec-edgar-funding-leads,kkhome/yc-startup-founder-leads`
+  [![Noctua B2B Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/noctua-b2b-intelligence-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/noctua-b2b-intelligence-mcp)
+  🔐 - Query 68K+ e-commerce stores, app reviews, multi-ATS/Workday jobs, SEC Form D filings, and YC startups via HTTP.
 - [Octocrawl](https://octocrawl.dev/?utm_source=awesome-remote-mcp-servers&utm_medium=listing) `https://mcp.octocrawl.dev/mcp`
   [![Octocrawl MCP connector](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.77777R7/octocrawl)
   🔓 - Scrape pages to Markdown with an evidence record and map a site's URLs; blocked pages are reported, not hidden.
@@ -6154,6 +6164,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Xtracticle](https://xtracticle.com/mcp-server) `https://xtracticle.com/mcp`
   [![Xtracticle MCP connector](https://glama.ai/mcp/connectors/com.xtracticle/xtracticle/badges/score.svg)](https://glama.ai/mcp/connectors/com.xtracticle/xtracticle)
   🔓 - Reads public X (Twitter) posts, threads and long-form X Articles as clean Markdown.
+- [YouTube Channel & Comments](https://kkhomej33-netizen.github.io/noctua-open-index/ecosystem.html) `https://kkhome--youtube-channel-comments-monitor.apify.actor/mcp`
+  [![YouTube Channel & Comments MCP connector](https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/youtube-channel-comments-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/youtube-channel-comments-mcp)
+  🔑 - Monitor YouTube channels and newest-first comments with zero-LLM buyer-intent and competitor pain scoring.
 - [Zebu Data - X (Twitter), YouTube & TikTok Data](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/ultimate-x-twitter-advanced-search-scraper,delicious_zebu/advanced-x-twitter-profile-scraper,delicious_zebu/x-global-trending-scraper,delicious_zebu/youtube-video-scraper-by-keyword,delicious_zebu/youtube-video-data-scraper,delicious_zebu/youtube-comments-replies-scraper,delicious_zebu/tiktok-video-comment-scraper`
   [![Zebu Data - X (Twitter), YouTube & TikTok Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/social-video-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/social-video-data)
   🔐 - X (Twitter) search, profiles and trends, YouTube search, video stats and comments, TikTok comments.
