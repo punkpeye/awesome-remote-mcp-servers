@@ -2191,6 +2191,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Link in Seconds](https://linkinseconds.com/docs/mcp) `https://linkinseconds.com/api/mcp`
   [![Link in Seconds MCP connector](https://glama.ai/mcp/connectors/com.linkinseconds/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkinseconds/mcp)
   🔓 - Upload a file and get a shareable link that never expires, plus view stats. Using the tools needs a free API key.
+- [PlainMote](https://plainmote.link/developers/mcp) `https://plainmote.link/mcp`
+  [![PlainMote MCP connector](https://glama.ai/mcp/connectors/io.github.xwvike/plainmote/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.xwvike/plainmote)
+  🔐 - Read and edit files, compare and restore versions, and create share links.
 - [Playbook](https://dev.playbook.com/docs/guides/mcp/) `https://mcp.playbook.com/mcp`
   [![Playbook MCP connector](https://glama.ai/mcp/connectors/com.playbook/playbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.playbook/playbook)
   🔐 - Media backend: search, organize, upload, and share creative files and folders.
