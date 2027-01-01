@@ -3645,6 +3645,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [UseMyContext](https://usemycontext.ai) `https://mcp.usemycontext.ai/mcp`
   [![UseMyContext MCP connector](https://glama.ai/mcp/connectors/io.github.usemycontext/usemycontext/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.usemycontext/usemycontext)
   🔓 - Your own profile and files as AI context; anonymous access gets metadata only.
+- [Vaultcraft](https://mikolajpawelsapek.eu/Projects/vaultcraft.html) `https://vaultcraft.sapcorp.eu/mcp`
+  [![Vaultcraft MCP connector](https://glama.ai/mcp/connectors/io.github.MikolajSapek/vaultcraft/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MikolajSapek/vaultcraft)
+  🔓 - Obsidian vault settings, note templates and a check for broken links in your notes.
 - [Vedaword](https://vedaword.com/en/mcp) `https://mcp.vedaword.com`
   [![Vedaword MCP connector](https://glama.ai/mcp/connectors/com.vedaword/library/badges/score.svg)](https://glama.ai/mcp/connectors/com.vedaword/library)
   🔓 - Search Sanskrit scripture by meaning, read verses and look up terms, with citations and honest "no answer".
