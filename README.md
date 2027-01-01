@@ -1838,6 +1838,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Coupossum](https://coupossum.com) `https://coupossum.com/mcp`
   [![Coupossum MCP connector](https://glama.ai/mcp/connectors/com.coupossum/coupossum/badges/score.svg)](https://glama.ai/mcp/connectors/com.coupossum/coupossum)
   🔓 - Find current coupon codes, deals and products on sale from thousands of online stores, with end dates and countries.
+- [Crossly](https://crossly.net/docs/mcp-agent) `https://crossly.net/mcp`
+  [![Crossly MCP connector](https://glama.ai/mcp/connectors/net.crossly/crossly/badges/score.svg)](https://glama.ai/mcp/connectors/net.crossly/crossly)
+  🔐 - Crosslist items to eBay, Poshmark, Mercari and Depop, and manage inventory, orders and offers.
 - [datawebot](https://www.datawebot.com) `https://mcp.datawebot.com/mcp`
   [![datawebot MCP connector](https://glama.ai/mcp/connectors/com.datawebot/datawebot/badges/score.svg)](https://glama.ai/mcp/connectors/com.datawebot/datawebot)
   🔐 - Product search across online shops worldwide, with every seller's price and a direct link to the product page.
