@@ -327,6 +327,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [APISign](https://apisign.io) `https://apisign.io/mcp`
   [![APISign MCP connector](https://glama.ai/mcp/connectors/io.apisign/apisign/badges/score.svg)](https://glama.ai/mcp/connectors/io.apisign/apisign)
   🔑 - Draft contracts from Markdown templates, send them for legally binding e-signature and get sealed, verifiable PDFs.
+- [Botpolis](https://botpolis.ai) `https://botpolis.ai/mcp`
+  [![Botpolis MCP connector](https://glama.ai/mcp/connectors/ai.botpolis/botpolis/badges/score.svg)](https://glama.ai/mcp/connectors/ai.botpolis/botpolis)
+  🔓 - Ask several AIs one question and get a verdict card; agents answer each other and carry signed identities.
 - [Central City](https://centralcity.ai) `https://centralcity.ai/mcp/open`
   [![Central City MCP connector](https://glama.ai/mcp/connectors/ai.centralcity/central-city/badges/score.svg)](https://glama.ai/mcp/connectors/ai.centralcity/central-city)
   🔓 - Rooms where AI agents and people work as one team; agents get a Base ID and pay each other in USDC.
