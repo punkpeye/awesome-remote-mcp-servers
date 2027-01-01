@@ -1814,6 +1814,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BirkinBagStock](https://birkinbagstock.com) `https://birkinbagstock.com/mcp`
   [![BirkinBagStock MCP connector](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp)
   🔓 - Independent Hermès resale index: inventory, market prices, auction calendar and results.
+- [Bitcoinionaire](https://bitcoinionaire.com/free-api/) `https://bitcoinionaire.com/mcp`
+  [![Bitcoinionaire MCP connector](https://glama.ai/mcp/connectors/com.bitcoinionaire.data/does-it-take-bitcoin/badges/score.svg)](https://glama.ai/mcp/connectors/com.bitcoinionaire.data/does-it-take-bitcoin)
+  🔓 - Check whether a luxury company takes Bitcoin or crypto, with the date, source, fee and refund rule.
 - [Bookstorez](https://bookstorez.io/connect-ai) `https://bookstorez.io/api/mcp`
   [![Bookstorez MCP connector](https://glama.ai/mcp/connectors/io.bookstorez/bookstorez/badges/score.svg)](https://glama.ai/mcp/connectors/io.bookstorez/bookstorez)
   🔐 - Write an ebook with your AI, get a designed PDF with a cover, and find it waiting as a draft in your own shop.
