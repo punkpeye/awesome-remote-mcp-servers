@@ -1401,7 +1401,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - IP lookup and validation with ASN, geo and VPN/Tor flags, plus WHOIS, DNS, reverse DNS and subnet tools.
 - [Fine Structure](https://finestructure.ai) `https://finestructure.ai/api/mcp`
   [![Fine Structure MCP connector](https://glama.ai/mcp/connectors/ai.finestructure/fine-structure/badges/score.svg)](https://glama.ai/mcp/connectors/ai.finestructure/fine-structure)
-  🔐 - Create and run AI agent teams, and build, edit and publish full-stack web apps with a database and login.
+  🔓 - Create and run AI agent teams and build and publish web apps; running a tool needs an account, via OAuth sign-in.
 - [Firedrill](https://firedrill.run/agents) `https://mcp.firedrill.run/mcp`
   [![Firedrill MCP connector](https://glama.ai/mcp/connectors/io.github.firedrill-tools/firedrill/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.firedrill-tools/firedrill)
   🔐 - Prepare AI agent simulations, scenarios and synthetic tools, and inspect saved outcomes and evidence. Free to use.
