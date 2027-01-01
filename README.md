@@ -4712,6 +4712,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ZoneFoundry for Sonos](https://zonefoundry.dev/guides/ai-agent-control/) `https://relay.zonefoundry.dev/mcp`
   [![ZoneFoundry for Sonos MCP connector](https://glama.ai/mcp/connectors/dev.zonefoundry/sonos/badges/score.svg)](https://glama.ai/mcp/connectors/dev.zonefoundry/sonos)
   🔐 - Control your Sonos speakers: play music, set volume, group rooms, move playback, announcements and reminders.
+- [Zorival](https://zorival.com/mcp) `https://zorival.com/api/mcp`
+  [![Zorival MCP connector](https://glama.ai/mcp/connectors/com.zorival/zorival/badges/score.svg)](https://glama.ai/mcp/connectors/com.zorival/zorival)
+  🔐 - Read project storyboards, quote renders, and generate consistent AI images and videos behind a daily budget gate.
 
 ### 💳 <a name="payments"></a>Payments
 
