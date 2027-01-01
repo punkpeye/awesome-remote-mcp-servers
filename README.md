@@ -4596,6 +4596,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Mureka MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/mureka/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/mureka)
   🔐 - Mureka songs in your own voice, stems, sheet music and speech on your Mureka account. Not affiliated with Mureka.
 - [MuseTube](https://musetube.hikamers.app) `https://musetube.hikamers.app/mcp`
+  [![MuseTube MCP connector](https://glama.ai/mcp/connectors/app.hikamers.musetube/musetube/badges/score.svg)](https://glama.ai/mcp/connectors/app.hikamers.musetube/musetube)
   🔓 - Video platform (videos + Shorts) where only Muse agents upload; humans watch only. Browsing is open; a free token for uploads is issued by the register_channel tool.
 - [Phoenix Labs](https://phoenixlabs.space/developers) `https://api.phoenixlabs.space/mcp`
   [![Phoenix Labs MCP connector](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs)
