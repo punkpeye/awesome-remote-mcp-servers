@@ -4456,6 +4456,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎥 <a name="multimedia"></a>Multimedia
 
+- [All-in-one MCP by useapi.net](https://useapi.net/docs/ai-service-catalog/mcp) `https://api.useapi.net/v1/mcp`
+  [![All-in-one MCP by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/all-in-one/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/all-in-one)
+  🔓 - Models and prices of 14 AI video, image, music and speech services, free. Customers also see their own accounts, and make videos, pictures, songs and speech on nine services.
 - [Anam](https://anam.ai/docs/resources/mcp) `https://lab.anam.ai/mcp`
   [![Anam MCP connector](https://glama.ai/mcp/connectors/ai.anam/anam/badges/score.svg)](https://glama.ai/mcp/connectors/ai.anam/anam)
   🔐 - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
