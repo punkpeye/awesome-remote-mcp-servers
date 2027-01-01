@@ -7,6 +7,7 @@ Add the endpoint to your client and use it. These servers answered our probe wit
 | Server | What it does | Endpoint | Protocol versions | Health |
 | --- | --- | --- | --- | --- |
 | [Agent Trust Search](https://github.com/dewtears1/agent-trust-search#readme) | Find MCP servers and paid APIs, compare uptime and latency, and check x402 prices and recipient addresses before payment. | `https://trust.llorm.com/mcp` | 2026-07-28, 2025-06-18, 2025-03-26, 2024-11-05 | ok |
+| [Agents Can Buy](https://agentscanbuy.com/developers/) | Check whether AI agents can shop on an online store, and get steps to fix what is missing. | `https://agentscanbuy.com/api/mcp` | not visible without a login | unchecked |
 | [AI K-Stock Data](https://aikstockdata.com/en/mcp) | Reads settled KOSPI, KOSDAQ and KONEX daily prices, DART filing receipt times, post-filing price paths and earnings. | `https://mcp.aikstockdata.com/mcp` | 2025-06-18 | ok |
 | [ALL AI FORMS Catalog](https://allaiforms.com/developers/) | Searches U.S. state and federal forms and templates by state and category, and returns each listing's details. | `https://allaiforms.com/mcp` | not visible without a login | unchecked |
 | [Altworthy](https://altworthy.com/agents) | Find alternatives to Big Tech apps, compare up to four services and check each owner's name against dated sources. | `https://altworthy.com/mcp` | not visible without a login | unchecked |

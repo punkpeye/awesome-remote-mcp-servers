@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 132,
+  "count": 133,
   "servers": [
     {
       "slug": "60db",
@@ -81,6 +81,22 @@
       "docs_url": "https://agentfirmware.com/connect",
       "category": "code",
       "blurb": "Gives an agent one-use tools for exact math, dates, lists and text, and returns a receipt for every run.",
+      "official": true,
+      "maintainer": false,
+      "era": null,
+      "protocol": [],
+      "health": "unchecked"
+    },
+    {
+      "slug": "agents-can-buy",
+      "name": "Agents Can Buy",
+      "vendor": "Agents Can Buy",
+      "endpoint": "https://agentscanbuy.com/api/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "docs_url": "https://agentscanbuy.com/developers/",
+      "category": "business",
+      "blurb": "Check whether AI agents can shop on an online store, and get steps to fix what is missing.",
       "official": true,
       "maintainer": false,
       "era": null,

@@ -14,7 +14,7 @@ A remote MCP server runs at the vendor. You add its address to your AI client, s
 
 No star, badge or backlink is needed. One server per PR.
 
-**132 servers**, 42 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
+**133 servers**, 43 of them without a login. On 2026-12-28, 105 endpoints answered as expected.
 
 ## Contents
 
@@ -140,6 +140,7 @@ Design files, whiteboards, diagrams and site builders.
 
 Customer records, conversations and money. Check what a tool may change before you connect it.
 
+- [Agents Can Buy](https://agentscanbuy.com/developers/) - Check whether AI agents can shop on an online store, and get steps to fix what is missing. Endpoint: `https://agentscanbuy.com/api/mcp`. No login, official.
 - [Airscale](https://docs.airscale.io/mcp/airscale-mcp-server) - Searches B2B companies and people, enriches emails and phone numbers, and runs AI lead research. Endpoint: `https://mcp.airscale.io/mcp`. OAuth, official.
 - [Attio](https://docs.attio.com/mcp/overview) - Records, notes and tasks in the Attio CRM. Endpoint: `https://mcp.attio.com/mcp`. OAuth, official.
 - [Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Looks up tokens by network, compares swap and bridge quotes and finds lending markets. Transactions require wallet approval. Endpoint: `https://www.bitpont.com/api/v1/mcp`. No login, official, legacy MCP.
