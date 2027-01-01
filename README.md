@@ -3639,6 +3639,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Thea](https://thealibrary.org) `https://thealibrary.org/mcp`
   [![Thea MCP connector](https://glama.ai/mcp/connectors/org.thealibrary/thea/badges/score.svg)](https://glama.ai/mcp/connectors/org.thealibrary/thea)
   🔓 - Open, people-curated knowledge library: 1M+ Korean places, people and works, no signup or key.
+- [Thrave](https://thrave.app) `https://thrave.app/mcp`
+  [![Thrave MCP connector](https://glama.ai/mcp/connectors/app.thrave/thrave/badges/score.svg)](https://glama.ai/mcp/connectors/app.thrave/thrave)
+  🔐 - One set of markdown notes that Claude, ChatGPT, Gemini and Grok all search, read and add to; sealed folders stay end-to-end encrypted.
 - [Urantia Papers](https://urantia.dev) `https://api.urantia.dev/mcp`
   [![Urantia Papers MCP connector](https://glama.ai/mcp/connectors/dev.urantia/urantia-papers/badges/score.svg)](https://glama.ai/mcp/connectors/dev.urantia/urantia-papers)
   🔓 - Read and search the Urantia Papers by reference, keyword, or meaning, with named entities and Bible cross-references.
