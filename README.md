@@ -3511,6 +3511,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HAIDAA](https://haidaa.com/mcp) `https://mcp.haidaa.com/mcp`
   [![HAIDAA MCP connector](https://glama.ai/mcp/connectors/com.haidaa.mcp/haidaa/badges/score.svg)](https://glama.ai/mcp/connectors/com.haidaa.mcp/haidaa)
   🔓 - Search signed scientific claims, methods, provenance, contradictions, retractions, and admission receipts.
+- [HeapFile](https://heapfile.com/claude.html) `https://mcp.heapfile.ai/mcp`
+  [![HeapFile MCP connector](https://glama.ai/mcp/connectors/io.github.HeapFile-AI/heapfile-memory/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.HeapFile-AI/heapfile-memory)
+  🔐 - Read your synced HeapFile work notes and save new ones with your approval (paid plan).
 - [Hugging Face](https://huggingface.co) `https://huggingface.co/mcp`
   [![Hugging Face MCP connector](https://glama.ai/mcp/connectors/co.huggingface/hf-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/co.huggingface/hf-mcp-server)
   🔓 - Search models, datasets, and Spaces, and call Space APIs.
