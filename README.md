@@ -4957,6 +4957,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Homesage.ai](https://homesage.ai/products/real-estate-mcps/) `https://api.homesage.ai/mcp`
   [![Homesage.ai MCP connector](https://glama.ai/mcp/connectors/ai.homesage.api/homesageai-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.homesage.api/homesageai-mcp)
   🔐 - US property values, comps, rent, rehab costs, flip returns and owner of record for 160M+ properties.
+- [Honestspan](https://honestspan.com/mcp) `https://honestspan.com/mcp`
+  [![Honestspan MCP connector](https://glama.ai/mcp/connectors/com.honestspan/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.honestspan/calculators)
+  🔓 - Order quantities for concrete, gravel, asphalt, roofing and tile, plus joist and rafter spans matched to IRC 2021.
 - [HouseFile](https://www.housefile.app/mcp/about) `https://www.housefile.app/mcp`
   [![HouseFile MCP connector](https://glama.ai/mcp/connectors/app.housefile/licensing/badges/score.svg)](https://glama.ai/mcp/connectors/app.housefile/licensing)
   🔓 - Checks whether a property in England is in a council's selective or HMO licensing scheme.
