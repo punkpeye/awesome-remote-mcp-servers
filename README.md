@@ -3347,6 +3347,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MedBillAnalyzer](https://medbillanalyzer.com) `https://app.medbillanalyzer.com/mcp/apps?via=awesome_remote`
   [![MedBillAnalyzer MCP connector](https://glama.ai/mcp/connectors/com.medbillanalyzer/medbillanalyzer/badges/score.svg)](https://glama.ai/mcp/connectors/com.medbillanalyzer/medbillanalyzer)
   🔓 - Compares a medical bill with your insurer's EOB and flags mismatches; free scan, $10 per bill for findings and a letter.
+- [Medicare NPI & Provider Data MCP](https://medicare-npi-mcp-hub.pages.dev/) `https://medicare-npi-mcp.mcpize.run/mcp`
+  [![Medicare NPI & Provider Data MCP MCP connector](https://glama.ai/mcp/connectors/dev.pages.medicare-npi-mcp-hub/medicare-npi-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.medicare-npi-mcp-hub/medicare-npi-mcp)
+  🔐 - Verify US provider NPIs with risk flags, pull 2020-2024 Medicare FFS payment stats and search ICD-10-CM/HCPCS codes.
 - [MedVertical](https://medvertical.com/developers/mcp) `https://medvertical.com/mcp`
   [![MedVertical MCP connector](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs/badges/score.svg)](https://glama.ai/mcp/connectors/com.medvertical/medvertical-docs)
   🔓 - Read-only HL7 FHIR validation docs, product primitives, FAQs, and EN/DE technical articles for MedVertical Records.
