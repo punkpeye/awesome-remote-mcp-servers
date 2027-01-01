@@ -1574,6 +1574,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PDFOven](https://pdfoven.com) `https://pdfoven.com/mcp`
   [![PDFOven MCP connector](https://glama.ai/mcp/connectors/com.pdfoven/pdfoven/badges/score.svg)](https://glama.ai/mcp/connectors/com.pdfoven/pdfoven)
   🔓 - Render PDFs and PNG images from HTML, Markdown, URLs or Handlebars templates; tools need a free key (100 renders/mo).
+- [PerfGuard x402](https://perfguard.psyverse.fun) `https://perfguard.psyverse.fun/mcp`
+  [![PerfGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/perfguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/perfguard-x402)
+  🔓 - Zero-dependency AI CPU profile & CI cost trap auditor (PRF-01..PRF-10: AVX2/march=native, -ffast-math, naive loops, blocking I/O), hardware roofline profiler, and TCO calculator.
 - [Perq](https://perq.sh/agents) `https://perq.sh/mcp`
   [![Perq MCP connector](https://glama.ai/mcp/connectors/sh.perq/perq/badges/score.svg)](https://glama.ai/mcp/connectors/sh.perq/perq)
   🔓 - Find verified free AI credits, free tiers and startup programs, each with a source link and last-verified date.
@@ -1699,6 +1702,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Traffic Parrot](https://trafficparrot.com/ai/agent-trial.html) `https://mcp.trafficparrot.com/`
   [![Traffic Parrot MCP connector](https://glama.ai/mcp/connectors/com.trafficparrot/public/badges/score.svg)](https://glama.ai/mcp/connectors/com.trafficparrot/public)
   🔓 - Traffic Parrot simulates APIs and messaging. Request or withdraw a trial, read docs, send feedback.
+- [TravisMint x402](https://travismint.psyverse.fun) `https://travismint.psyverse.fun/mcp`
+  [![TravisMint x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/travismint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/travismint-x402)
+  🔓 - Deterministic Travis CI shutdown migration auditor (TRV-01..TRV-10), SHA-pinned GitHub Actions transpiler, and CI runner TCO oracle.
 - [Tseha](https://tseha.io) `https://tseha.io/mcp`
   [![Tseha MCP connector](https://glama.ai/mcp/connectors/io.tseha/tseha/badges/score.svg)](https://glama.ai/mcp/connectors/io.tseha/tseha)
   🔐 - Serves your design system and coding standards to coding agents, so they stop guessing.
