@@ -3365,6 +3365,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Peptides Academy](https://peptidesacademy.co/mcp) `https://peptidesacademy.co/mcp`
   [![Peptides Academy MCP connector](https://glama.ai/mcp/connectors/co.peptidesacademy/peptides-academy/badges/score.svg)](https://glama.ai/mcp/connectors/co.peptidesacademy/peptides-academy)
   🔓 - Peptide research from 28 source-grounded dossiers and ~2,000 cited studies, trials and FDA labels.
+- [Peptides For Pets](https://peptidesfor.dog/ai/connect/) `https://peptidesfor.dog/api/mcp/`
+  [![Peptides For Pets MCP connector](https://glama.ai/mcp/connectors/dog.peptidesfor/pet-peptide-check/badges/score.svg)](https://glama.ai/mcp/connectors/dog.peptidesfor/pet-peptide-check)
+  🔓 - Check pet peptide sellers, look up peptides and conditions for dogs, cats and horses. Some shop links are paid.
 - [Phi Longevity PRISM](https://philongevity.com/for-agents) `https://philongevity.com/mcp?src=awesome`
   [![Phi Longevity PRISM MCP connector](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-prism/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Philongevity/phi-longevity-prism)
   🔓 - Guideline-cited lab-results analysis for chronic conditions; flags missing or overdue tests with citations.
