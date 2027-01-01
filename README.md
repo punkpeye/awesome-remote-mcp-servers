@@ -3717,7 +3717,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Point-in-time amendment history for 506 UK legislation provisions across employment, equality, consumer and company law.
 - [Verdacert](https://www.verdacert.com/integrations/agents) `https://www.verdacert.com/api/mcp`
   [![Verdacert MCP connector](https://glama.ai/mcp/connectors/com.verdacert/verdacert/badges/score.svg)](https://glama.ai/mcp/connectors/com.verdacert/verdacert)
-  🔑 - Quote, order, track and verify certified translations for USCIS, courts and universities; free sandbox keys.
+  🔓 - Price certified translations, look up what US offices ask of them and check certificates; ordering needs an API key.
 - [Vespper](https://www.vespper.com/) `https://mcp.vespper.com/mcp`
   [![Vespper MCP connector](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp)
   🔐 - Reads .docx files as HTML and writes edits back as native Word tracked changes.
