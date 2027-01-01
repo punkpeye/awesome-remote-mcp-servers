@@ -3865,6 +3865,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![ask10ais MCP connector](https://glama.ai/mcp/connectors/com.ask10ais/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.ask10ais/mcp)
   🔓 - Read-only rankings and mention rates showing how 12 AI models answer brand questions in Chinese and English.
 
+- [AskCrawl](https://www.askcrawl.com/docs/mcp/) `https://api.askcrawl.com/mcp`
+  [![AskCrawl MCP connector](https://glama.ai/mcp/connectors/com.askcrawl/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.askcrawl/mcp)
+  🔓 - Real answers and citations from 43 Chinese and global AI surfaces (ChatGPT, Doubao, DeepSeek); live calls need a key.
+
 - [AskWatch Google Search Console MCP](https://askwatch.ai/free-tools/google-search-console-mcp) `https://mcp.askwatch.ai/gsc`
   [![AskWatch Google Search Console MCP connector](https://glama.ai/mcp/connectors/ai.askwatch/gsc/badges/score.svg)](https://glama.ai/mcp/connectors/ai.askwatch/gsc)
   🔓 - Read-only Google Search Console: traffic changes, CTR gaps, cannibalization, URL inspection; tools need a free account.
