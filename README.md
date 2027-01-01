@@ -2187,6 +2187,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Search, read, and manage files stored in Box.
 - [FileFleet](https://filefleet.io/ai-assistants/) `https://mcp.filefleet.io/mcp`
   [![FileFleet MCP connector](https://glama.ai/mcp/connectors/io.filefleet/filefleet/badges/score.svg)](https://glama.ai/mcp/connectors/io.filefleet/filefleet)
+- [FileXL](https://www.filexl.com/ai-agents-file-transfer/) `https://www.filexl.com/mcp.php`
+  [![FileXL MCP connector](https://glama.ai/mcp/connectors/com.filexl/filexl/badges/score.svg)](https://glama.ai/mcp/connectors/com.filexl/filexl)
+  🔓 - Send large files as share links and read files sent to your Dropzone link. Tools need a free API key.
   🔓 - Passport, visa and exam upload rules with official sources, file checks, and links that fix files to fit.
 - [Link in Seconds](https://linkinseconds.com/docs/mcp) `https://linkinseconds.com/api/mcp`
   [![Link in Seconds MCP connector](https://glama.ai/mcp/connectors/com.linkinseconds/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkinseconds/mcp)
