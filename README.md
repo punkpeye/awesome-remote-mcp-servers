@@ -2209,6 +2209,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Browse, search, move and share files in your own S3-compatible buckets (AWS S3, MinIO, IDrive e2).
 
 ### 💰 <a name="finance"></a>Finance
+- [Japan Startup MCP (VENTURE PITCH ONLINE)](https://venture-pitch-online.com/en/) `https://venture-pitch-online.com/mcp`
+  🔓 - Free, no-auth, read-only remote Streamable HTTP MCP server for discovering Japanese early-stage startups, twice-monthly online pitch events, and verified 2026 Japan startup pitch trends open data (CC-BY-4.0). Official MCP Registry: `com.venture-pitch-online/japan-startup-mcp`.
 
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
