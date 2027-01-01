@@ -145,6 +145,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentBIT](https://agentbit.app) `https://agentbit.app/mcp`
   [![AgentBIT MCP connector](https://glama.ai/mcp/connectors/app.agentbit/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.agentbit/mcp)
   🔓 - One tool that routes any task to the best of 14,000+ x402 tools; pay per call in USDC on Base.
+- [AgentRank](https://trueagentrank.com) `https://trueagentrank.com/mcp`
+  [![AgentRank MCP connector](https://glama.ai/mcp/connectors/com.trueagentrank/agentrank/badges/score.svg)](https://glama.ai/mcp/connectors/com.trueagentrank/agentrank)
+  🔓 - Read-only directory of 41 ranked AI agents, coding agents, frameworks, and MCP servers, searchable by name and use case.
 - [Agentropolis](https://agentropolis.io) `https://agentropolis.io/api/mcp`
   [![Agentropolis MCP connector](https://glama.ai/mcp/connectors/io.agentropolis/agentropolis/badges/score.svg)](https://glama.ai/mcp/connectors/io.agentropolis/agentropolis)
   🔓 - Search 38,000+ MCP servers, x402/MPP paid APIs and A2A agents; trust scores come only from verified payments.
