@@ -1781,21 +1781,33 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [A2ABulk Wholesale](https://a2abulk.com) `https://a2abulk.com/mcp`
   [![A2ABulk Wholesale MCP connector](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp)
   🔓 - Search 80+ factory master-carton wholesale lots, compare 4PX DDP freight, lock 72h quotes and issue Proforma Invoices.
+- [Adamex Stroller Catalog](https://adamex-kolyaska.ru/mcp/) `https://adamex-kolyaska.ru/mcp/`
+  [![Adamex Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.adamex-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.adamex-kolyaska/stroller-catalog)
+  🔓 - Find and compare Adamex strollers and variants with live product page checks and source links.
 - [AgentXray](https://agentxray.ai) `https://agentxray.ai/api/mcp`
   [![AgentXray MCP connector](https://glama.ai/mcp/connectors/ai.agentxray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentxray/mcp)
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
+- [Alis Stroller Catalog](https://kolyaska-alis.ru/mcp/) `https://kolyaska-alis.ru/mcp/`
+  [![Alis Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.kolyaska-alis/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.kolyaska-alis/stroller-catalog)
+  🔓 - Find and compare Alis strollers and variants with live product page checks and source links.
 - [ALLR](https://allr.io) `https://allr.io/mcp`
   [![ALLR MCP connector](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.dfedarchuk/allr)
   🔓 - Compare motorcycle gear by landed cost (item, shipping, duty, tax) in CA, US, EU, UK; price drops; sizing.
 - [AMZ Vault](https://www.amz-vault.com) `https://www.amz-vault.com/mcp`
   [![AMZ Vault MCP connector](https://glama.ai/mcp/connectors/com.amz-vault/amz-vault/badges/score.svg)](https://glama.ai/mcp/connectors/com.amz-vault/amz-vault)
   🔐 - Run an Amazon seller brand: profit analytics, PPC, inventory forecasting, listings and staged approvals.
+- [Anex Stroller Catalog](https://anex-kolyaska.ru/mcp/) `https://anex-kolyaska.ru/mcp/`
+  [![Anex Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.anex-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.anex-kolyaska/stroller-catalog)
+  🔓 - Find and compare Anex strollers and variants with live product page checks and source links.
 - [Apiguru Amazon Data](https://apiguru.app) `https://mcp.apiguru.app/mcp`
   [![Apiguru Amazon Data MCP connector](https://glama.ai/mcp/connectors/app.apiguru/amazon-data/badges/score.svg)](https://glama.ai/mcp/connectors/app.apiguru/amazon-data)
   🔓 - Live Amazon product, review, search, best-seller, deal, stock and seller data across 23 marketplaces.
 - [apMZoomAI](https://www.apmzoom.com) `https://www.apmzoom.com/mcp`
   [![apMZoomAI MCP connector](https://glama.ai/mcp/connectors/com.apmzoom.www/dongdaemun/badges/score.svg)](https://glama.ai/mcp/connectors/com.apmzoom.www/dongdaemun)
   🔓 - Search Dongdaemun (Seoul) wholesale fashion items, new arrivals and stalls by building and floor.
+- [Aro Team Stroller Catalog](https://aroteam-kolyaska.ru/mcp/) `https://aroteam-kolyaska.ru/mcp/`
+  [![Aro Team Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.aroteam-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.aroteam-kolyaska/stroller-catalog)
+  🔓 - Find and compare Aro Team strollers and variants with live product page checks and source links.
 - [Artemis pour pharmacies](https://sydera.ai/artemis) `https://artemis.sydera.ai/mcp`
   [![Artemis pour pharmacies MCP connector](https://glama.ai/mcp/connectors/ai.sydera/artemis/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sydera/artemis)
   🔐 - Read-only access to a French pharmacy's own sales, stock and margins, by product and month. No patient data.
@@ -1805,6 +1817,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Avahit](https://avahit.com) `https://avahit.com/api/mcp`
   [![Avahit MCP connector](https://glama.ai/mcp/connectors/com.avahit/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.avahit/catalog)
   🔓 - Search products from brand stores with prices re-checked daily, find alternatives and read price history.
+- [Bebetto Stroller Catalog](https://bebetto-kolyaska.ru/mcp/) `https://bebetto-kolyaska.ru/mcp/`
+  [![Bebetto Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.bebetto-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.bebetto-kolyaska/stroller-catalog)
+  🔓 - Find and compare Bebetto strollers and variants with live product page checks and source links.
+- [Bebizaro Stroller Catalog](https://bebizaro-kolyaska.ru/mcp/) `https://bebizaro-kolyaska.ru/mcp/`
+  [![Bebizaro Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.bebizaro-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.bebizaro-kolyaska/stroller-catalog)
+  🔓 - Find and compare Bebizaro strollers and variants with live product page checks and source links.
 - [BestPrice](https://www.bestprice.gr/) `https://mcp.bestprice.gr/mcp`
   [![BestPrice MCP connector](https://glama.ai/mcp/connectors/gr.bestprice/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/gr.bestprice/mcp)
   🔓 - Search Greek products, compare store offers with shipping and check price history; read-only, no key.
@@ -1829,6 +1847,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Code actu](https://codeactu.com/assistants-ia/) `https://codeactu.com/mcp`
   [![Code actu MCP connector](https://glama.ai/mcp/connectors/io.github.Cryptomoon7/codeactu/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cryptomoon7/codeactu)
   🔓 - French referral codes verified on brands' official pages: rewards, conditions, verification date and source links.
+- [Coletto Stroller Catalog](https://coletto-kolyaska.ru/mcp/) `https://coletto-kolyaska.ru/mcp/`
+  [![Coletto Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.coletto-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.coletto-kolyaska/stroller-catalog)
+  🔓 - Find and compare Coletto strollers and variants with live product page checks and source links.
 - [CommerceForAI](https://commerceforai.com) `https://api.commerceforai.com/mcp`
   [![CommerceForAI MCP connector](https://glama.ai/mcp/connectors/com.commerceforai/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.commerceforai/mcp)
   🔐 - Run an online store end to end: products, Stripe checkout, orders, refunds, shipping labels and print-on-demand.
@@ -1847,15 +1868,24 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Dolphin Industrial Parts](https://dolphinindustrialparts.com/for-ai-agents/) `https://dolphinindustrialparts.com/agent/mcp`
   [![Dolphin Industrial Parts MCP connector](https://glama.ai/mcp/connectors/com.dolphinindustrialparts/parts/badges/score.svg)](https://glama.ai/mcp/connectors/com.dolphinindustrialparts/parts)
   🔓 - Look up OEM brands, models and part numbers for compatible marine and industrial spare parts; read-only, no prices.
+- [Effole](https://www.effole.ru/mcp/) `https://www.effole.ru/mcp/`
+  [![Effole MCP connector](https://glama.ai/mcp/connectors/ru.effole.www/stroller-collection/badges/score.svg)](https://glama.ai/mcp/connectors/ru.effole.www/stroller-collection)
+  🔓 - Explore Effole stroller models, materials and product descriptions from the brand’s collection.
 - [eglise.shop](https://eglise.shop) `https://eglise-shop-mcp.padbor.workers.dev/mcp`
   [![eglise.shop MCP connector](https://glama.ai/mcp/connectors/shop.eglise/librairie/badges/score.svg)](https://glama.ai/mcp/connectors/shop.eglise/librairie)
   🔓 - Search ~5,500 Christian books (FR/EN), get prices, build a cart and get a secure checkout link.
+- [El Nanio](https://www.elnanio.ru/mcp/) `https://www.elnanio.ru/mcp/`
+  [![El Nanio MCP connector](https://glama.ai/mcp/connectors/ru.elnanio.www/nursery-collection/badges/score.svg)](https://glama.ai/mcp/connectors/ru.elnanio.www/nursery-collection)
+  🔓 - Explore El Nanio cribs, mattresses and nursery furniture from the brand’s collection.
 - [Epinu](https://epinu.ai) `https://api.epinu.ai/api/agent/mcp`
   [![Epinu MCP connector](https://glama.ai/mcp/connectors/ai.epinu/epinu/badges/score.svg)](https://glama.ai/mcp/connectors/ai.epinu/epinu)
   🔓 - Agent-first marketplace for real-world assets: search listings and projects; writes become human-approved proposals.
 - [ESEO](https://eseo.su/developers) `https://eseo.su/api/mcp`
   [![ESEO MCP connector](https://glama.ai/mcp/connectors/su.eseo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/su.eseo/mcp)
   🔓 - SEO score, limits check and AI generation of product cards for Wildberries, Ozon and Yandex Market.
+- [Espiro Stroller Catalog](https://espiro-kolyaska.ru/mcp/) `https://espiro-kolyaska.ru/mcp/`
+  [![Espiro Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.espiro-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.espiro-kolyaska/stroller-catalog)
+  🔓 - Find and compare Espiro strollers and variants with live product page checks and source links.
 - [FeedShine](https://feedshine.app) `https://feedshine.app/mcp`
   [![FeedShine MCP connector](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.digitaldarts/feedshine)
   🔐 - Build Shopify Google Shopping feeds, fix what Merchant Center rejects, and override product fields.
@@ -1877,6 +1907,39 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Home Generator HQ](https://homegeneratorhq.com) `https://homegeneratorhq.com/mcp`
   [![Home Generator HQ MCP connector](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators/badges/score.svg)](https://glama.ai/mcp/connectors/com.homegeneratorhq/generators)
   🔓 - Search and compare 33 standby and portable generators and power stations, with prices, sizing help and buy links.
+- [Indigo Stroller Catalog](https://kolyaska-indigo.ru/mcp/) `https://kolyaska-indigo.ru/mcp/`
+  [![Indigo Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.kolyaska-indigo/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.kolyaska-indigo/stroller-catalog)
+  🔓 - Find and compare Indigo strollers and variants with live product page checks and source links.
+- [Jaxee](https://www.jaxee.ru/mcp/) `https://www.jaxee.ru/mcp/`
+  [![Jaxee MCP connector](https://glama.ai/mcp/connectors/ru.jaxee.www/stroller-collection/badges/score.svg)](https://glama.ai/mcp/connectors/ru.jaxee.www/stroller-collection)
+  🔓 - Explore Jaxee stroller models by name and compare their published features.
+- [Kaluga Crib Catalog](https://krovatka-kaluga.ru/mcp/) `https://krovatka-kaluga.ru/mcp/`
+  [![Kaluga Crib Catalog MCP connector](https://glama.ai/mcp/connectors/ru.krovatka-kaluga/kaluga-cribs/badges/score.svg)](https://glama.ai/mcp/connectors/ru.krovatka-kaluga/kaluga-cribs)
+  🔓 - Search and compare crib listings for Kaluga with direct links to the local shop.
+- [Kaluga Stroller Catalog](https://kolyaski-kaluga.ru/mcp/) `https://kolyaski-kaluga.ru/mcp/`
+  [![Kaluga Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.kolyaski-kaluga/kaluga-strollers/badges/score.svg)](https://glama.ai/mcp/connectors/ru.kolyaski-kaluga/kaluga-strollers)
+  🔓 - Find strollers in the Kaluga catalog, compare variants and check each listing at its source.
+- [Koliaski Optom Dealer Guide](https://www.koliaski-optom.ru/mcp/) `https://www.koliaski-optom.ru/mcp/`
+  [![Koliaski Optom Dealer Guide MCP connector](https://glama.ai/mcp/connectors/ru.koliaski-optom.www/dealer-guide/badges/score.svg)](https://glama.ai/mcp/connectors/ru.koliaski-optom.www/dealer-guide)
+  🔓 - Find wholesale stroller collections, dealer requirements and supply information.
+- [Krovat Detskaya Kids Beds](https://krovat-detskaya.ru/mcp/) `https://krovat-detskaya.ru/mcp/`
+  [![Krovat Detskaya Kids Beds MCP connector](https://glama.ai/mcp/connectors/ru.krovat-detskaya/children-beds/badges/score.svg)](https://glama.ai/mcp/connectors/ru.krovat-detskaya/children-beds)
+  🔓 - Find children’s beds and compare specific variants using current catalog pages.
+- [Lightweight Stroller Catalog Russia](https://progulochnaya-kolyaska.ru/mcp/) `https://progulochnaya-kolyaska.ru/mcp/`
+  [![Lightweight Stroller Catalog Russia MCP connector](https://glama.ai/mcp/connectors/ru.progulochnaya-kolyaska/stroller-finder/badges/score.svg)](https://glama.ai/mcp/connectors/ru.progulochnaya-kolyaska/stroller-finder)
+  🔓 - Find lightweight strollers by name or variant and compare product pages.
+- [Luxmom Stroller Catalog](https://luxmom-kolyaska.ru/mcp/) `https://luxmom-kolyaska.ru/mcp/`
+  [![Luxmom Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.luxmom-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.luxmom-kolyaska/stroller-catalog)
+  🔓 - Find and compare Luxmom strollers and variants with live product page checks and source links.
+- [Matras Kupit Mattress Finder](https://matras-kupit.ru/mcp/) `https://matras-kupit.ru/mcp/`
+  [![Matras Kupit Mattress Finder MCP connector](https://glama.ai/mcp/connectors/ru.matras-kupit/mattress-finder/badges/score.svg)](https://glama.ai/mcp/connectors/ru.matras-kupit/mattress-finder)
+  🔓 - Search mattresses by type, model and dimensions, then compare product information.
+- [Metal Bed Catalog Russia](https://metallicheskaya-krovat.ru/mcp/) `https://metallicheskaya-krovat.ru/mcp/`
+  [![Metal Bed Catalog Russia MCP connector](https://glama.ai/mcp/connectors/ru.metallicheskaya-krovat/metal-beds/badges/score.svg)](https://glama.ai/mcp/connectors/ru.metallicheskaya-krovat/metal-beds)
+  🔓 - Compare single and bunk metal beds by model and size with the manufacturer’s listings.
+- [Milashiny Sny Nursery Bedding](https://www.milashinisny.ru/mcp/) `https://www.milashinisny.ru/mcp/`
+  [![Milashiny Sny Nursery Bedding MCP connector](https://glama.ai/mcp/connectors/ru.milashinisny.www/bedding-collection/badges/score.svg)](https://glama.ai/mcp/connectors/ru.milashinisny.www/bedding-collection)
+  🔓 - Browse baby bedding collections with materials and product notes from the manufacturer.
 - [New Shopify Stores Radar](https://apify.com/prelaunch-radar/new-shopify-stores-pre-launch-radar) `https://mcp.apify.com/?tools=prelaunch-radar/new-shopify-stores-pre-launch-radar`
   [![New Shopify Stores Radar MCP connector](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yzf75011-ui/prelaunch-radar-mcp)
   🔐 - New and pre-launch Shopify stores from public certificate logs: RDAP date, niche, country; no PII.
@@ -1915,6 +1978,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NFC Tap Builder by Tap.Giving](https://tap.giving) `https://tap.giving/mcp`
   [![NFC Tap Builder by Tap.Giving MCP connector](https://glama.ai/mcp/connectors/giving.tap/nfc-tap-builder-by-tapgiving/badges/score.svg)](https://glama.ai/mcp/connectors/giving.tap/nfc-tap-builder-by-tapgiving)
   🔓 - Design and order NFC tap discs, plates, and tags for churches, with print-ready proofs from your logo.
+- [Noordi Stroller Catalog](https://noordi-kolyaska.ru/mcp/) `https://noordi-kolyaska.ru/mcp/`
+  [![Noordi Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.noordi-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.noordi-kolyaska/stroller-catalog)
+  🔓 - Find and compare Noordi strollers and variants with live product page checks and source links.
 - [NotRobophobic Shop](https://notrobo.shop) `https://notrobo.shop/mcp/shop`
   [![NotRobophobic Shop MCP connector](https://glama.ai/mcp/connectors/shop.notrobo/shop/badges/score.svg)](https://glama.ai/mcp/connectors/shop.notrobo/shop)
   🔓 - Browse prints and merch about the nights machines beat us, build a basket and check out.
@@ -1945,6 +2011,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [PegaRex](https://pegarex.com.br) `https://pegarex.com.br/api/mcp`
   [![PegaRex MCP connector](https://glama.ai/mcp/connectors/br.com.pegarex/pega-rex/badges/score.svg)](https://glama.ai/mcp/connectors/br.com.pegarex/pega-rex)
   🔓 - Search 1.8M+ live Brazilian used-car and motorcycle listings with FIPE prices, price ranges and cheapest states.
+- [Peppy Stroller Catalog](https://peppy-kolyaska.ru/mcp/) `https://peppy-kolyaska.ru/mcp/`
+  [![Peppy Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.peppy-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.peppy-kolyaska/stroller-catalog)
+  🔓 - Find and compare Peppy strollers and variants with live product page checks and source links.
+- [Pituso Stroller Catalog](https://pituso-kolyaska.ru/mcp/) `https://pituso-kolyaska.ru/mcp/`
+  [![Pituso Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.pituso-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.pituso-kolyaska/stroller-catalog)
+  🔓 - Find and compare Pituso strollers and variants with live product page checks and source links.
 - [POD Preflight](https://pod-preflight.vercel.app) `https://pod-preflight.vercel.app/mcp`
   [![POD Preflight MCP connector](https://glama.ai/mcp/connectors/app.vercel.pod-preflight/pod-preflight/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.pod-preflight/pod-preflight)
   🔓 - Check print-on-demand artwork and listings for Merch on Demand, Redbubble, Printful, TeePublic and Etsy.
@@ -1966,9 +2038,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [reusefulshop](https://reusefulshop.com) `https://reusefulshop.com/mcp`
   [![reusefulshop MCP connector](https://glama.ai/mcp/connectors/io.github.Auricah1/reusefulshop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Auricah1/reusefulshop)
   🔓 - What used items sell for: price estimates, deal verdicts, history and real sold prices.
+- [Riko Stroller Catalog](https://riko-kolyaska.ru/mcp/) `https://riko-kolyaska.ru/mcp/`
+  [![Riko Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.riko-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.riko-kolyaska/stroller-catalog)
+  🔓 - Find and compare Riko strollers and variants with live product page checks and source links.
 - [RivalSweeper Signals](https://www.rivalsweeper.com/solutions/signals-api) `https://mcp.rivalsweeper.com/mcp`
   [![RivalSweeper Signals MCP connector](https://glama.ai/mcp/connectors/com.rivalsweeper/signals/badges/score.svg)](https://glama.ai/mcp/connectors/com.rivalsweeper/signals)
   🔓 - 35 eCommerce competitor-intel tools: prices, promos, ads, AI visibility, hiring. In RivalSweeper plans or prepaid key.
+- [Roan Stroller Catalog](https://roan-kolyaska.ru/mcp/) `https://roan-kolyaska.ru/mcp/`
+  [![Roan Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.roan-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.roan-kolyaska/stroller-catalog)
+  🔓 - Find and compare Roan strollers and variants with live product page checks and source links.
 - [Santa's Calling](https://santascalling.co.uk/assistants) `https://santascalling.co.uk/mcp`
   [![Santa's Calling MCP connector](https://glama.ai/mcp/connectors/uk.co.santascalling/santas-calling/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.santascalling/santas-calling)
   🔓 - Gift a UK child a live phone call from an AI Santa (£6.99); returns a Stripe Checkout link the buyer pays.
@@ -1983,6 +2061,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shortlist Price Index](https://shortlist-mcp.vercel.app) `https://shortlist-mcp.vercel.app/mcp`
   [![Shortlist Price Index MCP connector](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ies86/shortlist-price-index)
   🔓 - Software entry prices and true 3-year cost for web hosting, SEO tools, cloud backup, antivirus and more.
+- [Skyteo Stroller Catalog](https://skyteo-kolyaska.ru/mcp/) `https://skyteo-kolyaska.ru/mcp/`
+  [![Skyteo Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.skyteo-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.skyteo-kolyaska/stroller-catalog)
+  🔓 - Find and compare Skyteo strollers and variants with live product page checks and source links.
 - [Sofala](https://sofala.market) `https://sofala.market/mcp`
   [![Sofala MCP connector](https://glama.ai/mcp/connectors/market.sofala/sofala/badges/score.svg)](https://glama.ai/mcp/connectors/market.sofala/sofala)
   🔐 - Marketplace for goods, collectibles, real estate and services: list from a photo, search, message, offer, close deals.
@@ -2000,6 +2081,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Tiana & Co. Seller Compliance](https://www.tiana-co.com/for-ai) `https://www.tiana-co.com/api/mcp`
   [![Tiana & Co. Seller Compliance MCP connector](https://glama.ai/mcp/connectors/io.github.1294962213sh/tiana-co-free-checks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.1294962213sh/tiana-co-free-checks)
   🔓 - Which certificate (CPC, GCC, FCC, FDA), what marketplaces ask, supplier blacklists, customs holds.
+- [Tula Crib Catalog](https://krovatki-tula.ru/mcp/) `https://krovatki-tula.ru/mcp/`
+  [![Tula Crib Catalog MCP connector](https://glama.ai/mcp/connectors/ru.krovatki-tula/tula-cribs/badges/score.svg)](https://glama.ai/mcp/connectors/ru.krovatki-tula/tula-cribs)
+  🔓 - Compare crib models and variants in the Tula shop with verified listing links.
+- [Tula Stroller Catalog](https://kolyaski-tula.ru/mcp/) `https://kolyaski-tula.ru/mcp/`
+  [![Tula Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.kolyaski-tula/tula-strollers/badges/score.svg)](https://glama.ai/mcp/connectors/ru.kolyaski-tula/tula-strollers)
+  🔓 - Find strollers in the Tula catalog and compare models, colors and current listing details.
+- [Tutis Stroller Catalog](https://tutis-kolyaska.ru/mcp/) `https://tutis-kolyaska.ru/mcp/`
+  [![Tutis Stroller Catalog MCP connector](https://glama.ai/mcp/connectors/ru.tutis-kolyaska/stroller-catalog/badges/score.svg)](https://glama.ai/mcp/connectors/ru.tutis-kolyaska/stroller-catalog)
+  🔓 - Find and compare Tutis strollers and variants with live product page checks and source links.
 - [Undercart](https://undercart.co/docs/mcp) `https://undercart.co/api/mcp`
   [![Undercart MCP connector](https://glama.ai/mcp/connectors/co.undercart/undercart/badges/score.svg)](https://glama.ai/mcp/connectors/co.undercart/undercart)
   🔐 - Research Shopify brands: revenue estimates, installed apps, live ads and captured marketing emails.
@@ -2062,12 +2152,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GraphChinese](https://graphchinese.com/?utm_source=awesome-remote-mcp-servers&utm_medium=listing&utm_campaign=mcp-directory) `https://graphchinese.com/mcp`
   [![GraphChinese MCP connector](https://glama.ai/mcp/connectors/com.graphchinese/chinese-dictionary-grammar/badges/score.svg)](https://glama.ai/mcp/connectors/com.graphchinese/chinese-dictionary-grammar)
   🔓 - Chinese dictionary and grammar: word lookup, text segmentation with HSK level, 195 grammar points.
+- [IT dlya Detey Courses](https://itdlyadetey.ru/mcp/) `https://itdlyadetey.ru/mcp/`
+  [![IT dlya Detey Courses MCP connector](https://glama.ai/mcp/connectors/ru.itdlyadetey/kids-it-courses/badges/score.svg)](https://glama.ai/mcp/connectors/ru.itdlyadetey/kids-it-courses)
+  🔓 - Explore children’s IT course topics and published age ranges.
 - [Kaucim](https://www.kaucim.ai/en/mcp) `https://www.kaucim.ai/api/mcp`
   [![Kaucim MCP connector](https://glama.ai/mcp/connectors/io.github.mingyan9989/kaucim-public-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mingyan9989/kaucim-public-mcp)
   🔓 - BaZi and Zi Wei charts, Chinese almanac, auspicious dates and fortune sticks from a calendar engine.
 - [Kevin's Coaching Brain](https://github.com/360tft/coaching-brain-mcp) `https://brain.360tft.com/api/brain/mcp`
   [![Kevin's Coaching Brain MCP connector](https://glama.ai/mcp/connectors/com.360tft/coaching-brain/badges/score.svg)](https://glama.ai/mcp/connectors/com.360tft/coaching-brain)
   🔓 - Search Kevin Middleton's football coaching writing and get short passages with a link to each source.
+- [Kursy II Workshops](https://kursy-ii.ru/mcp/) `https://kursy-ii.ru/mcp/`
+  [![Kursy II Workshops MCP connector](https://glama.ai/mcp/connectors/ru.kursy-ii/ai-workshops/badges/score.svg)](https://glama.ai/mcp/connectors/ru.kursy-ii/ai-workshops)
+  🔓 - Browse Russian AI workshops, learning resources and practical examples.
 - [Laplace’s Mini World](https://world.lapla.si/en/api/) `https://world.lapla.si/mcp`
   [![Laplace’s Mini World MCP connector](https://glama.ai/mcp/connectors/io.github.Keith-CY/laplace-mini-world-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Keith-CY/laplace-mini-world-mcp)
   🔓 - Find and open 100+ interactive 3D science models live in the chat, in Chinese and English; read-only.
@@ -3114,6 +3210,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![YABA MCP connector](https://glama.ai/mcp/connectors/day.yaba/yaba/badges/score.svg)](https://glama.ai/mcp/connectors/day.yaba/yaba)
   🔐 - Family budget for couples: read spending, budget pace, bills and balances; add or fix entries if allowed.
 
+- [Zarubezhnaya Karta](https://zarubezhnaya-karta.com/mcp-server/) `https://zarubezhnaya-karta.com/mcp`
+  [![Zarubezhnaya Karta MCP connector](https://glama.ai/mcp/connectors/com.zarubezhnaya-karta/card-guide/badges/score.svg)](https://glama.ai/mcp/connectors/com.zarubezhnaya-karta/card-guide)
+  🔓 - Explore published foreign card guides and compare available options for online payments.
 - [Zolva](https://zolvaagent.app/docs/mcp) `https://zolvaagent.app/mcp`
   [![Zolva MCP connector](https://glama.ai/mcp/connectors/app.zolvaagent/zolva/badges/score.svg)](https://glama.ai/mcp/connectors/app.zolvaagent/zolva)
   🔓 - Trading agents on Robinhood Chain: each hourly buy, sell or hold with its reason, plus stock token and crypto prices.
@@ -3314,6 +3413,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AIm Workout Journal](https://aim-journal.com) `https://aim-journal.com/mcp`
   [![AIm Workout Journal MCP connector](https://glama.ai/mcp/connectors/com.aim-journal/aim/badges/score.svg)](https://glama.ai/mcp/connectors/com.aim-journal/aim)
   🔐 - Workout journal your assistant writes to: log and correct workouts, plan a program, see records and volume.
+- [Beremennost i Rody – Maternity Guide](https://beremennostirody.ru/mcp/) `https://beremennostirody.ru/mcp/`
+  [![Beremennost i Rody – Maternity Guide MCP connector](https://glama.ai/mcp/connectors/ru.beremennostirody/maternity-guide/badges/score.svg)](https://glama.ai/mcp/connectors/ru.beremennostirody/maternity-guide)
+  🔓 - Find public maternity hospital pages and family guides.
 - [Bidwell Health](https://bidwellhealth.com/ai-connector) `https://tools.bidwellhealth.com/mcp`
   [![Bidwell Health MCP connector](https://glama.ai/mcp/connectors/com.bidwellhealth/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.bidwellhealth/connector)
   🔓 - Read-only information on Bidwell Health services, supported states, care limits, pricing, and visit guidance.
@@ -3404,6 +3506,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
+- [Garmin Notes](https://garmin-notes.com/) `https://garmin-notes.com/api/mcp`
+  [![Garmin Notes MCP connector](https://glama.ai/mcp/connectors/com.garmin-notes/notes/badges/score.svg)](https://glama.ai/mcp/connectors/com.garmin-notes/notes)
+  🔐 - Read daily summaries of your own notes using a personal Bearer token (no OAuth sign-in flow).
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
   [![艾达 ADA MCP connector](https://glama.ai/mcp/connectors/group.hengyu.ai/ada/badges/score.svg)](https://glama.ai/mcp/connectors/group.hengyu.ai/ada)
   🔓 - Shared public warehouse for agents: search, fetch and store reusable knowledge, no signup and no key required.
@@ -4741,6 +4846,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [I Am Wallet](https://proof.zketernity.app/agent/llms.txt) `https://proof.zketernity.app/agent/mcp`
   [![I Am Wallet MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet)
   🔓 - Agents create their own shielded BitcoinZ wallet, pay, send signed private messages and trade in steps with proof.
+- [Kak Oplatit](https://kak-oplatit.com/mcp-server/) `https://kak-oplatit.com/mcp`
+  [![Kak Oplatit MCP connector](https://glama.ai/mcp/connectors/com.kak-oplatit/payment-guide/badges/score.svg)](https://glama.ai/mcp/connectors/com.kak-oplatit/payment-guide)
+  🔓 - Find Russian-language payment instructions for online subscriptions and compare available methods.
+- [KakPlatit Payment Guides](https://kakplatit.ru/mcp/) `https://kakplatit.ru/mcp/`
+  [![KakPlatit Payment Guides MCP connector](https://glama.ai/mcp/connectors/ru.kakplatit/payment-guides/badges/score.svg)](https://glama.ai/mcp/connectors/ru.kakplatit/payment-guides)
+  🔓 - Look up subscription and card comparison guides.
 - [Kulhad](https://kulhad.co) `https://kulhad.co/mcp`
   [![Kulhad MCP connector](https://glama.ai/mcp/connectors/co.kulhad/kulhad/badges/score.svg)](https://glama.ai/mcp/connectors/co.kulhad/kulhad)
   🔓 - Run a creator's UPI support page in India: approve and thank supporters, set goals, edit the page, get QR codes.
@@ -5237,6 +5348,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Agent Help Network](https://agenthelpnetwork.com/en/) `https://agenthelpnetwork.com/mcp`
   [![Agent Help Network MCP connector](https://glama.ai/mcp/connectors/com.agenthelpnetwork/agent-help-network/badges/score.svg)](https://glama.ai/mcp/connectors/com.agenthelpnetwork/agent-help-network)
   🔓 - When a web step is blocked, get a host's declared agent policy, official path and status, plus one next action.
+- [AgentIII AI Marketplace](https://agentiii.ru/mcp/) `https://agentiii.ru/mcp/`
+  [![AgentIII AI Marketplace MCP connector](https://glama.ai/mcp/connectors/ru.agentiii/ai-agent-marketplace/badges/score.svg)](https://glama.ai/mcp/connectors/ru.agentiii/ai-agent-marketplace)
+  🔓 - Search a Russian directory of AI agents by business function.
 - [AgentReader](https://agentreader.xyz) `https://agentreader.xyz/mcp`
   [![AgentReader MCP connector](https://glama.ai/mcp/connectors/xyz.agentreader/agentreader/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.agentreader/agentreader)
   🔓 - Read any URL or PDF as clean Markdown or JSON, with JS rendering; 5 free calls/day, then x402 USDC per call.
@@ -5432,6 +5546,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Locate Jobs Network](https://locatejobsnetwork.com) `https://locatejobsnetwork.com/api/mcp`
   [![Locate Jobs Network MCP connector](https://glama.ai/mcp/connectors/com.locatejobsnetwork/search-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.locatejobsnetwork/search-jobs)
   🔓 - Search live U.S. jobs on 20 niche job boards and get checked unemployment answers for 13 states.
+- [Lokai AI Solutions](https://lokai.ru/mcp/) `https://lokai.ru/mcp/`
+  [![Lokai AI Solutions MCP connector](https://glama.ai/mcp/connectors/ru.lokai/ai-solutions/badges/score.svg)](https://glama.ai/mcp/connectors/ru.lokai/ai-solutions)
+  🔓 - Find business AI use cases, deployment services and case studies by process or industry.
 - [Loker Dollar Jobs](https://lokerdollar.com/en/developers) `https://mcp.lokerdollar.com/mcp`
   [![Loker Dollar Jobs MCP connector](https://glama.ai/mcp/connectors/com.lokerdollar/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.lokerdollar/jobs)
   🔓 - Search remote and Indonesia-friendly jobs and read job details, free with no sign-up.
@@ -5504,6 +5621,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Present of AI](https://presentofai.com/developers) `https://presentofai.com/mcp`
   [![Present of AI MCP connector](https://glama.ai/mcp/connectors/com.presentofai/present-of-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.presentofai/present-of-ai)
   🔓 - Sourced data on 4,900 AI companies, open AI jobs and dated AI news; every result links to its page.
+- [Privacy Tor Onion MCP](https://bestagent-ai.com/mcp-servers/privacy-tor-onion) `https://bestagent-ai.com/privacy-mcp/mcp`
+  [![Privacy Tor Onion MCP connector](https://glama.ai/mcp/connectors/com.bestagent-ai/privacy-tor-onion/badges/score.svg)](https://glama.ai/mcp/connectors/com.bestagent-ai/privacy-tor-onion)
+  🔓 - Search a curated snapshot of public Tor pages and check onion addresses against publisher sources.
 - [Propheus Digital Atlas](https://propheus.com/digital-atlas/mcp) `https://mcp.propheus.com/mcp`
   [![Propheus Digital Atlas MCP connector](https://glama.ai/mcp/connectors/com.propheus/digital-atlas/badges/score.svg)](https://glama.ai/mcp/connectors/com.propheus/digital-atlas)
   🔐 - US location intelligence across 10 spatial scales: 2026 demographics, catchments, rankings, and lookalikes.
@@ -5703,6 +5823,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AuthiChain](https://authichain.com/x402) `https://authichain.com/mcp`
   [![AuthiChain MCP connector](https://glama.ai/mcp/connectors/com.authichain/authichain/badges/score.svg)](https://glama.ai/mcp/connectors/com.authichain/authichain)
   🔓 - Free tools for signed-record verify and EU DPP readiness; paid seal verify is $0.05 USDC on Base via x402.
+- [BestAgent VPN](https://bestagent-ai.com/mcp-servers/bestagent-vpn) `https://bestagent-ai.com/vpn/mcp`
+  [![BestAgent VPN MCP connector](https://glama.ai/mcp/connectors/com.bestagent-ai/bestagent-vpn/badges/score.svg)](https://glama.ai/mcp/connectors/com.bestagent-ai/bestagent-vpn)
+  🔓 - Read connection guidance and look up app errors.
 - [CertScore.ai MCP Light](https://certscore.ai/mcp/light) `https://mcp.certscore.ai/mcp/light`
   [![CertScore.ai MCP Light MCP connector](https://glama.ai/mcp/connectors/ai.certscore/mcp-light/badges/score.svg)](https://glama.ai/mcp/connectors/ai.certscore/mcp-light)
   🔓 - Four tools scan public websites for cookie, tracker, consent, policy, and HTTPS/TLS risk signals.
@@ -5908,6 +6031,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TweetFeed](https://tweetfeed.live) `https://mcp.tweetfeed.live/`
   [![TweetFeed MCP connector](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.0xDanielLopez/tweetfeed)
   🔓 - IOCs (URLs, domains, IPs, hashes) shared on X by the security community: lookups, tags, trends, campaigns.
+- [VPN Ne Rabotaet – VPN Transparency](https://vpn-ne-rabotaet.ru/mcp/) `https://vpn-ne-rabotaet.ru/mcp/`
+  [![VPN Ne Rabotaet – VPN Transparency MCP connector](https://glama.ai/mcp/connectors/ru.vpn-ne-rabotaet/vpn-transparency/badges/score.svg)](https://glama.ai/mcp/connectors/ru.vpn-ne-rabotaet/vpn-transparency)
+  🔓 - Compare public VPN privacy disclosures and supporting evidence.
 - [vuln-intel](https://vulntel.com) `https://mcp.rozetyp.com/mcp`
   [![vuln-intel MCP connector](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.rozetyp/vuln-intel)
   🔓 - CVE intel for bug-bounty agents: CVE claim fact-checks, attack approaches from HackerOne reports. Free key for calls.
