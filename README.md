@@ -1122,6 +1122,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Manage Wix sites, business data, and bookings.
 
 ### 👤 <a name="crm"></a>CRM
+- [Allgas](https://www.allgas.ai) `https://mcp.allgas.ai/mcp`
+  [![Allgas MCP connector](https://glama.ai/mcp/connectors/ai.allgas/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.allgas/mcp)
+  🔐 - Set up AI voice and chat agents, review calls, and manage CRM records and inbox from your assistant.
 - [Atimeüs](https://www.atimeus.com/fonctionnalites-erp/ia-et-serveur-mcp) `https://atimeus.app/mcp`
   [![Atimeüs MCP connector](https://glama.ai/mcp/connectors/com.atimeus/atimeus/badges/score.svg)](https://glama.ai/mcp/connectors/com.atimeus/atimeus)
   🔐 - ERP for IT services firms: search records, run indicators, manage timesheets and update data.
