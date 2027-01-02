@@ -1151,6 +1151,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Manage bookings, customers, memberships, loyalty, invoices, and WhatsApp messaging; API key or OAuth for calls.
 - [HubSpot](https://hubspot.com) `https://mcp.hubspot.com/anthropic`
   🔐 - Query and update HubSpot CRM contacts, companies, and deals.
+- [Mochi](https://themochi.app/mcp) `https://mcp.themochi.app/mcp`
+  [![Mochi MCP connector](https://glama.ai/mcp/connectors/app.themochi/mochi/badges/score.svg)](https://glama.ai/mcp/connectors/app.themochi/mochi)
+  🔐 - Answer your Instagram, WhatsApp, Messenger and Telegram DMs: find chats, draft replies, follow up, automate.
 - [Oria CRM](https://realoria.com/crm/mcp) `https://realoria.com/api/mcp`
   [![Oria CRM MCP connector](https://glama.ai/mcp/connectors/com.realoria/crm/badges/score.svg)](https://glama.ai/mcp/connectors/com.realoria/crm)
   🔐 - Read pipeline, contacts, properties, viewings and auctions for a Romanian real-estate agency's CRM.
