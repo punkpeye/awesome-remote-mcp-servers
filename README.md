@@ -2222,6 +2222,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 💰 <a name="finance"></a>Finance
 
+
+- [FreeBerg Market Data](https://freeberg.clearpath-solutions.pt/?utm_source=awesome-remote-mcp-servers&utm_medium=referral&utm_campaign=launch2027) `https://freeberg.clearpath-solutions.pt/mcp`
+  [![FreeBerg Market Data MCP connector](https://glama.ai/mcp/connectors/io.github.clearpath-solutions/freeberg/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.clearpath-solutions/freeberg)
+  🔑 - Commodity forward curves, term structures and price history for AI agents: 55 curves, 160+ contracts across energy, metals, grains, power, FX, rates and equities; API key via Authorization header.
 - [0s and 1s CIS](https://0sand1s.co.uk/developers) `https://0sand1s.co.uk/mcp`
   [![0s and 1s CIS MCP connector](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.0sand1s/cis)
   🔓 - UK CIS calculators: deductions, filing deadlines, late return penalties, gross payment test and verification.
