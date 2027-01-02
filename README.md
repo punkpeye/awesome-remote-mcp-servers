@@ -3411,6 +3411,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
 
+- [Ashby Jobs Scraper & Global Careers](https://apify.com/spiky_closet/ashby-jobs-scraper) `https://spiky-closet--ashby-jobs-scraper.apify.actor/mcp`
+  [![Ashby Jobs Scraper MCP connector](https://glama.ai/mcp/connectors/io.github.yun87457-web/ashby-jobs-scraper-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yun87457-web/ashby-jobs-scraper-mcp)
+  🔑 - Search 66K+ live jobs across 3,771 Ashby boards (2h refresh) with dual-layer USD salaries, OpenAI Hybrid accuracy, applicationForm questions, recursive `/teams` & `/departments`, `?ashby_jid=`, 614 YC startups, official LinkedIn/SEC metadata, and Cross-ATS fallback.
+
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
