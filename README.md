@@ -1577,6 +1577,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Runs accessibility, contrast and design-token audits on any URL and files QA issues in OverlayQA.
 - [PartReel](https://partreel.com) `https://mcp.partreel.com/mcp`
   🔓 - Search and fetch 21k+ verified KiCad parts with symbol, footprint and 3D model for PCB design; CC-BY-4.0.
+- [PayOnceKit](https://kit-mcp.xiaomidi.fun/) `https://kit-mcp.xiaomidi.fun/mcp`
+  [![PayOnceKit MCP connector](https://glama.ai/mcp/connectors/io.github.LiuZhiXiong/payoncekit-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LiuZhiXiong/payoncekit-mcp)
+  🔓 - Generate WebCrypto ECDSA P-256 demo license keys, compare MoR fees, and scaffold Cloudflare PWA security headers.
 - [PCBEditor](https://pcbeditor.com/mcp) `https://mcp.pcbeditor.com/mcp`
   [![PCBEditor MCP connector](https://glama.ai/mcp/connectors/com.pcbeditor/pcbeditor/badges/score.svg)](https://glama.ai/mcp/connectors/com.pcbeditor/pcbeditor)
   🔐 - Design, route, design-rule check and export manufacturable PCBs (Gerber, KiCad) from a plain-language description.
