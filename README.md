@@ -1052,6 +1052,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ginta](https://ginta.app/website-builder-mcp/) `https://ginta.app/mcp`
   [![Ginta MCP connector](https://glama.ai/mcp/connectors/app.ginta/ginta/badges/score.svg)](https://glama.ai/mcp/connectors/app.ginta/ginta)
   🔐 - Build, publish and edit hosted websites with working forms, menus, bookings, blogs and an owner admin.
+- [GoBloom](https://gobloom.me/connector) `https://mcp.gobloom.me/mcp`
+  [![GoBloom MCP connector](https://glama.ai/mcp/connectors/io.github.gobloom-me/gobloom/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gobloom-me/gobloom)
+  🔐 - Build, design, check and publish hosted websites with pages, blogs, forms, custom domains and version rollback.
 - [GoodBarber](https://www.goodbarber.com/mcp/) `https://mcp.goodbarber.dev/mcp/sse`
   [![GoodBarber MCP connector](https://glama.ai/mcp/connectors/dev.goodbarber/goodbarber-public-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.goodbarber/goodbarber-public-mcp)
   🔐 - Manage a GoodBarber no-code app: content, push notifications, shop orders, members, and analytics.
