@@ -495,6 +495,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Director's Lookbook](https://directorslookbook.app) `https://lookbook-mcp.riverroadlabs.workers.dev/mcp`
   [![Director's Lookbook MCP connector](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.qxxx5vyd77-byte/directors-lookbook)
   🔓 - 670+ named visual and music styles: deal a look for a feeling, get paste-ready image, video and Suno prompts.
+- [Drape Dossier](https://drapedossier.com/mcp) `https://drapedossier.com/mcp`
+  [![Drape Dossier MCP connector](https://glama.ai/mcp/connectors/com.feraldaemon.drapedossier/color-verdict/badges/score.svg)](https://glama.ai/mcp/connectors/com.feraldaemon.drapedossier/color-verdict)
+  🔓 - Check a hex colour against the 12-season colour system: match, near, avoid, nearest shade, shift.
 - [Figma](https://figma.com) `https://mcp.figma.com/mcp`
   [![Figma MCP connector](https://glama.ai/mcp/connectors/com.figma.mcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.figma.mcp/mcp)
   🔐 - Read Figma files and turn frames and components into code.
