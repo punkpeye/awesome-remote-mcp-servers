@@ -4850,6 +4850,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leemu](https://leemu.io/claude-integration) `https://app.leemu.io/api/mcp`
   [![Leemu MCP connector](https://glama.ai/mcp/connectors/io.leemu/okr/badges/score.svg)](https://glama.ai/mcp/connectors/io.leemu/okr)
   🔐 - Read OKRs, submit key-result check-ins, find at-risk goals, and generate progress reports.
+- [LocalGuard x402](https://localguard.psyverse.fun) `https://localguard.psyverse.fun/mcp`
+  [![LocalGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/localguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/localguard-x402)
+  🔓 - Zero-dependency `*.localhost` subdomain isolation, `0.0.0.0` DNS-rebinding & cookie-jar firewall (`LOC-01..LOC-10`), and Host-locked Caddy/Nginx/Node proxy generator.
 - [Linear](https://linear.app) `https://mcp.linear.app/mcp`
   [![Linear MCP connector](https://glama.ai/mcp/connectors/app.linear/linear/badges/score.svg)](https://glama.ai/mcp/connectors/app.linear/linear)
   🔐 - Manage Linear issues, projects, and cycles.
