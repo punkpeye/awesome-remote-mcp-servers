@@ -6732,6 +6732,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Nunify](https://www.nunify.com) `https://app.nunify.com/mcp`
   [![Nunify MCP connector](https://glama.ai/mcp/connectors/com.nunify.app/nunify/badges/score.svg)](https://glama.ai/mcp/connectors/com.nunify.app/nunify)
   🔐 - Connects AI assistants to Nunify for event-data retrieval and event-management operations through MCP.
+- [Offbay](https://offbay.pl/en/mcp) `https://offbay.pl/api/mcp`
+  🔓 - Leave & PTO management with GDPR Art. 9 / ADA sick-leave masking: zero-auth working-day and Polish 2026 seniority calculators, plus Bearer PAT-authenticated team calendar, leave balances, requests, and manager approvals.
 - [Offpeak](https://offpeak.fyi) `https://offpeak.fyi/mcp`
   [![Offpeak MCP connector](https://glama.ai/mcp/connectors/io.github.vicentesurraco/offpeak/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.vicentesurraco/offpeak)
   🔓 - Search US jobs by driving commute, pay and seniority; optional OAuth sign-in saves jobs and searches.
