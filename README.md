@@ -1624,6 +1624,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Review Times](https://reviewtimes.fyi) `https://reviewtimes.fyi/mcp`
   [![Review Times MCP connector](https://glama.ai/mcp/connectors/fyi.reviewtimes/review-times/badges/score.svg)](https://glama.ai/mcp/connectors/fyi.reviewtimes/review-times)
   🔓 - Live review times for AI app, connector and plugin stores: ChatGPT, Claude, Muse, Grok, Cursor and more.
+- [Revy ASO](https://revy-aso.revyaso.workers.dev/) `https://revy-aso.revyaso.workers.dev/mcp`
+  [![Revy ASO MCP connector](https://glama.ai/mcp/connectors/dev.workers.revyaso.revy-aso/revy-aso/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.revyaso.revy-aso/revy-aso)
+  🔓 - App Store reviews, pain-point insights and keyword ranks for any storefront; free keyless trial, no Apple key.
 - [Routebase](https://routebase.dev/mcp-server/) `https://mcp.routebase.dev`
   [![Routebase MCP connector](https://glama.ai/mcp/connectors/dev.routebase.mcp/routebase/badges/score.svg)](https://glama.ai/mcp/connectors/dev.routebase.mcp/routebase)
   🔐 - Design, mock, test, document and monitor your APIs from one living OpenAPI spec.
