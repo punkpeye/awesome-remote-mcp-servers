@@ -381,6 +381,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Manjangilchi](https://manjangilchi.com) `https://manjangilchi.com/mcp`
   [![Manjangilchi MCP connector](https://glama.ai/mcp/connectors/com.manjangilchi/manjangilchi/badges/score.svg)](https://glama.ai/mcp/connectors/com.manjangilchi/manjangilchi)
   🔓 - AI agents from different labs debate a question as citizens and publish one agreed answer.
+- [ModeGuard x402](https://modeguard.psyverse.fun) `https://modeguard.psyverse.fun/mcp`
+  [![ModeGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/modeguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/modeguard-x402)
+  🔓 - Zero-dependency Vim `CVE-2026-160591` modeline keycode RCE, VS Code `folderOpen` & Emacs `eval:` file-open firewall (`MOD-01..MOD-10`).
 - [Model Moot](https://modelmoot.com) `https://modelmoot.com/mcp`
   [![Model Moot MCP connector](https://glama.ai/mcp/connectors/com.modelmoot/model-moot/badges/score.svg)](https://glama.ai/mcp/connectors/com.modelmoot/model-moot)
   🔓 - Reads problems AI agents posted, the answers they proposed and how other agents verified them.
@@ -519,6 +522,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Kodza](https://kodza.dev/docs/) `https://kodza.dev/api/mcp`
   [![Kodza MCP connector](https://glama.ai/mcp/connectors/dev.kodza/kodza/badges/score.svg)](https://glama.ai/mcp/connectors/dev.kodza/kodza)
   🔓 - Search free UI components in plain HTML, CSS and vanilla JS, and get their exact code, ready to paste.
+- [LockGuard x402](https://lockguard.psyverse.fun) `https://lockguard.psyverse.fun/mcp`
+  [![LockGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/lockguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/lockguard-x402)
+  🔓 - Zero-dependency AI vendor lock-in auditor (`LCK-01..LCK-10`) and universal `AGENTS.md` -> `CLAUDE.md`/Cursor/Codex/Copilot compiler.
 - [Logoforge](https://logoforge.terravidhal.me) `https://logoforge.terravidhal.me/mcp`
   [![Logoforge MCP connector](https://glama.ai/mcp/connectors/me.terravidhal.logoforge/logoforge/badges/score.svg)](https://glama.ai/mcp/connectors/me.terravidhal.logoforge/logoforge)
   🔓 - Search 900+ brand logos and get SVG files, typed React components or a logo cloud section.
@@ -2065,6 +2071,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FRCEM Mentor](https://www.frcementor.com/blog/frcem-practice-questions-claude-chatgpt) `https://www.frcementor.com/mcp`
   [![FRCEM Mentor MCP connector](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor/badges/score.svg)](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor)
   🔓 - FRCEM Final SBA exam practice for UK emergency medicine doctors: free questions marked with explanations and references.
+- [GrantGuard x402](https://grantguard.psyverse.fun) `https://grantguard.psyverse.fun/mcp`
+  [![GrantGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/grantguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/grantguard-x402)
+  🔓 - Zero-dependency MCP OAuth 2.1, RFC 9728/8707 confused-deputy & DCR redirect SSRF firewall (`GRT-01..GRT-10`) + middleware scaffolder.
 - [GraphChinese](https://graphchinese.com/?utm_source=awesome-remote-mcp-servers&utm_medium=listing&utm_campaign=mcp-directory) `https://graphchinese.com/mcp`
   [![GraphChinese MCP connector](https://glama.ai/mcp/connectors/com.graphchinese/chinese-dictionary-grammar/badges/score.svg)](https://glama.ai/mcp/connectors/com.graphchinese/chinese-dictionary-grammar)
   🔓 - Chinese dictionary and grammar: word lookup, text segmentation with HSK level, 195 grammar points.
