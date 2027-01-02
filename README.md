@@ -1032,6 +1032,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [btlabs Core](https://btlabs.dev) `https://btlabs.dev/api/mcp`
   [![btlabs Core MCP connector](https://glama.ai/mcp/connectors/dev.btlabs/core/badges/score.svg)](https://glama.ai/mcp/connectors/dev.btlabs/core)
   🔐 - Manage a btlabs Core site: pages, posts, media, menus, redirects and AI-discovery settings.
+- [Coho](https://coho-cms.com/mcp/) `https://mcp.coho-cms.com/mcp`
+  [![Coho MCP connector](https://glama.ai/mcp/connectors/com.coho-cms/coho/badges/score.svg)](https://glama.ai/mcp/connectors/com.coho-cms/coho)
+  🔐 - Read content, draft on branches, review diffs, and merge, release, or roll back in Coho, a headless CMS.
 - [Contentful](https://contentful.com) `https://mcp.contentful.com/mcp`
   🔑 - Manage Contentful entries, assets, and content models.
 - [Convika](https://convika.com) `https://mcp.convika.com/mcp`
