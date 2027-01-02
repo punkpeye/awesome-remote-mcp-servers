@@ -3413,6 +3413,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
+- [Zusaga](https://zusaga.com/mcp) `https://app.zusaga.com/api/mcp`
+  [![Zusaga MCP connector](https://glama.ai/mcp/connectors/com.zusaga/career-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.zusaga/career-mcp)
+  🔐 - Score and tailor CVs, write cover letters and track jobs by the rules of eight countries in your Zusaga account.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
