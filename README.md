@@ -1249,6 +1249,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgentoolRank](https://agentoolrank.com/agents) `https://agentoolrank.com/api/mcp`
   [![AgentoolRank MCP connector](https://glama.ai/mcp/connectors/com.agentoolrank/agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentoolrank/agent-tools)
   🔓 - Search and compare open-source AI agent tools ranked by live GitHub activity, and list new ones.
+- [AgentSEO Guard](https://agentseo.locafact.com) `https://agentseo.locafact.com/mcp`
+  [![AgentSEO Guard MCP connector](https://glama.ai/mcp/connectors/io.github.applecore2002-sketch/agentseo-guard-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.applecore2002-sketch/agentseo-guard-mcp)
+  🔓 - Audit static HTML for SEO and GEO metadata defects and emit reviewable Git patches with inverse revert diffs.
 - [AgentTask Atlas](https://agenttaskatlas.com/mcp) `https://agenttaskatlas.com/api/mcp`
   [![AgentTask Atlas MCP connector](https://glama.ai/mcp/connectors/com.agenttaskatlas/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.agenttaskatlas/catalog)
   🔓 - Search a curated catalog of MCP servers and Agent Skills by dev task, with install steps and practical verdicts.
