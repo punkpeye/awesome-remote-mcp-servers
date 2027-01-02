@@ -6316,6 +6316,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [localization.one](https://localization.one/mcp/) `https://api.localization.one/mcp`
   [![localization.one MCP connector](https://glama.ai/mcp/connectors/one.localization.api/localizationone/badges/score.svg)](https://glama.ai/mcp/connectors/one.localization.api/localizationone)
   🔐 - Localize apps: create projects, add languages, import i18n files, add strings and export AI translations.
+[MachineTranslation.com MCP by Tomedes](https://www.machinetranslation.com) `https://www.machinetranslation.com/mcp`
+[![MachineTranslation.com MCP by Tomedes connector](https://glama.ai/mcp/connectors/com.machinetranslation/machine-translationcom-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.machinetranslation/machine-translationcom-mcp)
+🔐 - SMART multi-model consensus translation for AI chats, by Tomedes.
 - [mazdek AI](https://mazdek.ai) `https://api.mazdek.ai/api/mcp`
   [![mazdek AI MCP connector](https://glama.ai/mcp/connectors/ai.mazdek/mazdek-ai/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mazdek/mazdek-ai)
   🔐 - Kurdish language tools: translate 250+ languages, spell and grammar check, transliterate Sorani, transcribe audio.
