@@ -4894,6 +4894,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pizza Developer](https://pizzadeveloper.com) `https://pizzadeveloper.com/api/mcp`
   [![Pizza Developer MCP connector](https://glama.ai/mcp/connectors/com.pizzadeveloper/pizzadeveloper/badges/score.svg)](https://glama.ai/mcp/connectors/com.pizzadeveloper/pizzadeveloper)
   🔐 - Work management for AI agents: plan Ideas, Batches and Works, keep context, ship Deliveries.
+- [PokerAgile](https://pokeragile.com) `https://salles.pokeragile.com/mcp`
+  [![PokerAgile MCP connector](https://glama.ai/mcp/connectors/io.github.florianmousseau/pokeragile/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.florianmousseau/pokeragile)
+  🔓 - Planning poker rooms an AI assistant joins and votes in, its card hidden until the reveal.
 - [Stellary](https://stellary.co) `https://api.stellary.co/mcp`
   [![Stellary MCP connector](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Anymfah/stellary-project-management)
   🔐 - Project boards, a cockpit and governed agent missions.
