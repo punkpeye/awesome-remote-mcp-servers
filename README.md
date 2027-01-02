@@ -1612,6 +1612,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Razi Tools](https://www.razi.pro/developer) `https://www.razi.pro/api/mcp`
   [![Razi Tools MCP connector](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.razikallayi/razi-tools)
   🔓 - File and text tools: merge, split and compress PDFs, OCR, image compression, QR codes and JWTs.
+- [RedMachine product information](https://redmachine.dev) `https://redmachine.dev/mcp`
+  [![RedMachine product information MCP connector](https://glama.ai/mcp/connectors/dev.redmachine/product-info/badges/score.svg)](https://glama.ai/mcp/connectors/dev.redmachine/product-info)
+  🔓 - Ask about RedMachine, the tool that makes sure your tests catch mistakes in the lines you changed.
 - [RelayDesk](https://getrelaydesk.space) `https://relay-desk-mjq6.vercel.app/mcp`
   [![RelayDesk MCP connector](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Lakshay-24/relaydesk)
   🔐 - Operate explicitly paired computers, servers and VMs: files, commands, logs and troubleshooting.
