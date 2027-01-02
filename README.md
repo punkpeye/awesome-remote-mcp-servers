@@ -771,6 +771,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [kad.dev](https://kad.dev) `https://kad.dev/mcp`
   [![kad.dev MCP connector](https://glama.ai/mcp/connectors/dev.kad/kaddev/badges/score.svg)](https://glama.ai/mcp/connectors/dev.kad/kaddev)
   🔐 - Deploy and run web apps from an agent: live URL per commit, managed Postgres, S3 storage, logs, rollback.
+- [LiquidForest](https://liquidforest.com/mcp) `https://mcp.liquidforest.com/mcp`
+  [![LiquidForest MCP connector](https://glama.ai/mcp/connectors/com.liquidforest/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.liquidforest/mcp)
+  🔐 - Launch, stream, run commands on, and manage Windows 11 and Linux GPU, CPU, and headless Cloud PCs billed per minute.
 - [Lium](https://docs.lium.io/developers/mcp) `https://docs.lium.io/mcp`
   [![Lium MCP connector](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Datura-ai/lium-docs)
   🔓 - Search and read the docs of Lium, a GPU rental marketplace: rent GPU pods by the second via CLI, SDK or REST API.
