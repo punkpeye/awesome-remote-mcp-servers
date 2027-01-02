@@ -5068,6 +5068,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Leadbase](https://www.leadbase.io) `https://www.leadbase.io/api/mcp`
   [![Leadbase MCP connector](https://glama.ai/mcp/connectors/io.leadbase/leadbase/badges/score.svg)](https://glama.ai/mcp/connectors/io.leadbase/leadbase)
   🔐 - Find qualified B2B leads, research DACH companies and enrich contacts with sources in editable sheets.
+- [LeadContactInfo](https://leadcontactinfo.com/mcp) `https://app.leadcontactinfo.com/api/mcp`
+  [![LeadContactInfo MCP connector](https://glama.ai/mcp/connectors/com.leadcontactinfo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.leadcontactinfo/mcp)
+  🔐 - Find unlimited verified B2B work emails, direct phone numbers, and targeted company lead lists.
 - [Linkedcamp](https://www.linkedcamp.com/mcp) `https://mcp.linkedcamp.com/mcp`
   [![Linkedcamp MCP connector](https://glama.ai/mcp/connectors/com.linkedcamp.mcp/linked-camp/badges/score.svg)](https://glama.ai/mcp/connectors/com.linkedcamp.mcp/linked-camp)
   🔐 - LinkedIn and email outreach for lead gen agencies: campaigns, unified inbox, leads and analytics.
