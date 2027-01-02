@@ -5694,6 +5694,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [1Profile](https://1profile.com/mcp) `https://lluoavnspwejosiuqymg.supabase.co/functions/v1/mcp-server`
   [![1Profile MCP connector](https://glama.ai/mcp/connectors/com.1profile/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.1profile/mcp)
   🔐 - Read verified identity and profiles, manage OAuth apps, and run ID and phone verification for your users.
+- [2AML Wallet Screening](https://2aml.com/mcp) `https://back.2aml.com/mcp`
+  [![2AML Wallet Screening MCP connector](https://glama.ai/mcp/connectors/com.2aml.back/2aml-crypto-aml-and-gas-infrastructure/badges/score.svg)](https://glama.ai/mcp/connectors/com.2aml.back/2aml-crypto-aml-and-gas-infrastructure)
+  🔐 - Screen crypto wallets across TRON, Ethereum, BNB Chain, and Bitcoin via Elliptic or BitOK and retrieve PDF risk reports.
 - [AEGIS Events](https://console.int-tech.solutions/docs) `https://mcp.int-tech.solutions`
   [![AEGIS Events MCP connector](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events/badges/score.svg)](https://glama.ai/mcp/connectors/solutions.int-tech.mcp/aegis-events)
   🔐 - Search security events from the news by place, point and radius, category and date.
