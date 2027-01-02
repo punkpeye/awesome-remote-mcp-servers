@@ -4673,6 +4673,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Soundza](https://soundza.com/developers) `https://mcp.soundza.com/mcp/oauth`
   [![Soundza MCP connector](https://glama.ai/mcp/connectors/com.soundza/soundza/badges/score.svg)](https://glama.ai/mcp/connectors/com.soundza/soundza)
   🔐 - Search and download free sound effects, music and ambience, with rich metadata and previews.
+- [SoupUp Green Screen](https://greenscreen.soupup.ai) `https://greenscreen.soupup.ai/mcp`
+  [![SoupUp Green Screen MCP connector](https://glama.ai/mcp/connectors/io.github.weardo/soupup-greenscreen-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.weardo/soupup-greenscreen-mcp)
+  🔓 - Search and fetch pixel-verified chroma key green screen MP4 clips for video editing workflows.
+- [SoupUp SFX](https://sfx.soupup.ai) `https://sfx.soupup.ai/mcp`
+  [![SoupUp SFX MCP connector](https://glama.ai/mcp/connectors/io.github.weardo/soupup-sfx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.weardo/soupup-sfx-mcp)
+  🔓 - Search and retrieve curated sound effects and meme audio clips for short-form video production.
+- [SoupUp Whisper](https://whisper.soupup.ai) `https://whisper.soupup.ai/mcp`
+  [![SoupUp Whisper MCP connector](https://glama.ai/mcp/connectors/io.github.weardo/soupup-whisper-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.weardo/soupup-whisper-mcp)
+  🔓 - Transcribe audio and video into word-level SRT/VTT captions, chapters, and viral hooks.
 - [StudioSphere Pulse](https://pulse.studiosphere.space) `https://mcp.studiosphere.space/mcp`
   [![StudioSphere Pulse MCP connector](https://glama.ai/mcp/connectors/space.studiosphere/pulse/badges/score.svg)](https://glama.ai/mcp/connectors/space.studiosphere/pulse)
   🔓 - Audio analysis for authorized public URLs: BPM, musical key, and waveform peaks.
@@ -5605,6 +5614,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Sourcey](https://sourcey.com) `https://mcp.sourcey.com/mcp`
   [![Sourcey MCP connector](https://glama.ai/mcp/connectors/com.sourcey/sourcey/badges/score.svg)](https://glama.ai/mcp/connectors/com.sourcey/sourcey)
   🔓 - Search and compare startup credits and offers, inspect their evidence, and read Agent Readiness grades.
+- [SoupUp Markdown](https://md.soupup.ai) `https://md.soupup.ai/mcp`
+  [![SoupUp Markdown MCP connector](https://glama.ai/mcp/connectors/io.github.weardo/soupup-md-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.weardo/soupup-md-mcp)
+  🔓 - Convert any webpage URL into clean LLM-ready Markdown, structured metadata, and RAG chunks.
 - [StatOrigin](https://statorigin.org) `https://statorigin.org/mcp`
   [![StatOrigin MCP connector](https://glama.ai/mcp/connectors/org.statorigin/statorigin/badges/score.svg)](https://glama.ai/mcp/connectors/org.statorigin/statorigin)
   🔓 - Verified industry statistics: search indicators, fetch values with publisher, report and source quote.
