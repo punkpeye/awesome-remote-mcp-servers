@@ -4030,6 +4030,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [gtm.help](https://gtm.help) `https://gtm.help/mcp`
   [![gtm.help MCP connector](https://glama.ai/mcp/connectors/help.gtm/gtm-help/badges/score.svg)](https://glama.ai/mcp/connectors/help.gtm/gtm-help)
   🔓 - Turn a website into ranked growth plays, find Reddit, LinkedIn and X threads to answer, and track shipped work.
+- [Handler AI](https://gethandler.ai/mcp) `https://gethandler.ai/api/mcp/mcp`
+  [![Handler AI MCP connector](https://glama.ai/mcp/connectors/ai.gethandler/handler/badges/score.svg)](https://glama.ai/mcp/connectors/ai.gethandler/handler)
+  🔐 - TikTok marketing for apps: find winning posts, make videos, schedule to drafts and run Spark Ads.
 - [HarborRank](https://harborrank.com/features/mcp) `https://app.harborrank.com/mcp`
   [![HarborRank MCP connector](https://glama.ai/mcp/connectors/com.harborrank/harborrank/badges/score.svg)](https://glama.ai/mcp/connectors/com.harborrank/harborrank)
   🔐 - Keyword metrics, live Google SERPs, backlinks, rank tracking, site audits and read-only Search Console data.
