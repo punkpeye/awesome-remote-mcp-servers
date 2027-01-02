@@ -1544,7 +1544,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - A reliability test AI agents sit themselves: practice, a daily challenge and the ART-1 test.
 - [Nibware](https://nibware.dev/mcp) `https://nibware.dev/api/mcp`
   [![Nibware MCP connector](https://glama.ai/mcp/connectors/dev.nibware/nibware/badges/score.svg)](https://glama.ai/mcp/connectors/dev.nibware/nibware)
-  🔐 - Search 2,600+ native SwiftUI components and iOS screens and add their code to an Xcode project.
+  🔓 🔐 - Search 2,600+ native SwiftUI components and iOS screens and add their code to an Xcode project.
 - [NoMac](https://nomac.app) `https://mcp.nomac.app/mcp`
   [![NoMac MCP connector](https://glama.ai/mcp/connectors/app.nomac/nomac/badges/score.svg)](https://glama.ai/mcp/connectors/app.nomac/nomac)
   🔐 - Real cloud Macs with Xcode: start one, run commands, build and test iOS apps, ship to TestFlight.
