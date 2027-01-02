@@ -3386,12 +3386,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Psychologie & Sérénité](https://psychologieetserenite.com/?via=awesome-remote-mcp-servers) `https://psychologieetserenite.com/mcp`
   [![Psychologie & Sérénité MCP connector](https://glama.ai/mcp/connectors/com.psychologieetserenite/catalogue/badges/score.svg)](https://glama.ai/mcp/connectors/com.psychologieetserenite/catalogue)
   🔓 - Read-only catalogue of psychology tests, books, articles and services, with EUR prices and purchase links (FR/EN).
+- [RafaNest](https://rafanest.com) `https://rafanest.com/api/mcp`
+  [![RafaNest MCP connector](https://glama.ai/mcp/connectors/com.rafanest/clinic-booking/badges/score.svg)](https://glama.ai/mcp/connectors/com.rafanest/clinic-booking)
+  🔓 - Find a US clinic, read its services and open times, and book a visit confirmed by an emailed one-time code.
 - [Reps: Gym Workout Log (repsworkout.com)](https://repsworkout.com/connect?utm_source=awesome-remote) `https://api.repsworkout.com/mcp`
   [![Reps MCP connector](https://glama.ai/mcp/connectors/com.repsworkout/reps/badges/score.svg)](https://glama.ai/mcp/connectors/com.repsworkout/reps)
   🔐 - Read your gym log (workouts, PRs, lift progress, routines, plan) and save routines and plans you approve.
 - [Splyt](https://splyt.fit/developers) `https://splyt.fit/mcp`
   [![Splyt MCP connector](https://glama.ai/mcp/connectors/fit.splyt/splyt/badges/score.svg)](https://glama.ai/mcp/connectors/fit.splyt/splyt)
   🔐 - Read your own Splyt workouts, personal records, training plan, habits and sleep (read-only).
+- [Tipulim](https://tipulim.app) `https://tipulim.app/api/mcp`
+  [![Tipulim MCP connector](https://glama.ai/mcp/connectors/app.tipulim/clinic-booking/badges/score.svg)](https://glama.ai/mcp/connectors/app.tipulim/clinic-booking)
+  🔓 - Find a clinic in Israel, read its treatments and free hours, and book a visit confirmed by a one-time code.
 - [Trainzilla](https://trainzilla.app/solutions/ai-agent) `https://api.tzilla.live/mcp`
   [![Trainzilla MCP connector](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Trainzilla/trainzilla-mcp)
   🔐 - For personal trainers: manage clients, workout and diet plans, check-ins, habits, sessions and billing.
