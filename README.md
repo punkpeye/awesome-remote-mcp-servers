@@ -877,6 +877,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Emitd](https://emitd.com) `https://mcp.emitd.com/mcp`
   [![Emitd MCP connector](https://glama.ai/mcp/connectors/com.emitd/emitd/badges/score.svg)](https://glama.ai/mcp/connectors/com.emitd/emitd)
   🔓 - Transactional email, message activity, templates, contacts, automations, and inbound mail for AI agents.
+- [Envelane](https://envelane.com/mcp-email-server) `https://api.envelane.dev/v1/mcp`
+  [![Envelane MCP connector](https://glama.ai/mcp/connectors/com.envelane/email/badges/score.svg)](https://glama.ai/mcp/connectors/com.envelane/email)
+  🔐 - Read, search, triage, and reply to team mailboxes or guarded AI agent inboxes with send limits and human approvals.
 - [ErzyCall](https://app.erzycall.com/docs/mcp) `https://app.erzycall.com/api/mcp`
   [![ErzyCall MCP connector](https://glama.ai/mcp/connectors/com.erzycall.app/erzy-call/badges/score.svg)](https://glama.ai/mcp/connectors/com.erzycall.app/erzy-call)
   🔐 - Make and take real phone calls.
