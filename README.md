@@ -6170,6 +6170,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Xtracticle MCP connector](https://glama.ai/mcp/connectors/com.xtracticle/xtracticle/badges/score.svg)](https://glama.ai/mcp/connectors/com.xtracticle/xtracticle)
   🔓 - Reads public X (Twitter) posts, threads and long-form X Articles as clean Markdown.
 - [Zebu Data - X (Twitter), YouTube & TikTok Data](https://apify.com/delicious_zebu) `https://mcp.apify.com/?tools=delicious_zebu/ultimate-x-twitter-advanced-search-scraper,delicious_zebu/advanced-x-twitter-profile-scraper,delicious_zebu/x-global-trending-scraper,delicious_zebu/youtube-video-scraper-by-keyword,delicious_zebu/youtube-video-data-scraper,delicious_zebu/youtube-comments-replies-scraper,delicious_zebu/tiktok-video-comment-scraper`
+- [YouTube MCP (@mcp_youtube_bot)](https://mcpize.com/mcp/mcp-youtube-bot) `https://mcp-youtube-bot.mcpize.run`
+  🔐 - 23 YouTube & Telegram MCP tools (5 instant Zero-OAuth transcripts, SEO/tag audit, HD thumbnails, channel RSS & public search + 18 Shorts/video upload & daily scheduling tools).
   [![Zebu Data - X (Twitter), YouTube & TikTok Data MCP connector](https://glama.ai/mcp/connectors/io.github.zebudata/social-video-data/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zebudata/social-video-data)
   🔐 - X (Twitter) search, profiles and trends, YouTube search, video stats and comments, TikTok comments.
 
