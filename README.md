@@ -4616,6 +4616,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Noiz AI](https://developers.noiz.ai/guides/voice-mcp) `https://noiz.ai/v1/mcp`
   [![Noiz AI MCP connector](https://glama.ai/mcp/connectors/io.github.NoizAI/noiz/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.NoizAI/noiz)
   🔐 - Synthesize expressive speech with inline emotion tags, 3-second voice cloning, sound effects, and audio transcription.
+- [OpenClips](https://openclips.ai/mcp) `https://mcp.openclips.ai`
+  [![OpenClips MCP connector](https://glama.ai/mcp/connectors/io.github.openclips/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.openclips/mcp)
+  🔐 - Make AI videos and images from a prompt or a photo, check what they cost, and pay for each one with credits.
 - [Phoenix Labs](https://phoenixlabs.space/developers) `https://api.phoenixlabs.space/mcp`
   [![Phoenix Labs MCP connector](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs)
   🔐 - Restore old video and turn stills into clips with sound; you approve a spending limit, top-ups by card or USDC.
