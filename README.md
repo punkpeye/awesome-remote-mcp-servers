@@ -5123,6 +5123,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AgingResearch.News](https://agingresearch.news/connect) `https://agingresearch.news/api/mcp`
   [![AgingResearch.News MCP connector](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news)
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
+- [BioLab.run VarSearch](https://varsearch.biolab.run/resources/mcp/) `https://varsearch.biolab.run/mcp/`
+  [![BioLab.run VarSearch MCP connector](https://glama.ai/mcp/connectors/run.biolab.varsearch/variant-search/badges/score.svg)](https://glama.ai/mcp/connectors/run.biolab.varsearch/variant-search)
+  🔓 - Genes, variants, diseases and drugs from ClinVar, gnomAD, ClinGen, CPIC and more, with sources; research use only.
 - [ByteTrail](https://bytetrail.space/agents) `https://bytetrail.space/mcp`
   [![ByteTrail MCP connector](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail/badges/score.svg)](https://glama.ai/mcp/connectors/space.bytetrail/bytetrail)
   🔓 - New AI research papers, developer tool trends, AI news and startup funding rounds, each with filters.
