@@ -675,7 +675,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 - [Driftstack](https://driftstack.io/?utm_source=awesome-remote-mcp&utm_medium=listing) `https://api.driftstack.dev/v1/mcp`
   [![Driftstack MCP connector](https://glama.ai/mcp/connectors/io.driftstack/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.driftstack/mcp)
-  🔑 - Run isolated iPhone Safari (Apple WebKit) sessions across 17 iPhone models with per-profile SOCKS5 proxies, screenshots, network inspection, and AI/SDK automation.
+  🔐 - Run isolated iPhone Safari (Apple WebKit) sessions across 17 iPhone models with per-profile SOCKS5 proxies, screenshots, network inspection, and AI/SDK automation.
 
 - [Framejet](https://framejet.dev) `https://framejet.dev/mcp`
   [![Framejet MCP connector](https://glama.ai/mcp/connectors/dev.framejet/screenshot/badges/score.svg)](https://glama.ai/mcp/connectors/dev.framejet/screenshot)
