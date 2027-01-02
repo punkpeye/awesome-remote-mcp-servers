@@ -4555,6 +4555,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GrowingUpVideo](https://growingupvideo.com) `https://growingupvideo.com/mcp`
   [![GrowingUpVideo MCP connector](https://glama.ai/mcp/connectors/com.growingupvideo/growingupvideo/badges/score.svg)](https://glama.ai/mcp/connectors/com.growingupvideo/growingupvideo)
   🔓 - Prices, photo tips and a start link for AI growing-up morph videos made from photos across the years.
+- [Hookviz](https://hookviz.com) `https://api.hookviz.com/mcp`
+  [![Hookviz MCP connector](https://glama.ai/mcp/connectors/com.hookviz/hookviz/badges/score.svg)](https://glama.ai/mcp/connectors/com.hookviz/hookviz)
+  🔓 🔐 - Post-video packaging: 0-3s hook checks, safe-zone SVG thumbnails, retention rescue, and 32-platform publishing.
 - [Image Metadata Inspector](https://metadataremoverai.com) `https://metadataremoverai.com/mcp`
   [![Image Metadata Inspector MCP connector](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector/badges/score.svg)](https://glama.ai/mcp/connectors/com.metadataremoverai/metadata-inspector)
   🔓 - Read EXIF, GPS, XMP, C2PA and AI-generator metadata from a public image or video URL.
