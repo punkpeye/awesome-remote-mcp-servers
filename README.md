@@ -754,6 +754,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Floot](https://floot.com) `https://mcp.floot.com/mcp`
   [![Floot MCP connector](https://glama.ai/mcp/connectors/com.floot/floot/badges/score.svg)](https://glama.ai/mcp/connectors/com.floot/floot)
   🔐 - Build React apps with serverless endpoints, Postgres and auth, run SQL, and publish to a live URL.
+- [Geyzr](https://geyzr.com/docs/mcp) `https://geyzr.com/mcp`
+  [![Geyzr MCP connector](https://glama.ai/mcp/connectors/com.geyzr/geyzr/badges/score.svg)](https://glama.ai/mcp/connectors/com.geyzr/geyzr)
+  🔐 - Rent small Linux servers and monthly plans, with a daily spending limit you set when you sign in.
 - [GPU Finder](https://gpufinder.dev/api) `https://gpufinder.dev/mcp`
   [![GPU Finder MCP connector](https://glama.ai/mcp/connectors/dev.gpufinder/gpufinder/badges/score.svg)](https://glama.ai/mcp/connectors/dev.gpufinder/gpufinder)
   🔓 - Live cloud GPU prices, observed stock and 12-month price history across 30+ providers, refreshed hourly.
