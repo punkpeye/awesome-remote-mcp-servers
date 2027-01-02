@@ -4882,6 +4882,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Assign coding tasks to Claude Code, Codex or OpenCode on your own infrastructure and get PRs back.
 - [monday.com](https://monday.com) `https://mcp.monday.com/mcp`
   🔐 - Manage monday.com boards, items, and updates.
+- [MultiCardz](https://www.multicardz.com/examples) `https://app.multicardz.com/mcp`
+  [![MultiCardz MCP connector](https://glama.ai/mcp/connectors/com.multicardz/boards/badges/score.svg)](https://glama.ai/mcp/connectors/com.multicardz/boards)
+  🔑 - Deterministic spatial tag-board MCP server: list boards, filter cards with set algebra, create cards, and apply tags.
 - [Onplana](https://onplana.com) `https://mcp.onplana.com/mcp`
   [![Onplana MCP connector](https://glama.ai/mcp/connectors/io.github.Onplana/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Onplana/mcp-server)
   🔐 - Manage Onplana projects, tasks, sprints, risks, and portfolios, with Microsoft Project file import.
