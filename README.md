@@ -2407,6 +2407,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Buzzberg](https://buzzberg.ai/mcp) `https://mcp.buzzberg.ai/mcp`
   [![Buzzberg MCP connector](https://glama.ai/mcp/connectors/ai.buzzberg/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.buzzberg/mcp)
   🔐 - Trade ideas, author track records and sentiment from X, YouTube, Reddit and Substack, plus earnings calls and 13F.
+- [cairnscale uk-compliance-mcp](https://cairnscale.uk/trust/) `https://cairnscale.uk/mcp`
+  [![cairnscale uk-compliance-mcp MCP server](https://glama.ai/mcp/servers/cairnscale/uk-compliance-mcp/badges/score.svg)](https://glama.ai/mcp/servers/cairnscale/uk-compliance-mcp)
+  🔓 - Deterministic UK and EU statutory compliance preflight checks (VAT s.55A/CIS, MTD ITSA, pEPR, PA 2023, late payment, HMRC iXBRL, EU ICS2/PPWR/CRA and payroll/ESG) with SHA-256 receipts.
 - [CalcBright](https://calcbright.com/developers) `https://calcbright.com/mcp`
   [![CalcBright MCP connector](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.drshairsultan/calcbright)
   🔓 - 100+ calculators: mortgage, take-home pay, sales tax/VAT, BMI, dates, units, live currency and gold prices.
