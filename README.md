@@ -2329,6 +2329,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Ariadne Nexus](https://ariadnenexus.com/docs/mcp) `https://ariadnenexus.com/mcp`
   [![Ariadne Nexus MCP connector](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine/badges/score.svg)](https://glama.ai/mcp/connectors/com.ariadnenexus/ariadne-nexus-quantitative-engine)
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
+- [Prediction Markets & Arbitrage](https://apify.com/logunderscoren/prediction-markets-arb-mcp) `https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp`
+  [![Prediction Markets & Arbitrage MCP connector](https://glama.ai/mcp/connectors/io.github.logunderscoren/prediction-markets-arb-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logunderscoren/prediction-markets-arb-mcp)
+  🔑 - Unified Kalshi, Polymarket, Manifold, and Metaculus markets with fee-adjusted cross-venue arbitrage spreads.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -3410,6 +3413,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
+- [Remote & Direct ATS Jobs](https://apify.com/logunderscoren/remote-ats-jobs-mcp) `https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp`
+  [![Remote & Direct ATS Jobs MCP connector](https://glama.ai/mcp/connectors/io.github.logunderscoren/remote-ats-jobs-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logunderscoren/remote-ats-jobs-mcp)
+  🔑 - Deduplicated remote job feeds plus Greenhouse, Ashby, Lever, SmartRecruiters, and Recruitee company boards.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -5111,6 +5117,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
+- [Academic & Biomedical Research](https://apify.com/logunderscoren/academic-biomed-mcp) `https://logunderscoren--academic-biomed-mcp.apify.actor/mcp`
+  [![Academic & Biomedical Research MCP connector](https://glama.ai/mcp/connectors/io.github.logunderscoren/academic-biomed-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logunderscoren/academic-biomed-mcp)
+  🔑 - Search OpenAlex, arXiv, PubMed, Europe PMC, Crossref, and ClinicalTrials.gov with citation verification.
 - [AgingResearch.News](https://agingresearch.news/connect) `https://agingresearch.news/api/mcp`
   [![AgingResearch.News MCP connector](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news)
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
