@@ -219,6 +219,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MCP Charts](https://mcpcharts.com) `https://mcpcharts.com/mcp`
   [![MCP Charts MCP connector](https://glama.ai/mcp/connectors/com.mcpcharts/mcpcharts/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpcharts/mcpcharts)
   🔓 - Find MCP servers, skills, plugins, agents, prompts and rules for a task, with compatibility evidence.
+- [MCP Library](https://www.mcplibrary.io/en) `https://www.mcplibrary.io/mcp`
+  [![MCP Library MCP connector](https://glama.ai/mcp/connectors/io.mcplibrary/mcp-library/badges/score.svg)](https://glama.ai/mcp/connectors/io.mcplibrary/mcp-library)
+  🔐 - Submit, edit, translate and audit your own MCP Library listings from an AI assistant.
 - [mcp.market](https://mcp.market) `https://gw.mcp.market/mcp`
   [![mcp.market gateway MCP connector](https://glama.ai/mcp/connectors/market.mcp/gateway/badges/score.svg)](https://glama.ai/mcp/connectors/market.mcp/gateway)
   🔓 - Search 33,000+ MCP servers by job, with a safety grade and reviews on each, then call any of them here.
