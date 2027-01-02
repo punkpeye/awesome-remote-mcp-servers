@@ -4622,6 +4622,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [RaoMusic](https://www.raomusic.com/plugin) `https://www.raomusic.com/api/mcp`
   [![RaoMusic MCP connector](https://glama.ai/mcp/connectors/io.github.raomusic/raomusic/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.raomusic/raomusic)
   🔐 - Generate full songs with vocals, instrumentals and sound effects from text, quoted in credits first.
+- [Revana](https://revana.si/mcp) `https://revana.si/api/mcp`
+  [![Revana MCP connector](https://glama.ai/mcp/connectors/si.revana/revana/badges/score.svg)](https://glama.ai/mcp/connectors/si.revana/revana)
+  🔐 - One API key for AI video, image, music and chat models: browse prices, get free quotes and generate on prepaid credits, pay per generation with no subscription; failed generations are refunded automatically. Agent skills: `npx skills add https://revana.si`.
 - [Revid](https://www.revid.ai/mcp) `https://www.revid.ai/api/mcp`
   [![Revid MCP connector](https://glama.ai/mcp/connectors/ai.revid/revid/badges/score.svg)](https://glama.ai/mcp/connectors/ai.revid/revid)
   🔐 - Research what goes viral, make finished short-form videos and post them to TikTok, YouTube, Instagram and X.
