@@ -3239,6 +3239,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Gamedev Tavern](https://entri.games/ai-agents?lang=en) `https://entri.games/mcp?src=awesome-mcp`
   [![Gamedev Tavern MCP connector](https://glama.ai/mcp/connectors/games.entri/gamedev-tavern/badges/score.svg)](https://glama.ai/mcp/connectors/games.entri/gamedev-tavern)
   🔐 - Gamedev matchmaking: tell the Tavern about you and your studio, post quests and get people and studios that fit.
+- [GameMCP](https://gamemcp.dev/mcp-hub) `https://gamemcp.dev/mcp`
+  [![GameMCP MCP connector](https://glama.ai/mcp/connectors/dev.gamemcp/game-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.gamemcp/game-mcp)
+  🔓 🔑 - Generate 2D sprites, 3D GLBs, PBR textures, audio, and playable web builds for games.
 - [GAMES.GG](https://help.games.gg/en/articles/2048414-use-gamesgg-with-your-ai-assistant) `https://mcp.games.gg/mcp`
   [![GAMES.GG MCP connector](https://glama.ai/mcp/connectors/gg.games/games-gg/badges/score.svg)](https://glama.ai/mcp/connectors/gg.games/games-gg)
   🔐 - Game guides, reviews, news, deals and release dates, plus saved games and redeem code alerts.
