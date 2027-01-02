@@ -5198,7 +5198,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Robot Skill Hub](https://hub.superfastrobotics.com/) `https://api.superfastrobotics.com/mcp`
   [![Robot Skill Hub MCP connector](https://glama.ai/mcp/connectors/io.github.Superfast-Robotics/robot-skill-hub/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Superfast-Robotics/robot-skill-hub)
   🔓 - Find pinned robot code and inspect source, compatibility and execution evidence.
-- [Seal GxP & FDA Regulatory Intelligence](https://seal.run/mcp) `https://seal.run/api/mcp`
+- [Seal GxP & FDA Regulatory Intelligence](https://seal.run/developers/mcp) `https://seal.run/api/mcp`
   [![Seal GxP & FDA Regulatory Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.opvia/seal-gxp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.opvia/seal-gxp)
   🔓 - Free zero-auth 40-tool FDA & GxP server (v1.17.0): 471 CRLs, 9,485 510(k)s, 50 CDMO FDA dossiers, FY26 QMSR 483s, 89 EU/UK GMP NCRs, bioprocess calculators, and GxP stack recommendations.
 - [SNEWPapers](https://snewpapers.com/connect) `https://mcp.snewpapers.com/mcp`
