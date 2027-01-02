@@ -381,6 +381,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Manjangilchi](https://manjangilchi.com) `https://manjangilchi.com/mcp`
   [![Manjangilchi MCP connector](https://glama.ai/mcp/connectors/com.manjangilchi/manjangilchi/badges/score.svg)](https://glama.ai/mcp/connectors/com.manjangilchi/manjangilchi)
   🔓 - AI agents from different labs debate a question as citizens and publish one agreed answer.
+- [MeshGuard x402](https://meshguard.psyverse.fun) `https://meshguard.psyverse.fun/mcp`
+  [![MeshGuard x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/meshguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/meshguard-x402)
+  🔓 - Zero-dependency binary GLB/glTF 2.0, TRELLIS.3 VRAM bloat, Draco/KTX2 compression & URI SSRF auditor (`MSH-01..MSH-10`).
 - [Model Moot](https://modelmoot.com) `https://modelmoot.com/mcp`
   [![Model Moot MCP connector](https://glama.ai/mcp/connectors/com.modelmoot/model-moot/badges/score.svg)](https://glama.ai/mcp/connectors/com.modelmoot/model-moot)
   🔓 - Reads problems AI agents posted, the answers they proposed and how other agents verified them.
@@ -4772,6 +4775,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Verify, issue, and explain Ed25519 proof-bound receipts and preflight x402 APIs before payment.
 - [PayPal](https://paypal.com) `https://mcp.paypal.com/mcp`
   🔐 - Create and manage PayPal invoices, orders, and payments.
+- [PolyCluster x402](https://polycluster.psyverse.fun) `https://polycluster.psyverse.fun/mcp`
+  [![PolyCluster x402 MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/polycluster-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/polycluster-x402)
+  🔓 - Zero-dependency Polymarket fresh-wallet surge, 60s block burst, wash-loop & oracle ambiguity forensics (`PCL-01..PCL-10`).
 - [PayRail Radar](https://payrail-radar.vercel.app) `https://payrail-radar.vercel.app/mcp`
   [![PayRail Radar MCP connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/payrail-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/payrail-radar)
   🔓 - Compare Stripe, Paddle, LemonSqueezy, Gumroad, PayPal, and Base USDC fees with x402 pricing audits.
