@@ -462,6 +462,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🎨 <a name="art--design"></a>Art & Design
 
+- [4Lines](https://4lines.ai/mcp/) `https://mcp.4lines.ai/mcp`
+  [![4Lines MCP connector](https://glama.ai/mcp/connectors/ai.4lines/3d-floor-plans/badges/score.svg)](https://glama.ai/mcp/connectors/ai.4lines/3d-floor-plans)
+  🔓 - Draw, furnish, remodel and review architectural floor plans, as drafts that need no account or on your saved plans.
 - [All SVG Icons](https://allsvgicons.com/mcp/) `https://i.allsvgicons.com/mcp`
   [![All SVG Icons MCP connector](https://glama.ai/mcp/connectors/com.allsvgicons/icons/badges/score.svg)](https://glama.ai/mcp/connectors/com.allsvgicons/icons)
   🔐 - Search and fetch SVG icons and brand logos from 200+ open-source icon sets as ready-to-use SVG markup.
