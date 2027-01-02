@@ -2046,7 +2046,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - CELPIP English test practice questions with answers, sample answers, and Canada's Nov 2026 CRS points calculator.
 - [Anchrs](https://anchrs.com/integrations/mcp) `https://anchrs.com/mcp`
   [![Anchrs MCP connector](https://glama.ai/mcp/connectors/com.anchrs/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.anchrs/mcp)
-  🔐 - Create, review, and share FSRS-6 spaced-repetition flashcards and explore study and typing progress in your Anchrs account.
+  🔓 - Create, review, and share FSRS-6 spaced-repetition flashcards and explore study and typing progress (OAuth sign-in for account tools).
 - [Apex AI Academy](https://apexai.academy/developers/) `https://apexai.academy/mcp`
   [![Apex AI Academy MCP connector](https://glama.ai/mcp/connectors/academy.apexai/apex-ai-academy/badges/score.svg)](https://glama.ai/mcp/connectors/academy.apexai/apex-ai-academy)
   🔓 - Co-Learn with your Agent: AI lessons with Human and Agent views, plus courses, search, news and pricing.
