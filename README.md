@@ -483,6 +483,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CropDen](https://cropden.com) `https://cropden.com/mcp`
   [![CropDen MCP connector](https://glama.ai/mcp/connectors/io.github.geektao1024/cropden/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.geektao1024/cropden)
   🔓 - Image sizes and safe zones for 14 social platforms; AI extend, upscale and background removal need a key.
+- [CryptoMemes.cc](https://www.cryptomemes.cc/developers/) `https://www.cryptomemes.cc/mcp`
+  [![CryptoMemes.cc MCP connector](https://glama.ai/mcp/connectors/cc.cryptomemes/memes/badges/score.svg)](https://glama.ai/mcp/connectors/cc.cryptomemes/memes)
+  🔓 - Search 1,563 crypto meme templates and get a link that puts your text on one, free and with no sign-in.
 - [Delve to Life](https://delvetolife.com/ai/) `https://mcp.delvetolife.com/mcp`
   [![Delve to Life MCP connector](https://glama.ai/mcp/connectors/com.delvetolife.mcp/delve-to-life/badges/score.svg)](https://glama.ai/mcp/connectors/com.delvetolife.mcp/delve-to-life)
   🔓 - Dress codes explained, outfit formulas by occasion and weather, and clothing colour combinations.
