@@ -5349,6 +5349,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EffectHub](https://effecthub.net) `https://effecthub.net/api/mcp`
   [![EffectHub MCP connector](https://glama.ai/mcp/connectors/net.effecthub/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/net.effecthub/catalog)
   🔓 - Search, compare and find alternatives among 3,000+ AI tools, with pricing, liveness and Effect and Trust scores.
+- [Everlasting Data Labs](https://everlasting-data-labs.github.io/apify-mcp-servers/) `https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp`
+  [![Everlasting Data Labs MCP connector](https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite)
+  🔐 - Pure-HTTP App Store/Play reviews, website contacts, 252-tech RDAP/SSL, PDF-to-Markdown, and 6-ATS hiring signals.
 - [EveryInfra](https://everyinfra.com/en/mcp-server?ref=g5-mcp211-0102) `https://api.everyinfra.com/mcp`
   [![EveryInfra MCP server](https://glama.ai/mcp/servers/everyinfra/everyinfra-agent-plugins/badges/score.svg)](https://glama.ai/mcp/servers/everyinfra/everyinfra-agent-plugins)
   🔓 - Stateless remote HTTPS MCP (10 meta-tools, 9/10 `readOnlyHint: true`) for structured JSON across 184 platforms (1,914 APIs) & 17 AI search tools; USD pay-as-you-go from `$0.56/1K`, failed synchronous calls not charged.
