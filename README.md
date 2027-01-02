@@ -3404,6 +3404,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
+- [The Jobs API](https://thejobsapi.com/docs/mcp) `https://api.thejobsapi.com/mcp`
+  [![The Jobs API MCP connector](https://glama.ai/mcp/connectors/com.thejobsapi/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.thejobsapi/jobs)
+  🔓 🔑 - Discover tools without signing in, then use an API key to search jobs, read postings and count jobs by region.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
