@@ -5405,6 +5405,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [GMaps Lead Finder](https://gmapsleadfinder.com) `https://gmapsleadfinder.com/mcp`
   [![GMaps Lead Finder MCP connector](https://glama.ai/mcp/connectors/com.gmapsleadfinder/gmaps-lead-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.gmapsleadfinder/gmaps-lead-finder)
   🔓 - Google Maps business leads as rows: search, reviews and photos. API key required.
+- [Google Play Store Reviews & App Metadata](https://rapidapi.com/HYunLe/api/google-play-store-reviews-metadata-api1) `https://api.openagentgateway.shop/google-play/mcp`
+  [![Google Play Store Reviews & App Metadata MCP connector](https://glama.ai/mcp/connectors/shop.openagentgateway.api/google-play-store-reviews-and-app-metadata-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/shop.openagentgateway.api/google-play-store-reviews-and-app-metadata-mcp)
+  🔑 - Fast browserless Go MCP for public Google Play reviews, developer replies, app versions, exact installs, 1-5 star rating histograms, data safety flags, and app search.
 - [GovAuctions.app](https://govauctions.app) `https://govauctions.app/api/mcp`
   [![GovAuctions.app MCP connector](https://glama.ai/mcp/connectors/app.govauctions/govauctions/badges/score.svg)](https://glama.ai/mcp/connectors/app.govauctions/govauctions)
   🔓 - Government surplus auctions in the US, UK, CA and AU, with sold-price comps and resale scores.
