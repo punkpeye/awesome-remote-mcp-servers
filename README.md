@@ -5446,7 +5446,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Search, scrape and crawl sites to clean markdown, and track what changed between crawls.
 - [MetaAPI](https://metaapi.io/docs/mcp) `https://metaapi.io/mcp`
   [![MetaAPI MCP connector](https://glama.ai/mcp/connectors/io.metaapi/metaapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.metaapi/metaapi)
-  🔐 - Look up US zipcodes, cities, weather, company technologies, work emails and the gender of names.
+  🔐 - Look up US and Canadian postal areas, world cities, weather, companies, domains, vehicles, work emails and names.
 - [NanoParse](https://nanoparse.app) `https://nanoparse.app/mcp`
   [![NanoParse MCP connector](https://glama.ai/mcp/connectors/io.github.nanoparse-dev/nanoparse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nanoparse-dev/nanoparse-mcp)
   🔓 - Read any web page as clean Markdown plus 15 trust signals; $0.005 per page in USDC on Base via x402, 10 free.
