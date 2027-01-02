@@ -3870,6 +3870,18 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![AppTrack Ninja MCP connector](https://glama.ai/mcp/connectors/ninja.apptrack.api/app-track-ninja/badges/score.svg)](https://glama.ai/mcp/connectors/ninja.apptrack.api/app-track-ninja)
   🔐 - App Store and Google Play data: apps, charts, keyword ranks, version history, ads and icon redesign effects.
 
+- [Arbling Account](https://arbling.com/help/claude-and-chatgpt) `https://api.arbling.com/api/mcp/account`
+  [![Arbling Account MCP connector](https://glama.ai/mcp/connectors/com.arbling/account/badges/score.svg)](https://glama.ai/mcp/connectors/com.arbling/account)
+  🔐 - Read your audits of which companies AI assistants name to your buyers, their PDF reports and your blog articles.
+
+- [Arbling Beacon](https://arbling.com/beacon) `https://api.arbling.com/mcp/beacon`
+  [![Arbling Beacon MCP connector](https://glama.ai/mcp/connectors/com.arbling/beacon/badges/score.svg)](https://glama.ai/mcp/connectors/com.arbling/beacon)
+  🔐 - Who visits your own site from AI: agents, crawlers and people sent by AI assistants.
+
+- [Arbling Blog](https://arbling.com/help/connect-ai-assistant) `https://api.arbling.com/api/mcp/blog`
+  [![Arbling Blog MCP connector](https://glama.ai/mcp/connectors/com.arbling/blog/badges/score.svg)](https://glama.ai/mcp/connectors/com.arbling/blog)
+  🔐 - Read your blog setup, your starter articles and buyer questions from your own Google searches.
+
 - [ask10ais](https://ask10ais.com) `https://ask10ais.com/api/mcp`
   [![ask10ais MCP connector](https://glama.ai/mcp/connectors/com.ask10ais/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.ask10ais/mcp)
   🔓 - Read-only rankings and mention rates showing how 12 AI models answer brand questions in Chinese and English.
