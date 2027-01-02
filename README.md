@@ -5285,6 +5285,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [AppClap](https://app-clap.com) `https://mcp.app-clap.com/mcp`
   [![AppClap MCP connector](https://glama.ai/mcp/connectors/com.app-clap/appclap/badges/score.svg)](https://glama.ai/mcp/connectors/com.app-clap/appclap)
   🔓 - Search 8,600+ web apps by need, ranked purely by fit, with prices and features checked on each vendor's own site.
+- [Apple App Store Reviews & Metadata](https://apify.com/spiky_closet/apple-app-store-reviews-scraper) `https://api.openagentgateway.shop/appstore/mcp`
+  [![Apple App Store Reviews & Metadata MCP connector](https://glama.ai/mcp/connectors/shop.openagentgateway.api/apple-app-store-reviews-and-metadata-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/shop.openagentgateway.api/apple-app-store-reviews-and-metadata-mcp)
+  🔑 - Fast browserless Go MCP for Apple App Store reviews across 175 storefronts with developer replies, joined app versions, macOS support, 44-field metadata, search, and official Top Charts.
 - [AppPage.net](https://apppage.net/developers) `https://apppage.net/mcp`
   [![AppPage.net MCP connector](https://glama.ai/mcp/connectors/net.apppage/app-data/badges/score.svg)](https://glama.ai/mcp/connectors/net.apppage/app-data)
   🔓 - Google Play and App Store search, app details, reviews, charts and privacy labels; app websites with privacy pages.
