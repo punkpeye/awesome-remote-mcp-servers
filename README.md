@@ -4064,6 +4064,14 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Kliqo AI MCP connector](https://glama.ai/mcp/connectors/ai.kliqo/ai-visibility/badges/score.svg)](https://glama.ai/mcp/connectors/ai.kliqo/ai-visibility)
   🔓 - Free AI crawler and page checks, then see if ChatGPT and Google AI name you or your competitors.
 
+- [Launchdog](https://launchdog.dev) `https://launchdog.dev/mcp`
+  [![Launchdog MCP connector](https://glama.ai/mcp/connectors/dev.launchdog/maker/badges/score.svg)](https://glama.ai/mcp/connectors/dev.launchdog/maker)
+  🔐 - Launch your product from your AI agent: draft the listing, run the checks and book a week on a launch board.
+
+- [Launchdog (read-only)](https://launchdog.dev/docs/mcp) `https://launchdog.dev/mcp/public`
+  [![Launchdog read-only MCP connector](https://glama.ai/mcp/connectors/dev.launchdog/public/badges/score.svg)](https://glama.ai/mcp/connectors/dev.launchdog/public)
+  🔓 - Search live and past product launches, weekly winners and open launch weeks.
+
 - [Layrcake](https://layrcake.dev) `https://mcp.layrcake.dev/mcp`
   [![Layrcake MCP connector](https://glama.ai/mcp/connectors/dev.layrcake.mcp/layrcake/badges/score.svg)](https://glama.ai/mcp/connectors/dev.layrcake.mcp/layrcake)
   🔐 - Find leads, enrich them to verified emails, detect intent and launch human-approved campaigns.
