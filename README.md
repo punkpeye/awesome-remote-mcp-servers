@@ -2810,6 +2810,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Paidnice](https://www.paidnice.com/mcp) `https://api.paidnice.com/mcp`
   [![Paidnice MCP connector](https://glama.ai/mcp/connectors/com.paidnice/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.paidnice/mcp)
   🔐 - Read customer replies, contacts, invoices and notes from Paidnice accounts receivable for Xero and QuickBooks Online.
+- [Parra](https://parra.ml/en/) `https://demo.parra.ml/mcp`
+  [![Parra MCP connector](https://glama.ai/mcp/connectors/io.github.parraml/parra-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.parraml/parra-mcp)
+  🔓 - Compare Bitcoin liquidation heatmap snapshots, identify modeled price clusters and explore Max Pain estimates.
 - [PayGuard](https://api.youraitools.co/payguard/) `https://api.youraitools.co/payguard/mcp`
   [![PayGuard MCP connector](https://glama.ai/mcp/connectors/co.youraitools/payguard/badges/score.svg)](https://glama.ai/mcp/connectors/co.youraitools/payguard)
   🔓 - Checks crypto addresses against the US Treasury OFAC SDN list; free yes/no preview, entity details paid via x402.
