@@ -4543,6 +4543,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Flow Music MCP Server by useapi.net](https://useapi.net/docs/api-flowmusic-v1/mcp) `https://api.useapi.net/v1/flowmusic/mcp`
   [![Flow Music MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/flowmusic/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/flowmusic)
   🔐 - Google Flow Music (Lyria 3.5) songs, covers, remixes and stems on your own account. Not affiliated with Google.
+- [Furioso](https://furioso.ai/mcp) `https://furioso.ai/mcp`
+  [![Furioso MCP connector](https://glama.ai/mcp/connectors/ai.furioso/furioso/badges/score.svg)](https://glama.ai/mcp/connectors/ai.furioso/furioso)
+  🔐 - Play named video effects on a photo and get a clip with sound; also images, face swap and voices.
 - [FXI Studio](https://www.fxi.studio/mcp/info) `https://mcp.fxi.studio/mcp`
   [![FXI Studio MCP connector](https://glama.ai/mcp/connectors/io.github.fueledximagination/fxi-studio/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.fueledximagination/fxi-studio)
   🔐 - Generate cinematic images and video clips and frame-chain shots into continuous motion, billed to your FXI credits.
@@ -4552,6 +4555,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Google Vids MCP Server by useapi.net](https://useapi.net/docs/api-google-vids-v1/mcp) `https://api.useapi.net/v1/google-vids/mcp`
   [![Google Vids MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/google-vids/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/google-vids)
   🔐 - Gemini Omni video with sound and voiced avatars in Google Vids on your Google plan. Not affiliated with Google.
+- [Greenstage](https://greenstage.ai/mcp) `https://greenstage.ai/mcp`
+  [![Greenstage MCP connector](https://glama.ai/mcp/connectors/ai.greenstage/greenstage/badges/score.svg)](https://glama.ai/mcp/connectors/ai.greenstage/greenstage)
+  🔐 - Film scenes, recast the people of a clip, key out its background, dub it and record lines.
 - [GrooveSheet](https://www.groovesheet.net/developers) `https://api.groovesheet.net/mcp`
   [![GrooveSheet MCP connector](https://glama.ai/mcp/connectors/net.groovesheet/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/net.groovesheet/mcp)
   🔐 - Find sheet music, tabs and MIDI for songs, and transcribe your own recordings via one-time upload links.
@@ -4667,6 +4673,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Shortform Kit](https://shortformkit.com/mcp-server/) `https://shortformkit.com/mcp`
   [![Shortform Kit MCP connector](https://glama.ai/mcp/connectors/io.github.diegobruegger-prog/shortformkit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.diegobruegger-prog/shortformkit)
   🔓 - Transcribe and read public Reels, TikToks and Shorts, plus sourced creator data: upload specs and loudness targets.
+- [Skrin](https://skrin.ai/mcp) `https://skrin.ai/mcp`
+  [![Skrin MCP connector](https://glama.ai/mcp/connectors/ai.skrin/skrin/badges/score.svg)](https://glama.ai/mcp/connectors/ai.skrin/skrin)
+  🔐 - Generate video with sound, images and voices on uncensored engines, with a price before each render.
 - [snapWONDERS Vaultify](https://snapwonders.com/developers) `https://snapwonders.com/mcp`
   [![snapWONDERS Vaultify MCP connector](https://glama.ai/mcp/connectors/com.snapwonders/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.snapwonders/mcp)
   🔓 - Forensic photo and video analysis, hidden-file steganography and media format conversion.
@@ -4688,6 +4697,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Treza](https://www.trezalabs.com/connect) `https://www.trezalabs.com/api/mcp`
   [![Treza MCP connector](https://glama.ai/mcp/connectors/io.github.treza-labs/treza/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.treza-labs/treza)
   🔐 - Video pipelines that script, render, narrate, caption and publish to YouTube and TikTok.
+- [Trikk](https://trikk.ai/mcp) `https://trikk.ai/mcp`
+  [![Trikk MCP connector](https://glama.ai/mcp/connectors/ai.trikk/trikk/badges/score.svg)](https://glama.ai/mcp/connectors/ai.trikk/trikk)
+  🔐 - Generate and edit video and images, upscale or dub a clip, swap its people, read text aloud.
 - [TubeText TikTok Transcripts](https://apify.com/tubetext/tiktok-transcript) `https://mcp.apify.com/?tools=fetch-actor-details,tubetext/tiktok-transcript,tubetext/video-breakdown-ai,tubetext/shot-by-shot-video-analysis`
   [![TubeText TikTok Transcripts MCP connector](https://glama.ai/mcp/connectors/io.github.LMSlay/tubetext-tiktok-transcripts/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LMSlay/tubetext-tiktok-transcripts)
   🔐 - TikTok transcripts (captions or Whisper), quick AI breakdowns and shot-by-shot analysis of any video.
