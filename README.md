@@ -2308,6 +2308,12 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [FinMath](https://finmath.pulauberapi.workers.dev) `https://finmath.pulauberapi.workers.dev/mcp`
   [![FinMath MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/finmath-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/finmath-x402)
   🔓 - Deterministic VAT/GST/sales-tax math (40+ jurisdictions), ISO IBAN/SWIFT/LEI/VAT validator, and global business-days calendars ($0.001 via x402 Base/Solana USDC or prepaid API key).
+- [MarketPulse](https://marketpulse-mcp.cloud.run) `https://marketpulse-mcp.cloud.run/mcp`
+  [![MarketPulse MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/marketpulse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/marketpulse-mcp)
+  🔓 - Real-time crypto market brief, Hyperliquid perpetual funding carry, Polymarket movers, Fear & Greed & DeFiLlama yields ($0.005–$0.01 via x402 Base/Solana USDC or prepaid API key).
+- [SignalFeed](https://signals.digitalfuture.app) `https://signals.digitalfuture.app/mcp`
+  [![SignalFeed MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/signalfeed-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/signalfeed-mcp)
+  🔓 - Cryptographically blinded Ed25519 crypto trading signals & live model portfolio weights backed by 2,858 closed trades (+891.69%, Sharpe 2.55; $0.025–$0.10 via x402 Base/Solana USDC or prepaid API key).
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
@@ -5838,6 +5844,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SanctionsGuard](https://sanctionsguard.cloud.run) `https://sanctionsguard.cloud.run/mcp`
   [![SanctionsGuard MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/sanctionsguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/sanctionsguard-x402)
   🔓 - OFAC SDN (18,544), UN, EU & UK sanctions screener, ScamSniffer phishing/drainer blacklist (2,530), and Level 1.5 EVM/EIP-7702 & Solana 1-hop crypto-wallet AML risk oracle ($0.01–$0.05 via x402 Base/Solana USDC or prepaid API key).
+- [TokenGuard](https://tokenguard.cloud.run) `https://tokenguard.cloud.run/mcp`
+  [![TokenGuard MCP connector](https://glama.ai/mcp/connectors/io.github.digitalfuture/tokenguard-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.digitalfuture/tokenguard-mcp)
+  🔓 - Pre-trade Solana SPL & EVM token honeypot, mint/freeze authority & DEX liquidity oracle (grade A+..F; $0.01–$0.05 via x402 Base/Solana USDC or prepaid API key).
 - [Preflight](https://preflight.allthepossibles.com) `https://preflight.allthepossibles.com/mcp`
   [![Preflight MCP connector](https://glama.ai/mcp/connectors/com.allthepossibles/preflight/badges/score.svg)](https://glama.ai/mcp/connectors/com.allthepossibles/preflight)
   🔓 - Scans an MCP server for security gaps before your agent connects.
