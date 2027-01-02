@@ -3411,6 +3411,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
 
+- [Unified 6-ATS Jobs & Hiring Intelligence](https://apify.com/spiky_closet/ats-jobs-hiring-intel) `https://spiky-closet--ats-jobs-hiring-intel.apify.actor/mcp`
+  [![Unified 6-ATS Jobs & Hiring Intel MCP connector](https://glama.ai/mcp/connectors/io.github.yun87457-web/ats-jobs-hiring-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yun87457-web/ats-jobs-hiring-intel-mcp)
+  🔑 - Extract jobs, USD salary ranges, and 135+ JD tech signals across Ashby, Greenhouse, Lever, Workday, and BambooHR.
+
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
 - [艾达 ADA](https://ai.hengyu.group) `https://ai.hengyu.group/mcp`
