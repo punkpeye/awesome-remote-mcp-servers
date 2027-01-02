@@ -3771,6 +3771,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Patlas](https://patlas.dev) `https://patlas.dev/mcp`
   [![Patlas MCP connector](https://glama.ai/mcp/connectors/dev.patlas/patlas/badges/score.svg)](https://glama.ai/mcp/connectors/dev.patlas/patlas)
   🔐 - Patent prior-art search over USPTO and EPO data, claim comparison, and codebase scans for patentable tech.
+- [Praxis Agent](https://praxisai.legal) `https://praxisai.legal/a/public/mcp`
+  [![Praxis Agent MCP connector](https://glama.ai/mcp/connectors/legal.praxisai/praxis-agent/badges/score.svg)](https://glama.ai/mcp/connectors/legal.praxisai/praxis-agent)
+  🔐 - Answers US law questions with source links: statutes, regulations, cases. Checks citations. 5 free answers a month.
 - [Precleared](https://precleared.dev) `https://precleared.dev/mcp`
   [![Precleared MCP connector](https://glama.ai/mcp/connectors/dev.precleared/contact-check/badges/score.svg)](https://glama.ai/mcp/connectors/dev.precleared/contact-check)
   🔓 - Checks if a cold marketing email to one address is allowed under UK, US, Canadian, German or French law, with a receipt.
