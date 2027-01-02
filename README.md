@@ -1982,7 +1982,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Marketplace for goods, collectibles, real estate and services: list from a photo, search, message, offer, close deals.
 - [StatedPrice](https://statedprice.com) `https://statedprice.com/mcp`
   [![StatedPrice MCP connector](https://glama.ai/mcp/connectors/com.statedprice/local-services/badges/score.svg)](https://glama.ai/mcp/connectors/com.statedprice/local-services)
-  🔓 - Compare phone-verified upfront local service prices in Chicago and Dallas-Fort Worth, then get a Stripe checkout link.
+  🔓 - Book local home services at stated prices; agents can quote and book with a card hold. StatedPrice covers house cleaning, pest control, HVAC tune-ups, and dog grooming in DFW and Chicago.
 - [Stienhardt Diamond MCP](https://stienhardt.com/agents.md?utm_source=awesome_remote_mcp&utm_medium=directory&utm_campaign=diamond_mcp) `https://diamond-mcp.stienhardt.workers.dev/mcp`
   🔓 - Diamond education, grading-report guidance, face-up size estimates, and read-only jewelry catalog search.
 - [Store Canary](https://storecanary.app/mcp) `https://mcp.storecanary.app/mcp`
