@@ -3410,6 +3410,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
+- [OpeningsFirst](https://openingsfirst.com/ai) `https://openingsfirst.com/mcp`
+  [![OpeningsFirst MCP connector](https://glama.ai/mcp/connectors/com.openingsfirst/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.openingsfirst/jobs)
+  🔐 - Search new jobs from 150,000+ company career pages (US, India), tailor a résumé, find who to email, track applications.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
