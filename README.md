@@ -5607,9 +5607,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TCI Job Finder](https://tcijobfinder.com) `https://tcijobfinder.com/api/mcp`
   [![TCI Job Finder MCP connector](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder)
   🔓 - Search current job vacancies in the Turks and Caicos Islands, with links to the job page and the official advert.
-- [Tech News, HN, GitHub & Launches](https://apify.com/logunderscoren/tech-news-launches-mcp) `https://logunderscoren--tech-news-launches-mcp.apify.actor/mcp`
-  [![Tech News, HN, GitHub & Launches MCP connector](https://glama.ai/mcp/connectors/io.github.logunderscoren/tech-news-launches-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logunderscoren/tech-news-launches-mcp)
-  🔑 - Google News, Hacker News, GitHub new repos, Product Hunt, Lobsters, and DEV.to with dedup scoring.
 - [TerraLab MCP](https://terra-lab.ai/mcp) `https://mcp.terra-lab.ai/mcp`
   [![TerraLab MCP connector](https://glama.ai/mcp/connectors/ai.terra-lab/terralab/badges/score.svg)](https://glama.ai/mcp/connectors/ai.terra-lab/terralab)
   🔓 - Extract open map data, convert GIS files and coordinates, and retrieve elevation and French cadastral parcels.
@@ -6166,9 +6163,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🏆 <a name="sports"></a>Sports
 
-- [All-Sports Live Data & Fantasy](https://apify.com/logunderscoren/all-sports-live-mcp) `https://logunderscoren--all-sports-live-mcp.apify.actor/mcp`
-  [![All-Sports Live Data & Fantasy MCP connector](https://glama.ai/mcp/connectors/io.github.logunderscoren/all-sports-live-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.logunderscoren/all-sports-live-mcp)
-  🔑 - Live scores, standings, injuries, F1 telemetry, and FPL/Sleeper trends from ESPN, NHL, MLB, and OpenF1.
 - [Ball Ranks](https://ballranks.com) `https://ballranks.com/api/mcp`
   [![Ball Ranks MCP connector](https://glama.ai/mcp/connectors/io.github.Ollynov/ball-ranks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ollynov/ball-ranks)
   🔓 - NFL and NBA fantasy rankings and player projections, with weekly NFL and season-long data.
