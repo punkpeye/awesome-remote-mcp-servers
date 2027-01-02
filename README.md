@@ -3341,6 +3341,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ClinX](https://clinx.org/data/assistants/) `https://clinx.org/mcp`
   [![ClinX MCP connector](https://glama.ai/mcp/connectors/org.clinx/clinx/badges/score.svg)](https://glama.ai/mcp/connectors/org.clinx/clinx)
   🔓 - Read-only public records on the 340B drug program and federally funded health centers, each with its official link.
+- [Dentindex Korea](https://dentindex.co.kr/agents) `https://dentindex.co.kr/mcp`
+  [![Dentindex Korea MCP connector](https://glama.ai/mcp/connectors/kr.co.dentindex/dentindex-korea/badges/score.svg)](https://glama.ai/mcp/connectors/kr.co.dentindex/dentindex-korea)
+  🔓 - Read-only HIRA directory of 19,681 South Korean dental clinics: specialists, hours, and disclosed fees with sources.
 - [GLP-1 Buyer Guide Prices](https://glp1buyerguide.com) `https://prices.glp1buyerguide.com/mcp`
   [![GLP-1 Buyer Guide Prices MCP connector](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices)
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
