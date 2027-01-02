@@ -6450,6 +6450,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MobilityMCP](https://ai.projektionisten.eu/mcp-landingpage/#mmcp) `https://ai.projektionisten.eu/mmcp`
   [![MobilityMCP connector](https://glama.ai/mcp/connectors/eu.projektionisten/mobility/badges/score.svg)](https://glama.ai/mcp/connectors/eu.projektionisten/mobility)
   🔐 - German public transport: journeys, departures, disruptions, and nearby stops and sharing vehicles.
+- [Momentra Local Events API](https://momentra.org) `https://mcp.momentra.org/mcp`
+  [![Momentra Local Events API MCP connector](https://glama.ai/mcp/connectors/org.momentra/local-events-api/badges/score.svg)](https://glama.ai/mcp/connectors/org.momentra/local-events-api)
+  🔓 🔐 - Discover local events from venue calendars; public search with optional OAuth for account features.
 - [Motor Yearbook](https://motoryearbook.com) `https://motoryearbook.com/mcp`
   [![Motor Yearbook MCP connector](https://glama.ai/mcp/connectors/com.motoryearbook/motor-yearbook/badges/score.svg)](https://glama.ai/mcp/connectors/com.motoryearbook/motor-yearbook)
   🔓 - Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs.
