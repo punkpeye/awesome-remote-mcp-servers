@@ -2059,6 +2059,21 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DesarrolloMCP](https://desarrollomcp.com/servidor-mcp) `https://desarrollomcp.com/mcp`
   [![DesarrolloMCP MCP connector](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.desarrollomcp/desarrollomcp)
   🔓 - Spanish-language MCP course: search and read lessons and articles; optional OAuth sign-in for your progress.
+- [Digital Gemology Cut Library](https://digitalgemology.com/about/agents) `https://digitalgemology.com/mcp`
+  [![Digital Gemology Cut Library MCP connector](https://glama.ai/mcp/connectors/com.digitalgemology/cut-library/badges/score.svg)](https://glama.ai/mcp/connectors/com.digitalgemology/cut-library)
+  🔓 - Ray-traced brilliance, fire and scintillation scores for 40 gem cuts in 26 gemstones, with cut recommendations.
+- [Digital Gemology Diamond Testing](https://digitalgemology.com/tools/diamond-testing-bench) `https://digitalgemology.com/mcp/diamond-testing`
+  [![Digital Gemology Diamond Testing MCP connector](https://glama.ai/mcp/connectors/com.digitalgemology/diamond-testing/badges/score.svg)](https://glama.ai/mcp/connectors/com.digitalgemology/diamond-testing)
+  🔓 - How natural, CVD-grown and HPHT-grown diamonds react to eleven tests, with the published figures and their sources.
+- [Digital Gemology Gem Identification](https://digitalgemology.com/about/agents) `https://digitalgemology.com/mcp/gems`
+  [![Digital Gemology Gem Identification MCP connector](https://glama.ai/mcp/connectors/com.digitalgemology/gem-identification/badges/score.svg)](https://glama.ai/mcp/connectors/com.digitalgemology/gem-identification)
+  🔓 - Match test readings to 36 gemstones, compare two stones, and look up optical constants and absorption spectra.
+- [Digital Gemology Glossary](https://digitalgemology.com/learn/glossary) `https://digitalgemology.com/mcp/glossary`
+  [![Digital Gemology Glossary MCP connector](https://glama.ai/mcp/connectors/com.digitalgemology/gemology-glossary/badges/score.svg)](https://glama.ai/mcp/connectors/com.digitalgemology/gemology-glossary)
+  🔓 - Define and search gemology terms, from grading-report wording and the four Cs to treatments and gem-testing optics.
+- [Digital Gemology Lessons](https://digitalgemology.com/learn) `https://digitalgemology.com/mcp/learn`
+  [![Digital Gemology Lessons MCP connector](https://glama.ai/mcp/connectors/com.digitalgemology/gemology-lessons/badges/score.svg)](https://glama.ai/mcp/connectors/com.digitalgemology/gemology-lessons)
+  🔓 - Search and read free gemology lessons on the four Cs, grading reports, moissanite and lab-grown diamond.
 - [FRCEM Mentor](https://www.frcementor.com/blog/frcem-practice-questions-claude-chatgpt) `https://www.frcementor.com/mcp`
   [![FRCEM Mentor MCP connector](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor/badges/score.svg)](https://glama.ai/mcp/connectors/com.frcementor.www/frcem-mentor)
   🔓 - FRCEM Final SBA exam practice for UK emergency medicine doctors: free questions marked with explanations and references.
