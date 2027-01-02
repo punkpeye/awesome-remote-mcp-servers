@@ -5426,6 +5426,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Jsonify](https://jsonify.com) `https://factory.jsonify.com/mcp`
   [![Jsonify MCP connector](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jsonifyco/jsonify)
   🔐 - Collect web data, manage pipelines, query datasets, and explore dashboards with Jsonify.
+- [Kestrel Data](https://kestreldata.pages.dev/tools/mcp-server/) `https://kestreldata.pages.dev/api/mcp`
+  [![Kestrel Data MCP connector](https://glama.ai/mcp/connectors/io.github.kestreldatadev-lgtm/kestrel-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kestreldatadev-lgtm/kestrel-data-mcp)
+  🔓 - Seven zero-auth live web-intelligence tools: website AI visibility & SEO audits, US SEC EDGAR Form D startup funding, salary-disclosed ATS & remote tech jobs, Google News signals, iOS App Store review pain analytics, and YouTube metadata.
 - [LightRay](https://www.lightray.ai/claude?ref=AR) `https://app.lightray.ai/mcp`
   [![LightRay MCP connector](https://glama.ai/mcp/connectors/ai.lightray/lightray/badges/score.svg)](https://glama.ai/mcp/connectors/ai.lightray/lightray)
   🔓 - Company report on who owns and runs a company, its filings, court matters and press.
