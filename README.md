@@ -5320,6 +5320,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CareJobs.Now](https://carejobs.now/data) `https://carejobs.now/api/mcp`
   [![CareJobs.Now MCP connector](https://glama.ai/mcp/connectors/now.carejobs/healthcare-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/now.carejobs/healthcare-jobs)
   🔓 - Search 170,000+ open US healthcare jobs at 258 hospitals and health systems, with the pay each one posts.
+- [Chrome Web Store Reviews & Metadata](https://rapidapi.com/HYunLe/api/chrome-web-store-reviews-and-metadata-api) `https://api.openagentgateway.shop/chrome-web-store/mcp`
+  [![Chrome Web Store Reviews & Metadata MCP connector](https://glama.ai/mcp/connectors/shop.openagentgateway.api/chrome-web-store-reviews-and-metadata-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/shop.openagentgateway.api/chrome-web-store-reviews-and-metadata-mcp)
+  🔑 - Fast browserless Go MCP for Chrome Web Store extension reviews, ratings, language filtering, extension metadata, and rating histograms with EU DSA PII exclusion.
 - [cityon.pl](https://cityon.pl/mcp) `https://cityon.pl/mcp`
   [![cityon.pl MCP connector](https://glama.ai/mcp/connectors/pl.cityon/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/pl.cityon/mcp)
   🔓 - Polish local businesses, opening hours, real estate listings and transaction prices from cityon.pl.
